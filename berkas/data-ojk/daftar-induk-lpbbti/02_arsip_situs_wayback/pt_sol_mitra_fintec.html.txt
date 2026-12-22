@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en" data-cookies-popup="true">
+<head>
+    <style>
+        #tkb {
+            position: fixed;
+            right: 20px;
+        }
+
+        @media only screen and (max-width: 750px) {
+            .modal-dialog img {
+                width: 90vw;
+            }
+        }
+    </style>
+    <!-- Google Tag Manager -->
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-K3XSHMR');</script>
+    <!-- End Google Tag Manager -->
+    <!-- Meta -->
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="facebook-domain-verification" content="56sb23vuwkd7q5o1azabs7bsszxm7r" />
+    <!-- Title -->
+    <title>Beranda - Invoila P2P Lending</title>
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700|Rubik:900" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css" integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+    <link type="text/css" rel="stylesheet" href="/Content/invassets/css/invoila-style.css" media="screen,projection" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="keywords" content="Invoice Financing, Factoring, Anjak Piutang, P2P Lending Indonesia, Fintech" />
+    <meta name="description" content="Invoila merupakan platform penyedia layanan pinjam meminjam uang berbasis teknologi informasi." />
+
+    <link href="/Content/assets/plugins/bootstrap-datepicker/css/datepicker3.css" rel="stylesheet" type="text/css" />
+
+    <!--Start of Zendesk Chat Script-->
+    
+    <!--End of Zendesk Chat Script-->
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/5bac9bb89d44382222fc0de8/default';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    
+
+
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K3XSHMR"
+                height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <div id="fb-root"></div>
+    <script async>
+        (function (d, s, id) {
+            var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) return;
+            js = d.createElement(s); js.id = id;
+            js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.8&appId=1130060547022607";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+    </script>
+    <!-- Loader -->
+    
+    <!-- Loader / End -->
+
+
+    <nav class="nav-main navbar navbar-default navbar-fixed-top">
+        
+        <ul id="tkb" class="nav nav-tabs nav-justified" role="tablist" style="width:200px;">
+            
+                <h2 class="font-heading"><span class="text-secondary" style="font-size:20px;">TKP = </span> <span class="text-primary" style="font-size:20px;">97.79%</span><a href="javascript:;" onclick="popup()"><img style="height:20px; width:20px; margin-left:5px; margin-top:2px" src="/Content/invassets/images/images.png" /></a></h2>
+        </ul>
+
+        <div class="container wrapper-nav-main">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed sidenav-toggle">
+                    <!-- <span class="sr-only">Toggle navigation</span> -->
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href='/'><img src="/Content/invassets/images/invoila-logo.png" /></a>
+            </div>
+            <div class="navbar-collapse sidenav-menu">
+                <ul class="nav navbar-nav navbar-right">
+                                <li><a href='/Beranda' onclick="isBusy(true);">Beranda</a></li>
+                                <li><a href='/PinjamanBisnis' onclick="isBusy(true);">Pinjaman Bisnis</a></li>
+                                <li><a href='/Investment' onclick="isBusy(true);">Pendanaan</a></li>
+                                <li><a href='/CaraKerja' onclick="isBusy(true);">Cara Kerja</a></li>
+                                <li><a href='/FAQ' onclick="isBusy(true);">FAQ</a></li>
+                                <li><a href='/TentangKami' onclick="isBusy(true);">Tentang Kami</a></li>
+
+                    <li class="hidden-xs hidden-sm"><span class="divider"></span></li>
+                        <li class="visible-lg">
+                            <button type="button" class="btn btn-primary navbar-btn" onClick="location.href='/Login'; isBusy(true);">Masuk / Daftar</button>
+                        </li>
+                </ul>
+            </div>
+        </div>
+            <div class="nav-signup-m">
+                <div class="container">
+                    <div class="divider-nav"></div>
+                    <button type="button" class="btn btn-primary btn-block" onClick="location.href='/Login'">Masuk &sol; Daftar</button>
+                </div>
+            </div>
+    </nav>
+
+    
+
+
+<div class="wrapper wrapper-login">
+    <!-- Section -->
+        <div class="banner-hero">
+            <div class="banner-slider">
+                    <div class="slider-item" title="Beranda Invoila P2P Lending Indonesia" style="background-image:url(/Content/invassets/images/banner-dana.jpg);">
+                        <img id="logo-inklusi" src="/Content/invassets/images/LOGO-inklusi-darken.png" alt="inklusi" style="display:none">
+
+                        <div class="banner-caption">
+                            <h2>
+                                Kembangkan bisnis anda dengan solusi pinjaman yang inovatif
+                            </h2>
+                            <!--<p>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vitae porttitor quam. Aliquam sollicitudin elit lorem, non rutrum ipsum tincidunt at. Nunc et lectus arcu.
+                            </p>
+                            <a href="#" class="btn-text-inverse">Baca Selengkapnya <i class="icon-arrow"></i></a>-->
+                            <br /><br />
+                        </div>
+                    </div>
+            </div>
+            <div class="banner-hero-nav">
+                <div class="container">
+                    <button class="btn btn-link prev-hero"><i class="icon-chevron-prev"></i></button>
+                    <button class="btn btn-link next-hero"><i class="icon-chevron-next"></i></button>
+                </div>
+            </div>
+        </div>
+
+
+            <!-- SEKILAS -->
+            <div class="bg-secondary">
+                <div class="container">
+                    <div class="container-body">
+                        <div class="row">
+                            <div class="col-xs-12 col-md-6">
+                                <h1>Sekilas <br />Mengenai <span class="text-primary">INVOILA</span></h1>
+                                <br />
+                                
+                            </div>
+                            <div class="col-xs-12 col-md-6" style="text-align:justify">
+                                <p>
+                                    Invoila merupakan platform penyedia layanan pinjam meminjam uang berbasis teknologi informasi, yakni solusi <i>peer to peer lending</i> dengan mengatur dan menghubungkan Peminjam yang membutuhkan modal usaha dan Pendana yang ingin memberikan pinjaman yang aman dan menarik. <br/>Selain itu, kami mempunyai visi untuk membantu pemerintah mewujudkan kemandirian ekonomi dengan menggerakkan sektor-sektor strategis ekonomi domestik. Salah satu yang bisa kami lakukan adalah dengan menyiapkan teknologi berbasis web untuk membantu para pebisnis UKM dalam mendapatkan dan meningkatkan modal demi kelangsungan bisnis mereka.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    <!-- Meminjam & Invest -->
+    <div class="">
+        <div class="container">
+            <div class="container-body">
+                <!-- TABS -->
+                <div>
+                    <ul class="nav nav-tabs nav-justified" role="tablist">
+                        <li role="presentation" class="active"><a href="#pinjam" aria-controls="pinjam" role="tab" data-toggle="tab">Meminjam</a></li>
+                        <li role="presentation"><a href="#invest" aria-controls="invest" role="tab" data-toggle="tab">Mendanai</a></li>
+                    </ul>
+                    <div class="tab-content">
+                        <div role="tabpanel" class="tab-pane active" id="pinjam">
+                            <br />
+                            <h2 class="font-heading"><span class="text-secondary">Mengapa Meminjam Melalui</span> <span class="text-primary">INVOILA</span></h2>
+                            <br />
+                                <div class="row">
+                                        <div class="col-xs-12 col-md-6">
+                                            <div class="media margbot">
+                                                <div class="media-left">
+                                                    <div class="img-media">
+                                                        <img src="/Content/invassets/images/sukubunga.svg" />
+                                                    </div>
+                                                </div>
+                                                <div class="media-body">
+                                                    <h4 class="media-heading"><strong>Suku Bunga Terjangkau</strong></h4>
+                                                    <div style="text-align:justify">
+                                                        <p>
+                                                            Pinjaman yang diajukan dan disetujui hanya akan dikenakan bunga pinjaman rendah mulai 1% - 2,5% per bulan sesuai hasil analisa risiko tanpa ada biaya yang tersembunyi 
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-xs-12 col-md-6">
+                                            <div class="media margbot">
+                                                <div class="media-left">
+                                                    <div class="img-media">
+                                                        <img src="/Content/invassets/images/regist-online.svg" />
+                                                    </div>
+                                                </div>
+                                                <div class="media-body">
+                                                    <h4 class="media-heading"><strong>Registrasi Online</strong></h4>
+                                                    <div style="text-align:justify">
+                                                        <p>
+                                                            <p>Registrasi online secara singkat dan mudah. Seluruh tahapan dilakukan secara online tanpa melibatkan proses administrasi yang rumit dan menyita waktu</p>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-xs-12 col-md-6">
+                                            <div class="media margbot">
+                                                <div class="media-left">
+                                                    <div class="img-media">
+                                                        <img src="/Content/invassets/images/plafon.svg" />
+                                                    </div>
+                                                </div>
+                                                <div class="media-body">
+                                                    <h4 class="media-heading"><strong>Plafon pinjaman mulai dari Rp. 10 juta</strong></h4>
+                                                    <div style="text-align:justify">
+                                                        <p>
+                                                            Plafon pinjaman dapat disesuai dengan kebutuhan Anda mulai dari Rp. 10 juta
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-xs-12 col-md-6">
+                                            <div class="media margbot">
+                                                <div class="media-left">
+                                                    <div class="img-media">
+                                                        <img src="/Content/invassets/images/prosescepat.svg" />
+                                                    </div>
+                                                </div>
+                                                <div class="media-body">
+                                                    <h4 class="media-heading"><strong>Proses Cepat</strong></h4>
+                                                    <div style="text-align:justify">
+                                                        <p>
+                                                            <p>Proses persetujuan pinjaman tidak lebih dari 2 hari kerja</p>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                </div>
+                                <div class="text-center">
+                                    <a href='/CreditBussiness' class="btn btn-primary">Ajukan Pinjaman</a>
+                                </div>
+
+                        </div>
+                        <div role="tabpanel" class="tab-pane" id="invest" style="text-align:justify">
+                            <br />
+                            <h2 class="font-heading">
+                                <span class="text-secondary">Mengapa Mendanai Melalui</span> <span class="text-primary">INVOILA</span>
+                            </h2>
+                            <br />
+                                <div class="row">
+                                        <div class="col-xs-12 col-md-6">
+                                            <div class="media margbot">
+                                                <div class="media-left">
+                                                    <div class="img-media">
+                                                        <img src="/Content/invassets/images/return.svg" />
+                                                    </div>
+                                                </div>
+                                                <div class="media-body">
+                                                    <h4 class="media-heading"><strong>Imbal Hasil yang Menarik</strong></h4>
+                                                    <p>
+                                                        Dapatkan Imbal Hasil yang lebih besar dari setoran dana biasa. Pendana akan langsung menerima bunga yang dibayarkan oleh Peminjam
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-xs-12 col-md-6">
+                                            <div class="media margbot">
+                                                <div class="media-left">
+                                                    <div class="img-media">
+                                                        <img src="/Content/invassets/images/flexibel.svg" />
+                                                    </div>
+                                                </div>
+                                                <div class="media-body">
+                                                    <h4 class="media-heading"><strong>Pendanaan Fleksibel</strong></h4>
+                                                    <p>
+                                                        Dimulai dengan pendanaan minimal Rp. 5 juta dan dapat memilih pinjaman yang akan didanai
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-xs-12 col-md-6">
+                                            <div class="media margbot">
+                                                <div class="media-left">
+                                                    <div class="img-media">
+                                                        <img src="/Content/invassets/images/resiko.svg" />
+                                                    </div>
+                                                </div>
+                                                <div class="media-body">
+                                                    <h4 class="media-heading"><strong>Resiko Terukur</strong></h4>
+                                                    <p>
+                                                        Resiko yang terukur menggunakan standar penilaian pinjaman perbankan
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-xs-12 col-md-6">
+                                            <div class="media margbot">
+                                                <div class="media-left">
+                                                    <div class="img-media">
+                                                        <img src="/Content/invassets/images/daftarmudah.svg" />
+                                                    </div>
+                                                </div>
+                                                <div class="media-body">
+                                                    <h4 class="media-heading"><strong>Pendaftaran Mudah</strong></h4>
+                                                    <p>
+                                                        Proses pendaftaran cepat dan tidak memerlukan banyak dokumen
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                </div>
+                                <div class="text-center">
+                                    <a href='/Investment' class="btn btn-primary">Mulai Mendanai</a>
+                                </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- BOX & MEDIA PARTNER -->
+    <div class="bg-primary-lighten">
+        <div class="container">
+            <div class="container-body">
+                <div class="box-reward" style="display:none">
+                    <div class="left-reward">
+                        <div class="media" style="margin-top:0px;">
+                            <div class="media-body media-middle">
+                                <div class="text-right">
+                                    Dapatkan<br />
+                                    <span id="reward-text">Reward</span> hingga
+                                </div>
+                            </div>
+                            <div class="media-right media-middle">
+                                <span class="percent">0,5%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right-reward">
+                        <p style="margin: 0 70px 10px 0">
+                            Dapatkan reward hingga 0,5% dari setiap pendanaan<br /> dan pinjaman anggota yang Anda rujuk.
+                        </p>
+                        <br />
+                        <a href="/Referral" class="btn-text" style="margin: 0 70px 10px 0">Pelajari Lebih Lanjut <i class="icon-arrow"></i></a>
+                    </div>
+                </div>
+                <br />
+                <h3 class="font-heading">Partner</h3>
+                <div class="partner-logo">
+                    <img src="/Content/invassets/images/Bank-Mandiri.png" />
+                    <img src="/Content/invassets/images/bca.png" />
+					<img src="/Content/invassets/images/logo-tokoplas.png" />
+                </div>
+                <br />
+                <h3 class="font-heading">Anggota Terdaftar dari</h3>
+                <div class="partner-logo">
+                    <img src="/Content/invassets/images/afpilogo_1.png" style="width:400px; height:98px;" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- Modal content-->
+<div id="myModal" class="ink-modal">
+
+    <!-- Modal content -->
+    <div class="ink-modal-content">
+        <div class="ink-modal-header">
+            <span class="ink-close">&times;</span>
+            <h3>Inklusi Keuangan</h3>
+        </div>
+        <div class="ink-modal-body">
+            
+            <div class="logo_container">
+                <img id="modal-logo-inklusi" src="/Content/invassets/images/LOGO-inklusi-darken.png" alt="inklusi">
+            </div>
+            
+        </div>
+        <div class="modal-footer">
+            <button id="close-button-modal" class="btn btn-primary">Close</button>
+        </div>
+    </div>
+
+</div>
+
+<style>
+
+    .box-reward > .left-reward > .media {
+        font-size: 18px;
+        width: 300px;
+    }
+
+    #reward-text {
+        font-size: 24px;
+    }
+
+    #logo-inklusi {
+        width: 500px;
+        margin-top: 20px;
+        margin-left: 10%;
+        margin-right: auto;
+        /*display:none;*/
+        /*filter: drop-shadow(0px 0px 1px rgba(255,255,255,1));*/
+    }
+
+    #modal-logo-inklusi {
+        width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .logo_container {
+        display: grid;
+    }
+
+    .ink-modal {
+        display: none;
+        position: fixed;
+        z-index: 100000000000000;
+        padding-top: 100px;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgb(0,0,0);
+        background-color: rgba(0,0,0,0.6);
+    }
+
+    /* Modal Content */
+    .ink-modal-content {
+        position: relative;
+        background-color: #fefefe;
+        margin: auto;
+        padding: 0;
+        width: 40%;
+        box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);
+        -webkit-animation-name: animatetop;
+        -webkit-animation-duration: 0.4s;
+        animation-name: animatetop;
+        animation-duration: 0.4s
+    }
+
+    /* Add Animation */
+    @-webkit-keyframes animatetop {
+        from {
+            top: -300px;
+            opacity: 0
+        }
+
+        to {
+            top: 0;
+            opacity: 1
+        }
+    }
+
+    @keyframes animatetop {
+        from {
+            top: -300px;
+            opacity: 0
+        }
+
+        to {
+            top: 0;
+            opacity: 1
+        }
+    }
+
+    /* The Close Button */
+    .ink-close {
+        color: white;
+        float: right;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+        .ink-close:hover,
+        .ink-close:focus {
+            color: white;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+    .ink-modal-header {
+        padding: 2px 16px;
+        background: #18375C;
+        color: white;
+    }
+
+    .ink-modal-body {
+        padding: 2px 16px;
+    }
+
+    .modal-footer {
+        padding: 2px 16px;
+    }
+
+    @media screen and (max-width: 993px) {
+        #logo-inklusi {
+            width: 50%;
+            margin-top: 60px;
+            margin-left: auto;
+        }
+
+        .ink-modal-content {
+            width: 80%;
+        }
+    }
+
+    @media screen and (max-width: 800px) {
+        #logo-inklusi {
+            width: 50%;
+            margin-top: 60px;
+            margin-left: auto;
+        }
+
+        .ink-modal-content {
+            width: 95%;
+        }
+    }
+
+    @media screen and (max-width: 600px) {
+        #logo-inklusi {
+            width: 70%;
+            margin-top: 50px;
+            margin-left: auto;
+        }
+
+        .ink-modal-content {
+            width: 95%;
+        }
+    }
+</style>
+
+<script>
+    var inklusi_modal = document.getElementById("myModal");
+    var modal_close_btn = document.getElementById("close-button-modal");
+    var exit_button = document.getElementsByClassName("ink-close")[0];
+    var logo_ink_wall = document.getElementById("logo-inklusi");
+    var modal = document.getElementsByClassName("ink-modal")[0];
+
+    logo_ink_wall.onclick = function () {
+        openInklusiModal();
+    }
+
+    modal_close_btn.onclick = function () {
+        inklusi_modal.style.display = "none";
+    }
+
+    exit_button.onclick = function () {
+        inklusi_modal.style.display = "none";
+    }
+
+    window.onclick = function (event) {
+        if (event.target == modal) {
+            inklusi_modal.style.display = "none";
+        }
+    }
+
+    function openInklusiModal() {
+        inklusi_modal.style.display = "none";
+    }
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Content / End -->
+    <!-- Footer -->
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-xs-12 col-md-3 hidden-xs">
+                    <h5>Anda Punya Pertanyaan?</h5>
+                    <ul class="list-unstyled list-menu">
+                        <li>
+                            <a href="/FAQ" onclick="isBusy(true);">FAQ</a>
+                        </li>
+                        <li>
+                            <a href="/TentangKami">Tentang Kami</a>
+                        </li>
+                    </ul>
+                    <h5>Legal</h5>
+                    <ul class="list-unstyled list-menu">
+                        <li>
+                            <a href="/Persyaratan">Syarat dan Ketentuan</a>
+                        </li>
+                        <li>
+                            <a href="/Persyaratan/Kebijakan">Kebijakan Privasi</a>
+                        </li>
+						<li>
+                            <a href="/Wbs/">Whistleblowing System</a>
+                        </li>
+                        
+                    </ul>
+                </div>
+                <div class="col-xs-12 col-md-3 hidden-xs">
+                    <h5>Produk</h5>
+                    <ul class="list-unstyled list-menu">
+                        <li>
+                            <a href="/CreditBussiness">Pinjaman Bisnis</a>
+                        </li>
+                        <li>
+                            <a href="/Investment">Pendanaan</a>
+                        </li>
+                        <li>
+                            <a href="/Statistics">Statistik</a>
+                        </li>
+                        <li>
+                            <a href="/Content/invassets/docs/LaporanAuditPTSMF2025.pdf#embedded=true&toolbar=0&navpanes=0" target="_blank">Laporan Keuangan</a>
+                        </li>
+                        <!--	<li>
+                                <a  href="/Content/invassets/web/partnership.html#embedded=true&toolbar=0&navpanes=0" target="_blank" >Partnership</a>
+                            </li> -->
+                    </ul>
+                </div>
+                <!-- menu mobile -->
+                <div class="hidden-md hidden-lg col-xs-12">
+                    <h5><span class="text-inverse" type="button" data-toggle="collapse" data-target="#tanya">Anda Punya Pertanyaan?</span></h5>
+                    <ul class="list-unstyled list-menu collapse" id="tanya">
+                        <li>
+                            <a href="/FAQ">FAQ</a>
+                        </li>
+                        <li>
+                            <a href="/TentangKami">Tentang Kami</a>
+                        </li>
+                    </ul>
+                    <h5><span class="text-inverse" type="button" data-toggle="collapse" data-target="#legal">Legal</span></h5>
+                    <ul class="list-unstyled list-menu collapse" id="legal">
+                        <li>
+                            <a href="/Persyaratan">Syarat da </a>
+                        </li>
+                        <li>
+                            <a href="/Persyaratan">Kebijakan Privasi</a>
+                        </li>
+                        <li>
+                            <a href="/Persyaratan">Disclaimer</a>
+                        </li>
+                    </ul>
+                    <h5><span class="text-inverse" type="button" data-toggle="collapse" data-target="#produk">Produk</span></h5>
+                    <ul class="list-unstyled list-menu collapse" id="produk">
+                        <li>
+                            <a href="/CreditBussiness">Pinjaman Bisnis</a>
+                        </li>
+                        <li>
+                            <a href="/Investment">Pendanaan</a>
+                        </li>
+                        <li>
+                            <a href="/Statistics">Statistik</a>
+                        </li>
+                        <li>
+                            <a href="/Content/invassets/docs/LaporanAuditPTSMF2025.pdf#embedded=true&toolbar=0&navpanes=0" target="_blank">Laporan Keuangan</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-xs-12 col-md-6">
+                    <div class="footer-right">
+                        <h5>Kontak Kami</h5>
+                        <small>
+                            PT. Sol Mitra Fintec<br />
+                            Gedung Menara Citicon Lantai 11 B Jl. Letjen S. Parman Kav 72, Slipi Palmerah<br />
+                            Kota Jakarta Barat, DKI Jakarta 11410, Indonesia<br /><br />
+                            Tel : +6221 3882 5370<br />
+                            WA : 0812 95478687<br /><br />
+                        </small>
+                        <ul class="list-inline list-sosmed">
+                            <li>
+                                <a href="https://id-id.facebook.com/invoila.solmitra"><span><i class="icon-fb"></i></span></a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/invoila_official/"><span><i class="icon-instagram"></i></span></a>
+                            </li>
+                            <li>
+                                <a href="https://www.linkedin.com/company/solmitrafintec"><span><i class="icon-linkedin"></i></span></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="row">
+
+                <div class="col-xs-12 col-md-12">
+                    <h2><b><u>DISCLAIMER</u></b></h2>
+                    <p>
+                        PERHATIAN:<br />
+                        <ol type="1" style="text-align: justify;">
+                            <li>Lembaga Pendanaan Berbasis Teknologi Informasi  (LPBBTI)  adalah penyelenggaraan layanan jasa keuangan untuk mempertemukan Pemberi Dana dengan Penerima Dana dalam melakukan Pendanaan konvensional atau berdasarkan Prinsip Syariah secara langsung melalui Sistem Elektronik dengan menggunakan internet.</li>
+                            <li>Kegiatan usaha LPBBTI tunduk kepada seluruh ketentuan peraturan perundang-undangan yang terkait dengan LPBBTI.</li>
+                            <li>Penyelenggara adalah badan hukum Indonesia yang menyediakan, mengelola, dan mengoperasikan LPBBTI baik secara konvensional.</li>
+                            <li>Penyelenggara berizin dan diawasi oleh Otoritas Jasa Keuangan.</li>
+                            <li>Penyelenggara hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna.</li>
+                            <li>Penyelenggara hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna.</li>
+                            <li>Pengguna harus memahami transaksi dan isi perjanjian LPBBTI, termasuk batas atas fasilitas Pendanaan disesuaikan dengan kemampuan Pengguna dalam melakukan transaksi.</li>
+                            <li>Seluruh risiko Pendanaan yang timbul dalam transaksi LPBBTI ditanggung sepenuhnya oleh Pemberi Dana. Penyelenggara bertanggung jawab dalam hal terjadi kelalaian atau kesalahan yang disebabkan oleh Penyelenggara dan menimbulkan kerugian bagi Pemberi Dana.</li>
+                            <li>Pengguna menjamin keaslian seluruh dokumen yang disampaikan. Atas setiap pemalsuan dokumen atau tindak pidana lain yang dilakukan oleh Pengguna, Penyelenggara dapat melakukan upaya hukum termasuk memproses tindakan yang dimaksud kepada pihak yang berwenang.</li>
+							<li>Penyelenggara tidak mengenakan biaya apa pun kepada Pengguna atas pelayanan pengaduan.</li>
+							<li>Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan yang dilakukan oleh Penerima Dana</li>
+							<li>Berdasarkan surat POJK Nomor 40 Tahun 2024 Pasal 154 yang mewajibkan penggunaan tanda tangan elektronik. Pemberi Dana atau Penerima Dana memberikan persetujuan dan kewenangan kepada Penyelenggara untuk menggunakan data yang akan dibutuhkan dalam rangka mendaftarkan tanda tangan elektronik Calon Penerima Dana atau Pemberi Dana kepihak yang sudah berkerjasama dengan Penyelenggara</li>
+							<li>Sehubungan dengan Fasilitas Pinjaman, Calon Penerima Dana, Penerima Dana, dan/atau Pemberi Dana dengan ini memberikan persetujuan dan kewenangan kepada Penyelenggara untuk menyampaikan data/informasi yang terkait dengan Calon Penerima Dana, Penerima Dana, dan/atau Pemberi Dana yang berbentuk perseorangan maupun badan usaha beserta pengurus dan/atau pemegang sahamnya kepada Otoritas Jasa Keuangan (OJK) termasuk Sistem Layanan Informasi Keuangan (SLIK), Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI), biro kredit, pihak afiliasi Penyelenggara, dan/atau pihak lain yang bekerja sama dengan Penyelenggara sebagaimana diperbolehkan berdasarkan ketentuan peraturan perundang-undangan yang berlaku untuk tujuan manajemen risiko, penilaian kelayakan, pencegahan fraud, pelaporan, kepatuhan, dan/atau tujuan lain yang wajar atau diperlukan dalam penyelenggaraan layanan pendanaan.</li>
+							<li>Penerima Dana dengan ini menyatakan dan menjamin bahwa yang bersangkutan tidak memiliki kewajiban pembayaran yang masih berjalan (outstanding) pada lebih dari tiga (3) LPBBTI, termasuk namun tidak terbatas pada INVOILA</li>
+						</ol>
+                    </p>
+                    <hr />
+                    <a href="http://solmitra.com/">PT. Sol Mitra Fintec ("INVOILA")</a> telah berizin di Otoritas Jasa Keuangan ("OJK") sebagai Perusahaan Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi dengan Surat Tanda Berizin KEP-39/D.05/2021 sehingga pelaksanaan kegiatan usahanya diawasi secara ketat oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 40 Tahun 2024 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi.
+
+                </div>
+                <div class="col-xs-12 col-md-6 col-md-push-6">
+                    <div class="footer-right">
+                        <!--  <img src="/Content/invassets/images/ojk-footer.png" class="ojk-footer" /> -->
+                    </div>
+                </div>
+                <div class="col-xs-12 col-md-6 col-md-pull-6">
+                    <small>
+                        &copy; 2018-2026 INVOILA. All Rights Reserved.<br />
+                        SSL Secure Site
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="loader" style="display: none;">
+        <div class="container-load">
+            <div class="item item-1"></div>
+            <div class="item item-2"></div>
+            <div class="item item-3"></div>
+            <div class="item item-4"></div>
+        </div>
+    </div>
+    <div id="myModalTkb90" class="modal fade" role="dialog">
+
+        <div class="modal-dialog">
+            <div class="modal-content" id="myContent">
+                <div class="modal-header bg-primary">
+                    <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    <h4 class="modal-title" style="text-align:center">Apa Itu TKP?</h4>
+                </div>
+                <div class="modal-body" style="text-align:justify">
+
+                    Dalam rangka menjalankan prinsip transparansi sesuai Pasal XVII Surat Edaran Otoritas Jasa Keuangan Nomor 19 Tahun 2025 tentang Penyelenggaraan Layanan Pendanaan Bersama Berbasis Teknologi Informasi, penyelenggara dalam hal ini Invoila mempublikasikan Tingkat Kualitas Pendanaan atau TKP.
+                    <br />
+                    <br />
+                    <b>Lancar</b> adalah tingkat kualitas Pendanaan apabila tidak terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan.
+                    <br />
+					<b>Dalam Perhatian Khusus</b> adalah tingkat kualitas Pendanaan apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo sampai dengan 30 (tiga puluh) hari kalender.
+                    <br />
+					<b>Kurang Lancar</b> adalah tingkat kualitas pendanaan apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo 30 (tiga puluh) hari kalender sampai dengan 60 (enam puluh) hari kalender.
+                    <br />
+					<b>Diragukan</b> adalah tingkat kualitas Pendanaan apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo 60 (enam puluh) hari kalender sampai dengan 90 (sembilan puluh) hari kalender.
+                    <br />
+					<b>Macet</b> adalah tingkat kualitas Pendanaan apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo 90 (sembilan puluh) hari kalender.
+                    <br />
+                    <br />
+                    Rumus perhitungan untuk menentukan TKP sebagai berikut :
+                    <br />
+                    <br />
+                    <img src="/Content/invassets/images/TKP8.png" />
+                    <br />
+
+                    <br />
+                    <b>Lancar 					: 97.79%</b><br />
+					<b>Dalam Perhatian Khusus 	: 0,02%</b><br />
+					<b>Kurang Lancar 			: 0,02%</b><br />
+					<b>Diragukan   				: 0.02%</b><br />
+					<b>Macet   					: 2.14%</b><br />
+                </div>
+            </div>
+        </div>
+    </div>
+	<div class="modal fade" id="myModalPopup1" tabindex="-1" role="dialog" aria-labelledby="monyongmodal" aria-hidden="true">
+        <div class="modal-dialog modal-lg" style="width:60%">
+            <div class="modal-content">
+                <img src="/assets/img/WaspadaPenipuan.jpeg" width="100%" />
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="myModalPopup" tabindex="-1" role="dialog" aria-labelledby="monyongmodal" aria-hidden="true">
+        <div class="modal-dialog modal-lg" style="width:60%">
+            <div class="modal-content">
+                <img src="/assets/img/Peringatan.jpeg" width="100%" />
+            </div>
+        </div>
+    </div>
+    
+
+
+    <script type="text/javascript" src="/Content/invassets/js/jquery-3.2.1.min.js"></script>
+    <script type="text/javascript" src="/Content/invassets/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="/Content/invassets/js/slick.min.js"></script>
+    <script type="text/javascript" src="/Content/invassets/js/bootstrap-slider.js"></script>
+    
+    <script type="text/javascript" src="/Content/invassets/js/jquery.waypoints.min.js"></script>
+    <script type="text/javascript" src="/Content/invassets/js/custom.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery.number.js"></script>
+    <script type="text/javascript" src="/Content/invassets/js/jquery.inputmask.bundle.min.js"></script>
+    <!-- Footer / End -->
+    <!-- Back to top -->
+    <a href="#" id="back-to-top"><i class="ti-angle-up"></i></a>
+
+    <!-- JS Core -->
+    <script async src="/Content/assets/plugins/bootstrap-datepicker/js/bootstrap-datepicker.js"></script>
+
+    <!-- JS Calculator Example #1 -->
+    <script async>
+        document.addEventListener("DOMContentLoaded", function () {
+            // Menambahkan notes ke setiap input file secara otomatis
+            document.querySelectorAll('input[type="file"]').forEach(function (fileInput) {
+                fileInput.setAttribute("accept", ".jpg, .jpeg, .png, .pdf, .zip");
+
+                let note = document.createElement("small");
+                note.classList.add("text-muted");
+                note.innerText = "Format yang diperbolehkan: JPG, PNG, PDF, ZIP";
+
+                // Sisipkan note di bawah input file
+                fileInput.insertAdjacentElement("afterend", note);
+
+                // Event listener untuk validasi file
+                fileInput.addEventListener("change", function () {
+                    validateFileInput(this);
+                });
+            });
+        });
+
+        // Fungsi validasi file
+        function validateFileInput(fileInput) {
+            const file = fileInput.files[0];
+            const allowedExtensions = ["jpg", "jpeg", "png", "pdf", "zip"];
+            const maxFileSize = 10 * 1024 * 1024; // 10 MB
+
+            if (!file) return; // Tidak ada file yang dipilih
+
+            const fileExtension = file.name.split('.').pop().toLowerCase();
+
+            if (!allowedExtensions.includes(fileExtension)) {
+                document.getElementById("fileErrorMessage").innerText =
+                    "Format file tidak diperbolehkan! Hanya JPG, PNG, PDF, dan ZIP.";
+
+                $("#fileErrorModal").modal("show");
+                fileInput.value = ""; // Reset input file
+                return;
+            }
+
+            if (file.size > maxFileSize) {
+                document.getElementById("fileErrorMessage").innerText =
+                    "Ukuran file terlalu besar! Maksimum 10 MB.";
+
+                $("#fileErrorModal").modal("show");
+                fileInput.value = ""; // Reset input file
+            }
+        }
+
+
+        function isBusy(state) {
+            if (state == true) {
+                $(".loader").show();
+            }
+            else {
+                $(".loader").hide();
+            }
+        }
+        var $calculatorExample1 = $('#calculatorExample1');
+
+        function calculatorExample1() {
+
+            var moneyAmount = $('#moneyAmount').val(),
+                monthNumber = $('#monthNumber').val(),
+                calcRate;
+
+            if ($('#clientTrue').is(':checked')) calcRate = 1.08;
+            else calcRate = 1.1;
+
+            var result = moneyAmount / monthNumber * calcRate;
+
+            $('#formResult > span').html(result.toFixed(2));
+
+        }
+
+        calculatorExample1();
+
+        $calculatorExample1.find('input').on('change', function () {
+
+            calculatorExample1();
+
+        });
+        function popup() {
+            $("#myModalTkb90").modal('show');
+        }
+
+        $(document).ready(function () {
+            inboxEngine();
+            startPolling();
+            $('.numberdelimiter0').number(true, 0, ',', '.');
+            $('.numberdelimiter2').number(true, 2, ',', '.');
+            if (window.location.pathname === "/") {
+                $("#myModalPopup").modal('show');
+                $("#myModalPopup1").modal('show');
+            }
+
+        });
+
+        function startPolling() {
+
+
+            var sessionID = 'Guest'; // Razor will inject the value
+            var mType = ''; // Razor will inject the value
+            if (sessionID === 'Guest') {
+                console.log("Session is null, defaulting to Guest.");
+            } else {
+                if (mType === '2' || mType === '5') {
+                    setInterval(loadInboxMessages, 30000); // 10,000 ms = 10 seconds
+
+                }
+            }
+        }
+        function inboxEngine() {
+
+
+            var sessionID = 'Guest'; // Razor will inject the value
+            var mType = ''; // Razor will inject the value
+            if (sessionID === 'Guest') {
+                console.log("Session is null, defaulting to Guest.");
+            } else {
+                if (mType === '2' || mType === '5') {
+                    loadInboxMessages(); // 10,000 ms = 10 seconds
+
+                }
+            }
+        }
+    </script>
+    
+    <script>
+    let displayedNotifications = 5;
+    let allNotifications = []; // Store all the notifications from the server
+
+    // Load inbox messages from server using AJAX
+            function loadInboxMessages() {
+			$.ajax({
+				url: '/Home/GetInbox', // Update with your controller action URL
+				method: 'GET',
+				async: true,
+				beforeSend: function () {
+					// Nonaktifkan modal loading untuk permintaan ini
+					document.body.classList.remove('loading');
+				},
+				success: function (data) {
+					var labelBadge = document.getElementById("Badgelbl");
+					labelBadge.textContent = data.length;
+					allNotifications = data;  // Store the fetched notifications
+					renderNotifications();  // Render notifications after loading
+				},
+				error: function () {
+					var labelBadge = document.getElementById("Badgelbl");
+					labelBadge.textContent = 0;
+				},
+				complete: function () {
+					// Jika modal loading harus ditampilkan kembali setelah permintaan selesai:
+					 document.body.classList.add('loading');
+				}
+		});
+}
+
+    // Function to render notifications
+    function renderNotifications() {
+      const notificationList = $('#notification-list');
+      notificationList.empty();  // Clear existing items
+      // Loop through and render the notifications
+      for (let i = 0; i < displayedNotifications; i++) {
+        if (i >= allNotifications.length) break;  // Stop if no more notifications
+
+        const message = allNotifications[i];
+
+        const notificationHtml = `
+          <li class="notification">
+            <div class="notification-icon">
+              <!-- Optional: add an icon if needed -->
+            </div>
+            <div class="notification-content">
+              <p class="notification-title">Tanda Tangan Dokumen</p>
+              <p class="notification-name">${message.DocumentID}</p>
+              <p class="notification-time">${message.Time}</p>
+            </div>
+          </li>
+        `;
+
+        notificationList.append(notificationHtml);
+      }
+
+      // Show or hide the "See More" button based on the number of notifications
+      if (displayedNotifications >= allNotifications.length) {
+          $('#see-more-btn').show();
+      } else {
+        $('#see-more-btn').show();
+      }
+    }
+
+    // "See More" button functionality
+    $('#see-more-btn').click(function () {
+      displayedNotifications += 5;  // Load 5 more notifications
+      renderNotifications();  // Re-render the notifications with the new count
+    });
+
+
+    </script>
+    <!-- page level script-->
+    
+</body>
+<!-- Modal Bootstrap 3.4.1 untuk Notifikasi Kesalahan -->
+<div id="fileErrorModal" class="modal fade" tabindex="-1" role="dialog">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Peringatan</h4>
+            </div>
+            <div class="modal-body">
+                <p id="fileErrorMessage"></p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" data-dismiss="modal">Tutup</button>
+            </div>
+        </div>
+    </div>
+</div>
+</html>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    /* Main container */
+    .dropdown-menu {
+        min-width: 350px;
+        max-height: 400px;
+        overflow-y: auto;
+        background-color: #fff;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 10px;
+    }
+
+    /* Notification list */
+    .notifications {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    /* Notification item container */
+    .notification {
+        display: flex;
+        align-items: center;
+        background-color: #f9f9f9;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 8px 10px;
+        margin: 5px 0;
+    }
+
+    /* Circle icon */
+    .notification-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-image: url(/Content/invassets/images/contract.svg);
+        background-size: contain;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 15px;
+    }
+
+    /* Notification content */
+    .notification-content {
+        flex-grow: 1;
+    }
+
+    /* Title */
+    .notification-title {
+        font-weight: bold;
+        color: #333;
+        margin: 0 0 5px;
+    }
+
+    /* Name */
+    .notification-name {
+        color: #555;
+        margin: 0 0 5px;
+    }
+
+    /* Time */
+    .notification-time {
+        color: #999;
+        margin: 0;
+    }
+
+    /* "See More" button */
+    .see-more {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    #see-more-btn {
+        background: linear-gradient(145deg, #FE8B0F, #18375C);
+        color: white;
+        padding: 3px 10px;
+        border-radius: 50px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        border: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(72, 123, 245, 0.3);
+    }
+
+        #see-more-btn:hover {
+            background: linear-gradient(145deg, #FE8B0F, #6d94f9);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(72, 123, 245, 0.3);
+        }
+
+        #see-more-btn:active {
+            transform: translateY(1px);
+            box-shadow: 0 5px 10px rgba(72, 123, 245, 0.2);
+        }
+
+    .container-load {
+        position: absolute;
+        width: 200px;
+        height: 200px;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: auto;
+        z-index: 2000;
+    }
+
+    .loader {
+        height: 100%;
+        width: 100%;
+        background-color: rgba(0,0,0,0.5);
+        position: fixed;
+        z-index: 2000;
+        top: 0;
+        bottom: 0;
+    }
+
+    .item {
+        width: 100px;
+        height: 100px;
+        position: absolute;
+        z-index: 2000;
+    }
+
+    .item-1 {
+        background-color: #FA5667;
+        top: 0;
+        left: 0;
+        z-index: 2001;
+        animation: item-1_move 1.8s cubic-bezier(.6,.01,.4,1) infinite;
+    }
+
+    .item-2 {
+        background-color: #7A45E5;
+        top: 0;
+        right: 0;
+        animation: item-2_move 1.8s cubic-bezier(.6,.01,.4,1) infinite;
+    }
+
+    .item-3 {
+        background-color: #1B91F7;
+        bottom: 0;
+        right: 0;
+        z-index: 2001;
+        animation: item-3_move 1.8s cubic-bezier(.6,.01,.4,1) infinite;
+    }
+
+    .item-4 {
+        background-color: #FAC24C;
+        bottom: 0;
+        left: 0;
+        animation: item-4_move 1.8s cubic-bezier(.6,.01,.4,1) infinite;
+    }
+
+    @keyframes item-1_move {
+        0%, 100% {
+            transform: translate(0, 0)
+        }
+
+        25% {
+            transform: translate(0, 100px)
+        }
+
+        50% {
+            transform: translate(100px, 100px)
+        }
+
+        75% {
+            transform: translate(100px, 0)
+        }
+    }
+
+    @keyframes item-2_move {
+        0%, 100% {
+            transform: translate(0, 0)
+        }
+
+        25% {
+            transform: translate(-100px, 0)
+        }
+
+        50% {
+            transform: translate(-100px, 100px)
+        }
+
+        75% {
+            transform: translate(0, 100px)
+        }
+    }
+
+    @keyframes item-3_move {
+        0%, 100% {
+            transform: translate(0, 0)
+        }
+
+        25% {
+            transform: translate(0, -100px)
+        }
+
+        50% {
+            transform: translate(-100px, -100px)
+        }
+
+        75% {
+            transform: translate(-100px, 0)
+        }
+    }
+
+    @keyframes item-4_move {
+        0%, 100% {
+            transform: translate(0, 0)
+        }
+
+        25% {
+            transform: translate(100px, 0)
+        }
+
+        50% {
+            transform: translate(100px, -100px)
+        }
+
+        75% {
+            transform: translate(0, -100px)
+        }
+    }
+</style>
+<script>
+    window.onresize = function () {
+        var w = window,
+            d = document,
+            e = d.documentElement,
+            g = d.getElementsByTagName('body')[0];
+        var a = w.innerWidth || e.clientWidth || g.clientWidth;
+        var b = 200 - (1900 / a) * 100;
+
+        if (a < 1550) {
+            b = 100 - (1900 / a) * 100;
+        }
+        if (a < 1260) {
+            b = 0;
+        }
+        document.getElementById("qwerty").style.right = "" + b + "px";
+        if (a < 1200) {
+            document.getElementById("qwerty").style.visibility = "hidden";
+        } else {
+            document.getElementById("qwerty").style.visibility = "visible";
+        }
+    }
+</script>
+

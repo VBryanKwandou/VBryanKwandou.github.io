@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/ico/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Danai.id adalah fintech P2P Lending yang memfasilitasi pinjaman untuk Karyawan Perusahaan yang telah bermitra dengan sistem pendanaan online."/>
+    <link rel="apple-touch-icon" href="/ico/favicon.ico" />
+    <link rel="manifest" href="/manifest.json" />
+    <!-- S L I C K -->
+    <link rel="stylesheet" type="text/css" charset="UTF-8"
+          href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.css" />
+    <link rel="stylesheet" type="text/css" 
+          href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css" />
+          
+    <title>Danai.id - P2P Lending, Pinjaman, Karyawan, Pendanaan Online</title>
+  <script defer src="/static/js/bundle.1787246196010.js"></script></head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"a2bc1774870d4b0992fb548a8237e5bd"}' crossorigin="anonymous"></script>
+</body>
+</html>

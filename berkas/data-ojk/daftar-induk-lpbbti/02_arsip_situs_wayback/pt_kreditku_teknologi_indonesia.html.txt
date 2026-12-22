@@ -1,0 +1,49 @@
+<!DOCTYPE html ><html lang=id><script>(function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({
+        'gtm.start': new Date().getTime(),
+        event: 'gtm.js'
+      });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != 'dataLayer' ? '&l=' + l : '';
+      j.async = true;
+      j.src =
+        'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-KB6HQ8M');</script><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=keywords content="Kredinesia: Aplikasi pinjaman uang tunai online aman & cepat"><meta property=whatsapp:title content="Kredinesia: Aplikasi pinjaman uang tunai online aman & cepat"><meta property=twitter:title content="Kredinesia: Aplikasi pinjaman uang tunai online aman & cepat"><meta property=og:title content="Kredinesia: Aplikasi pinjaman uang tunai online aman & cepat"><meta name=description content="Kredinesia adalah aplikasi pinjaman uang tunai online tanpa jaminan. Proses cepat, syarat mudah, data pribadi aman. Terdaftar & diawasi OJK
+"><meta name=twitter:description content="Kredinesia adalah aplikasi pinjaman uang tunai online tanpa jaminan. Proses cepat, syarat mudah, data pribadi aman. Terdaftar & diawasi OJK
+"><meta name=og:description content="Kredinesia adalah aplikasi pinjaman uang tunai online tanpa jaminan. Proses cepat, syarat mudah, data pribadi aman. Terdaftar & diawasi OJK
+"><meta name=whatsapp:description content="Kredinesia adalah aplikasi pinjaman uang tunai online tanpa jaminan. Proses cepat, syarat mudah, data pribadi aman. Terdaftar & diawasi OJK
+"><meta name=google-site-verification content=TAVmpVTsJXXVEw_fPvf6-O8AusqK8IINhBD55U8HUL8><meta name=robots content="index, follow"><link rel=canonical href=https://www.kredinesia.id/id/index.html#/ ><title>Kredinesia: Aplikasi pinjaman uang tunai online aman & cepat</title><link href="<?php the_permalink() ?>" hreflang=id rel=alternate><link href="<?php the_permalink() ?>" hreflang=x-default rel=alternate><link rel="shortcut icon" href=favicon.ico><link href=static/css/app.f5436ddea53d0a3819400abeba0af3ca.css rel=stylesheet></head><script>// Load the SDK asynchronously
+    // (function(d, s, id) {
+    //   var js, fjs = d.getElementsByTagName(s)[0];
+    //   if (d.getElementById(id)) return;
+    //   js = d.createElement(s); js.id = id;
+    //   js.src = "https://connect.facebook.net/id_ID/sdk.js";
+    //   fjs.parentNode.insertBefore(js, fjs);
+    // }(document, 'script', 'facebook-jssdk'));</script><script>if (
+      window.location.href.startsWith("http") && window.location.href.indexOf("https") == -1 && window.location.href.indexOf("kredinesia.id/id/") > -1
+    ) {
+      window.location.href = window.location.href.replace("http", "https");
+    }
+
+    // AccountKit_OnInteractive = function(){
+    //   AccountKit.init(
+    //     {
+    //       appId:"224630438372019",
+    //       state:"test",
+    //       version:"v1.1",
+    //       fbAppEventsEnabled:true
+    //     }
+    //   );
+    // };
+    // window.fbAsyncInit = function() {
+    //   FB.init({
+    //     appId: '224630438372019',
+    //     cookie: true,  // enable cookies to allow the server to access
+    //                    // the session
+    //     xfbml: true,  // parse social plugins on this page
+    //     version: 'v2.8' // use graph api version 2.8
+    //   });
+    // }</script><body><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KB6HQ8M" height=0 width=0 style=display:none;visibility:hidden></iframe></noscript><div id=app></div><script type=text/javascript src=static/js/manifest.23ba106d08bd0cf23804.js></script><script type=text/javascript src=static/js/vendor.c2cf232007d0456e4546.js></script><script type=text/javascript src=static/js/app.04815e1e255765f1a67c.js></script></body></html>

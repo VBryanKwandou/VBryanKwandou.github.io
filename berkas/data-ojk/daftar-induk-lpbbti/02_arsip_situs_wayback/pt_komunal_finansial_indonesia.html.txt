@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Komunal P2P | Solusi Pendanaan & Pinjaman Usaha untuk UMKM</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <meta name="description" content="Platform P2P Lending terdaftar dan diawasi OJK. Komunal P2P menghubungkan pemberi dana dan UMKM. Pendanaan mulai Rp100 ribu, bunga up to 3% per bulan">
+  <meta id="page_keyword" name="keywords" content="p2plending, peertopeerlending, pendanaan, inklusikeuangan, crowdfunding, fintech, fintechindonesia, modalusaha, pendanaan aman, pendanaan mudah, pendanaan online, pendanaan cerdas,startup, startuplokal, startupindonesia, pinjamanusaha, instatech, financial, fintechindonesia, financialservice, keuangan, tipskeuangan, perencanaankeuangan, onlinelending, pendanaan online">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700,200" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;1,400&&display=swap" rel="stylesheet" />
+  <link href="https://maxcdn.bootstrapcdn.com/font-awesome/latest/css/font-awesome.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.6.0/themes/prism.min.css" rel="stylesheet" />
+  <style type="text/css">
+    body, html {
+      height: 100%;
+    }
+    .app-loading {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      background-color: rgba(115, 129, 228, 0);
+    }
+    .app-loading .spinner {
+      height: 200px;
+      width: 200px;
+      animation: rotate 2s linear infinite;
+      transform-origin: center center;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      margin: auto;
+    }
+    .app-loading .spinner .path {
+      stroke-dasharray: 1, 200;
+      stroke-dashoffset: 0;
+      animation: dash 1.5s ease-in-out infinite;
+      stroke-linecap: round;
+      stroke: #ddd;
+    }
+    @keyframes rotate {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+    @keyframes dash {
+      0% {
+        stroke-dasharray: 1, 200;
+        stroke-dashoffset: 0;
+      }
+      50% {
+        stroke-dasharray: 89, 200;
+        stroke-dashoffset: -35px;
+      }
+      100% {
+        stroke-dasharray: 89, 200;
+        stroke-dashoffset: -124px;
+      }
+    }
+
+    @keyframes ldio-kksdl39zi6a {
+      0% { transform: rotate(0deg) }
+      50% { transform: rotate(180deg) }
+      100% { transform: rotate(360deg) }
+    }
+    .ldio-kksdl39zi6a div {
+      position: absolute;
+      animation: ldio-kksdl39zi6a 1s linear infinite;
+      width: 80px;
+      height: 80px;
+      top: 10px;
+      left: 10px;
+      border-radius: 50%;
+      box-shadow: 0 2px 0 0 #292664;
+      transform-origin: 40px 41px;
+    }
+    .loadingio-spinner-eclipse-ux2s9deboj {
+      width: 91px;
+      height: 91px;
+      display: inline-block;
+      overflow: hidden;
+      background: none;
+    }
+    .ldio-kksdl39zi6a {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      transform: translateZ(0) scale(0.91);
+      backface-visibility: hidden;
+      transform-origin: 0 0;
+    }
+    .ldio-kksdl39zi6a div { box-sizing: content-box; }
+
+  </style>
+<link rel="stylesheet" href="styles.cde6dfcda9bdb083f57e.css"></head>
+<body class="landing-page sidebar-collapse">
+  <app-root>
+    <div class="app-loading">
+      <div class="loadingio-spinner-eclipse-ux2s9deboj"><div class="ldio-kksdl39zi6a">
+        <div></div>
+      </div></div>
+    </div>
+  </app-root>
+<script src="runtime-es2015.1e928100e152fdd8dba5.js" type="module"></script><script src="runtime-es5.1e928100e152fdd8dba5.js" nomodule defer></script><script src="polyfills-es5.ebb0b179ceb156d51444.js" nomodule defer></script><script src="polyfills-es2015.ca873c26a1b00c431efe.js" type="module"></script><script src="scripts.fa065a92cf0d75a123fc.js" defer></script><script src="main-es2015.cd720e8ab7c2b9b1b652.js" type="module"></script><script src="main-es5.cd720e8ab7c2b9b1b652.js" nomodule defer></script></body>
+<script>
+    // <!-- BEGIN JIVOSITE CODE {literal} -->
+    // (function(){ var widget_id = 'b5aqN7pFsA';var d=document;var w=window;function l(){var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true;s.src = '//code.jivosite.com/script/widget/'+widget_id; var ss = document.getElementsByTagName('script')[0]; ss.parentNode.insertBefore(s, ss);}if(d.readyState=='complete'){l();}else{if(w.attachEvent){w.attachEvent('onload',l);}else{w.addEventListener('load',l,false);}}})();
+    // <!-- {/literal} END JIVOSITE CODE -->
+</script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-143255273-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-143255273-1');
+</script>
+</html>

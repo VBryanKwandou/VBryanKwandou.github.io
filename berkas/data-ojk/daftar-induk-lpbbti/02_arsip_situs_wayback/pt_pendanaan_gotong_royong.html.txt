@@ -1,0 +1,63 @@
+<!doctype html><html lang="zh-CN" data-scale="true"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><meta name="viewport" content="width=960"><meta name="format-detection" content="telephone=no, email=no, adress=no"><meta name="keywords" content=""><meta name="description" content=""><script>// 加载调试面板
+      (function() {
+        var keyword = 'vConsole';
+        var search = window.location.search;
+        if(search.indexOf(keyword) != -1) {
+          document.write('<sc' + 'ript src="//www.pinjamdisini.com/1.0.0/assets/dbc6595483102c73aad5c884e346d38a.js" crossorigin="anonymous"></sc' + 'ript>');
+        }
+      })();</script><script>// 计算缩放比例 
+  (function () {
+    var phoneScale = parseInt(window.screen.width) / 750;
+    document.write('<meta name="viewport" content="width=750, minimum-scale=' + phoneScale + ', maximum-scale=' +
+      phoneScale + ', user-scalable=no">');
+  })();</script><script></script><title>Pinjamdisini-Home</title><link href="//www.pinjamdisini.com/1.0.0/assets/commonBundle.css?t=7967b9573e2b8639af15" rel="stylesheet"><link href="//www.pinjamdisini.com/1.0.0/assets/index.css?t=7967b9573e2b8639af15" rel="stylesheet"></head><body><div class="layout-header"><div class="layout-main"></div></div><div class="layout-body"><div class="layout-main"><div id="app"><style>@-webkit-keyframes fake-keyframes {
+    0% {
+      -webkit-transform: rotateY(0deg);
+      transform: rotateY(0deg)
+    }
+    25% {
+      -webkit-transform: rotateY(180deg);
+      transform: rotateY(180deg)
+    }
+    50% {
+      -webkit-transform: rotateX(-180deg);
+      transform: rotateX(-180deg)
+    }
+    75% {
+      -webkit-transform: rotateY(360deg);
+      transform: rotateY(360deg)
+    }
+    100% {
+      -webkit-transform: rotateX(-360deg);
+      transform: rotateX(-360deg)
+    }
+  }
+  @keyframes fake-keyframes {
+    0% {
+      -webkit-transform: rotateY(0deg);
+      transform: rotateY(0deg)
+    }
+    25% {
+      -webkit-transform: rotateY(180deg);
+      transform: rotateY(180deg)
+    }
+    50% {
+      -webkit-transform: rotateX(-180deg);
+      transform: rotateX(-180deg)
+    }
+    75% {
+      -webkit-transform: rotateY(360deg);
+      transform: rotateY(360deg)
+    }
+    100% {
+      -webkit-transform: rotateX(-360deg);
+      transform: rotateX(-360deg)
+    }
+  }
+  .layout-fake {
+    width: 200px;
+    height: 200px;
+    margin: 400px auto;
+    -webkit-animation: fake-keyframes 3s ease infinite;
+    animation: fake-keyframes 3s ease infinite;
+  }</style><div class="layout-fake"></div></div></div></div><div class="layout-footer"><div class="layout-main"></div></div><script src="//res.wx.qq.com/open/js/jweixin-1.0.0.js"></script><script src="//www.pinjamdisini.com/1.0.0/assets/js/commonBundle.js?t=7967b9573e2b8639af15"></script><script src="//www.pinjamdisini.com/1.0.0/assets/js/reactBundle.js?t=7967b9573e2b8639af15"></script><script src="//www.pinjamdisini.com/1.0.0/assets/js/index.js?t=7967b9573e2b8639af15"></script></body></html>

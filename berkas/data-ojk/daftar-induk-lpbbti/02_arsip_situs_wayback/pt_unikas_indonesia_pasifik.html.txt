@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8">
+
+<title>AdaKita</title>
+
+<!-- Stylesheets -->
+
+<link href="https://www.adakita.co.id/css/bootstrap.css" rel="stylesheet">
+
+<link href="https://www.adakita.co.id/css/revolution-slider.css" rel="stylesheet">
+
+<link href="https://www.adakita.co.id/css/style.css" rel="stylesheet">
+
+<!--Favicon-->
+
+<link rel="shortcut icon" href="https://www.adakita.co.id/images/logo_little.png" type="image/x-icon">
+
+<link rel="icon" href="https://www.adakita.co.id/images/logo_little.png" type="image/x-icon">
+
+<!-- Responsive -->
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<meta name="google-site-verification" content="FOheS6J19_rpsoxs0DmbXkO5EnB9wSFdXoLXyi3JvHk" />
+
+<link href="https://www.adakita.co.id/css/responsive.css" rel="stylesheet">
+
+
+
+<!-- Start of  Zendesk Widget script -->
+
+<!-- <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=65ca04df-a96b-4bcd-89e8-dcb1e0859e7f"> </script>  -->
+
+<!-- End of  Zendesk Widget script -->
+
+</head>
+
+<body>
+
+    
+
+<div class="page-wrapper">  
+    <div class="preloader"></div>
+    <!-- /.preloader -->
+    <!-- Main Header-->
+    <header class="main-header">
+        <div class="header-top">
+            <div class="container clearfix">
+                <div class="top-left pull-left">
+                    <ul class="social-links">
+                        <li><a href="https://www.ojk.go.id/" target="_blank"><img src="https://www.adakita.co.id/images/ojk3.png"></a></li>
+                        <li><a href="https://www.kominfo.go.id/" target="_blank"><img src="https://www.adakita.co.id/images/ada kita - logo kominfo.png" style="width: 72px;height: auto;"></a></li><br>
+                        <p style="color:#337ab7;margin-top: -15px;font-weight:800;font-size: 15px;">Terdaftar di OJK Melalui Surat No.S-57/NB.213/2019</p>
+                    </ul>
+                </div>
+                <div class="top-right pull-right">
+                    <ul class="social-links">
+                        <li><a href="https://www.facebook.com/AdaKitaSupport"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                        <li><a href="https://twitter.com/AdaKita_Fintech"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                       <!--  Mengambil data API untuk TKB90 -->
+                        <li class="search-box">
+                                                        <div type="btn" class="btn btn-primary btn-lg" data-toggle="modal" data-target="#exampleModalCenter"><b style="font-size: 20px;">TKB 90 = 72.14%</b></div>
+                                                    </li>
+                        <!--  / Mengambil data API untuk TKB90 -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+                    
+        <div class="header-lower">
+            <div class="container">
+                <div class="row clearfix">
+                    <div class="col-md-3 col-sm-12 col-xs-12 pull-left">
+                        <div class="logo">
+                            <figure>
+                                <a href="https://www.adakita.co.id/"><img src="https://www.adakita.co.id/images/Layer4.png" alt="" style="margin-top: -26px !important;width: 155px;height: auto;"></a>
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="col-md-9 col-sm-12 col-xs-12 pull-right">
+                        <nav class="main-menu">
+                            <div class="navbar-header clearfix">
+                                <!-- Toggle Button -->      
+                                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                    <span class="icon-bar"></span>
+                                </button>
+                            </div>
+                            
+                            <div class="navbar-collapse collapse clearfix">
+                                <ul class="navigation clearfix">
+                                    <li class="current"><a href="https://www.adakita.co.id/Home">Beranda</a></li>
+                                    <li class="dropdown"><a href="#">Cara Pinjam</a>
+                                        <ul>
+                                            <li><a href="https://www.adakita.co.id/Sistem_pinjaman">Registrasi</a></li>
+                                            <!-- <li><a href="https://www.adakita.co.id/Simulasi">Simulasi</a></li> -->
+                                            <li><a href="https://www.adakita.co.id/Konsep_pinjaman">Konsep Pinjaman</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown"><a href="#">Tentang Kami</a>
+                                        <ul>
+                                        <li><a href="https://www.adakita.co.id/Tentang_kami">Manajemen</a></li>
+                                        <li><a href="https://www.adakita.co.id/Sejarah_perusahaan">Tentang Perusahaan</a> 
+                                    </li>
+                                        </ul>
+                                    </li>
+                                    
+                                    <li><a href="https://www.adakita.co.id/Karir">Karir</a></li>
+                                    <li class="dropdown"><a href="#">Event</a>
+                                        <ul>
+                                        <li><a href="https://www.adakita.co.id/Ivent">Event dan Sosialisai</a></li>
+                                        <li><a href="https://www.adakita.co.id/Ivent">Event Agenda OJK</a></li>
+                                        <li><a href="https://www.adakita.co.id/Blog/blog_all">Blog</a> 
+                                    </li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="https://www.adakita.co.id/Kontak">Kontak</a></li>
+                                </ul>
+                            </div>                    
+                        </nav>
+                        <!-- Main Menu End-->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="line" style="height: 15px;width: 100%;background-color: #f77404;"></div>
+
+<!-- Modal -->
+    <div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title" id="exampleModalLongTitle"><b>Tingkat Keberhasilan</b></h4>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <a href="https://www.ojk.go.id/" target="_blank"><img src="https://www.adakita.co.id/images/logo_ojk.png" style="width: 200px;height: auto;display: block;margin-left: auto;margin-right: auto;"></a>
+            <br>
+           <p style="text-align: center;text-align: justify;float: left;">
+               Dalam rangka menjalankan prinsip transparansi informasi sesuai dengan pasal 29 huruf a Peraturan Otoritas Jasa Keuangan Nomor. <b>77/POJK.01/2016</b> tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi, maka <b>AdaKita</b> mempublikasikan Tingkat Keberhasilan Penyelesaian Pinjaman dalam 90 hari (TKB90) sebagaimana tertera. 
+            </p>
+            <p style="text-align: center;text-align: justify;">
+               <br>
+                Semakin tinggi TKB90 menunjukkan bahwa AdaKita mengelola resiko pinjaman yang disalurkan dengan baik dan memfasilitasi penyelesaian hak dan kewajiban antara peminjam dengan pemberi pinjaman
+            </p> 
+            <p style="text-align: center;">
+                Rumus penghitungan yang dipakai untuk menghitung TKB90 sesuai dengan Surat OJK No. S-228/NB.213/2019 adalah sebagai berikut :
+                <br>
+                <b>TKB90 = 100% - TWP90</b>
+                <br>
+                TWP90 atau Tingkat Wanprestasi dalam 90 hari ditentukan menggunakan perhitungan: 
+                <br>
+            </p>
+                <b><p style="text-align: center;margin-bottom: -20px;">Outstanding kredit macet di atas 90 hari </p></b>
+                <br>
+                <b><p style="margin-bottom: -17px;padding-left:54px;">TWP90 = </p><div class="line"></div><p style="float: right;margin-top: -14px;padding-right:81px;">x 100%</p></b>
+                <br>
+                <b><p style="float:right;margin-top: -20px;margin-right:72px;">Outstanding keseluruhan</p></b>
+          </div>
+          <div class="modal-footer" style="margin-top:30px;">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Tutup</button>
+          </div>
+        </div>
+      </div>
+    </div>
+     
+<style type="text/css">
+    .line{
+        width: 300px;
+        height: 2px;
+        background-color: black;
+        display: block;
+        margin-right: auto;
+        margin-left: auto;
+
+    }
+    
+</style>
+<br><br>
+
+   <link href="https://www.adakita.co.id/css/bootstrap.css" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.theme.min.css">
+   <link href="https://cdn.jsdelivr.net/lightgallery/1.3.9/css/lightgallery.min.css" rel="stylesheet">
+
+   <style type="text/css">
+.post-slide{
+overflow: hidden;
+margin-right: 15px;
+background-color:#fff !important;
+}
+.post-slide .post-img {
+    float: left;
+    width:50%;
+    position: relative;
+    margin-right: 30px;
+}
+.post-slide .post-img img{
+    width: 100%;
+    height: auto;
+}
+.post-slide .post-date{
+    background: #ec3c6a;
+    color:#fff;
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: block;
+    padding: 2% 3%;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    transition:all 0.50s ease;
+}
+.post-slide .date{
+    display: block;
+    font-size:20px;
+    font-weight: 700;
+}
+.post-slide .month{
+    display: block;
+    font-size:11px;
+    text-transform: uppercase;
+}
+.post-slide .post-review {
+    padding: 5% 3% 1% 0;
+    border-top: 3px solid #38cfd8;
+}
+.post-slide:hover .post-review{
+    border-top-color:#ec3c6a;
+}
+.post-slide .post-title{
+    margin:0 0 10px 0;
+}
+.post-slide .post-title a{
+    font-size:14px;
+    color:#333;
+    text-transform:uppercase;
+}
+.post-slide .post-title a:hover{
+    text-decoration:none;
+    font-weight: bold;
+}
+.post-slide .post-bar{
+    padding:0;
+    list-style:none;
+    text-transform:uppercase;
+    position: relative;
+    margin-bottom: 20px;
+}
+.post-slide .post-bar:after,
+.post-slide .post-bar:before{
+    border: 1px solid #38cfd8;
+    bottom: -10px;
+    content: "";
+    display: block;
+    position: absolute;
+    right: 36%;
+    width: 25px;
+}
+.post-slide .post-bar:before{
+    border: 1px solid #ec3c6a;
+    right: 32%;
+}
+.post-slide .post-bar li{
+    color:#555;
+    font-size:10px;
+    margin-right:10px;
+    display:inline-block;
+}
+.post-slide .post-bar li a{
+    font-size: 13px;
+    text-decoration:none;
+    text-transform:uppercase;
+    color:#ec3c6a;
+}
+.post-slide .post-bar li a:hover{
+    color:#ec3c6a;
+}
+.post-slide .post-bar li i{
+    color:#777;
+    margin-right:5px;
+}
+.post-slide .post-description{
+    font-size:12px;
+    line-height:21px;
+    color:#444454;
+}
+.owl-theme .owl-controls{
+    margin-top: 30px;
+}
+.owl-theme .owl-controls .owl-page span{
+    background: #fff;
+    border: 2px solid #37a6a4;
+}
+.owl-theme .owl-controls .owl-page.active span,
+.owl-theme .owl-controls.clickable .owl-page:hover span{
+    background: #37a6a4;
+}
+@media only screen and (max-width: 990px) {
+    .post-slide .post-img {
+        width:100%;
+    }
+    .post-slide .post-review{
+        width:100%;
+        border-bottom: 4px solid #ec3c6a;
+    }
+    .post-slide .post-bar:before{
+        left: 0;
+    }
+    .post-slide .post-bar:after{
+        left: 25px;
+    }
+}
+
+ .line2{
+    width: 100%;
+    height: 1px;
+    border-bottom: 1px solid #b9b8b8;
+    box-shadow: 0px 2px 5px grey;
+    margin-top: 30px;
+    
+}
+
+
+/* Informasi By OJK */
+.demo-gallery > ul > li {
+    float: left;
+    margin-bottom: 15px;
+    margin-left: 5px;
+    width: 370px;
+    background-color: #ffff;
+    border-radius: 4px;
+   /*  height: 195px; */
+}
+.demo-gallery > ul > li a { 
+  border: 3px solid #FFF;
+  border-radius: 3px;
+  display: block;
+  overflow: hidden;
+  position: relative;
+  float: left;
+}
+.demo-gallery > ul > li a > img {
+  -webkit-transition: -webkit-transform 0.15s ease 0s;
+  -moz-transition: -moz-transform 0.15s ease 0s;
+  -o-transition: -o-transform 0.15s ease 0s;
+  transition: transform 0.15s ease 0s;
+  -webkit-transform: scale3d(1, 1, 1);
+  transform: scale3d(1, 1, 1);
+  height: 100%;
+  width: 100%;
+}
+.demo-gallery > ul > li a:hover > img {
+  -webkit-transform: scale3d(1.1, 1.1, 1.1);
+  transform: scale3d(1.1, 1.1, 1.1);
+}
+.demo-gallery > ul > li a:hover .demo-gallery-poster > img {
+  opacity: 1;
+}
+.demo-gallery > ul > li a .demo-gallery-poster {
+  background-color: rgba(0, 0, 0, 0.1);
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  -webkit-transition: background-color 0.15s ease 0s;
+  -o-transition: background-color 0.15s ease 0s;
+  transition: background-color 0.15s ease 0s;
+}
+.demo-gallery > ul > li a .demo-gallery-poster > img {
+  left: 50%;
+  margin-left: -10px;
+  margin-top: -10px;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  -webkit-transition: opacity 0.3s ease 0s;
+  -o-transition: opacity 0.3s ease 0s;
+  transition: opacity 0.3s ease 0s;
+}
+.demo-gallery > ul > li a:hover .demo-gallery-poster {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.demo-gallery .justified-gallery > a > img {
+  -webkit-transition: -webkit-transform 0.15s ease 0s;
+  -moz-transition: -moz-transform 0.15s ease 0s;
+  -o-transition: -o-transform 0.15s ease 0s;
+  transition: transform 0.15s ease 0s;
+  -webkit-transform: scale3d(1, 1, 1);
+  transform: scale3d(1, 1, 1);
+  height: 100%;
+  width: 100%;
+}
+.demo-gallery .justified-gallery > a:hover > img {
+  -webkit-transform: scale3d(1.1, 1.1, 1.1);
+  transform: scale3d(1.1, 1.1, 1.1);
+}
+.demo-gallery .justified-gallery > a:hover .demo-gallery-poster > img {
+  opacity: 1;
+}
+.demo-gallery .justified-gallery > a .demo-gallery-poster {
+  background-color: rgba(0, 0, 0, 0.1);
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  -webkit-transition: background-color 0.15s ease 0s;
+  -o-transition: background-color 0.15s ease 0s;
+  transition: background-color 0.15s ease 0s;
+}
+.demo-gallery .justified-gallery > a .demo-gallery-poster > img {
+  left: 50%;
+  margin-left: -10px;
+  margin-top: -10px;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  -webkit-transition: opacity 0.3s ease 0s;
+  -o-transition: opacity 0.3s ease 0s;
+  transition: opacity 0.3s ease 0s;
+}
+.demo-gallery .justified-gallery > a:hover .demo-gallery-poster {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.demo-gallery .video .demo-gallery-poster img {
+  height: 48px;
+  margin-left: -24px;
+  margin-top: -24px;
+  opacity: 0.8;
+  width: 48px;
+}
+.demo-gallery.dark > ul > li a {
+  border: 3px solid #04070a;
+}
+.home .demo-gallery {
+  padding-bottom: 80px; 
+}
+</style>
+
+
+
+    <!--Main Slider-->
+    <section class="main-slider" style="margin-top: -50px!important;">
+        <div class="tp-banner-container">
+            <div class="tp-banner">
+                <ul> 
+                                        <li data-transition="fade" data-slotamount="1" data-masterspeed="1000" data-thumb="https://www.adakita.co.id/upload/layer1.jpg"  data-saveperformance="off"  data-title="Awesome Title Here">
+                        <img src="https://www.adakita.co.id/upload/rate_pinjaman_2juta.jpg"  alt=""  data-bgposition="center top" data-bgfit="cover" data-bgrepeat="no-repeat">                  
+                        <div class="tp-caption sft sfb tp-resizeme"
+                        data-x="left" data-hoffset="15"
+                        data-y="center" data-voffset="-80"
+                        data-speed="1500"
+                        data-start="0"
+                        data-easing="easeOutExpo"
+                        data-splitin="none"
+                        data-splitout="none"
+                        data-elementdelay="0.01"
+                        data-endelementdelay="0.3"
+                        data-endspeed="1200"
+                        data-endeasing="Power4.easeIn">
+                            <!-- <h2 style="font-size: 100px;">AdaKita</h2> -->
+                            <a href="https://play.google.com" target="_blank"><img src="https://www.adakita.co.id/upload/adakita.png" style="width: 320px;height: auto;"></a>
+                        </div> 
+                        <div class="tp-caption sft sfb tp-resizeme"
+                        data-x="left" data-hoffset="15"
+                        data-y="center" data-voffset="0"
+                        data-speed="1500"
+                        data-start="0"
+                        data-easing="easeOutExpo"
+                        data-splitin="none"
+                        data-splitout="none"
+                        data-elementdelay="0.01"
+                        data-endelementdelay="0.3"
+                        data-endspeed="1200"
+                        data-endeasing="Power4.easeIn">
+                            <!-- <div class="subtitle-text text-left">&nbsp;Aman,Nyaman,Tanpa jaminan</div> -->
+                        </div>                    
+                        <div class="tp-caption sfb sfb tp-resizeme"
+                        data-x="left" data-hoffset="15"
+                        data-y="center" data-voffset="85"
+                        data-speed="1500"
+                        data-start="500"
+                        data-easing="easeOutExpo"
+                        data-splitin="none"
+                        data-splitout="none"
+                        data-elementdelay="0.01"
+                        data-endelementdelay="0.3"
+                        data-endspeed="1200"
+                        data-endeasing="Power4.easeIn">
+                        <a href="https://play.google.com/store/apps/details?id=com.unikas.adakita" target="_blank"><img src="https://www.adakita.co.id/images/goplay2.png" width='200px'></a>
+                    </div>
+                    <div class="tp-caption sft sfb tp-resizeme"
+                        data-x="left" data-hoffset="15"
+                        data-y="center" data-voffset="160"
+                        data-speed="1500"
+                        data-start="800"
+                        data-easing="easeOutExpo"
+                        data-splitin="none"
+                        data-splitout="none"
+                        data-elementdelay="0.01"
+                        data-endelementdelay="0.3"
+                        data-endspeed="1200"
+                        data-endeasing="Power4.easeIn">
+                            <div>
+                                                                <a href="https://wa.me/6281292888858" target="_blank"><img src="https://www.adakita.co.id/upload/whatsapp.png"></a>
+                                                                <a href="https://www.instagram.com/adakita_fintech/" target="_blank"><img src="https://www.adakita.co.id/upload/instagram.png"></a>
+                                                                <a href="https://www.linkedin.com/company/adakitaid/" target="_blank"><img src="https://www.adakita.co.id/upload/linkedin.png"></a>
+                                                                <a href="https://twitter.com/AdaKita_Fintech" target="_blank"><img src="https://www.adakita.co.id/upload/twitter.png"></a>
+                                                                <a href="https://www.facebook.com/AdaKitaSupport" target="_blank"><img src="https://www.adakita.co.id/upload/facebook.png"></a>
+                                                            </div>
+                        </div>                       
+                    </li>
+                                        <li data-transition="fade" data-slotamount="1" data-masterspeed="1000" data-thumb="https://www.adakita.co.id/upload/layer1.jpg"  data-saveperformance="off"  data-title="Awesome Title Here">
+                        <img src="https://www.adakita.co.id/upload/ak_product.jpg"  alt=""  data-bgposition="center top" data-bgfit="cover" data-bgrepeat="no-repeat">                  
+                        <div class="tp-caption sft sfb tp-resizeme"
+                        data-x="left" data-hoffset="15"
+                        data-y="center" data-voffset="-80"
+                        data-speed="1500"
+                        data-start="0"
+                        data-easing="easeOutExpo"
+                        data-splitin="none"
+                        data-splitout="none"
+                        data-elementdelay="0.01"
+                        data-endelementdelay="0.3"
+                        data-endspeed="1200"
+                        data-endeasing="Power4.easeIn">
+                            <!-- <h2 style="font-size: 100px;">AdaKita</h2> -->
+                            <a href="https://play.google.com" target="_blank"><img src="https://www.adakita.co.id/upload/adakita.png" style="width: 320px;height: auto;"></a>
+                        </div> 
+                        <div class="tp-caption sft sfb tp-resizeme"
+                        data-x="left" data-hoffset="15"
+                        data-y="center" data-voffset="0"
+                        data-speed="1500"
+                        data-start="0"
+                        data-easing="easeOutExpo"
+                        data-splitin="none"
+                        data-splitout="none"
+                        data-elementdelay="0.01"
+                        data-endelementdelay="0.3"
+                        data-endspeed="1200"
+                        data-endeasing="Power4.easeIn">
+                            <!-- <div class="subtitle-text text-left">&nbsp;Aman,Nyaman,Tanpa jaminan</div> -->
+                        </div>                    
+                        <div class="tp-caption sfb sfb tp-resizeme"
+                        data-x="left" data-hoffset="15"
+                        data-y="center" data-voffset="85"
+                        data-speed="1500"
+                        data-start="500"
+                        data-easing="easeOutExpo"
+                        data-splitin="none"
+                        data-splitout="none"
+                        data-elementdelay="0.01"
+                        data-endelementdelay="0.3"
+                        data-endspeed="1200"
+                        data-endeasing="Power4.easeIn">
+                        <a href="https://play.google.com/store/apps/details?id=com.unikas.adakita" target="_blank"><img src="https://www.adakita.co.id/images/goplay2.png" width='200px'></a>
+                    </div>
+                    <div class="tp-caption sft sfb tp-resizeme"
+                        data-x="left" data-hoffset="15"
+                        data-y="center" data-voffset="160"
+                        data-speed="1500"
+                        data-start="800"
+                        data-easing="easeOutExpo"
+                        data-splitin="none"
+                        data-splitout="none"
+                        data-elementdelay="0.01"
+                        data-endelementdelay="0.3"
+                        data-endspeed="1200"
+                        data-endeasing="Power4.easeIn">
+                            <div>
+                                                                <a href="https://wa.me/6281292888858" target="_blank"><img src="https://www.adakita.co.id/upload/whatsapp.png"></a>
+                                                                <a href="https://www.instagram.com/adakita_fintech/" target="_blank"><img src="https://www.adakita.co.id/upload/instagram.png"></a>
+                                                                <a href="https://www.linkedin.com/company/adakitaid/" target="_blank"><img src="https://www.adakita.co.id/upload/linkedin.png"></a>
+                                                                <a href="https://twitter.com/AdaKita_Fintech" target="_blank"><img src="https://www.adakita.co.id/upload/twitter.png"></a>
+                                                                <a href="https://www.facebook.com/AdaKitaSupport" target="_blank"><img src="https://www.adakita.co.id/upload/facebook.png"></a>
+                                                            </div>
+                        </div>                       
+                    </li>
+                                    </ul>                
+                <div class="tp-bannertimer"></div>
+            </div>
+        </div>
+    </section>
+    <!--End Main Slider-->
+
+    <!--Sponsors Style Two-->
+   <section class="sponsors-logos style-two" style="background-image:url(images/background/6.jpg);">
+        <div class="your-logo wow fadeInUp">
+            <div class="container">
+                <div class="row">
+                    <!--Section Title-->
+                    <div class="col-m-4 col-sm-4 col-xs-12">
+                        <div class="sponsers-content">
+                            <h2>MITRA KERJA</h2>
+                            <span>Mitra Kerja <img src="https://www.adakita.co.id/images/logo_adaKita.png" style="width: 96px;height: 30px;"></span>
+                        </div>
+                    </div>
+                    <!--Mitra Kerja SLider-->
+                   <div class="col-m-8 col-sm-8 col-xs-12">
+                        <ul class="sponsors-slider">
+                                                        <li><div class="image-box"><a href="#"><img src="https://www.adakita.co.id/upload/bca5.jpg" alt=""></a></div></li>
+                                                        <li><div class="image-box"><a href="#"><img src="https://www.adakita.co.id/upload/bni2.jpg" alt=""></a></div></li>
+                                                        <li><div class="image-box"><a href="#"><img src="https://www.adakita.co.id/upload/lgi41.jpg" alt=""></a></div></li>
+                                                        <li><div class="image-box"><a href="#"><img src="https://www.adakita.co.id/upload/panin.jpg" alt=""></a></div></li>
+                                                        <li><div class="image-box"><a href="https://www.nobubank.com"><img src="https://www.adakita.co.id/upload/nobu.jpg" alt=""></a></div></li>
+                                                    </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--End Sponsors Style Two-->
+  
+    <div class="container" style="margin-top: 30px;">
+        <h3 class="h3" style="text-align: center;">BERITA TERBARU </h3>
+        <div class="row">
+            <div class="col-md-12">
+                <div id="news-slider" class="owl-carousel">
+                                        <div class="post-slide">
+                        <div class="post-img" style="width: 277px !important ;height: 155px !important ;">
+                            <a href="#">
+                                <img src="https://www.adakita.co.id/upload/Manadoevent.jpeg" alt="">
+                                <div class="post-date">
+                                    <span class="date" style="font-size: 14px !important;">02-08-2019</span>
+                                    <!-- <span class="month">jan</span> -->
+                                </div>
+                            </a>
+                        </div>
+                        <div class="post-review">
+                            <h3 class="post-title"><a href="https://www.adakita.co.id/Blog/read/19">Hadir pada Fintech Fest 2019, AdaKita Dukung Ekonomi Digital di Sulawesi Utara</a></h3>
+                            <ul class="post-bar">
+                                <li><i class="fa fa-user"></i><a href="#">admin AdaKita</a></li>
+                               <!--  <li><i class="fa fa-comment"></i><a href="#">5</a></li> -->
+                            </ul>
+                            <p class="post-description">AdaKita turut hadir dalam acara Fintech Fest 2019 yang diselenggarakan di Fourpoints Hotel Manado pada Jumat, 2 Agustus 2019.</p>
+                        </div>
+                    </div>
+                                        <div class="post-slide">
+                        <div class="post-img" style="width: 277px !important ;height: 155px !important ;">
+                            <a href="#">
+                                <img src="https://www.adakita.co.id/upload/Purwakarta.jpg" alt="">
+                                <div class="post-date">
+                                    <span class="date" style="font-size: 14px !important;">19-07-2019</span>
+                                    <!-- <span class="month">jan</span> -->
+                                </div>
+                            </a>
+                        </div>
+                        <div class="post-review">
+                            <h3 class="post-title"><a href="https://www.adakita.co.id/Blog/read/15">Pengenalan dan Manfaat Fintech Dalam Perayaan Ulang Tahun Purwakarta</a></h3>
+                            <ul class="post-bar">
+                                <li><i class="fa fa-user"></i><a href="#">admin AdaKita</a></li>
+                               <!--  <li><i class="fa fa-comment"></i><a href="#">5</a></li> -->
+                            </ul>
+                            <p class="post-description">AdaKita turut hadir dalam rangka perayaan ulang tahun Purwakarta pada 19 Juli 2019. Pemkab Purwakarta dengan Fintek Media bekerjasama menggelar acara yang bertajuk "Fintektok: Pengenalan Fintech dan Manfaatnya bagi Masyarakat".</p>
+                        </div>
+                    </div>
+                                        <div class="post-slide">
+                        <div class="post-img" style="width: 277px !important ;height: 155px !important ;">
+                            <a href="#">
+                                <img src="https://www.adakita.co.id/upload/Mediavisit.jpeg" alt="">
+                                <div class="post-date">
+                                    <span class="date" style="font-size: 14px !important;">02-07-2019</span>
+                                    <!-- <span class="month">jan</span> -->
+                                </div>
+                            </a>
+                        </div>
+                        <div class="post-review">
+                            <h3 class="post-title"><a href="https://www.adakita.co.id/Blog/read/14">Media Visit Kontan</a></h3>
+                            <ul class="post-bar">
+                                <li><i class="fa fa-user"></i><a href="#">admin AdaKita</a></li>
+                               <!--  <li><i class="fa fa-comment"></i><a href="#">5</a></li> -->
+                            </ul>
+                            <p class="post-description">Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) mengadakan kunjungan media/media visit ke kantor redaksi Kontan Media, di Kebayoran Lama, Jakarta Selatan, pada Selasa 2 Juli 2019. AdaKita turut hadir dan diwakili oleh Reggy Sinaga selaku Public Relation.</p>
+                        </div>
+                    </div>
+                                        <div class="post-slide">
+                        <div class="post-img" style="width: 277px !important ;height: 155px !important ;">
+                            <a href="#">
+                                <img src="https://www.adakita.co.id/upload/penghargaan.jpeg" alt="">
+                                <div class="post-date">
+                                    <span class="date" style="font-size: 14px !important;">01-06-2019</span>
+                                    <!-- <span class="month">jan</span> -->
+                                </div>
+                            </a>
+                        </div>
+                        <div class="post-review">
+                            <h3 class="post-title"><a href="https://www.adakita.co.id/Blog/read/13">Karyawan AdaKita, Septilia Kumala, mendapatkan penghargaan “The Most Active Recruiter”</a></h3>
+                            <ul class="post-bar">
+                                <li><i class="fa fa-user"></i><a href="#">admin AdaKita</a></li>
+                               <!--  <li><i class="fa fa-comment"></i><a href="#">5</a></li> -->
+                            </ul>
+                            <p class="post-description">Salah satu karyawan divisi Human Capital AdaKita, Septilia Kumala, menerima penghargaan Kalibrr’s Recruiter of the Month Award dalam kategori “The Most Active Recruiter” untuk bulan Mei 2019.</p>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+
+<!-- Jquery Informasi By. OJK -->
+<div class="container-fluid" style="background-color:#152836">
+<div class="container" style="margin-top:40px;background-color:#152836">
+    <div class="demo-gallery">
+                <ul id="lightgallery" class="list-unstyled row">
+                    <li class="col-xs-6 col-sm-4 col-md-4 col-lg-4" data-responsive="https://www.adakita.co.id/images/tkb.jpg" data-src="https://www.adakita.co.id/images/tkb.jpg">
+
+                        <a href="">
+                            <img class="img-responsive" src="https://www.adakita.co.id/images/loan7.jpg" style="width: 100px;height: auto;margin-top: 30px;margin-bottom: 30px;">
+                        </a>
+                        <p style="font-size: 15px;margin-left: 125px;margin-top: 30px;">Imbal Jasa (Return) Bagi Lender</p>
+                        <p style="font-size:20px;margin-left: 124px;margin-top:-5px;font-weight: 800">0,4 % Per Hari</p>
+                    </li>
+                      <li class="col-xs-6 col-sm-4 col-md-4 col-lg-4" data-responsive="https://www.adakita.co.id/images/loan.jpg" data-src="https://www.adakita.co.id/images/loan.jpg">
+
+                        <a href="">
+                            <img class="img-responsive" src="https://www.adakita.co.id/images/loan.png" style="width: 100px;height: auto;margin-top: 30px;margin-bottom: 30px;">
+                        </a>
+                                                 <p style="font-size: 15px;margin-left: 125px;margin-top: 30px;">Total Akumulasi Pinjaman</p>
+                         <p style="font-size:20px;margin-left: 125px;font-weight: 800;margin-top:1px;">Rp 1.458.910.000</p>
+                                           </li>
+                     <li class="col-xs-6 col-sm-4 col-md-4 col-lg-4" data-responsive="https://www.adakita.co.id/images/money.jpg" data-src="https://www.adakita.co.id/images/money.jpg">
+
+                        <a href="">
+                            <img class="img-responsive" src="https://www.adakita.co.id/images/money.png" style="width: 100px;height: auto;margin-top: 30px;margin-bottom: 30px;">
+                        </a>
+                         <p style="font-size: 15px;margin-left: 125px;margin-top: 30px;">Outstanding Pinjaman</p>
+                                                 <p style="font-size:20px;margin-left: 125px;margin-top:-30px;font-weight: 800;margin-top:1px;">Rp 694.825.200</p>
+                                          </li>
+                    <li class="col-xs-6 col-sm-4 col-md-4 col-lg-4" data-responsive="https://www.adakita.co.id/images/loan3.jpg" data-src="https://www.adakita.co.id/images/loan3.jpg">
+
+                        <a href="">
+                            <img class="img-responsive" src="https://www.adakita.co.id/images/loan3.png" style="width: 100px;height: auto;margin-top: 30px;margin-bottom: 30px;">
+                        </a>
+                         <p style="font-size: 15px;margin-left: 125px;margin-top: 30px;">Total Akumulasi Borrower</p>
+                                                  <p style="font-size:20px;margin-left: 125px;margin-top:1px;font-weight: 800">1115</p>
+                                          </li>
+                     <li class="col-xs-6 col-sm-4 col-md-4 col-lg-4" data-responsive="https://www.adakita.co.id/images/lunas.jpg" data-src="https://www.adakita.co.id/images/lunas.jpg">
+
+                        <a href="">
+                            <img class="img-responsive" src="https://www.adakita.co.id/images/loan2.png" style="width: 100px;height: auto;margin-top: 30px;margin-bottom: 30px;">
+                        </a>
+                         <p style="font-size: 15px;margin-left: 125px;margin-top: 30px;">Jumlah Borrower Aktif</p>
+                                                  <p style="font-size:20px;margin-left: 125px;margin-top:1px;font-weight: 800">478</p>
+                                          </li>
+                     <li class="col-xs-6 col-sm-4 col-md-4 col-lg-4" data-responsive="https://www.adakita.co.id/images/loan5.jpg" data-src="https://www.adakita.co.id/images/loan5.jpg">
+
+                        <a href="">
+                            <img class="img-responsive" src="https://www.adakita.co.id/images/loan5.png" style="width: 100px;height: auto;margin-top: 30px;margin-bottom: 30px;">
+                        </a>
+                         <p style="font-size: 15px;margin-left: 125px;margin-top: 30px;">Biaya layanan Pinjaman / hari</p>
+                                                  <p style="font-size:20px;margin-left: 125px;margin-top:1px;font-weight: 800">0,8%</p>
+                                          </li>                   
+                </ul>
+            </div>
+      </div>
+</div> 
+    <!-- / Jquery Informasi By. OJK -->
+
+    <div class="line2"></div>
+    
+    <script src="https://www.adakita.co.id/js/jquery.js"></script> 
+    <script src="https://www.adakita.co.id/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.js"></script>
+  
+   
+<script type="text/javascript">
+$(document).ready(function() {
+    $("#news-slider").owlCarousel({
+        items : 2,
+        itemsDesktop : [1199,2],
+        itemsMobile : [600,1],
+        pagination :true,
+        autoPlay : true
+    });
+});
+</script>
+
+
+
+
+<!--Footer Bottom-->
+
+<footer>
+
+    <div class="container-fluid">
+        <div class="col-sm-12 col-xs-12 col-md-3 " style="margin-top: 20px;">
+            <h4 style="color:#f57317 !important"><b>PT. UNIKAS INDONESIA PASIFIK</b></h4>
+            <h5 style="color:#9c9b9b !important">Ruko Pinangsia Blok M No.38-39 Lippo Karawaci<br>
+               Tangerang. Banten-Indonesia.15138<br>
+               Telephone : 0812 - 9288 - 8858.
+            </h5>
+        </div>
+
+        <div class="text-center col-sm-12 col-xs-12 col-md-2" style="color:#9c9b9b !important;margin-top:40px;">&copy;Copyright 2019.<a href="https://www.adakita.co.id">adakita.co.id</a><br>
+            <a href="https://www.adakita.co.id/Disclaimer"><h5 style="color:#f57317 !important"><b>Disclaimer</b></h5></a>
+            <a href="https://www.adakita.co.id/Privacy"><h5 style="color:#f57317 !important"><b>Privacy</b></h5></a>
+        </div>
+        <div class="col-sm-12 col-xs-12 col-md-7" style="margin-top: 30px;">      
+        <a href="https://www.adakita.co.id/Pengaduan" target="_blank"><img src="https://www.adakita.co.id/images/pengaduan.png" alt="fintech Indonesia" style="width: 347px;height: auto;"></a> 
+          <a href="https://www.afpi.or.id/profilemember/AdaKita" target="_blank"><img src="https://www.adakita.co.id/upload/_verifikasi.png" alt="fintech Indonesia" style="margin-left:10px;width:180px;height:auto;"></a> 
+        <a href="https://www.adakita.co.id/Kontak" target="_blank"><img src="https://www.adakita.co.id/upload/Layer9.png" alt="fintech Indonesia"></a>         
+        </div> 
+</div>         
+
+</footer>
+
+<!--Main Footer-->
+
+
+
+
+
+
+
+
+<!--Scroll to top-->
+
+<!-- <div class="scroll-to-top scroll-to-target" data-target=".main-header"><span class="icon fa fa-long-arrow-up"></span></div> -->
+
+<script src="https://www.adakita.co.id/js/jquery.js"></script>
+
+<script src="https://www.adakita.co.id/js/bootstrap.min.js"></script> 
+
+<script src="https://www.adakita.co.id/js/revolution.min.js"></script>
+
+<script src="https://www.adakita.co.id/js/isotope.js"></script>
+
+<script src="https://www.adakita.co.id/js/jquery.fancybox.pack.js"></script>
+
+<script src="https://www.adakita.co.id/js/jquery.fancybox-media.js"></script>
+
+<script src="https://www.adakita.co.id/js/owl.js"></script>
+
+<script src="https://www.adakita.co.id/js/masterslider/masterslider.js"></script>
+
+<script src="https://www.adakita.co.id/js/owl.carousel.min.js"></script>
+
+<script src="https://www.adakita.co.id/js/mixitup.js"></script>
+
+<script src="https://www.adakita.co.id/js/validate.js"></script>
+
+<script src="https://www.adakita.co.id/js/wow.js"></script>
+
+<script src="https://www.adakita.co.id/js/script.js"></script>
+
+
+
+<!--Start of Tawk.to Script-->
+
+<script type="text/javascript">
+
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+
+(function(){
+
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+
+s1.async=true;
+
+s1.src='https://embed.tawk.to/5c91e9abc37db86fcfcedbc8/default';
+
+s1.charset='UTF-8';
+
+s1.setAttribute('crossorigin','*');
+
+s0.parentNode.insertBefore(s1,s0);
+
+})();
+
+</script>
+
+
+<!--End of Tawk.to Script-->
+
+</body>
+
+</html>
+

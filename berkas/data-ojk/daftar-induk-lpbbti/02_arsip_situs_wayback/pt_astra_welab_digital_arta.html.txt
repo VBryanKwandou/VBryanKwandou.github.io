@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<!--[if !(IE 6) | !(IE 7) | !(IE 8)  ]><!-->
+<html lang="en-US" class="no-js">
+<!--<![endif]-->
+<head>
+	<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+		<meta name="theme-color" content="9"/>	<link rel="profile" href="http://gmpg.org/xfn/11" />
+	<link rel="canonical" href="https://maucash.id/"><link rel="alternate" media="only screen and (max-width: 640px)" href="https://maucash.id/wap">        <script type="text/javascript">
+            if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
+                var originalAddEventListener = EventTarget.prototype.addEventListener,
+                    oldWidth = window.innerWidth;
+
+                EventTarget.prototype.addEventListener = function (eventName, eventHandler, useCapture) {
+                    if (eventName === "resize") {
+                        originalAddEventListener.call(this, eventName, function (event) {
+                            if (oldWidth === window.innerWidth) {
+                                return;
+                            }
+                            else if (oldWidth !== window.innerWidth) {
+                                oldWidth = window.innerWidth;
+                            }
+                            if (eventHandler.handleEvent) {
+                                eventHandler.handleEvent.call(this, event);
+                            }
+                            else {
+                                eventHandler.call(this, event);
+                            };
+                        }, useCapture);
+                    }
+                    else {
+                        originalAddEventListener.call(this, eventName, eventHandler, useCapture);
+                    };
+                };
+            };
+        </script>
+		    <style>
+        #wpadminbar #wp-admin-bar-vtrts_free_top_button .ab-icon:before {
+            content: "\f185";
+            color: #1DAE22;
+            top: 3px;
+        }
+    </style>
+    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v21.5 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Maucash - Pinjaman Tunai Online dan Paylater</title>
+	<meta name="description" content="Ajukan limit Maucash hingga Rp 12.500.000 untuk pinjaman tunai dan paylater. Proses mudah hanya butuh E-KTP dan pinjaman cepat cair." />
+	<link rel="canonical" href="https://maucash.id/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Maucash - Pinjaman Tunai Online dan Paylater" />
+	<meta property="og:description" content="Ajukan limit Maucash hingga Rp 12.500.000 untuk pinjaman tunai dan paylater. Proses mudah hanya butuh E-KTP dan pinjaman cepat cair." />
+	<meta property="og:url" content="https://maucash.id/" />
+	<meta property="og:site_name" content="Maucash" />
+	<meta property="article:modified_time" content="2026-03-06T06:56:04+00:00" />
+	<meta property="og:image" content="https://maucash.id/wp-content/uploads/2024/04/maucash-200x200-1.jpg" />
+	<meta property="og:image:width" content="2389" />
+	<meta property="og:image:height" content="2084" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://maucash.id/","url":"https://maucash.id/","name":"Maucash - Pinjaman Tunai Online dan Paylater","isPartOf":{"@id":"https://maucash.id/#website"},"datePublished":"2021-06-07T09:45:00+00:00","dateModified":"2026-03-06T06:56:04+00:00","description":"Ajukan limit Maucash hingga Rp 12.500.000 untuk pinjaman tunai dan paylater. Proses mudah hanya butuh E-KTP dan pinjaman cepat cair.","breadcrumb":{"@id":"https://maucash.id/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://maucash.id/"]}]},{"@type":"BreadcrumbList","@id":"https://maucash.id/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home"}]},{"@type":"WebSite","@id":"https://maucash.id/#website","url":"https://maucash.id/","name":"Maucash","description":"Just another WordPress site","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://maucash.id/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//maucash.id' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="Maucash &raquo; Feed" href="https://maucash.id/feed" />
+<link rel="alternate" type="application/rss+xml" title="Maucash &raquo; Comments Feed" href="https://maucash.id/comments/feed" />
+<link rel='stylesheet' id='wp-block-library-css' href='https://maucash.id/wp-includes/css/dist/block-library/style.min.css?ver=6.4.8' type='text/css' media='all' />
+<style id='wp-block-library-theme-inline-css' type='text/css'>
+.wp-block-audio figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-audio figcaption{color:hsla(0,0%,100%,.65)}.wp-block-audio{margin:0 0 1em}.wp-block-code{border:1px solid #ccc;border-radius:4px;font-family:Menlo,Consolas,monaco,monospace;padding:.8em 1em}.wp-block-embed figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-embed figcaption{color:hsla(0,0%,100%,.65)}.wp-block-embed{margin:0 0 1em}.blocks-gallery-caption{color:#555;font-size:13px;text-align:center}.is-dark-theme .blocks-gallery-caption{color:hsla(0,0%,100%,.65)}.wp-block-image figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-image figcaption{color:hsla(0,0%,100%,.65)}.wp-block-image{margin:0 0 1em}.wp-block-pullquote{border-bottom:4px solid;border-top:4px solid;color:currentColor;margin-bottom:1.75em}.wp-block-pullquote cite,.wp-block-pullquote footer,.wp-block-pullquote__citation{color:currentColor;font-size:.8125em;font-style:normal;text-transform:uppercase}.wp-block-quote{border-left:.25em solid;margin:0 0 1.75em;padding-left:1em}.wp-block-quote cite,.wp-block-quote footer{color:currentColor;font-size:.8125em;font-style:normal;position:relative}.wp-block-quote.has-text-align-right{border-left:none;border-right:.25em solid;padding-left:0;padding-right:1em}.wp-block-quote.has-text-align-center{border:none;padding-left:0}.wp-block-quote.is-large,.wp-block-quote.is-style-large,.wp-block-quote.is-style-plain{border:none}.wp-block-search .wp-block-search__label{font-weight:700}.wp-block-search__button{border:1px solid #ccc;padding:.375em .625em}:where(.wp-block-group.has-background){padding:1.25em 2.375em}.wp-block-separator.has-css-opacity{opacity:.4}.wp-block-separator{border:none;border-bottom:2px solid;margin-left:auto;margin-right:auto}.wp-block-separator.has-alpha-channel-opacity{opacity:1}.wp-block-separator:not(.is-style-wide):not(.is-style-dots){width:100px}.wp-block-separator.has-background:not(.is-style-dots){border-bottom:none;height:1px}.wp-block-separator.has-background:not(.is-style-wide):not(.is-style-dots){height:2px}.wp-block-table{margin:0 0 1em}.wp-block-table td,.wp-block-table th{word-break:normal}.wp-block-table figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-table figcaption{color:hsla(0,0%,100%,.65)}.wp-block-video figcaption{color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-video figcaption{color:hsla(0,0%,100%,.65)}.wp-block-video{margin:0 0 1em}.wp-block-template-part.has-background{margin-bottom:0;margin-top:0;padding:1.25em 2.375em}
+</style>
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #FFF;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--accent: #02a6e1;--wp--preset--color--dark-gray: #111;--wp--preset--color--light-gray: #767676;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}body .is-layout-flex{flex-wrap: wrap;align-items: center;}body .is-layout-flex > *{margin: 0;}body .is-layout-grid{display: grid;}body .is-layout-grid > *{margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+.wp-block-navigation a:where(:not(.wp-element-button)){color: inherit;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+.wp-block-pullquote{font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='rs-plugin-settings-css' href='https://maucash.id/wp-content/plugins/revslider/public/assets/css/settings.css?ver=5.4.8' type='text/css' media='all' />
+<style id='rs-plugin-settings-inline-css' type='text/css'>
+#rs-demo-id {}
+</style>
+<link rel='stylesheet' id='js_composer_front-css' href='https://maucash.id/wp-content/plugins/js_composer/assets/css/js_composer.min.css?ver=5.5.5' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-web-fonts-css' href='//fonts.googleapis.com/css?family=Roboto%3A400%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CPoppins%3A400%2C600%2C700&#038;ver=7.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-main-css' href='https://maucash.id/wp-content/themes/dt-the7/css/main.min.css?ver=7.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='the7-font-css' href='https://maucash.id/wp-content/themes/dt-the7/fonts/icomoon-the7-font/icomoon-the7-font.min.css?ver=7.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-fontello-css' href='https://maucash.id/wp-content/themes/dt-the7/fonts/fontello/css/fontello.min.css?ver=7.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-custom-css' href='https://maucash.id/wp-content/uploads/the7-css/custom.css?ver=7ac569ca984f' type='text/css' media='all' />
+<link rel='stylesheet' id='dt-media-css' href='https://maucash.id/wp-content/uploads/the7-css/media.css?ver=7ac569ca984f' type='text/css' media='all' />
+<link rel='stylesheet' id='the7-mega-menu-css' href='https://maucash.id/wp-content/uploads/the7-css/mega-menu.css?ver=7ac569ca984f' type='text/css' media='all' />
+<link rel='stylesheet' id='style-css' href='https://maucash.id/wp-content/themes/dt-the7/style.css?ver=7.8.2' type='text/css' media='all' />
+<script type="text/javascript" src="https://maucash.id/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://maucash.id/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" id="ahc_front_js-js-extra">
+/* <![CDATA[ */
+var ahc_ajax_front = {"ajax_url":"https:\/\/maucash.id\/wp-admin\/admin-ajax.php","page_id":"5726","page_title":"Beranda-2","post_type":"page"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://maucash.id/wp-content/plugins/visitors-traffic-real-time-statistics/js/front.js?ver=6.4.8" id="ahc_front_js-js"></script>
+<script type="text/javascript" src="https://maucash.id/wp-content/plugins/revslider/public/assets/js/jquery.themepunch.tools.min.js?ver=5.4.8" id="tp-tools-js"></script>
+<script type="text/javascript" src="https://maucash.id/wp-content/plugins/revslider/public/assets/js/jquery.themepunch.revolution.min.js?ver=5.4.8" id="revmin-js"></script>
+<script type="text/javascript" id="dt-above-fold-js-extra">
+/* <![CDATA[ */
+var dtLocal = {"themeUrl":"https:\/\/maucash.id\/wp-content\/themes\/dt-the7","passText":"To view this protected post, enter the password below:","moreButtonText":{"loading":"Loading...","loadMore":"Load more"},"postID":"5726","ajaxurl":"https:\/\/maucash.id\/wp-admin\/admin-ajax.php","REST":{"baseUrl":"https:\/\/maucash.id\/wp-json\/the7\/v1","endpoints":{"sendMail":"\/send-mail"}},"contactMessages":{"required":"One or more fields have an error. Please check and try again.","terms":"Please accept the privacy policy.","fillTheCaptchaError":"Please, fill the captcha."},"captchaSiteKey":"","ajaxNonce":"5e37d2b0c6","pageData":{"type":"page","template":"page","layout":null},"themeSettings":{"smoothScroll":"off","lazyLoading":false,"accentColor":{"mode":"gradient","color":"#02a6e1"},"desktopHeader":{"height":100},"floatingHeader":{"showAfter":150,"showMenu":false,"height":60,"logo":{"showLogo":true,"html":"","url":"https:\/\/maucash.id\/"}},"topLine":{"floatingTopLine":{"logo":{"showLogo":false,"html":""}}},"mobileHeader":{"firstSwitchPoint":1070,"secondSwitchPoint":1070,"firstSwitchPointHeight":60,"secondSwitchPointHeight":60},"stickyMobileHeaderFirstSwitch":{"logo":{"html":"<img class=\" preload-me\" src=\"https:\/\/maucash.id\/wp-content\/uploads\/2019\/12\/logo2-e1575959067906.png\" srcset=\"https:\/\/maucash.id\/wp-content\/uploads\/2019\/12\/logo2-e1575959067906.png 165w, https:\/\/maucash.id\/wp-content\/uploads\/2019\/12\/logo2-e1575959067906.png 165w\" width=\"165\" height=\"35\"   sizes=\"165px\" alt=\"Maucash\" \/>"}},"stickyMobileHeaderSecondSwitch":{"logo":{"html":"<img class=\" preload-me\" src=\"https:\/\/maucash.id\/wp-content\/uploads\/2019\/12\/logo2-e1575959067906.png\" srcset=\"https:\/\/maucash.id\/wp-content\/uploads\/2019\/12\/logo2-e1575959067906.png 165w, https:\/\/maucash.id\/wp-content\/uploads\/2019\/12\/logo2-e1575959067906.png 165w\" width=\"165\" height=\"35\"   sizes=\"165px\" alt=\"Maucash\" \/>"}},"content":{"textColor":"#5c5c60","headerColor":"#333333"},"sidebar":{"switchPoint":990},"boxedWidth":"1340px","stripes":{"stripe1":{"textColor":"#787d85","headerColor":"#3b3f4a"},"stripe2":{"textColor":"#8b9199","headerColor":"#ffffff"},"stripe3":{"textColor":"#ffffff","headerColor":"#ffffff"}}},"VCMobileScreenWidth":"768"};
+var dtShare = {"shareButtonText":{"facebook":"Share on Facebook","twitter":"Tweet","pinterest":"Pin it","linkedin":"Share on Linkedin","whatsapp":"Share on Whatsapp"},"overlayOpacity":"85"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://maucash.id/wp-content/themes/dt-the7/js/above-the-fold.min.js?ver=7.8.2" id="dt-above-fold-js"></script>
+<link rel="https://api.w.org/" href="https://maucash.id/wp-json/" /><link rel="alternate" type="application/json" href="https://maucash.id/wp-json/wp/v2/pages/5726" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://maucash.id/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.4.8" />
+<link rel='shortlink' href='https://maucash.id/' />
+<link rel="alternate" type="application/json+oembed" href="https://maucash.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmaucash.id%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://maucash.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmaucash.id%2F&#038;format=xml" />
+<meta name="generator" content="Site Kit by Google 1.113.0" /><meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress."/>
+<!--[if lte IE 9]><link rel="stylesheet" type="text/css" href="https://maucash.id/wp-content/plugins/js_composer/assets/css/vc_lte_ie9.min.css" media="screen"><![endif]--><meta name="generator" content="Powered by Slider Revolution 5.4.8 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface." />
+<link rel="icon" href="https://maucash.id/wp-content/uploads/2019/12/favicon.ico" type="image/x-icon" sizes="16x16"/><link rel="icon" href="https://maucash.id/wp-content/uploads/2019/12/favicon.ico" type="image/x-icon" sizes="32x32"/><script type="text/javascript">function setREVStartSize(e){									
+						try{ e.c=jQuery(e.c);var i=jQuery(window).width(),t=9999,r=0,n=0,l=0,f=0,s=0,h=0;
+							if(e.responsiveLevels&&(jQuery.each(e.responsiveLevels,function(e,f){f>i&&(t=r=f,l=e),i>f&&f>r&&(r=f,n=e)}),t>r&&(l=n)),f=e.gridheight[l]||e.gridheight[0]||e.gridheight,s=e.gridwidth[l]||e.gridwidth[0]||e.gridwidth,h=i/s,h=h>1?1:h,f=Math.round(h*f),"fullscreen"==e.sliderLayout){var u=(e.c.width(),jQuery(window).height());if(void 0!=e.fullScreenOffsetContainer){var c=e.fullScreenOffsetContainer.split(",");if (c) jQuery.each(c,function(e,i){u=jQuery(i).length>0?u-jQuery(i).outerHeight(!0):u}),e.fullScreenOffset.split("%").length>1&&void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0?u-=jQuery(window).height()*parseInt(e.fullScreenOffset,0)/100:void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0&&(u-=parseInt(e.fullScreenOffset,0))}f=u}else void 0!=e.minHeight&&f<e.minHeight&&(f=e.minHeight);e.c.closest(".rev_slider_wrapper").css({height:f})					
+						}catch(d){console.log("Failure at Presize of Slider:"+d)}						
+					};</script>
+<style type="text/css" data-type="vc_custom-css">.header-slider {
+    display: none;
+}
+
+.mobile-true #main-slideshow {
+    display: none;
+}
+
+.mobile-true #main {
+    padding-top: 0 !important;
+}
+
+.mobile-true .header-slider {
+    display: block !important;
+}
+
+.title-2 {
+    position: relative;
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 40px !important;
+    line-height: 1.5;
+}
+
+.title-2 p {
+    margin-bottom: 20px !important;
+}
+
+.title-2::after {
+    content: '';
+    display: inline-block;
+    width: 120px;
+    height: 2px;
+    margin: 0 auto;
+    background-color: #25a3dd;
+}
+
+.page_btn2 button{
+    background-color: #25a3dd !important;
+    padding: 15px 40px !important;
+    font-size: 24px !important;
+    font-weight: bold !important;
+}
+
+.mobile-true .page_btn2 button, .mobile-true .page_btn2 a{
+    width: 100%;
+}
+
+.mobile-true #slider_btn {
+    text-align: center !important;
+}
+
+.promo .post-entry-content {
+    opacity: 0 !important;
+}
+
+.faq .vc_tta-panel-heading:hover {
+    background-color: #fff !important;
+}
+
+.faq .vc_tta-panel-heading .vc_tta-panel-title a {
+    padding: 20px 30px !important;
+    font-weight: normal;
+}
+
+.pswp {
+    display: none !important;
+}
+
+.owl-carousel .owl-dots {
+    text-align: center;
+}</style><style type="text/css" data-type="vc_shortcodes-custom-css">.vc_custom_1623048803655{margin-top: 10px !important;margin-bottom: 10px !important;padding-top: 50px !important;padding-bottom: 50px !important;}</style><noscript><style type="text/css"> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript><script type="text/javascript">
+
+	
+var isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(window.navigator.userAgent);
+if (isMobile) {
+	if (window.location.pathname === "/" && !window.location.search) {
+		// window.location.href = 'https://maucash.id/wap';
+	};
+}
+	
+var $ = jQuery;
+window.download_url = "https://go.onelink.me/GVTg/8beed0ae";
+var currentYear = new Date().getFullYear();
+$(function() {
+	$('[target="_blank"]').attr('rel', 'noopener nofollow noreferrer');
+	$(document).on("click", ".download_app", function() {
+		window.open(download_url);
+  });
+	$("#custom_html-8 .links").html('<div style="margin-bottom: 20px; font-size: 20px">Berizin dan Diawasi oleh Otoritas Jasa Keuangan</div>');
+	$("#custom_html-9 .links img")
+    .attr("src", "https://maucash.id/wp-content/uploads/2025/10/01-1.png")
+    .css({
+      "margin-bottom": "20px",
+      "height": "65px"
+    });
+	$("#custom_html-10 > div > div:last-child p:contains('Senin - Minggu: 08.00 - 21.00')").html('Senin - Minggu: 08.00 - 17.00 WIB');
+  $("#custom_html-10 > div > div:last-child p:contains('Copyright © 2023 PT Astra Welab Digital Arta.')").html('Copyright © ' + currentYear + ' PT Astra Welab Digital Arta.');
+	$("#custom_html-10 > div > div:last-child p:nth-child(2)").html('Menara FIF lt 11. Jl TB Simatupang kav.15 Cilandak, Kota Jakarta Selatan Daerah Ibukota Jakarta 12440<br>GPS: <a href="https://maps.app.goo.gl/gf8jNxcgxY9ADC3k7" target="_blank">(-6.2926073, 106.782957)</a>');
+	$('#footer .custom-html-widget .top div:nth-child(2)').html('<a href="https://maucash.id/pemberitahuan-privasi">Pemberitahuan Privasi</a>');
+  $.ajax({
+    type: "GET",
+    contentType: "application/json;charset=utf-8",
+		url: "https://japi.maucash.id/welab-komodo/api/v2/badDebt/find?isNew=true",
+    dataType: "json",
+    success: function(data) {
+			
+      if (data.code === 0) {
+				if (Array.isArray(data.result)) {
+						var htmlContent = '<div class="animation-menu"><span class="menu-hover">';
+						
+						htmlContent += '<a href="#" class="menu-item">' + data.result[0] + '</a>' + ` <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="12" cy="12" r="10" />
+  <line x1="12" y1="16" x2="12" y2="12" />
+  <line x1="12" y1="8" x2="12" y2="8" />
+</svg>`;
+						htmlContent += '<ul class="dropdown">';
+
+						data.result.forEach(function(item) {
+								htmlContent += `<li><a href="#">${item}</a></li>`;
+						});
+
+						htmlContent += '</ul></span></div>';
+					
+
+						$("#primary-menu > li:last-child .menu-text").html(htmlContent);
+						$("#mobile-menu > li:last-child .menu-text").html(htmlContent);
+				} else {
+						$("#primary-menu > li:last-child .menu-text").html(data.result);
+						$("#mobile-menu > li:last-child .menu-text").html(data.result);
+				}
+			}
+    }
+  });
+	$.ajax({
+    type: "GET",
+    contentType: "application/json;charset=utf-8",
+    url: "https://japi.maucash.id/welab-marketing/api/v1/noauth/appVersion/getAppUrl?productCode=YN-MAUCASH",
+    dataType: "json",
+    success: function(data) {
+      if (data.code === 0) {
+        var result = JSON.parse(data.result);
+				// window.download_url = result.web;
+      }
+    }
+  });
+});
+
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-120581659-3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+  gtag("js", new Date());
+  gtag("config", "UA-120581659-3");
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PV5TS8HK');</script>
+<!-- End Google Tag Manager --><style id='the7-custom-inline-css' type='text/css'>
+/* .animation-menu {
+  height:33px;
+  overflow:hidden;
+}
+
+.animation-menu > div > div {
+  padding: 0.25rem 0.75rem;
+  height:2.81rem;
+  margin-bottom: 2.81rem;
+  display:inline-block;
+}
+
+.animation-menu div:first-child {
+  animation: text-animation-menu 8s infinite;
+}
+
+
+@keyframes text-animation-menu {
+  0% {margin-top: 0;}
+  10% {margin-top: 0;}
+  20% {margin-top: -5.62rem;}
+  30% {margin-top: -5.62rem;}
+  40% {margin-top: -5.62rem;}
+  50% {margin-top: -11.24rem;}
+  60% {margin-top: -11.24rem;}
+  70% {margin-top: -11.24rem;}
+  80% {margin-top: -16.86rem;}
+  90% {margin-top: -16.86rem;}
+  100% {margin-top: -1.24rem;}
+} */
+
+.animation-menu .menu-hover {
+    position: relative;
+    display: inline-block;
+}
+
+.animation-menu .menu-item{
+  border-radius: 25px;
+  text-decoration: none;
+	color: #000;
+}
+
+.animation-menu .dropdown {
+    display: none;
+    position: absolute;
+    min-width: 130px;
+    z-index: 1;
+    list-style:none;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    background-color: #f9f9f9;
+    padding: 12px 16px;
+		font-size: 12px;
+    border-radius: 10px;
+    top: 2rem;
+    text-align: left;
+}
+
+.animation-menu .dropdown a {
+    color: black;
+    text-decoration: none;
+    display: block;
+}
+
+.animation-menu .menu-hover:hover .dropdown {
+    display: block;
+}
+
+#primary-menu > li:last-child .menu-text, #mobile-menu > li:last-child .menu-text {
+	  width: 153px;
+    text-align: center;
+    border-radius: 25px;
+    padding: 5px 10px !important;
+    display: block !important;
+    color: #58595b !important;
+    border: 1px solid #58595b;
+}
+
+#primary-menu > li:last-child {
+	  position: relative;
+}
+
+#primary-menu > li:last-child::after {
+    position: relative;
+    right: 0;
+    margin-left: 20px;
+    content: '';
+    width: 130px;
+    height: 70px;
+    background-image: url(https://maucash.id/wp-content/uploads/2021/06/20210617-162646.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.main-nav > li {
+    margin-right: 20px;
+}
+
+.page-title {
+	display: none;
+	background-color: #fff !important;
+}
+
+.category .page-title {
+	display: block;
+}
+
+.category #main {
+	padding-top: 30px;
+}
+
+.page-title .wf-wrap {
+	  min-height: 0;
+    padding-top: 20px;
+    display: block;
+    padding-bottom: 0;
+}
+
+.page-title.title-center .breadcrumbs {
+	text-align: left;
+}
+
+.blue-btn a {
+	font-size: 20px;
+	background: #25A3DD !important;
+	color: #fff;
+	font-weight: bold;
+}
+
+#footer #custom_html-9 .top {
+	margin-top: 0 !important;
+}
+#custom_html-7 .custom-html-widget {
+	margin: 0 12rem;
+}
+
+@media screen and (max-width: 800px) {
+	#custom_html-7 .custom-html-widget {
+		margin: 0 !important;
+	}
+}
+
+#bottom-bar .wf-float-left {
+    display: none !important;
+}
+#main-slideshow{
+	display: none;
+}
+</style>
+</head>
+<body class="home page-template-default page page-id-5726 wp-embed-responsive slideshow-on dt-responsive-on accent-gradient srcset-enabled btn-flat custom-btn-color custom-btn-hover-color sticky-mobile-header top-header first-switch-logo-left first-switch-menu-right second-switch-logo-left second-switch-menu-right right-mobile-menu layzr-loading-on popup-message-style the7-ver-7.8.2 wpb-js-composer js-comp-ver-5.5.5 vc_responsive">
+<!-- The7 7.8.2 -->
+
+<div id="page" >
+	<a class="skip-link screen-reader-text" href="#content">Skip to content</a>
+
+<div class="masthead inline-header right shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo"  role="banner">
+
+	<div class="top-bar top-bar-empty top-bar-line-hide">
+	<div class="top-bar-bg" ></div>
+	<div class="mini-widgets left-widgets"></div><div class="mini-widgets right-widgets"></div></div>
+
+	<header class="header-bar">
+
+		<div class="branding">
+	<div id="site-title" class="assistive-text">Maucash</div>
+	<div id="site-description" class="assistive-text">Just another WordPress site</div>
+	<a class="" href="https://maucash.id/"><img class=" preload-me" src="https://maucash.id/wp-content/uploads/2019/12/logo2-e1575959067906.png" srcset="https://maucash.id/wp-content/uploads/2019/12/logo2-e1575959067906.png 165w, https://maucash.id/wp-content/uploads/2019/12/logo2-e1575959067906.png 165w" width="165" height="35"   sizes="165px" alt="Maucash" /><img class="mobile-logo preload-me" src="https://maucash.id/wp-content/uploads/2019/12/logo2-e1575959067906.png" srcset="https://maucash.id/wp-content/uploads/2019/12/logo2-e1575959067906.png 165w, https://maucash.id/wp-content/uploads/2019/12/logo2-e1575959067906.png 165w" width="165" height="35"   sizes="165px" alt="Maucash" /></a></div>
+
+		<ul id="primary-menu" class="main-nav gradient-hover level-arrows-on outside-item-remove-margin" role="navigation"></ul>
+		
+	</header>
+
+</div>
+<div class='dt-close-mobile-menu-icon'><span></span></div>
+<div class='dt-mobile-header'>
+	<ul id="mobile-menu" class="mobile-main-nav" role="navigation">
+			</ul>
+	<div class='mobile-mini-widgets-in-menu'></div>
+</div>
+
+<div id="main-slideshow">
+<div id="rev_slider_10_1_wrapper" class="rev_slider_wrapper fullwidthbanner-container" data-source="gallery" style="margin:0px auto;background:transparent;padding:0px;margin-top:0px;margin-bottom:0px;">
+<!-- START REVOLUTION SLIDER 5.4.8 auto mode -->
+	<div id="rev_slider_10_1" class="rev_slider fullwidthabanner" style="display:none;" data-version="5.4.8">
+<ul>	<!-- SLIDE  -->
+	<li data-index="rs-20" data-transition="fade" data-slotamount="7" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="300"  data-rotate="0"  data-saveperformance="off"  data-title="Slide" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
+		<!-- MAIN IMAGE -->
+		<img src="https://maucash.id/wp-content/plugins/revslider/admin/assets/images/transparent.png"  alt="" title="Beranda-2"  data-bgposition="center center" data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
+		<!-- LAYERS -->
+	</li>
+</ul>
+<div class="tp-bannertimer tp-bottom" style="visibility: hidden !important;"></div>	</div>
+<script>var htmlDiv = document.getElementById("rs-plugin-settings-inline-css"); var htmlDivCss="";
+				if(htmlDiv) {
+					htmlDiv.innerHTML = htmlDiv.innerHTML + htmlDivCss;
+				}else{
+					var htmlDiv = document.createElement("div");
+					htmlDiv.innerHTML = "<style>" + htmlDivCss + "</style>";
+					document.getElementsByTagName("head")[0].appendChild(htmlDiv.childNodes[0]);
+				}
+			</script>
+		<script type="text/javascript">
+if (setREVStartSize!==undefined) setREVStartSize(
+	{c: '#rev_slider_10_1', gridwidth: [1240], gridheight: [868], sliderLayout: 'auto'});
+			
+var revapi10,
+	tpj;	
+(function() {			
+	if (!/loaded|interactive|complete/.test(document.readyState)) document.addEventListener("DOMContentLoaded",onLoad); else onLoad();	
+	function onLoad() {				
+		if (tpj===undefined) { tpj = jQuery; if("off" == "on") tpj.noConflict();}
+	if(tpj("#rev_slider_10_1").revolution == undefined){
+		revslider_showDoubleJqueryError("#rev_slider_10_1");
+	}else{
+		revapi10 = tpj("#rev_slider_10_1").show().revolution({
+			sliderType:"standard",
+			jsFileLocation:"//maucash.id/wp-content/plugins/revslider/public/assets/js/",
+			sliderLayout:"auto",
+			dottedOverlay:"none",
+			delay:9000,
+			navigation: {
+				onHoverStop:"off",
+			},
+			visibilityLevels:[1240,1024,778,480],
+			gridwidth:1240,
+			gridheight:868,
+			lazyType:"none",
+			shadow:0,
+			spinner:"spinner0",
+			stopLoop:"off",
+			stopAfterLoops:-1,
+			stopAtSlide:-1,
+			shuffle:"off",
+			autoHeight:"off",
+			disableProgressBar:"on",
+			hideThumbsOnMobile:"off",
+			hideSliderAtLimit:0,
+			hideCaptionAtLimit:0,
+			hideAllCaptionAtLilmit:0,
+			debugMode:false,
+			fallbacks: {
+				simplifyAll:"off",
+				nextSlideOnWindowFocus:"off",
+				disableFocusListener:false,
+			}
+		});
+	}; /* END OF revapi call */
+	
+ }; /* END OF ON LOAD FUNCTION */
+}()); /* END OF WRAPPING FUNCTION */
+</script>
+		</div><!-- END REVOLUTION SLIDER --></div>
+
+<div id="main" class="sidebar-none sidebar-divider-vertical"  >
+
+	
+	<div class="main-gradient"></div>
+	<div class="wf-wrap">
+	<div class="wf-container-main">
+
+	
+
+
+	<div id="content" class="content" role="main">
+
+		<div class="vc_row wpb_row vc_row-fluid"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner vc_custom_1623048803655"><div class="wpb_wrapper">
+	<div class="wpb_text_column wpb_content_element " >
+		<div class="wpb_wrapper">
+			<p style="text-align: center;"><span data-teams="true">Halo Sahabat Maucash, </span></p>
+<p style="text-align: center;"><span data-teams="true">Terima kasih atas kepercayaan dan kebersamaan Sahabat Maucash selama ini. Saat ini Maucash sedang dalam proses penghentian kegiatan usaha. Kami tetap berkomitmen melayani Sahabat Maucash hingga seluruh proses ini selesai. </span></p>
+<p>&nbsp;</p>
+<p style="text-align: center;"><span data-teams="true">Salam, Maucash.</span></p>
+
+		</div>
+	</div>
+</div></div></div></div>
+
+	</div><!-- #content -->
+
+	
+
+
+			</div><!-- .wf-container -->
+		</div><!-- .wf-wrap -->
+
+	
+	</div><!-- #main -->
+
+	
+
+	
+	<!-- !Footer -->
+	<footer id="footer" class="footer solid-bg">
+
+		
+<!-- !Bottom-bar -->
+<div id="bottom-bar" class="solid-bg logo-left" role="contentinfo">
+    <div class="wf-wrap">
+        <div class="wf-container-bottom">
+
+			
+                <div class="wf-float-left">
+
+					123&nbsp;Dream-Theme &mdash; truly <a href="http://dream-theme.com" target="_blank">premium WordPress themes</a>
+                </div>
+
+			
+            <div class="wf-float-right">
+
+				
+            </div>
+
+        </div><!-- .wf-container-bottom -->
+    </div><!-- .wf-wrap -->
+</div><!-- #bottom-bar -->
+	</footer><!-- #footer -->
+
+
+	<a href="#" class="scroll-top"><span class="screen-reader-text">Go to Top</span></a>
+
+</div><!-- #page -->
+
+			<script type="text/javascript">
+				function revslider_showDoubleJqueryError(sliderID) {
+					var errorMessage = "Revolution Slider Error: You have some jquery.js library include that comes after the revolution files js include.";
+					errorMessage += "<br> This includes make eliminates the revolution slider libraries, and make it not work.";
+					errorMessage += "<br><br> To fix it you can:<br>&nbsp;&nbsp;&nbsp; 1. In the Slider Settings -> Troubleshooting set option:  <strong><b>Put JS Includes To Body</b></strong> option to true.";
+					errorMessage += "<br>&nbsp;&nbsp;&nbsp; 2. Find the double jquery.js include and remove it.";
+					errorMessage = "<span style='font-size:16px;color:#BC0C06;'>" + errorMessage + "</span>";
+						jQuery(sliderID).show().html(errorMessage);
+				}
+			</script>
+			<script type="text/javascript" src="https://maucash.id/wp-content/themes/dt-the7/js/main.min.js?ver=7.8.2" id="dt-main-js"></script>
+<script type="text/javascript" src="https://maucash.id/wp-content/plugins/js_composer/assets/js/dist/js_composer_front.min.js?ver=5.5.5" id="wpb_composer_front_js-js"></script>
+
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+	<div class="pswp__bg"></div>
+	<div class="pswp__scroll-wrap">
+		<div class="pswp__container">
+			<div class="pswp__item"></div>
+			<div class="pswp__item"></div>
+			<div class="pswp__item"></div>
+		</div>
+		<div class="pswp__ui pswp__ui--hidden">
+			<div class="pswp__top-bar">
+				<div class="pswp__counter"></div>
+				<button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+				<button class="pswp__button pswp__button--share" title="Share"></button>
+				<button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+				<button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+				<div class="pswp__preloader">
+					<div class="pswp__preloader__icn">
+						<div class="pswp__preloader__cut">
+							<div class="pswp__preloader__donut"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+				<div class="pswp__share-tooltip"></div> 
+			</div>
+			<button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+			</button>
+			<button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+			</button>
+			<div class="pswp__caption">
+				<div class="pswp__caption__center"></div>
+			</div>
+		</div>
+	</div>
+</div>
+</body>
+</html>

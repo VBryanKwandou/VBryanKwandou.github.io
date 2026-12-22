@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PT Ammana Fintek Syariah — Pendanaan Syariah Online</title>
+  <meta name="description" content="PT Ammana Fintek Syariah adalah platform peer-to-peer lending syariah berizin dan diawasi OJK. Pendanaan online cepat hingga Rp10 juta hanya dengan NIK." />
+  <meta property="og:title" content="PT Ammana Fintek Syariah" />
+  <meta property="og:description" content="Pendanaan online hingga Rp10 juta. Berizin dan diawasi OJK, anggota AFPI." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <!--
+  TemplateMo 622 Clearwave
+  https://templatemo.com/tm-622-clearwave
+  Free for personal and commercial use
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="templatemo-622-clearwave.css" />
+</head>
+<body>
+
+  <!-- ── MOBILE MENU ── -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigasi">
+    <img class="mobile-logo" src="assets/ammana-logo.png" alt="PT Ammana Fintek Syariah" />
+
+    <a href="#beranda">Beranda</a>
+    <a href="#keunggulan">Keunggulan</a>
+    <a href="#faq">FAQ</a>
+
+    <a href="/cdn-cgi/l/email-protection#12616762627d606652737f7f737c733c7b76" class="mobile-cta btn-primary">Hubungi Kami</a>
+  </div>
+
+  <!-- ── 1. NAV ── -->
+  <nav class="nav" id="mainNav" role="navigation" aria-label="Navigasi utama">
+    <div class="nav-inner">
+      <a href="#beranda" class="nav-logo" aria-label="Ammana — Beranda">
+        <img src="assets/ammana-logo.png" alt="PT Ammana Fintek Syariah" />
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#keunggulan">Keunggulan</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="/cdn-cgi/l/email-protection#ddaea8adadb2afa99dbcb0b0bcb3bcf3b4b9" class="btn-primary">Hubungi Kami</a>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── 2. HERO ── -->
+  <header class="hero-section" id="beranda">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-badges reveal">
+          <span class="hero-badge"><span class="dot"></span>Berizin &amp; Diawasi OJK · KEP-123/0.55/2019</span>
+          <span class="hero-badge"><span class="dot"></span>Anggota AFPI</span>
+        </div>
+        <h1 class="hero-title reveal reveal-delay-1">Pendanaan Online, <br/>hingga <em>Rp5 Juta</em></h1>
+        <p class="hero-sub reveal reveal-delay-2">Verifikasi pendanaan mudah hanya menggunakan NIK.</p>
+        <div class="hero-cta reveal reveal-delay-3">
+          <a href="#keunggulan" class="btn-primary btn-lg">Pelajari Lebih Lanjut</a>
+          <a href="#faq" class="btn-ghost btn-lg">Lihat FAQ</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── 3. FEATURES ── -->
+  <section class="features-section" id="keunggulan">
+    <div class="container">
+      <div class="features-header">
+        <div class="section-label reveal">Keunggulan</div>
+        <h2 class="section-title reveal reveal-delay-1">Mengapa memilih <em>Ammana</em>?</h2>
+        <p class="section-sub reveal reveal-delay-2">Proses sederhana, biaya transparan, dan dijalankan berdasarkan prinsip syariah.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+          </div>
+          <h3 class="feature-title">Proses Cepat</h3>
+          <p class="feature-desc">Pengajuan diproses cepat secara digital. Dana langsung masuk ke rekening Anda setelah disetujui.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.8"/><path d="M6 15.5c.6-1.6 4.4-1.6 5 0"/><line x1="14" y1="9.5" x2="18" y2="9.5"/><line x1="14" y1="13" x2="18" y2="13"/></svg>
+          </div>
+          <h3 class="feature-title">Cukup NIK / KTP</h3>
+          <p class="feature-desc">Tanpa dokumen berbelit dan tanpa agunan. KTP serta nomor handphone yang aktif sudah cukup.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.1-7 10-4-1.9-7-5.4-7-10V6l7-3z"/><polyline points="9 11.5 11 13.5 15 9.5"/></svg>
+          </div>
+          <h3 class="feature-title">Berizin OJK</h3>
+          <p class="feature-desc">Penyelenggara LPBBTI yang telah berizin dan diawasi oleh Otoritas Jasa Keuangan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 4. STATS ── -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-band reveal">
+        <div class="stat-card">
+          <div class="stat-rule"></div>
+          <div class="stat-value"><span class="stat-num" data-target="5.3">0</span><span class="stat-suffix">M</span></div>
+          <div class="stat-label">Outstanding Pembiayaan</div>
+          <div class="stat-sublabel">Tahun Berjalan</div>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-card">
+          <div class="stat-rule"></div>
+          <div class="stat-value"><span class="stat-num" data-target="96.68">0</span><span class="stat-suffix">%</span></div>
+          <div class="stat-label">TKB 90</div>
+          <div class="stat-sublabel">Tingkat Keberhasilan Bayar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 5. FAQ ── -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="faq-inner">
+        <div class="faq-sidebar reveal">
+          <div class="section-label">FAQ</div>
+          <h2 class="section-title">Tanya,<br><em>jawab</em></h2>
+          <p class="section-sub">Ada pertanyaan? Kirim email pengaduan ke <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b9caccc9c9d6cbcdf9d8d4d4d8d7d897d0dd">[email&#160;protected]</a></p>
+          <button class="faq-toggle-all" id="faqToggleAll">
+            <span id="faqToggleIcon">+</span></button>
+        </div>
+        <div class="faq-list reveal reveal-delay-1" id="faqList">
+          <div class="faq-item">
+            <div class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              Apa Syarat Pengajuan Pendanaan?
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer"><div class="faq-answer-inner">Anda Warga Negara Indonesia, Berdomisili di Indonesia, Berusia 21-65 tahun, bekerja atau mempunyai usaha, memiliki rekening bank</div></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              Apa saja dokumen minimal yang dibutuhkan?
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer"><div class="faq-answer-inner">KTP/SIM dan nomor hape yang aktif</div></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              Bagaimana cara melakukan pembayaran angsuran pendanaan?
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer"><div class="faq-answer-inner">merujuk pada instruksi dan detail spesifik yang diberikan PT Ammana Fintek Syariah tentang setiap pilihan metode pembayaran yang tersedia</div></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              Siapa Pengurus dan Penanggung Jawab Perusahaan Saat ini?
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer"><div class="faq-answer-inner">Direktur Utama: Lutfi Adhiansyah, Direktur: Widji Tri Kusuma Adhi, Komisaris Utama: Supriyono</div></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              Saya ingin mengetahui Laporan Keuangan Tahunan Perusahaan Terkini?
+              <div class="faq-icon">+</div>
+            </div>
+            <div class="faq-answer"><div class="faq-answer-inner">Silahkan <a class="faq-link" href="https://drive.google.com/file/d/1aGGC6xuqzHI9vrzUUScSH5p-nJMB_O0W/view?usp=sharing" target="_blank" rel="noopener">download disini<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></a></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 6. DISCLAIMER / PERHATIAN ── -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <div class="cta-content">
+          <div class="cta-label"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>PERHATIAN</div>
+          <h2 class="cta-title">HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI.</h2>
+          <ol class="cta-list">
+            <li>LPBBTI adalah penyelenggaraan layanan jasa keuangan untuk mempertemukan Pemberi Dana dengan Penerima Dana dalam melakukan Pendanaan konvensional atau berdasarkan Prinsip Syariah secara langsung melalui Sistem Elektronik dengan menggunakan internet;</li>
+            <li>Kegiatan usaha LPBBTI tunduk kepada seluruh ketentuan peraturan perundang-undangan yang terkait dengan LPBBTI;</li>
+            <li>Penyelenggara adalah badan hukum Indonesia yang menyediakan, mengelola, dan mengoperasikan LPBBTI baik secara konvensional atau berdasarkan Prinsip Syariah;</li>
+            <li>Penyelenggara berizin dan diawasi oleh Otoritas Jasa Keuangan;</li>
+            <li>Penyelenggara hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna;</li>
+            <li>Penyelenggara hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna;</li>
+            <li>Pengguna harus memahami transaksi dan isi perjanjian LPBBTI, termasuk batas atas fasilitas Pendanaan disesuaikan dengan kemampuan Pengguna dalam melakukan transaksi;</li>
+            <li>seluruh risiko Pendanaan yang timbul dalam transaksi LPBBTI ditanggung sepenuhnya oleh Pemberi Dana. Penyelenggara bertanggung jawab dalam hal terjadi kelalaian atau kesalahan yang disebabkan oleh Penyelenggara dan menimbulkan kerugian bagi Pemberi Dana;</li>
+            <li>Pengguna menjamin keaslian seluruh dokumen yang disampaikan. Atas setiap pemalsuan dokumen atau tindak pidana lain yang dilakukan oleh Pengguna, Penyelenggara dapat melakukan upaya hukum termasuk memproses tindakan yang dimaksud kepada pihak yang berwenang;</li>
+            <li>Penyelenggara tidak mengenakan biaya apa pun kepada Pengguna atas pelayanan pengaduan;</li>
+            <li>Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan yang dilakukan oleh Penerima Dana; dan</li>
+            <li>hal lain yang perlu diperhatikan terkait karakteristik produk yang dimiliki oleh Penyelenggara.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 7. FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img class="footer-logo" src="assets/ammana-logo-white.png" alt="Ammana" />
+          <p class="footer-brand-desc">PT Ammana Fintek Syariah</p>
+          <p class="footer-brand-desc">Berizin dan Diawasi oleh OTORITAS JASA KEUANGAN KEP-123/0.55/2019. Anggota dari ASOSIASI FINTECH PENDANAAN BERSAMA INDONESIA.</p>
+        </div>
+        <div class="footer-contact">
+          <p class="footer-col-title">Hubungi Kami</p>
+          <p class="footer-brand-desc">Mampang Square Blok B6 - Jl. Mampang Prapatan Raya Nomor 88, Tegal Parang, Jakarta Selatan</p>
+          <p class="footer-brand-desc">Email Pengaduan: <a class="footer-link" href="/cdn-cgi/l/email-protection#deadabaeaeb1acaa9ebfb3b3bfb0bff0b7ba"><span class="__cf_email__" data-cfemail="fd8e888d8d928f89bd9c90909c939cd39499">[email&#160;protected]</span></a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          © 2026 PT Ammana Fintek Syariah.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="templatemo-622-clearwave.js"></script>
+</body>
+</html>

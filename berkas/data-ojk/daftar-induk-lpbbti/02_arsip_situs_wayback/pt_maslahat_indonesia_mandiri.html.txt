@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>bsalam | Portal P2P Financing Berbasis Syariah</title>
+  <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="YWaEqOryuD+eO/sm+TfEzbH0y5goXP5jIDxl8wAcl1Tf9WUwefAVJTZpvSKovl8W4M1Qen9CnBJtE1z6YbyXTQ==" />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name=title content="bsalam | Portal P2P Financing Berbasis Syariah">
+  <meta name=description content="bsalam.id - Portal P2P Financing berbasis syariah industri pariwisata halal khususnya umroh dan haji. Pembiayaan modal kerja penyelenggara haji dan umroh dengan resiko terukur dan bagi hasil lebih tinggi.">
+  <meta name="keywords" content="bsalam,peer to peer,peer to peer financing,pembiayaan modal kerja,investasi online,investasi aman,investasi syariah,pembiayaan haji dan umroh,investasi bagi hasil,investasi peer to peer,investasi,return tinggi,resiko rendah,investasi menguntungkan">
+  <link rel=canonical href="https://bsalam.id" />
+  <meta property=og:url content="https://bsalam.id" />
+  <meta property=og:site_name content="bsalam" />
+  <meta property=og:title content="bsalam | Portal P2P Financing Berbasis Syariah" />
+  <meta property=og:image content="" />
+  <meta property=og:description content="bsalam.id - Portal P2P Financing berbasis syariah industri pariwisata halal khususnya umroh dan haji. Pembiayaan modal kerja penyelenggara haji dan umroh dengan resiko terukur dan bagi hasil lebih tinggi." />
+
+
+  <!-- Favicon-->
+  <link rel=icon type=image/png href="/assets/favicon-e232d1d48c631c1c260957de4690612c6d6162e13ac2c7b09a85c009f6ee2033.png">
+    
+  <link rel="stylesheet" media="all" href="/assets/admin/packages_payment.self-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/admin/transactions_payment.self-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/bootstrap-datepicker/bootstrap-datepicker.self-2bb67d30203951c070ffb9b8a64b7cff832b59c9f44c28ecb7153d5513fb7130.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/carousel/animate.self-9cb946a1e3a09da18a25dbaf31221973569ffbb774eef2402fcc13b29b7aecaa.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/carousel/owl.carousel.self-95b8604289f8026a45a940aef6a2b4a858a329024ea442b2baff48d6878722fc.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/carousel/owl.carousel.min.self-1c117644839c5143b573d4f027eadd6e5269e55b2767a634b29af62b7ddf9911.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/carousel/owl.theme.self-51cc7030468b9271735c24ef4fb8585a769f83a0717a593282af687be04eedd4.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/carousel/owl.theme.default.min.self-b11d05010c7ccc614990e47ffca71ebcb773311da3c15b2a701ba4884d3840da.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/carousel/owl.theme.green.self-cfd4364077bddfbe283810f9e4279e386d1cd6b3dbcb6c6216381de8a8d15173.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/carousel/owl.theme.green.min.self-e9f421f5b4c87087673a8e26db1177d8dea97fbb0a28a691fc53f5f1dca18ca4.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/font-awesome/fontawesome-all.min.self-38a5a87359f6d57f4530800d39b36f581737f497389dc21307d0033fb0c2d1e7.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/lender/invoice.self-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.css?body=1" data-turbolinks-track="reload" />
+<link rel="stylesheet" media="all" href="/assets/application.self-3b1ee27f7ed0ebe490e354f72d9a9e85962f2109fa84e5abd6d18daf0ede19d9.css?body=1" data-turbolinks-track="reload" />
+  <script src="/assets/rails-ujs.self-2b8935521e2301b06b45bd42e623eb0c0acf76c3a6ba383b7429c6a2884f8c23.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/activestorage.self-1ed4604ac2170045f1ffca4edb81a75246661555e4f9cf682bb8a21825e32e1c.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/turbolinks.self-569ee74eaa15c1e2019317ff770b8769b1ec033a0f572a485f64c82ddc8f989e.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/jquery.self-bd7ddd393353a8d2480a622e80342adf488fb6006d667e8b42e4c0073393abee.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/transition.self-6ad2488465135ab731a045a8ebbe3ea2fc501aed286042496eda1664fdd07ba9.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/alert.self-742145c5bb847aafdadc6e339be795628f8bc25f177e851f03a8c42278eb0312.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/button.self-126ac9bf0e7f2d8568f8da3a00fd5f0fac6eae0946331003370161fbf8d7975e.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/carousel.self-e47323f363ceb3dc0bdbce05e36e709ed428e339833a41140a85cb0af24b8127.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/collapse.self-2eb697f62b587bb786ff940d82dd4be88cdeeaf13ca128e3da3850c5fcaec301.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/dropdown.self-561cca1cbaf67474e01e9536f106bad541594860a6df997004591c1c1957a147.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/modal.self-3e78617ade5663314b7ee0ea10375a5b34d59ffbade44939e3f2a4e4ef2019b3.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/tab.self-5bf7078b682f8b131332eefa46b45fa5eff2eca745fc0d03e2991450888f7c28.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/affix.self-6d6f1a7fc5c8aabf3547fa1b794fab6268f54bc55ad815e55873c71f52513517.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/scrollspy.self-969f3c5f48cdf1e439c7fa1154c13b948715f5c689f87837c0b64521d3b46ef6.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/tooltip.self-05afb177e08f98997ccfc84fa08a215e4b27d48d5fe4d049080675e9dffd8199.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap/popover.self-0aa93860b59fe7393f1dd490f54b3cb994f9d6155adffce034d4e14ae361b041.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap-sprockets.self-fbfa5ad7d9aa0afe439ec4ff3883acc4cb92b62cb67c40d674320c9aa1d4642d.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/activate/activate_borrower.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/activate/activate_borrower_success.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/activate/activate_lender.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/activate/activate_lender_success.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/activate/activate_phone.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/customers_investors.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/customers_ppiu.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/dashboard.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/login.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/logout.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/packages_agreement.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/packages_campaign.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/packages_failed.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/packages_loan.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/packages_offering.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/packages_payment.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/packages_review.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/packages_submission.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/packages_successed.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/profiles.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/roles.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/settings_general.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/transactions_loan.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/transactions_payment.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/transactions_share.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/transactions_topup.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/admin/transactions_withdrawal.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/auth/login.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/auth/logout.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/auth/register_borrower.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/auth/register_borrower_success.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/auth/register_lender.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/auth/register_lender_success.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/auth/reset_password.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/bootstrap-datepicker/bootstrap-datepicker.min.self-4094eff464b44573b98f1bd988f6f749003fbeef559ad8006d87651dddb10093.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/borrower/accounts.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/borrower/banks.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/borrower/dashboard.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/borrower/loans.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/borrower/packages.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/borrower/returns.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/borrower/settings.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/action_cable.self-69fddfcddf4fdef9828648f9330d6ce108b93b82b0b8d3affffc59a114853451.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/cable.self-8484513823f404ed0c0f039f75243bfdede7af7919dda65f2e66391252443ce9.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/carousel/owl.carousel.min.self-612d3b943a8ea15ac0db6810ed0e9d3f128a78ca3f9eb2f68e0b2fa69c05d1d8.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/global.self-416cd357de9f382ef2f244fe1c717b84ea0134de0fe91942f51d7a5cb2c72e58.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/lender/accounts.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/lender/dashboard.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/lender/investments.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/lender/invoice.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/lender/packages.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/lender/settings.self-877aef30ae1b040ab8a3aba4e3e309a11d7f2612f44dde450b5c157aa5f95c05.js?body=1" data-turbolinks-track="reload"></script>
+<script src="/assets/application.self-5e866087125b4eb5e02a8365d73cdaeb7f2127bbb3f479fb54ab3ddb0d5c66af.js?body=1" data-turbolinks-track="reload"></script>
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-125091937-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'UA-125091937-1');
+  </script>
+  <!-- Facebook Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '509691729443302');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=509691729443302&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Facebook Pixel Code -->
+
+</head>
+
+<body>
+  <h1 style="display: none;">Bsalam.id | Portal Peer to Peer Financing Haji dan Umroh Berbasis Syariah.</h1>
+  <div class="wrapper">
+    <header>
+      <div class="tkb-bsalam">
+        <div class="container">
+          <div class="tkb-info">
+              <a href="#" data-toggle="tooltip" data-placement="bottom"
+                  title="TKB90 adalah tingkat keberhasilan penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi dalam memfasilitasi penyelesaian kewajiban pinjam meminjam antara Penerima Pinjaman kepada Pemberi Pinjaman dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo." class="orange-tooltip" style="float: right;">
+                  <span style="color:$blue;letter-spacing:2px; font-weight:bold">TKB90=</span>
+                  <span style="font-weight:bold">100%</span>
+                  <i class="fa fa-question-circle"></i>
+                  
+              </a>
+            </div>
+        </div>    
+       </div>   
+          
+              
+              
+      
+      <nav class="navbar navbar-white navbar-fixed-top" style="margin-top:35px;" role="navigation">
+        <div class="container">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              <a class="navbar-brand home show" href="/">
+                <img src="/assets/logo-f83a9986f2eebe7daeb3aadc390be07f8251f272b8f2657151c3729c98cc015f.png" width="100" class="mt-5">
+              </a>
+              <div class="navbar-brand">
+                <img src="/assets/logo-lengkap-03e8b361b524f49d795a095d9e79976470ea4775999b6de3fea97561ba3813a3.png" class="img-fluid" width="200">
+              </div>
+            </div>
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse navbar-ex1-collapse">
+              <ul class="nav navbar-nav navbar-right">
+                <li class="active">
+                    <a href="/">Beranda</a>
+                </li>
+                <li class="">
+                    <a href="/how-it-works">Cara Kerja</a>
+                </li>
+                <li class="">
+                    <a href="/about-us">Tentang Kami</a>
+                </li>
+                <li class="">
+                    <a href="/contact-us">Hubungi Kami</a>
+                </li>
+
+                <li class="">
+                    <a href="/auth/login">Masuk</a>
+                </li>
+                <li class="dropdown ">
+                    <a href="" class="dropdown-toggle" data-toggle="dropdown">Daftar
+                        <b class="caret"></b>
+                    </a>
+                    <ul class="dropdown-menu user-menu">
+                        <li>
+                            <a href="/auth/register/lender">Daftar sebagai Pemberi Pembiayaan</a>
+                        </li>
+                        <li>
+                            <a href="/auth/register/borrower">Daftar sebagai Penerima Pembiayaan</a>
+                        </li>
+                    </ul>
+                </li>
+
+              </ul>
+            </div>
+            <!-- /.navbar-collapse -->
+        
+        </div>
+      </nav>
+
+    </header>
+    <div class="block-50"></div>
+    <div class="block-20"></div>
+
+    
+<div class="content">
+        <div class="home-page">
+            <section id="home-page">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 home-title">
+                        <h2 class="text-white">
+                                    <strong>Portal Peer-to-Peer Financing Berbasis Syariah</strong>
+                        </h2>
+                        <p class="text-white">Untuk pengembangan dana yang lebih berkah kami menghadirkan portal Peer to Peer Financing berbasis syariah fokus
+                        kepada industri pariwisata halal khususnya umroh dan haji.</p>
+                        <p class="text-white">Dapatkan bagi hasil yang lebih tinggi dengan memberikan pembiayaan pada sektor usaha dengan risiko yang
+                        lebih terukur.</p>
+                        <p class="text-white">Dapatkan pembiayaan untuk modal kerja penyelenggara umrah dan haji dengan cara yang lebih mudah serta
+                        cepat.</p>
+                    <p class="home-detail">
+                        <a href="/how-it-works">Lihat selengkapnya..</a>
+                    </p>
+                    </div>
+
+                    <div class="col-md-8 home-btn">
+                        <div class="col-xs-12 col-sm-6 mb-5">
+                                <a href="/auth/register/lender" class="btn-maslahah orange block has-shadow">Berikan Pembiayaan</a>
+                            </div>
+                            <div class="col-xs-12 col-sm-6">
+                                <a href="/auth/register/borrower" class="btn-maslahah blue block has-shadow">Ajukan Pembiayaan</a>
+                            </div>
+                        </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <div class="home-paralax-wrapper">
+<section class="page-section-why" id="advantage1">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <h2 class="text-center mt-0"><strong>Mengapa <span class="text-blue">mengajukan pembiayaan</span>
+              <br>di Bsalam?</strong></h2>
+          <hr class="divider my-4 mb-100">
+        </div>
+      </div>
+
+      <div class="row text-center mt-5">
+        <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="feature-item feature-bg-box mb-100">
+            <div class="icon">
+                <img src="/assets/icon-syaria-92e2f3c49fa8bfe0ea4a71afb2edbad0bed3c64d72de6105c874365982e388a9.png" alt="bsalam syariah" width="70">
+            </div>
+            <div class="title text-capitalize mb-40">
+              <h4>Syariah</h4>
+            </div>
+            <div class="desc">
+              Sesuai dengan syariah untuk transaksi dan hasil yang lebih berkah
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="feature-item feature-bg-box mb-100">
+            <div class="icon">
+                          <i class="fas fa-4x fa fa-clock text-blue"></i>
+              
+                          
+            </div>
+            <div class="title text-capitalize mb-40">
+              <h4>Proses Cepat</h4>
+            </div>
+            <div class="desc">
+              Proses pengajuan secara online dan diproses oleh tenaga berpengalaman dibidang
+              pembiayaan modal kerja umroh dan haji kepada PPIU dan PIHK
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="feature-item feature-bg-box mb-100">
+            <div class="icon">
+                            <img src="/assets/icons8-terms-and-conditions-100-ca2fc2a28f5d2e64eac85aea5ab063971bd86ef3124ce1c639b7b59c0d98f4b5.png" alt="bsalam syarat mudah" width="60">
+            
+            </div>
+            <div class="title text-capitalize mb-40">
+              <h4>Syarat Mudah</h4>
+            </div>
+            <div class="desc">
+              Skema dan syarat pembiayaan telah disesuaikan dengan kebutuhan PPIU dan PIHK
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="feature-item feature-bg-box mb-100">
+            <div class="icon">
+                          <i class="fas fa-4x fa-balance-scale text-blue"></i>
+                          
+            </div>
+            <div class="title text-capitalize mb-40">
+              <h4>Bagi hasil adil</h4>
+            </div>
+            <div class="desc">
+              Tingkat bagi hasil yang bersaing dan terjangkau
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+
+<section class="page-section-why2" id="advantage2">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <h2 class="text-center mt-0"><strong>Mengapa <span class="text-orange"> mengembangkan dana </span>
+              <br>dengan menyalurkan pembiayaan melalui Bsalam?</strong></h2>
+          <hr class="divider-orange my-4 mb-100">
+        </div>
+      </div>
+
+      <div class="row text-center mt-5">
+        <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="feature-item-orange feature-bg-box-orange mb-100">
+            <div class="icon">
+            <img src="/assets/icon-syaria3-879055fcdbbbc045da98b00fa1bb51294002441742e9b8bd6d793b5fc1e4ee14.png" alt="bsalam syariah" width="70">              
+            </div>
+            <div class="title text-capitalize mb-40">
+              <h4>Syariah</h4>
+            </div>
+            <div class="desc">
+              Sesuai dengan syariah untuk transaksi dan hasil yang lebih berkah
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="feature-item-orange feature-bg-box-orange mb-100">
+            <div class="icon">
+             <i class="fas fa-4x fa-tachometer-alt text-orange"></i>
+              
+            </div>
+            <div class="title text-capitalize mb-40">
+              <h4>Risiko Lebih Terukur</h4>
+            </div>
+            <div class="desc">
+              Proses pengajuan secara online dan diproses oleh tenaga berpengalaman dibidang
+              pembiayaan modal kerja umroh dan haji kepada PPIU dan PIHK
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="feature-item-orange feature-bg-box-orange mb-100">
+            <div class="icon">
+                          <i class="fas fa-4x fa-balance-scale text-orange"></i>
+             
+
+            </div>
+            <div class="title text-capitalize mb-40">
+              <h4>Bagi hasil adil</h4>
+            </div>
+            <div class="desc">
+              Tingkat bagi hasil yang bersaing dan terjangkau
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-6 col-xs-12">
+          <div class="feature-item-orange feature-bg-box-orange mb-100">
+            <div class="icon">
+                          <i class="fas fa-4x fa fa-clock text-orange"></i>
+            
+             
+            </div>
+            <div class="title text-capitalize mb-40">
+              <h4>Proses Mudah dan Cepat</h4>
+            </div>
+            <div class="desc">
+              Proses secara online dan diproses oleh tenaga berpengalaman dibidang pembiayaan modal kerja umroh dan haji
+              kepada PPIU dan PIHK
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+        <section class="why-borrower">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 text-center">
+                        <h2>
+
+                            <strong>Simulasikan pemberi pembiayaan atau penerima pembiayaan</strong>
+                        </h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="card-project-simulation mt-25">
+                            <div role="tabpanel" class="tabpanel-responsive">
+                                <!-- Nav tabs -->
+                                <ul class="nav nav-tabs nav-justified" role="tablist">
+                                    <li role="presentation" class="active">
+                                        <a href="#home" aria-controls="home" role="tab" data-toggle="tab">Pemberi Pembiayaan</a>
+                                    </li>
+                                    <li role="presentation">
+                                        <a href="#tab" aria-controls="tab" role="tab" data-toggle="tab">Penerima Pembiayaan</a>
+                                    </li>
+                                </ul>
+                            
+                                <!-- Tab panes -->
+                                <div class="tab-content">
+                                    <div role="tabpanel" class="tab-pane active" id="home">
+
+                                        <form method="POST" role="form" class="mt-25">
+                                            <div class="form-group form-maslahah">
+                                                <label for="">Jumlah Pembiayaan</label>
+                                                <div class="input-group">
+                                                  <div class="input-group-addon">Rp</div>
+                                                  <input type="text" class="form-control number" id="lender-amount">
+                                                </div>
+                                            </div>
+                                            <div class="form-group form-maslahah">
+                                                <label for="">Jangka Waktu</label>
+                                                <div class="input-group">
+                                                  <input type="text" class="form-control number" id="lender-loan-days">
+                                                  <div class="input-group-addon">Hari</div>
+                                                </div>
+                                            </div>
+                                            <div class="form-group form-maslahah">
+                                                <label for="">Risiko</label>
+                                                <select class="form-control" id="lender-risk-rating">
+                                                  <option value="16">Risiko Sangat Rendah</option>
+                                                  <option value="17">Risiko Rendah</option>
+                                                  <option value="18">Risiko Sedang</option>
+                                                </select>
+                                            </div>
+                                            <button type="submit" id="btn-simulation-lender" class="btn btn-maslahah blue btn-block mt-25">Hitung</button>
+                                        </form>
+                                    </div>
+                                    <div role="tabpanel" class="tab-pane" id="tab">
+                                         <form method="POST" role="form" class="mt-25">
+                                           <div class="form-group form-maslahah">
+                                             <label for="">Jumlah Penerimaan Pembiayaan</label>
+                                             <div class="input-group">
+                                               <div class="input-group-addon">Rp</div>
+                                               <input type="text" class="form-control number" id="borrower-amount">
+                                             </div>
+                                           </div>
+                                           <div class="form-group form-maslahah">
+                                             <label for="">Jangka Waktu</label>
+                                             <div class="input-group">
+                                               <input type="text" class="form-control number" id="borrower-loan-days">
+                                               <div class="input-group-addon">Hari</div>
+                                             </div>
+                                           </div>
+                                           <div class="form-group form-maslahah">
+                                             <label for="">Risiko</label>
+                                             <select class="form-control" id="borrower-risk-rating">
+                                               <option value="16">Risiko Sangat Rendah</option>
+                                               <option value="17">Risiko Rendah</option>
+                                               <option value="18">Risiko Sedang</option>
+                                             </select>
+                                           </div>
+                                            <button type="submit" id="btn-simulation-borrower" class="btn btn-maslahah blue btn-block mt-25">Hitung</button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                    <div class="card-projection" style="margin-top:25px;">
+                        
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <div class="title-projection">
+                                        <h4 class="text-center text-white" style="font-weight:bold">Simulasi Bagi Hasil</h4>
+                                    </div>
+                                </div>
+                            </div>
+    
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h4 class="text-center" style="margin-top:20px">Jumlah Pembiayaan</h4>
+                                </div>
+                            </div>
+                            <div class="result" id="simulation-projection">Rp. 0</div>
+                            <div class="row" style="margin-top:40px;margin-bottom:20px;">
+                                <div class="col-md-8">
+                                    <span style="font-weight:bold">Jangka Waktu          :</span>
+                                </div>
+                                 <div class="col-md-4">
+                                    <span class="result" id="term-projection" > Hari</span>
+                                </div>
+                            </div>
+                            <div class="row" style="margin-bottom:20px;"> 
+                                <div class="col-md-8">
+                                    <span style="font-weight:bold">Tingkat Resiko    :</span>
+                                </div>
+                                 <div class="col-md-4">
+                                    <span class="result" id="risk-projection" > %</span>
+                                </div>
+                            </div>  
+                            <div class="row" style="margin-bottom:20px;">
+                                <div class="col-md-8">
+                                    <span style="font-weight:bold">Akad    :</span>
+                                </div>
+                                 <div class="col-md-4">
+                                    <span class="result" id="risk-projection" > Musyarakah</span>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <h4 class="text-center">Proyeksi Bagi Hasil</h4>
+                                    <div class="result" id="simulation-result">Rp. 0</div>
+
+                                </div>
+                            </div>  
+
+                        </div>
+
+                    </div>
+                    
+
+                </div>
+            </div>
+        </section>
+        <section class="cta-register">
+            <div class="overlay"></div>
+            <div class="cta-register-text text-center mt-50">
+                <h2>
+                    <strong>Tertarik untuk menggunakan Bsalam?</strong>
+                </h2>
+                <div class="btn-wrapper mt-50">
+                    <a href="/auth/register/lender" class="btn btn-maslahah orange has-shadow">Daftar Sebagai Pemberi Pembiayaan</a>
+                    <a href="/auth/register/borrower" class="btn btn-maslahah blue has-shadow">Daftar Sebagai Penerima Pembiayaan</a>
+                </div>
+            </div>
+        </section>
+    <section class="statistic">
+            <div class="container">
+                <div class="col-md-12">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="col-md-6">
+                                <img src="/assets/stat2-91d2fc8261e8e1931628f43bbd3674a4b2cc4b716a8e3e046fe290756f6e6218.png" alt="Nilai Pembiayaan Tersalurkan bsalam" class="img-responsive" style="width:120px; height:120px; margin:0 auto">
+                            </div>
+                            <div class="col-md-6">
+                                <div class="row">
+                                    <div class="stat-value">
+                                        <span>Rp.</span>
+                                        <span style="font-size:30px;">
+                                            6 Miliar
+                                        </span>
+
+                                    </div>
+                                    <div class="stat-title">Nilai Pembiayaan Tersalurkan</div>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="col-md-6">
+                            <div class="col-md-6">
+                                <img src="/assets/stat12-9a1af5a1ec734091ae65d9483efb4cee47040cae27265bf94fd66e4f8dbd7752.png" alt="Total Jamaah Yg Berangkat" class="img-responsive" style="width:120px; height:120px; margin:0 auto">
+                            </div>
+                            <div class="col-md-6">
+                                <div class="row">
+                                    <div class="stat-value">
+                                        <span></span>635
+                                        <span></span>
+                                    </div>
+                                    <div class="stat-title">Total Jamaah Terlayani</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="col-md-6">
+                                <img src="/assets/stat14-363956ec8840d9f6f1b3d00c8ebb22720bfbf9ec7be09a096e3250bc03de060d.png" alt="Jumlah Pemberi Pembiayan Terdaftar" class="img-responsive" style="width:120px; height:120px; margin:0 auto">
+                            </div>
+                            <div class="col-md-6">
+                                <div class="row">
+                                    <div class="stat-value">
+                                        <span></span>23
+                                        <span></span>
+                                    </div>
+                                    <div class="stat-title">Jumlah Pemberi Pembiayan Terdaftar</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="col-md-6">
+                                <img src="/assets/stat13-aae26ad9cc4eda86b9d3925c86c7902e3f545e93b7108ea25729c4c02261ffd6.png" alt="Jumlah Penerima Pembiayaan Terdaftar" class="img-responsive" style="width:120px; height:120px; margin:0 auto">
+                            </div>
+                            <div class="col-md-6">
+                                <div class="row">
+                                    <div class="stat-value">
+                                        <span></span>3
+                                        <span></span>
+                                    </div>
+                                    <div class="stat-title">Jumlah Penerima Pembiayaan Terdaftar</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> 
+    </div>
+</div>
+
+<script type="text/javascript" charset="utf-8">
+    var x = [];
+    function createCountDown(elementId, date) {
+        // Set the date we're counting down to
+        var countDownDate = new Date(date.replace(/-/g, "/")).getTime();
+
+        // Update the count down every 1 second
+        x = setInterval(function() {
+
+            // Get todays date and time
+            var now = new Date().getTime();
+
+            // Find the distance between now an the count down date
+            var distance = countDownDate - now;
+
+            // Time calculations for days, hours, minutes and seconds
+            var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Display the result in the element with id="demo"
+            if ($('#' + elementId).length) {
+                $('#' + elementId).html("<span class='text-green'>" + days + "</span>" + " H " + "<span class='text-green'>" + hours + "</span>" + " J " + "<span class='text-green'>" + minutes + "</span>" + " M " + "<span class='text-green'>" + seconds + "</span>" + " D")
+            }
+            $('#' + elementId).parent().parent().parent().attr("data-status", "open");
+            
+
+            // If the count down is finished, write some text
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById(elementId).innerHTML = "CLOSE";
+                $('#' + elementId).parent().parent().parent().attr("data-status", "close");
+                
+            }
+        }, 1000);
+    }
+
+
+
+    $(document).ready(function(){
+        var rupiah = document.getElementById('lender-amount');
+            rupiah.addEventListener('keyup', function(e){
+                // tambahkan 'Rp.' pada saat form di ketik
+                // gunakan fungsi formatRupiah() untuk mengubah angka yang di ketik menjadi format angka
+                rupiah.value = formatRupiah(this.value, 'Rp. ');
+         
+            });
+    });
+
+    $(document).ready(function(){
+        var rupiah = document.getElementById('borrower-amount');
+            rupiah.addEventListener('keyup', function(e){
+                // tambahkan 'Rp.' pada saat form di ketik
+                // gunakan fungsi formatRupiah() untuk mengubah angka yang di ketik menjadi format angka
+                rupiah.value = formatRupiah(this.value, 'Rp. ');
+         
+            });
+    });
+
+    function formatRupiah(angka, prefix){
+			var number_string = angka.replace(/[^,\d]/g, '').toString(),
+			split   		= number_string.split(','),
+			sisa     		= split[0].length % 3,
+			rupiah     		= split[0].substr(0, sisa),
+			ribuan     		= split[0].substr(sisa).match(/\d{3}/gi);
+            
+			// tambahkan titik jika yang di input sudah menjadi angka ribuan
+			if(ribuan){
+				separator = sisa ? '.' : '';
+				rupiah += separator + ribuan.join('.');
+			}
+
+			rupiah = split[1] != undefined ? rupiah + ',' + split[1] : rupiah;
+			return rupiah;
+	}
+
+    $(document).ready(function () {
+        $('.card-project').click(function () {
+                var url = window.location.href + "auth/login";
+                window.location = url;
+        });
+    });
+
+    $(document).ready(function () {
+        $("#btn-simulation-lender").click(function (e) {
+            e.preventDefault();
+            if($("#lender-amount").val() != "" && $("#lender-loan-days").val() != "") {
+                var amount = $("#lender-amount").val().replace(/[^,\d]/g, '').toString();
+                var result = (amount * ($("#lender-risk-rating").val() / 100.0) * $("#lender-loan-days").val() / 360);
+                $("#simulation-result").text("Rp. " + formatMoney(parseInt(result).toString()));
+                $("#simulation-projection").text("Rp. " + formatMoney(parseInt(amount).toString()));
+                $("#term-projection").text($("#lender-loan-days").val() + " Hari");
+                $("#risk-projection").text($("#lender-risk-rating").val()+ " %");
+                var description = "Hasil simulasi pemberian pembiayaan dengan jumlah Rp " + formatMoney($("#lender-amount").val()) + ", jangka waktu pembiayaan " + $("#lender-loan-days").val() + " hari, dan " + $("#lender-risk-rating option:selected").text() + " proyeksi bagi hasil Anda adalah sebesar Rp. " + formatMoney(parseInt(result).toString());
+                $("#simulation-description").text(description);
+            }
+        });
+
+        $("#btn-simulation-borrower").click(function (e) {
+            e.preventDefault();
+            if($("#borrower-amount").val() != "" && $("#borrower-loan-days").val() != "") {
+                var amount = $("#borrower-amount").val().replace(/[^,\d]/g, '').toString();
+                var result = (amount * ($("#borrower-risk-rating").val() / 100.0) * $("#borrower-loan-days").val() / 360);
+                $("#simulation-result").text("Rp " + formatMoney(parseInt(result).toString()));
+                $("#simulation-result").text("Rp. " + formatMoney(parseInt(result).toString()));
+                $("#simulation-projection").text("Rp. " + formatMoney(parseInt(amount).toString()));
+                $("#term-projection").text($("#lender-loan-days").val() + " Hari");
+                $("#risk-projection").text($("#lender-risk-rating").val()+ " %");
+                var description = "Hasil simulasi penerimaan pembiayaan dengan jumlah Rp " + formatMoney($("#borrower-amount").val()) + ", jangka waktu pembiayaan " + $("#borrower-loan-days").val() + "hari, dan " + $("#borrower-risk-rating option:selected").text() + " proyeksi bagi hasil yang harus Anda berikan adalah sebesar Rp " + formatMoney(parseInt(result).toString());
+                $("#simulation-description").text(description);
+            }
+        });
+    });
+</script>
+
+
+    <footer class="footer">
+      <div class="container">
+          <div class="row">
+              <div class="col-md-12">
+                  <div class="col-md-4">
+<!--                      <h3>-->
+<!--                          <strong>Bergabung dengan milis kami untuk mendapatkan info & penawaran terbaru dari bsalam</strong>-->
+<!--                      </h3>-->
+<!--                      <form action="" method="POST" class="form-inline mt-25" role="form">-->
+<!--                          <div class="form-group">-->
+<!--                              <input type="email" class="form-control" id="" placeholder="Alamat email Anda">-->
+<!--                          </div>-->
+
+<!--                          <button type="submit" class="btn btn-primary">Submit</button>-->
+<!--                      </form>-->
+                      <h3>
+                          <strong>Ikuti Kami</strong>
+                      </h3>
+                      <img src="/assets/facebook-e55869541d8d62428b5dbe5b9fb103a5f6d4279d92d501ffefc6933f09327c42.png" width="35px">
+                      <img src="/assets/twitter-c65bbe7e278afea762b40363a4bcdc29301b63057d4ec21e0e9ba90e6c751783.png" width="35px">
+                      <a href="https://www.instagram.com/bsalam.id/" target="_blank"><img src="/assets/instagram-e03bf9f7b50b42f0d390d3949d1202a69e0f0193e69326b83cf51e2abb7c988d.png" width="35px"></a>
+                      <img src="/assets/youtube-87f22b4839be51ff0db3f4a36971a541d8775486441207fa64bdb97948700a3f.png" width="35px">
+                  </div>
+                  <div class="col-md-3">
+                      <h3>
+                          <strong>Bantuan</strong>
+                      </h3>
+                      <hr>
+                      <ul class="footer-menu">
+                          <li>
+                              <a href="/about-us">Tentang Kami</a>
+                          </li>
+<!--                          <li>-->
+<!--                          </li>-->
+                          <li>
+                              <a href="/how-it-works">Cara Kerja</a>
+                          </li>
+                          <li>
+                              <a href="/terms">Syarat &amp; Ketentuan</a>
+                          </li>
+                          <li>
+                              <a href="/privacy-policy">Kebijakan Privasi</a>
+                          </li>
+                          <li>
+                              <a href="/faq">FAQ</a>
+                          </li>
+                          <li>
+                              <a href="/contact-us">Hubungi Kami</a>
+                          </li>
+                      </ul>
+                  </div>
+                  <div class="col-md-4">
+                      <h3>
+                          <strong>Hubungi</strong>
+                      </h3>
+                      <hr>
+                      <p> Operasional dan Layanan
+                      <p>Jam 09.00 s.d. 16.00 WIB
+                      <br>(021) 295-698-67 | info@bsalam.id</p>
+                      <p>Graha MIR Ground Floor
+                          <br> Jl. Pemuda No 9 Rawamangun
+                          <br> Jakarta Timur 13220 DKI Jakarta
+                          <br> Indonesia
+                      </p>
+                  </div>
+              </div>
+          </div>
+          <div class="row" style="margin-top:30px">
+            <div class="col">
+                  <p class="text-center">PT Maslahat Indonesia Mandiri<br>
+                  Menara MTH Lantai 15<br>
+                  Jl. Letjen M.T Haryono No. Kav 23 Tebet<br>
+                  Jakarta Selatan 12820 DKI Jakarta <br>
+                  Indonesia
+                  </p>
+            </div>
+          </div>
+          <div class="row">
+              <div class="col-md-12">
+                  <br>
+                  <hr class="mx-auto">
+
+                  <ol style="padding-left: 0">
+                    <div class="row">
+                      <div class="col-md-12">
+                      <h4>PERHATIAN:</h4>
+                    <div class="col-md-6">
+
+                    <li class="text-justify">Layanan Pembiayaan Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pembiayaan dengan Penerima Pembiayaan, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                    <li class="text-justify">Resiko Pembiayaan atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan Pembiayaan ditanggung sepenuhnya oleh Pemberi Pembiayaan. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas resiko gagal bayar dan kerugian tersebut.</li>
+                    <li class="text-justify">Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pembiayaan dan/atau Penerima Pembiayaan) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ('Pemanfaatan Data') pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                    <li class="text-justify">Pemberi Pembiayaan yang belum memiliki pengetahuan dan pengalaman Pembiayaan, disarankan untuk tidak menggunakan layanan ini.</li>
+
+                      <li class="text-justify">Penerima Pembiayaan harus mempertimbangkan tingkat biaya bagi hasil pembiayaan dan biaya lainnya sesuai dengan kemampuan dalam melunasi pembiayaan</li>
+                  </div>
+                  <div class="col-md-6">
+                  
+                    <li class="text-justify">Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+                    <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pembiayaan atau Penerima Pembiayaan</li>
+                    <li class="text-justify">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan,tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna,baik Pemberi Pembiayaan maupun Penerima Pembiayaan (baik karena kesengajaan atau kelalaian Pengguna)terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pembiayaan dan/atau Penerima Pembiayaan</li>
+                    <li class="text-justify">Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara,Pemberi Pembiayaan dan/atau Penerima Pembiayaan wajib dilakukan melalui escrow account dan virtual account sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata</li>
+                  </div>
+                </div>
+                </div>
+                  <br> 
+                  <p class="text-justify">PT Maslahat Indonesia Mandiri ("Bsalam") telah terdaftar di Otoritas Jasa Keuangan ("OJK") sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi sehingga pelaksanaan kegiatan usahanya akan diawasi secara ketat oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi.</p>
+                  </ol>
+                  <br> 
+
+              </div>
+          </div>
+      </div>
+      <div class="copyright text-center">
+          Copyright PT Maslahat Indonesia Mandiri
+          <i class="fa fa-copyright"></i> 2018
+      </div>
+    </footer>
+  </%>
+
+<!--<div class="modal fade" id="bsalam-notice-ojk" style="display: block; padding-right: 15px;">
+  <div class="modal-dialog">
+    <div class="modal-content">
+        <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+            <h4 class="modal-title">Pemberitahuan</h4>
+        </div>
+
+        <div class="modal-body">
+            <p><a href="bsalam.id">bsalam.id</a> saat ini sedang dalam proses pendaftaran sesuai POJK No.77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan akan beroperasional setelah terdaftar pada Otoritas Jasa Keuangan.</p>
+        </div>
+        
+        <div class="modal-footer">
+            <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+    </div>
+  </div>
+</div>-->
+
+
+
+  <script type="text/javascript" charset="utf-8">
+        $(document).ready(function(){
+          $("a").tooltip();
+      });
+      $(".owl-carousel").owlCarousel({
+          items: 1,
+          animateOut: 'slideOutUp',
+          animateIn: 'slideInUp',
+          margin: 80,
+          mouseDrag: false,
+          touchDrag: false,
+          loop: true,
+      });
+
+        // var isO1 = getCookie('o1') === 'true' ? true : false;
+
+        // if(!isO1) {
+        //     setCookie('o1', 'true', 1, '/', '', '');
+        //     // $('#bsalam-notice-ojk').modal('show');;
+        //     $('#bsalam-notice-ojk').addClass('in');
+        // } else {
+        //     $('#bsalam-notice-ojk').css('display', 'none');
+        // }
+        
+
+        function setCookie(name, value, expires, path, domain, secure) {
+            var today = new Date();
+            today.setTime(today.getTime());
+            if (expires) {
+                // expires = expires * 1000 * 60 * 60 * 24; // per day
+                expires = expires * 1000 * 60; // per minutes
+            }
+            var expires_date = new Date(today.getTime() + (expires));
+            document.cookie = name + '=' + escape(value) +
+                ((expires) ? ';expires=' + expires_date.toGMTString() : '') + //expires.toGMTString()
+                ((path) ? ';path=' + path : '') +
+                ((domain) ? ';domain=' + domain : '') +
+                ((secure) ? ';secure' : '');
+        }
+
+        function getCookie(name) {
+            var start = document.cookie.indexOf(name + "=");
+            var len = start + name.length + 1;
+            if ((!start) &&
+                (name != document.cookie.substring(0, name.length))) {
+                return null;
+            }
+            if (start == -1) return null;
+            var end = document.cookie.indexOf(';', len);
+            if (end == -1) end = document.cookie.length;
+            return unescape(document.cookie.substring(len, end));
+        }
+  </script>
+</body>
+
+</html>

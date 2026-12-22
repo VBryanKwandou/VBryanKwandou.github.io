@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html class="no-js">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>Findaya</title>
+  <link rel="shortcut icon" type="image/png" href="static/favicon/favicon.ico" />
+  <meta name="msapplication-TileColor" content="#2B7F61">
+  <meta name="msapplication-TileImage" content="/static/favicon/favicon.ico">
+  <meta name="theme-color" content="#2B7F61">
+
+
+
+  <link href="static/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/v4/main.css">
+  <link rel="stylesheet" href="static/css/navbar.css">
+  <style type="text/css">
+    /* latin */
+    @font-face {
+      font-family: 'Lato';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url("static/fonts/lato/Lato-Regular.woff2") format('woff2'), url("static/fonts/lato/Lato-Regular.woff") format("woff"), url("https://www.findaya.co.id/static/fonts/lato/Lato-Regular.otf") format("opentype");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+      font-family: 'Lato';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url("static/fonts/lato/Lato-Bold.woff2") format('woff2'), url("static/fonts/lato/Lato-Bold.woff") format("woff"), url("https://www.findaya.co.id/static/fonts/lato/Lato-Bold.otf") format("opentype");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    @font-face {
+      font-family: "gojekicon";
+      src: url('static/fonts/gojekicon/gojekicon.eot@ry4xn2');
+      src: url('static/fonts/gojekicon/gojekicon.woff2@ry4xn2') format("woff2"), url('static/fonts/gojekicon/gojekicon.eot@ry4xn2') format("embedded-opentype"), url('static/fonts/gojekicon/gojekicon.ttf@ry4xn2') format("truetype"), url('static/fonts/gojekicon/gojekicon.woff@ry4xn2') format("woff"), url('static/fonts/gojekicon/gojekicon.svg@ry4xn2') format("svg");
+      font-display: swap;
+      font-weight: 400;
+      font-style: normal
+    }
+
+    .fa,
+    .fas {
+      font-family: 'Font Awesome 5 Free' !important;
+    }
+  </style>
+
+
+
+
+  <script src="static/js/v4/bootstrap.min.js" type="text/javascript"></script>
+
+  <script src="script/tkb-fetcher.js"></script>
+  <script src="script/disclaimer-modal.js"></script>
+  <!-- OneTrust Cookies Consent Notice start for findaya.co.id -->
+
+  <script src="https://cdn-apac.onetrust.com/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8"
+    data-domain-script="979e82d4-fd9b-4896-8231-a2695caf481a"></script>
+  <script type="text/javascript">
+    function OptanonWrapper() { }
+  </script>
+  <!-- OneTrust Cookies Consent Notice end for findaya.co.id -->
+</head>
+
+<body>
+
+
+
+
+  <header class="c-header c-header--findaya" style="position: sticky;">
+    <div class="container" style="position: relative;">
+    <div class="container px-2">
+      <div class="row align-items-center c-header__menu">
+        <div class="col adjustMaxWidth">
+          <a href="index.html">
+            <picture class="c-header__logo">
+              <source srcset="./static/img/findaya-logo.png" type="image/png">
+              <img src="./static/img/findaya-logo.png">
+            </picture>
+          </a>
+          <div class="col-auto menu-highlight tkb-navbar-container-mobile u-hide--desktop" id="popover-navbar-trigger__responsive">
+            <div class="tkb-navbar-container-slider">
+              <div class="tkb-navbar-container-wrapper" id="tkb-navbar-container-wrapper__responsive">
+                <div class="menu-highlight tkb-navbar-element id-current-value" id="current-responsive"></div>
+                <div class="menu-highlight tkb-navbar-element id-special-mention-value" id="special-mention-responsive"></div>
+                <div class="menu-highlight tkb-navbar-element id-sub-standard-value" id="sub-standard-responsive"></div>
+                <div class="menu-highlight tkb-navbar-element id-default-value" id="default-responsive"></div>
+                <div class="menu-highlight tkb-navbar-element id-doubtful-value" id="doubtful-responsive"></div>
+              </div>
+            </div>
+            <div class="popover-navbar-container" id="popover-navbar__responsive">
+              <div class="popover-element">
+                <p class="popover-element-title"><b>Total Akumulasi Pinjaman Sejak Berdiri:</b></p>
+                <p class="popover-element-subtitle id-total-loan-disbursed-value"></p>
+              </div>
+              <div class="popover-element">
+                <p class="popover-element-title"><b>Total Akumulasi Pinjaman Sepanjang Tahun Berjalan:</b></p>
+                <p class="popover-element-subtitle id-total-loan-disbursed-ytd-value"></p>
+              </div>
+              <div class="popover-element">
+                <p class="popover-element-title"><b>Total Outstanding Pinjaman:</b></p>
+                <p class="popover-element-subtitle id-total-outstanding-value"></p>
+              </div>
+              <div class="popover-element">
+                <p class="popover-element-title"><b>Jumlah Akumulasi Borrower</b></p>
+                <ul class="popover-sub-element-container">
+                  <li class="popover-sub-element"><b>Total Borrower: </b><span class="id-unique-total-borrower-value"></span></li>
+                  <li class="popover-sub-element"><b>Individual: </b><span class="id-unique-individual-borrower-value"></span></li>
+                  <li class="popover-sub-element"><b>Badan Hukum: </b><span class="id-unique-company-borrower-value"></span></li>
+                </ul>
+              </div>
+              <div class="popover-element">
+                <p class="popover-element-title"><b>Jumlah Borrower Aktif</b></p>
+                <ul class="popover-sub-element-container">
+                  <li class="popover-sub-element"><b>Total Borrower Aktif: </b><span class="id-active-total-borrower-value"></span></li>
+                  <li class="popover-sub-element"><b>Individual: </b><span class="id-active-individual-borrower-value"></span></li>
+                  <li class="popover-sub-element"><b>Badan Hukum: </b><span class="id-active-entity-borrower-value"></span></li>
+                </ul>
+              </div>
+              <div class="popover-element">
+                <p class="popover-element-title"><b>Jumlah Lender Aktif:</b></p>
+                <p class="popover-element-subtitle id-active-channel-partner-value"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col u-hide--tablet">
+          <div class="row c-header__link d-flex justify-content-end">
+            <div class="col-auto">
+              <a href="tentang/index.html" class="">Tentang</a>
+            </div>
+
+              <div class="col-auto">
+                <a href="keterbukaan/index.html" class="">Publikasi</a>
+              </div>
+
+            <div class="col-auto">
+              <a href="kontak/index.html">Hubungi Kami</a>
+            </div>
+            <div class="col-auto navbar-menu" id="popover-navbar-trigger">
+              <div class="col-auto tkb-navbar-container">
+                <div class="tkb-navbar-container-wrapper" id="tkb-navbar-container-wrapper">
+                  <div class="menu-highlight tkb-navbar-element tkb-slider-element id-current-value"></div>
+                  <div class="menu-highlight tkb-navbar-element tkb-slider-element id-special-mention-value"></div>
+                  <div class="menu-highlight tkb-navbar-element tkb-slider-element id-sub-standard-value"></div>
+                  <div class="menu-highlight tkb-navbar-element tkb-slider-element id-doubtful-value"></div>
+                  <div class="menu-highlight tkb-navbar-element tkb-slider-element id-default-value"></div>
+                </div>
+              </div>
+              <div class="popover-navbar-container" id="popover-navbar">
+                <div class="popover-element">
+                  <p class="popover-element-title"><b>Total Akumulasi Pinjaman Sejak Berdiri:</b></p>
+                  <p class="popover-element-subtitle id-total-loan-disbursed-value"></p>
+                </div>
+                <div class="popover-element">
+                  <p class="popover-element-title"><b>Total Akumulasi Pinjaman Sepanjang Tahun Berjalan:</b></p>
+                  <p class="popover-element-subtitle id-total-loan-disbursed-ytd-value"></p>
+                </div>
+                <div class="popover-element">
+                  <p class="popover-element-title"><b>Total Outstanding Pinjaman:</b></p>
+                  <p class="popover-element-subtitle id-total-outstanding-value"></p>
+                </div>
+                <div class="popover-element">
+                  <p class="popover-element-title"><b>Jumlah Akumulasi Borrower</b></p>
+                  <ul class="popover-sub-element-container">
+                    <li class="popover-sub-element"><b>Total Borrower: </b><span class="id-unique-total-borrower-value"></span></li>
+                    <li class="popover-sub-element"><b>Individual: </b><span class="id-unique-individual-borrower-value"></span></li>
+                    <li class="popover-sub-element"><b>Badan Hukum: </b><span class="id-unique-company-borrower-value"></span></li>
+                  </ul>
+                </div>
+                <div class="popover-element">
+                  <p class="popover-element-title"><b>Jumlah Borrower Aktif</b></p>
+                  <ul class="popover-sub-element-container">
+                    <li class="popover-sub-element"><b>Total Borrower Aktif: </b><span class="id-active-total-borrower-value"></span></li>
+                    <li class="popover-sub-element"><b>Individual: </b><span class="id-active-individual-borrower-value"></span></li>
+                    <li class="popover-sub-element"><b>Badan Hukum: </b><span class="id-active-entity-borrower-value"></span></li>
+                  </ul>
+                </div>
+                <div class="popover-element">
+                  <p class="popover-element-title"><b>Jumlah Lender Aktif:</b></p>
+                  <p class="popover-element-subtitle id-active-channel-partner-value"></p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="hamburger__menu-button" class="u-hide--desktop c-nav-findaya__hamburger">
+      <div id="hamburger__line-1" class="c-nav-findaya__hamburger__line-1"></div>
+      <div id="hamburger__line-2" class="c-nav-findaya__hamburger__line-2"></div>
+      <div id="hamburger__line-3" class="c-nav-findaya__hamburger__line-3"></div>
+    </div>
+    <div class="c-header--findaya__nav-mobile u-hide--desktop" id="nav-findaya-mobile">
+      <div class="row">
+        <ul id="c-sec-nav-mobile" class="c-secondary-navbar-mobile__list-wrapper col-11 mx-auto">
+          <li class="c-secondary-navbar-mobile__list col-auto active">
+            <a href="tentang/index.html" class="col-12 ">Tentang</a>
+          </li>
+
+          <li class="c-secondary-navbar-mobile__list col-auto">
+            <a href="keterbukaan/index.html" class="col-12 ">Publikasi</a>
+          </li>
+
+          <li class="c-secondary-navbar-mobile__list col-auto">
+            <a href="kontak/index.html" class="col-12">Hubungi Kami</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    </div>
+  </header>
+
+
+  <main class="component-wrapper-home">
+
+    <style>
+      @media screen and (min-width:769px) {
+        .o-row--slider__col-2:nth-child(2n) {
+          margin-right: 0
+        }
+      }
+    </style>
+
+
+
+
+    <section id="component-hero" class="c-section c-banner-slider">
+      <div class="row js-slider-banner" data-slider-dot="true" data-slider-arrow="false">
+
+        <div class="col c-banner-slider--hero__wrapper">
+          <div class="container">
+            <picture>
+              <source srcset="./media/item_image/HomeBanner_desktop.jpg" media="(max-width: 768px)">
+              <source srcset="./media/item_image/HomeBanner_desktop.jpg" media="(min-width: 769px)">
+              <img src="./media/item_image/HomeBanner_desktop.jpg" alt="Findaya">
+            </picture>
+            <div class="container">
+              <div class="c-hero--banner-full__content c-hero--banner-full__content--text-hide">
+                <div class="row">
+                  <div class="col-12 col-md-6 px-2 px-md-0">
+                    <h1>
+                      Findaya
+                    </h1>
+                    <p>
+
+                    </p>
+                    <div class="c-hero--banner-full__content__action">
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <section class="container-fluid c-section c-information c-information--variant-3 c-information--theme-findaya">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-12 col-md-6 pr-md-2 mb-3 mb-md-0">
+
+            <img src="https://lelogama.go-jek.com/gojek/media/images/InformationCard_desktop.jpg"
+              srcset="https://lelogama.go-jek.com/gojek/media/images/InformationCard_desktop.jpg 3000w" class='col-12'>
+          </div>
+          <div class="col-12 col-md-6 pl-md-2">
+            <h2 class="title">
+              Apa itu Findaya?
+            </h2>
+            <p class="description">
+              PT Mapan Global Reksa (Findaya) adalah perusahaan Layanan Pendanaan Bersama Berbasis
+              Teknologi Informasi (LPBBTI) yang berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK).
+              Findaya memiliki misi untuk mewujudkan inklusi keuangan melalui penyaluran dana
+              pinjaman yang terpercaya, transparan dan bertanggung jawab kepada masyarakat
+              Indonesia, termasuk kelompok <span style="font-style: italic; margin-right: 2px;">unbanked</span> dan <span style="font-style: italic; margin-right: 2px;">underbanked</span>.
+            </p>
+            <div class="row col-12 c-information__action">
+              <a href="tentang/index.html" class="col col-md-auto">
+                <button class="btn btn--information">Selengkapnya</button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="c-section" id="section-layanan">
+      <div class="c-content-header container c-content-header__blog px-2 px-md-0 mb-md-5">
+        <h1 class="c-content-header__title">
+          Layanan
+        </h1>
+        <p class="c-content-header__description col-12 col-md-5 mx-auto">
+          <span></span>
+        </p>
+      </div>
+      <div class="container c-section--slider">
+        <div class="o-row o-row--slider mb-0 js-slider-services flex justify-content-between">
+          <div style="min-width: 45%; margin-right: 0px;" class="o-row--slider__col-3 mb-md-0">
+            <div class="c-card c-card--layanan p-2 pb-3 p-md-3" data-key="same-heights" data-height-id="12">
+              <div class="c-card--layanan__header mb-3">
+                <picture>
+                  <img src="media/item_image/GoPayPinjam-600x320.png" alt="banner-1">
+                </picture>
+              </div>
+              <div class="c-card--layanan__body d-flex flex-column flex-fill">
+                <h3 class="header mb-md-2 mb-1">GoPay Pinjam</h3>
+                <p class="description">
+                  GoPay Pinjam adalah layanan pinjaman tunai multiguna tanpa agunan oleh Findaya dengan  limit pinjaman hingga Rp 35.000.000,-, dan pilihan tenor pembayaran cicilan sampai 12 bulan yang dapat dilunasi  sebelum jatuh tempo. GoPay Pinjam tersedia di aplikasi Gojek, GoPay, dan Tokopedia.
+                  <br><br>
+                </p>
+
+                <p class="description d-flex flex-column justify-content-between flex-fill">
+              </div>
+            </div>
+          </div>
+
+          <div style="min-width: 45%; margin-right: 0px;" class="o-row--slider__col-3 mb-md-0">
+            <div class="c-card c-card--layanan p-2 pb-3 p-md-3" data-key="same-heights" data-height-id="12">
+              <div class="c-card--layanan__header mb-3">
+                <picture>
+                  <img src="media/item_image/GPM_V2.jpeg" alt="banner-1">
+                </picture>
+              </div>
+              <div class="c-card--layanan__body d-flex flex-column flex-fill">
+                <h3 class="header mb-md-2 mb-1">GoPay Pinjam Modal</h3>
+                <p class="description">
+                  GoPay Pinjam Modal <span style="font-style: italic;">(sebelumnya GoModal)</span> adalah layanan pinjaman produktif tanpa agunan oleh Findaya yang diberikan kepada mitra GoFood dan mitra GoPay. Layanan ini memberikan  pilihan tenor hingga 24 bulan serta limit maksimal sampai dengan Rp 500.000.000,-. GoPay Pinjam Modal tersedia di aplikasi GoFood Merchant, GoPay Merchant, dan Tokopedia.
+                  <br><br>
+                </p>
+                <p class="description">
+                  <a style="color: #27b6ea; cursor: pointer;" href="tokokapital-information/index.html">Informasi tentang Modal Toko</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!--// PayLater Banner section -->
+    <section class="c-section contianer-fluid" id="section-gopaylater_migration" hidden>
+      <div class="container">
+        <div class="row d-flex align-items-center">
+          <div class="col-md-6">
+            <div class="d-flex flex-column justify-content-center p-2 pb-3 ">
+              <h3 class="gopaylater__header gopaylater-header-title">Info GoPay Later</h3>
+              <p class="description">
+                Sejak bulan Agustus 2023, layanan GoPay Later beralih dari pengelolaan
+                oleh PT Mapan Global Reksa (Findaya) menjadi PT Multifinance Anak Bangsa (PT MAB).
+                Proses migrasi layanan GoPay Later dari Findaya ke PT MAB sedang berjalan sampai
+                bulan April 2024. Bagi pengguna GoPay Later, lakukan migrasi melalui aplikasi
+                Gojek agar tetap bisa memanfaatkan layanan GoPay Later.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <a href="paylater-faq/index.html">
+              <div class="ml-3">
+                <picture>
+                  <img src="media/item_image/GoPayLaterBanner.png" alt="banner-1" class="img-border-radious">
+                </picture>
+                <div class="paylater-card pl-3 pb-3 paylater-margin-neagative">
+                  <h3 class="mb-md-2 mb-1 pr-3 pt-3">Informasi Terbaru GoPay Later, Buatmu Semakin Mudah
+                    Penuhi Kebutuhan</h3>
+                  <p class="description pr-3 pb-1"> Untuk memberikan pelayanan yang lebih baik, kamu bisa penuhi
+                    keinginan dan kebutuhan makin komplit dengan versi terbaru dari GoPay Later.
+                </div>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+
+  <footer class="container-fluid c-footer c-footer--findaya" id="go-footer">
+    <div class="pt-4 pb-4 text-white">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-4 c-footer--logo">
+            <img src="./static/img/findaya-logo.png" alt="Logo Findaya"
+              style="filter:brightness(0%) invert(1); height: 40px">
+            <div class="mt-1" style="font-size: 14px;">
+              PT Mapan Global Reksa (Findaya) berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK).
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="row justify-content-md-end justify-content-center c-footer--link">
+              <div class="c-footer--link__item">
+                <a href="financial-reports/index.html">Laporan Keuangan</a>
+              </div>
+              <div class="c-footer--link__item">
+                <a href="tnc/index.html">Syarat &amp; Ketentuan</a>
+              </div>
+              <div class="c-footer--link__item">
+                <a href="disclaimer/index.html">Disclaimer</a>
+              </div>
+              <div class="c-footer--link__item">
+                <a href="kebijakan-privasi/index.html">Kebijakan Privasi</a>
+              </div>
+              <div class="c-footer--link__item">
+                <a href="whistleblowing/index.html">Whistleblowing</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bg-blue pb-4 pl-0 pr-0 c-footer-bg"></div>
+  </footer>
+
+
+  <script src="static/js/libs.js"></script>
+  <script src="static/js/global.js"></script>
+  <script src="static/js/custom.js"></script>
+
+  <!-- Disclaimer Notice Modal - Risk Warning Pop-up -->
+  <div class="modal fade" id="disclaimerModal" tabindex="-1" aria-labelledby="disclaimerModalLabel" aria-modal="true" role="dialog" data-bs-backdrop="static" data-bs-keyboard="false">
+    <div class="modal-dialog modal-dialog-centered" style="max-width: 600px;">
+      <div class="modal-content" style="background-color: #fff; color: #212529; border-radius: .5rem;">
+        <div class="modal-header border-0 justify-content-center">
+          <h5 class="modal-title font-weight-bold w-100 text-center" id="disclaimerModalLabel" style="text-transform: uppercase; font-size: 1.35rem; letter-spacing: 0.5px;">
+            <img src="./static/img/icons/icon-notice.svg" alt="notice" width="36" height="36" style="vertical-align: middle; margin-right: 8px;">
+            <b>Peringatan :</b>
+          </h5>
+        </div>
+        <div class="modal-body text-center" style="font-size: 1rem; line-height: 1.75;">
+          <p class="mb-1">HATI-HATI TRANSAKSI INI BERISIKO TINGGI.</p>
+          <p class="mb-1">ANDA DAPAT MENGALAMI KERUGIAN ATAU KEHILANGAN UANG.</p>
+          <p class="mb-0">PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI.</p>
+        </div>
+        <div class="modal-footer justify-content-center border-0">
+          <button type="button" class="btn" data-bs-dismiss="modal" style="text-transform: capitalize">Saya Mengerti</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>

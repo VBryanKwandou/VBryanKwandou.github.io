@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <meta name="author" content="KreditPro" />
+    <meta name="description" content="KreditPro menyediakan platform P2P Lending yang memberikan solusi finansial bagi para pelaku usaha untuk mendapatkan pinjaman secara mudah, praktis, transparan &amp; cepat.">
+
+    <meta name="author" content="">
+    <meta name="email" content="" />
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="robots" content="NOODP,NOYDIR">
+    <meta name="google" content="notranslate">
+    <meta name="language" content="id-ID">
+
+    <!--Meta OG Facebook-->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="">
+    <meta property="og:url" content="">
+
+    <meta property="og:title" content="KreditPro | Platform P2P Lending Terpercaya di Indonesia">
+    <meta property="og:description" content="KreditPro menyediakan platform P2P Lending yang memberikan solusi finansial bagi para pelaku usaha untuk mendapatkan pinjaman secara mudah, praktis, transparan &amp; cepat.">
+    <meta property="og:image" content="">
+    <meta property="og:image:type" content="png">
+    <meta property="og:image:width" content="374">
+    <meta property="og:image:height" content="112">
+    <meta property="og:image:alt" content="">
+
+    <!--Twitter Card-->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:site" content="@">
+    <meta name="twitter:title" content="KreditPro | Platform P2P Lending Terpercaya di Indonesia">
+    <meta name="twitter:description" content="KreditPro menyediakan platform P2P Lending yang memberikan solusi finansial bagi para pelaku usaha untuk mendapatkan pinjaman secara mudah, praktis, transparan &amp; cepat.">
+    <meta name="twitter:creator" content="@">
+    <!--Twitter Summary card images must be at least 120x120px -->
+    <meta name="twitter:image" content="">
+
+    <!--Meta Geo Tag, bisa menggunakan tool http://www.geo-tag.de/generator/en.html-->
+    <meta name="geo.region" content="ID-BT" />
+    <meta name="geo.placename" content="Jakarta" />
+    <meta name="geo.position" content="" />
+    <meta name="ICBM" content="" />
+
+    <!-- Document title -->
+    <title>KreditPro | Platform P2P Lending Terpercaya di Indonesia</title>
+
+    <!-- Preload Assets -->
+    <link rel="preload" href="https://kreditpro.id/assets/css/bootstrap.min.css" as="style" />
+    <link rel="preload" href="https://kreditpro.id/assets/css/plugins.css?v=0.3" as="style" />
+    <link rel="preload" href="https://kreditpro.id/assets/css/style.css?v=0.2" as="style" />
+    <link rel="preload" href="https://kreditpro.id/assets/css/custom-l9.css?v=0.4" as="style" />
+    <link rel="preload" href="https://kreditpro.id/assets/css/custom-pg.css?v=0.2" as="style" />
+    <link rel="preload" href="https://kreditpro.id/assets/css/responsive-l9.css?v=0.2" as="style" />
+
+    <link rel="preload" href="https://kreditpro.id/assets/webfonts/SourceSansPro-Light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="https://kreditpro.id/assets/webfonts/SourceSansPro-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="https://kreditpro.id/assets/webfonts/SourceSansPro-Black.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="https://kreditpro.id/assets/webfonts/SourceSansPro-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="https://kreditpro.id/assets/webfonts/SourceSansPro-Semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+    <!-- Stylesheets & Fonts -->
+
+    <link href="https://kreditpro.id/assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://kreditpro.id/assets/css/plugins.css" rel="stylesheet">
+    <link href="https://kreditpro.id/assets/css/style.css?v=0.2" rel="stylesheet">
+    <link href="https://kreditpro.id/assets/css/custom-l9.css?v=0.4" rel="stylesheet">
+    <link href="https://kreditpro.id/assets/css/custom-pg.css?v=0.2" rel="stylesheet">
+    <link href="https://kreditpro.id/assets/css/font-style.css" rel="stylesheet">
+    <link href="https://kreditpro.id/assets/css/responsive-l9.css?v=0.4" rel="stylesheet">
+    <link href="https://kreditpro.id/assets/js/libs/c-alert/style.css" rel="stylesheet">
+      <link href="https://kreditpro.id/assets//css/pages/home.css" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="57x57" href="https://kreditpro.id/assets/images/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="https://kreditpro.id/assets/images/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="https://kreditpro.id/assets/images/favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="https://kreditpro.id/assets/images/favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="https://kreditpro.id/assets/images/favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="https://kreditpro.id/assets/images/favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="https://kreditpro.id/assets/images/favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="https://kreditpro.id/assets/images/favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://kreditpro.id/assets/images/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="https://kreditpro.id/assets/images/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://kreditpro.id/assets/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="https://kreditpro.id/assets/images/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://kreditpro.id/assets/images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="https://kreditpro.id/assets/images/favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="assets/images/favicon/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <script src="https://kreditpro.id/javascript-lang"></script>
+    <meta name="sess-cookie" content="79D3D2D4"></meta>
+    <meta name="csrf-token" content="eyJpdiI6Imx5NUNremUveFN0T3JJMmwiLCJ2YWx1ZSI6IkhlamlWSU5qYk5qSFRwTkRsb0xTNXJpVlRDRkhPRDZ5YlVIZTROUTY5K2ZCbHdHODdBczB5UWlTWEUrU3NtN1oiLCJtYWMiOiIiLCJ0YWciOiJIYjdEVlVaRHphbmFSa1BrMXpqZTZRPT0ifQ=="></meta>
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-P8KH6JL');</script>
+    <!-- End Google Tag Manager -->
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P8KH6JL"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <noscript>
+        <div style="position: sticky; top: 0px; left: 0px; z-index: 30000000; 
+                height: 100%; width: 100%; background-color: #FFFFFF" class="text-center m-top-20">
+            <p style="font-size: 23px;padding-top: 30px;font-weight: 600;">Untuk fungsi penuh situs ini perlu mengaktifkan JavaScript.<br>Berikut adalah petunjuk cara mengaktifkan JavaScript di browser web Anda.</p>
+            <picture>
+                    <source
+                            type="image/webp" 
+                            data-lazy-srcset="https://kreditpro.id/assets//images/no-script.webp"
+                            srcset="https://kreditpro.id/assets//images/no-script.webp"
+                    >                                                           
+                    <img src="https://kreditpro.id/assets//images/no-script.png" alt="How to enable javascript">
+            </picture>
+        </div>
+    </noscript>
+
+    <div class="body-inner">
+        <header id="header" data-transparent="false" data-fullwidth="false" class="light header-always-fixed submenu-light">
+	<div class="header-inner">
+		<div class="container">
+			<!--Logo-->
+			<div id="logo" class="d-none d-lg-flex mr-auto">
+				<a href="https://kreditpro.id">
+					<span class="logo-default"><img src="https://kreditpro.id/assets/images/kreditpro-logo.png" alt="Logo Kreditpro" /></span>
+					<span class="logo-dark"><img src="https://kreditpro.id/assets/images/kreditpro-logo.png" alt="Logo Krediptro Dark" /></span>
+				</a>
+				<span class="secondary-logo">
+					<img src="https://kreditpro.id/assets/images/logo-ojk.png" alt="Otoritas Jasa Keuangan">
+				</span>
+			</div>
+			<!--End: Logo-->
+
+		
+			<!--Header Extras-->
+			<div class="header-extras">
+				<ul>
+					<li>
+						<div class="p-dropdown">
+							<a href="https://kreditpro.id"><i class="icon-globe"></i><span>ID</span></a>
+							<ul class="p-dropdown-content">
+								<li><a href="https://kreditpro.id">Bahasa</a></li>
+								<li><a href="https://kreditpro.id/en">English</a></li>
+							</ul>
+						</div>
+					</li>
+				</ul>
+			</div>
+			<!--end: Header Extras-->
+			<div class="mobile-logo d-flex d-lg-none">
+				<div id="logo">
+					<a href="https://kreditpro.id">
+						<span class="logo-default"><img src="https://kreditpro.id/assets/images/kreditpro-logo.png" alt="Logo Mobile" title="" /></span>
+						<span class="logo-dark"><img src="https://kreditpro.id/assets/images/kreditpro-logo.png" alt="Logo Mobile Dark" title="" /></span>
+					</a>
+					<span class="secondary-logo">
+						<img src="https://kreditpro.id/assets/images/logo-ojk.png" alt="Otoritas Jasa Keuangan">
+					</span>
+				</div>
+				<a class="info_tkb ms-auto text-center h-auto" href="#" data-bs-toggle="popover" data-bs-trigger="hover">TKB Total = 62.42%</a>
+				<div id="mainMenu-trigger">
+					<a href="#" class="lines-button x"><span class="lines"></span></a>
+				</div>
+			</div>
+			<!--end: Navigation Resposnive Trigger-->
+			<!--Navigation-->
+			<div id="mainMenu">
+				<div class="container">
+					<nav>
+						<ul class="d-none d-lg-block">
+							<li class="dropdown mega-menu-item main-nav "><a href="https://kreditpro.id/pinjaman">Pinjaman <i class="icon-chevron-down"></i></a>
+								<ul class="dropdown-menu">
+
+																	<li class="mega-menu-content">
+										<div class="heading_tipe_borrower">
+											<h3>Pinjaman Bisnis</h3>
+										</div>
+										<div class="row gx-2">
+
+																							<div class="col_20">
+													<a href="https://kreditpro.id/pinjaman/invoice-financing" class="wrap_product_menu ">
+														<h3>Invoice Financing</h3>
+														<p>Pinjaman bisnis yang menggunakan invoice sebagai jaminan.</p>
+														<p>
+															<span>Selengkapnya <i class="icon-arrow-right-circle"></i></span>
+														</p>
+													</a>
+												</div>
+																							<div class="col_20">
+													<a href="https://kreditpro.id/pinjaman/po-financing" class="wrap_product_menu ">
+														<h3>PO Financing</h3>
+														<p>Pinjaman bisnis yang menggunakan PO sebagai jaminan.</p>
+														<p>
+															<span>Selengkapnya <i class="icon-arrow-right-circle"></i></span>
+														</p>
+													</a>
+												</div>
+											
+											<div class="col_20">
+												<a href="https://kreditpro.id/pinjaman" class="wrap_cta_menu">
+													<h3>Pelajari Semua Pinjaman</h3>
+													<p>Pelajari dan tentukan jenis pinjaman yang sesuai dengan kebutuhan.</p>
+													<p><span>Selengkapnya <i class="icon-arrow-right-circle"></i></span></p>
+												</a>
+											</div>
+
+										</div>
+									</li>
+								
+																</ul>
+							</li>
+							<li class=" main-nav"><a href="https://kreditpro.id/pendanaan">Pendanaan</a></li>
+							<li class="dropdown mega-menu-item main-nav "><a href="javascript:;">Informasi <i class="icon-chevron-down"></i></a>
+								<ul class="dropdown-menu">
+									<li class="mega-menu-content">
+										<div class="heading_tipe_borrower">
+											<h3>Informasi Layanan</h3>
+										</div>
+										<div class="row gx-2">
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/cara-kerja" class="wrap_product_menu ">
+													<h3>Cara Kerja</h3>
+													<p>Ketahui detail cara kerja KreditPro sebelum pengajuan dan pendanaan.</p>
+													<p><span>Selengkapnya <i class="icon-arrow-right-circle"></i></span></p>
+												</a>
+											</div>
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/risiko-pendanaan" class="wrap_product_menu ">
+													<h3>Risiko Pendanaan</h3>
+													<p>Pelajari tentang risiko pendanaan yang mungkin terjadi untuk menghindari hal yang tidak diinginkan.</p>
+													<p><span>Selengkapnya <i class="icon-arrow-right-circle"></i></span></p>
+												</a>
+											</div>
+
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/biaya-biaya" class="wrap_product_menu ">
+													<h3>Biaya-Biaya</h3>
+													<p>Seluruh biaya pengajuan dan pendanaan di KreditPro terinci transparan.</p>
+													<p><span>Selengkapnya <i class="icon-arrow-right-circle"></i></span></p>
+												</a>
+											</div>
+
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/jadi-partner" class="wrap_product_menu ">
+													<h3>Jadi Partner KreditPro</h3>
+													<p>Kami membuka peluang partnership dalam penyediaan pembiayaan.</p>
+													<p><span>Selengkapnya <i class="icon-arrow-right-circle"></i></span></p>
+												</a>
+											</div>
+
+										</div>
+										<div class="heading_tipe_borrower mt-3">
+											<h3>Bantuan</h3>
+										</div>
+										<div class="row gx-2">
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/faq" class="wrap_product_menu ">
+													<h3>FAQ</h3>
+													<p>Pertanyaan dan solusi seputar pengajuan dan pendanaan di KreditPro.</p>
+													<p><span>Selengkapnya <i class="icon-arrow-right-circle"></i></span></p>
+												</a>
+											</div>
+
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/layanan-pengaduan" class="wrap_product_menu ">
+													<h3>Layanan Pengaduan</h3>
+													<p>Kami siap melayani setiap pengaduan Anda dengan respons terbaik.</p>
+													<p><span>Selengkapnya <i class="icon-arrow-right-circle"></i></span></p>
+												</a>
+											</div>
+
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/ketentuan-pengguna" class="wrap_product_menu ">
+													<h3>Ketentuan Penggunaan</h3>
+													<p>Informasi dan panduan lengkap seputar pengajuan dan pendanaan di KreditPro.</p>
+													<p><span>Selengkapnya <i class="icon-arrow-right-circle"></i></span></p>
+												</a>
+											</div>
+
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/blog" class="wrap_product_menu ">
+													<h3>Blog</h3>
+													<p>Kami menyajikan bacaan berkualitas seputar investasi dan finansial.</p>
+													<p><span>Selengkapnya <i class="icon-arrow-right-circle"></i></span></p>
+												</a>
+											</div>
+
+										</div>
+									</li>
+								</ul>
+							</li>
+							<li class="dropdown mega-menu-item main-nav "><a href="#">Tentang Kami<i class="icon-chevron-down"></i></a>
+								<ul class="dropdown-menu">
+									<li class="mega-menu-content">
+										<div class="heading_tipe_borrower">
+											<h3>Tentang Kami</h3>
+										</div>
+										<div class="row gx-2">
+
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/profil-perusahaan" class="wrap_product_menu ">
+													<h3>Profile Perusahaan</h3>
+													<p>Pelajari KreditPro yang serius mendukung para UKM di Indonesia.</p>
+													<span>Selengkapnya <i class="icon-arrow-right-circle"></i></span>
+												</a>
+											</div>
+
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/media" class="wrap_product_menu ">
+													<h3>Media</h3>
+													<p>Update informasi dan pemberitaan terkini seputar KreditPro.</p>
+													<span>Selengkapnya <i class="icon-arrow-right-circle"></i></span>
+												</a>
+											</div>
+
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/karir" class="wrap_product_menu ">
+													<h3>Karir</h3>
+													<p>Siap berkarir profesional di dunia P2P lending bersama KreditPro?</p>
+													<span>Selengkapnya <i class="icon-arrow-right-circle"></i></span>
+												</a>
+											</div>
+
+											<div class="col-lg-3">
+												<a href="https://kreditpro.id/hubungi-kami" class="wrap_product_menu ">
+													<h3>Hubungi Kami</h3>
+													<p>Kami membuka semua kanal untuk menanggapi cepat setiap pertanyaan.</p>
+													<span>Selengkapnya <i class="icon-arrow-right-circle"></i></span>
+												</a>
+											</div>
+
+										</div>
+
+
+									</li>
+								</ul>
+							</li>
+							<li><a class="info_tkb" href="#" data-bs-toggle="popover" data-bs-trigger="hover" data-bs-content="TKB90 adalah ukuran tingkat keberhasilan penyelenggara Fintech P2P Lending dalam memfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo.">TKB Total = 62.42% <i class="fa fa-info-circle mt-1 mt-lg-0 mx-0 ms-1"></i></a></li>
+															<li><a class="btn_login_head" href="https://kreditpro.id/login">Masuk</a></li>
+													</ul>
+						<ul class="d-lg-none">
+							<li class="dropdown"><a href="javascript:;">Pinjaman</a>
+								<ul class="dropdown-menu">
+																	<li class="dropdown-submenu">
+										<a href="javascript:;">Pinjaman Bisnis</a>
+										<ul class="dropdown-menu">
+																							<li class=""><a href="https://kreditpro.id/pinjaman/invoice-financing">Invoice Financing</a></li>
+																							<li class=""><a href="https://kreditpro.id/pinjaman/po-financing">PO Financing</a></li>
+																					</ul>
+									</li>
+								
+																		<li><a href="https://kreditpro.id/pinjaman">Pelajari Semua Pinjaman</a></li>
+								</ul>
+							</li>
+							<li class=""><a href="https://kreditpro.id/pendanaan">Pendanaan</a></li>
+							<li class="dropdown"><a href="javascript:;">Informasi</a>
+								<ul class="dropdown-menu">
+									<li class="dropdown-submenu">
+										<a href="javascript:;">Informasi Layanan</a>
+										<ul class="dropdown-menu">
+											<li class=""><a href="https://kreditpro.id/cara-kerja">Cara Kerja</a></li>
+											<li class=""><a href="https://kreditpro.id/risiko-pendanaan">Risiko Pendanaan</a></li>
+											<li class=""><a href="https://kreditpro.id/biaya-biaya">Biaya-Biaya</a></li>
+											<li class=""><a href="https://kreditpro.id/jadi-partner">Jadi Partner KreditPro</a></li>
+										</ul>
+									</li>
+									<li class="dropdown-submenu">
+										<a href="javascript:;">Bantuan</a>
+										<ul class="dropdown-menu">
+											<li class=""><a href="https://kreditpro.id/faq">FAQ</a></li>
+											<li class=""><a href="https://kreditpro.id/layanan-pengaduan">Layanan Pengaduan</a></li>
+											<li class=""><a href="https://kreditpro.id/ketentuan-pengguna">Ketentuan Penggunaan</a></li>
+											<li class=""><a href="https://kreditpro.id/blog">Blog</a></li>
+										</ul>
+									</li>
+								</ul>
+							</li>
+							<li class="dropdown"><a href="javascript:;">Tentang Kami</a>
+								<ul class="dropdown-menu">
+									<li class=""><a href="https://kreditpro.id/profil-perusahaan">Profile Perusahaan</a></li>
+									<li class=""><a href="https://kreditpro.id/media">Media</a></li>
+									<li class=""><a href="https://kreditpro.id/karir">Karir</a></li>
+									<li class=""><a href="https://kreditpro.id/hubungi-kami">Hubungi Kami</a></li>
+								</ul>
+							</li>
+							<li class="dropdown"><a href="javascript:;">Bahasa</a>
+								<ul class="dropdown-menu">
+									<li><a href="https://kreditpro.id">Bahasa</a></li>
+									<li><a href="https://kreditpro.id/en">English</a></li>
+								</ul>
+							</li>
+															<li>
+									<a class="btn_login_head d-inline-block" href="https://kreditpro.id/login">Masuk</a>
+								</li>
+														
+						</ul>
+					</nav>
+				</div>
+			</div>
+			<!--end: Navigation-->
+		</div>
+	</div>
+</header>        
+                  <section class="pt-0 pb-0 bg_hero_slider">
+        <div class="container">
+          <div class="mt-slider">
+            <div class="alert alert-warning home-alert mb-4">
+              <div class="d-flex">
+                <i class="fa fa-exclamation-circle"></i>
+                <div class="mb-0">
+                  <strong class="d-block ms-2">Hati-hati terhadap segala bentuk penipuan yang mengatasnamakan KreditPro (PT. Tri Digi Fin).</strong>
+                  
+                  <p>Apabila Anda menerima pesan/email/telfon yang mengatasnamakan KreditPro, mohon lakukan konfirmasi kembali dengan menghubungi nomor resmi di 081578111222 atau email ke&nbsp;<a href="mailto:support@kreditpro.id">support@kreditpro.id</a>.</p>
+<p>HATI-HATI TRANSAKSI INI BERESIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI.</p> 
+                </div>
+              </div>
+            </div>
+            <div class="custom-carousel hero-carousel">
+              <div class="hero-slider-wrapper">
+
+                                  <div class="slide-hero">
+                    <div class="hero-img">
+                      <picture>
+                        <source media="(min-width: 992px)" srcset="https://kreditpro.id//file/web/21176b05-774d-466e-948f-0a55579ccc81" type="image/webp">
+                        <source srcset="https://kreditpro.id//file/web/807907d0-5ced-4c5c-9576-40ded295210a" type="image/webp">
+                        <source media="(min-width: 992px)" srcset="https://kreditpro.id//file/img/21176b05-774d-466e-948f-0a55579ccc81" type="image/jpeg">
+                        <source srcset="https://kreditpro.id//file/img/807907d0-5ced-4c5c-9576-40ded295210a" type="image/jpeg">
+                        <img src="https://kreditpro.id//file/web/807907d0-5ced-4c5c-9576-40ded295210a" alt="Hero">
+                      </picture>
+                    </div>
+                    <div class="hero-container">
+                      <div class="container">
+                        <div class="row justify-content-center justify-content-lg-start">
+                          <div class="col-lg-6">
+                            <div class="hero-content">
+                              <h2 class="hero-title" style="color: #ffffff;" >Kembangkan Bisnis dan Perlancar Arus Kas dengan Menjadi Borrower KreditPro</h2>
+                              <p class="hero-desc d-block" style="color: #ffffff;">Manfaatkan pinjaman bisnis dengan proses mudah, cepat, dan transparan. Bersama KreditPro, saatnya untuk kembangkan bisnis dan tingkatkan omzet usaha Anda.</p>
+                                                              <div class="hero-cta">
+                                  <a href="https://kreditpro.id/pinjaman" class="btn_base btn_white">Telusuri Produk Pinjaman</a>
+                                </div>
+                                                          </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                                  <div class="slide-hero">
+                    <div class="hero-img">
+                      <picture>
+                        <source media="(min-width: 992px)" srcset="https://kreditpro.id//file/web/ea57ec97-f4e7-4c05-aa86-3bc42fd6e7bb" type="image/webp">
+                        <source srcset="https://kreditpro.id//file/web/4b821987-8197-49f6-b738-cf490ee3b8b2" type="image/webp">
+                        <source media="(min-width: 992px)" srcset="https://kreditpro.id//file/img/ea57ec97-f4e7-4c05-aa86-3bc42fd6e7bb" type="image/jpeg">
+                        <source srcset="https://kreditpro.id//file/img/4b821987-8197-49f6-b738-cf490ee3b8b2" type="image/jpeg">
+                        <img src="https://kreditpro.id//file/web/4b821987-8197-49f6-b738-cf490ee3b8b2" alt="Pendanaan KreditPro">
+                      </picture>
+                    </div>
+                    <div class="hero-container">
+                      <div class="container">
+                        <div class="row justify-content-center justify-content-lg-start">
+                          <div class="col-lg-6">
+                            <div class="hero-content">
+                              <h2 class="hero-title" style="color: #ffffff;" >Alternatif Pendanaan dengan Imbal Hasil Menarik</h2>
+                              <p class="hero-desc d-block" style="color: #ffffff;">Dukung finansial para UKM di Indonesia untuk mengembangkan bisnis yang sehat. Dapatkan imbal hasil menarik melalui pendanaan pada pinjaman dengan risiko terukur.</p>
+                                                              <div class="hero-cta">
+                                  <a href="https://kreditpro.id/pendanaan" class="btn_base btn_white">Telusuri Pendanaan</a>
+                                </div>
+                                                          </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+    <div id="mainContent">
+              <section id="welcome">
+          <div class="container">
+            <div class="heading-section text-center m-b-40">
+              <h2>KreditPro Menghubungkan Pendana dan Peminjam dengan Aman</h2>
+            </div>
+            <div class="intro-content">
+              <div class="row gx-5 justify-content-center">
+                <div class="col-md-6 mt-md-3">
+                  <div class="wrap_connecting_brw_lend">
+                    <div class="bl-float-icon icon-purple">
+                      <picture>
+                        <source srcset="https://kreditpro.id/assets/images/icons/loan.webp" type="image/webp">
+                        <img src="https://kreditpro.id/assets/images/icons/loan.png" alt="Pinjaman">
+                      </picture>
+                    </div>
+                    <div class="bl-float-icon icon-orange">
+                      <picture>
+                        <source srcset="https://kreditpro.id/assets/images/icons/invest.webp" type="image/webp">
+                        <img src="https://kreditpro.id/assets/images/icons/invest.png" alt="Pendanaan">
+                      </picture>
+                    </div>
+                    <picture>
+                      <source srcset="https://kreditpro.id//file/web/79c5dd69-f487-475d-ac83-c04fa239e4bf" type="image/webp">
+                      <img src="https://kreditpro.id//file/img/79c5dd69-f487-475d-ac83-c04fa239e4bf" alt="KreditPro" />
+                    </picture>
+                  </div>
+                </div>
+                <div class="col-md-6 col-lg-5 mt-md-3">
+                  <div class="intro-content">
+                    <p>KreditPro adalah perusahaan Fintech P2P Lending yang terdaftar dan resmi berizin usaha di OJK, yang menghubungkan para Pendana dengan Perusahaan atau Perorangan yang membutuhkan pinjaman.</p>
+
+<p>Menawarkan alternatif pinjaman secara inovatif, aman, serta tingkat imbal hasil yang menarik untuk para Pendana. Di sisi lain, kami memberikan solusi finansial bagi perorangan, pelaku usaha mikro, dan perusahaan lainnya untuk mendapatkan pinjaman secara mudah, praktis, transparan, dan cepat.</p>
+
+                                          <a href="https://kreditpro.id/profil-perusahaan" class="btn_base btn_outline_purple mt-2">Pelajari Lebih Lanjut</a>
+                                      </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      
+              <section class="bg-white">
+          <div class="container">
+            <div class="heading-section text-center">
+              <h2>Mengapa Memilih KreditPro</h2>
+            </div>
+            <div class="row justify-content-center reasons g-2">
+              <div class="col-lg-11">
+                <div class="reason-nav">
+                  <div class="row justify-content-center g-0 g-md-2">
+                    <div class="col-6 reason">
+                      <div class="reason-box active">
+                        <div class="rb-box purple" role="button">
+                          <div class="rb-content">
+                            <div class="thumb_ic_reason">
+                              <picture>
+                                <source srcset="https://kreditpro.id//file/web/115b7fd0-8505-451e-a8b3-7c53c57924cb" type="image/webp">
+                                <img class="brw" src="https://kreditpro.id//file/img/115b7fd0-8505-451e-a8b3-7c53c57924cb" alt="Borrower" />
+                              </picture>
+                            </div>
+                            <h3>Peminjam</h3>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-6 reason">
+                      <div class="reason-box">
+                        <div class="rb-box" role="button">
+                          <div class="rb-content">
+                            <div class="thumb_ic_reason">
+                              <picture>
+                                <source srcset="https://kreditpro.id//file/web/b00a5585-0d48-4e4e-bdae-27bac95f6936" type="image/webp">
+                                <img class="brw" src="https://kreditpro.id//file/img/b00a5585-0d48-4e4e-bdae-27bac95f6936" alt="lender" />
+                              </picture>
+                            </div>
+                            <h3>Pendana</h3>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-11 position-relative">
+                <div class="rb-main-content active">
+                  <div class="reason-box-details">
+                    <div class="rbd-content rbd-content-purple rb-content">
+                      <ul class="justify-content-start">
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span>Perhitungan biaya yang transparan</span>
+                          </li>
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span> Tanpa perlu jaminan aset tetap</span>
+                          </li>
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span>Tenor pinjaman dapat ditentukan sesuai kebutuhan</span>
+                          </li>
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span> Biaya Platform Relatif Rendah</span>
+                          </li>
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span> Memiliki izin Otoritas Jasa Keuangan (OJK)</span>
+                          </li>
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span>Proses fleksibel dan cepat</span>
+                          </li>
+                                              </ul>
+                      <div class="row gx-0 justify-content-center">
+                        <div class="col-md-10 col-lg-8">
+                          <p class="text-center">Dapatkan solusi pembiayaan yang aman dengan menjadi Borrower di KreditPro.</p>
+                          <div class="footer_reason">
+                            <div class="row g-2 mb-2">
+                              <div class="col-md-6">
+                                <a href="https://kreditpro.id/registration-type/borrower" class="btn_base btn_sm btn_block btn_primary_purple">Ajukan Pinjaman</a>
+                              </div>
+                              <div class="col-md-6">
+                                <a href="https://kreditpro.id/pinjaman" class="btn_base btn_sm btn_block btn_outline_purple">Pelajari</a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="rb-main-content">
+                  <div class="reason-box-details">
+                    <div class="rbd-content rbd-content-orange rb-content">
+                      <ul class="justify-content-start">
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span> Imbal hasil menarik hingga 20% p.a.</span>
+                          </li>
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span> Beragam pilihan pendanaan pada produk pinjaman</span>
+                          </li>
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span> Aman dengan asuransi perlindungan kredit</span>
+                          </li>
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span> Minimal pendanaan relatif rendah</span>
+                          </li>
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span> Proses yang mudah dan transparan melalui online</span>
+                          </li>
+                                                  <li>
+                            <div class="list-icon"><i class="icon-check"></i></div><span>Pendanaan Anda turut mendukung finansial UKM di Indonesia</span>
+                          </li>
+                                              </ul>
+                      <div class="row gx-0 justify-content-center">
+                        <div class="col-md-10 col-lg-8">
+                          <p class="text-center">Dukung finansial UKM di Indonesia dengan menjadi Lender di KreditPro.</p>
+                          <div class="footer_reason">
+                            <div class="row g-2 mb-2">
+                              <div class="col-md-6">
+                                <a href="https://kreditpro.id/registration-type/lender"
+                                  class="btn_base btn_sm btn_block btn_primary_orange">Berikan Pendanaan</a>
+                              </div>
+                              <div class="col-md-6">
+                                <a href="https://kreditpro.id/pendanaan" class="btn_base btn_sm btn_block btn_outline_purple">Pelajari</a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      
+              <section>
+          <div class="container">
+            <div class="heading-section text-center">
+              <h2>Kinerja KreditPro</h2>
+              <p>Kami konsisten melayani pelaku usaha mikro dan menengah untuk senantiasa berkembang sejalan dengan para pendana yang selalu memberikan dukungan terbaik bersama-sama, guna wujudkan akselerasi dan inklusi ekonomi Indonesia lebih baik.</p>
+            </div>
+            <div class="row g-4">
+                              <div class="col-md-6 col-lg-4">
+                  <div class="kp-portfolio">
+                    <div class="pc-icon">
+                      <picture>
+                        <source srcset="https://kreditpro.id//file/web/1e49a5db-871e-46db-ac6a-13c185222313" type="image/webp">
+                        <img src="https://kreditpro.id//file/img/1e49a5db-871e-46db-ac6a-13c185222313" alt="TKB90">
+                      </picture>
+                    </div>
+                    <div class="pc-body">
+                      <h3>TKB90 (Tingkat Keberhasilan)</h3>
+                      <p>
+                                                  62.42%
+                                                                        <div style="font-size: 10pt;font-style: italic;">TKB0 = 62.42%; TKB30=62.42%;<br/> TKB60 = 62.42%; TKB90 = 62.42%</div>
+                                                
+                                                                      </p>
+                    </div>
+                  </div>
+                </div>
+                              <div class="col-md-6 col-lg-4">
+                  <div class="kp-portfolio">
+                    <div class="pc-icon">
+                      <picture>
+                        <source srcset="https://kreditpro.id//file/web/2ce0df15-e6ca-4508-a406-2b3f16367a88" type="image/webp">
+                        <img src="https://kreditpro.id//file/img/2ce0df15-e6ca-4508-a406-2b3f16367a88" alt="loan">
+                      </picture>
+                    </div>
+                    <div class="pc-body">
+                      <h3>Total Akumulasi Pinjaman Sejak Perusahaan Berdiri</h3>
+                      <p>
+                                                  Rp 725.889.751.662
+                                                                        
+                                                                      </p>
+                    </div>
+                  </div>
+                </div>
+                              <div class="col-md-6 col-lg-4">
+                  <div class="kp-portfolio">
+                    <div class="pc-icon">
+                      <picture>
+                        <source srcset="https://kreditpro.id//file/web/304b8584-2f84-4636-abe3-270a2432df59" type="image/webp">
+                        <img src="https://kreditpro.id//file/img/304b8584-2f84-4636-abe3-270a2432df59" alt="loan">
+                      </picture>
+                    </div>
+                    <div class="pc-body">
+                      <h3>Total Akumulasi Pinjaman Sepanjang Tahun Berjalan</h3>
+                      <p>
+                                                  Rp 0
+                                                                        
+                                                                      </p>
+                    </div>
+                  </div>
+                </div>
+                              <div class="col-md-6 col-lg-4">
+                  <div class="kp-portfolio">
+                    <div class="pc-icon">
+                      <picture>
+                        <source srcset="https://kreditpro.id//file/web/4a62917b-876a-46fa-b58b-97b916df9d29" type="image/webp">
+                        <img src="https://kreditpro.id//file/img/4a62917b-876a-46fa-b58b-97b916df9d29" alt="loan">
+                      </picture>
+                    </div>
+                    <div class="pc-body">
+                      <h3>Total Outstanding Pinjaman</h3>
+                      <p>
+                                                  Rp 2.047.263.002
+                                                                                                <div style="font-size: 10pt;font-style: italic;">Jumlah Akun Pinjaman : 7956</div>
+                        
+                                                                      </p>
+                    </div>
+                  </div>
+                </div>
+                              <div class="col-md-6 col-lg-4">
+                  <div class="kp-portfolio">
+                    <div class="pc-icon">
+                      <picture>
+                        <source srcset="https://kreditpro.id//file/web/04a7cf5e-a297-44ea-a359-ddf30c8c1945" type="image/webp">
+                        <img src="https://kreditpro.id//file/img/04a7cf5e-a297-44ea-a359-ddf30c8c1945" alt="lender">
+                      </picture>
+                    </div>
+                    <div class="pc-body">
+                      <h3>Total Jumlah Lender (Institusi &amp; Perorangan)</h3>
+                      <p>
+                                                  14
+                                                                        
+                                                <div style="font-size: 10pt;font-style: italic;">Jumlah Lender 2026: 2</div>
+                                                                      </p>
+                    </div>
+                  </div>
+                </div>
+                              <div class="col-md-6 col-lg-4">
+                  <div class="kp-portfolio">
+                    <div class="pc-icon">
+                      <picture>
+                        <source srcset="https://kreditpro.id//file/web/e7cc7868-4349-4077-8312-b08fecf520ac" type="image/webp">
+                        <img src="https://kreditpro.id//file/img/e7cc7868-4349-4077-8312-b08fecf520ac" alt="borrower">
+                      </picture>
+                    </div>
+                    <div class="pc-body">
+                      <h3>Total Jumlah Borrower (Institusi &amp; Perorangan)</h3>
+                      <p>
+                                                  3.460
+                                                                        
+                                                                        <div style="font-size: 10pt;font-style: italic;">Jumlah Borrower 2026: 10</div>
+                                              </p>
+                    </div>
+                  </div>
+                </div>
+                          </div>
+            <div class="row justify-content-center mt-4">
+              <div class="col-md-4 col-lg-3">
+                <a href="https://kreditpro.id/registration-type/lender" class="btn_base btn_block btn_outline_purple">Mulai Pendanaan</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      
+              <section>
+          <div class="container">
+            <div class="heading-section text-center">
+              <h2>Cerita Tentang KreditPro</h2>
+            </div>
+            <div class="row justify-content-center">
+              <div class="col-md-6 col-lg-4">
+                <div class="testimony-nav mb-4">
+                  <div class="row g-2">
+                                        <div class="col-6">
+                      <button class="btn_base btn_sm btn_block btn_primary_purple" data-ts-toggle="borrower">Kata Peminjam</button>
+                    </div>
+                                                            <div class="col-6">
+                      <button class="btn_base btn_sm btn_block btn_outline_purple " data-ts-toggle="lender">Kata Pendana</button>
+                    </div>
+                                      </div>
+                </div>
+              </div>
+            </div>
+            <div class="position-relative">
+                            <div id="lenderTestimony" class="ts-wrapper">
+                <div class="custom-carousel testimony-carousel">
+                  <div class="custom-carousel-wrapper">
+                                          <div class="custom-carousel-item">
+                        <div class="testimony">
+                          <div class="testimony-content">
+                            <p>"Atas nama manajemen BPR Varia Centralartha, kami menyampaikan apresiasi atas kerja sama yang baik bersama Kredit Pro, Kerjasama dengan Kredit Pro telah memberikan benefit kepada BPR Varia dan pengalaman dunia Finance Technologhy. Kolaborasi BPR dengan Fintech Peer to Peer memberikan nilai tambah bagi BPR dalam menjangkau masyarakat lebih luas."</p>
+                          </div>
+                          <div class="testimony-footer">
+                            <img src="https://kreditpro.id//file/img/5bd2e448-7b52-4c6a-83ba-b16d01d1ec18" width="56" height="56" class="rounded-circle" alt="Paulus Rasubala">
+                            <div class="tf-meta">
+                              <h3>Paulus Rasubala</h3>
+                              <span>Direktur Utama BPR Varia Centralartha</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                                      </div>
+                </div>
+                <div class="section-cta text-center testimony-cta">
+                  <div class="row justify-content-center">
+                    <div class="col-lg-10 col-xl-8">
+                      <p>Mulai pendanaan Anda sekarang dan bersama-sama dukung finansial UKM di Indonesia.</p>
+                                              <a href="https://kreditpro.id/pendanaan" class="btn_base btn_primary_orange">Daftar Lender</a>
+                                          </div>
+                  </div>
+                </div>
+              </div>
+                                          <div id="brwTestimony" class="ts-wrapper active">
+                <div class="custom-carousel testimony-carousel">
+                  <div class="custom-carousel-wrapper">
+                                          <div class="custom-carousel-item">
+                        <div class="testimony">
+                          <div class="testimony-content">
+                            <p>"KreditPro sebagai partner financing Bengkel Mania sangat membantu kami, Bengkel Mania dalam menjalankan bisnis terutama terkait financing ke partner UMKM bengkel."</p>
+                          </div>
+                          <div class="testimony-footer">
+                            <img src="https://kreditpro.id//file/img/db35d1db-98cf-473a-8dd6-6210323fef5b" width="56" height="56" class="rounded-circle" alt="Juita P.">
+                            <div class="tf-meta">
+                              <h3>Juita P.</h3>
+                              <span>Co-Founder Bengkel Mania</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                                          <div class="custom-carousel-item">
+                        <div class="testimony">
+                          <div class="testimony-content">
+                            <p>"KreditPro merupakan salah satu funder Kabayan eFishery yang memberikan pendanaan dengan skala yang besar, dimana didalam kerjasamanya terjadi kolaborasi yang sinergis karena KreditPro bisa memberikan penyesuaian atas skema pendanaan bagi pembudidaya ikan yang cukup berbeda dengan pendanaan pada umumnya."</p>
+                          </div>
+                          <div class="testimony-footer">
+                            <img src="https://kreditpro.id//file/img/2a89b844-5853-4b34-a385-d7a5f2849c94" width="56" height="56" class="rounded-circle" alt="Vira">
+                            <div class="tf-meta">
+                              <h3>Vira</h3>
+                              <span>Fund BD &amp; Partnership eFishery</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                                      </div>
+                </div>
+                <div class="section-cta text-center testimony-cta">
+                  <div class="row justify-content-center">
+                    <div class="col-lg-10 col-xl-8">
+                      <p>Nikmati berbagai kemudahan pinjaman di KreditPro dan lancarkan arus keuangan bisnis Anda.</p>
+                                              <a href="https://kreditpro.id/pinjaman" class="btn_base btn_primary_purple">Daftar Peminjam</a>
+                                          </div>
+                  </div>
+                </div>
+              </div>
+                          </div>
+          </div>
+        </section>
+      
+              <section class="bg-section-purple pb-1">
+          <div class="container">
+            <div class="member">
+              <div class="row g-4 g-md-5 justify-content-center">
+                                  <div class="col-md-6 col-lg-3 member-group">
+                    <div>
+                      <h3>Berizin dan Diawasi oleh</h3>
+                      <picture>
+                        <source srcset="https://kreditpro.id//file/web/35100f2c-6379-41c0-91e8-f6a56447eb25" type="image/webp">
+                        <img src="https://kreditpro.id//file/img/35100f2c-6379-41c0-91e8-f6a56447eb25" alt="OJK">
+                      </picture>
+                    </div>
+                  </div>
+                                  <div class="col-md-6 col-lg-3 member-group">
+                    <div>
+                      <h3>Tersertifikasi oleh</h3>
+                      <picture>
+                        <source srcset="https://kreditpro.id//file/web/8ead8db6-c506-428d-9101-33f40156a352" type="image/webp">
+                        <img src="https://kreditpro.id//file/img/8ead8db6-c506-428d-9101-33f40156a352" alt="ISO">
+                      </picture>
+                    </div>
+                  </div>
+                                  <div class="col-md-6 col-lg-3 member-group">
+                    <div>
+                      <h3>Anggota terdaftar dari</h3>
+                      <picture>
+                        <source srcset="https://kreditpro.id//file/web/9d92f094-58fa-4989-bd67-3982f2012086" type="image/webp">
+                        <img src="https://kreditpro.id//file/img/9d92f094-58fa-4989-bd67-3982f2012086" alt="AFPI">
+                      </picture>
+                    </div>
+                  </div>
+                              </div>
+            </div>
+          </div>
+        </section>
+          </div>
+        
+        <script>
+	const socketURL = "https://kreditpro.id/nodejs"
+</script>
+
+<div class="chat-screen"> <!--show-chat -->
+	<div class="chat-header">
+		<div class="chat-header-title">
+			Let’s chat? - We're online
+		</div>
+		<div class="chat-header-option hide"></div>
+	</div>
+	<div id="chatContent" data-url="https://api-prod.kreditpro.id/api/cs/live-chat/get-chats">
+		<template v-if="session === false">
+			<div class="chat-mail" id="chatBody">
+				<div class="row">
+					<div class="col-md-12 text-center mb-2">
+						<h3>Selamat datang di KreditPro</h3>
+						<p>Hi 👋! Anda sedang tersambung dengan Customer Service KreditPro. Silakan beritahu kami kebutuhan Anda.</p>
+					</div>
+				</div>
+
+				<form action="https://api-prod.kreditpro.id/api/cs/live-chat/start-chat" method="POST" fm="true" vud-func="doStart()" >
+
+					
+					<div class="row">
+						<div class="col-md-12">
+							<div class="form-group">
+								<input type="text" class="form-control form_cust" placeholder="Name"
+									name="full_name" validate="true" 
+									rules="required" autocomplete="on"
+								/>
+								<span class="err-msg" id="full_name" label="Name"></span>
+							</div>
+						</div>
+						<div class="col-md-12">
+							<div class="form-group">
+								<input type="email" class="form-control form_cust" placeholder="Email"
+									name="email_address" validate="true" 
+									rules="required|email" autocomplete="on"
+								/>
+								<span class="err-msg" id="email_address" label="Email"></span>
+							</div>
+						</div>
+						<div class="col-md-12">
+							<div class="form-group">
+								<div class="input-group mb-2">
+									<span class="input-group-text" id="basic-addon1">+62</span>
+									<input type="text" class="form-control form_cust" aria-label="No Handphone" aria-describedby="basic-addon1"
+										name="phone_number" validate="true" formatter="number" rules="required" autocomplete="on"	
+									/>
+								</div>
+								<span class="err-msg" id="phone_number" label="No Handphone"></span>
+							</div>
+						</div>
+
+						<div class="col-md-12">
+							<button type="submit" class="btn_base btn_block btn_sm btn_primary_purple">Start Chat</button>
+						</div>
+
+					</div>
+				</form>
+
+			</div>
+		</template>
+		
+		<template v-if="session !== false">
+			<template>
+				<div id="chatBody" class="chat-body" style="overflow-y:auto" data-url="https://api-prod.kreditpro.id/api/cs/live-chat/reply-chat">
+					<template v-for="(v,k) in (chats||[])" >
+						
+						<div 
+							v-if="!!v.msg && !v.file" :key="k"
+							:class="'chat-bubble ' + ( v.send_by == 'USER' ? 'me' : 'you' )"
+						>
+							{{ v.msg }}
+							<span class="time">{{ timeOnly( v.send_at ) }}</span>
+						</div>
+
+						<div 
+							v-if="!!v.file" :key="k"
+							:class="'chat-bubble ' + ( v.send_by == 'USER' ? 'me' : 'you' )"
+						>
+							<div v-if="v.file_type == 'IMG'">
+								<a :href="'https://kreditpro.id/user-account-service/uploader/'+ v.file" target="_blank">
+									<img :src="'https://kreditpro.id/user-account-service/uploader/'+ v.file" height="200px" />
+								</a>
+							</div>
+							<div v-else>
+								<a :href="'https://kreditpro.id/user-account-service/uploader/'+ v.file" target="_blank"
+									:class="v.send_by=='CS' ? 'text-white' : ''"
+								>
+									<svg style="height:12px" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+										stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+										class="feather feather-paperclip">
+										<path
+											d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48">
+										</path>
+									</svg>
+									Lihat Lampiran
+								</a>
+							</div>
+
+							<div v-if="!!v.msg" style="margin-top:8px;text-align:left;">
+								{{ v.msg }}
+							</div>
+
+							<span class="time">{{ timeOnly( v.send_at ) }}</span>
+						</div>
+
+						<div 
+							v-if="!!v.robot" :key="k"
+							class="chat-bubble robot"
+						>
+							{{ timeOnly( v.send_at ) }} {{ v.robot }}
+						</div>
+
+					</template>
+
+					<template v-if="ended === true">
+						<div id="chatEnded" data-url="https://api-prod.kreditpro.id/api/cs/live-chat/rate-chat" class="chat-session-end">
+							<h5>This chat session has ended</h5>
+							<template v-if="rate === false">
+								<p>Thank you for chatting with us, If you can take a minute and rate this chat:</p>
+								<div class="rate-me">
+									<div @click="doRate('good')" class="rate-bubble great">
+										<span><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+												stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+												class="feather feather-thumbs-up">
+												<path
+													d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3">
+												</path>
+											</svg></span>
+										Great
+									</div>
+									<div @click="doRate('bad')"  class="rate-bubble bad">
+										<span><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+												stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+												class="feather feather-thumbs-down">
+												<path
+													d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17">
+												</path>
+											</svg></span>
+										Bad
+									</div>
+								</div>
+							</template>
+							<template v-else>
+								<p>Thank you, your rating is very valuable to us.</p>
+							</template>
+							<!-- <a class="transcript-chat">Need a Transcript?</a>
+							<div class="powered-by">Powered by css3transition</div> -->
+						</div>
+					</template>
+
+					<div v-if="csOntyping" class="chat-bubble you">
+						<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+style="margin: auto;display: block;shape-rendering: auto;width: 43px;height: 20px;"
+viewBox="0 0 100 100" preserveAspectRatio="xMidYMid">
+<circle cx="0" cy="44.1678" r="15" fill="#ffffff">
+    <animate attributeName="cy" calcMode="spline" keySplines="0 0.5 0.5 1;0.5 0 1 0.5;0.5 0.5 0.5 0.5"
+        repeatCount="indefinite" values="57.5;42.5;57.5;57.5" keyTimes="0;0.3;0.6;1" dur="1s"
+        begin="-0.6s"></animate>
+</circle>
+<circle cx="45" cy="43.0965" r="15" fill="#ffffff">
+    <animate attributeName="cy" calcMode="spline" keySplines="0 0.5 0.5 1;0.5 0 1 0.5;0.5 0.5 0.5 0.5"
+        repeatCount="indefinite" values="57.5;42.5;57.5;57.5" keyTimes="0;0.3;0.6;1" dur="1s"
+        begin="-0.39999999999999997s"></animate>
+</circle>
+<circle cx="90" cy="52.0442" r="15" fill="#ffffff">
+    <animate attributeName="cy" calcMode="spline" keySplines="0 0.5 0.5 1;0.5 0 1 0.5;0.5 0.5 0.5 0.5"
+        repeatCount="indefinite" values="57.5;42.5;57.5;57.5" keyTimes="0;0.3;0.6;1" dur="1s"
+        begin="-0.19999999999999998s"></animate>
+</circle>
+</svg>					</div>
+
+				</div>
+
+				<span v-if="!!loading" class="loading">
+					{{ loading }}...
+				</span>
+
+				<span v-if="!loading && !!msgFile" class="loading">
+					file attached : {{ msgFile.name }} <a @click="msgFile=null" style="margin-left:10px;cursor:pointer">X</a>
+				</span>
+
+				<div class="chat-input" v-if="ended === false">
+
+					<input type="text" 
+						placeholder="Type a message..."
+						v-model="msg" 
+						v-on:keyup.enter="doReply()"
+						:disabled="!!loading"
+					/>
+					<div class="input-action-icon">
+						<a @click="openUpload()">
+							<input id="chatFile" type="file" style="display:none" 			
+								@change="uploadFile"
+								data-url="https://kreditpro.id/user-account-service/api/app/ajax/upload"
+							/>
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+								class="feather feather-paperclip">
+								<path
+									d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48">
+								</path>
+							</svg>
+						</a>
+						<a @click="doReply()">
+							<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+								class="feather feather-send">
+								<line x1="22" y1="2" x2="11" y2="13"></line>
+								<polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+							</svg>
+						</a>
+					</div>
+				</div>
+			</template>
+			
+		</template>
+	</div>
+</div>
+<div class="support-fab">
+    <button class="fab">
+        <i class="icon-headphones"></i>
+        <i class="icon-x"></i>
+    </button>
+    <div class="support-container">
+        <a href="javascript:;" class="btn-start-chat"><i class="far fa-comment"></i></a>
+        
+        <a href="mailto:support@kreditpro.id" target="_blank"><i class="far fa-envelope"></i></a>
+    </div>
+</div>
+
+<footer id="footer">
+    <div class="footer-content">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="footer-widget">
+                        <h2 class="widget-title">Tentang KreditPro</h2>
+                        <span>KreditPro merupakan perusahan finansial teknologi dibawah PT Digiasia Bios. Saat ini KreditPro belum menyediakan layanan melalui aplikasi baik melalui AppStore ataupun Google Play.</span>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-8">
+                    <div class="row g-4">
+                        <div class="col-6 col-lg-3">
+                            <div class="footer-widget">
+                                <h2 class="widget-title">Tentang Kami</h2>
+                                <ul>
+                                    <li><a href="https://kreditpro.id/profil-perusahaan">Profile Perusahaan</a></li>
+                                    <li><a href="https://kreditpro.id/media">Media</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-3">
+                            <div class="footer-widget">
+                                <h2 class="widget-title">Layanan</h2>
+                                <ul>
+                                    <li><a href="https://kreditpro.id/pendanaan">Pendanaan</a></li>
+                                    <li><a href="https://kreditpro.id/pinjaman">Pinjaman</a></li>
+                                    <li><a href="https://kreditpro.id/jadi-partner">Jadi Partner KreditPro</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-3">
+                            <div class="footer-widget">
+                                <h2 class="widget-title">Informasi</h2>
+                                <ul>
+                                    <li><a href="https://kreditpro.id/blog">Blog</a></li>
+                                    <li><a href="https://kreditpro.id/faq">FAQ</a></li>
+                                    <li><a href="https://kreditpro.id/layanan-pengaduan">Layanan Pengaduan</a></li>
+                                    <li><a href="https://kreditpro.id/karir">Karir</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-6 col-lg-3">
+                            <div class="footer-widget">
+                                <h2 class="widget-title">Legal</h2>
+                                <ul>
+                                    <li><a href="https://kreditpro.id/kebijakan-privasi">Kebijakan Privasi</a></li>
+                                    <li><a href="https://kreditpro.id/ketentuan-pengguna">Ketentuan Penggunaan</a></li>
+                                    <li><a href="https://kreditpro.id/kebijakan-cookie">Kebijakan Cookie</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="footer-widget">
+                        <h2 class="widget-title">Hubungi Kami</h2>
+                        <div class="inner-widget">
+                                                            <a class="social-icon" href="https://www.instagram.com/kreditpro.id/" target="_blank"><i class="icon-instagram"></i></a>
+                                                                                        <a class="social-icon" href="https://www.facebook.com/kreditpro" target="_blank"><i class="icon-facebook"></i></a>
+                                                                                        <a class="social-icon" href="https://www.linkedin.com/company/kreditpro/" target="_blank"><i class="icon-linkedin"></i></a>
+                                                                                </div>
+                        <div class="inner-widget">
+                                                            <span>Sequis Center Lantai 10<br />
+Jl. Jenderal Sudirman No.71, RT.5/RW.3, Senayan, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12190</span>
+                                                    </div>
+                        <div class="inner-widget">
+                            <a href="https://wa.me/621578111222" target="_blank"><i class="fab fa-whatsapp mr-2"></i>&nbsp; 081578111222</a>
+                            <a href="mailto:support@kreditpro.id" target="_blank" class="ms-3"><i class="far fa-envelope mr-2"></i>&nbsp; support@kreditpro.id</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="disclaimer">
+                        <h3>Perhatian:</h3>
+                        <div class="row">
+                            <div class="col-lg-12">
+                                <ol style="margin-bottom:11px">
+	<li style="margin-bottom:11px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Layanan Pendanaan Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Dana dengan Penerima Dana, sehingga risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</span></span></span></span></li>
+	<li style="margin-bottom:11px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Risiko kredit atau gagal bayar sepenuhnya ditanggung oleh Pemberi Dana. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar yang terjadi.</span></span></span></span></li>
+	<li style="margin-bottom:11px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Penyelenggara dengan persetujuan masing-masing Pengguna (Pemberi Dana dan/atau Penerima Dana) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna (&quot;Pemanfaatan Data&quot;) pada atau didalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</span></span></span></span></li>
+	<li style="text-align:justify; margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Tidak Menerima Pendanaan di Lebih dari 3 Penyelenggara LPBBTI, Penerima Dana menyatakan bahwa Penerima Dana tidak menerima pendanaan di lebih dari 3 (tiga) Penyelenggara LPBBTI, termasuk KreditPro sebagai Penyelenggara LPBBTI resmi berijin dari OJK, dan yang dinyatakan sebagai pinjaman aktif yang akan dan/atau sedang menjadi kewajiban terhutang pada Penerima Dana.</span></span></span></span></li>
+	<li style="text-align:justify; margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Kewajiban untuk Menyampaikan Informasi yang Benar, Penerima Dana wajib memberikan informasi yang benar dan akurat mengenai status pendanaan yang diterima. Jika di kemudian hari ditemukan bahwa Penerima Dana menerima pendanaan lebih dari ketentuan yang ada, maka Penerima Dana bersedia menerima sanksi yang berlaku.</span></span></span></span></li>
+	<li style="text-align:justify; margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Pemberian informasi sebagaimana disebutkan pada poin 4 dan 5 di atas dilakukan berdasarkan peraturan perundang-undangan yang berlaku di Indonesia terkait dengan Layanan Pendanaan Berbasis Teknologi Informasi atau LPBBTI beserta dengan perubahannya.</span></span></span></span></li>
+	<li style="text-align:justify; margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Dengan mengikuti program penyaluran pinjaman atau menerima dana melalui KreditPro, Anda memberikan izin kepada KreditPro untuk memverifikasi informasi yang Anda berikan, termasuk status pendanaan yang diterima dari penyelenggara LPBBTI dan/atau lembaga pendanaan lainnya yang bersesuaian. Anda setuju untuk memberikan informasi yang benar dan dilakukannya pemeriksaan lebih lanjut terkait dengan hal ini oleh KreditPro.</span></span></span></span></li>
+	<li style="text-align:justify; margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Penerima Dana bertanggung jawab penuh atas informasi yang diberikan dan kewajiban terkait pendanaan yang diterima. Jika ditemukan ketidaksesuaian atau pelanggaran terhadap ketentuan ini, Penerima Dana siap untuk menerima sanksi, yang dapat mencakup pembatalan proses, larangan partisipasi dalam program, atau tindakan hukum lainnya. Pelanggaran yang baru diketahui dikemudian hari memberikan konsekuensi hukum batalnya perjanjian terkait pendanaan. Oleh karenanya, Penerima Dana wajib saat itu juga mengembalikan dana yang telah diterima secara penuh dan seketika.</span></span></span></span></li>
+	<li style="text-align:justify; margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">KreditPro berhak untuk menghentikan kerjasama atau memberikan sanksi kepada Penerima Dana jika ditemukan pelanggaran terhadap syarat dan ketentuan ini, termasuk namun tidak terbatas pada penerimaan pendanaan di lebih dari 3 (tiga) penyelenggara LPBBTI termasuk KreditPro, dan/atau yang dinyatakan tidak sesuai dengan ketentuan berlaku.</span></span></span></span></li>
+	<li style="margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Pemberi Dana yang belum memiliki pengetahuan dan pengalaman pendanaan, disarankan untuk tidak menggunakan layanan ini.</span></span></span></span></li>
+	<li style="margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Penerima Dana harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</span></span></span></span></li>
+	<li style="margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Setiap kecurangan tercatat dalam digital di dunia maya dapat diketahui masyarakat luas di media sosial </span></span></span></span></li>
+	<li style="margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan (OJK), tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Dana maupun Penerima Dana (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Dana dan/atau Penerima Dana.</span></span></span></span></li>
+	<li style="margin-bottom:11px; margin-left:8px"><span style="font-size:11pt"><span style="tab-stops:list 36.0pt"><span style="line-height:107%"><span style="font-family:Calibri,sans-serif">Setiap transaksi dan kegiatan pendanaan atau pelaksanaan kesepakatan mengenai pendanaan antara atau yang melibatkan Penyelenggara, Pemberi Dana, dan/atau Penerima Dana wajib dilakukan escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 40 tahun 2024 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Perdata</span></span></span></span></li>
+	<li style="margin-bottom:11px; margin-left:8px"><span lang="IN" style="font-size:11.0pt"><span style="line-height:107%"><span style="font-family:&quot;Calibri&quot;,sans-serif">KreditPro berhak untuk mengubah atau memperbarui syarat dan ketentuan ini kapan saja tanpa pemberitahuan terlebih dahulu. Anda disarankan untuk secara berkala memeriksa halaman ini untuk memastikan Anda memahami syarat dan ketentuan yang berlaku.</span></span></span></li>
+</ol>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="additional_info">
+                        <p>PT Tri Digi Fin (&quot;KreditPro&quot;) telah berizin di Otoritas Jasa Keuangan (&quot;OJK&quot;) sebagai Perusahaan Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dengan Surat Tanda Berizin KEP -130/D.05/2019 pada tanggal 13 Desember 2019 sehingga pelaksanaan kegiatan usahanya diawasi secara ketat oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 40 tahun 2024 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="copyright-content">
+            <div class="container">
+                <div class="copyright-text text-center">&copy; 2022 PT Tri Digi Fin. Seluruh hak cipta dilindungi undang-undang.</div>
+            </div>
+        </div>
+</footer>
+
+
+  <div class="modal fade" id="tkbModal">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header pb-0">
+          <h2 class="modal-title">TKB90</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="tkb-content">
+            <p>Tingkat Keberhasilan 90 (TKB90) menunjukan keberhasilan KreditPro dalam menjaga tingkat kredit bermasalah (Non Performing Loan/NPL) agar tetap rendah.</p><p>Semakin tinggi angka TKB, semakin baik performa platform dalam menekan angka NPL.</p>
+            <div class="p-3 border mb-3">
+              <img src="https://kreditpro.id/assets/images/tkb-img.png" alt="Rumus TKB90">
+            </div>
+            <p>Keterangan:</p><p>TKB90 adalah ukuran tingkat keberhasilan penyelenggara Fintech P2P Lending dalam memfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo.</p><p>TWP90 adalah ukuran tingkat wanprestasi atau kelalaian penyelesaian kewajiban yang tertera dalam perjanjian di atas 90 hari sejak tanggal jatuh tempo.</p><small>*TKB90 diperbaharui secara berkala pada pukul 00.00 WIB setiap hari.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>      
+        
+        <div class="modal fade" id="expiredModal" data-bs-backdrop="static" data-bs-keyboard="false">
+	<div class="modal-dialog modal-dialog-centered">
+		<div class="box_wrap_info w-100">
+			<div class="mainContent">
+				<div class="wrap_ic_info">
+					<img src="https://kreditpro.id/assets/images/icons/ic-warning.png" alt="Sesi Berakhir" title="" />
+				</div>
+				<h3>Sesi Anda Telah Berakhir</h3>
+        <p class="text-center">Silakan login kembali untuk melanjutkan aktivitas Anda di platform KreditPro.</p>
+        <div class="text-center mt-3">
+          <a href="javascript:;" class="confirmModalAction btn_base btn_primary_purple mr-2" onclick="logout()">Keluar</a>          
+        </div>
+			</div>
+			<div class="loadingSpinner d-none text-center">
+				<div class="spinner"></div>
+				<h3>Mohon Tunggu...</h3>
+			</div>
+		</div>
+	</div>
+</div>    </div>
+    
+    <a href="#" id="scrollTop"><i class="icon-chevron-up"></i><i class="icon-chevron-up"></i></a>
+    <script src="https://kreditpro.id/assets/js/bootstrap.bundle.min.js"></script>
+    <script src="https://kreditpro.id/assets/js/tiny-slider.js?v=0.1"></script>
+    <script src="https://kreditpro.id/assets/js/slimselect.min.js"></script>
+    <script src="https://kreditpro.id/assets/js/custom.js?v=0.7"></script>
+    <script src="https://kreditpro.id/assets/js/custom-pg.js?v=0.4"></script>
+
+    <script src="https://kreditpro.id/assets/js/libs/axios/dist/axios.min.js"></script>
+    <script type="module" src="https://kreditpro.id/assets/js/vue2.min.js"></script>
+    <script type="module" src="https://kreditpro.id/assets/js/socket-client.min.js"></script>
+    <script src="https://kreditpro.id/assets/js/libs/crypto-js/crypto-js.js"></script>
+    <script src="https://kreditpro.id/assets/js/libs/c-alert/c-alert.js"></script>
+    <script type="module" src="https://kreditpro.id/assets/js/chatcs.js?v=0.4"></script>
+    
+        <script type="module" src="https://kreditpro.id/assets/js/main.js?v=2.1"></script>
+    
+      <script>
+   let whyBoxes=document.querySelectorAll('.rb-box[role="button"]'),whyDetails=document.querySelectorAll(".rb-main-content");whyBoxes.forEach((e,t)=>{e.addEventListener("click",function(){whyBoxes.forEach(e=>{e.parentElement.classList.remove("active")}),whyDetails.forEach(e=>{e.classList.remove("active")}),e.parentElement.classList.add("active"),whyDetails[t].classList.add("active")})});let testimonyNavs=document.querySelectorAll(".testimony-nav .btn_base");testimonyNavs.forEach(e=>{e.addEventListener("click",function(){testimonyNavs.forEach(e=>{e.classList.remove("btn_primary_purple"),e.classList.remove("btn_primary_orange"),e.classList.add("btn_outline_purple")}),e.classList.remove("btn_outline_purple"),"lender"==e.dataset.tsToggle?(e.classList.add("btn_primary_orange"),document.getElementById("lenderTestimony").classList.add("active"),document.getElementById("brwTestimony").classList.remove("active")):(e.classList.add("btn_primary_purple"),document.getElementById("lenderTestimony").classList.remove("active"),document.getElementById("brwTestimony").classList.add("active"))})});var homeSlider=tns({container:".hero-slider-wrapper",items:1,loop:!0,mouseDrag:!0,center:!0,autoplay:!1,autoplayTimeout:1e3*parseInt("3"),controlsText:['<i class="icon-chevron-left"></i>','<i class="icon-chevron-right"></i>',]});
+  </script>
+    
+</body>
+
+</html>

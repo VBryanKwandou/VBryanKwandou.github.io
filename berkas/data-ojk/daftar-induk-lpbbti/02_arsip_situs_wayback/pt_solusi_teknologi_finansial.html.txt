@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Modal Nasional</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="facebook-domain-verification" content="plne1wj387ogo5oieikjjq1llghrqk" />
+    <!-- Favicon -->
+    <link href="/image/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="/v2/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="/v2/lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="/v2/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="/v2/css/style.css" rel="stylesheet">
+            
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "LoanOrCredit",
+            "name": "Modal Nasional",
+            "alternateName": "PT. Solusi Teknologi Finansial",
+            "url": "https://www.modalnasional.co.id/",
+            "logo": "https://www.modalnasional.co.id/image/logo.png",
+            "description": "Modal Nasional adalah platform P2P Lending berizin OJK (KEP-50/D.05/2021). Menyediakan pinjaman tunai hingga Rp 20.000.000 dengan proses cepat.",
+            "identifier": "KEP-50/D.05/2021",
+            "areaServed": "ID",
+            "amount": {
+                "@type": "MonetaryAmount",
+                "currency": "IDR",
+                "minValue": "500000",
+                "maxValue": "20000000"
+            },
+            "feesAndCommissionsSpecification": "Bunga transparan mulai dari 0.3% per hari",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Jl. Kresek Raya Greenlake City Boulevard, Komplek Ruko Crown blok F19C, Cipondoh",
+                "addressLocality": "Kota Tangerang",
+                "addressRegion": "Provinsi Banten",
+                "postalCode": "15147",
+                "addressCountry": "ID"
+            },
+            "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.8",
+                "bestRating": "5",
+                "worstRating": "1",
+                "reviewCount": "450000"
+            },
+            "memberOf": {
+                "@type": "Organization",
+                "name": "AFPI"
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar & Carousel Start -->
+<div class="container-fluid position-relative p-0">
+    <nav class="navbar navbar-expand-lg navbar-dark px-5 py-3 py-lg-0">
+        <a href="/" class="navbar-brand p-0">
+            <img src="/image/logo.png" alt="logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="fa fa-bars"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto py-0">
+                                                            <a href="/" class="nav-item nav-link active">Home</a>
+                                                                                <a href="/riplay" class="nav-item nav-link">Riplay</a>
+                                                                                <a href="/events" class="nav-item nav-link">Events</a>
+                                                                                <a href="/faq" class="nav-item nav-link">Faq</a>
+                                                                                <a href="/about-us" class="nav-item nav-link">Tentang Kami</a>
+                                                                                <a href="/contact-us" class="nav-item nav-link">Hubungi Kami</a>
+                                                                                <a href="/accountdeletion" class="nav-item nav-link">Penghapusan Akun</a>
+                                                                                <a href="/career" class="nav-item nav-link">Karir</a>
+                                                </div>
+            <div class="dropdown px-4">
+                <button data-mdb-button-init
+                        data-mdb-ripple-init data-mdb-dropdown-init class="btn btn-primary dropdown-toggle"
+                        type="button"
+                        id="dropdownMenuButton"
+                        data-mdb-toggle="dropdown"
+                        aria-expanded="false"
+                >
+                    TKB90 : 98.01%
+                </button>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                    <li><a class="dropdown-item" href="#">TKB60
+                            : 78.55%</a></li>
+                    <li><a class="dropdown-item" href="#">TKB30
+                            : 55.1%</a></li>
+                    <li><a class="dropdown-item" href="#">TKB0
+                            : 31.74%</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+            <div id="header-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="v2/img/carousel-1.jpg" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <div class="p-3" style="max-width: 900px;">
+                            <h5 class="text-white text-uppercase mb-3 animated slideInDown">Platform P2P Lending membantu finansial dan usaha Anda</h5>
+                            <h1 class="display-1 text-white mb-md-4 animated zoomIn">Modal Nasional</h1>
+                            <a href="https://play.google.com/store/apps/details?id=com.modalnasional.fintech" target="_blank" class="btn  py-md-3 px-md-5 animated slideInRight">
+                                <img class="w-100" src="v2/img/mn_button_googleplay.png" alt="Image">
+                            </a>
+                            <a href="https://app.modalnasional.co.id/" target="_blank" class="btn  py-md-3 px-md-5 animated slideInRight">
+                                <img class="w-100" src="v2/img/mn_button_appstore.png" alt="Image">
+                            </a>
+                            <a href="https://wa.me/+6282137834257" target="_blank" class="btn  py-md-3 px-md-5 animated slideInRight">
+                                <img class="w-100" src="v2/img/mn_button_whatsapp.png" alt="Image">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- Navbar & Carousel End -->
+        
+            <!-- Facts Start -->
+    
+    <!-- Facts Start -->
+
+
+    <!-- Features Start -->
+    <div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="section-title text-center position-relative pb-3 mb-5 mx-auto" style="max-width: 600px;">
+                
+                <h1 class="mb-0">Cara menggunakan Aplikasi Modal Nasional</h1>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="row g-5">
+                        <div class="col-12 wow zoomIn" data-wow-delay="0.2s">
+                            <div class="bg-primary rounded d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="fa fa-cubes text-white"></i>
+                            </div>
+                            <h4>LENGKAPI DATA PRIBADI</h4>
+                            <p class="mb-0">Data Pribadi bisa berupa informasi pribadi, pekerjaan, dan foto-foto dokumen yang diperlukan</p>
+                        </div>
+                        <div class="col-12 wow zoomIn" data-wow-delay="0.6s">
+                            <div class="bg-primary rounded d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="fas fa-hand-holding-usd text-white"></i>
+                            </div>
+                            <h4>AJUKAN PINJAMAN</h4>
+                            <p class="mb-0">Ajukan pinjaman sesuai dengan kebutuhan peminjam..</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4  wow zoomIn" data-wow-delay="0.9s" style="min-height: 350px;">
+                    <div class="position-relative h-100">
+                        <img class="position-absolute w-100 h-100 rounded wow zoomIn" data-wow-delay="0.1s" src="/image/phones/iphone-feature.png" style="object-fit: cover;">
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="row g-5">
+                        <div class="col-12 wow zoomIn" data-wow-delay="0.4s">
+                            <div class="bg-primary rounded d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="fas fa-user-check text-white"></i>
+                            </div>
+                            <h4>TUNGGU PROSES ANALISA DATA</h4>
+                            <p class="mb-0">Tunggu data anda sedang diperiksa oleh staff ahli kami. Dalam proses ini jika semua syarat telah sesuai akan segera di setujui. Jika sudah disetujui maka
+                                Dana akan di kirimkan ke rekening peminjam.</p>
+                        </div>
+                        <div class="col-12 wow zoomIn" data-wow-delay="0.8s">
+                            <div class="bg-primary rounded d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="fa fa-phone-alt text-white"></i>
+                            </div>
+                            <h4>BAYAR TEPAT WAKTU</h4>
+                            <p class="mb-0">Setelah jatuh tempo, peminjam diwajibkan untuk membayar tepat waktu sesuai dengan tenor dan jumlah yang sudah ditetapkan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Features Start -->
+
+    <!-- Cakupan Area Start -->
+    <div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="section-title text-center position-relative pb-3 mb-4 mx-auto" style="max-width: 600px;">
+                <h1 class="mb-0">Area cakupan luas, seluruh Indonesia!</h1>
+            </div>
+            <div class="row justify-content-center">
+                <img src="image/backgrounds/indonesia.jpg" class="img-fluid" style="max-width: 900px;">
+            </div>
+        </div>
+    </div>
+    <!-- Cakupan Area End -->
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="section-title text-center position-relative pb-3 mb-4 mx-auto" style="max-width: 600px;">
+                
+                <h1 class="mb-0">Keuntungan Pinjam-Meminjam di Modal Nasional</h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.6s">
+                <div class="testimonial-item bg-light my-4">
+                    <div class="d-flex align-items-center pt-5 pb-5 px-5">
+                        <img class="img-fluid rounded" src="v2/img/icons/tick.png" style="width: 60px; height: 60px;">
+                        <div class="ps-4">
+                            <small class="text-uppercase">Proses Analisa Data Anda Cepat dan Tepat</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item bg-light my-4">
+                    <div class="d-flex align-items-center pt-5 pb-5 px-5">
+                        <img class="img-fluid rounded" src="v2/img/icons/protection.png" style="width: 60px; height: 60px;">
+                        <div class="ps-4">
+                            <small class="text-uppercase">Data Anda Tersimpan Dengan Aman</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item bg-light my-4">
+                    <div class="d-flex align-items-center pt-5 pb-5 px-5">
+                        <img class="img-fluid rounded" src="v2/img/icons/funding.png" style="width: 60px; height: 60px;">
+                        <div class="ps-4">
+                            <small class="text-uppercase">Pinjaman Cair Dengan Cepat Langsung ke Rekening Peminjam</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item bg-light my-4">
+                    <div class="d-flex align-items-center pt-5 pb-5 px-5">
+                        <img class="img-fluid rounded" src="image/feature-images/berizin-dan-diawasi-oleh-ojk.png" style="width: 60px; height: 60px;">
+                        <div class="ps-4">
+                            <small class="text-uppercase">Ber Izin & Di Awasi (Legal) Oleh OJK</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+    <div class="container-fluid py-5 wow fadeInUp">
+        <div class="section-title text-center position-relative pb-3 mb-4 mx-auto" style="max-width: 600px;">
+            <h1 class="mb-0">Kinerja Pendanaan di Modal Nasional</h1>
+        </div>
+        <div class="container py-5 pt-lg-0">
+            <div class="row gx-0 justify-content-center">
+                <div class="col-lg-4 wow zoomIn" data-wow-delay="0.3s">
+                    <div class="bg-light shadow d-flex align-items-center justify-content-center p-4" style="height: 150px;">
+                        <div class="bg-primary d-flex align-items-center justify-content-center rounded mb-2" style="width: 60px; height: 60px;">
+                            <i class="fa fa-users text-white"></i>
+                        </div>
+                        <div class="ps-4">
+                            <h5 class="text-primary mb-0">Total Penerima Dana Sejak Berdiri</h5>
+                            <h1 class="mb-0">2.04JT</h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow zoomIn" data-wow-delay="0.1s">
+                    <div class="bg-primary shadow d-flex align-items-center justify-content-center p-4" style="height: 150px;">
+                        <div class="bg-white d-flex align-items-center justify-content-center rounded mb-2" style="width: 60px; height: 60px;">
+                            <i class="fa fa-user-friends text-primary"></i>
+                        </div>
+                        <div class="ps-4">
+                            <h5 class="text-white mb-0">Total Pemberi Dana Sejak Berdiri</h5>
+                            <h1 class="text-white mb-0">8</h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow zoomIn" data-wow-delay="0.3s">
+                    <div class="bg-light shadow d-flex align-items-center justify-content-center p-4" style="height: 150px;">
+                        <div class="bg-primary d-flex align-items-center justify-content-center rounded mb-2" style="width: 60px; height: 60px;">
+                            <i class="fa fa-users text-white"></i>
+                        </div>
+                        <div class="ps-4">
+                            <h5 class="text-primary mb-0">Total Pendanaan Sejak Berdiri</h5>
+                            <h1 class="mb-0">2.14T</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row gx-0">
+                <div class="col-lg-4 wow zoomIn" data-wow-delay="0.1s">
+                    <div class="bg-primary shadow d-flex align-items-center justify-content-center p-4" style="height: 150px;">
+                        <div class="bg-white d-flex align-items-center justify-content-center rounded mb-2" style="width: 60px; height: 60px;">
+                            <i class="fa fa-coins text-primary"></i>
+                        </div>
+                        <div class="ps-4">
+                            <h5 class="text-white mb-0">Total Penerima Dana Pada Tahun Berjalan</h5>
+                            <h1 class="text-white mb-0">45.80RB</h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow zoomIn" data-wow-delay="0.3s">
+                    <div class="bg-light shadow d-flex align-items-center justify-content-center p-4" style="height: 150px;">
+                        <div class="bg-primary d-flex align-items-center justify-content-center rounded mb-2" style="width: 60px; height: 60px;">
+                            <i class="fa fa-coins text-white"></i>
+                        </div>
+                        <div class="ps-4">
+                            <h5 class="text-primary mb-0">Total Pemberi Dana Pada Tahun Berjalan</h5>
+                            <h1 class="mb-0">5</h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow zoomIn" data-wow-delay="0.6s">
+                    <div class="bg-primary shadow d-flex align-items-center justify-content-center p-4" style="height: 150px;">
+                        <div class="bg-white d-flex align-items-center justify-content-center rounded mb-2" style="width: 60px; height: 60px;">
+                            <i class="fa fa-balance-scale text-primary"></i>
+                        </div>
+                        <div class="ps-4">
+                            <h5 class="text-white mb-0">Total Pendanaan Pada Tahun Berjalan</h5>
+                            <h1 class="text-white mb-0">47.07M</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row gx-0 justify-content-center">
+                <div class="col-lg-4 wow zoomIn" data-wow-delay="0.3s">
+                    <div class="bg-light shadow d-flex align-items-center justify-content-center p-4" style="height: 150px;">
+                        <div class="bg-primary d-flex align-items-center justify-content-center rounded mb-2" style="width: 60px; height: 60px;">
+                            <i class="fa fa-users text-white"></i>
+                        </div>
+                        <div class="ps-4">
+                            <h5 class="text-primary mb-0">Total Penerima Dana Aktif Berupa Posisi Akhir</h5>
+                            <h1 class="mb-0">15.25RB</h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow zoomIn" data-wow-delay="0.1s">
+                    <div class="bg-primary shadow d-flex align-items-center justify-content-center p-4" style="height: 150px;">
+                        <div class="bg-white d-flex align-items-center justify-content-center rounded mb-2" style="width: 60px; height: 60px;">
+                            <i class="fa fa-user-friends text-primary"></i>
+                        </div>
+                        <div class="ps-4">
+                            <h5 class="text-white mb-0">Total Pemberi Dana Aktif Berupa Posisi Akhir</h5>
+                            <h1 class="text-white mb-0">5</h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 wow zoomIn" data-wow-delay="0.3s">
+                    <div class="bg-light shadow d-flex align-items-center justify-content-center p-4" style="height: 150px;">
+                        <div class="bg-primary d-flex align-items-center justify-content-center rounded mb-2" style="width: 60px; height: 60px;">
+                            <i class="fa fa-users text-white"></i>
+                        </div>
+                        <div class="ps-4">
+                            <h5 class="text-primary mb-0">Total Pendanaan Aktif Berupa Posisi Akhir</h5>
+                            <h1 class="mb-0">13.41M</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row gx-0 justify-content-center">
+                <div class="col-lg-4 wow zoomIn" data-wow-delay="0.3s">
+                    <div class="bg-light shadow d-flex align-items-center justify-content-center p-4" style="height: 150px;">
+                        <div class="bg-primary d-flex align-items-center justify-content-center rounded mb-2" style="width: 60px; height: 60px;">
+                            <i class="fa fa-users text-white"></i>
+                        </div>
+                        <div class="ps-4">
+                            <h5 class="text-primary mb-0">Total Penerima Dana Sejak Berdiri (Unique)</h5>
+                            <h1 class="mb-0">715.28RB</h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <h4>Disclaimer Risiko</h4>
+        <div class="row g-5 content">
+            <div class="leftcontent">
+                <div class="p">
+                    <div>1.</div>
+                    <div class="protocolContent">
+                        Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+                    </div>
+                </div>
+                <div class="p">
+                    <div>2.</div>
+                    <div class="protocolContent">
+                        Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.
+                    </div>
+                </div>
+                <div class="p">
+                    <div>3.</div>
+                    <div class="protocolContent">
+                        Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+                    </div>
+                </div>
+                <div class="p">
+                    <div>4.</div>
+                    <div class="protocolContent">
+                        Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.
+                    </div>
+                </div>
+                <div class="p">
+                    <div>5.</div>
+                    <div class="protocolContent">
+                        Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.
+                    </div>
+                </div>
+                <div class="p">
+                    <div>6.</div>
+                    <div class="protocolContent">
+                        Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+                    </div>
+                </div>
+                <div class="p">
+                    <div>7.</div>
+                    <div class="protocolContent">
+                        Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman
+                    </div>
+                </div>
+                <div class="p">
+                    <div>8.</div>
+                    <div class="protocolContent">
+                        Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+                    </div>
+                </div>
+                <div class="p">
+                    <div>9.</div>
+                    <div class="protocolContent">
+                        Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masingmasing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+                    </div>
+                </div>
+                <div class="p">
+                    <div>10.</div>
+                    <div class="protocolContent">
+                        Perolehan izin<br>
+                        Platform harus dengan jelas menampilkan informasi pribadi Anda yang dikumpulkan, dan Anda dapat memilih untuk tidak memberikan informasi pribadi tersebut. Kami tidak akan pernah mengungkapkan informasi pribadi Anda kepada pihak ketiga tanpa izin Anda.
+                        <ol type="i">
+                            <li>Kami memerlukan izin kamera untuk memberi Anda pengalaman yang lancar dan memungkinkan Anda memfoto KTP anda serta dokumen lain yang diperlukan selama proses pengajuan pinjaman dan mengunggah aplikasi Anda.</li>
+                            <li>Kami mengumpulkan informasi lokasi dari perangkat Anda untuk mengurangi risiko yang terkait dengan akun Anda. Kami menyimpan informasi perkiraan lokasi Anda di database sistem kami.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+            <div class="rightcontent">
+                <div class="p">
+                    <div>11.</div>
+                    <div class="protocolContent">
+                        Form/ Bentuk Formulir Persetujuan Subyek Data<br>
+                        Modal Nasional dapat memberitahukan data dan informasi yang dimiliki oleh para pemberi pinjaman bila diwajibkan dan/atau oleh Otoritas Jasa Keuangan, institusi kepolisian, atau perintah resmi dari pengadilan. Misalnya, dengan menerima perjanjian privasi ini, Anda juga menerima Data Subject Consent Form/ Bentuk Formulir Persetujuan Subyek Data.
+                        <ol type="i">
+                            <li>Saya (Pengguna/end-user) akan menggunakan layanan PT Privy Identitas Digital termasuk namun tidak terbatas pada layanan penerbitan sertifikat elektronik yang disediakan oleh PT Privy Identitas Digital.</li>
+                            <li>PT Solusi Teknologi Finansial bekerja sama dengan PT Advance Intelligence Indonesia yang terhubung dengan PT Privy Identitas Digital selaku Penyelenggara Tanda Tangan Elektronik tersertifikasi dan Penyelenggara Sertifikasi Elektronik yang berinduk pada Kementerian Komunikasi dan Informatika Republik Indonesia dengan merek Privy.</li>
+                            <li>Saya menyatakan setuju untuk mendaftar sebagai pengguna Privy untuk menggunakan layanan PT Privy Identitas Digital termasuk namun tidak terbatas pada penerbitan sertifikat elektronik oleh PT Privy Identitas Digital.</li>
+                            <li>Saya (Pengguna/end-user) memberi kuasa dan persetujuan kepada PT Solusi Teknologi Finansial untuk meneruskan dan menggunakan data KTP, swafoto, nomor ponsel dan alamat surel saya sebagai data pendaftaran kepada PT Advance Intelligence Indonesia dan PT Privy Identitas Digital guna memenuhi ketentuan Peraturan Perundang-undangan, yaitu Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik, dan Peraturan Kementerian Informasi dan Komunikasi Nomor 11 Tahun 2018 tentang Penyelenggaraan Sertifikasi Elektronik, termasuk untuk keperluan verifikasi seluruh data tersebut.</li>
+                            <li>Dengan ini Saya menyatakan setuju untuk terikat pada syarat dan ketentuan layanan Privy yang terdapat pada tautan berikut: Kebijakan Privasi (https://privy.id/kebijakan-privasi), dan Syarat dan Ketentuan Privy (https://privy.id/terms-and-conditions).</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="p">
+                    <div>12.</div>
+                    <div class="protocolContent">
+                        Layanan pihak ketiga<br>
+                        Kami dapat mengumpulkan, menyimpan, menggunakan, mengungkapkan dan/atau memproses Informasi Pribadi Anda untuk tujuan berikut:
+                        <ol type="i">
+                            <li>memproses, mengadministrasikan, mengelola, dan menangani layanan atau produk yang disediakan oleh pihak ketiga mana pun kepada Kami;</li>
+                            <li>mengembangkan, meningkatkan atau menyediakan layanan dan produk yang digunakan untuk identifikasi pengguna, verifikasi, penilaian kredit dan/atau profil risiko yang ditawarkan atau akan ditawarkan oleh Kami atau pihak ketiga lainnya,</li>
+                            <li>melatih model dan algoritma kecerdasan buatan atau pembelajaran mesin sehubungan dengan pengembangan, peningkatan, atau penyediaan layanan dan produk yang ditawarkan oleh kami atau pihak ketiga lainnya.</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="p">
+                    <div>13.</div>
+                    <div class="protocolContent">
+                        Hapus akun<br>
+                        <ol type="i">
+                            <li>Setelah masuk Modal Nasional, klik "Saya";</li>
+                            <li>Klik "Pengaturan";</li>
+                            <li>Klik "Hapus Akun";</li>
+                            <li>Baca dengan cermat "Peringatan Risiko" yang ditampilkan di jendela pop-up dan centang "Setuju untuk menghapus";</li>
+                            <li>Setelah memverifikasi informasi Anda, klik "Berikutnya"</li>
+                            <li>Centang "Konfirmasi Penghapusan" untuk melengkapi permohonan penghapusan; pilih "Batalkan Penghapusan" untuk membatalkan permohonan penghapusan Anda.</li>
+                        </ol>
+                        Catatan: Setelah Anda menghapus akun platform Modal Nasional Anda, kami akan menyimpan informasi relevan Anda sesuai dengan hukum dan peraturan; setelah periode penyimpanan resmi terlampaui, kami akan menghapus informasi pribadi Anda.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light mt-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container">
+            <div class="row gx-5">
+                <div class="col-lg-4 col-md-6 footer-about">
+                    <div class="d-flex flex-column align-items-center justify-content-center text-center h-100 bg-primary p-4">
+                        <img src="/image/phones/iphone-chat.png" style="margin-top:-150px;width:200px;">
+                        <a href="/" class="navbar-brand">
+                            <img src="/image/logo.png" alt="footer-logo">
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.modalnasional.fintech" target="_blank" class="btn">
+                            <img class="w-100" src="v2/img/mn_button_googleplay.png" alt="Image">
+                        </a>
+                    </div>
+
+                </div>
+                <div class="col-lg-8 col-md-6">
+                    <div class="row gx-5">
+                        <div class="col-lg-4 col-md-12 pt-5 mb-5">
+                            <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                                <h3 class="text-light mb-0">Get In Touch</h3>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <i class="bi bi-geo-alt text-primary me-2"></i>
+                                <p class="mb-0">Jl. Kresek Raya Greenlake City Boulevard, Komplek Ruko Crown blok F19C, Cipondoh, Kota Tangerang, 15147</p>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <i class="bi bi-envelope-open text-primary me-2"></i>
+                                <p class="mb-0">cs@modalnasional.co.id</p>
+                            </div>
+                            <div class="d-flex mb-2">
+                                <i class="bi bi-telephone text-primary me-2"></i>
+                                <p class="mb-0">021-31196770</p>
+                            </div>
+                            <div class="d-flex mt-4">
+                                <a class="btn btn-primary btn-square" href="https://www.instagram.com/modalnasional/"><i class="fab fa-instagram fw-normal"></i></a>
+                                <span>&nbsp;&nbsp;</span>
+                                <a class="btn btn-primary btn-square" href="https://www.facebook.com/profile.php?id=61591248320809"><i class="fab fa-facebook fw-normal"></i></a>
+                                <span>&nbsp;&nbsp;</span>
+                                <a href="https://wa.me/+6282137834257" target="_blank" class="btn btn-primary btn-square" style="padding: 0px;">
+                                    <img class="w-100" src="v2/img/mn_bottom_button_whatsapp.png" alt="Image">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-12 pt-0 pt-lg-5 mb-5">
+                            <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                                <h3 class="text-light mb-0">Quick Links</h3>
+                            </div>
+                            <div class="link-animated d-flex flex-column justify-content-start">
+                                                                                                <a class="text-light mb-2" href="/product"><i class="bi bi-arrow-right text-primary me-2"></i>Produk</a>
+                                                                                                                                <a class="text-light mb-2" href="/events"><i class="bi bi-arrow-right text-primary me-2"></i>Events</a>
+                                                                                                                                <a class="text-light mb-2" href="/faq"><i class="bi bi-arrow-right text-primary me-2"></i>Faq</a>
+                                                                                                                                <a class="text-light mb-2" href="/about-us"><i class="bi bi-arrow-right text-primary me-2"></i>Tentang Kami</a>
+                                                                                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-12 pt-0 pt-lg-5 mb-5">
+                            <img class="img-license-footer" src="/image/app-badge/afpi_20211227.jpg" alt="Anggota AFPI">
+                            <img class="img-license-footer" src="/image/app-badge/berizin-dan-diawasi-oleh-ojk.png" alt="Berizin OJK">
+                            <img class="img-license-footer" src="/image/app-badge/iso27001.png" alt="Sertifikasi ISO27001">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid text-white" style="background: #061429;">
+        <div class="container text-center">
+            <div class="row justify-content-end">
+                <div class="col-lg-8 col-md-6">
+                    <div class="d-flex align-items-center justify-content-center" style="height: 75px;">
+                        <p class="mb-0">&copy; 2018 - 2026 <a class="text-white border-bottom" href="#">PT. Solusi Teknologi Finansial</a>. All Rights Reserved.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <div id="myModal" class="modal fade">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">PT. Solusi Teknologi Finansial</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p style="text-align: justify;">1. Nama Produk yang terdaftar resmi di Kementerian Komunikasi dan Informatika adalah "Modal Nasional" dengan website www.modalnasional.co.id
+                        sesuai dengan nomor surat 01184/DJAI.PSE/10/2018.
+                    </p>
+                    <p style="text-align: justify;">
+                        2. PT. Solusi Teknologi Finansial - Modal Nasional telah secara resmi ber Izin di Otoritas Jasa Keuangan (OJK) sesuai dengan
+                        nomor KEP-50/D.05/2021
+                    </p>
+                    <p style="text-align: justify;">
+                        3. Selalu ber Hati-hati terhadap semua pihak yang mengatasnamakan Modal Nasional, Apabila anda ragu harap hubungi Customer Service atau Email yang tertera di aplikasi Modal Nasional.
+                    </p>
+                    <p style="text-align: justify;">
+                        4. Pembayaran hanya dilakukan ke nomor Virtual Account yang tertera pada Aplikasi Modal Nasional.
+                    </p>
+                    <div style="padding-top: 5%"></div>
+                    <p style="text-align: justify;">
+                        Kami tidak bertanggung jawab atas website/oknum yang mengklaim sebagai penyelenggara jasa keuangan diluar website/aplikasi/platform Resmi Modal Nasional.
+                    </p>
+                    <p style="text-align: center;  color: #d32f2f;">
+                        HATI HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI.
+                    </p>
+                    <div class="app-license">
+                        <ul class="list-inline">
+                            <li class="list-inline-item">
+                                <div class="img-license">
+                                    <img class="img-license" src="/image/app-badge/afpi_20211227.jpg" alt="Anggota AFPI">
+                                </div>
+                            </li>
+                            <li class="list-inline-item">
+                                <div class="img-license">
+                                    <img class="img-license" src="/image/app-badge/berizin-dan-diawasi-oleh-ojk.png" alt="Berizin OJK">
+                                </div>
+                            </li>
+                            <li class="list-inline-item">
+                                <div class="img-license">
+                                    <img class="img-license" src="/image/app-badge/iso27001.png" alt="Sertifikasi ISO27001">
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/v2/lib/wow/wow.min.js"></script>
+    <script src="/v2/lib/easing/easing.min.js"></script>
+    <script src="/v2/lib/waypoints/waypoints.min.js"></script>
+    <script src="/v2/lib/counterup/counterup.min.js"></script>
+    <script src="/v2/lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+     <script>
+        (function(d,t) {
+            var BASE_URL="https://chatwoot.modalnasional.co.id";
+            var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+            g.src=BASE_URL+"/packs/js/sdk.js";
+            g.async = true;
+            s.parentNode.insertBefore(g,s);
+            g.onload=function(){
+            window.chatwootSDK.run({
+                websiteToken: 'bJXuyZxqRp9eQbESV4k7e1TJ',
+                baseUrl: BASE_URL
+            })
+            }
+        })(document,"script");
+    </script>
+
+    <script src="/v2/js/main.js"></script>
+    <script>
+                $(document).ready(function() {
+            $("#myModal").modal('show');
+        });
+            </script>
+        </body>
+
+</html>

@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <title>KFUND | Platform P2P Indonesia</title>
+
+    <!-- Styles -->
+    <link href="assets/css/page.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" href="assets/img/kfund-favicon.png">
+    <link rel="icon" href="assets/img/kfund-favicon.png">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-155199952-1"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'UA-155199952-1');
+    </script>
+  </head>
+  <body data-spy="scroll" data-target=".nav-navbar" data-offset="100">
+
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-stick-dark" data-navbar="smart">
+      <div class="container">
+
+        <div class="navbar-left">
+          <button class="navbar-toggler" type="button">&#9776;</button>
+          <a class="navbar-brand" href="https://kfund.id/">
+            <img class="logo-dark" src="assets/img/logo-dark.png" alt="logo">
+            <img class="logo-light" src="assets/img/logo-light.png" alt="logo">
+          </a>
+        </div>
+
+        <section class="navbar-mobile">
+          <nav class="nav nav-navbar ml-auto">
+          
+          
+             <a class="nav-link" href="https://kfund.id/">Beranda</a>
+         <a class="nav-link" href="https://kfund.id/pendanaan">Pendanaan</a>
+             <a class="nav-link" href="https://kfund.id/peminjam">Peminjam</a>
+              <a class="nav-link" href="https://kfund.id/tentang_kami">Tentang Kami</a>
+           <a class="nav-link" href="https://kfund.id/#download">Unduh Sekarang</a>
+            <a class="nav-link" href="eng">ID/EN</a>
+            
+          </nav>
+        </section>
+ <a class="btn btn-xs btn-round btn-warning" target="_blank" href="https://lender.kfund.id" style="margin-right: 15px;">Masuk / Daftar Lender</a>
+ 
+    <button class="btn btn-xs btn btn-primary" data-toggle="modal" data-target="#modal_tkb" style="color: white;margin-inline-start: auto !important;">
+    TKB90 : 100% </button>
+
+ 
+      </div>
+    </nav><!-- /.navbar -->
+  
+    <div class="modal fade" id="modal_tkb" tabindex="-1" role="dialog" aria-labelledby="modal_tkb_label" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 align="center" class="modal-title" id="modal_tkb_label">Tingkat Keberhasilan</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div align ="center" class="modal-body">
+          
+        <img style="height : 120px; width : 240px;padding-top:0;" src="assets/img/logo_ojk.png">
+        <p style="text-align: justify;">
+           KFUND (Terdaftar dan diawasi oleh OJK dengan nomor registrasi No. S-728/NB.213/2019 pada 20 Desember 2019), 
+           KFUND sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi wajib memublikasikan 
+            tingkat keberhasilan penyelesaian kewajiban pinjam-meminjam pada halaman utama KFUND (TKB90).
+            Semakin tinggi persentase TKB90 yang tertera, semakin baik pula penyelenggaraan pinjam-meminjam yang dijalankan KFUND.
+
+            Rumus perhitungan yang digunakan untuk TKB90 adalah sebagai berikut:<br><b></p>
+            <p>TKB90 = 100% - TWP90</b><br>TWP90 ditentukan menggunakan perhitungan:</p>
+<table cellspacing="0" cellpadding="0" style="border:none;" class="table">
+            <tbody>
+              <tr>
+                <td align="center" cellspacing="0" cellpadding="0" style="display: table-cell; border-top:none;!important">Outstanding wanprestasi di atas 90 hari</td>
+                <td rowspan="2" align="center" cellspacing="0" cellpadding="0" style="vertical-align : middle;text-align:center; display: table-cell;border-top:none;!important">x 100%</td>
+              </tr>
+              <tr style="border-bottom:none;">
+                <td  align="center" style="display: table-cell;border-top:1px solid black;">Outstanding keseluruhan</td>
+              </tr>
+            </tbody>
+          </table>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-dismiss="modal">Tutup</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Header -->
+    <header id="home" class="header text-white h-fullscreen text-center text-lg-left" style="background-image: url(./assets/img/BG.jpg);"><meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+      <canvas class="constellation" data-radius="0"></canvas>
+      <div class="container">
+        <div class="row align-items-center h-100">
+
+          <div class="col-lg-8">
+            <h1>Mitra Tepercaya<br> untuk Pengusaha Mikro</h1>
+            <p class="lead mt-5"><strong> Sahabat dalam membantu Dana Usaha, Dana Pendidikan,<br> Dana Kesehatan & Dana Penunjang lainnya</strong> </p>
+            <p class="lead mt-5">Unduh sekarang juga !<br>Pinjam kapanpun jadi lebih mudah</p>
+            
+            <p class="gap-xy mt-6">
+              <a class="btn btn-lg label btn-facebook w-200" href="#download">Unduh</a>
+              <a class="btn btn-lg label btn-outline-light w-200" href="#contact">Hubungi Kami</a>
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </header><!-- /.header -->
+<!-- Main Content -->
+    <main class="main-content">
+
+
+
+
+<header class="header quarter-fullscreen" style="background-color:#f2f2f2;">
+     
+     <div class="container">
+        <div class="row align-items-center">
+
+          <div class="col-lg-6">
+             
+            <h1> Hubungi Tim KFUND   </h1>
+             <p class="lead mt-5 mb-8">
+               Jika Anda tertarik untuk menjadi pendana atau membutuhkan dana, KFUND siap melayani Anda. Segera hubungi KFUND</p>
+            <p><a class="btn btn-lg btn-round btn-facebook" href="https://api.whatsapp.com/send?phone=6287738398168&text=Halo,%20apakah%20bisa%20menjelaskan%20produk%20KFUND%20lebih%20lanjut%20?" target="_blank"> <i class="fa fa-whatsapp"></i> Whatsapp</a></p>
+          </div>
+
+          <div class="col-lg-5 ml-auto d-none d-lg-block">
+            <img src="https://kfund.id/assets/img/pinjaman/callwa.png">
+          </div>
+
+        </div>
+      </div>
+      </header>
+
+   <section class="section" style="padding-bottom:0.1rem;padding-top: 3rem;">
+        <div class="container">
+          <header class="section-header">
+            <h2 style="color: #14617a;"><strong>  Membuka Akses untuk Kesejahteraan Bersama</strong></h2>
+            <p class="lead">Kami percaya dengan memudahkan akses permodalan untuk pengusaha mikro yang belum berkesempatan mendapatkan pembiayaan dari perbankan (unbankable), akan berdampak positif untuk meningkatkan kualitas hidup masyarakat luas, membangun perekonomian rakyat dan turut serta mewujudkan Indonesia yang lebih sejahtera
+             <!--    <br>
+                Inilah <strong>FOKUS</strong> sektor yang bisa Anda danai :  -->
+                </p>
+          </header>
+ <!-- 
+          <div class="row gap-y text-center">
+
+            <div class="col-md-5 col-xl-3 feature-1">
+              <p class="feature-icon"><img src="" alt="..."></p>
+              <h5>USAHA MIKRO</h5>
+              
+            </div>
+
+            <div class="col-md-5 col-xl-3 feature-1">
+              <p class="feature-icon"><img src="" alt="..."></p>
+              <h5>PENDIDIKAN</h5>
+              
+            </div>
+
+            <div class="col-md-5 col-xl-3 feature-1">
+              <p class="feature-icon"><img src="" alt="..."></p>
+              <h5>KESEHATAN</h5>
+             
+            </div>
+            
+             <div class="col-md-5 col-xl-3 feature-1">
+              <p class="feature-icon"><img src="" alt="..."></p>
+              <h5>PERTANIAN</h5>
+             
+            </div>
+            
+           
+          </div> -->
+
+        </div>
+      </section>
+
+<section class="section pb-0" style="background-image: url(./assets/img/thumb/BG_Section2.jpg);padding-top: 5rem;">
+        <div class="container">
+          <div class="row">
+
+
+                <div class="col-md-6 align-self-center pb-7">
+              <div class="video-btn-wrapper mt-2">
+                <img class="shadow-4 rounded-lg" src="https://kfund.id/assets/img/koin.jpg" alt="Koin untuk Anak Negeri">
+               
+              </div>
+            </div>
+            
+            <div class="col-md-6 align-self-center pb-7">
+              <h3><b>Kenapa Program Koin Untuk <br>Anak Negeri ?</b></h3>
+              <p>Dalam menjawab tantangan globalisasi dan melihat keberhasilan wajib belajar 9 tahun, banyak masyarakat terutama pakar pendidikan menginginkan program ini berlanjut menjadi wajib belajar 12 tahun. Apalagi melihat kondisi anak pada kelompok umur bersekolah menengah atas (16-18 tahun), masih banyak didapati tidak/putus sekolah. <br>
+              <br>
+                  
+                    Dengan Program Koin Untuk Anak Negeri, kami berkeinginan kuat untuk ikut serta bersama Anda berkontribusi dalam membantu memberi kesempatan yang lebih luas kepada Anak Negeri untuk bersekolah minimal sampai dengan lulus SMA / SMK
+                    </p>
+
+
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+  
+   
+      <!--
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      | Features
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      !-->
+       <section class="section" style="padding-bottom: 3rem;padding-top: 3rem;">
+        <div class="container">
+          <header class="section-header">
+            <h2 style="color: #14617a;"><strong>Mengapa KFUND?
+            </strong></h2>
+          
+           
+          </header>
+
+          <div class="row gap-y text-center">
+
+            <div class="col-md-4 col-lg-4">
+              <p class="feature-icon"><img src="https://kfund.id/assets/img/feature/resikoT.png" alt="..."></p>
+              <h5>Aman dan Tepercaya</h5>
+              <p> Menggunakan sistem pengelolaan risiko terintegrasi di lapangan dan teknologi </p>
+            </div>
+
+            <div class="col-md-4 col-lg-4">
+              <p class="feature-icon"><img src="https://kfund.id/assets/img/feature/2.png" alt="..."></p>
+              <h5> Tim yang Berpengalaman </h5>
+              <p>Penyaluran dana dilakukan dengan menggunakan <i>credit scoring </i>dan mitigasi risiko yang baik. Tim kami yang  berpengalaman memiliki spesialisasi bidang IT dan perbankan terutama di segmen kredit mikro</p>
+            </div>
+
+            <div class="col-md-4 col-lg-4">
+              <p class="feature-icon"><img src="https://kfund.id/assets/img/feature/PeduliP.png" alt="..."></p>
+              <h5> Peduli Perekonomian Rakyat </h5>
+             <p>Ikut serta membantu perubahan perekonomian masyarakat dengan cara meminjamkan modal usaha bagi pengusaha mikro dan membantu memenuhi dana kebutuhan karyawan</p>
+            </div>
+           
+            
+           
+          </div>
+          
+           <div class="row gap-y text-center">
+
+            <div class="col-md-6 col-lg-6">
+              <p class="feature-icon"><img src="https://kfund.id/assets/img/feature/4.png" alt="..."></p>
+              <h5>Kompetitif</h5>
+              <p>Pendana akan memperoleh imbal hasil lebih tinggi dibandingkan rata-rata dari produk perbankan konvensional. Imbal jasa yang diberlakukan kepada peminjam lebih kompetitif dan struktur <i>credit</i> yang tepercaya.</p>
+            </div>
+
+            <div class="col-md-6 col-lg-6">
+              <p class="feature-icon"><img src="https://kfund.id/assets/img/feature/5.png" alt="..."></p>
+              <h5>Koin untuk Anak Negeri</h5>
+              <p>Setiap pembayaran angsuran tepat waktu dan tepat jumlah yang telah Anda berikan, maka anda akan mendapatkan Satu Koin untuk negeri. Satu Koin untuk negeri senilai seribu rupiah akan disalurkan untuk membangun pendidikan di Indonesia</p>
+              
+            </div>
+
+           
+          </div>
+
+        </div>
+      </section>
+      
+    
+      
+      <section class="section" style="background-color: #103353;" >
+        <div class="container">
+          <div class="row gap-y align-items-center">
+
+            <div class="col-md-6 text-center mb-7 mb-md-0 order-md-last">
+              <img src="https://kfund.id/assets/img/manfaat/Cara-kerja-1.png" alt="...">
+            </div>
+
+
+            <div class="col-md-6 col-lg-6 mx-auto" style="text-align: justify;">
+             
+              <h2 style="color: #fff;text-align: center;;">Manfaat Untuk <STRONG>Pendana</STRONG></h2>
+              <hr style="width: 80%;border-color:white;">
+              
+            <p style="color: #fff">KFUND menampilkan profil calon Peminjam berdasarkan <i>grade</i> atas hasil skor dan analisa pinjaman para calon Peminjam, sehingga Pendana dapat memperhitungkan risiko sebelum membuat keputusan. Pendana dapat mengetahui kepada siapa dan apa tujuan peminjaman tersebut. Informasi angsuran ditampilkan secara online di aplikasi KFUND. Imbal hasil yang telah tersedia atas pembayaran angsuran dari Peminjam, bisa ditarik kapan saja oleh Pendana</p>
+             
+            </div>
+
+          </div>
+        </div>
+      </section>
+    
+      
+        <section class="section" style="background-color: #f2f2f2;">
+        <div class="container">
+          <div class="row gap-y align-items-center">
+
+            <div class="col-md-6 text-center mb-7 mb-md-0">
+              <img src="https://kfund.id/assets/img/manfaat/Cara-kerja-2.png" alt="...">
+            </div>
+
+
+            <div class="col-md-6 col-lg-6 mx-auto" style="text-align: justify;">
+            
+              <h2 style="color: #14617a;text-align: center;">Manfaat Untuk <STRONG>Peminjam</STRONG></h2>
+              <hr style="width: 80%;">
+              <p>Komitmen KFUND untuk memudahkan pengusaha mikro, terutama yang belum tersentuh layanan perbankan. Hal ini berarti membuka peluang bagi para pelaku usaha mikro dan kecil mendapatkan akses pembiayaan yang lebih mudah dan cepat. Dengan riwayat pinjaman yang baik di KFUND, kami berharap dapat dijadikan referensi bagi para Peminjam  dalam mendapatkan pembiayaan lebih besar dari bank atau lembaga keuangan lainnya di masa depan.</p>
+              
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <!--
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      | subscribe
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      !-->
+        
+      <section class="section" id="subscribe">
+        <div class="container" >
+
+          <h3 class="text-center mb-8">Daftarkan Email Anda untuk menerima informasi terbaru dari kami</h3>
+
+           
+
+          <form class="form-row" action="https://kfund.id//assets/php/notify-me.php" method="POST" >
+            <div class="col-12">
+             
+              
+              
+                                          </div>
+
+            <div class="form-group col-sm-6 col-lg-3">
+              <input class="form-control" type="text" name="fname" placeholder="Nama Depan">
+            </div>
+            
+             <div class="form-group col-sm-6 col-lg-3">
+              <input class="form-control" type="text" name="lname" placeholder="Nama Belakang">
+            </div>
+
+            <div class="form-group col-sm-6 col-lg-3">
+              <input class="form-control" type="email" name="email" placeholder="Email">
+            </div>
+
+            <div class="form-group col-sm-6 col-lg-3">
+              <button class="btn btn-block btn-facebook" name="submit" type="submit">DAFTAR</button>
+            </div>
+          </form>
+
+        </div>
+      </section>
+      
+      
+      
+      <section id="download" class="section bg-fixed py-10" style="background-image: url(./assets/img/banner.jpg)" data-overlay="5">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-8 col-xl-6 mx-auto">
+
+              <div class="section-dialog bg-dark text-white text-center" style="background-color: rgba(0,0,0,0.42) !important;">
+                <p><img src="https://kfund.id/assets/img/logo-light.png" alt="logo"></p>
+                <br>
+                <h2 class="mb-5">Mitra Tepercaya<br>
+                Usaha Mikro</h2>
+                <p>Unduh aplikasi KFUND dan dapatkan kemudahan memantau status pengajuan kredit tanpa agunan dan cicilan Anda.</p>
+
+                <hr class="w-10">
+
+                <div class="rating">
+                  
+                </div>
+               
+
+                <div class="text-center gap-xy-2 mt-6">
+                  <!--<a href="#"><img class="img-fadein" src="https://kfund.id/assets/img/app/badge-apple.png" alt="download on app store"></a>-->
+                  <center></center><a target="_blank" href="https://play.google.com/store/apps/details?id=ksg.p2p.kfund"><img class="img-fadein" src="https://kfund.id/assets/img/app/badge-google.png" alt="download on google play"></a></center>
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>    
+
+
+      <!--
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      | Blog
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      !-->
+   
+
+     <!--
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      | Contact form
+      |‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒‒
+      !-->
+      <section class="section" id="contact">
+        <div class="container">
+
+          <form class="row gap-y" action="assets/php/sendmail.php" method="POST" data-form="mailer">
+            <div class="col-lg-7">
+              <h3>Hubungi Kami</h3>
+              <br>
+
+              <div class="alert alert-success d-on-success">We received your message and will contact you back soon.</div>
+
+              <div class="form-row">
+                <div class="form-group col-md-6">
+                  <input class="form-control form-control-lg" type="text" name="name" placeholder="Nama">
+                </div>
+
+                <div class="form-group col-md-6">
+                  <input class="form-control form-control-lg" type="email" name="email" placeholder="Email">
+                </div>
+                <input id="recaptchaResponse" type="hidden" name="g-recaptcha-response">
+              </div>
+
+              <div class="form-group">
+                <textarea class="form-control form-control-lg" rows="4" placeholder="Pesan" name="message"></textarea>
+              </div>
+           
+
+             <button type="submit" style="background-color: #14617a;color: white;" class="btn btn-lg ">Kirim Pesan</button>
+
+            </div>
+
+
+            <div class="col-lg-4 ml-auto text-center text-lg-left">
+              <hr class="d-lg-none">
+              <h3>Kantor</h3>
+              <br>
+              <p>SOHO Capital Unit 3509<br>
+                Jl. Letjend. S. Parman Kav. 28<br>
+                Grogol Petamburan, Jakarta Barat 11470 
+                <br>Indonesia</p>
+              <p>+62 21 5021 8998</p>
+              <p>cs@kfund.id</p>
+              <div class="fw-400">Ikuti Kami</div>
+              <div class="social social-sm social-inline">
+              
+               
+                <a class="social-instagram" href="https://www.instagram.com/kfund_id/" target="_blank"><i class="fa fa-instagram"></i></a>
+                 <a class="social-facebook" href="https://www.facebook.com/kinerjafund" target="_blank"><i class="fa fa-facebook"></i></a>
+                <a class="social-youtube" href="#"><i class="fa fa-youtube"></i></a>
+              </div>
+            </div>
+          </form>
+
+        </div>
+
+      </section>
+
+
+    </main><!-- /.main-content -->
+    <footer class="footer" style="background-color: #103353;">
+        <div class="container text-center">
+
+
+          <h6 class="small" style="color: white;">Perlu Bantuan? Hubungi +62 21 5021 8998 atau kirim email ke cs@kfund.id
+               <br> Hari Senin sampai Jumat 09:00-17:00 (WIB) </h6>
+
+        </div>
+      </footer>
+
+    <footer class="footer">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-8 col-lg-8 mx-auto">
+
+               <div class="nav nav-bold nav-uppercase nav-center">
+              <a class="nav-link" href="#">Blog</a>
+            <a class="nav-link" href="https://kfund.id/syarat_ketentuan">Syarat & Ketentuan</a>
+              <a class="nav-link" href="https://kfund.id/kebijakan_privasi">Kebijakan Privasi</a>
+              <a class="nav-link" href="https://kfund.id/faq">FAQ</a>
+             <a class="nav-link" href="#">Karir</a>
+              </div>
+
+
+              
+
+              <div class="col-12 text-center">
+              <br>
+              <small>© KFUND 2020. All Rights Reserved. PT. Kinerja Sukses Gemilang  
+</small>
+            </div>
+
+            </div>
+          </div>
+        </div>
+      </footer>
+
+
+ <!-- Footer -->
+      <footer class="footer py-7" style="text-align: justify;font-size: 12px;">
+          
+          <div class="row gap-y text-center">
+
+            <div class="col-md-6 col-xl-6 feature-1">
+              <h5>Terdaftar dan Diawasi oleh</h5><img src="assets/img/ojk.png" alt="..." style="width: 20%;">
+              <p class="text-muted">No. S-728/NB.213/2019 pada 20 Desember 2019</p>
+              
+            </div>
+
+            <div class="col-md-6 col-xl-6 feature-1">
+              <h5>Anggota dari</h5><p class="feature-icon"><img src="assets/img/afpi.png" alt="..." style="width: 20%;">
+              
+              
+            </div>
+
+            
+
+          </div>
+          
+          
+          
+        <div class="container">
+          <div class="row gap-y">
+
+            <div class="col-100% col-md">
+              <h6 class="mb-4"><strong>Perhatian :</strong></h6>
+              <ol>  
+              
+                <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi (“Fintech Lending”) merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+              <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+              <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+              <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+              <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+              <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+              
+              <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+              
+              <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+              <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+              
+              </ol>
+             
+            </div>
+
+
+        
+
+          </div>
+        </div>
+      </footer><!-- /.footer -->
+<!-- Scroll top -->
+    <button class="btn btn-circle scroll-top" style="background-color: #14617a;color: white;button : 100px;"><i class="fa fa-angle-up"></i></button>
+
+
+    <!-- Scripts -->
+    <script src="assets/js/page.min.js"> </script>
+    <script src="assets/js/script.js"></script>
+    
+    <script src="https://www.google.com/recaptcha/api.js?render=6LePcLkUAAAAADF4Qk-Sykz3ZNdWktZw6dRB9xZx"></script>
+    <script>
+    grecaptcha.ready(function() {
+        grecaptcha.execute('6LePcLkUAAAAADF4Qk-Sykz3ZNdWktZw6dRB9xZx', {action: 'footer'}).then(function(token) {
+          var recaptchaResponse = document.getElementById('recaptchaResponse');
+          recaptchaResponse.value = token;
+        });
+    });
+    </script>
+    
+    
+  </body>
+</html>

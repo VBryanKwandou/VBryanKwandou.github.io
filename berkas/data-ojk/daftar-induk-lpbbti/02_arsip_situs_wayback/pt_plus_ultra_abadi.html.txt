@@ -1,0 +1,1455 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>UATAS</title>
+    <link rel="stylesheet" href="webOfficial/assets/css/main.css">
+    <link rel="shortcut icon" href="webOfficial/assets/images/Shortcut.png" type="image/png">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preload" as="image" href="webOfficial/assets/images/mockup-phone2.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+<!-- index -->
+
+<body>
+    <div class="warning-banner" id="warningBanner" role="region" aria-label="Peringatan penipuan">
+        <div class="inner">
+            <p style="font-weight:700; font-size:16px; letter-spacing:.3px;">WASPADA PENIPUAN!</p>
+            <p style="font-size:13px;">
+                Hati-hati terhadap oknum yang mengatasnamakan UATAS untuk meminta refund dana yang telah dicairkan
+                ataupun
+                pembayaran melalui SMS, Social Media, Telepon maupun pesan WhatsApp. Pembayaran di UATAS dilakukan hanya
+                melalui
+                Nomor Virtual Account (VA) yang tertera pada aplikasi UATAS.
+            </p>
+            <button class="close-btn" id="closeBanner" aria-label="Tutup peringatan" type="button">&times;</button>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <a href="/" class="nav-brand" aria-label="UATAS">
+                <img src="webOfficial/assets/images/logouatas.png" alt="UATAS" class="logo">
+            </a>
+
+            <nav class="navigation" aria-label="Primary">
+                <ul class="nav-menu">
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="webOfficial/produk">Produk</a></li>
+                    <li><a href="webOfficial/about-us">Tentang Kami</a></li>
+                    <li><a href="webOfficial/kontak">Kontak</a></li>
+
+                    <li class="dropdown">
+                        <a href="#bantuan">Bantuan</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="webOfficial/faq/">FAQ</a></li>
+                            <li>
+                                <a href="webOfficial/syarat&ketentuan/" rel="noopener">
+                                    Syarat dan Ketentuan
+                                </a>
+                            </li>
+                            <li>
+                                <a href="webOfficial/privasi/" rel="noopener">
+                                    Kebijakan Privasi
+                                </a>
+                            </li>
+                            <li>
+                                <a href="webOfficial/layanan_pengaduan/" rel="noopener">
+                                    Layanan Pengaduan Konsumen
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="webOfficial/blog/">Blog</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" aria-label="Buka menu" aria-controls="navDrawer" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="tkb-icon">
+                <img src="webOfficial/assets/images/Periksa TKB.png" alt="TKB Info">
+                <div class="tkb-tooltip">
+                    <strong>TKB0 :</strong> <span id="TKB0">--%</span><br>
+                    <strong>TKB30 :</strong> <span id="TKB30">--%</span><br>
+                    <strong>TKB60 :</strong> <span id="TKB60">--%</span><br>
+                    <strong>TKB90 :</strong> <span id="TKB90">--%</span>
+                </div>
+            </div>
+
+        </div>
+
+        <nav id="navDrawer" class="nav-drawer" aria-label="Mobile navigation" role="dialog" aria-modal="true"
+            aria-hidden="true" tabindex="-1">
+            <div class="drawer-header">
+                <button class="drawer-button" aria-label="Tutup menu">&times;</button>
+            </div>
+        </nav>
+    </header>
+
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span class="close">&times;</span>
+            <img src="webOfficial/assets/banner/new-popup.png" style="width: 100%; height: auto;" alt="Popup Image">
+        </div>
+    </div>
+
+    <div id="popup2" class="popup">
+        <div class="popup-content">
+            <span class="close">&times;</span>
+            <img src="webOfficial/assets/banner/new-popup-2.png" style="width: 100%; height: auto;" alt="Popup Image 2">
+        </div>
+    </div>
+
+    <a href="https://wa.me/6282125532191?text=Halo,+CS+UATAS+👋Saya+ingin+menanyakan+informasi+terkait+layanan+UATAS.+Mohon+bantuannya+ya,+terima+kasih.+🙏"
+        class="cs-float" target="_blank" rel="noopener" aria-label="Pengaduan - Lapor di sini">
+        <img src="webOfficial/assets/banner/icon-pengaduan-2-removebg-preview.png" alt="Pengaduan - Lapor di sini">
+    </a>
+
+    <section class="section-hp-wrapper">
+
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+
+                    <div class="hero-text">
+                        <h1>Wujudkan Impian Tanpa Batas Bersama <span class="highlight">UATAS</span></h1>
+                        <p>Uatas merupakan platform <b>LPBBTI</b> yang telah berizin dan diawasi oleh
+                            Otoritas Jasa Keuangan, yang menjembatani antara pemberi dana dan penerima dana</p>
+                        <div class="hero-buttons">
+                            <a href="https://play.google.com/store/apps/details?id=com.uatas.android&hl=en"
+                                target="_blank" rel="noopener noreferrer" class="store-btn">
+                                <img src="webOfficial/assets/images/Google Play.png" alt="Download on Google Play" />
+                            </a>
+                            <a href="https://apps.apple.com/id/app/uatas-pinjaman-uang-online/id1610701493"
+                                target="_blank" rel="noopener noreferrer" class="store-btn">
+                                <img src="webOfficial/assets/images/App Store.png" alt="Download on the App Store" />
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-image" id="mockup" aria-hidden="true">
+                        <!-- Layer A -->
+                        <img id="mockup-a" class="mockup is-visible" src="webOfficial/assets/images/dompiebingung.webp"
+                            alt="" />
+                        <!-- Layer B (akan fade-in saat scroll melewati ambang) -->
+                        <img id="mockup-b" class="mockup" src="webOfficial/assets/images/dompiecoin.webp" alt="" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="hero-spacer" aria-hidden="true" style="height:0"></div>
+
+        <section class="why-uatas" id="why-section">
+            <div class="container">
+                <h2>Pindar Cerdas, Bersama UATAS</h2>
+
+                <div class="why-features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="webOfficial/assets/images/icon-cepat.png" alt="Icon Cepat">
+                        </div>
+                        <h3>Cepat</h3>
+                        <p>Proses registrasi, pencairan dana semua proses serba cepat</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="webOfficial/assets/images/icon-aman.png" alt="Icon Aman">
+                        </div>
+                        <h3>Aman</h3>
+                        <p>Dipastikan seluruh data privasi pengguna aman</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="webOfficial/assets/images/icon-praktis.png" alt="Icon Praktis">
+                        </div>
+                        <h3>Praktis</h3>
+                        <p>Hanya membutuhkan KTP dan no. Handphone</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="webOfficial/assets/images/icon-terjamin.png" alt="Icon Terjangkau">
+                        </div>
+                        <h3>Terjangkau</h3>
+                        <p>Cicilan ringan dengan bunga rendah maks. 0,3%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <section class="melayani-section">
+        <div class="container">
+
+            <div class="melayani-container">
+                <div class="melayani-video">
+                    <a href="https://www.youtube.com/watch?v=WvgX2BbKiG8" target="_blank" rel="noopener noreferrer">
+                        <img src="webOfficial/assets/images/video-thumbnail.png" alt="Video UATAS" />
+                        <div class="play-button">▶</div>
+                    </a>
+                </div>
+
+                <div class="melayani-text">
+                    <img src="webOfficial/assets/images/dompie.png" alt="Dompie">
+                    <h2>Melayani 200.000+<br>Masyarakat Indonesia</h2>
+                    <p>
+                        UATAS berkomitmen menyediakan layanan keuangan terjangkau untuk semua kalangan.
+                        Kami berkontribusi pada inklusi keuangan masyarakat Indonesia melalui teknologi
+                        finansial yang memberikan layanan terbaik.
+                    </p>
+                </div>
+            </div>
+
+            <div class="melayani-stats">
+                <div class="stat-card">
+                    <img src="webOfficial/assets/images/icon stat hero.png" alt="Icon" />
+                    <h3>Rp <span id="total-pendanaan"></span> Triliun</h3>
+                    <p>Total pendanaan sejak berdiri</p>
+                </div>
+                <div class="stat-card">
+                    <img src="webOfficial/assets/images/icon date hero.png" alt="Icon" />
+                    <h3>Rp <span id="total-pendanaan-tahun"></span> Triliun</h3>
+                    <p>Total pendanaan tahun berjalan</p>
+                </div>
+                <div class="stat-card">
+                    <img src="webOfficial/assets/images/icon user.png" alt="Icon" />
+                    <h3><span id="akumulasi-borrower"></span> Juta</h3>
+                    <p>Jumlah akumulasi borrower</p>
+                </div>
+                <div class="stat-card">
+                    <img src="webOfficial/assets/images/icon borrower.png" alt="Icon" />
+                    <h3><span id="borrower-aktif"></span> Ribu</h3>
+                    <p>Jumlah borrower aktif</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="testimonial-section">
+        <h2>Kata Mereka Tentang UATAS</h2>
+
+        <div class="testimonial-container">
+            <button class="arrow left">&#8249;</button>
+
+            <div class="testimonial-card fade-in show">
+                <img src="webOfficial/assets/images/quote.png" alt="Quote" class="quote-icon" />
+                <p>
+                    Pinjaman untuk ekspansi bisnis kuliner saya disetujui dengan mudah.
+                    Tenor yang panjang membuat cicilan ringan. Recommended untuk fellow entrepreneurs!
+                </p>
+                <div class="rating">
+                    <img src="webOfficial/assets/images/Star.png" alt="5 stars" class="star-icon" />
+                </div>
+                <div class="profile">
+                    <img src="webOfficial/assets/images/client 1.png" alt="Budi Santoso" class="profile-img" />
+                    <div>
+                        <strong>Budi Santoso</strong>
+                        <span>Pengusaha UMKM</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card fade-in">
+                <img src="webOfficial/assets/images/quote.png" alt="Quote" class="quote-icon" />
+                <p>
+                    Proses cair cepat dan pelayanannya sangat ramah. Sebagai pemilik toko kelontong,
+                    saya merasa sangat terbantu dengan kehadiran UATAS. Terimakasih banyak UATAS!
+                </p>
+                <div class="rating">
+                    <img src="webOfficial/assets/images/Star.png" alt="5 stars" class="star-icon" />
+                </div>
+                <div class="profile">
+                    <img src="webOfficial/assets/images/client 2.png" alt="Siti Rahma" class="profile-img" />
+                    <div>
+                        <strong>Puspa Kumalasari</strong>
+                        <span>Pemilik Toko</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card fade-in">
+                <img src="webOfficial/assets/images/quote.png" alt="Quote" class="quote-icon" />
+                <p>
+                    Proses pengajuan sangat mudah dan transparan. Aplikasi pendanaan online yang sangat membantu.
+                    Terbaik.
+                </p>
+                <div class="rating">
+                    <img src="webOfficial/assets/images/Star.png" alt="5 stars" class="star-icon" />
+                </div>
+                <div class="profile">
+                    <img src="webOfficial/assets/images/client 3.png" alt="Andi Wijaya" class="profile-img" />
+                    <div>
+                        <strong>Andi Wijaya</strong>
+                        <span>Freelancer</span>
+                    </div>
+                </div>
+            </div>
+
+            <button class="arrow right">&#8250;</button>
+        </div>
+
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <section class="activities">
+        <div class="container">
+            <h2>Aktivitas Kami</h2>
+            <div class="activities-grid" id="activities-grid" aria-live="polite">
+            </div>
+
+            <div class="more-wrapper">
+                <a href="webOfficial/kegiatan/" class="more-btn">More</a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="otp-section">
+        <div class="otp-container">
+
+            <img class="otp-mascot" src="webOfficial/assets/images/Dompie-Waspada.png" alt="UATAS Wallet Mascot" />
+
+            <div class="otp-slider" aria-roledescription="carousel">
+                <div class="otp-track">
+                    <article class="otp-slide">
+                        <div class="otp-left">
+                            <h2>Ingat untuk selalu<br><span>Jaga Kerahasiaan OTP</span></h2>
+                            <p>Data pribadi seperti KTP, kode OTP, nomor pin, password, dan sejenisnya adalah bersifat
+                                rahasia dan hanya pemilik yang boleh mengetahui. Maka lebih berhati-hati dan jangan
+                                sembarang memberikan data yang bersifat pribadi dan rahasia terutama OTP
+                            </p>
+                        </div>
+                        <div class="otp-right">
+                            <div class="otp-image-wrap">
+                                <img src="webOfficial/assets/images/Gambar Waspada 1.png" alt="Gambar 1" loading="lazy">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="otp-slide">
+                        <div class="otp-left">
+                            <h2>Cara Mudah Cek Legalitas <span>Perusahaan P2P Lending</span> via Whatsapp</h2>
+                            <p>Anda dapat dengan mudah cek legalitas UATAS melalui whatsapp OJK pada nomor sebagai
+                                berikut: 081-157-157-157
+                            </p>
+                        </div>
+                        <div class="otp-right">
+                            <div class="otp-image-wrap">
+                                <img src="webOfficial/assets/images/Gambar Waspada 2.png" alt="Gambar 2" loading="lazy">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="otp-slide">
+                        <div class="otp-left">
+                            <h2>Waspada terhadap <span>Tindakan Penipuan</span></h2>
+                            <p>Waspada terhadap tindakan penipuan yang mengatasnamakan UATAS melalui website palsu yang
+                                berisi informasi palsu. Website resmi UATAS hanya www.uatas.id
+                            </p>
+                        </div>
+                        <div class="otp-right">
+                            <div class="otp-image-wrap">
+                                <img src="webOfficial/assets/images/Gambar Waspada 3.png" alt="Gambar 3" loading="lazy">
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="otp-slide">
+                        <div class="otp-left">
+                            <h2>Segera Kenali, Awasi, <span> dan Laporkan</span></h2>
+                            <p>
+                                Apabila Anda menemukan indikasi kecurangan,
+                                silakan sampaikan laporan Anda ke <strong>wbs@uatas.id</strong>
+                            </p>
+
+                            <button id="openPdfBtn" class="wbs-btn">Baca Panduan Pelaporan</button>
+                        </div>
+
+                        <div class="otp-right">
+                            <div class="otp-image-wrap">
+                                <img src="webOfficial/assets/images/Gambar WBS.webp" alt="Gambar 4" loading="lazy"
+                                    id="openPdf" style="cursor: pointer;">
+                            </div>
+                        </div>
+                    </article>
+                    <article class="otp-slide">
+                        <div class="otp-left">
+                            <h2>UATAS Berkomitmen <span>pada prinsip 4 No's</span></h2>
+                            <p>
+                                Kami mendukung integritas dan transparansi serta tidak mentoleransi praktik suap,
+                                komisi, gratifikasi, dan jamuan berlebihan
+                            </p>
+                        </div>
+                        <div class="otp-right">
+                            <div class="otp-image-wrap">
+                                <img src="webOfficial/assets/images/4No.png" alt="Prinsip 4 No UATAS" loading="lazy">
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="otp-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPUP / MODAL PDF -->
+    <div id="pdfModal" class="pdf-modal">
+        <div class="pdf-modal-content">
+            <span class="pdf-close">&times;</span>
+            <iframe id="pdfFrame" src="" frameborder="0"></iframe>
+        </div>
+    </div>
+
+
+    <section class="partners-sec">
+        <div class="container">
+            <h2 class="sec-title">Mitra Kami</h2>
+
+            <div class="logo-carousel" id="partnersCarousel" aria-roledescription="carousel">
+                <ul class="logo-track">
+                    <li class="logo-item"><img src="webOfficial/assets/images/ocbc.png" alt="OCBC NISP"></li>
+                    <li class="logo-item"><img src="webOfficial/assets/images/bca.png" alt="BCA"></li>
+                    <li class="logo-item"><img src="webOfficial/assets/images/bni.png" alt="BNI"></li>
+                    <li class="logo-item"><img src="webOfficial/assets/images/privy.png" alt="Privy"></li>
+                    <li class="logo-item"><img src="webOfficial/assets/images/mpt.png"
+                            alt="Moneta Pembayaran Teknologi"></li>
+                    <li class="logo-item"><img src="webOfficial/assets/images/vida.png" alt="VIDA"></li>
+                    <li class="logo-item"><img src="webOfficial/assets/images/itruzz.png" alt="iTruzz"></li>
+                    <li class="logo-item"><img src="webOfficial/assets/images/uob.png" alt="UOB"></li>
+                    <li class="logo-item"><img src="webOfficial/assets/images/bnc.png" alt="BNC"></li>
+                    <li class="logo-item"><img src="webOfficial/assets/images/pefindo.png" alt="Pefindo"></li>
+                    <li class="logo-item"><img src="webOfficial/assets/images/clik.png" alt="clik"></li>
+                </ul>
+            </div>
+
+            <h2 class="sec-title mt-60">Regulator</h2>
+
+            <div class="reg-grid">
+                <article class="reg-card">
+                    <p class="reg-label">Berizin dan diawasi</p>
+                    <img src="webOfficial/assets/images/ojk.png" alt="OJK">
+                </article>
+
+                <article class="reg-card">
+                    <p class="reg-label">Anggota dari</p>
+                    <img src="webOfficial/assets/images/afpi.png" alt="AFPI">
+                </article>
+
+                <article class="reg-card">
+                    <p class="reg-label">Terdaftar dalam</p>
+                    <img src="webOfficial/assets/images/kominfo.png" alt="Kominfo">
+                </article>
+
+                <article class="reg-card">
+                    <p class="reg-label">Anggota dari</p>
+                    <img src="webOfficial/assets/images/laps sjk.png" alt="LAPS SJK">
+                </article>
+
+                <article class="reg-card">
+                    <p class="reg-label">Tersertifikasi dengan</p>
+                    <img src="webOfficial/assets/images/iso-27001.png" alt="ISO 27001:2022">
+                    <small>ISO 27001:2022</small>
+                </article>
+
+                <article class="reg-card">
+                    <p class="reg-label">Tersertifikasi dengan</p>
+                    <img src="webOfficial/assets/images/iso-37001.png" alt="ISO 37001:2016">
+                    <small>ISO 37001:2016</small>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer"></div>
+    <script>
+        fetch('webOfficial/footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer').innerHTML = data;
+            })
+            .catch(err => console.error('Footer gagal dimuat', err));
+    </script>
+
+    <script src="webOfficial/assets/api/tkb.js"></script>
+
+    <script>
+        const cards = document.querySelectorAll(".testimonial-card");
+        const dots = document.querySelectorAll(".dot");
+        let current = 0;
+
+        function showCard(index) {
+            cards.forEach(card => {
+                card.classList.remove("active", "show");
+            });
+            dots.forEach(dot => dot.classList.remove("active"));
+
+            cards[index].classList.add("active");
+            setTimeout(() => cards[index].classList.add("show"), 50);
+            dots[index].classList.add("active");
+        }
+
+        document.querySelector(".arrow.left").addEventListener("click", () => {
+            current = (current - 1 + cards.length) % cards.length;
+            showCard(current);
+        });
+
+        document.querySelector(".arrow.right").addEventListener("click", () => {
+            current = (current + 1) % cards.length;
+            showCard(current);
+        });
+
+        dots.forEach((dot, i) => {
+            dot.addEventListener("click", () => {
+                current = i;
+                showCard(current);
+            });
+        });
+
+        showCard(current);
+    </script>
+    <script>
+        (() => {
+            const slider = document.querySelector('.otp-slider');
+            if (!slider) return;
+
+            const track = slider.querySelector('.otp-track');
+            const slides = Array.from(track.children);
+            const dotsWrap = slider.querySelector('.otp-dots');
+
+            // buat dots
+            slides.forEach((_, i) => {
+                const dot = document.createElement('button');
+                dot.setAttribute('role', 'tab');
+                dot.setAttribute('aria-label', `Slide ${i + 1}`);
+                if (i === 0) dot.setAttribute('aria-selected', 'true');
+                dotsWrap.appendChild(dot);
+            });
+            const dots = Array.from(dotsWrap.children);
+
+            let index = 0;
+            let timer = null;
+
+            function go(i) {
+                index = (i + slides.length) % slides.length;
+                track.style.transform = `translateX(${index * -100}%)`;
+                dots.forEach((d, k) => d.setAttribute('aria-selected', k === index ? 'true' : 'false'));
+            }
+            const next = () => go(index + 1);
+
+            function start() {
+                stop();
+                timer = setInterval(next, 5000);
+            }
+            function stop() {
+                if (timer) { clearInterval(timer); timer = null; }
+            }
+
+            dots.forEach((d, i) => d.addEventListener('click', () => { go(i); start(); }));
+
+            slider.addEventListener('mouseenter', stop);
+            slider.addEventListener('mouseleave', start);
+
+            go(0);
+            start();
+        })();
+    </script>
+
+
+    <script>
+        (function makeAutoCarousel(rootSel, speedPxPerSec = 60) {
+            const root = document.querySelector(rootSel);
+            if (!root) return;
+            const track = root.querySelector('.logo-track');
+
+            let rafId, lastTime, offset = 0, paused = false;
+
+            function cloneUntilWideEnough() {
+                const originals = Array.from(track.children).filter(li => !li.dataset.clone);
+                track.innerHTML = '';
+                originals.forEach(li => track.appendChild(li));
+
+                const containerW = root.clientWidth;
+                while (track.scrollWidth < containerW * 2) {
+                    originals.forEach(li => {
+                        const clone = li.cloneNode(true);
+                        clone.dataset.clone = '1';
+                        track.appendChild(clone);
+                    });
+                }
+            }
+
+            function step(ts) {
+                if (paused) { lastTime = ts; rafId = requestAnimationFrame(step); return; }
+                if (!lastTime) lastTime = ts;
+                const dt = (ts - lastTime) / 1000;
+                lastTime = ts;
+
+                const distance = speedPxPerSec * dt;
+                offset -= distance;
+
+                const first = track.firstElementChild;
+                if (first && Math.abs(offset) > first.offsetWidth + 40) {
+                    offset += first.offsetWidth + 40;
+                    track.appendChild(first);
+                }
+
+                track.style.transform = `translateX(${offset}px)`;
+                rafId = requestAnimationFrame(step);
+            }
+
+            function start() {
+                cancelAnimationFrame(rafId);
+                lastTime = 0; offset = 0;
+                track.style.transform = 'translateX(0)';
+                cloneUntilWideEnough();
+                rafId = requestAnimationFrame(step);
+            }
+
+            root.addEventListener('mouseenter', () => { paused = true; });
+            root.addEventListener('mouseleave', () => { paused = false; });
+
+            let resizeTimer;
+            window.addEventListener('resize', () => {
+                clearTimeout(resizeTimer);
+                resizeTimer = setTimeout(start, 200);
+            });
+
+            start();
+        })('#partnersCarousel', 50);
+    </script>
+    <script>
+        function formatNumber(value, type) {
+            let num = parseInt(value, 10);
+
+            if (type === "triliun") {
+                return (num / 1_000_000_000_000).toFixed(2);
+            } else if (type === "juta") {
+                return (num / 1_000_000).toFixed(2);
+            } else if (type === "ribu") {
+                return (num / 1_000).toFixed(0);
+            }
+            return num;
+        }
+
+        fetch("https://api.uatas.id/api/thirdapi/homepageconf", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({})
+        })
+            .then(res => res.json())
+            .then(res => {
+                let data = res.data.website_conf;
+
+                const getVal = (alias) => data.find(item => item.alias === alias)?.value || 0;
+
+                document.getElementById("total-pendanaan").textContent =
+                    formatNumber(getVal("total_pendanaan_sejak_didirikan"), "triliun");
+
+                document.getElementById("total-pendanaan-tahun").textContent =
+                    formatNumber(getVal("total_pendanaan_tahun_berjalan"), "triliun");
+
+                document.getElementById("akumulasi-borrower").textContent =
+                    formatNumber(getVal("jumlah_akumulasi_borrower"), "juta");
+
+                document.getElementById("borrower-aktif").textContent =
+                    formatNumber(getVal("jumlah_borrower_aktif"), "ribu");
+            })
+            .catch(err => console.error(err));
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mock = document.getElementById('mockup');
+            const imgA = document.getElementById('mockup-a');
+            const imgB = document.getElementById('mockup-b');
+            const hero = document.querySelector('.hero');
+            if (!mock || !imgA || !imgB || !hero) return;
+
+            const mq = window.matchMedia('(max-width: 900px)');
+
+            const MAX_SHRINK_TRAVEL = 240;
+            const MOVE_Y = 200;
+            const SCALE_DELTA = 0.09;
+            const SWAP_THRESHOLD = 0.20;
+
+            hero.style.paddingBottom = `${MOVE_Y}px`;
+
+            let rafId = null;
+
+            function calcProgress() {
+                const startY = hero.offsetTop;
+                const scY = Math.max(0, window.scrollY - startY);
+                return Math.max(0, Math.min(1, scY / MAX_SHRINK_TRAVEL));
+            }
+            function apply(p) {
+                const translateY = MOVE_Y * p;
+                const scale = 1 - SCALE_DELTA * p;
+                mock.style.transform = `translateY(${translateY}px) scale(${scale})`;
+                if (p >= SWAP_THRESHOLD) {
+                    imgA.classList.remove('is-visible');
+                    imgB.classList.add('is-visible');
+                } else {
+                    imgB.classList.remove('is-visible');
+                    imgA.classList.add('is-visible');
+                }
+            }
+            function onRaf() { rafId = null; apply(calcProgress()); }
+            function schedule() { if (rafId == null) rafId = requestAnimationFrame(onRaf); }
+
+            function enableDesktop() {
+                // reset vis
+                imgA.classList.add('is-visible');
+                imgB.classList.remove('is-visible');
+                // aktifkan animasi + swap
+                window.addEventListener('scroll', schedule, { passive: true });
+                window.addEventListener('resize', schedule);
+                schedule();
+            }
+            function disableMobile() {
+                // lepas listener
+                window.removeEventListener('scroll', schedule);
+                window.removeEventListener('resize', schedule);
+                cancelAnimationFrame(rafId); rafId = null;
+                // reset transform & pakai A saja
+                mock.style.transform = 'none';
+                imgA.classList.add('is-visible');
+                imgB.classList.remove('is-visible');
+                hero.style.paddingBottom = '0';
+            }
+
+            function handleBP(e) {
+                if (e.matches) {        // <= 900px
+                    disableMobile();
+                } else {               // > 900px
+                    enableDesktop();
+                }
+            }
+            // init
+            handleBP(mq);
+            mq.addEventListener?.('change', handleBP);
+        });
+    </script>
+
+    <script>
+        // Elemen dasar
+        const header = document.querySelector('.header');
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');      // menu desktop
+        const navDrawer = document.getElementById('navDrawer');   // drawer mobile
+
+        // Anchor utk mengembalikan navMenu ke tempat semula saat layar > breakpoint
+        const navAnchor = document.createComment('nav-menu-anchor');
+        if (navMenu && navMenu.parentNode) {
+            navMenu.parentNode.insertBefore(navAnchor, navMenu);
+        }
+
+        let backdrop = null;
+
+        function openDrawer() {
+            if (!navDrawer) return;
+            navDrawer.classList.add('open');
+            makeBackdrop();
+            document.body.style.overflow = 'hidden';
+            hamburger?.setAttribute('aria-expanded', 'true');
+        }
+
+        function closeDrawer() {
+            if (!navDrawer) return;
+            navDrawer.classList.remove('open');
+            removeBackdrop();
+            document.body.style.overflow = '';
+            hamburger?.setAttribute('aria-expanded', 'false');
+        }
+
+        function makeBackdrop() {
+            if (backdrop) return;
+            backdrop = document.createElement('div');
+            backdrop.className = 'drawer-backdrop';
+            backdrop.addEventListener('click', closeDrawer);
+            document.body.appendChild(backdrop);
+            requestAnimationFrame(() => backdrop.classList.add('show'));
+        }
+
+        function removeBackdrop() {
+            if (!backdrop) return;
+            backdrop.classList.remove('show');
+            backdrop.addEventListener('transitionend', () => {
+                backdrop?.remove();
+                backdrop = null;
+            }, { once: true });
+        }
+
+        // Toggle tombol hamburger
+        hamburger?.addEventListener('click', () => {
+            navDrawer.classList.contains('open') ? closeDrawer() : openDrawer();
+        });
+
+        // ===== Drawer builder =====
+        const BP = 900; // breakpoint harus sama dengan CSS
+
+        function buildDrawerContent() {
+            if (!navDrawer || !navMenu) return;
+
+            // kosongkan drawer
+            navDrawer.innerHTML = '';
+
+            // clone menu desktop ke drawer
+            const mobileMenu = navMenu.cloneNode(true);
+            mobileMenu.classList.remove('active');
+            navDrawer.appendChild(mobileMenu);
+
+            // --- SISIPKAN "Periksa TKB" SEBAGAI ITEM LIST ---
+            const tkbLi = document.createElement('li');
+            tkbLi.className = 'tkb-mobile';
+            // ambil angka terkini dari DOM jika sudah terisi
+            const gv = id => document.getElementById(id)?.textContent || '--%';
+            tkbLi.innerHTML = `
+      <a href="#" class="tkb-toggle">Periksa TKB</a>
+      <ul class="tkb-sub">
+        <li><strong>TKB0:</strong> ${gv('TKB0')}</li>
+        <li><strong>TKB30:</strong> ${gv('TKB30')}</li>
+        <li><strong>TKB60:</strong> ${gv('TKB60')}</li>
+        <li><strong>TKB90:</strong> ${gv('TKB90')}</li>
+      </ul>
+    `;
+            mobileMenu.appendChild(tkbLi);
+
+            mobileMenu.querySelectorAll('.dropdown > a').forEach(a => {
+                a.addEventListener('click', e => {
+                    e.preventDefault();
+                    a.parentElement.classList.toggle('open');
+                });
+            });
+
+            tkbLi.querySelector('.tkb-toggle').addEventListener('click', e => {
+                e.preventDefault();
+                tkbLi.classList.toggle('open');
+            });
+
+            mobileMenu.querySelectorAll('a').forEach(a => {
+                a.addEventListener('click', () => {
+                    if (a.closest('.dropdown') || a.closest('.tkb-mobile')) return;
+                    closeDrawer();
+                });
+            });
+
+            function updateDrawerTKB() {
+                const sel = (k) => document.getElementById(k)?.textContent || '--%';
+                const li = document.querySelector('#navDrawer .tkb-mobile');
+                if (!li) return;
+                li.querySelector('.tkb-sub').innerHTML = `
+    <li><strong>TKB0:</strong> ${sel('TKB0')}</li>
+    <li><strong>TKB30:</strong> ${sel('TKB30')}</li>
+    <li><strong>TKB60:</strong> ${sel('TKB60')}</li>
+    <li><strong>TKB90:</strong> ${sel('TKB90')}</li>
+  `;
+            }
+
+            const obs = new MutationObserver(() => {
+                if (window.innerWidth <= BP) {
+                    if (!document.querySelector('#navDrawer .tkb-mobile')) buildDrawerContent();
+                    updateDrawerTKB();
+                }
+            });
+
+            ['TKB0', 'TKB30', 'TKB60', 'TKB90'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) obs.observe(el, { childList: true });
+            });
+
+        }
+
+        function syncDrawer() {
+            if (window.innerWidth <= BP) {
+                if (!navDrawer.querySelector('.nav-menu')) buildDrawerContent();
+            } else {
+                if (navAnchor && navMenu && navAnchor.parentNode && navMenu.parentNode !== navAnchor.parentNode) {
+                    navAnchor.parentNode.insertBefore(navMenu, navAnchor.nextSibling);
+                }
+                closeDrawer();
+            }
+        }
+
+        window.addEventListener('resize', syncDrawer);
+        document.addEventListener('DOMContentLoaded', syncDrawer);
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const closeBtn = document.querySelector('.drawer-close');
+            closeBtn?.addEventListener('click', () => {
+                closeDrawer();
+            });
+        });
+    </script>
+
+    <script>
+        (function () {
+            const hero = document.querySelector('.hero');
+            const mock = document.getElementById('mockup');
+            const spacer = document.getElementById('hero-spacer');
+            const mq = window.matchMedia('(max-width: 900px)');
+
+            if (!hero || !mock || !spacer) return;
+
+            function computeOverhang() {
+                const heroRect = hero.getBoundingClientRect();
+                const mockRect = mock.getBoundingClientRect();
+                const overhang = Math.max(0, Math.ceil(mockRect.bottom - heroRect.bottom));
+                return overhang;
+            }
+
+            let rafId = null;
+            function schedule() {
+                if (rafId) return;
+                rafId = requestAnimationFrame(() => {
+                    rafId = null;
+                    if (mq.matches) {
+                        spacer.style.height = '0px';
+                        return;
+                    }
+                    spacer.style.height = computeOverhang() + 'px';
+                });
+            }
+
+            window.addEventListener('scroll', schedule, { passive: true });
+            window.addEventListener('resize', schedule);
+
+            let tick = setInterval(schedule, 100);
+            document.addEventListener('visibilitychange', () => {
+                if (document.hidden) { clearInterval(tick); tick = null; }
+                else if (!tick) { tick = setInterval(schedule, 100); }
+            });
+
+            hero.style.overflow = 'visible';
+
+            schedule();
+        })(); 
+    </script>
+
+    <script>
+        (() => {
+            const hero = document.querySelector('.hero');
+            const mock = document.getElementById('mockup');
+            if (!hero || !mock) return;
+
+            let spacer = document.getElementById('hero-spacer');
+            if (!spacer) {
+                spacer = document.createElement('div');
+                spacer.id = 'hero-spacer';
+                spacer.setAttribute('aria-hidden', 'true');
+                spacer.style.height = '0px';
+                hero.insertAdjacentElement('afterend', spacer);
+            }
+
+            const mqMobile = window.matchMedia('(max-width: 900px)');
+            let raf = null;
+
+            function sync() {
+                if (raf) return;
+                raf = requestAnimationFrame(() => {
+                    raf = null;
+                    if (mqMobile.matches) { spacer.style.height = '0px'; return; }
+                    const hr = hero.getBoundingClientRect();
+                    const mr = mock.getBoundingClientRect();
+                    const overhang = Math.max(0, Math.round(mr.bottom - hr.bottom));
+                    spacer.style.height = overhang + 'px';
+                });
+            }
+
+            window.addEventListener('scroll', sync, { passive: true });
+            window.addEventListener('resize', sync);
+            sync();
+        })();
+    </script>
+
+    <script>
+        const popup = document.getElementById('popup');
+        const popup2 = document.getElementById('popup2');
+        const close = document.querySelector('#popup .close');
+        const close2 = document.querySelector('#popup2 .close');
+
+        if (popup && close && !sessionStorage.getItem('popupShown')) {
+            popup.style.display = 'block';
+            sessionStorage.setItem('popupShown', 'true');
+
+            // Tutup popup 1 → buka popup 2
+            close.addEventListener('click', function () {
+                popup.style.display = 'none';
+                if (popup2) popup2.style.display = 'block';
+            });
+        }
+
+        // Tutup popup 2
+        if (popup2 && close2) {
+            close2.addEventListener('click', function () {
+                popup2.style.display = 'none';
+            });
+        }
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const banner = document.getElementById("warningBanner");
+            const closeBtn = document.getElementById("closeBanner");
+            const header = document.querySelector(".header");
+
+            if (banner) {
+                header.style.marginTop = banner.offsetHeight + "px";
+
+                closeBtn.addEventListener("click", function () {
+                    banner.classList.add("hidden");
+                    header.style.marginTop = "0";
+                });
+            }
+        });
+    </script>
+
+    <script>
+        (function () {
+            const banner = document.getElementById('warningBanner');
+            const closeBtn = document.getElementById('closeBanner');
+            const mq = window.matchMedia('(max-width: 1024px)');
+
+            let rafId = null;
+            function setBodyOffset() {
+                if (!banner) return;
+                if (mq.matches && !banner.classList.contains('hidden')) {
+                    const h = Math.ceil(banner.getBoundingClientRect().height);
+                    document.body.style.paddingTop = h + 'px';
+                } else {
+                    document.body.style.paddingTop = '';
+                }
+            }
+
+            function schedule() {
+                if (rafId) cancelAnimationFrame(rafId);
+                rafId = requestAnimationFrame(setBodyOffset);
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', schedule);
+            } else {
+                schedule();
+            }
+
+            window.addEventListener('resize', schedule);
+            window.addEventListener('orientationchange', schedule);
+            mq.addEventListener ? mq.addEventListener('change', schedule) : mq.addListener(schedule);
+
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(schedule).catch(() => { });
+            }
+
+            if (closeBtn) {
+                closeBtn.addEventListener('click', () => {
+                    banner.classList.add('hidden');
+                    schedule();
+                });
+            }
+
+            if (window.MutationObserver && banner) {
+                new MutationObserver(schedule).observe(banner, { attributes: true, attributeFilter: ['class', 'style'] });
+            }
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const CHANNEL_ID = "UCovt6yclEdiO-65W8z4zrqQ";
+            const CHANNEL_URL = "https://www.youtube.com/@uatasid/videos";
+            const RSS_URL = `https://www.youtube.com/feeds/videos.xml?channel_id=${CHANNEL_ID}`;
+            const MAX_VIDEOS = 3;
+            const CACHE_KEY = "uatas-youtube-activities-v3";
+
+            /*
+             * Video cadangan langsung ditampilkan terlebih dahulu.
+             * Jadi, bagian "Aktivitas Kami" tetap terisi walaupun layanan
+             * pengambil RSS sedang bermasalah.
+             */
+            const FALLBACK_VIDEOS = [
+                {
+                    videoId: "GikBsNP7d8I",
+                    title: "UATAS goes to MALANG",
+                    dateLabel: "Video UATAS"
+                },
+                {
+                    videoId: "cWJmiGaqZsg",
+                    title: "Moments at UATAS - #UATASbagiTAKJIL",
+                    dateLabel: "Video UATAS"
+                },
+                {
+                    videoId: "OSJ0dGAQzyQ",
+                    title: "UATAS @Surabaya - Media Visit Tribun Jatim",
+                    dateLabel: "Video UATAS"
+                }
+            ];
+
+            const grid = document.getElementById("activities-grid");
+            if (!grid) return;
+
+            function escapeHtml(value = "") {
+                return String(value).replace(/[&<>'"]/g, character => ({
+                    "&": "&amp;",
+                    "<": "&lt;",
+                    ">": "&gt;",
+                    "'": "&#39;",
+                    '"': "&quot;"
+                })[character]);
+            }
+
+            function formatDate(value) {
+                const date = new Date(value);
+
+                if (Number.isNaN(date.getTime())) {
+                    return "Video UATAS";
+                }
+
+                return date.toLocaleDateString("id-ID", {
+                    day: "numeric",
+                    month: "short",
+                    year: "numeric"
+                });
+            }
+
+            function getVideoId(value = "") {
+                const text = String(value).trim();
+                const patterns = [
+                    /(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([A-Za-z0-9_-]{11})/,
+                    /yt:video:([A-Za-z0-9_-]{11})/,
+                    /^([A-Za-z0-9_-]{11})$/
+                ];
+
+                for (const pattern of patterns) {
+                    const match = text.match(pattern);
+                    if (match) return match[1];
+                }
+
+                return "";
+            }
+
+            function renderActivities(videos) {
+                const validVideos = videos
+                    .map(video => ({
+                        ...video,
+                        videoId: getVideoId(video?.videoId || "")
+                    }))
+                    .filter(video => video.videoId)
+                    .slice(0, MAX_VIDEOS);
+
+                if (!validVideos.length) {
+                    grid.innerHTML = `
+                        <div style="grid-column: 1 / -1; text-align: center;">
+                            <p>Aktivitas terbaru belum dapat dimuat.</p>
+                            <a
+                                href="${CHANNEL_URL}"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="watch-btn"
+                            >
+                                Lihat YouTube UATAS
+                            </a>
+                        </div>
+                    `;
+                    return;
+                }
+
+                grid.innerHTML = validVideos.map(video => {
+                    const safeTitle = escapeHtml(video.title || "Aktivitas UATAS");
+                    const safeDate = escapeHtml(
+                        video.dateLabel || formatDate(video.published)
+                    );
+                    const watchUrl =
+                        `https://www.youtube.com/watch?v=${encodeURIComponent(video.videoId)}`;
+
+                    return `
+                        <div class="activity-card" data-video-id="${video.videoId}">
+                            <img
+                                src="https://img.youtube.com/vi/${video.videoId}/maxresdefault.jpg"
+                                data-fallback-src="https://img.youtube.com/vi/${video.videoId}/hqdefault.jpg"
+                                alt="${safeTitle}"
+                                class="activity-image"
+                                loading="lazy"
+                            />
+
+                            <div class="activity-content">
+                                <p class="activity-date">${safeDate}</p>
+                                <h3>${safeTitle}</h3>
+
+                                <a
+                                    href="${watchUrl}"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="watch-btn"
+                                >
+                                    Watch Now
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                }).join("");
+
+                grid.querySelectorAll(".activity-image").forEach(image => {
+                    image.addEventListener("error", () => {
+                        const fallbackSrc = image.dataset.fallbackSrc;
+
+                        if (fallbackSrc) {
+                            image.src = fallbackSrc;
+                            delete image.dataset.fallbackSrc;
+                        }
+                    }, { once: true });
+                });
+            }
+
+            async function fetchWithTimeout(url, timeoutMs = 10000) {
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+
+                try {
+                    const response = await fetch(url, {
+                        cache: "no-store",
+                        signal: controller.signal
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP ${response.status}`);
+                    }
+
+                    return response;
+                } finally {
+                    clearTimeout(timeoutId);
+                }
+            }
+
+            function parseXmlFeed(xmlText) {
+                const xml = new DOMParser().parseFromString(
+                    xmlText,
+                    "application/xml"
+                );
+
+                if (xml.querySelector("parsererror")) {
+                    throw new Error("Format RSS YouTube tidak valid.");
+                }
+
+                const entries = Array.from(
+                    xml.getElementsByTagName("entry")
+                );
+
+                if (!entries.length) {
+                    throw new Error("RSS YouTube tidak berisi video.");
+                }
+
+                return entries.map(entry => {
+                    const namespacedId = entry.getElementsByTagNameNS(
+                        "http://www.youtube.com/xml/schemas/2015",
+                        "videoId"
+                    )[0]?.textContent;
+
+                    const prefixedId =
+                        entry.getElementsByTagName("yt:videoId")[0]?.textContent;
+
+                    const link =
+                        entry.getElementsByTagName("link")[0]?.getAttribute("href") || "";
+
+                    return {
+                        videoId: getVideoId(namespacedId || prefixedId || link),
+                        title:
+                            entry.getElementsByTagName("title")[0]?.textContent?.trim()
+                            || "Aktivitas UATAS",
+                        published:
+                            entry.getElementsByTagName("published")[0]?.textContent
+                            || ""
+                    };
+                }).filter(video => video.videoId);
+            }
+
+            function parseRss2Json(data) {
+                if (!data || data.status !== "ok" || !Array.isArray(data.items)) {
+                    throw new Error(
+                        data?.message || "Respons RSS2JSON tidak valid."
+                    );
+                }
+
+                return data.items.map(item => ({
+                    videoId: getVideoId(
+                        item.link || item.guid || item.thumbnail || ""
+                    ),
+                    title: item.title || "Aktivitas UATAS",
+                    published: item.pubDate || ""
+                })).filter(video => video.videoId);
+            }
+
+            async function loadFromRss2Json() {
+                const url =
+                    `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(RSS_URL)}`;
+
+                const response = await fetchWithTimeout(url);
+                return parseRss2Json(await response.json());
+            }
+
+            async function loadFromCorsProxy() {
+                const url =
+                    `https://corsproxy.io/?url=${encodeURIComponent(RSS_URL)}`;
+
+                const response = await fetchWithTimeout(url);
+                return parseXmlFeed(await response.text());
+            }
+
+            async function loadFromCodeTabs() {
+                const url =
+                    `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(RSS_URL)}`;
+
+                const response = await fetchWithTimeout(url);
+                return parseXmlFeed(await response.text());
+            }
+
+            function readCache() {
+                try {
+                    const cached = JSON.parse(
+                        localStorage.getItem(CACHE_KEY) || "null"
+                    );
+
+                    return Array.isArray(cached?.videos)
+                        ? cached.videos
+                        : [];
+                } catch {
+                    return [];
+                }
+            }
+
+            function writeCache(videos) {
+                try {
+                    localStorage.setItem(CACHE_KEY, JSON.stringify({
+                        savedAt: Date.now(),
+                        videos
+                    }));
+                } catch {
+                    // Abaikan jika localStorage diblokir browser.
+                }
+            }
+
+            async function loadLatestYouTubeActivities() {
+                const cachedVideos = readCache();
+
+                /*
+                 * Tampilkan konten tanpa menunggu request internet.
+                 * Prioritas: cache terakhir, lalu video cadangan.
+                 */
+                renderActivities(
+                    cachedVideos.length
+                        ? cachedVideos
+                        : FALLBACK_VIDEOS
+                );
+
+                /*
+                 * AllOrigins sengaja tidak digunakan lagi karena request
+                 * sebelumnya menghasilkan net::ERR_FAILED.
+                 */
+                const loaders = [
+                    loadFromRss2Json,
+                    loadFromCorsProxy,
+                    loadFromCodeTabs
+                ];
+
+                for (const loader of loaders) {
+                    try {
+                        const videos = await loader();
+
+                        if (videos.length) {
+                            const latestVideos = videos.slice(0, MAX_VIDEOS);
+                            renderActivities(latestVideos);
+                            writeCache(latestVideos);
+                            return;
+                        }
+                    } catch (error) {
+                        console.warn(
+                            "Sumber aktivitas YouTube gagal:",
+                            error.message || error
+                        );
+                    }
+                }
+
+                console.warn(
+                    "Semua sumber RSS gagal. Aktivitas Kami memakai data cadangan."
+                );
+            }
+
+            if (document.readyState === "loading") {
+                document.addEventListener(
+                    "DOMContentLoaded",
+                    loadLatestYouTubeActivities,
+                    { once: true }
+                );
+            } else {
+                loadLatestYouTubeActivities();
+            }
+        })();
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const modal = document.getElementById("pdfModal");
+            const pdfFrame = document.getElementById("pdfFrame");
+            const closeBtn = document.querySelector(".pdf-close");
+            const pdfUrl = "webOfficial/assets/pdf/syarat-dan-ketentuan-wbs.pdf";
+
+            // ELEMENT PEMICU (gambar + button)
+            const triggers = [
+                document.getElementById("openPdf"),     // gambar
+                document.getElementById("openPdfBtn")   // button
+            ];
+
+            // FUNGSI PEMBUKA PDF
+            function openPdf() {
+                if (window.innerWidth <= 768) {
+                    // Mobile → direct open
+                    window.location.href = pdfUrl;
+                } else {
+                    // Desktop → open modal
+                    pdfFrame.src = pdfUrl;
+                    modal.style.display = "block";
+                }
+            }
+
+            // Pasang event ke semua trigger yg ada
+            triggers.forEach(el => {
+                if (el) {
+                    el.addEventListener("click", openPdf);
+                }
+            });
+
+            // CLOSE MODAL
+            if (closeBtn) {
+                closeBtn.addEventListener("click", function () {
+                    modal.style.display = "none";
+                    pdfFrame.src = "";
+                });
+            }
+
+            // TUTUP JIKA KLIK AREA LUAR MODAL
+            window.addEventListener("click", function (event) {
+                if (event.target === modal) {
+                    modal.style.display = "none";
+                    pdfFrame.src = "";
+                }
+            });
+        });
+    </script>
+
+
+
+
+</body>
+
+</html>

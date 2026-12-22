@@ -1,0 +1,417 @@
+{
+  "batch": "G",
+  "entitas": [
+    {
+      "kode": "G020",
+      "nama_pt": "PT Digital Tunai Kita",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "TunaiKita bertindak sebagai arranger (penyelenggara) di bawah kerangka lisensi peer-to-peer POJK/77 untuk mengatur pinjaman tanpa agunan antara peer lender dan peminjam konsumen.",
+          "kutipan": "TunaiKita acts as an arranger under OJK’s POJK/77 peer-to-peer licensing framework to arrange unsecured loans between peer lenders and consumer borrowers.",
+          "berkas": "G020__en_about.txt",
+          "url": "https://web.archive.org/web/20181006085940/https://www.tunaikita.com/en/about/"
+        },
+        "segmen": {
+          "isi": "Pelanggan berusia 20 tahun ke atas untuk pinjaman dengan pembayaran sekaligus.",
+          "kutipan": "Produk pinjaman dengan pembayaran sekaligus ditujukan kepada pelanggan berusia 20 Tahun keatas dengan batas nilai pinjaman sebesar 400.000 - 4.000.000 .",
+          "berkas": "G020_pt_digital_tunai_kita.txt",
+          "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com"
+        },
+        "produk": {
+          "isi": "Dua produk: pinjaman dengan pembayaran sekaligus dan pinjaman produktif dengan cicilan.",
+          "kutipan": "TunaiKita menyediakan dua produk pinjaman, yaitu pinjaman dengan pembayaran sekaligus dan pinjaman produktif dengan sistem pembayaran cicilan.",
+          "berkas": "G020_pt_digital_tunai_kita.txt",
+          "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com"
+        },
+        "layanan": {
+          "isi": "Layanan pelanggan 7 hari seminggu lewat email, media sosial, dan live chat.",
+          "kutipan": "Kami ada 7 hari seminggu untuk menjawab pertanyaan pelanggan di email, media sosial dan Live chat.",
+          "berkas": "G020_pt_digital_tunai_kita.txt",
+          "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com"
+        },
+        "saluran": {
+          "isi": "Pengajuan pinjaman melalui aplikasi TunaiKita yang terdaftar di PlayStore.",
+          "kutipan": "Pelanggan dapat mengajukan pinjaman dimaksud melalui aplikasi TunaiKita yang terdaftar di PlayStore.",
+          "berkas": "G020_pt_digital_tunai_kita.txt",
+          "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com"
+        },
+        "wilayah": {
+          "isi": "Layanan hadir di seluruh Indonesia.",
+          "kutipan": "TunaiKita sekarang hadir di seluruh Indonesia",
+          "berkas": "G020_pt_digital_tunai_kita.txt",
+          "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com"
+        },
+        "jenis_pendanaan": {
+          "isi": "Konsumen: pinjaman tanpa agunan antara peer lender dan peminjam konsumen.",
+          "kutipan": "TunaiKita acts as an arranger under OJK’s POJK/77 peer-to-peer licensing framework to arrange unsecured loans between peer lenders and consumer borrowers.",
+          "berkas": "G020__en_about.txt",
+          "url": "https://web.archive.org/web/20181006085940/https://www.tunaikita.com/en/about/"
+        },
+        "pendapatan": {
+          "isi": "Bunga 5%-8% per bulan untuk pinjaman produktif dengan sistem cicilan.",
+          "kutipan": "Untuk pinjaman produktif dengan sistem pembayaran cicilan, bunga yang diberikan sebesar 5% - 8% per bulan, dengan simulasi sebagai berikut:",
+          "berkas": "G020_pt_digital_tunai_kita.txt",
+          "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Plafon mulai Rp500 ribu sampai Rp20 juta, tenor 61 hari sampai 6 bulan.",
+          "kutipan": "Ajukan pinjamanmu mulai dari 500rb sampai dengan 20 juta, dengan tenor 61 hari sampai dengan 6 bulan.",
+          "berkas": "G020_pt_digital_tunai_kita.txt",
+          "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Penilaian kredit memakai big data dan machine learning, menggabungkan prinsip keuangan dan teknologi mobile, untuk evaluasi kredit dan underwriting pengajuan pinjaman.",
+          "kutipan": "Founded in Jan 2017, PT. TunaiKita combines first principles of finance, mobile technology, big data and machine learning for faster and better credit evaluation and loan application underwriting.",
+          "berkas": "G020__en_about.txt",
+          "url": "https://web.archive.org/web/20181006085940/https://www.tunaikita.com/en/about/"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses dan menggunakan data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "G020_pt_digital_tunai_kita.txt",
+          "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com"
+        }
+      },
+      "catatan": "Sumber dari beranda arsip 2021, halaman Inggris 2018, dan halaman kontak cadangan. Biaya perusahaan, calon pelanggan awal, dan rencana SDM tidak tertulis di sumber (halaman karier hanya daftar lowongan tanpa jumlah). Situs tidak menjelaskan apakah bunga masuk ke platform atau ke pemberi pinjaman.",
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "biaya",
+        "rencana_sdm"
+      ]
+    },
+    {
+      "kode": "G021",
+      "nama_pt": "PT Dynamic Credit Asia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Situs goena.id memuat judul halaman 'Goena | Loan Application' (aplikasi pinjaman).",
+          "kutipan": "Goena | Loan Application",
+          "berkas": "G021_pt_dynamic_credit_asia.txt",
+          "url": "https://web.archive.org/web/20210506042536/https://goena.id/"
+        }
+      },
+      "catatan": "Arsip hanya memuat judul halaman depan. Dua halaman tambahan dari Wayback (goena.id 2020) hanya memuat nama 'Goena' tanpa uraian. Isian lain tidak ada teksnya.",
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ]
+    },
+    {
+      "kode": "G022",
+      "nama_pt": "PT Finlink Technology Indonesia",
+      "fakta": {},
+      "catatan": "Arsip rupiahone.co.id (beranda dan kebijakan privasi 2021) adalah situs berita game dan teknologi, bukan halaman penyelenggara Rupiah One; sumber diabaikan sesuai aturan 4. Semua isian kosong.",
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ]
+    },
+    {
+      "kode": "G023",
+      "nama_pt": "PT Digital Yinshan Technology",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Situs LadangModal mempertemukan wiraswasta mikro (UMKM) dengan pemberi modal.",
+          "kutipan": "Mempertemukan Para Wiraswasta Mikro (UMKM) & Pemberi Modal Dengan Proses",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/"
+        },
+        "segmen": {
+          "isi": "Wiraswasta mikro (UMKM).",
+          "kutipan": "Mempertemukan Para Wiraswasta Mikro (UMKM) & Pemberi Modal Dengan Proses",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/"
+        },
+        "produk": {
+          "isi": "Produk pinjaman produktif (menu situs).",
+          "kutipan": "Pinjaman Produktif",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/"
+        },
+        "layanan": {
+          "isi": "Situs memiliki menu Pusat Bantuan.",
+          "kutipan": "Pusat Bantuan",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/"
+        },
+        "saluran": {
+          "isi": "Pengguna mengunduh aplikasi lewat tombol DOWNLOAD APLIKASINYA SEKARANG.",
+          "kutipan": "DOWNLOAD APLIKASINYA SEKARANG",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/"
+        },
+        "wilayah": {
+          "isi": "Layanan dapat diakses di seluruh Indonesia.",
+          "kutipan": "yang Aman, Cepat, dan Mudah di Akses di Seluruh Indonesia.",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Pendanaan produktif untuk wiraswasta mikro (UMKM).",
+          "kutipan": "Mempertemukan Para Wiraswasta Mikro (UMKM) & Pemberi Modal Dengan Proses",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses dan menggunakan data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/"
+        }
+      },
+      "catatan": "Satu-satunya sumber adalah beranda arsip 2021 (entri Wayback 2020 ikut di dalamnya). Nama PT cocok dengan baris hak cipta situs. Tidak ada teks tentang tenor, biaya, pendapatan, atau SDM.",
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_sdm"
+      ]
+    },
+    {
+      "kode": "G024",
+      "nama_pt": "PT Teknologi Finansial Asia",
+      "fakta": {},
+      "catatan": "Arsip tfa.co.id (about_us 2011 dan beranda 2020) menggambarkan PT Teleforindo Asia, perusahaan layanan VSAT satelit, dan beranda berupa halaman domain tidak aktif. Sumber tidak cocok dengan nama PT maupun aplikasi PiNBee, sehingga diabaikan sesuai aturan 4. Semua isian kosong.",
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ]
+    },
+    {
+      "kode": "G025",
+      "nama_pt": "PT Jayindo Fintek Pratama",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Jayindo adalah platform keuangan berbasis internet yang didirikan 2018 dan menghubungkan peminjam dengan pemberi pinjaman.",
+          "kutipan": "Didirikan pada tahun 2018, Jayindo merupakan sebuah platform keuangan berbasis internet yang menghubungkan para peminjam dan pemberi pinjaman.",
+          "berkas": "G025_pt_jayindo_fintek_pratama.txt",
+          "url": "https://web.archive.org/web/20210614000354/https://www.jayindo.id/"
+        },
+        "segmen": {
+          "isi": "Pinjaman untuk individu dan UMKM.",
+          "kutipan": "Pinjaman individu dan UMKM",
+          "berkas": "G025__borrow_html.txt",
+          "url": "https://web.archive.org/web/20200813051446/http://jayindo.id/borrow.html"
+        },
+        "layanan": {
+          "isi": "Dana pinjaman disetorkan langsung ke rekening bank peminjam.",
+          "kutipan": "Kami langsung menyetorkan uang Anda ke rekening bank Anda.",
+          "berkas": "G025__borrow_html.txt",
+          "url": "https://web.archive.org/web/20200813051446/http://jayindo.id/borrow.html"
+        },
+        "saluran": {
+          "isi": "Aplikasi SolusiKita diunduh melalui Google Play.",
+          "kutipan": "Unduh SolusiKita melalui Google Play .",
+          "berkas": "G025__borrow_html.txt",
+          "url": "https://web.archive.org/web/20200813051446/http://jayindo.id/borrow.html"
+        },
+        "jenis_pendanaan": {
+          "isi": "Campuran: pinjaman untuk individu dan UMKM.",
+          "kutipan": "Pinjaman individu dan UMKM",
+          "berkas": "G025__borrow_html.txt",
+          "url": "https://web.archive.org/web/20200813051446/http://jayindo.id/borrow.html"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Perusahaan menyatakan memakai teknologi canggih dan prosedur manajemen risiko yang sangat efektif.",
+          "kutipan": "Dengan teknologi kami yang canggih dan prosedur manajemen risiko yang sangat efektif, kami berkomitmen untuk memberikan pengalaman pengguna yang optimal.",
+          "berkas": "G025_pt_jayindo_fintek_pratama.txt",
+          "url": "https://web.archive.org/web/20210614000354/https://www.jayindo.id/"
+        },
+        "rencana_data": {
+          "isi": "Perusahaan menyatakan sistem IT yang stabil dan kuat dapat menjamin keamanan informasi pribadi pelanggan.",
+          "kutipan": "Sistem IT yang sangat stabil dan kuat dapat menjamin keamanan informasi setiap pribadi pelanggan.",
+          "berkas": "G025_pt_jayindo_fintek_pratama.txt",
+          "url": "https://web.archive.org/web/20210614000354/https://www.jayindo.id/"
+        },
+        "rencana_sdm": {
+          "isi": "Halaman tim memuat seorang komisaris berlatar belakang keuangan dengan pengalaman lebih dari 15 tahun di industri perbankan dan lembaga keuangan.",
+          "kutipan": "Bachelor Degree in Finance from California State University in Fullerton working in Banking and Financial Institutions Industry for over 15 years.",
+          "berkas": "G025__team_html.txt",
+          "url": "https://web.archive.org/web/20200813044105/http://jayindo.id/team.html"
+        }
+      },
+      "catatan": "Nama direksi dan komisaris pada halaman tim 2020: Komisaris Indra Wibisono Wahyudi; Direktur Yoe Indriyani Rahwati dan Tulus Rahardjo. Halaman Inggris 2020 menyebut Angeline Lim (Commissioner), Yoe Indriyani Rahwati, dan Prabhadi Nusantara Wargatjie (Directors). Angka jumlah pinjaman dan tenor pada halaman peminjam tidak terbaca (kalkulator kosong). Biaya dan pendapatan tidak tertulis.",
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "produk",
+        "wilayah",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon"
+      ]
+    },
+    {
+      "kode": "G026",
+      "nama_pt": "PT Serba Digital Teknologi",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Situs PinjamIndo memuat bagian konsep proses bisnis PinjamIndo.",
+          "kutipan": "Konsep Proses Bisnis PinjamIndo",
+          "berkas": "G026__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20200814001828/https://www.pinjamindo.co.id/"
+        },
+        "produk": {
+          "isi": "Produk pinjaman usaha (menu situs).",
+          "kutipan": "Pinjaman Usaha",
+          "berkas": "G026__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20200814001828/https://www.pinjamindo.co.id/"
+        },
+        "saluran": {
+          "isi": "Kontak lewat email help@pinjamindo.co.id.",
+          "kutipan": "email: help@pinjamindo.co.id",
+          "berkas": "G026__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20200814001828/https://www.pinjamindo.co.id/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Pinjaman untuk usaha (kategori produktif-UMKM).",
+          "kutipan": "Pinjaman Usaha",
+          "berkas": "G026__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20200814001828/https://www.pinjamindo.co.id/"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses dan menggunakan data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "G026__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20200814001828/https://www.pinjamindo.co.id/"
+        }
+      },
+      "catatan": "Nama PT tidak tercantum di arsip; kecocokan lewat nama aplikasi pinjamindo dan domain pinjamindo.co.id (beranda 2020, tambahan). Arsip beranda 2023 dari dataset hanya halaman parkir domain dan diabaikan. Tenor, plafon, biaya, dan SDM tidak ada di sumber.",
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "layanan",
+        "wilayah",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_sdm"
+      ]
+    },
+    {
+      "kode": "G027",
+      "nama_pt": "PT Amanah Karyananta Nusantara",
+      "fakta": {},
+      "catatan": "Arsip mopinjam.id hanya memuat kata 'mopinjam'. Dua halaman tambahan (tentangkami dan faq) juga tanpa teks. Semua isian kosong.",
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ]
+    },
+    {
+      "kode": "G028",
+      "nama_pt": "PT Karapoto Teknologi Finansial",
+      "fakta": {},
+      "catatan": "Direktori hanya memuat nama PT. Tidak ada situs dan tidak ada arsip, sehingga tidak ada sumber. Semua isian kosong.",
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ]
+    },
+    {
+      "kode": "G029",
+      "nama_pt": "PT Investdana Fintek Nusantara",
+      "fakta": {},
+      "catatan": "Arsip ikredo.id (beranda, about, borrow, faqs) tidak menghasilkan teks yang bisa dipakai. Semua isian kosong.",
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ]
+    },
+    {
+      "kode": "G030",
+      "nama_pt": "PT Pendanaan Gotong Royong",
+      "fakta": {},
+      "catatan": "Arsip pinjamdisini.com (beranda dan halaman Tentang 2023) adalah blog keuangan pribadi ('Pinjamdisini merupakan sebuah blog'), bukan halaman penyelenggara; sumber diabaikan sesuai aturan 4. Halaman Wayback lain dari domain itu juga artikel blog. Semua isian kosong.",
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+<title>Kontanku</title>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="description" content="Kontanku project">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- meta name="csrf-token" content="BONwaKF8MX6AzjubN5FqpscA3ulihpmHPX7MKpfY" -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+<link rel="stylesheet" type="text/css" href="https://kontanku.id/assets/styles/bootstrap4/bootstrap.min.css">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.10.1/css/all.css" integrity="sha384-wxqG4glGB3nlqX0bi23nmgwCSjWIW13BdLUEYC4VIMehfbcro/ATkyDsF/AbIOVe" crossorigin="anonymous">
+<link href="https://kontanku.id/assets/plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+<link rel="stylesheet" type="text/css" href="https://kontanku.id/assets/plugins/OwlCarousel2-2.2.1/owl.carousel.css">
+<link rel="stylesheet" type="text/css" href="https://kontanku.id/assets/plugins/OwlCarousel2-2.2.1/owl.theme.default.css">
+<link rel="stylesheet" type="text/css" href="https://kontanku.id/assets/plugins/OwlCarousel2-2.2.1/animate.css">
+<link rel="stylesheet" type="text/css" href="https://kontanku.id/assets/styles/main_styles.css">
+<link rel="stylesheet" type="text/css" href="https://kontanku.id/assets/styles/responsive.css">
+<link rel="icon" href="https://kontanku.id/assets/images/favicon.png" type="image/png" sizes="16x16">
+<link rel="stylesheet" type="text/css" href="assets/styles/home.css">
+<link rel="stylesheet" type="text/css" href="https://kontanku.id/assets/styles/header.css">
+</head>;
+    <body>
+        <div class="super_container">
+            <header class="header">    
+    <div class="top_bar">
+    	<div class="top_bar_container">
+    		<div class="container">
+    			<div class="row">
+    				<div class="col">
+    					<div class="top_bar_content d-flex flex-row align-items-center justify-content-start">
+    						<ul class="top_bar_contact_list">
+    							<li>
+    								<i class="fa fa-phone" aria-hidden="true"></i>
+    								<div>021-34830607</div>
+									<div>/</div>
+									<i class="fa fa-whatsapp" aria-hidden="true"></i>
+    								<div><a href="https://mywa.link/kontankusolusiku" style="color:#fff;">0815 8665 7777</a></div>
+    							</li>
+    							<li> &nbsp </li>
+    							<li> &nbsp </li>
+    							<li style="position: absolute; right: 0px;"><a style="color: #fff;font-weight:bold;"><u>TKB90 = 99.16%</u></a></li>
+    						</ul>
+    					</div>
+    				</div>
+    			</div>
+    		</div>
+    	</div>				
+    </div>
+    <div class="header_container">
+    	<div class="container">
+    		<div class="row">
+    			<div class="col">
+    				<div class="header_content d-flex flex-row align-items-center justify-content-start">
+    					<div class="logo_container">
+    						<a href="/">
+    							<img src="https://kontanku.id/assets/logo/logotype_ori@4x.png" style="width:186px;height:33px" alt="" />
+    							<!-- <img src="include/images/ojk.png" style="width:150px;height:95px;" alt="" /> -->
+    						</a>
+    					</div>
+    					<nav class="main_nav_contaner ml-auto" id="menu-center">
+							<ul class="main_nav">
+    							<li class="active"><a href="https://kontanku.id">Beranda</a></li>
+    							<li class=""><a href="about-us">Tentang Kami</a></li>
+								<li><a href="https://blog.kontanku.id">Blog</a></li>
+    							<li class=""><a href="faq">FAQ</a></li>
+    							<li class=""><a href="contact-us">Hubungi Kami</a></li>
+																	<li><a href="https://kontanku.id/lender-start" class="login_topbtn">Pemberi Pinjaman</a></li>
+									<li><a href="https://kontanku.id/borrower-start" class="login_topbtn2">Peminjam</a></li>
+								    						</ul>
+    						<!-- Hamburger -->
+    						<div class="hamburger menu_mm">
+    							<i class="fa fa-bars menu_mm" aria-hidden="true"></i>
+    						</div>
+    					</nav>
+    				</div>
+    			</div>
+    		</div>
+    	</div>
+    </div>
+</header>
+
+<!-- Menu -->
+<div class="menu d-flex flex-column align-items-end justify-content-start text-right menu_mm trans_400">
+	<div class="menu_close_container"><div class="menu_close"><div></div><div></div></div></div>
+	<nav class="menu_nav">
+		<ul class="menu_mm">
+			<li class="menu_mm"><a href="/">Beranda</a></li>
+			<li class="menu_mm"><a href="about-us">Tentang Kami</a></li>
+			<li class="menu_mm"><a href="https://blog.kontanku.id">Blog</a></li>
+			<li class="menu_mm"><a href="faq">FAQ</a></li>
+			<li class="menu_mm"><a href="contact-us">Hubungi Kami</a></li>
+			<li><a href="lender-start" class="login_topbtn">Pemberi Pinjaman</a></li>
+            <li><a href="borrower-start" class="login_topbtn2">Peminjam</a></li>
+			<li class="menu_mm"><hr></hr></li>
+			<li class="menu_mm"><a style="color: #252525;">TKB90 = 99.16%</a></li>
+		</ul>
+	</nav>
+</div>;
+            <!-- //content-start -->
+            <div class="home" id="home">
+    <div class="home_slider_container">
+        <!-- Home Slider -->
+        <div class="owl-carousel owl-theme home_slider">
+            <div class="owl-item">
+				<div class="home_slider_background_right" id="sliderbg" style="background-image:url(assets/background_img/kontanku_borrower.png);"></div>
+                <div class="home_slider_background_right" id="sliderbg" style="background-color:black; opacity: 0.3;"></div>
+				<div class="home_slider_content" style="z-index: 2;">
+					<div class="container">
+						<div class="row">
+							<div class="col-md-6">
+								<div class="home_slider_title" style="color:white">Pinjaman UMKM</div>
+								<div class="home_slider_subtitle" style="color:white;font-size:17px;">Kontanku memberikan solusi pinjaman untuk pengembangan usaha dan kelancaran arus kas bisnis Anda</div>
+								<div class="home_slider_form_container">
+									<button type="button" onclick="location.href='borrower-start';" class="home_search_button">Ajukan Pinjaman Sekarang!</button>
+								</div>
+							</div>
+							<div class="col-md-6"></div>
+						</div>
+						<div class="row">
+						    <div class="col-md-3"></div>
+							<div class="col-md-3"></div>
+							<div class="col-md-3"></div>
+						    <div class="col-md-3" ></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="owl-item">
+			    <div class="home_slider_background_right" id="sliderbg" style="background-image:url(assets/background_img/kontanku_tutorial.png);"></div>
+                <div class="home_slider_background_right" id="sliderbg" style="background-color:black; opacity: 0.3;"></div>
+				<div class="home_slider_content" style="z-index: 2;">
+					<div class="container">
+						<div class="row">
+							<div class="col-md-9">
+								<div class="home_slider_title" style="color:white">Cara Mudah Mendapatkan Pinjaman Kontanku</div>
+								<div class="home_slider_subtitle" style="color:white;font-size:17px;">Cek tutorial pengajuan pinjaman modal usaha Kontanku!</div>
+                                <div class="home_slider_form_container">
+									<button type="button" onclick="window.location='https://www.youtube.com/channel/UCX9RsMSMLwQ9PuY7dFgXd5w'" class="home_search_button">Lihat Tutorial!</button>
+								</div>
+							</div>
+							<div class="col-md-3"></div>
+						</div>
+						<div class="row">
+						    <div class="col-md-3"></div>
+							<div class="col-md-3"></div>
+							<div class="col-md-3"></div>
+						    <div class="col-md-3" ></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="owl-item">
+				<div class="home_slider_background_right" id="sliderbg" style="background-image:url(assets/background_img/kontanku_lender.png);"></div>
+                <div class="home_slider_background_right" id="sliderbg" style="background-color:black; opacity: 0.3;"></div>
+				<div class="home_slider_content" style="z-index: 2;">
+					<div class="container">
+						<div class="row">
+							<div class="col-md-9">
+								<div class="home_slider_title" style="color:white">Dukung Usaha UMKM Indonesia Dengan Menjadi Pemberi Pinjaman Kontanku</div>
+								<div class="home_slider_subtitle" style="color:white;font-size:17px;">Berikan Pinjaman dan Dapatkan Potensi keuntungan</div>
+								<div class="home_slider_form_container">
+									<button type="button" onclick="location.href='lender-start';" class="home_search_button">Danai Sekarang!</button>
+								</div>
+							</div>
+						    <div class="col-md-3"></div>
+						</div>
+						<div class="row">
+						    <div class="col-md-3"></div>
+							<div class="col-md-3"></div>
+							<div class="col-md-3"></div>
+						    <div class="col-md-3" ></div>
+						</div>
+					</div>
+				</div>
+			</div>
+        </div>
+    </div>
+</div>
+<!-- about us -->
+<div class="features" id="aboutus" style="padding-top:10%;background:#fff;padding-bottom:50px;">
+    <div class="container">
+        <!-- why us -->
+        <div class="row">
+            <div class="col">
+                <div class="section_title_container text-center">
+                    <h2 class="section_title">Mengapa memilih kami</h2>
+                </div>
+            </div>
+        </div><hr>
+        <div class="row features_row" >
+            <!-- Features Item -->
+            <div class="col-lg-4 feature_col">
+                <div class="feature text-center trans_400">
+                    <div class="feature_icon"><i class="fa fa-edit" style="font-size:48px;color:black;"></i></div>
+                    <h3 class="feature_title">Syarat administrasi <br>yang tidak ribet</h3>
+                    <div class="feature_text"><p>Anda cukup mencantumkan informasi pendukung (administrasi) melalui aplikasi kami</p></div>
+                </div>
+            </div>
+
+            <!-- Features Item -->
+            <div class="col-lg-4 feature_col">
+                <div class="feature text-center trans_400">
+                    <div class="feature_icon"><i class="fa fa-thumbs-o-up" style="font-size:48px;color:black;"></i></div>
+                    <h3 class="feature_title">Proses Cepat</h3>
+                    <div class="feature_text"><p>Kami akan melakukan analisa pada pengajuan pinjaman anda dalam 2x24 jam,
+                    apabila anda memenuhi kriteria risk profile yang kami miliki, dana akan ditransfer segera.</p></div>
+                </div>
+            </div>
+
+            <!-- Features Item -->
+            <div class="col-lg-4 feature_col">
+                <div class="feature text-center trans_400">
+                    <div class="feature_icon"><i class="fa fa-mouse-pointer" style="font-size:48px;color:black;"></i></div>
+                    <h3 class="feature_title">Pengajuan Secara Online</h3>
+                    <div class="feature_text"><p>Seluruh proses dapat dilakukan melalui aplikasi kontanku yang dapat diakses melalui smartphone anda.</p></div>
+                </div>
+            </div>
+
+            <!-- Features Item -->
+            <div class="col-lg-4 feature_col">
+                <div class="feature text-center trans_400">
+                    <div class="feature_icon"><i class="fa fa-phone" style="font-size:48px;color:black;"></i></div>
+                    <h3 class="feature_title">Layanan Pelanggan</h3>
+                    <div class="feature_text"><p>Kami memiliki staff dan team yang ramah dan professional dalam menjalankan usaha dan melayani anda.</p></div>
+                </div>
+            </div>
+            
+            <!-- Features Item -->
+            <div class="col-lg-4 feature_col">
+                <div class="feature text-center trans_400">
+                    <div class="feature_icon"><i class="fa fa-users" style="font-size:48px;color:black;"></i></div>
+                    <h3 class="feature_title">Konsultasi Solusi untuk Kebutuhan Usaha Anda</h3>
+                    <div class="feature_text"><p>Anda dapat melakukan konsultasi untuk kebutuhan usaha anda dengan team kami yang professional (tanpa dipungut biaya).</p></div>
+                </div>
+            </div>
+            
+            <!-- Features Item -->
+            <div class="col-lg-4 feature_col">
+                <div class="feature text-center trans_400">
+                    <div class="feature_icon"><i class="fa fa-clock-o" style="font-size:48px;color:black;"></i></div>
+                    <h3 class="feature_title">Layanan Online 24 Jam</h3>
+                    <div class="feature_text"><p>Aplikasi kami tersedia 24 jam sehari dan dapat diakses dimana saja.</p></div>
+                </div>
+            </div>
+
+        </div>
+    </div>	
+</div>	
+
+<!-- 4 step -->
+<div class="courses" style="background:#4caf50;">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="section_title_container text-center">
+                    <h2 class="section_title" style="color:#fff;">Cara Kerja Kontanku</h2>
+                </div>
+            </div>
+        </div>
+        <hr style="border-color:#fff;">
+        <div class="row">
+            <div class="col-md-8 offset-md-2" style="color:#fff;text-align:center;">
+                <p style="color:#fff;">Ikuti Langkah Di Bawah Ini :</p>
+            </div>
+        </div>
+        <div class="row courses_row">
+            <!-- Course -->
+            <div class="col-lg-3 course_col">
+                <div class="course">
+                    <div class="course_body">
+                        <h5 class="course_title"><a href="#">1. Pengisian Data</a></h5>
+                        <div class="course_text">
+                            <p>Melengkapi informasi yang dibutuhkan untuk mengajukan pinjaman.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Course -->
+            <div class="col-lg-3 course_col">
+                <div class="course">
+                    <div class="course_body">
+                        <h5 class="course_title"><a href="#">2. Verifikasi Data</a></h5>
+                        <div class="course_text">
+                            <p>Tim Kontanku melakukan verifikasi data peminjam dengan proses yang mudah.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Course -->
+            <div class="col-lg-3 course_col">
+                <div class="course">
+                    <div class="course_body">
+                        <h5 class="course_title"><a href="#">3. Tinjauan dan Proses Persetujuan</a></h5>
+                        <div class="course_text">
+                            <p>Tim Kontanku melakukan proses analisis dan persetujuan sebelum ditawarkan kepada pemberi pinjaman.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Course -->
+            <div class="col-lg-3 course_col">
+                <div class="course">
+                    <div class="course_body">
+                        <h5 class="course_title"><a href="#">4. Pencairan Dana</a></h5>
+                        <div class="course_text">
+                            <p>Dana dicairkan kepada peminjam setelah semua informasi disetujui</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- simulation -->
+<div class="features" id="aboutus" style="padding-top:10%;background:#fff;padding-bottom:50px;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12" style="padding-bottom:50px">
+                <div class="section_title_container text-center">
+                    <h2 class="section_title">Simulasi Pendanaan</h2>
+                </div> 
+                <hr style="border-color:#384158;">
+                <div class="row">
+                    <div class="col-md-8 offset-md-2" style="color:#384158;text-align:center;">
+                        <p style="color:#384158;font-size:18px;">Simulasi Pendanaan yang dicantumkan tidak mutlak atau nominal yang dicantumkan 
+                        berdasarkan hasil dari credit risk rating sheet masing-masing Peminjam.</p>
+                    </div>
+                </div>
+            
+            </div>
+            <hr>
+            <div class="col-md-7" style="border:2px solid #2d2c2c;">
+                <div class="row" style="height:100%;">
+                    <div class="col-md-6" style="background:#2d2c2c;padding:25px;height:100%;">    
+                        <div class="row">
+                            <div class="col-md-12">
+                                <p style="color:#fff;">Mulai dari</p><br />
+                                <h4 style="color:#fff;">&nbsp; Rp. 2,000,000 &nbsp; <span style="font-size:14px;color:#b3afaf;">ke</span> &nbsp; <br /> &nbsp; Rp. 2,000,000,000</h4>
+                            </div>
+                        </div>
+                        <div class="row" style="margin-top:10%;">    
+                            <div class="col-md-12">
+                                <p style="color:#fff;">Suku Bunga (per bulan)</p><br />
+                                <h4 style="color:#fff;">&nbsp; 3.0% - 5.0%</h4>
+                            </div>
+                            <!--<div class="col-md-12" style="margin-top:10%;">-->
+                            <!--    <p style="color:#fff;">Biaya Admin Peminjam</p><br />-->
+                            <!--    <h4 style="color:#fff;">&nbsp; 5.0%</h4>-->
+                            <!--</div>-->
+                            <div class="col-md-12" style="margin-top:10%;">
+                                <p style="color:#fff;">Tingkat suku bunga disesuaikan dengan hasil <i>credit risk rating sheet</i> dengan komisi sebesar 1% untuk penyelenggara</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6" style="padding:25px;">
+                        <label style="color:black;">Jumlah Pinjaman Anda</label>
+                        <input type="text" class="form-control" value="" id="tamount" placeholder="Masukkan Jumlah Pinjaman Anda" 
+                        onkeyup="this.nextSibling.innerHTML = formatCurrency(this.value);"/>
+                        <span style="color:red;" id="amount_error"></span>
+                        <br />
+                        <label style="color:black;">Pilih Durasi Peminjaman Anda</label>
+                        <select class="form-control" id="tduration" onchange="simulation();">
+                            <option value="3">3 Bulan</option>
+                            <option value="6">6 Bulan</option>
+                            <option value="9">9 Bulan</option>
+                            <option value="12">12 Bulan</option>
+                        </select>
+                        <br />
+                        <label style="color:black;">Suku Bunga</label>
+                        <select class="form-control" id="tinterest" onchange="simulation();">
+                            <option value="3.0">3.0%</option>
+                            <option value="3.5">3.5%</option>
+                            <option value="4.0">4.0%</option>
+                            <option value="4.5">4.5%</option>
+                            <option value="5.0">5.0%</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div style="background:#2a404a;padding:25px;padding-left:25px;">
+                    <div class="row">
+                        <div class="col-md-12"><h3><span class="lender_word">Pemberi Pinjaman</span></h3></div>
+                        <div class="col-md-12" style="margin-bottom:25px;">
+                            <p style="color:white;">Jumlah yang diperoleh<span style="color:#b3afaf;">*</span></p>
+                            <h4 style="color:white;" id="lender_get">&nbsp; Rp. 0</h4>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12"><h3><span class="borrower_word">Peminjam</span></h3></div>
+                        <div class="col-md-6" style="margin-bottom:15px;">
+                            <p style="color:white;">Jumlah yang Diperoleh<span style="color:#b3afaf;">**</span></p>
+                            <h4 style="color:white;" id="borrower_receive">&nbsp; Rp. 0</h4>
+                        </div>
+                        <div class="col-md-6" style="margin-bottom:15px;">
+                            <p style="color:white;">Biaya Admin Peminjam</p>
+                            <h4 style="color:white;" id="admin_charge">&nbsp; Rp. 0</h4>
+                        </div>
+                        <div class="col-md-6" style="margin-bottom:15px;">
+                            <p style="color:white;">Jumlah yang Dibayarkan</p>
+                            <h4 style="color:white;" id="shouldpay">&nbsp; Rp. 0 <span class='smallword'>/Bulan</span></h4>
+                        </div>
+                        <div class="col-md-6" style="margin-bottom:15px;">
+                            <p style="color:white;">Jumlah Bunga</p>
+                            <h4 style="color:white;" id="interest_amount">&nbsp; Rp. 0 <span class='smallword'>/Bulan</span></h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" style="padding-top:25px;">
+                    <div class="col-md-6">
+                        <!--<a href="lender_start" class="btn btn-success btn-block" style="border-radius:0px;">Mulai Mendanai</a>-->
+                    </div>
+                    <div class="col-md-6">
+                        <!--<a href="borrower_start" class="btn btn-info btn-block" style="border-radius:0px;">Ajukan Pinjaman</a>-->
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-12" style="color:black;height:25px">*) Jumlah yang diperoleh pemberi pinjaman sudah dipotong komisi penyelenggara</div>
+            <div class="col-md-12" style="color:black;height:25px">**) Biaya admin sebesar 5% dikenakan kepada peminjam</div>
+            <div class="" style="height:35px"></div>
+        </div>
+    </div>
+</div>
+
+<div class="counter">
+    <div class="counter_background" style="background-image:url(assets/background_img/bg03.jpg)"></div>
+    <div class="container" >
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="counter_content">
+                    <div class="row">
+                        <div class="col-lg-12" align="center">
+                            <h2 class="counter_title">Aman, Mudah, dan Terpercaya</h2>
+                            <div class="counter_text"><p>Anggota tim kami memiliki lebih dari 10 tahun pengalaman terkait di bidang Keuangan.</p></div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-12" style="padding-left:25px;padding-top:25px;">
+                            <!-- Milestones -->
+                            <div class="milestones d-flex flex-md-row flex-column align-items-center justify-content-between">
+                                <!-- Milestone -->
+                                <div class="col-lg-4">
+                                    <div class="milestone_counter_num" data-end-value="">5,387</div>
+                                    <div class="milestone_text">Aplikasi Sejak Berdiri</div>
+                                </div>
+                                <!-- Milestone -->
+                                <div class="col-lg-4">
+                                    <div class="milestone_counter_num" data-end-value="">2,939</div>
+                                    <div class="milestone_text">TOTAL PEMINJAM</div>
+                                </div>
+                                <!-- Milestone -->
+                                <div class="col-lg-4">
+                                    <div class="milestone_counter_num" data-end-value="">Rp 7,510,313,891</div>
+                                    <div class="milestone_text">TOTAL OUTSTANDING</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-12" style="padding-left:25px;padding-top:25px;">
+                            <!-- Milestones -->
+                            <div class="milestones d-flex flex-md-row flex-column align-items-center justify-content-between">
+                                <!-- Milestone -->
+                                <div class="col-lg-4">
+                                    <div class="milestone_counter_num" data-end-value="">180</div>
+                                    <div class="milestone_text">Aplikasi Sepanjang tahun 2021</div>
+                                </div>
+                                <!-- Milestone -->
+                                <div class="col-lg-4">
+                                    
+                                    <div class="milestone_counter_num" data-end-value="">983</div>
+                                    <div class="milestone_text">TOTAL PEMINJAM AKTIF</div>
+                                </div>
+                                <!-- Milestone -->
+                                <div class="col-lg-4">
+                                    <div class="milestone_counter_num" data-end-value="">Rp 9,599,680,001</div>
+                                    <div class="milestone_text">TOTAL PENCAIRAN</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12" align="center" style="padding-bottom:100px;">
+                <h2 class="counter_title">Transparansi Laporan Keuangan </br>KONTANKU</h2>
+                <div class="counter_text" style="font-size:10px; padding-bottom:20px"><i>filename: LAPORAN_KEUANGAN_KONTANKU_-_2020-2019_-_AUDITED.pdf</i></div>
+                <div><a target="_blank" href="https://drive.google.com/file/d/1XSh0IDn6MQlo8Sj9rhLmWjPNkl4kmu3c/view"><button type="button" class="btn btn-primary btn-lg">Unduh di Sini</button></a></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- our target -->
+<div class="target">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="section_title_container text-center">
+                    <h4 class="section_title">Di bawah ini adalah gambar dokumentasi literasi keuangan Kontanku:</h4>
+                </div>
+            </div>
+        </div>
+        <div class="row events_row">
+            <div class="col-lg-9" style="margin-left:auto;margin-right:auto;">
+                <div class="row">
+                    <div class="col-md-6" style="padding-bottom:20px;">
+                        <img src="assets/literasi_keuangan/img01.jpg" style="width:100%;"/>
+                    </div>
+                    <div class="col-md-6" style="padding-bottom:20px;">
+                        <img src="assets/literasi_keuangan/img02.jpg" style="width:100%;"/>
+                    </div>
+                </div>
+                <div class="row" style="padding-bottom:20px;">
+                    <div class="col-md-12">
+                        <img src="assets/literasi_keuangan/img03.jpg" style="width:100%;"/>
+                    </div>
+                </div>
+                <!--div class="row" style="padding-bottom:20px;">
+                    <div class="col-md-12">
+                        <img src="assets/target_image/img04.jpg" style="width:100%;"/>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <img src="assets/target_image/img05.jpg" style="width:100%;"/>
+                    </div>
+                </div-->
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+    <!-- our target -->
+<div class="target">
+    <div class="container">
+        <div class="row events_row">
+                <div class="col-lg-4">
+                    <h5 class="section_title text-center">Telah Terdaftar dan Diawasi oleh</h5>
+                        <img class="mx-auto d-block" src="assets/images/ojk.png" style="width:auto;height:100px;"/>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="section_title text-center">Anggota Terdaftar dari</h5> <br>
+                    <img class="mx-auto d-block" src="assets/images/afpi.png" style="width:70%;height:auto;"/>
+                </div>
+            <div class="col-lg-4">
+                    <h5 class="section_title text-center">Sertifikat</h5>
+                    <div style="margin-top:10px" class="text-center">
+                        <img src="assets/logo/input.png" style="width:30%;height:auto;"/>
+                        <img src="assets/logo/ISO_KAN.png" style="width:40%;height:auto;"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+<!-- disclaimer -->
+<div class="disclaimer">
+    <div class="home_slider_background" style="background-image:url(assets/background_img/bg01.jpg);opacity:0.2;"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="section_title_container text-center">
+                    <h2 class="section_title" style="color:white;">Perhatian</h2>
+                </div>
+            </div>
+        </div>
+        <div class="row events_row">
+                        <div class="col-lg-9" style="margin:0 auto;color:white">
+                <ol type="1" style="color:white;">
+                    <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, 
+                    sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                    <li>Risiko Pinjaman atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+                    <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, 
+                    dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik 
+                    (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, 
+                    aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, 
+                    dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                    <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+                    <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+                    <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+                    <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+                    <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, 
+                    baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) 
+                    terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+                    <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, 
+                    Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan 
+                    Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau 
+                    ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib 
+                    menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi 
+                    hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+                </ol>
+                <p>PT.PAM merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas 
+                Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan interfacing sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman 
+                meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau 
+                rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.</p>
+                <p>Isi dan materi yang tersedia pada situs KONTANKU/WEBSITE dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, 
+                permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. Perusahaan dalam memberikan jasanya 
+                hanya terbatas pada fungsi administratif.</p>
+                <p>Pendanaan dan pinjaman yang ditempatkan di rekening KONTANKU adalah tidak dan tidak akan dianggap sebagai simpanan yang diselenggarakan oleh 
+                Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, 
+                Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang 
+                disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.</p>
+            </div>
+        </div>
+        <div class="page_section" id="contactus"></div>
+    </div>
+</div>
+            <!-- //content-end -->
+            <footer class="footer">
+	<!-- <div class="footer_background" style="background-image:url(images/footer_background.png)"></div> -->
+    <div class="container">
+        <div class="row footer_row">
+            <div class="col">
+                <div class="footer_content">
+                    <div class="row">
+                        <div class="col-lg-3 footer_col">
+                            <div class="footer_section footer_about">
+                                <div class="footer_logo_container">
+                                    <a href="index">
+                                        <img src="assets/images/logoword.png" style="width:250px;height:55px;" alt="" />
+                                    </a>
+                                </div>
+                                <div style="padding:15px;color:#fff;">
+                                    <h5 style="color:#8bc34a;margin-bottom:2px;">PT. PAM Finansial Teknologi</h5>
+                                    Jl. Batu Jajar No. 37 RT. 03 / RW. 01<br />
+                                    Kebon Kelapa, Kecamatan Gambir<br />
+                                    Kota Jakarta Pusat<br />
+                                    Daerah Khusus Ibukota Jakarta<br />
+                                    10120
+                                </div>
+                            
+                            </div>
+                        </div>
+                        <div class="col-lg-3 footer_col">
+                            <div class="footer_section footer_contact">
+                                <div class="footer_title">Website Kami</div>
+                                <hr style="border-color:#fff;">
+                                <div class="footer_contact_info" style="margin-top:0px;">
+                                    <div class="row" style="padding-left:20px;">
+                                        <div class="col-md-12" style="padding-bottom:10px;"><a href="index">Beranda</a></div>
+                                        <div class="col-md-12" style="padding-bottom:10px;"><a href="aboutus">Tentang Kami</a></div>
+                                        <div class="col-md-12" style="padding-bottom:10px;"><a href="faq">FAQ</a></div>
+                                        <div class="col-md-12" style="padding-bottom:10px;"><a href="contactus">Hubungi Kami</a></div>
+                                        <!-- <div class="col-md-12" style="padding-bottom:10px;"><a href="privacy">Perseorangan</a></div> -->
+                                        <!--<div class="col-md-12" style="padding-bottom:10px;"><a href="complaint_service">Layanan Pengaduan</a></div>-->
+                                    </div>
+                                    <!--<div class="row">    -->
+                                    <!--    <div class="col-md-12">-->
+                                    <!--        <table class="table">-->
+            <!-- 						        <tr>-->
+            <!-- 						            <td style="width:150px;color:#fff;"><b>Utama:</b></td>-->
+            <!-- 						            <td><a href="index">https://kontanku.id/</a></td>-->
+            <!-- 						        </tr>-->
+            <!-- 						        <tr>-->
+            <!-- 						            <td style="width:150px;color:#fff;"><b>Nomor Kontak:</b></td>-->
+            <!-- 						            <td><a href="">082105925487</a></td>-->
+            <!-- 						        </tr>-->
+            <!-- 						    </table>-->
+                                    <!--    </div>-->
+                                    <!--</div>-->
+                                    
+                                </div>
+                                <hr style="border-color:#fff;">
+                            </div>
+                        </div>
+                        <div class="col-lg-4 footer_col">
+                            <div class="footer_section footer_contact" style="margin-top:0px;">
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <div style="width: 100%">
+                                            <iframe width="100%" height="200" 
+                                            src="https://maps.google.com/maps?width=100%&amp;height=600&amp;hl=en&amp;q=Jl.%20Batu%20Jajar%2C%20RT.%2003%20%2F%20RW.%2001%2CKebon%20Kelapa%2C%20Kecamatan%20Gambir%2CKota%20Jakarta%20Pusat%2CDaerah%20Khusus%20Ibukota%20Jakarta%2C10120+(My%20Business%20Name)&amp;ie=UTF8&amp;t=&amp;z=13&amp;iwloc=B&amp;output=embed" 
+                                            frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-12">
+                                        <hr style="border-color:#fff;">
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <ul class="styled-icons icon-sm icon-bordered icon-circled clearfix mt-20" style="display: block;">
+                                                <li><a href="https://www.facebook.com/kontanku.solusiku.3" style="border-color:#3b5998;" target="_blank"><i class="fa fa-facebook" style="color:#3b5998;"></i></a></li>
+                                                <!--<li><a href="#" style="border-color:#03a9f4;"><i class="fa fa-twitter" style="color:#03a9f4;"></i></a></li>-->
+                                                <li><a href="https://www.instagram.com/kontanku.id/?hl=id" style="border-color:#9c27b0;" target="_blank"><i class="fa fa-instagram" style="color:#9c27b0;"></i></a></li>
+                                                <!--<li><a href="#" style="border-color:#2867B2;"><i class="fa fa-linkedin" style="color:#2867B2;"></i></a></li>-->
+                                                <li><a href="https://www.youtube.com/channel/UCX9RsMSMLwQ9PuY7dFgXd5w/featured?view_as=subscriber" style="border-color:#FF0000;" target="_blank"><i class="fa fa-youtube" style="color:#FF0000;"></i></a></li>
+                                                <li><a href="https://mywa.link/kontankusolusiku" style="border-color:#34b774;" target="_blank"><i class="fa fa-whatsapp" style="color:#34b774;"></i></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                        <!--<div class="row">-->
+                                        <!--    <div class="col-md-6">-->
+                                        <!--        Facebook: <a href="#"><u>Link</u></a>-->
+                                        <!--    </div>-->
+                                        <!--    <div class="col-md-6">-->
+                                        <!--        Linkedin: <a href="#"><u>Link</u></a>-->
+                                        <!--    </div>-->
+                                        <!--    <div class="col-md-6">-->
+                                        <!--        IG: <a href="#"><u>Link</u></a>-->
+                                    <!--       </div>-->
+                                        <!--</div>-->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row copyright_row">
+            <div class="col">
+                <div class="copyright d-flex flex-lg-row flex-column align-items-center justify-content-start">
+                    <div class="cr_text">Copyright &copy; 2021 Kontanku, Trading All rights reserved</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>;
+        </div>
+        <script src="https://kontanku.id/assets/js/jquery-3.2.1.min.js"></script>
+<script src="https://kontanku.id/assets/styles/bootstrap4/popper.js"></script>
+<script src="https://kontanku.id/assets/styles/bootstrap4/bootstrap.min.js"></script>
+<script src="https://kontanku.id/assets/plugins/greensock/TweenMax.min.js"></script>
+<script src="https://kontanku.id/assets/plugins/greensock/TimelineMax.min.js"></script>
+<script src="https://kontanku.id/assets/plugins/scrollmagic/ScrollMagic.min.js"></script>
+<script src="https://kontanku.id/assets/plugins/greensock/animation.gsap.min.js"></script>
+<script src="https://kontanku.id/assets/plugins/greensock/ScrollToPlugin.min.js"></script>
+<script src="https://kontanku.id/assets/plugins/OwlCarousel2-2.2.1/owl.carousel.js"></script>
+<script src="https://kontanku.id/assets/plugins/easing/easing.js"></script>
+<script src="https://kontanku.id/assets/plugins/parallax-js-master/parallax.min.js"></script>
+<script src="https://kontanku.id/assets/js/custom.js"></script>        <script>
+    // When the user scrolls down 20px from the top of the document, show the button
+    //window.onscroll = function() {scrollFunction()};
+
+    // function scrollFunction() {
+    // if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+    //     document.getElementById("myBtn").style.display = "block";
+    // } else {
+    //     document.getElementById("myBtn").style.display = "none";
+    // }
+    // }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+    document.body.scrollTop = 0;
+    document.documentElement.scrollTop = 0;
+    }
+    </script>
+    <script type="text/javascript">
+        var rupiah = document.getElementById('tamount');
+        rupiah.addEventListener('keyup', function(e){
+            // tambahkan 'Rp.' pada saat form di ketik
+            // gunakan fungsi formatRupiah() untuk mengubah angka yang di ketik menjadi format angka
+            rupiah.value = formatRupiah(this.value, 'Rp. ');
+        });
+        /* Fungsi formatRupiah */
+        function formatRupiah(angka, prefix){
+            var number_string = angka.replace(/[^,\d]/g, '').toString(),
+            split   		= number_string.split(','),
+            sisa     		= split[0].length % 3,
+            rupiah     		= split[0].substr(0, sisa),
+            ribuan     		= split[0].substr(sisa).match(/\d{3}/gi);
+            // tambahkan titik jika yang di input sudah menjadi angka ribuan
+            if(ribuan){
+                separator = sisa ? '.' : '';
+                rupiah += separator + ribuan.join('.');
+            }
+            rupiah = split[1] != undefined ? rupiah + ',' + split[1] : rupiah;
+            return prefix == undefined ? rupiah : (rupiah ? 'Rp. ' + rupiah : '');
+        }
+    </script>
+    <script>
+    function currencyFormat(num) {
+        return num.toFixed(0).replace(/(\d)(?=(\d{3})+(?!\d))/g, '$1,')
+    }
+    function simulation(){
+        var tamount3=$('#tamount').val();
+        var tduration2=$('#tduration').val();
+        var tinterest = $('#tinterest').val();
+        
+        let tamount2 = tamount3.replace(/\./g, '');
+        let tamount1 = tamount2.replace('Rp', '');
+        
+        tamount = parseInt(tamount1);
+        tduration = parseInt(tduration2);
+        
+        //borrower receive
+        var borrower_receive1 = tamount*0.95;
+        var borrower_receive = currencyFormat(borrower_receive1);
+        var admin_charge1 = tamount*0.05;
+        var admin_charge = currencyFormat(admin_charge1);
+        
+        //borrower should pay & interest
+        var month_interest_rate = tinterest*tduration2;
+        var month_interest_amount = tamount*(month_interest_rate/100);
+        var month_total_amount = tamount+month_interest_amount;
+        var shouldpay1 = month_total_amount/tduration2;
+        var shouldpay = currencyFormat(shouldpay1);
+        var interest_amount1 = month_interest_amount/tduration2;
+        var interest_amount = currencyFormat(interest_amount1);
+        
+        //lender received  
+        var platform_rate = 1.0;
+        var lender_rate = tinterest-platform_rate;
+        var lender_get = tamount+(tamount*(lender_rate*tduration2/100));
+        var lender_get2 = currencyFormat(lender_get);
+        if(tamount>2000000000){
+            $("#amount_error").html("<span class='redbox'>Jumlah lebih besar dari Rp. 2,000,000,000</span>");
+            $('#lender_get').html("&nbsp; Rp. 0");
+            
+            $('#borrower_receive').html("&nbsp; Rp. 0");
+            $('#admin_charge').html("&nbsp; Rp. 0");
+            $('#shouldpay').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+            $('#interest_amount').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+        }else if(tamount<2000000){
+            $("#amount_error").html("<span class='redbox'>Jumlah kurang dari Rp. 2,000,000</span>");
+            $('#lender_get').html("&nbsp; Rp. 0");
+            
+            $('#borrower_receive').html("&nbsp; Rp. 0");
+            $('#admin_charge').html("&nbsp; Rp. 0");
+            $('#shouldpay').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+            $('#interest_amount').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+        }else if(tamount==""||tamount==0||isNaN(tamount)){
+            $("#amount_error").html("<span class='redbox'>Silakan masuk jumlah.</span>");
+            $('#lender_get').html("&nbsp; Rp. 0");
+            
+            $('#borrower_receive').html("&nbsp; Rp. 0");
+            $('#admin_charge').html("&nbsp; Rp. 0");
+            $('#shouldpay').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+            $('#interest_amount').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+        }else{
+            $("#amount_error").html("");
+            $('#lender_get').html("&nbsp; Rp. "+lender_get2);
+            
+            $('#borrower_receive').html("&nbsp; Rp. "+borrower_receive);
+            $('#admin_charge').html("&nbsp; Rp. "+admin_charge);
+            $('#shouldpay').html("&nbsp; Rp. "+shouldpay+" <span class='smallword'>/Bulan</span>");
+            $('#interest_amount').html("&nbsp; Rp. "+interest_amount+" <span class='smallword'>/Bulan</span>");
+        }
+    }
+    $("#tamount").keyup(function() {
+        simulation();
+    });
+
+</script>
+    </body>
+</html>

@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+          name="viewport">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Home</title>
+    <link rel="stylesheet" href="./asset/css/home.css"/>
+    <link rel="stylesheet" href="./asset/css/add.css"/>
+    <link rel="stylesheet" href="./asset/css/global.css"/>
+</head>
+
+<body>
+<header>
+    <nav>
+        <div class="container">
+            <div class="logo-img">
+                <a href="#">
+                    <img src="./asset/logo@1x.png" alt="">
+                    <p class="nav-title"><span class="tkb90">-</span><img class="ic-info"
+                                                                          src="./asset/home/ic_info.png" alt=""></p>
+                </a>
+                <div class="TKB-box">
+                    <p class="title">Tingkat Keberhasilan Penyelesaian Kewajiban Pinjam Meminjam oleh Optima</p>
+                    <p class="txt">Dalam rangka mematuhi prinsip transparansi sesuai dengan ketentuan Pasal 29 huruf a
+                        Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang
+                        Berbasis Teknologi Informasi. </p>
+                    <p class="txt">Optima sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi
+                        Informasi wajib mempublikasikan tingkat keberhasilan dalam memfasilitasi penyelesaian kewajiban
+                        pinjam meminjam antara Penerima Pinjaman kepada Pemberi Pinjaman dalam jangka waktu sampai
+                        dengan 90 hari terhitung sejak jatuh tempo (“Tingkat Keberhasilan 90 atau TKB90”) pada laman
+                        utama Optima. Semakin tinggi persentase TKB90 yang tertera, semakin baik pula penyelenggaraan
+                        pinjam meminjam yang dilaksanakan oleh Optima.</p>
+                    <p class="txt">Rumus perhitungan yang digunakan untuk menentukan TKB90 adalah sebagai berikut:</p>
+
+                    <p class="data">TKB90 = 100% - TWP90</p>
+
+                    <p class="txt">TWP90 = (Outstanding wanprestasi di atas 90 hari/ Total Outstanding)*100%</p>
+                    <p class="txt">TKB90 adalah ukuran tingkat keberhasilan penyelenggara fintech-peer-to-peer (P2P)
+                        lending dalam menfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai
+                        dengan 90 hari terhitung sejak jatuh tempo.</p>
+                    <p class="txt">TWP90 adalah ukuran tingkat wanprestasi atau kelalaian penyelesaian kewajiban yang
+                        tertera dalam perjanjian di atas 90 hari sejak tanggal jatuh tempo.</p>
+
+                    <span class="close">Tutup</span>
+                </div>
+            </div>
+            <ul class="d_nav monitor-header-display">
+                <li><a class="home" href="home.html">Halaman Utama</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="news.html">Berita</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="lender.html">Pendanaan</a></li>
+                <li><a href="creditSimulation.html">Simulasi Kredit</a></li>
+                <li><a href="finance.html">Keuangan</a></li>
+                <li id="lan-box" class="lan-before">
+                    <ul class="lan" id="lan">
+                        <li><a href="home.html">Bahasa</a></li>
+                        <li><a href="homeEn.html">English</a></li>
+                    </ul>
+                </li>
+                <!-- T2424 增加dashbord入口 -->
+                <li id="dashboad-box" class="dashboard-bofore">
+                    <ul class="lan" id="dashboard">
+                        <li class="user-name"><a id="user-name">87298747</a></li>
+                        <div class="dashboard-con">
+                            <img class="triangle-top" src="asset/images/T2424/sanjiao.png" alt="">
+                            <!--                                <span id="dashBoard-enter" class="dashboard-enter"><a-->
+                            <!--                                        href="dashboard.html">DashBoard</a></span>-->
+                            <span class="logout"><a>Keluar</a></span>
+                        </div>
+                        <!-- <li><a href="./asset/privacy.pdf">pdf</a></li> -->
+                    </ul>
+                </li>
+            </ul>
+            <div class="mobile-header-display">
+                <div class="navbar-toggle" id="showListToggle">
+                    <span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </span>
+                </div>
+                <ul class="mobile-nav dn w-30" id="showListVisible">
+                    <li><a class="home" href="home.html">Halaman Utama</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                    <li><a href="news.html">Berita</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="lender.html">Pendanaan</a></li>
+                    <li><a href="creditSimulation.html">Simulasi Kredit</a></li>
+                    <li><a href="finance.html">Keuangan</a></li>
+                    <li><hr/></li>
+                    <li><a href="homeEn.html">English</a></li>
+                </ul>
+            </div>
+            <div style="clear: both;padding-top: 41px">
+                <table style= width:100%>
+                    <tr>
+                        <td>
+                            <div class="banner-text">
+                                <p class="capital">
+                                    SIAP MEMBERIKAN<br>
+                                    PELAYANAN BERKUALITAS<br>
+                                    UNTUK ANDA
+                                </p>
+                                <p class="captial-img">
+                                    <!-- <img class="captial-ojk" src="./asset/home/ojk.png" alt=""> -->
+                                    <a class="captial-toGP" target="_blank"
+                                       href="https://optima.onelink.me/smIx/7932ef7d"></a>
+                                    <!--                            <a class="captial-download" href="https://download.optimaapp.co.id/apk/optima_1.0.4.3036.apk"><img class="captial-download_icon" src="./asset/download%20copy%202@1x.png"/> Download</a>-->
+                                </p>
+                            </div>
+                        </td>
+                        <td>
+                            <!-- T2424 增加登录框 -->
+                            <!-- html -->
+                            <div id="login-box" class="login-box dn">
+                                <p class="login-txt">Welcome to Optima</p>
+                                <ul class="login-ul">
+                                    <li class="email-li">
+                                        <input id="email" type="text" placeholder="E-mail Address">
+                                    </li>
+                                    <li class="pwd-li">
+                                        <input id="password" type="password" placeholder="Password">
+                                    </li>
+                                    <li class="to-login" id="to-login">
+                                        MASUK
+                                    </li>
+                                </ul>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </nav>
+</header>
+<div class="content">
+    <div class="content1 container">
+        <p class="content1-title">Yuk jadi nasabah di Optima!</p>
+        <div class="flex-center">
+            <ul class="event_list">
+                <li>
+                    <div class="download"></div>
+                    <p>Unduh</p>
+                </li>
+                <div class="next-img"></div>
+                <li>
+                    <div class="apply"></div>
+                    <p>Ajukan Pinjaman!</p>
+                </li>
+                <div class="next-img"></div>
+                <li>
+                    <div class="receive"></div>
+                    <p>Dapatkan pinjaman Anda</p>
+                </li>
+                <div class="next-img"></div>
+                <li>
+                    <div class="repay"></div>
+                    <p>Mengembalikan pinjaman Anda</p>
+                </li>
+            </ul>
+        </div>
+        <div class="img-con1">
+            <div class="text w-50-desktop">
+                <div>
+                    <p>Memberikan Solusi Finansial Terbaik dan Berkualitas untuk Anda</p>
+                </div>
+                <ul>
+                    <li>
+                        <span class="span1"></span>
+                        <div>
+                            <p>Fokus dan profesional</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="span2"></span>
+                        <div>
+                            <p class="line_height20">Cepat dan terus beradaptasi untuk menjadi lebih baik</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span></span>
+                        <div>
+                            <p>Bunga rendah</p>
+                        </div>
+                    </li>
+                </ul>
+                <a class="img-con1-toGP" target="_blank" href="https://optima.onelink.me/smIx/7932ef7d"></a>
+            </div>
+            <div class="img1 w-50-desktop"></div>
+        </div>
+    </div>
+    <div class="content2">
+        <div class="container">
+            <div style="height:1px;"></div>
+            <p class="title">Mengapa Pilih Optima? </p>
+            <div>
+
+            </div>
+            <ul class="event_list">
+                <li>
+                    <div class="item1"></div>
+                    <p>Verifikasi cepat</p>
+                </li>
+                <li>
+                    <div class="item2"></div>
+                    <p>Tanpa jaminan</p>
+                </li>
+                <li>
+                    <div class="item3"></div>
+                    <p>Siap 24/7 melayani Anda</p>
+                </li>
+                <li>
+                    <div class="item4"></div>
+                    <p>Tim yang profesional</p>
+                </li>
+                <li>
+                    <div class="item5"></div>
+                    <p>Aman Terpercaya</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- mym 牌照新版官网 -->
+    <div class="content3">
+        <div class="fix-box">
+            <div class="text-left">
+                <p class="title">Pinjaman Personal</p>
+                <div class="text-item">
+                    <img class="item-img" src="./asset/home/desc1.png" alt="">
+                    <div class="text-desc">
+                        <p class="desc-title">Pinjaman Cepat</p>
+                        <p class="desc-tetail">Seluruh proses di verifikasi otomatis melalui sistem, ditransfer secepat
+                            kilat ke rekening Anda.</p>
+                    </div>
+                </div>
+                <div class="text-item">
+                    <img class="item-img" src="./asset/home/desc2.png" alt="">
+                    <div class="text-desc">
+                        <p class="desc-title">Mudah nan Aman</p>
+                        <p class="desc-tetail">Tanpa jaminan, 100% online, cuma melalui ponsel bisa pengajuan hingga
+                            cair!</p>
+                    </div>
+                </div>
+                <div class="text-item">
+                    <img class="item-img" src="./asset/home/desc3.png" alt="">
+                    <div class="text-desc">
+                        <p class="desc-title">Bunga Terjangkau</p>
+                        <p class="desc-tetail">Bunga hingga 1.8%/bulan</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-right">
+                <p class="title">Pinjaman Produktif</p>
+                <div class="text-item">
+                    <img class="item-img" src="./asset/home/desc4.png" alt="">
+                    <div class="text-desc">
+                        <p class="desc-title">Meningkatkan Perekonomian Indonesia</p>
+                        <p class="desc-tetail">Membantu inklusi keuangan Indonesia dengan menyalurkan pinjaman kepada
+                            para pelaku UMKM</p>
+                    </div>
+                </div>
+                <div class="text-item">
+                    <img class="item-img" src="./asset/home/desc5.png" alt="">
+                    <div class="text-desc">
+                        <p class="desc-title">Menyiapkan Modal</p>
+                        <p class="desc-tetail">Menyiapkan modal untuk keperluan operasional usaha Anda</p>
+                    </div>
+                </div>
+                <div class="text-item">
+                    <img class="item-img" src="./asset/home/desc6.png" alt="">
+                    <div class="text-desc">
+                        <p class="desc-title">Bunga Rendah</p>
+                        <p class="desc-tetail">Bunga hingga 0.66% / Bulan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="ojk-box container">
+        <p class="title-1">Telah Tersertifikasi Oleh</p>
+        <!-- <img class="ojk-img" src="./asset/home/ph_hyj_logo@2x.png" alt=""> -->
+        <img class="bsi-img" src="./asset/home/bsi.png" alt="">
+        <p class="title-2">Mitra</p>
+        <img class="bank-list" src="./asset/home/bank_list.png" alt="">
+    </div>
+    <!--        <div class="content3">-->
+    <!--            <div class="fix-box">-->
+    <!--                <div class="img1"></div>-->
+    <!--                <div class="text">-->
+    <!--                    <p class="title">Dipercaya oleh ribuan orang Nigeria</p>-->
+    <!--                    <p class="textInfo">Lini bisnis produk Optima sangat beragam dan memiliki berbagai produk unggulan.-->
+    <!--                        Anda dapat meminjam sejumlah RP 600,000 atau Rp2,000,000 dengan lama pinjaman 7 hari,14 hari-->
+    <!--                        atau 28 hari dengan</p>-->
+    <!--                    <div class="play_btn2">-->
+    <!--                        <a href="">-->
+    <!--                            <span></span>-->
+    <!--                            Dapatkan di Google Play Store-->
+    <!--                        </a>-->
+    <!--                    </div>-->
+    <!--                </div>-->
+    <!--            </div>-->
+    <!--            <div class="listImg">-->
+    <!--                <p class="title">-->
+    <!--                    Berita dan Informasi-->
+    <!--                </p>-->
+    <!--                <ul class="list-img-box">-->
+    <!--                    <li>-->
+    <!--                        <div><a href="news1.html"><img src="asset/home_new1.png" alt=""></a> </div>-->
+    <!--                        <p>Telat mengembalikan ...</p>-->
+    <!--                        <span>Dari mana sumber skor kredit Anda?...</span>-->
+    <!--                    </li>-->
+    <!--                    <li style="margin: 0 26px;">-->
+    <!--                        <div><a href="news2.html"><img src="asset/home_new2.png" alt=""></a> </div>-->
+    <!--                        <p>Apa Saja Karakteristik...</p>-->
+    <!--                        <span>Tahap-tahap penting dari penipuan:...</span>-->
+    <!--                    </li>-->
+    <!--                    <li>-->
+    <!--                        <div><a href="news3.html"><img src="asset/home_new3.png" alt=""></a> </div>-->
+    <!--                        <p>Bisakah Tuna Karya / Tidak...</p>-->
+    <!--                        <span>Bila Anda tidak memiliki pekerjaan...</span>-->
+    <!--                    </li>-->
+    <!--                </ul>-->
+    <!--            </div>-->
+    <!--        </div>-->
+
+    <!-- add 5.23 html -->
+    <div class="add-desc-wra">
+        <div class="add-desc-con container">
+            <p class="add-desc-title">PERHATIAN</p>
+            <p class="add-desc-detial">
+                Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi
+                Pinjaman
+                dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung
+                sepenuhnya
+                oleh masing-masing pihak. Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.
+                Tidak
+                ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini. Penyelenggara
+                dengan
+                persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses,
+                memperoleh,
+                menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam
+                benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware)
+                maupun
+                lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai
+                Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna
+                yang
+                bersangkutan sebelum memperoleh persetujuan yang dimaksud. Pemberi Pinjaman yang belum memiliki
+                pengetahuan
+                dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan OPTIMA ini. Penerima Pinjaman
+                harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi
+                pinjaman. Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di
+                media sosial. Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi
+                Pemberi
+                Pinjaman atau Penerima Pinjaman. Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak
+                bertanggung
+                jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima
+                Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan
+                perundang-undangan
+                maupun kesepakatan atau perikatan antara Penyelenggara (dalam hal ini adalah “OPTIMA”) dengan Pemberi
+                Pinjaman dan/atau Penerima Pinjaman. Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan
+                kesepakatan mengenai pinjam meminjam antara atau yang melibatkan OPTIMA, Pemberi Pinjaman dan/atau
+                Penerima
+                Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan
+                berdasarkan
+                Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis
+                Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti
+                telah
+                terjadinya pelanggaran hukum oleh OPTIMA sehingga OPTIMA wajib menanggung ganti rugi yang diderita oleh
+                masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi
+                hak
+                Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata
+            </p>
+        </div>
+    </div>
+    <div class="content4">
+        <a class="play_btn3" target="_blank" href="https://optima.onelink.me/smIx/7932ef7d"></a>
+    </div>
+</div>
+<footer>
+    <div class="container">
+        <a class="logo" href="#"></a>
+        <div class="link">
+            <div class="link-item">
+                <span></span>
+                <p>Call Centre: 081388161421</p>
+            </div>
+            <div class="link-item">
+                <span></span>
+                <p>E-mail: cs@optimaapp.co.id</p>
+            </div>
+            <div class="link-item">
+                <span></span>
+                <p>Alamat: Springhill Office Tower Lt. 12 Unit A & B, Jalan Benyamin</p>
+                <p>Suaeb Blok D 6 Ruas D 7,</p>
+                <p>Pademangan Timur, Pademangan, Jakarta Utara, DKI Jakarta</p>
+            </div>
+        </div>
+        <ul class="share_box">
+            <li><a class="facebook_link" href="https://facebook.com/optimapp.id"></a></li>
+            <li><a class="line_link" href="http://line.me/ti/p/~@optimaapp"></a></li>
+            <li><a class="ins_link" href="https://www.instagram.com/optimapp.id/"></a></li>
+        </ul>
+    </div>
+</footer>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/public.js"></script>
+<script src="js/global.js"></script>
+<script>
+    window.onload = function () {
+        var login = {
+            init: function () {
+                this.showDetail();
+                this.initShow();
+                this.toLogin();
+                this.logout();
+                this.getTKB()
+            },
+            showDetail: function () {
+                $('.nav-title').on('click', function () {
+                    $('.TKB-box').addClass('active');
+                })
+
+                $('.close').on('click', function () {
+                    $('.TKB-box').removeClass('active');
+                })
+            },
+            initShow: function () {
+                if (localStorage.getItem('loginState')) {
+                    // 读取本地缓存的email地址
+                    var userName = localStorage.getItem('user-name');
+                    $('#user-name').text(userName);
+                    $('#lan-box').removeClass('lan-bofore').addClass('lan-after');
+                    if (localStorage.getItem('loginState')) {
+                        $('#dashboad-box').removeClass('dashboard-bofore').addClass('dashboard-after');
+                    }
+                    if (localStorage.getItem('loginState') === 'unvisible') {
+                        $('#dashBoard-enter').addClass('dn');
+                    }
+                } else {
+                    $('#login-box').removeClass('dn')
+                }
+            },
+            toLogin: function () {
+                var _this = this;
+                $('#to-login').on('click', function () {
+                    var email = $('#email').val();
+                    var pwd = $('#password').val();
+                    if (email && pwd) {
+                        $('#lan-box').removeClass('lan-bofore').addClass('lan-after');
+                        $('#login-box').hide();
+                        $('#dashboad-box').removeClass('dashboard-bofore').addClass('dashboard-after');
+                        // 本地缓存email地址
+                        if (email === 'gracecute7@gmail.com' && pwd === 'cuteGrace7*') {
+                            localStorage.setItem('loginState', 'visible');
+                        } else {
+                            localStorage.setItem('loginState', 'unvisible');
+                            $('#dashBoard-enter').addClass('dn');
+                        }
+                        if (email.indexOf('@') > -1) {
+                            email = _this.deSensitiEmail(email);
+                        }
+                        $('#user-name').text(email);
+                        localStorage.setItem('user-name', email);
+                    }
+
+                })
+            },
+            logout: function () {
+                $('.logout').on('click', function () {
+                    if (localStorage.getItem('loginState')) {
+                        // 清空缓存里的登录状态 以及 email地址
+                        localStorage.setItem('user-name', '');
+                        localStorage.setItem('loginState', '');
+                        $('#login-box').removeClass('dn');
+                        $('#email').val('');
+                        $('#password').val('');
+                        window.location.reload();
+                    }
+                })
+
+            },
+            // email做脱敏处理
+            // 比如：blursky@sky.com 处理成 blu****@sky.com
+            deSensitiEmail: function (str) {
+                var emailArr = [];
+                emailArr = str.split('@');
+                var emailArrHead = emailArr[0].split('');
+                var emailHead = '';
+                emailArrHead.forEach(function (el, i) {
+                    if (i <= 2) {
+                        emailHead += el
+                    } else {
+                        emailHead += '*'
+                    }
+                });
+                var newEmail = emailHead + '@' + emailArr[1];
+                return newEmail;
+            },
+
+            // 获取TKB90
+            getTKB: function () {
+                var local = window.location.origin;
+                var url = '';
+                if (local.indexOf('www') != -1) {
+                    url = 'https://api.damicredit.com/webapi/statistic/info/v1'
+                } else {
+                    url = 'https://ali-optima-api-test.id.fg-example.com/webapi/statistic/info/v1'
+                }
+                $.ajax({
+                    url: url,
+                    type: 'POST',
+                    data: {
+                        data: JSON.stringify({
+                            "app_version": "",
+                            "app_version_code": "",
+                            "noise": "1111111111",
+                            "request_time": "1602557875673",
+                            "access_token": ""
+                        })
+                    },
+                    dataType: 'json',
+                    contentType: 'application/x-www-form-urlencoded',
+                    success: function (res) {
+                        if (res.code == 0) {
+                            $('.tkb90').html(res.data.statistic_info)
+                        }
+                    }
+                })
+            },
+        }
+        login.init();
+    }
+</script>
+</body>
+
+</html>

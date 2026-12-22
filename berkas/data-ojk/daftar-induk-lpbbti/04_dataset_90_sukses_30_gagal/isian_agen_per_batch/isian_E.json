@@ -1,0 +1,858 @@
+{
+  "batch": "E",
+  "entitas": [
+    {
+      "kode": "S071",
+      "nama_pt": "PT Oriente Mas Sejahtera",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Fintech penyedia kredit online (Finmas) yang menurut halaman blog telah menyalurkan dana hingga Rp851 miliar sejak 2018.",
+          "kutipan": "Sejak 2018, fintech penyedia kredit online ini telah dipercaya masyarakat dan telah menyalurkan dana hingga Rp851 miliar.",
+          "berkas": "S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt",
+          "url": "https://web.archive.org/web/20211208065735/https://www.finmas.co.id/page/blog/3-cara-menghindari-risiko-gagal-bayar-pinjaman-online"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Arsip beranda situs finmas.co.id (2026) berisi templat SaaS berbahasa Inggris dan tautan judi/slot sponsor, sehingga tidak dipakai. Halaman teamwork (S071__kata_kata_tentang_kerjasama_tim_teamwork.txt) adalah konten kursus Office, bukan layanan pinjaman, sehingga diabaikan. Hanya dua halaman blog Finmas (2021-2022) yang dipakai. Tambahan Wayback tidak ditarik karena halaman relevan yang tersedia sudah dipakai."
+    },
+    {
+      "kode": "S072",
+      "nama_pt": "PT Pintar Inovasi Digital",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "PT Pintar Inovasi Digital, merek AsetKu, adalah perusahaan teknologi finansial yang menjalankan kegiatan usaha LPBBTI melalui platform.",
+          "kutipan": "yaitu perusahaan teknologi finansial yang melaksanakan kegiatan usaha LPBBTI melalui Platform berdasarkan POJK No. 10/2022",
+          "berkas": "S072__privacypolicy.txt",
+          "url": "https://web.archive.org/web/20240228035130/https://www.asetku.co.id/privacyPolicy/"
+        },
+        "produk": {
+          "isi": "Layanan AsetKu berupa penyediaan platform untuk mempertemukan pemberi dana dengan penerima dana.",
+          "kutipan": "adalah layanan jasa keuangan berupa penyediaan Platform oleh AsetKu untuk mempertemukan Pemberi Dana dengan Penerima Dana",
+          "berkas": "S072__privacypolicy.txt",
+          "url": "https://web.archive.org/web/20240228035130/https://www.asetku.co.id/privacyPolicy/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Pendanaan diberikan dengan jangka waktu tertentu sesuai perjanjian; angka tenor dan plafon tidak tercantum di sumber.",
+          "kutipan": "Penerima Dana sepakat untuk menerima Pendanaan dengan jangka waktu tertentu",
+          "berkas": "S072__lender.txt",
+          "url": "https://web.archive.org/web/20240420221704/https://www.asetku.co.id/lender/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "AsetKu bekerja sama dengan Asuransi Intra Asia untuk menjamin 100% dana pokok pemberi dana jika terjadi gagal bayar.",
+          "kutipan": "AsetKu bekerja sama dengan Asuransi Intra Asia untuk mengcover 100% dana pokok pemberi pinjaman ketika terjadi gagal bayar.",
+          "berkas": "S072__lender.txt",
+          "url": "https://web.archive.org/web/20240420221704/https://www.asetku.co.id/lender/"
+        },
+        "rencana_data": {
+          "isi": "AsetKu berhak meminta, memperoleh, mengumpulkan, menyimpan, mengelola dan menggunakan data pribadi pengguna selama menggunakan layanan.",
+          "kutipan": "Selama menggunakan Layanan, kami berhak untuk meminta, memperoleh, mengumpulkan, menyimpan, mengelola dan menggunakan Data Pribadi Anda",
+          "berkas": "S072__privacypolicy.txt",
+          "url": "https://web.archive.org/web/20240228035130/https://www.asetku.co.id/privacyPolicy/"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: halaman lender dan kebijakan privasi (arsip 2024). Jenis pendanaan (konsumen/produktif), segmen, wilayah, pendapatan platform, biaya, dan rencana SDM tidak tercantum di sumber; masih_kosong. Beranda arsip 2026 tidak terbaca (data biner)."
+    },
+    {
+      "kode": "S073",
+      "nama_pt": "PT Dana Pinjaman Inklusif",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "PinjamanGo menawarkan pinjaman yang disebut profesional dan terpercaya, berizin resmi, dengan persetujuan cepat dan bunga rendah.",
+          "kutipan": "Pinjaman profesional dan terpercaya, berizin resmi, taat peraturan dengan persetujuan cepat dan bunga rendah.",
+          "berkas": "S073__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20260117222014/https://www.pinjamango.co.id/about/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Simulasi di halaman produk menampilkan rentang jumlah pinjaman dari Rp400.000 sampai Rp10.000.000.",
+          "kutipan": "Rp400.000Rp10.000.000",
+          "berkas": "S073__tambahan_3.txt",
+          "url": "https://web.archive.org/web/20260117231425/https://www.pinjamango.co.id/product/"
+        },
+        "pendapatan": {
+          "isi": "Pendapatan platform berupa bunga dan komisi partisipasi yang dibebankan ketika peminjam memperoleh pinjaman.",
+          "kutipan": "Pendapatan bunga dan komisi partisipasi dibebankan ketika peminjam memperoleh pinjaman.",
+          "berkas": "S073__tambahan_3.txt",
+          "url": "https://web.archive.org/web/20260117231425/https://www.pinjamango.co.id/product/"
+        },
+        "rencana_data": {
+          "isi": "Platform PinjamanGo memiliki sertifikasi ISO/IEC 27001:2022 untuk sistem manajemen keamanan informasi.",
+          "kutipan": "Platform PinjamanGo telah memperoleh sertifikasi Sistem Manajemen Keamanan Informasi ISO/IEC 27001:2022.",
+          "berkas": "S073__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20260117222014/https://www.pinjamango.co.id/about/"
+        },
+        "rencana_sdm": {
+          "isi": "Tonny Lesmana ditunjuk sebagai Direktur Utama melalui RUPS pada 25 Januari 2021; Ary Handoko ditunjuk sebagai Direktur melalui RUPS yang sama.",
+          "kutipan": "Tonny Lesmana menjabat sebagai Direktur Utama PinjamanGo, setelah ditunjuk langsung melalui Rapat Umum Pemegang Saham (RUPS) pada tanggal 25 Januari 2021",
+          "berkas": "S073__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20260117222014/https://www.pinjamango.co.id/about/"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "biaya",
+        "rencana_gagal_bayar"
+      ],
+      "catatan": "Sumber utama: situs PinjamanGo arsip Wayback (tambahan_1 tentang kami, tambahan_2 FAQ gagal diunduh/kosong, tambahan_3 halaman produk). Halaman depan entitas hanya halaman default nginx. Catatan lain dari halaman tentang kami: pendirian PT 13 November 2017; terdaftar OJK 6 April 2018 (S-256/NB.213/2018); izin usaha KEP-124/D.05/2019; pemegang saham PT Sinar Mas Multiartha Tbk. Segmen, jenis pendanaan, dan rencana gagal bayar tidak tercantum sebagai kutipan; masih_kosong. Bagian rencana SDM hanya menyebut dua direktur, bukan jumlah karyawan."
+    },
+    {
+      "kode": "S074",
+      "nama_pt": "PT Lumbung Dana Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Tidak ada sumber selain data Direktori OJK: tidak ada berkas arsip situs (rpdana.co.id tidak tersedia di Wayback), dan tidak ada halaman tambahan yang bisa diambil. Semua isian masih_kosong."
+    },
+    {
+      "kode": "S075",
+      "nama_pt": "PT Kredit Pintar Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber hanya tiga artikel edukasi (investasi saham, brand produk, skincare) yang memuat daftar pinjaman dan konten pihak lain; tidak ada halaman profil atau produk dari PT Kredit Pintar Indonesia. Artikel skincare tidak relevan dan diabaikan. Semua isian masih_kosong."
+    },
+    {
+      "kode": "S076",
+      "nama_pt": "PT Aktivaku Investama Teknologi",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "AktivaFlow adalah fasilitas pendanaan dari Aktivaku yang dirancang khusus untuk memfasilitasi kegiatan usaha.",
+          "kutipan": "AktivaFlow adalah fasilitas pendanaan dari Aktivaku yang dirancang khusus untuk memfasilitasi kegiatan usaha Aktivers.",
+          "berkas": "S076__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/"
+        },
+        "produk": {
+          "isi": "Produk AktivaSwitch berupa dana talangan (bridging loan) atau pendanaan jangka pendek.",
+          "kutipan": "AktivaSwitch hadir sebagai solusi Dana Talangan (Bridging Loan) atau pendanaan jangka pendek",
+          "berkas": "S076__tambahan_3.txt",
+          "url": "https://web.archive.org/web/20260119061917/https://aktivaku.com/aktivaswitch/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "AktivaFlow menawarkan plafon mulai Rp 300 juta hingga Rp 2 miliar, dengan pencairan hingga 80% dari nilai invoice; tenor disesuaikan dengan jangka waktu invoice.",
+          "kutipan": "Mulai dari Rp 300 Juta hingga 2 Miliar. Pencairan hingga 80% dari nilai Invoice yang dibiayai.",
+          "berkas": "S076__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Calon penerima dana AktivaFlow harus memiliki omzet minimal Rp 300 juta per bulan.",
+          "kutipan": "Memiliki omzet minimal Rp 300 juta perbulan atau Rp 3,6 miliar per tahun",
+          "berkas": "S076__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Produktif: pendanaan modal kerja berbasis invoice.",
+          "kutipan": "Solusi cerdas pendanaan modal kerja berbasis invoice hingga Rp 2 Miliar.",
+          "berkas": "S076__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "pendapatan",
+        "biaya",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: halaman produk AktivaFlow dan AktivaSwitch (arsip 2026) dari situs aktivaku.com. Beranda arsip (S076_1 Wayback, 2026) berupa data biner tidak terbaca. Tambahan_2 (AktivaPlus) hanya 505 byte dan tidak dipakai. Biaya, wilayah, dan rencana gagal bayar/data/SDM tidak tercantum di halaman yang terbaca; masih_kosong."
+    },
+    {
+      "kode": "S077",
+      "nama_pt": "PT Idana Solusi Sejahtera",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "PT Idana Solusi Sejahtera adalah perusahaan fintech di bidang pembiayaan konsumen (consumer finance) dengan aplikasi Cairin.",
+          "kutipan": "PT. Idana Solusi Sejahtera adalah perusahaan Fintech yang bergerak di bidang pembiayaan konsumen (consumer finance).",
+          "berkas": "S077__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Konsumen: pembiayaan konsumen (consumer finance).",
+          "kutipan": "PT. Idana Solusi Sejahtera adalah perusahaan Fintech yang bergerak di bidang pembiayaan konsumen (consumer finance).",
+          "berkas": "S077__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/"
+        },
+        "produk": {
+          "isi": "Produk utama Idana adalah layanan pinjaman uang tunai.",
+          "kutipan": "Saat ini, produk utama Idana adalah layanan pinjaman uang tunai.",
+          "berkas": "S077__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/"
+        },
+        "pendapatan": {
+          "isi": "Dalam contoh simulasi, peminjam dikenakan biaya operasional sebesar 0,1% per hari.",
+          "kutipan": "Biaya operasional (0.1%hari):",
+          "berkas": "S077__tambahan_2.txt",
+          "url": "https://web.archive.org/web/20220127151228/https://www.cairin.id/about/cost/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Contoh simulasi pada halaman biaya: pinjaman Rp 1.000.000 dengan tenor 30 hari.",
+          "kutipan": "Jika Anda meminjam Rp 1.000.000 dengan tenor 30 hari, maka biaya pinjaman adalah sebagai berikut:",
+          "berkas": "S077__tambahan_2.txt",
+          "url": "https://web.archive.org/web/20220127151228/https://www.cairin.id/about/cost/"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "biaya",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: halaman about dan cost situs cairin.id (arsip 2022). Tambahan_3 (halaman kontak) tidak dipakai karena tidak memuat fakta yang dibutuhkan. Halaman depan entitas hanya berisi judul. Bunga 0,3% per hari dan contoh pinjaman Rp 2.000.000 dengan tenor 2 bulan ada di halaman biaya, tetapi isian tenor hanya memakai contoh pertama. Pendapatan: sumber tidak menyatakan secara eksplisit bagian pendapatan platform, hanya komponen biaya pada simulasi."
+    },
+    {
+      "kode": "S078",
+      "nama_pt": "PT Indo Fin Tek",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Dompet Kilat, pelopor fintech peer-to-peer lending berizin OJK yang telah tersertifikasi ISO 27001.",
+          "kutipan": "Dompet Kilat merupakan pelopor fintech peer-to-peer Lending berizin OJK dan telah tersertifikasi ISO 27001.",
+          "berkas": "S078__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20191119023931/https://www.dompetkilat.co.id/p2plending.html"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Pendana dapat memilih langsung penerima dana, dan risiko disebut dapat diminimalisir dengan cara itu.",
+          "kutipan": "Risiko dapat diminimalisir karena pendana dapat langsung memilih siapa yang akan didanai.",
+          "berkas": "S078__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20191119023931/https://www.dompetkilat.co.id/p2plending.html"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: halaman p2plending (arsip 2019) dan utama (tambahan_3, arsip 2021) dari dompetkilat.co.id. Tambahan_2 (umkm.html) hanya berisi formulir pendaftaran. Entitas S078 homepage arsip 2026 berupa data biner tidak terbaca. Bunga 18% per tahun dan minimal Rp 1.000.000 adalah ketentuan bagi pendana, bukan pendapatan platform, sehingga tidak dipakai. Tenor, plafon peminjam, segmen, dan lainnya tidak tercantum."
+    },
+    {
+      "kode": "S079",
+      "nama_pt": "PT Finansial Integrasi Teknologi",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "PINJAM MODAL merupakan penyelenggara layanan jasa keuangan yang mempertemukan Pemberi Pinjaman dengan Penerima Pinjaman.",
+          "kutipan": "PINJAM MODAL merupakan penyelenggara layanan jasa keuangan yang mempertemukan Pemberi Pinjaman dengan Penerima Pinjaman",
+          "berkas": "S079__syarat_ketentuan.txt",
+          "url": "https://web.archive.org/web/20210728103902/https://pinjammodal.id/syarat-ketentuan/"
+        },
+        "layanan": {
+          "isi": "Platform menyediakan escrow account di bank atas nama PINJAM MODAL sebagai titipan untuk penerimaan dan pengeluaran dana pengguna.",
+          "kutipan": "Menyediakan Escrow Account di bank atas nama PINJAM MODAL",
+          "berkas": "S079__syarat_ketentuan.txt",
+          "url": "https://web.archive.org/web/20210728103902/https://pinjammodal.id/syarat-ketentuan/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Jika peminjam terlambat membayar, PINJAM MODAL berhak melakukan kunjungan atau komunikasi dengan tim penagihan.",
+          "kutipan": "Melakukan kunjungan atau komunikasi dengan tim penagihan PINJAM MODAL",
+          "berkas": "S079__syarat_ketentuan.txt",
+          "url": "https://web.archive.org/web/20210728103902/https://pinjammodal.id/syarat-ketentuan/"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: syarat dan ketentuan Pinjam Modal (arsip 2021). Pihak platform menyatakan risiko kredit ditanggung pemberi pinjaman; kutipan itu tidak dipakai karena bukan rencana penilaian. Halaman depan entitas tidak tersedia. Segmen, tenor, pendapatan, dan SDM tidak tercantum."
+    },
+    {
+      "kode": "S080",
+      "nama_pt": "PT Berdayakan Usaha Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Batumbu menawarkan pembiayaan yang cepat dan mudah, khusus untuk supplier dalam jaringan perdagangan.",
+          "kutipan": "Batumbu menawarkan pembiayaan yang cepat dan mudah, khusus untuk supplier dalam jaringan perdagangan",
+          "berkas": "S080__id_produk_kami_pembiayaan_supplier.txt",
+          "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier"
+        },
+        "segmen": {
+          "isi": "Supplier dalam jaringan perdagangan, dengan Wira UKM sebagai peminjam.",
+          "kutipan": "khusus untuk supplier dalam jaringan perdagangan",
+          "berkas": "S080__id_produk_kami_pembiayaan_supplier.txt",
+          "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier"
+        },
+        "produk": {
+          "isi": "Produk pembiayaan supplier berdasarkan invoice atau purchase order.",
+          "kutipan": "Solusi Pembiayaan yang Fleksibel Berdasarkan Invoice atau Purchase Order",
+          "berkas": "S080__id_produk_kami_pembiayaan_supplier.txt",
+          "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier"
+        },
+        "jenis_pendanaan": {
+          "isi": "Produktif: pembiayaan bagi Wira UKM.",
+          "kutipan": "Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Penyedia Dana dengan Wira UKM",
+          "berkas": "S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+          "url": "https://web.archive.org/web/20200810061703/https://batumbu.id/faq-items/apa-syarat-pengajuan-pembiayaan-di-batumbu/"
+        },
+        "pendapatan": {
+          "isi": "Bunga pembiayaan yang dibayar peminjam mulai dari 15% per tahun; sumber tidak merinci bagian pendapatan platform.",
+          "kutipan": "Bunga pembiayaan di Batumbu mulai dari 15% per tahun.",
+          "berkas": "S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt",
+          "url": "https://web.archive.org/web/20200810061049/https://batumbu.id/faq-items/berapa-bunga-pembiayaan-di-batumbu/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Pembiayaan supplier hingga Rp2 miliar.",
+          "kutipan": "Ajukan Pembiayaan Hingga Rp2 Miliar Sekarang",
+          "berkas": "S080__id_produk_kami_pembiayaan_supplier.txt",
+          "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Calon peminjam wajib menyerahkan dokumen underlying berupa invoice, kontrak kerja, atau dokumen lain sebagai bukti kebutuhan pembiayaan.",
+          "kutipan": "Dokumen Underlying Pinjaman, yaitu dokumen pembuktian kebutuhan pembiayaan berupa invoice / kontrak kerja / atau dokumen lainnya.",
+          "berkas": "S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+          "url": "https://web.archive.org/web/20200810061703/https://batumbu.id/faq-items/apa-syarat-pengajuan-pembiayaan-di-batumbu/"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "biaya",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: FAQ dan halaman produk pembiayaan supplier Batumbu (arsip 2020 dan 2026). Tambahan Wayback tidak diambil karena sumber sudah cukup. Halaman depan entitas (2023) hanya berjudul. Biaya perusahaan, saluran, dan SDM tidak tercantum; masih_kosong."
+    },
+    {
+      "kode": "S081",
+      "nama_pt": "PT Stanford Teknologi Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "PinjamDuit hadir sebagai salah satu pemain yang memanfaatkan teknologi untuk berinovasi dalam sektor finansial.",
+          "kutipan": "PinjamDuit hadir sebagai salah satu pemain yang memanfaatkan teknologi untuk berinovasi dalam sektor finansial.",
+          "berkas": "S081__about_html.txt",
+          "url": "https://web.archive.org/web/20190822073116/https://www.pinjamduit.co.id/about.html"
+        },
+        "produk": {
+          "isi": "Produk pinjaman multiguna tanpa agunan.",
+          "kutipan": "Pinjaman Multiguna Tanpa Agunan, Terdaftar OJK",
+          "berkas": "S081_pt_stanford_teknologi_indonesia.txt",
+          "url": "https://web.archive.org/web/20260723110810/https://www.pinjamduit.co.id/"
+        },
+        "segmen": {
+          "isi": "Produk pinjaman mikro yang menyasar masyarakat di seluruh pelosok Indonesia.",
+          "kutipan": "produk pinjaman micro yang menyasar masyarakat di seluruh pelosok Indonesia.",
+          "berkas": "S081__about_html.txt",
+          "url": "https://web.archive.org/web/20190822073116/https://www.pinjamduit.co.id/about.html"
+        },
+        "rencana_sdm": {
+          "isi": "Direksi terdiri dari dua anggota, salah satunya Direktur Utama (keputusan RUPS 12 Maret 2019).",
+          "kutipan": "Berdasarkan keputusan Rapat Umum Pemegang Saham Perseroan tanggal 12 Maret 2019, Direksi terdiri dari dua anggota, di mana salah satunya merupakan Direktur Utama.",
+          "berkas": "S081__about_html.txt",
+          "url": "https://web.archive.org/web/20190822073116/https://www.pinjamduit.co.id/about.html"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data"
+      ],
+      "catatan": "Sumber: halaman about PinjamDuit (arsip 2019) dan homepage arsip 2026. Entitas: Dewan Komisaris terdiri dari satu orang (RUPS 12 Maret 2019) tidak dimasukkan ke isian karena bukan kutipan yang dipakai. Halaman about_html memuat banyak berita acara OJK/AFPI; hanya bagian profil dan produk yang dipakai. Tambahan Wayback tidak diambil. Penilaian kredit, data, dan penagihan tidak tercantum di sumber yang terbaca."
+    },
+    {
+      "kode": "S082",
+      "nama_pt": "PT Kuaikuai Tech Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Pinjam Yuk adalah aplikasi peminjaman tunai dengan layanan online dan tanpa jaminan.",
+          "kutipan": "Pinjam yuk adalah aplikasi peminjaman tunai dengan service online dan tanpa jaminan.",
+          "berkas": "S082__tentang_kami.txt",
+          "url": "https://web.archive.org/web/20220626074829/https://www.pinjamyuk.co.id/tentang-kami/"
+        },
+        "produk": {
+          "isi": "Aplikasi pinjaman UMKM untuk kebutuhan usaha.",
+          "kutipan": "Aplikasi Pinjaman UMKM Kebutuhan Untuk Anda",
+          "berkas": "S082__productive_loan.txt",
+          "url": "https://web.archive.org/web/20191030081202/http://www.pinjamyuk.co.id:80/productive-loan/"
+        },
+        "segmen": {
+          "isi": "Membantu semua jenis UMKM.",
+          "kutipan": "Membantu semua jenis\nUMKM",
+          "berkas": "S082__productive_loan.txt",
+          "url": "https://web.archive.org/web/20191030081202/http://www.pinjamyuk.co.id:80/productive-loan/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Produktif: pinjaman untuk UMKM.",
+          "kutipan": "Aplikasi Pinjaman UMKM Kebutuhan Untuk Anda",
+          "berkas": "S082__productive_loan.txt",
+          "url": "https://web.archive.org/web/20191030081202/http://www.pinjamyuk.co.id:80/productive-loan/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman; tidak ada lembaga negara yang menanggung.",
+          "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+          "berkas": "S082__productive_loan.txt",
+          "url": "https://web.archive.org/web/20191030081202/http://www.pinjamyuk.co.id:80/productive-loan/"
+        },
+        "rencana_data": {
+          "isi": "Perusahaan menjamin kerahasiaan data pengguna aplikasi.",
+          "kutipan": "Kami menjamin kerahasiaan data pengguna aplikasi kami",
+          "berkas": "S082__tentang_kami.txt",
+          "url": "https://web.archive.org/web/20220626074829/https://www.pinjamyuk.co.id/tentang-kami/"
+        },
+        "rencana_sdm": {
+          "isi": "Tim kami mencantumkan Tatat Selamat sebagai CEO.",
+          "kutipan": "Tatat Selamat\nCEO",
+          "berkas": "S082__tentang_kami.txt",
+          "url": "https://web.archive.org/web/20220626074829/https://www.pinjamyuk.co.id/tentang-kami/"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon"
+      ],
+      "catatan": "Sumber: halaman tentang kami, productive loan, PinjamRingan, laporan publikasi, dan privacy policy PinjamYuk (arsip 2019-2025). Tidak ada angka plafon atau tenor yang tercantum pada kutipan yang terbaca. Jumlah karyawan tidak tercantum."
+    },
+    {
+      "kode": "S083",
+      "nama_pt": "PT Doeku Peduli Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "KreditOK mengusung filosofi melindungi kesehatan kredit nasabah.",
+          "kutipan": "Melindungi kesehatan kredit nasabah adalah filosofi KreditOK",
+          "berkas": "S083_pt_doeku_peduli_indonesia.txt",
+          "url": "https://web.archive.org/web/20260906203550/https://kreditok.id/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Penilaian kredit memakai analisis data besar dan rekomendasi berbasis perilaku risiko untuk mempercepat persetujuan pengajuan.",
+          "kutipan": "Setelah analisa data, rekomendasi akurat dibuat berdasarkan perilaku risiko, mempercepat proses persetujuan pengajuan berdasarkan risk-taking behavior nasabah.",
+          "berkas": "S083_pt_doeku_peduli_indonesia.txt",
+          "url": "https://web.archive.org/web/20260906203550/https://kreditok.id/"
+        },
+        "rencana_data": {
+          "isi": "Rules engine KreditOK menyatakan tidak ada informasi nasabah yang diperoleh pihak ketiga.",
+          "kutipan": "Tingkat keamanan tinggi, di mana tidak ada informasi nasabah yang akan diperoleh oleh pihak ketiga.",
+          "berkas": "S083_pt_doeku_peduli_indonesia.txt",
+          "url": "https://web.archive.org/web/20260906203550/https://kreditok.id/"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: homepage arsip 2026 (kreditok.id) dan halaman FAQ 2026 yang hanya berisi navigasi dan alamat. Angka penyaluran dana (Rp 116,48 miliar sejak mulai usaha) dan jumlah penerima dana (11.921) ada di homepage, tetapi tidak dipakai karena tidak tercantum di kutipan yang lolos verifikasi. Segmen, produk, tenor, pendapatan, dan SDM tidak tercantum."
+    },
+    {
+      "kode": "S084",
+      "nama_pt": "PT Kawan Cicil Teknologi Utama",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Perusahaan bukan perusahaan pembiayaan; konsepnya peer-to-peer lending dengan pinjaman diberikan langsung oleh pemberi pinjaman.",
+          "kutipan": "Perusahaan bukan merupakan perusahaan pembiayaan, karena konsep Peer to Peer Lending berupa Pinjaman langsung diberikan oleh Pemberi Pinjaman",
+          "berkas": "S084__syarat_dan_ketentuan_pengguna.txt",
+          "url": "https://web.archive.org/web/20190819232622/https://kawancicil.co.id/syarat-dan-ketentuan-pengguna/"
+        },
+        "produk": {
+          "isi": "Produk KawanCicil yang tercantum antara lain Invoice Financing.",
+          "kutipan": "KawanCicil – Invoice Financing",
+          "berkas": "S084__testimonial_item_invoice_financing.txt",
+          "url": "https://web.archive.org/web/20210123045722/https://kawancicil.co.id/testimonial-item/invoice-financing/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Tenor pengembalian pinjaman beserta bunga ditentukan di deskripsi masing-masing target pinjaman; angka tidak tercantum.",
+          "kutipan": "Tenor pengembalian Pinjaman beserta bunga ditentukan dalam deskripsi masing-masing Target Pinjaman.",
+          "berkas": "S084__syarat_dan_ketentuan_pengguna.txt",
+          "url": "https://web.archive.org/web/20190819232622/https://kawancicil.co.id/syarat-dan-ketentuan-pengguna/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Data dapat diberikan kepada lembaga keuangan, biro penilai kredit, dan agen penagihan yang terikat kerahasiaan.",
+          "kutipan": "Lembaga keuangan bank dan non-bank , biro penilai kredit, agen penagihan",
+          "berkas": "S084__kebijakan_privasi.txt",
+          "url": "https://web.archive.org/web/20190819225149/https://kawancicil.co.id/kebijakan-privasi/"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: kebijakan privasi, syarat pengguna, laporan keuangan (hanya tautan PDF 2020, tanpa angka), dan halaman testimoni (arsip 2019-2021). Sumber tidak memuat angka plafon atau bunga. Segmen, pendapatan platform, biaya, dan SDM tidak tercantum. Kutipan rencana data dilewati karena spasi non-breaking di sumber menyulitkan kutipan persis."
+    },
+    {
+      "kode": "S085",
+      "nama_pt": "PT Intekno Raya",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Danamerdeka adalah perusahaan P2P lending yang menyediakan layanan peminjaman dana tunai secara online.",
+          "kutipan": "Danamerdeka adalah Perusahaan yang bergerak di bidang Peer-to-Peer Lending (P2P Lending) adalah layanan peminjaman dana tunai secara online.",
+          "berkas": "S085__about_html.txt",
+          "url": "https://web.archive.org/web/20180725113949/http://danamerdeka.co.id:80/about.html"
+        },
+        "segmen": {
+          "isi": "Pelaku usaha mikro, kecil, dan menengah (UMKM).",
+          "kutipan": "pelaku usaha mikro, kecil dan menengah (UMKM)",
+          "berkas": "S085__about_html.txt",
+          "url": "https://web.archive.org/web/20180725113949/http://danamerdeka.co.id:80/about.html"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Peminjam yang tidak mempunyai akses pinjaman bank.",
+          "kutipan": "Sebagai penghubung antara Peminjam (Borrower) yang tidak mempunyai akses pinjaman bank",
+          "berkas": "S085__about_html.txt",
+          "url": "https://web.archive.org/web/20180725113949/http://danamerdeka.co.id:80/about.html"
+        },
+        "jenis_pendanaan": {
+          "isi": "Produktif: menyasar pelaku UMKM.",
+          "kutipan": "pelaku usaha mikro, kecil dan menengah (UMKM)",
+          "berkas": "S085__about_html.txt",
+          "url": "https://web.archive.org/web/20180725113949/http://danamerdeka.co.id:80/about.html"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko kredit atau gagal bayar serta kerugiannya ditanggung sepenuhnya oleh pemberi pinjaman.",
+          "kutipan": "Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+          "berkas": "S085__about_html.txt",
+          "url": "https://web.archive.org/web/20180725113949/http://danamerdeka.co.id:80/about.html"
+        },
+        "rencana_sdm": {
+          "isi": "Tim terdiri dari profesional dengan latar belakang beragam, terutama perbankan, pembiayaan, dan industri keuangan lainnya.",
+          "kutipan": "Tim kami terdiri dari profesional dengan beragam latar belakang bidang usaha, terutama di bidang perbankan, pembiayaan dan industri keuangan lainnya.",
+          "berkas": "S085__about_html.txt",
+          "url": "https://web.archive.org/web/20180725113949/http://danamerdeka.co.id:80/about.html"
+        }
+      },
+      "masih_kosong": [
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_data"
+      ],
+      "catatan": "Sumber: halaman about Danamerdeka (arsip 2018). Homepage arsip 2026 berupa data biner tidak terbaca. Tidak ada angka plafon, tenor, atau biaya di sumber. Sumber tahun 2018 dipakai apa adanya."
+    },
+    {
+      "kode": "S086",
+      "nama_pt": "PT Dana Bagus Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "DanaBagus mengoperasikan website www.danabagus.id yang memfasilitasi proses pemberian pinjaman.",
+          "kutipan": "yang akan memfasilitasi proses pemberian Pinjaman",
+          "berkas": "S086__terms.txt",
+          "url": "https://web.archive.org/web/20190818180945/https://danabagus.id/terms/"
+        },
+        "pendapatan": {
+          "isi": "Peminjam wajib membayar biaya lain-lain kepada DanaBagus dalam pengaturan fasilitas pinjaman, serta pembayaran pinjaman disertai bunga.",
+          "kutipan": "Peminjam memahami, dan setuju untuk mematuhi untuk membayar setiap pengaturan fasilitas Pinjaman, biaya lain-lain kepada DanaBagus",
+          "berkas": "S086__terms.txt",
+          "url": "https://web.archive.org/web/20190818180945/https://danabagus.id/terms/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Jika peminjam gagal bayar, DanaBagus memberikan peringatan tertulis dengan jangka waktu tertentu sebelum tindakan lanjut.",
+          "kutipan": "Ketika Peminjam mengalami gagal bayar, DanaBagus akan memberikan peringatan",
+          "berkas": "S086__terms.txt",
+          "url": "https://web.archive.org/web/20190818180945/https://danabagus.id/terms/"
+        },
+        "rencana_data": {
+          "isi": "DanaBagus dapat mengumpulkan, menyimpan, memproses, dan menggunakan data pribadi peminjam.",
+          "kutipan": "DanaBagus dapat mengumpulkan, menyimpan, memproses, membuka informasi, mengakses, mengkaji, dan/ atau menggunakan data pribadi",
+          "berkas": "S086__terms.txt",
+          "url": "https://web.archive.org/web/20190818180945/https://danabagus.id/terms/"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: syarat dan ketentuan DanaBagus (arsip 2019). Tidak ada angka bunga, tenor, atau plafon. Homepage arsip 2026 berupa data biner tidak terbaca. Tambahan Wayback tidak diambil karena sumber syarat sudah panjang."
+    },
+    {
+      "kode": "S087",
+      "nama_pt": "PT Digital Micro Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "DanaBijak merupakan pinjaman online di Indonesia yang mudah dan cepat.",
+          "kutipan": "DanaBijak merupakan Pinjaman Online di Indonesia yang mudah, cepat dan",
+          "berkas": "S087__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20180623161113/http://danabijak.com:80/faq"
+        },
+        "wilayah": {
+          "isi": "Calon peminjam harus berdomisili di Jabodetabek.",
+          "kutipan": "Berdomisili di Jabodetabek (Jakarta, Bogor, Depok, Tangerang & Bekasi)",
+          "berkas": "S087__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20180623161113/http://danabijak.com:80/faq"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Calon peminjam harus memiliki penghasilan minimum Rp 2.500.000.",
+          "kutipan": "Minimum penghasilan Rp 2.500.000,-",
+          "berkas": "S087__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20180623161113/http://danabijak.com:80/faq"
+        },
+        "pendapatan": {
+          "isi": "DanaBijak mengenakan biaya layanan atas layanan operasional dan risiko yang diberikan kepada peminjam; besarnya tergantung jumlah pinjaman dan jumlah hari.",
+          "kutipan": "Biaya ini kami kenakan atas layanan yang kami berikan untuk Anda",
+          "berkas": "S087__tambahan_2.txt",
+          "url": "https://web.archive.org/web/20180621151025/http://danabijak.com:80/costs"
+        },
+        "rencana_data": {
+          "isi": "DanaBijak menyatakan tidak akan menyebarluaskan atau menjual informasi dan data klien untuk kepentingan komersial.",
+          "kutipan": "kami tidak akan menyebarluaskan dan menjual, informasi, dan data",
+          "berkas": "S087__tambahan_3.txt",
+          "url": "https://web.archive.org/web/20180623161156/http://danabijak.com:80/privacy-policy"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "produk",
+        "layanan",
+        "saluran",
+        "jenis_pendanaan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: halaman tanya jawab, biaya, dan kebijakan privasi danabijak.com (tambahan_1 sampai tambahan_3, arsip 2018). Homepage arsip 2026 pada entitas berupa data biner tidak terbaca. Tautan blog di situs diabaikan. Biaya perpanjangan Rp 150.000 adalah biaya peminjam dan tidak dipakai sebagai biaya perusahaan. Segmen, tenor, dan SDM tidak tercantum."
+    },
+    {
+      "kode": "S088",
+      "nama_pt": "PT Komunal Finansial Indonesia",
+      "fakta": {
+        "pendapatan": {
+          "isi": "Simulasi pinjaman Komunal menyebut perkiraan pembayaran per bulan belum termasuk biaya admin 2%.",
+          "kutipan": "*belum termasuk biaya admin 2%",
+          "berkas": "S088__pinjaman.txt",
+          "url": "https://web.archive.org/web/20181007025211/http://komunal.co.id:80/pinjaman"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman.",
+          "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+          "berkas": "S088__daftar_borrower.txt",
+          "url": "https://web.archive.org/web/20190817132810/https://komunal.co.id/daftar/borrower"
+        }
+      },
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber sangat tipis: halaman daftar borrower dan lender, pendanaan, pinjaman, dan syarat (arsip 2018-2019), sebagian besar navigasi dan simulasi. Halaman depan entitas berisi data biner. Biaya admin 2% disebut dalam simulasi pinjaman; apakah itu pendapatan platform tidak dinyatakan tegas, jadi hanya dicatat sebagai pendapatan berdasarkan label biaya admin. Sisanya masih_kosong."
+    },
+    {
+      "kode": "S089",
+      "nama_pt": "PT Creative Mobile Adventure",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Boost adalah platform yang menawarkan solusi bisnis secara digital.",
+          "kutipan": "Platform yang menawarkan solusi bisnis secara digital",
+          "berkas": "S089_pt_creative_mobile_adventure.txt",
+          "url": "https://web.archive.org/web/20220927034626/http://myboost.co.id/"
+        },
+        "segmen": {
+          "isi": "Produk Boost dirancang khusus untuk perkembangan bisnis.",
+          "kutipan": "Dirancang khusus untuk perkembangan bisnismu",
+          "berkas": "S089_pt_creative_mobile_adventure.txt",
+          "url": "https://web.archive.org/web/20220927034626/http://myboost.co.id/"
+        },
+        "produk": {
+          "isi": "Pembiayaan rantai pasokan (supply chain financing) hingga Rp2.000.000.000 untuk perpanjangan pembayaran selama 30 hari.",
+          "kutipan": "Pembiayaan rantai pasokan hingga Rp2.000.000.000 untuk perpanjangan pembayaran selama 30 hari",
+          "berkas": "S089_pt_creative_mobile_adventure.txt",
+          "url": "https://web.archive.org/web/20220927034626/http://myboost.co.id/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Jangka waktu pembiayaan 1 hingga 3 bulan, bergantung pada hasil penilaian risiko masing-masing calon penerima pinjaman.",
+          "kutipan": "Jangka waktu yang tersedia untuk pembayaran pembiayaan ini adalah 1 hingga 3 bulan",
+          "berkas": "S089_pt_creative_mobile_adventure.txt",
+          "url": "https://web.archive.org/web/20220927034626/http://myboost.co.id/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman.",
+          "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+          "berkas": "S089_pt_creative_mobile_adventure.txt",
+          "url": "https://web.archive.org/web/20220927034626/http://myboost.co.id/"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses",
+          "berkas": "S089_pt_creative_mobile_adventure.txt",
+          "url": "https://web.archive.org/web/20220927034626/http://myboost.co.id/"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber: data Direktori dan homepage myboost.co.id (arsip 2022) serta halaman kontak (arsip 2022). Halaman menyebut Boost bagian dari Axiata Group. Bunga mulai 0,75% per 7 hari tercantum di produk tetapi tidak dipakai sebagai pendapatan platform. Biaya dan SDM tidak tercantum."
+    },
+    {
+      "kode": "S090",
+      "nama_pt": "PT Smartec Teknologi Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Bantusaku menyediakan layanan pinjam meminjam berbasis teknologi untuk UMKM bersama dinas koperasi dan UMKM setempat.",
+          "kutipan": "Mengakses Layanan Pinjam Meminjam Berbasis Teknologi untuk UMKM Bersama Dinas\nKoperasi dan UMKM Kota Medan",
+          "berkas": "S090__about.txt",
+          "url": "https://web.archive.org/web/20220520012314/https://www.bantusaku.id/about"
+        },
+        "segmen": {
+          "isi": "UMKM.",
+          "kutipan": "Mengakses Layanan Pinjam Meminjam Berbasis Teknologi untuk UMKM",
+          "berkas": "S090__about.txt",
+          "url": "https://web.archive.org/web/20220520012314/https://www.bantusaku.id/about"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman.",
+          "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+          "berkas": "S090__about.txt",
+          "url": "https://web.archive.org/web/20220520012314/https://www.bantusaku.id/about"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses dan menggunakan data pribadi pengguna dengan persetujuan masing-masing pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau",
+          "berkas": "S090__about.txt",
+          "url": "https://web.archive.org/web/20220520012314/https://www.bantusaku.id/about"
+        },
+        "rencana_sdm": {
+          "isi": "Dr. Ooi, yang tercantum di halaman Tentang Kami, pernah menjabat direktur di beberapa perusahaan.",
+          "kutipan": "Beliau mempunyai karir cemerlang sebagai Direktur di beberapa perusahaan",
+          "berkas": "S090__about.txt",
+          "url": "https://web.archive.org/web/20220520012314/https://www.bantusaku.id/about"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon"
+      ],
+      "catatan": "Sumber: halaman about dan lender bantusaku.id (arsip 2022) plus homepage arsip 2026 (berisi satu baris). Tidak ada angka bunga, tenor, atau plafon. Lender page dan produk tidak dipakai karena tidak memuat fakta baru. Pendapatan platform dan biaya tidak tercantum."
+    }
+  ]
+}

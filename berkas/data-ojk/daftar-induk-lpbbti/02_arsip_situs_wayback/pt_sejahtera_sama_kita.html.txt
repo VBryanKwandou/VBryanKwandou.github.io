@@ -1,0 +1,2335 @@
+
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+	<meta charset="utf-8">
+
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<link rel="shortcut icon" type="image/x-icon" href="../assets/images/faveicon.png">
+
+	<title>SamaKita</title>
+
+	<link rel="shortcut icon" type="image/x-icon" href="assets/images/faveicon.png">
+
+	<meta name="description"
+		content="SamaKita adalah Peer To Peer Lending yang senantiasa ingin berkontribusi untuk pemerataan kesejahteraan ekonomi rakyat Indonesia terutama karyawan dan UMKM yang menjadi Mitra SamaKita" />
+
+	<meta name="keywords"
+		content="pinjaman online, pinjaman modal usaha, pinjaman usaha, investasi, investment, investor, investasi modal, tanam modal, penanam modal, fintek, ukm, umkm, pinjaman uang, pinjaman digital, fintech, kegiatan ukm, kegiatan umkm, pemberian modal usaha" />
+
+
+
+	<link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700" rel="stylesheet">
+
+	<link href="assets/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+
+	<link href="assets/css/font-awesome.css" rel="stylesheet" type="text/css">
+
+	<link href="assets/css/ionicons.css" rel="stylesheet" type="text/css">
+
+	<link href="assets/css/flaticon.css" rel="stylesheet" type="text/css">
+
+	<link href="assets/css/jquery.fancybox.css" rel="stylesheet" type="text/css">
+
+	<!--Main Slider-->
+
+	<link href="assets/css/settings.css" type="text/css" rel="stylesheet" media="screen">
+
+	<link href="assets/css/layers.css" type="text/css" rel="stylesheet" media="screen">
+
+	<link href="assets/css/layers.css" type="text/css" rel="stylesheet" media="screen">
+
+	<link href="assets/css/owl.carousel.css" type="text/css" rel="stylesheet" media="screen">
+
+	<link href="assets/css/style.css" rel="stylesheet">
+
+	<link href="assets/css/header.css" rel="stylesheet" type="text/css" />
+
+	<link href="assets/css/footer.css" rel="stylesheet" type="text/css" />
+
+	<link href="assets/css/index.css" rel="stylesheet" type="text/css" />
+
+	<link href="assets/css/theme-color/steelblue.css" rel="stylesheet" type="text/css" id="theme-color" />
+
+	<style>
+		@media (min-width: 900px) {
+
+			.banner-waspada {
+
+				margin-top: -90px;
+
+			}
+
+			.myNotice {
+
+				padding-bottom: 70px !important;
+
+			}
+
+			.myNotice>div {
+
+				z-index: 999999;
+
+				color: #fff;
+
+				font-weight: bold;
+
+				padding-left: 50px !important;
+
+				padding-right: 50px !important;
+
+				overflow-wrap: break-word;
+
+				word-break: break-word;
+
+				font-size: 12px !important;
+
+				height: 70px !important;
+
+			}
+
+		}
+
+		@media (max-width: 900px) {
+
+			.myNotice {
+
+				padding-bottom: 70px;
+
+			}
+
+			.myNotice>div {
+
+				z-index: 999999;
+
+				color: #fff;
+
+				font-weight: bold;
+
+				padding-left: 0px !important;
+
+				padding-right: 0px !important;
+
+				overflow-wrap: break-word;
+
+				word-break: break-word;
+
+				font-size: 8px;
+
+				height: 70px !important;
+
+			}
+
+		}
+
+		.main-banner {
+
+			margin-top: 0px !important;
+
+		}
+
+		.tg {
+			width: 100%;
+			max-width: 100%;
+			border-collapse: collapse;
+			border-spacing: 0;
+		}
+
+		.tg td {
+			border-color: black;
+			border-style: solid;
+			border-width: 1px;
+			font-family: Arial, sans-serif;
+			font-size: 14px;
+
+			overflow: hidden;
+			padding: 10px 5px;
+			word-break: normal;
+		}
+
+		.tg th {
+			border-color: black;
+			border-style: solid;
+			border-width: 1px;
+			font-family: Arial, sans-serif;
+			font-size: 14px;
+
+			font-weight: normal;
+			overflow: hidden;
+			padding: 10px 5px;
+			word-break: normal;
+		}
+
+		.tg .tg-h7od {
+			background-color: #cb0000;
+			color: #ffffff;
+			text-align: center;
+			vertical-align: top
+		}
+
+		.tg .tg-0lax {
+			text-align: left;
+			vertical-align: center;
+		}
+	</style>
+
+</head>
+
+<body>
+
+	<!--loader-->
+
+	<div id="preloader">
+
+		<div class="sk-circle">
+
+			<div class="sk-circle1 sk-child"></div>
+
+			<div class="sk-circle2 sk-child"></div>
+
+			<div class="sk-circle3 sk-child"></div>
+
+			<div class="sk-circle4 sk-child"></div>
+
+			<div class="sk-circle5 sk-child"></div>
+
+			<div class="sk-circle6 sk-child"></div>
+
+			<div class="sk-circle7 sk-child"></div>
+
+			<div class="sk-circle8 sk-child"></div>
+
+			<div class="sk-circle9 sk-child"></div>
+
+			<div class="sk-circle10 sk-child"></div>
+
+			<div class="sk-circle11 sk-child"></div>
+
+			<div class="sk-circle12 sk-child"></div>
+
+		</div>
+
+	</div>
+
+
+
+	<!--loader-->
+
+	<div class="myNotice"></div>
+
+	<!-- HEADER -->
+
+	<header id="header" class="header header-1 header_tran" style="position:unset !important;">
+
+
+
+		<div class="nav-wrap">
+
+			<div class="reletiv_box">
+
+				<div class="container">
+
+					<div class="row">
+
+						<div class="col-md-2 d-flex align-items-center">
+
+							<div class="logo">
+
+								<a href="index.php"><img src="assets/images/samakita_logo.png" alt=""></a>
+
+							</div>
+
+							<!-- Phone Menu button -->
+
+							<button id="menu" class="menu hidden-md-up"></button>
+
+						</div>
+
+						<div class="col-md-8 nav-bg">
+
+							<nav class="navigation">
+
+								<ul>
+
+									<li>
+
+										<a href="index.php">BERANDA</a><i class="ion-ios-plus-empty hidden-md-up"></i>
+
+									</li>
+
+									<li>
+
+										<a href="about3.php">TENTANG KAMI</a><i
+											class="ion-ios-plus-empty hidden-md-up"></i>
+
+									</li>
+
+									<li>
+
+										<a href="lending.html">PENDANAAN</a><i
+											class="ion-ios-plus-empty hidden-md-up"></i>
+
+									</li>
+
+									<li>
+
+										<a href="loan.html">PEMINJAMAN</a><i
+											class="ion-ios-plus-empty hidden-md-up"></i>
+
+									</li>
+
+									<!-- <li>
+											<a href="gallery.html">GALERI</a><i class="ion-ios-plus-empty hidden-md-up"></i>								
+										</li> -->
+									<li>
+										<a href="blog2.html">BLOG</a><i class="ion-ios-plus-empty hidden-md-up"></i>
+									</li>
+
+									<li>
+
+										<a href="javascript:avoid(0);">BANTUAN</a><i
+											class="ion-ios-plus-empty hidden-md-up"></i>
+
+										<ul class="sub-nav">
+
+											<li>
+
+												<a href="faq.html">FAQ</a>
+
+											</li>
+
+											<li>
+
+												<a href="contact2.html">KONTAK KAMI</a>
+
+											</li>
+
+											<li>
+
+												<a href="delete-account.html">HAPUS AKUN</a>
+
+											</li>
+
+										</ul>
+
+									</li>
+
+									<li>
+
+										<a href="login.html">Masuk</a><i class="ion-ios-plus-empty hidden-md-up"></i>
+
+									</li>
+
+									<li>
+
+										<a href="#">Daftar</a><i class="ion-ios-plus-empty hidden-md-up"></i>
+
+										<ul class="sub-nav">
+
+											<li>
+
+												<a href="register_lender.php">Pemberi Pinjaman</a>
+
+											</li>
+
+											<!-- <li>
+
+													<a href="register_usaha.php">Lender Perusahaan</a>
+
+												</li> -->
+
+											<li>
+
+												<a href="register_borrower.php">Penerima Pinjaman</a>
+
+											</li>
+
+										</ul>
+
+									</li>
+
+								</ul>
+
+
+
+							</nav>
+
+						</div>
+						<div class="col-md-2 d-flex align-items-center">
+							<div class="d-inline mr-1">
+								<img src="images/persentase.png" width="15px;" height="15px;">
+							</div>
+							<div>
+								<div style="font-size:9px; line-height:14px; font-weight:bold;">
+									<span>Lancar:</span>
+									<span>
+										85.92										%
+									</span>
+									<i class="ion-help-circled" data-toggle="tooltip" data-placement="bottom"
+										title="Lancar adalah tingkat kualitas Pendanaan apabila tidak terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan"></i>
+								</div>
+								<div style="font-size:9px; line-height:14px; font-weight:bold;">
+									<span>Dalam perhatian khusus:</span>
+									<span>
+										5.12										%
+									</span>
+									<i class="ion-help-circled" data-toggle="tooltip" data-placement="bottom"
+										title="Dalam perhatian khusus adalah tingkat kualitas Pendanaan apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo sampai dengan 30 (tiga puluh) hari kalender;"></i>
+								</div>
+								<div style="font-size:9px; line-height:14px; font-weight:bold;">
+									<span>Kurang lancar:</span>
+									<span>
+										3.9										%
+									</span>
+									<i class="ion-help-circled" data-toggle="tooltip" data-placement="bottom"
+										title="Kurang lancar adalah tingkat kualitas pendanaan apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo 30 (tiga puluh) hari kalender sampai dengan 60 (enam puluh) hari kalender;"></i>
+								</div>
+								<div style="font-size:9px; line-height:14px; font-weight:bold;">
+									<span>Diragukan:</span>
+									<span>
+										2.45										%
+									</span>
+									<i class="ion-help-circled" data-toggle="tooltip" data-placement="bottom"
+										title="Diragukan adalah tingkat kualitas Pendanaan apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo 60 (enam puluh) hari kalender sampai dengan 90 (sembilan puluh) hari kalender;"></i>
+								</div>
+								<div style="font-size:9px; line-height:14px; font-weight:bold;">
+									<span>Macet:</span>
+									<span>
+										2.61										%
+									</span>
+									<i class="ion-help-circled" data-toggle="tooltip" data-placement="bottom"
+										title="Macet adalah tingkat kualitas Pendanaan apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat ekonomi Pendanaan yang telah melampaui jatuh tempo 90 (sembilan puluh) hari kalender."></i>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</header>
+
+	<!-- END HEADER -->
+
+
+
+	<!--  Main Banner Start Here-->
+
+	<div class="main-banner banner_up">
+
+		<div id="rev_slider_34_1_wrapper" class="rev_slider_wrapper" data-alias="news-gallery34">
+
+			<!-- START REVOLUTION SLIDER 5.0.7 fullwidth mode -->
+
+			<div id="rev_slider_34_1" class="rev_slider" data-version="5.0.7">
+
+				<ul>
+
+					<!-- SLIDE  -->
+
+					<li data-index="rs-129">
+
+						<!-- MAIN IMAGE -->
+
+						<img src="assets/images/banner/slider1.jpg" alt="" class="rev-slidebg">
+
+						<!-- LAYERS -->
+
+						<!-- LAYER NR. 2 -->
+
+						<div class="tp-caption Newspaper-Title   tp-resizeme " id="slide-130-layer-1"
+							data-x="['left','left','left','left']" data-hoffset="['100','50','50','30']"
+							data-y="['top','top','top','center']" data-voffset="['165','135','105','0']"
+							data-fontsize="['50','50','50','30']" data-lineheight="['55','55','55','35']"
+							data-width="['700','600','600','420']" data-height="none" data-whitespace="normal"
+							data-transform_idle="o:1;"
+							data-transform_in="y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;s:1500;e:Power3.easeInOut;"
+							data-transform_out="auto:auto;s:1000;e:Power3.easeInOut;"
+							data-mask_in="x:0px;y:0px;s:inherit;e:inherit;" data-mask_out="x:0;y:0;s:inherit;e:inherit;"
+							data-start="1000" data-splitin="none" data-splitout="none" data-responsive_offset="on">
+
+
+
+							<div class="banner-text">
+
+								<span class="sub-text">INGIN MEMBERI PINJAMAN?</span>
+
+								<h2><span>SAMAKITA saja</span></h2>
+
+								<p>
+
+									Melalui SamaKita nikmati pengelolaan dana yang aman dan transparan dengan eksposur
+									risiko yang terukur, sistem manajemen yang canggih, dan melalui analisis risiko yang
+									ketat. Bergabunglah sekarang!
+
+								</p>
+
+								<a class="btn-text" href="lending.html"> Berikan Pinjaman</a>
+
+								<p style="margin-top:-60px;"> Telah Berizin dan Diawasi Oleh Otoritas Jasa Keuangan
+									(OJK) dengan Nomor : KEP-95/D.05/2021.</p>
+
+							</div>
+
+							<div class="tp-caption Newspaper-Title   tp-resizeme " id="slide-130-layer-1"
+								data-x="['right','right','right','right']" data-hoffset="['100','50','50','30']"
+								data-y="['top','top','top','center']" data-voffset="['165','135','105','0']"
+								data-fontsize="['50','50','50','30']" data-lineheight="['55','55','55','35']"
+								data-width="['700','600','600','420']" data-height="none" data-whitespace="normal"
+								data-transform_idle="o:1;"
+								data-transform_in="y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;s:1500;e:Power3.easeInOut;"
+								data-transform_out="auto:auto;s:1000;e:Power3.easeInOut;"
+								data-mask_in="x:0px;y:0px;s:inherit;e:inherit;"
+								data-mask_out="x:0;y:0;s:inherit;e:inherit;" data-start="1000" data-splitin="none"
+								data-splitout="none" data-responsive_offset="on">
+
+							</div>
+
+							<div class="banner-text">
+
+
+
+							</div>
+
+					</li>
+
+					<!-- SLIDE  -->
+
+					<li data-index="rs-130" data-title="" data-description="">
+
+						<!-- MAIN IMAGE -->
+
+						<img src="assets/images/banner/slider2.jpg" alt="" class="rev-slidebg">
+
+						<!-- LAYERS -->
+
+						<!-- LAYER NR. 2 -->
+
+						<div class="tp-caption Newspaper-Title   tp-resizeme " id="slide-130-layer-1"
+							data-x="['left','left','left','left']" data-hoffset="['100','50','50','30']"
+							data-y="['top','top','top','center']" data-voffset="['165','135','105','0']"
+							data-fontsize="['50','50','50','30']" data-lineheight="['55','55','55','35']"
+							data-width="['700','600','600','420']" data-height="none" data-whitespace="normal"
+							data-transform_idle="o:1;"
+							data-transform_in="y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;s:1500;e:Power3.easeInOut;"
+							data-transform_out="auto:auto;s:1000;e:Power3.easeInOut;"
+							data-mask_in="x:0px;y:0px;s:inherit;e:inherit;" data-mask_out="x:0;y:0;s:inherit;e:inherit;"
+							data-start="1000" data-splitin="none" data-splitout="none" data-responsive_offset="on">
+
+							<div class="banner-text">
+
+								<span class="sub-text">BUTUH PINJAMAN?</span>
+
+								<h2><span>SAMAKITA saja</span></h2>
+
+								<p>
+
+									Melalui SamaKita nikmati pengelolaan dana yang aman dan transparan dengan eksposur
+									risiko yang terukur, sistem manajemen yang canggih, dan melalui analisis risiko yang
+									ketat. Bergabunglah sekarang!
+
+								</p>
+
+								<a class="btn-text" href="loan.html"> Ajukan Pinjaman</a>
+
+								<p style="margin-top:-60px;"> Telah Berizin dan diawasi oleh Otoritas Jasa Keuangan
+									(OJK) dengan Nomor KEP-95/D.05/2021</p>
+
+
+
+							</div>
+
+						</div>
+
+					</li>
+
+					<!-- SLIDE 3 -->
+
+					<!-- <li data-index="rs-131" data-title="" data-description=""> -->
+
+					<!-- MAIN IMAGE -->
+
+					<!-- <img src="assets/images/banner/slider2.jpg"  alt=""   class="rev-slidebg"> -->
+
+					<!-- LAYERS -->
+
+					<!-- LAYER NR. 2 -->
+
+					<!-- <div class="tp-caption Newspaper-Title   tp-resizeme "
+
+							id="slide-130-layer-1"
+
+							data-x="['left','left','left','left']" data-hoffset="['100','50','50','30']"
+
+							data-y="['top','top','top','center']" data-voffset="['165','135','105','0']"
+
+							data-fontsize="['50','50','50','30']"
+
+							data-lineheight="['55','55','55','35']"
+
+							data-width="['700','600','600','420']"
+
+							data-height="none"
+
+							data-whitespace="normal"
+
+							data-transform_idle="o:1;"
+
+							data-transform_in="y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;s:1500;e:Power3.easeInOut;"
+
+							data-transform_out="auto:auto;s:1000;e:Power3.easeInOut;"
+
+							data-mask_in="x:0px;y:0px;s:inherit;e:inherit;"
+
+							data-mask_out="x:0;y:0;s:inherit;e:inherit;"
+
+							data-start="1000"
+
+							data-splitin="none"
+
+							data-splitout="none"
+
+							data-responsive_offset="on">
+
+								<div class="banner-text">
+
+									<span class="sub-text">INGIN MENJADI MITRA?</span>
+
+									<h2><span>SAMAKITA saja</span></h2>
+
+									<p>
+
+										SAMAKITA berkolaborasi Bersama Masyarakat dan Mitra membangun kesejahteraan karyawan. Marketplace SAMAKITA mempertemukan borrower yang adalah karyawan mitra dengan para lender terkait peminjaman dana dan pembiayaan produk. Kita membuka pintu selebar-lebarnya bagi segala jenis badan usaha di Indonesia yang memiliki semangat yang sama untuk meningkatkan kesejahteraan karyawannya.
+
+									</p>
+
+									<br>
+
+									<p> Telah Berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK) dengan Nomor : KEP-95/D.05/2021.</p> -->
+
+					<!--<a class="btn-text" href="loan.html"> Ajukan Pinjaman</a>-->
+
+					<!-- </div>
+
+							</div>
+
+						</li> -->
+
+					<!-- SLIDE 3  -->
+
+				</ul>
+
+				<div class="tp-bannertimer tp-bottom"></div>
+
+			</div>
+
+		</div>
+
+	</div>
+
+	<!--  Main Banner End Here-->
+
+
+
+	<!-- Counter Section  -->
+
+	<div class="fact-counter-wrapper ptb-xs-40 overlay-before" data-stellar-background-ratio="0.5">
+
+		<div class="container text-center pos_reletive">
+
+			<div class="row text-center justify-content-center">
+
+				<!-- <div class="col-lg-1 col-md-12">
+
+						<div class="single-fact new_counter">
+
+						</div>
+
+					</div> -->
+
+				<div class="col-lg-4 col-md-12">
+
+					<div class="single-fact new_counter">
+
+						<div class="icon-boxed">
+
+							<img src='images/Group 1.png' style="width:50%">
+
+						</div>
+
+						<p>
+
+							JUMLAH PENDANAAN <br /> (SEJAK BERDIRI)
+
+						</p>
+
+						<span class="counter new__counter" style="font-size:25px">19.30 T</span>
+
+					</div>
+
+				</div>
+
+				<div class="col-lg-4 col-md-12">
+
+					<div class="single-fact new_counter">
+
+						<div class="icon-boxed">
+
+							<img src='images/Group 2.png' style="width:50%">
+
+						</div>
+
+						<p>
+
+							JUMLAH PENDANAAN <br /> (TAHUN BERJALAN)
+
+						</p>
+
+						<span class="counter new__counter" style="font-size:25px">7.78 T</span>
+
+					</div>
+
+				</div>
+
+				<div class="col-lg-4 col-md-12">
+
+					<div class="single-fact new_counter">
+
+						<div class="icon-boxed">
+
+							<img src='images/Group 3.png' style="width:50%">
+
+						</div>
+
+						<p>
+
+							JUMLAH PENDANAAN <i>OUTSTANDING</i> <br /> (POSISI AKHIR)
+
+						</p>
+
+						<span id="tospokok" nama="tospokok" class="counter new__counter"
+							style="font-size:25px">1.65 T</span>
+
+					</div>
+
+				</div>
+
+				<!-- <div class="col-lg-1 col-md-12">
+
+						<div class="single-fact new_counter">
+
+						</div>
+
+					</div> -->
+
+			</div>
+
+			<div class="row text-center justify-content-center">
+
+				<div class="col-lg-4 col-md-12">
+
+					<div class="single-fact new_counter">
+
+						<div class="icon-boxed">
+
+							<img src='images/Group 4.png' style="width:50%">
+
+						</div>
+
+						<p>
+
+							JUMLAH PEMBERI DANA <br /> (SEJAK BEDIRI)
+
+						</p>
+
+						<span class="counter new__counter"
+							style="font-size:25px">23</span>
+
+					</div>
+
+				</div>
+
+				<div class="col-lg-4 col-md-12">
+
+					<div class="single-fact new_counter">
+
+						<div class="icon-boxed">
+
+							<img src='images/Group 4.png' style="width:50%">
+
+						</div>
+
+						<p>
+
+							JUMLAH PEMBERI DANA <br /> (TAHUN BERJALAN)
+
+						</p>
+
+						<span class="counter new__counter"
+							style="font-size:25px">7</span>
+
+					</div>
+
+				</div>
+
+				<div class="col-lg-4 col-md-12">
+
+					<div class="single-fact new_counter">
+
+						<div class="icon-boxed">
+
+							<img src='images/Group 5.png' style="width:50%">
+
+						</div>
+
+						<p>
+
+							JUMLAH PEMBERI DANA <br /> (POSISI AKHIR)
+
+						</p>
+
+						<span class="counter new__counter"
+							style="font-size:25px">11</span>
+
+					</div>
+
+				</div>
+
+			</div>
+
+			<div class="row text-center justify-content-center">
+
+				<div class="col-lg-4 col-md-12">
+
+					<div class="single-fact new_counter">
+
+						<div class="icon-boxed">
+
+							<img src='images/Group 4.png' style="width:50%">
+
+						</div>
+
+						<p>
+
+							JUMLAH PENERIMA DANA <br /> (SEJAK BERDIRI)
+
+						</p>
+
+						<span class="counter new__counter"
+							style="font-size:25px">1108867</span>
+
+					</div>
+
+				</div>
+
+				<div class="col-lg-4 col-md-12">
+
+					<div class="single-fact new_counter">
+
+						<div class="icon-boxed">
+
+							<img src='images/Group 4.png' style="width:50%">
+
+						</div>
+
+						<p>
+
+							JUMLAH PENERIMA DANA <br /> (TAHUN BERJALAN)
+
+						</p>
+
+						<span class="counter new__counter"
+							style="font-size:25px">780000</span>
+
+					</div>
+
+				</div>
+
+				<div class="col-lg-4 col-md-12">
+
+					<div class="single-fact new_counter">
+
+						<div class="icon-boxed">
+
+							<img src='images/Group 5.png' style="width:50%">
+
+						</div>
+
+						<p>
+
+							JUMLAH PENERIMA DANA <br /> (POSISI AKHIR)
+
+						</p>
+
+						<span class="counter new__counter"
+							style="font-size:25px">539012</span>
+
+					</div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</div>
+
+
+
+	<!-- Counter Section End-->
+
+	<!-- Counter Section 
+
+		<div class="fact-counter-wrapper padding-60 ptb-xs-40 overlay-before" data-stellar-background-ratio="0.5">
+
+			<div class="container text-center pos_reletive">
+
+				<div class="row">
+
+					<div class="col-lg-4 col-md-8">
+
+						<div class="single-fact new_counter">
+
+							<div class="icon-boxed">
+
+								<i class="ion-card"></i>
+
+							</div>
+
+							<span class="counter new__counter">1162</span>
+
+							<p>
+
+								TOTAL UMKM YANG TELAH DIBIAYAI
+
+							</p>
+
+						</div>
+
+					</div>
+
+					<div class="col-lg-4 col-md-8">
+
+						<div class="single-fact new_counter">
+
+							<div class="icon-boxed">
+
+								<i class="ion-cash"></i>
+
+							</div>
+
+							<span class="counter new__counter">3.5 M</span>
+
+							<p>
+
+								TOTAL PEMBIAYAAN TELAH DISALURKAN
+
+							</p>
+
+						</div>
+
+					</div>
+
+					<div class="col-lg-4 col-md-8">
+
+						<div class="single-fact new_counter">
+
+							<div class="icon-boxed">
+
+								<i class="ion-person-stalker"></i>
+
+							</div>
+
+							<span class="counter new__counter">100%</span>
+
+							<p>
+
+								TOTAL ANGSURAN TEPAT WAKTU
+
+							</p>
+
+						</div>
+
+					</div>
+
+					
+
+					
+
+				</div>
+
+			</div>
+
+		</div>
+
+-->
+
+	<!-- Counter Section End-->
+
+
+
+	<!-- Service_Section -->
+
+	<!-- <section>
+
+			<div class="container">
+
+
+
+				<div class="row">
+
+					<div class="col-lg-12 mt-sm-30 mt-30">
+
+					<center>
+
+						<img src="images/persentase.png" width="100px;"><br><br>
+
+						<b>TKB 90 :
+
+						<h2>100%</h2></b>
+
+					</center>
+
+					</div>
+
+				</div>
+
+
+
+			</div>
+
+		</section> -->
+
+	<hr>
+
+	<section class="padding ptb-xs-40">
+
+		<div class="container">
+
+
+
+			<div class="row text-center pb-30">
+
+				<div class="col-lg-6 offset-lg-3 sect-title">
+
+					<h2>Keunggulan Samakita</h2>
+
+					<span class="title_bdr"><i class="ion-more"></i></span>
+
+
+
+				</div>
+
+			</div>
+
+
+
+			<div class="row">
+
+				<!-- <div class="col-lg-6 mt-sm-30 mt-xs-30">
+
+						<div class="item_service">
+
+						<center>
+
+							<i class="fa fa-lock" aria-hidden="true"></i>
+
+							<h3>Terjamin</h3>
+
+						</center>
+
+							<p style="text-align:justify;">
+
+								SamaKita melakukan kerjasama dengan perusahaan mitra. Seluruh peminjam yang masuk ke marketplace samakita.co.id merupakan karyawan perusahaan mitra yang memiliki penghasilan tetap setiap bulannya yang akan dipotong untuk membayar angsuran pinjaman. Nilai pinjaman pada samakita.co.id juga dibatasi hingga maksimal 4 (empat) kali gaji dengan angsuran maksimal 35% dari gaji untuk menjaga kesehatan finansial calon peminjam.
+
+							</p>
+
+						</div>
+
+					</div> -->
+
+
+
+				<div class="col-lg-6 mt-sm-30 mt-xs-30">
+
+					<div class="item_service">
+
+						<center>
+
+							<i class="fa fa-percent" aria-hidden="true"></i>
+
+							<h3>Bunga Menarik</h3>
+
+						</center>
+
+						<p style="text-align:justify;">
+
+							Para peminjam bisa mendapatkan pinjaman dengan bunga yang tidak memberatkan dimulai dari 10%
+							flat per tahun.
+
+							Sedangkan, pengembalian pinjaman kepada para pemberi pinjaman sampai dengan 15% flat per
+							tahun. <br><br><br><br><br>
+
+						</p>
+
+					</div>
+
+				</div>
+
+
+
+				<div class="col-lg-6 mt-sm-30 mt-xs-30">
+
+					<div class="item_service">
+
+						<center>
+
+							<i class="fa fa-list-ol" aria-hidden="true"></i>
+
+							<h3>Mudah Digunakan</h3>
+
+						</center>
+
+						<p style="text-align:justify;">
+
+							Para calon pemberi pinjaman dapat langsung mendaftar pada www.samakita.co.id dengan
+							melampirkan bukti data diri yang sah, mencakup KTP, NPWP dan data diri lainnya. Kemudian,
+							para pemberi pinjaman tinggal mengakses marketplace dan memilih di antara para calon
+							peminjam berdasarkan kriteria dan preferensi masing-masing pemberi pinjaman. Dana juga akan
+							langsung keluar masuk dari rekening virtual milik setiap pemberi pinjaman yang gampang dan
+							cepat diakses. <br><br>
+
+						</p>
+
+					</div>
+
+				</div>
+
+				<div class="col-lg-6 mt-sm-30 mt-30">
+
+					<div class="item_service">
+
+						<center>
+
+							<i class="fa fa-user" aria-hidden="true"></i>
+
+							<h3>Dampak Sosial</h3>
+
+						</center>
+
+						<p style="text-align:justify;">
+
+							SamaKita menghubungkan orang-orang yang memiliki dana dengan orang-orang yang sedang
+							membutuhkan pinjaman uang. Para peminjam di SamaKita merupakan karyawan perusahaan dengan
+							penghasilan tetap setiap bulannya yang sedang mengalami kebutuhan mendesak dan/atau mendadak
+							dalam hidupnya. Bersama dengan mitra dan masyarakat, SamaKita melayani para karyawan
+							perusahaan melewati masa-masa sulit sehingga dapat berjuang menuju kemandirian dan
+							kesejahteraan.
+
+
+
+						</p>
+
+					</div>
+
+				</div>
+
+
+
+			</div>
+
+
+
+		</div>
+
+	</section>
+
+	<!-- Service_Section_End -->
+
+
+
+	<!-- <section class="padding ptb-xs-40">
+
+			<div class="container">
+
+				<div class="row text-center pb-30">
+
+					<div class="col-lg-6 offset-lg-3 sect-title">
+
+						<h2>Manfaatkan Kemudahan dengan Bunga</h2>
+
+						<span class="title_bdr"><i class="ion-more"></i></span>
+
+
+
+					</div>
+
+				</div>
+
+
+
+				<div class="row">
+
+
+
+					<div class="col-lg-6 mt-sm-30 mt-30">
+
+					<center>
+
+						<img src="images/lender.png" width="350px;">
+
+					</center>
+
+					</div>
+
+					<div class="col-lg-6 mt-sm-30 mt-30">
+
+					<center>
+
+						<img src="images/borrower.png" width="350px;">
+
+					</center>
+
+					</div>
+
+					
+
+				</div>
+
+
+
+			</div>
+
+		</section> -->
+
+
+
+	<section id="waspada-penipuan" style="padding-bottom: 0 !important;">
+
+		<div class="container">
+
+
+
+			<div class="row">
+
+				<div class="col-lg-12">
+
+					<h2 class="text-center">WASPADA TERHADAP PENIPUAN!</h2>
+
+					<p style="text-align:justify;">Kami mendapati adanya penipuan yang dialami masyarakat yang
+						mengatasnamakan SamaKita. Sebagai informasi proses pengajuan pendanaan/pinjaman kepada SamaKita
+						saat ini dapat dilakukan melalui website SamaKita di www.samakita.co.id atau melalui
+						aplikasi SamaKita yang tersedia di sistem operasi Android (Google Playstore),
+						sebagaimana diinformasikan pula pada website OJK di www.ojk.go.id dengan
+						tampilan sebagaimana di bawah ini:<br />
+
+					<table class="table-responsive tg">
+
+						<thead>
+
+							<tr>
+
+								<th class="tg-h7od">Nama Platform</th>
+
+								<th class="tg-h7od">Website</th>
+
+								<th class="tg-h7od">Nama Perusahaan</th>
+
+								<th class="tg-h7od">Surat Tanda<br>Berizin</th>
+
+								<th class="tg-h7od">Tanggal</th>
+
+								<th class="tg-h7od">Jenis Usaha</th>
+
+								<th class="tg-h7od">Sistem<br>Operasi</th>
+
+								<th class="tg-h7od">Tautan Unduh</th>
+
+							</tr>
+
+						</thead>
+
+						<tbody>
+
+							<tr>
+
+								<td class="tg-0lax">SamaKita</td>
+
+								<td class="tg-0lax">samakita.co.id</td>
+
+								<td class="tg-0lax">PT. Sejahtera Sama Kita</td>
+
+								<td class="tg-0lax">KEP-95/D.05/2021</td>
+
+								<td class="tg-0lax">8 September 2021</td>
+
+								<td class="tg-0lax">Konvensional</td>
+
+								<td class="tg-0lax">Android</td>
+
+								<td class="tg-0lax">
+									<a target="_blank"
+										href="https://play.google.com/store/apps/details?id=com.samakita.id">
+										<img src="images/icon-download-android.svg" width="90" alt="">
+									</a><br />
+								</td>
+
+							</tr>
+
+						</tbody>
+
+					</table>
+
+					<br />Adanya upaya pihak yang tidak bertanggung jawab (“Pihak Yang Tidak Bertanggung Jawab”)
+					diantaranya membuat replikasi platform di aplikasi Playstore dan/atau Appstore dan upaya-upaya
+					penipuan lainnya untuk mendapatkan informasi pribadi yang sensitif dan/atau meminta untuk melakukan
+					transfer ke nomor rekening Pihak Yang Tidak Bertanggung Jawab.<br />SamaKita secara aktif sedang
+					bekerja sama dengan pihak yang berwenang untuk terus menindak dan melaporkan setiap usaha penipuan
+					dari Pihak Yang Tidak Bertanggung Jawab.<br />Harap berhati-hati jika Anda mengalami ajakan atau
+					permintaan apapun yang mencurigakan di mana pengajuan pendanaan diarahkan ke luar website resmi
+					SamaKita, mohon untuk tidak menanggapinya.<br />Berikut cara untuk mencari tahu keaslian sarana
+					komunikasi resmi kami yaitu melalui website Otoritas Jasa Keuangan di www.ojk.go.id dan website
+					Asosiasi Fintech Pendanaan Bersama Indonesia di www.afpi.or.id</p>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</section>
+
+
+
+	<section class="banner-waspada" style="margin-top:10px;">
+
+		<div class="container">
+
+
+
+			<div class="row">
+
+
+
+				<div class="col-lg-12">
+
+					<center>
+
+						<img src="images/waspada-terhadap-penipuan.jpg">
+
+					</center>
+
+				</div>
+
+
+
+			</div>
+
+
+
+		</div>
+
+	</section>
+
+	<section class="info-peringatan">
+
+		<div class="container">
+
+			<div class="row">
+
+				<div class="col-lg-12">
+
+					<p class="title"><strong>PERINGATAN</strong></p>
+
+					<p class="content">HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU
+						KEHILANGAN UANG. JANGAN BERUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA
+						BIJAK SEBELUM BERTRANSAKSI.</p>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</section>
+
+
+	<section class="padding ptb-xs-40">
+
+		<div class="container">
+
+			<div class="row text-center pb-30">
+
+				<div class="col-lg-6 offset-lg-3 sect-title">
+
+					<h2>Upcoming Events</h2>
+
+					<span class="title_bdr"><i class="ion-more"></i></span>
+
+
+
+				</div>
+
+			</div>
+
+
+
+			<div class="row">
+
+				<div class="table-responsive-sm" style="margin-top:20px; margin: auto;">
+
+					<table class="table table-hover" id="InEvent">
+
+						<thead>
+
+							<tr>
+
+								<th style="color:black;">Event</th>
+
+								<th style="color:black;">Tanggal Event</th>
+
+								<th style="color:black;">Lokasi Event</th>
+
+							</tr>
+
+						</thead>
+
+						<tbody>
+
+							
+							<!-- <tr id="moreIncommingEvent">
+
+									<td colspan="3" style="text-align:center;">
+
+									<button type="button" class="btn btn-sm btn-warning moreevent" data-type = "past" style="border: 1px solid #f58b27;">More Event</button>
+
+									</td>
+
+								</tr> -->
+
+						</tbody>
+
+					</table>
+
+				</div>
+
+			</div>
+
+
+
+		</div>
+
+	</section>
+
+
+
+	<!-- <section class="padding ptb-xs-40">
+
+			<div class="container">
+
+				<div class="row text-center pb-30">
+
+					<div class="col-lg-6 offset-lg-3 sect-title">
+
+						<h2>Past Events</h2>
+
+						<span class="title_bdr"><i class="ion-more"></i></span>
+
+
+
+					</div>
+
+				</div>
+
+
+
+				<div class="row">
+
+					<div class="table-responsive-sm" style="margin-top:20px; margin: auto;">
+
+						<table class="table table-hover" id='PastEvent'>
+
+							<thead>
+
+								<tr>
+
+									<th style="color:black;">Event</th>
+
+									<th style="color:black;">Tanggal Event</th>
+
+									<th style="color:black;">Lokasi Event</th>
+
+								</tr>
+
+							</thead>
+
+							<tbody> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi P2P Lending - SAMAKITA di kota Banjarmasin</td>
+
+									<td>14 November 2019</td>
+
+									<td>Lapar Mata, Jl. Pangeran Samudra No.61 (Bundaran Bank Panin) </td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi P2P Lending - SAMAKITA di kota Batam</td>
+
+									<td>06 Agustus 2019</td>
+
+									<td>Hotel Venesia</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi P2P Lending - SAMAKITA di kota BALI</td>
+
+									<td>05 Oktober 2019 - 27 Juli 2020</td>
+
+									<td>Hotel Harris Kuta Galleria</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi P2P Lending - SAMAKITA di Bandung</td>
+
+									<td>27 Oktober 2019 - 27 Juli 2020</td>
+
+									<td>Bandung</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi P2P Lending - SAMAKITA di kota Tangerang Selatan</td>
+
+									<td>29 Oktober 2019</td>
+
+									<td>Tangerang Selatan</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi P2P Lending - SAMAKITA di Palangkaraya</td>
+
+									<td>19 November 2019</td>
+
+									<td>Palangkaraya</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi P2P Lending - SAMAKITA di Pangkal Pinang</td>
+
+									<td>27 Juli 2019</td>
+
+									<td>Pangkal Pinang</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Samakita - Fintech Exhibition di Samarinda</td>
+
+									<td>03 September 2019</td>
+
+									<td>Samarinda</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi P2P Lending - SAMAKITA di Semarang</td>
+
+									<td>16 September 2019 - 27 Juli 2020</td>
+
+									<td>Semarang</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi P2P Lending - SAMAKITA di Jakarta</td>
+
+									<td>20 September 2019 - 27 Juli 2020</td>
+
+									<td>Jakarta</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>SAMAKITA - Link and Match Kampus, Dunia Kerja, Kewirausahaan dan Pemerdayaan Masyarakat</td>
+
+									<td>27 September 2019</td>
+
+									<td>Bogor</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi Fintech P2P Lending Bersama SamaKita (Manado) </td>
+
+									<td>02 Agustus 2019</td>
+
+									<td>Manado</td>
+
+								</tr> -->
+
+	
+		<!-- <tr>
+
+									<td>Sosialisasi Fintech P2P Lending Bersama SamaKita (Yogyakarta)</td>
+
+									<td>22 September 2019 - 27 Juli 2020</td>
+
+									<td>Yogyakarta</td>
+
+								</tr> -->
+
+	
+	<!-- <tr id="morePastEvent">
+
+									<td colspan="3" style="text-align:center;">
+
+									<button type="button" class="btn btn-sm btn-warning moreevent" data-type = "past" style="border: 1px solid #f58b27;">More Event</button>
+
+									</td>
+
+								</tr> -->
+
+	<!-- </tbody>
+
+						</table>
+
+					</div>	
+
+				</div>
+
+
+
+			</div>
+
+		</section> -->
+
+
+
+	<!--<section class="testimonial-section padding ptb-xs-40 gray-bg">
+
+			<div class="container">
+
+				<div class="row pb-60 pb-xs-40">
+
+					<div class="col-md-8 offset-md-2">
+
+						<div class="sec_hedding text-center">
+
+							<h2>Testimoni</h2>
+
+							<span class="b-border"></span>
+
+							<p>
+
+								Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s
+
+							</p>
+
+						</div>
+
+					</div>
+
+				</div>
+
+				<div class="row">
+
+
+
+					<div class="carousel-slider nf-carousel-theme arrow_theme">
+
+						<div class="textimonial_show">
+
+							<div class="testimonial-block cyan-background">
+
+								<figure class="testimonial-img">
+
+									<img class="img-circle img-border" src="assets/images/testimonial/1.jpg" alt="">
+
+								</figure>
+
+								<h3 class="testimonial-author">Star-Lord</h3>
+
+								<hr class="small-divider">
+
+								<p>
+
+									At vero eos et accusamus et iusto odio dignissimos ducimus qui.
+
+								</p>
+
+								<span class="star"> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> </span>
+
+							</div>
+
+						</div>
+
+						<div class="textimonial_show">
+
+							<div class="testimonial-block cyan-background">
+
+								<figure class="testimonial-img">
+
+									<img class="img-circle img-border" src="assets/images/testimonial/2.jpg" alt="">
+
+								</figure>
+
+								<h3 class="testimonial-author writer">Gamora</h3>
+
+								<hr class="small-divider">
+
+								<p>
+
+									At vero eos et accusamus et iusto odio dignissimos ducimus qui.
+
+								</p>
+
+								<span class="star"> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> </span>
+
+							</div>
+
+						</div>
+
+						<div class="textimonial_show">
+
+							<div class="testimonial-block cyan-background">
+
+								<figure class="testimonial-img">
+
+									<img class="img-circle img-border" src="assets/images/testimonial/4.jpg" alt="">
+
+								</figure>
+
+								<h3 class="testimonial-author">Groot</h3>
+
+								<hr class="small-divider">
+
+								<p>
+
+									At vero eos et accusamus et iusto odio dignissimos ducimus qui.
+
+								</p>
+
+								<span class="star"> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> </span>
+
+							</div>
+
+						</div>
+
+						<div class="textimonial_show">
+
+							<div class="testimonial-block cyan-background">
+
+								<figure class="testimonial-img">
+
+									<img class="img-circle img-border" src="assets/images/testimonial/3.jpg" alt="">
+
+								</figure>
+
+								<h3 class="testimonial-author">Rocket</h3>
+
+								<hr class="small-divider">
+
+								<p>
+
+									At vero eos et accusamus et iusto odio dignissimos ducimus qui.
+
+								</p>
+
+								<span class="star"> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> <i class="fa fa-star" aria-hidden="true"></i> </span>
+
+							</div>
+
+						</div>
+
+						
+
+					</div>
+
+				</div>
+
+			</div>
+
+		</section>
+
+		<!--Testimonial -->
+
+
+
+
+
+	<!-- bottom_footer_line -->
+
+	<section class="ptb-40 bg_theam">
+
+		<div class="container">
+
+			<div class="row d-flex align-items-center">
+
+				<div class="col-lg-9 col-md-8">
+
+					<div class="important_info">
+
+
+
+					</div>
+
+				</div>
+
+				<div class="col-lg-3 col-md-4 mt-xs-30">
+
+					<div class="contact_btn">
+
+
+
+					</div>
+
+				</div>
+
+			</div>
+
+		</div>
+
+	</section>
+
+	<!-- bottom_footer_line_End -->
+
+
+
+	<!-- Footer_Section -->
+
+	<footer class="footer pt-50">
+
+		<div class="container">
+
+			<div class="row" style="margin-bottom: 40px">
+
+				<div class="col-md-6 col-lg-4 footer_logo">
+
+					<a href="index.php"><img src="assets/images/samakita_logo.png" alt="" /></a>
+
+					<p style="margin-top: 20px; margin-bottom: 20px;">
+						<strong>Alamat Kantor</strong>
+						<br>PT Sejahtera Sama Kita
+					</p>
+
+					<p style="margin-top: 20px; margin-bottom: 20px;">
+						Kantor Pusat
+						<br>Rukan Permata Senayan, Lantai 1 - 4,
+						<br>Jl. Tentara Pelajar, No. B 10-11, RT 009/RW
+						<br>007 Kel. Grogol Utara, Kec. Kebayoran 
+						<br>Lama, Jakarta Selatan, DKI Jakarta 12210
+					</p>
+
+					<div style="border-top: 1px solid #999; width: 75%;"></div>
+
+					<!-- <p style="margin-top: 20px; margin-bottom: 20px;">
+						KCP
+						<br/>Gd. IdeaZone Private Office & Coworking
+						<br>Space, JL. Magelang No. 188, Karangwaru,
+						<br>Kec. Tegalrejo, Kota Yogyakarta, Daerah
+						<br>Istimewa Yogyakarta 55242
+					</p>
+
+					<div style="border-top: 1px solid #999; width: 75%;"></div> -->
+
+					<p style="margin-top: 20px; margin-bottom: 20px;">
+						<a style="color: rgba(255,255,255,0.6);" href="tel:+622130002911">+62 21-3000 2911</a>
+					</p>
+
+					<ul>
+						<li>
+							<a href="https://www.facebook.com/profile.php?id=61558773305989" target="_blank"><i
+									class="fa fa-facebook" aria-hidden="true"></i></a>
+						</li>
+						<li>
+							<a href="https://www.instagram.com/sejahtera.samakita" target="_blank"><i
+									class="fa fa-instagram" aria-hidden="true"></i></a>
+						</li>
+						<li>
+							<a href="https://www.linkedin.com/company/sama-kita-p2pl" target="_blank"><i
+									class="fa fa-linkedin" aria-hidden="true"></i></a>
+						</li>
+					</ul>
+				</div>
+
+
+
+				<div class="col-md-6 col-lg-4 mt-xs-30 link_footer">
+
+					<h4>Gabung SamaKita</h4>
+
+					<ul>
+
+						<li>
+
+							<a href="lending.html">Berikan Pinjaman</a>
+
+						</li>
+
+						<li>
+
+							<a href="loan.html">Ajukan Pinjaman</a>
+
+						</li>
+
+					</ul>
+
+				</div>
+
+
+
+				<div class="col-md-6 col-lg-4 mt-xs-30 link_footer">
+
+					<h4>Bantuan</h4>
+
+					<ul>
+
+						<li>
+
+							<a href="faq.html">FAQ</a>
+
+						</li>
+
+						<li>
+
+							<a href="contact2.html">Kontak Kami</a>
+
+						</li>
+
+						<li>
+
+							<a href="sk.html">Syarat dan Ketentuan</a>
+
+						</li>
+
+						<li>
+
+							<a href="privasi.html">Kebijakan Privasi</a>
+
+						</li>
+
+						<li>
+
+							<a href="/files/RIPLAY-SSK.pdf" target="_blank">RIPLAY</a>
+
+						</li>
+
+					</ul>
+
+				</div>
+
+			</div>
+
+			<!-- <hr style="height:1px; border:none; color:#999; background-color:#999; text-align:center; margin: 0 auto;">
+			<div class="row h-100">
+				<div class="col-md-3" style="align-items: center;justify-content: center;display: flex;">
+					<h5
+						style="font-weight: 900; font-size: 19px; line-height: 1; color: white; margin-top: 15px;margin-bottom: 15px;">
+						Otoritas<br>Jasa<br>Keuangan
+					</h5>
+				</div>
+				<div class="col-md-9" style="margin-top: auto; margin-bottom: auto; color: white;">
+					<h5>Telah berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK)</h5>
+				</div>
+			</div> -->
+			<!-- <hr style="height:1px; border:none; color:#999; background-color:#999; text-align:center; margin: 0 auto;"> -->
+			<div class="row h-100">
+				<div class="col-md-3" style="align-items: center;justify-content: center;display: flex;">
+					<img src="images/cbqa.png" width="80" style="margin-top: 10px;margin-bottom: 10px;">
+				</div>
+				<div class="col-md-9" style="margin-top: auto; margin-bottom: auto;">
+					<h5>
+						<a href="https://validation.cbqaglobal.com/verify/ISMS1001086"
+							style="color: white;text-decoration: unset;">Tersertifikasi ISO/IEC 27001
+							tentang Sistem Manajemen
+							Keamanan Informasi dengan No. ISMS1001086</a>
+					</h5>
+				</div>
+			</div>
+			<hr style="height:1px; border:none; color:#999; background-color:#999; text-align:center; margin: 0 auto;">
+			<div class="row h-100" style="padding-top: 12px; padding-bottom: 12px">
+				<div class="col-md-3" style="align-items: center;justify-content: center;display: flex;gap: 4px;">
+					<img src="images/Stampafpi.png" height="43" style="margin-top: 5px;margin-bottom: 5px;">
+					<img src="images/Logoafpi.png" height="43" style="margin-top: 5px;margin-bottom: 5px;">
+				</div>
+				<div class="col-md-9" style="margin-top: auto; margin-bottom: auto; color: white;">
+					<h5>Anggota AFPI, SRO OJK untuk memastikan praktik pemberian pinjaman yang bertanggung jawab dan transparan.
+					</h5>
+				</div>
+			</div>
+			<hr style="height:1px; border:none; color:#999; background-color:#999; text-align:center; margin: 0 auto;">
+			<div class="row h-100">
+				<div class="col-md-3" style="align-items: center;justify-content: center;display: flex;">
+					<img src="images/kominfo.png" width="90" style="margin-top: 10px;margin-bottom: 10px;">
+				</div>
+				<div class="col-md-9" style="margin-top: auto; margin-bottom: auto; color: white;">
+					<h5>Terdaftar sebagai Penyelenggara Sistem Elektronik dengan No. 005678.01/DJAI.PSE/07/2022
+					</h5>
+				</div>
+			</div>
+
+			<div class="row">
+				<div style="font-size:14px; font-weight: 500; margin:37px auto; color:#fff;">
+					 PT Sejahtera Sama Kita berizin dan diawasi oleh OJK
+				</div>
+			</div>
+
+			<div class="row">
+
+				<div style="font-size:12px; line-height:14px;">
+
+					<div style="font-size:14px; padding-top:30px; color:#999;">
+
+						<b>PERHATIAN :</b>
+
+					</div>
+
+					<hr
+						style="height:1px; border:none; color:#999; background-color:#999; text-align:center; margin: 0 auto;">
+
+
+
+					<div style="align:justify; margin-left:30px; margin-top:20px; color:#999;">
+						<table>
+							<tr>
+								<td align=left valign=top>
+									a.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									LPBBTI adalah penyelenggaraan layanan jasa keuangan untuk
+									mempertemukan Pemberi Dana dengan Penerima Dana dalam
+									melakukan Pendanaan baik secara konvensional maupun
+									berdasarkan Prinsip Syariah secara langsung melalui Sistem
+									Elektronik dengan menggunakan internet;
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									b.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									kegiatan usaha LPBBTI tunduk kepada seluruh ketentuan
+									peraturan perundang-undangan yang terkait dengan LPBBTI;
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									c.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									Penyelenggara adalah badan hukum Indonesia yang menyediakan,
+									mengelola, dan mengoperasikan LPBBTI;
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									d.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									Penyelenggara hanya dapat mengakses, memperoleh,
+									menyimpan, mengelola, memproses, dan/atau menggunakan
+									Data Pribadi Pengguna setelah mendapatkan persetujuaan dari
+									Pengguna;
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									e.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									Penyelenggara hanya dapat mengakses kamera, lokasi, dan mikrofon
+									pada gawai milik Pengguna;
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									f.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									Pengguna harus memahami transaksi dan isi perjanjian LPBBTI,
+									termasuk batas maksimum fasilitas Pendanaan disesuaikan
+									dengan kemampuan Pengguna dalam melakukan transaksi;
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									g.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									Pemberi Dana harus melakukan hal-hal diantaranya:<br />
+									<table>
+										<tr>
+											<td align=left valign=top>
+												1.
+											<td align=left valign=top>
+											<td align=left valign=top>
+												memperhitungkan seluruh risiko Pendanaan dalam transaksi LPBBTI;
+											</td>
+										</tr>
+
+										<tr>
+											<td align=left valign=top>
+												2.
+											<td align=left valign=top>
+											<td align=left valign=top>
+												melakukan langkah mitigasi risiko yang diperlukan; dan
+											</td>
+										</tr>
+
+										<tr>
+											<td align=left valign=top>
+												3.
+											<td align=left valign=top>
+											<td align=left valign=top>
+												menandatangani pernyataan telah memahami kinerja dan risiko
+												Penerima Dana, sebagaimana tercantum dalam Lampiran yang
+												merupakan bagian tidak terpisahkan dari Surat Edaran
+												Otoritas Jasa Keuangan ini;
+											</td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									h.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									Penyelenggara harus memastikan tidak terjadi kesalahan yang menimbulkan
+									kerugian bagi Pengguna;
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									i.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									Pengguna menjamin keaslian seluruh dokumen yang disampaikan.
+									Atas setiap pemalsuan dokumen atau tindak pidana lain yang
+									dilakukan oleh Pengguna, Penyelenggara dapat melakukan upaya hukum
+									termasuk memproses tindakan yang dimaksud kepada pihak yang berwenang;
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									j.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									Penyelenggara tidak mengenakan biaya apa pun kepada Pengguna
+									atas pelayanan pengaduan;
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									k.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada
+									Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi
+									Pendanaan yang dilakukaan oleh Penerima Dana; dan
+								</td>
+							</tr>
+							<tr>
+								<td align=left valign=top>
+									l.
+								<td align=left valign=top>
+								<td align=left valign=top>
+									hal lain yang perlu diperhatikan terkait karakteristik produk yang dimiliki
+									oleh Penyelenggara.
+								</td>
+							</tr>
+						</table>
+					</div>
+
+
+
+					<div style="font-size:12px; line-height:14px;">
+
+						<div class="bottom-footer text-center">
+
+							<div class="container">
+
+								<div class="bor_top clearfix">
+
+									<p>
+
+										Copyright © 2025 SamaKita
+
+									</p>
+
+
+
+								</div>
+
+							</div>
+
+						</div>
+
+	</footer>
+
+	<!-- Footer_Section_End -->
+
+
+
+	<!-- Site Wraper End -->
+
+	<script type="text/javascript" src="assets/js/jquery.min.js"></script>
+
+	<script type="text/javascript" src="assets/js/tether.min.js"></script>
+
+	<script type="text/javascript" src="assets/js/bootstrap.min.js"></script>
+
+	<script src="assets/js/jquery.easing.js" type="text/javascript"></script>
+
+
+
+	<!-- fancybox Js -->
+
+	<script src="assets/js/jquery.mousewheel-3.0.6.pack.js" type="text/javascript"></script>
+
+	<script src="assets/js/jquery.fancybox.pack.js" type="text/javascript"></script>
+
+	<!-- carousel Js -->
+
+	<script src="assets/js/owl.carousel.js" type="text/javascript"></script>
+
+
+
+	<!-- imagesloaded Js -->
+
+	<script src="assets/js/imagesloaded.pkgd.min.js" type="text/javascript"></script>
+
+	<!-- masonry,isotope Effect Js -->
+
+	<script src="assets/js/imagesloaded.pkgd.min.js" type="text/javascript"></script>
+
+	<script src="assets/js/isotope.pkgd.min.js" type="text/javascript"></script>
+
+	<script src="assets/js/masonry.pkgd.min.js" type="text/javascript"></script>
+
+	<script src="assets/js/jquery.appear.js" type="text/javascript"></script>
+
+	<!-- Mail Function Js -->
+
+	<script src="assets/js/mail.js" type="text/javascript"></script>
+
+
+
+	<!-- revolution Js -->
+
+	<script type="text/javascript" src="assets/js/jquery.themepunch.tools.min.js"></script>
+
+	<script type="text/javascript" src="assets/js/jquery.themepunch.revolution.min.js"></script>
+
+	<script type="text/javascript" src="assets/extensions/revolution.extension.slideanims.min.js"></script>
+
+	<script type="text/javascript" src="assets/extensions/revolution.extension.layeranimation.min.js"></script>
+
+	<script type="text/javascript" src="assets/extensions/revolution.extension.navigation.min.js"></script>
+
+	<script type="text/javascript" src="assets/extensions/revolution.extension.parallax.min.js"></script>
+
+	<script type="text/javascript" src="assets/js/jquery.revolution.js"></script>
+
+	<!-- custom Js -->
+
+	<script src="assets/js/custom.js" type="text/javascript"></script>
+
+	<script src="js/jquery.notificationbanner.js"></script>
+
+	<script type="text/javascript">
+
+
+
+		var read = localStorage.getItem('ZG9yZW0gaXBzdW0gZG9sb3Igc2l0IGFtZXQ30');
+
+		if (!read) {
+
+			window.addEventListener("load",
+
+				function () {
+
+					var notification = $($(".myNotice")).notificationBanner({
+
+						text: "Waspada Penipuan: Hati-hati pada Aplikasi/Website/Media Sosial yang mengatasnamakan SamaKita! Adapun upaya penipuan yang berusaha mendapatkan informasi pribadi yang sensitif dan/atau meminta untuk melakukan transfer ke nomor rekening pihak lain selain kepada pihak SamaKita. Untuk informasi lebih lanjut, <a href='#waspada-penipuan'>baca informasi lebih lanjut di sini</a> <button type='button' class='close' style='position: absolute;top: 10px;right: 18px;width: 12px;height: 12px;padding-right: 8px;'><span aria-hidden='true' id='closeNotice'>×</span></button>",
+
+						position: "top",
+
+						height: "70px",
+
+						padding: "10px",
+
+						background: "#dc3545",
+
+					});
+
+				})
+
+		} else {
+
+			$(".myNotice").hide();
+
+		}
+
+
+
+		$(document).ready(function () {
+
+			// $( "#closeNotice" ).on('click', function (){
+
+			$(document).on("click", "#closeNotice", function () {
+
+				localStorage.setItem('ZG9yZW0gaXBzdW0gZG9sb3Igc2l0IGFtZXQ30', 'Z29uc2VjdGV0dXJhZGlwaXNjaW5n2');
+
+				$(".myNotice").hide();
+
+			});
+
+		});
+
+	</script>
+
+</body>
+
+</html>

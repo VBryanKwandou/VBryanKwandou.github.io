@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title style="font-family:Roboto;">Aplikasi Pinjaman Online | AdaModal </title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/icon.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Roboto:wght@500;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Link Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="https://adamodal.co.id/lib/animate/animate.min.css" rel="stylesheet">
+    <link href="https://adamodal.co.id/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="https://adamodal.co.id/css2/bootstrap2.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="https://adamodal.co.id/css2/style.css" rel="stylesheet">
+    <link href="https://adamodal.co.id/css2/custom.css" rel="stylesheet">
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": ["LoanOrCredit", "FinancialService"],
+            "name": "AdaModal",
+            "alternateName": "PT. Solid Fintek Indonesia",
+            "url": "https://www.adamodal.co.id/",
+            "logo": "https://www.adamodal.co.id/img/logo-AdaModal.png",
+            "description": "AdaModal adalah platform P2P Lending berizin OJK (KEP-94/D.05/2021) yang menyediakan layanan pinjaman multiguna di Indonesia.",
+            "identifier": "KEP-94/D.05/2021",
+            "areaServed": "ID",
+            "amount": {
+                "@type": "MonetaryAmount",
+                "currency": "IDR",
+                "minValue": "400000",
+                "maxValue": "20000000"
+            },
+            "feesAndCommissionsSpecification": "Bunga kompetitif sesuai standar AFPI dan OJK",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "PERWATA TOWER Lt.2 - CBD Pluit Jl. Pluit Selatan Raya Kav 1 RT. 21/RW. 08 Penjaringan, RT.23/RW.8, Pluit, Kec. Penjaringan",
+                "addressLocality": "Jkt Utara",
+                "addressRegion": "DKI Jakarta",
+                "postalCode": "14440",
+                "addressCountry": "ID"
+            },
+            "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.8",
+                "bestRating": "5",
+                "worstRating": "1",
+                "reviewCount": "18000"
+            },
+            "memberOf": {
+                "@type": "Organization",
+                "name": "AFPI"
+            }
+        }
+    </script>
+</head>
+
+<style>
+    form {
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    * {
+        box-sizing: border-box;
+        border-radius: 5px;
+    }
+
+
+    /* The popup chat - hidden by default */
+    .chat-popup {
+        display: none;
+        position: fixed;
+        bottom: 0;
+        right: 15px;
+        border: 3px solid #f1f1f1;
+        z-index: 9;
+    }
+
+    /* Add styles to the form container */
+    .form-container {
+        max-width: 300px;
+        padding: 10px;
+        background-color: white;
+    }
+
+    /* Full-width textarea */
+    .form-container textarea {
+        width: 100%;
+        padding: 15px;
+        margin: 5px 0 22px 0;
+        border: none;
+        background: #f1f1f1;
+        resize: none;
+        min-height: 200px;
+    }
+
+    /* When the textarea gets focus, do something */
+    .form-container textarea:focus {
+        background-color: #ddd;
+        outline: none;
+    }
+
+    /* Set a style for the submit/send button */
+    .form-container .btn {
+        background-color: #04AA6D;
+        color: white;
+        padding: 16px 20px;
+        border: none;
+        cursor: pointer;
+        width: 100%;
+        margin-bottom: 10px;
+        opacity: 0.8;
+    }
+
+    /* Add a red background color to the cancel button */
+    .form-container .cancel {
+        background-color: red;
+    }
+
+    /* Add some hover effects to buttons */
+    .form-container .btn:hover,
+    .open-button:hover {
+        opacity: 1;
+    }
+
+    .center {
+        text-align: center;
+        margin: 0 auto;
+        /* Ini akan mengatur margin horizontal menjadi otomatis, sehingga tombol berada di tengah */
+    }
+
+    /* Style dasar tombol */
+    .tombol {
+        position: relative;
+        padding: 10px 20px;
+        font-size: 16px;
+        text-align: center;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+    }
+
+    /* Gaya default tombol */
+    .tombol-default {
+        background-color: #3498db;
+        color: #fff;
+    }
+
+    /* Gaya tombol saat di hover */
+    .tombol-default:hover {
+        background-color: #2980b9;
+    }
+
+    /* Gaya nilai yang ditampilkan saat di hover */
+    .tombol-default:hover::after {
+    content: 'Lancar:20,71% \A Dalam perhatian khusus:27,86% \A Kurang lancar:24,33% \A Diragukan:25,10% \A Macet:2,00%';
+display: block;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    transform: none;
+    padding: 30px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333;
+    white-space: pre;
+    width: auto;}
+
+    @media (max-width: 991px) {
+        .tombol-default:hover::after {
+            right: auto;
+            left: 0;
+        }
+    }
+
+
+    img {
+        max-width: 100%;
+        /* height: auto; */
+    }
+    .announcement-container {
+        overflow: hidden;
+        position: relative;
+        height: 50px; /* Sesuaikan dengan tinggi pengumuman */
+        margin: 20px;
+        border-radius: 5px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        background-color: #fffacd; /* Lighter yellow background */
+        display: flex;
+    }
+
+    .announcement-wrapper {
+        display: flex;
+    }
+
+    .announcement,
+    .announcement>.before,
+    .announcement>.after {
+        display: flex;
+        align-items: center;
+        white-space: nowrap; /* Teks tidak terputus */
+        padding: 0 50px;
+    }
+    .announcement {
+        animation: slideIn 15s linear infinite; /* Animasi berjalan secara berulang */
+    }
+
+    .announcement>.before,
+    .announcement>.after {
+        position: absolute;
+        padding: 0 50px;
+    }
+
+    .announcement .before {
+        right: 100%;
+    }
+    .announcement .after {
+        left: 100%;
+    }
+
+    .announcement i.fa-bell {
+        margin-right: 10px;
+        font-size: 24px;
+        color: #333;
+    }
+
+    .announcement-text {
+        color: #333;
+        font-size: 18px;
+        text-transform: uppercase;
+    }
+
+    @keyframes  slideIn {
+        0% {
+            transform: translateX(200px);
+        }
+        100% {
+            transform: translateX(calc(-100% + 200px));
+        }
+    }
+
+    /*data pinjaman css*/
+
+    .dashboard {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        width: 100%;
+        margin: 0 auto;
+        max-width: 1200px;
+        padding: 0 15px;
+    }
+
+    .card {
+        background-color: #edf9f0;
+        border-radius: 20px;
+        padding: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        min-height: 240px; /* Kartu sama tinggi */
+        transition: transform 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    .card-header {
+        font-size: 1rem;
+        color: #43a047;
+        font-weight: bold;
+    }
+
+    .card-value {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #000;
+        margin-top: 5px;
+    }
+
+    .card-description {
+        color: #666;
+        font-size: 0.9rem;
+        margin-top: 5px;
+    }
+
+    .icon {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+
+    .orange { color: #ff7043; }
+    .green { color: #43a047; }
+    .yellow { color: #fdd835; }
+    .blue { color: #1e88e5; }
+    .purple { color: #8e24aa; }
+    .red { color: #e53935; }
+
+    /* Tablet */
+    @media (max-width: 1024px) {
+        .dashboard {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+
+        .card {
+            min-height: 220px;
+        }
+    }
+
+    /* Mobile */
+    @media (max-width: 768px) {
+        .dashboard {
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+
+        .card {
+            padding: 16px;
+            min-height: 200px;
+        }
+
+        .icon {
+            font-size: 1.8rem;
+        }
+
+        .card-header {
+            font-size: 0.95rem;
+        }
+
+        .card-value {
+            font-size: 1.3rem;
+        }
+    }
+
+    /* Extra small */
+    @media (max-width: 480px) {
+        .card {
+            padding: 14px;
+            min-height: 190px;
+        }
+
+        .icon {
+            font-size: 1.5rem;
+        }
+
+        .card-value {
+            font-size: 1.1rem;
+        }
+
+        .card-header {
+            font-size: 0.85rem;
+        }
+
+        .card-description {
+            font-size: 0.75rem;
+        }
+    }
+
+</style>
+
+<body>
+<!-- Spinner Start -->
+<div id="spinner"
+     class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+    <div class="spinner-grow text-primary" role="status"></div>
+</div>
+<!-- Spinner End -->
+
+<!-- Navbar Start -->
+<nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0 px-4 px-lg-5">
+    <a href="/index" class="navbar-brand d-flex align-items-center">
+        <h2 class="m-0 text-primary"><img class="img-fluid me-1" src="img/logo-AdaModal.png" alt=""
+                                          style="width: 150px;"></h2>
+    </a>
+    <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarCollapse">
+        <div class="navbar-nav ms-auto py-4 py-lg-0">
+            <a href="/index" class="nav-item nav-link active" style="font-family:Roboto;">Beranda</a>
+            <div class="nav-item dropdown">
+                <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                   style="font-family:Roboto;">Tentang Kami</a>
+                <div class="dropdown-menu shadow-sm m-0">
+                    <a href="/aboutus" class="dropdown-item" style="font-family:Roboto;">Tentang Kami</a>
+                    <a href="/teamus" class="dropdown-item" style="font-family:Roboto;">Tim Kami</a>
+                    <a href="/report" class="dropdown-item" style="font-family:Roboto;">Laporan Keuangan</a>
+                    <a href="/term" class="dropdown-item" style="font-family:Roboto;">Syarat & Ketentuan</a>
+                    <a href="/refund" class="dropdown-item" style="font-family:Roboto;">Kebijakan Refund</a>
+                    <a href="/privacy-web" class="dropdown-item" style="font-family:Roboto;">Kebijakan Privasi</a>
+                    <a href="/riplay" class="dropdown-item" style="font-family:Roboto;">RIPLAY</a>
+                </div>
+            </div>
+            <a href="/faq" class="nav-item nav-link" style="font-family:Roboto;">FAQs</a>
+            <div class="nav-item dropdown">
+                <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+                   style="font-family:Roboto;">Melayani</a>
+                <div class="dropdown-menu shadow-sm m-0">
+                    <a href="/contactus" class="dropdown-item" style="font-family:Roboto;">Kontak</a>
+                    <a href="/userlogout" class="dropdown-item" style="font-family:Roboto;">Penghapusan Akun</a>
+                </div>
+            </div>
+        </div>
+        &nbsp;&nbsp;
+        <div>
+            <button type="button" class="btn btn-light tombol tombol-default"
+                    style="border-radius: 50px; font-family:Roboto; background-color:#3ba071; color:#daf4e5;">TKP</button>
+        </div>
+    </div>
+</nav>
+<!-- Navbar End -->
+
+<!-- attention -->
+<div id="myModal" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title">Perhatian!!!</h4>
+            </div>
+            <div class="modal-body alert alert-warning">
+                <p>Waspada Aplikasi AdaModal Palsu, Download Aplikasi AdaModal sekarang hanya di
+                    <a href="https://play.google.com/store/apps/details?id=com.adamodal.fintech" target="_blank">Playstore</a> dan
+                    <a href="https://apps.apple.com/id/app/adamodal/id1589371137" target="_blank">App Store</a>, bukan di
+                    tempat lain !</p>
+                <p>Dan Kunjungi instagram kami hanya di
+                    <a href="https://www.instagram.com/adamodal.co.id" target="_blank">adamodal.co.id</a>.</p>
+
+            </div>
+            <div class="modal-footer">
+                <div class="center">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Ok</button>
+                    <a href="https://www.instagram.com/adamodal.co.id" target="_blank"><img
+                                width="48" height="48" src="https://img.icons8.com/fluency/48/instagram-new.png"
+                                alt="instagram-new" /></a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="announcement-container" style="font-family: Arial, sans-serif; margin: 0; padding: 0;">
+    <div class="announcement-wrapper">
+        <div class="announcement">
+            <div class="before">
+                <i class="fas fa-bell"></i>
+                <span class="announcement-text">
+                    Peringatan: "Hati-hati, transaksi ini berisiko tinggi. Anda dapat saja mengalami kerugian atau kehilangan uang. Jangan berutang jika tidak memiliki kemampuan membayar. Pertimbangkan secara bijak sebelum bertransaksi."
+                </span>
+            </div>
+            <i class="fas fa-bell"></i>
+            <span class="announcement-text">
+                Peringatan: "Hati-hati, transaksi ini berisiko tinggi. Anda dapat saja mengalami kerugian atau kehilangan uang. Jangan berutang jika tidak memiliki kemampuan membayar. Pertimbangkan secara bijak sebelum bertransaksi."
+            </span>
+            <div class="after">
+                <i class="fas fa-bell"></i>
+                <span class="announcement-text">
+                    Peringatan: "Hati-hati, transaksi ini berisiko tinggi. Anda dapat saja mengalami kerugian atau kehilangan uang. Jangan berutang jika tidak memiliki kemampuan membayar. Pertimbangkan secara bijak sebelum bertransaksi."
+                </span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Header Start -->
+<div class="container-fluid hero-header bg-light py-5 mb-5">
+    <div class="container py-5">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 mb-3 animated slideInDown" style="font-family:Roboto; font-size:40pt">Jadikan
+                    Hidup Lebih Baik Bersama AdaModal</h1>
+                <p class="animated slideInDown" style="font-family:Roboto; font-size:12pt"><b>AdaModal adalah
+                        perusahaan Financial Technology yang bergerak di bidang</b> &nbsp;Layanan Pendanaan Bersama
+                    Berbasis Teknologi Informasi ( LPBBTI ) , yang akan memberikan kemudahan dalam peminjaman dan
+                    keamanan bagi para pengguna aplikasi Adamodal.</p>
+                <div style="text-align: center;">
+                    <a href="https://play.google.com/store/apps/details?id=com.adamodal.fintech" target="_blank">
+                        <img class="img-fluid" src="img/google-play.png" alt="" width="45%;">
+                    </a>
+                    <a href="https://apps.apple.com/id/app/adamodal/id1589371137" target="_blank">
+                        <img class="img-fluid" src="img/app-store.png" alt="" width="45%">
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6 animated fadeIn">
+                <img class="animated pulse infinite" style="animation-duration: 3s;" src="img/rupiah.png" alt="">
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Header End -->
+
+<!-- About Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                <img class="img-fluid" src="img/indonesian-rupiah.png" alt="">
+            </div>
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="h-100">
+                    <h1 class="display-6" style="font-family:Roboto;">Tentang Kami</h1>
+                    <p class="text-primary fs-5 mb-4" style="font-family:Roboto; font-size:12pt">Platform AdaModal
+                        Paling Tepercaya</p>
+                    <p style="font-family:Roboto; font-size:12pt">AdaModal adalah Platform yang menghubungkan
+                        Pemberi Pinjaman dan Peminjam. platform kami telah terdaftar dan diawasi oleh OJK.
+                    </p>
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="fa fa-check bg-light text-primary btn-sm-square rounded-circle me-3 fw-bold"></i>
+                        <span style="font-family:Roboto; font-size:12pt">Berizin dan diawasi oleh OJK</span>
+                    </div>
+                    <div class="d-flex align-items-center mb-2">
+                        <i class="fa fa-check bg-light text-primary btn-sm-square rounded-circle me-3 fw-bold"></i>
+                        <span style="font-family:Roboto; font-size:12pt">Terdaftar AFPI.</span>
+                    </div>
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="fa fa-check bg-light text-primary btn-sm-square rounded-circle me-3 fw-bold"></i>
+                        <span style="font-family:Roboto; font-size:12pt">Tersertifikasi ISO27001:2022</span>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.adamodal.fintech"
+                       target="_blank"><img src="/img/google-play.png" width="45%"></img></a>
+                    <a href="https://apps.apple.com/id/app/adamodal/id1589371137" target="_blank">
+                        <img class="img-fluid" src="/img/app-store.png" alt="" width="45%">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+
+
+
+        <!-- Facts Start -->
+<div class="container-fluid hero-header bg-light py-5 mb-5">
+    <div class="container py-5">
+        <div class="row no-gutters">
+
+            <div class="section-heading" style="display: flex; justify-content: center;">
+                <br>
+                <h2><span>Data Pinjaman AdaModal Per 09 August 2026</span></h2>
+                <br><br><br>
+            </div>
+            <p class="text-center mb-4" style="color:#135135">Terus berkembang dari waktu ke waktu,<br>
+                Adamodal selaras dengan perkembangan satu demi satu bisnis yang kami bantu.</p>
+            <br><br><br><br><br>
+            <div class="dashboard">
+                <div class="card">
+                    <div class="icon orange fa-solid fa-money-bill" style="font-size: 50px"></div>
+                    <div class="card-value">Rp920.723.340.400</div>
+                    <div class="card-header">Total Akumulasi Pinjaman Sejak Berdiri</div>
+                </div>
+                <div class="card">
+                    <div class="icon green fa-solid fa-chart-column" style="font-size: 50px;"></div>
+                    <div class="card-value">Rp76.691.799.900</div>
+                    <div class="card-header">Total Akumulasi Pinjaman Tahun Ini</div>
+                </div>
+                <div class="card">
+                    <div class="icon blue fa-solid fa-briefcase" style="font-size: 50px;"></div>
+                    <div class="card-value">Rp21.398.835.400</div>
+                    <div class="card-header">Total Outstanding Pinjaman</div>
+                </div>
+                <div class="card">
+                    <div class="icon green fa-brands fa-deezer" style="font-size: 50px"></div>
+                    <div style="font-weight: bold; color: #0a0a0a; font-size: 10pt">Konsumtif : 0.3% /Hari</div>
+                    <p style="font-weight: bold; color: #0a0a0a; font-size: 10pt;">Produktif : 0.1% /Hari</p>
+                    <div class="card-header">Total Bunga</div>
+                </div>
+                <div class="card">
+                    <div class="icon blue fa-solid fa-coins" style="font-size: 50px"></div>
+                    <div class="card-value">1</div>
+                    <div class="card-header">Jumlah Akumulasi Borrower(Institusi).</div>
+                </div>
+                <div class="card">
+                    <div class="icon orange fa-solid fa-grip" style="font-size: 50px"></div>
+                    <div class="card-value">0</div>
+                    <div class="card-header">Jumlah Borrower Aktif (Institusi).</div>
+                </div>
+                <div class="card">
+                    <div class="icon blue fa-solid fa-users" style="font-size: 50px"></div>
+                    <div class="card-value">825.395</div>
+                    <div class="card-header">Jumlah Akumulasi Borrower (Individu).</div>
+                </div>
+                <div class="card">
+                    <div class="icon orange fa-regular fa-rectangle-list" style="font-size: 50px"></div>
+                    <div class="card-value">459.164</div>
+                    <div class="card-header">Jumlah Unique Borrower</div>
+                </div>
+                <div class="card">
+                    <div class="icon green fa-solid fa-layer-group" style="font-size: 50px"></div>
+                    <div class="card-value">21.437</div>
+                    <div class="card-header">Jumlah Borrower Aktif (Individu).</div>
+                </div>
+                <div class="card">
+                    <div class="icon green fa-regular fa-calendar-days" style="font-size: 50px"></div>
+                    <div style="font-size: 10pt; font-weight: bold; color: #0a0a0a">Konsumtif : 14 Hari - 21 Hari</div>
+                    <p style="font-size: 10pt; font-weight: bold; color: #0a0a0a">Produktif : 90 Hari - 180 Hari</p>
+                    <div class="card-header">Jangka Waktu</div>
+                </div>
+                <div class="card">
+                    <div class="icon blue fa-solid fa-building" style="font-size: 50px"></div>
+                    <div class="card-value">5</div>
+                    <div class="card-header">Jumlah Lender Aktif</div>
+                </div>
+                <div class="card">
+                    <div class="icon orange fa-solid fa-money-check" style="font-size: 50px"></div>
+                    <div style="font-size: 10pt; color: #0a0a0a; font-weight: bold">Konsumtif : 1 Kali Pembayaran</div>
+                    <p style="font-size: 10pt; color: #0a0a0a; font-weight: bold">Produktif : Dicicil selama jangka waktu pinjaman</p>
+                    <div class="card-header">Termin Pembayaran</div>
+                </div>
+            </div>
+        </div>
+        <br><br><br><br>
+    </div>
+</div>
+<!-- Facts End -->
+
+<!-- Features Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+            <h1 class="display-6" style="font-family:Roboto;">Mengapa Kami!</h1>
+        </div>
+        <br><br>
+        <div class="row g-5">
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="d-flex align-items-start">
+                    <i class="fas fa-thumbs-up fa-3x" style="color:#3ba071"></i>
+                    <div class="ps-4">
+                        <h5 class="mb-3" style="font-family:Roboto;">Cepat</h5>
+                        <span style="font-family:Roboto;">AdaModal memberikan proses pendanaan dengan alur yang ringkas, responsif, dan mendukung kebutuhan pengguna secara optimal.</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="d-flex align-items-start">
+                    <i class="fas fa-user-clock fa-3x" style="color:#3ba071"></i>
+                    <div class="ps-4">
+                        <h5 class="mb-3" style="font-family:Roboto;">Return yang Atraktif</h5>
+                        <span style="font-family:Roboto;">Pendanaan memberikan nilai pengembalian yang menarik dengan proses yang jelas dan terpercaya.</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="d-flex align-items-start">
+                    <i class="fas fa-comment-dots fa-3x" style="color:#3ba071"></i>
+                    <div class="ps-4">
+                        <h5 class="mb-3" style="font-family:Roboto;">Risiko Terukur</h5>
+                        <span style="font-family:Roboto;">Setiap pengajuan pendanaan melalui proses analisis menyeluruh guna menjaga kualitas dan kelayakan pendanaan.</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="d-flex align-items-start">
+                    <i class="fas fa-users fa-3x" style="color:#3ba071"></i>
+                    <div class="ps-4">
+                        <h5 class="mb-3" style="font-family:Roboto;">Profesional</h5>
+                        <span style="font-family:Roboto;">AdaModal didukung oleh tim yang memiliki pengalaman, kompetensi, dan komitmen dalam memberikan layanan pendanaan.</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="d-flex align-items-start">
+                    <i class="fas fa-handshake fa-3x" style="color:#3ba071"></i>
+                    <div class="ps-4">
+                        <h5 class="mb-3" style="font-family:Roboto;">Mudah Entry</h5>
+                        <span style="font-family:Roboto;">Proses pengajuan dilakukan secara sederhana, praktis, dan 100% online sehingga memudahkan pengguna dalam mengakses layanan</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="d-flex align-items-start">
+                    <i class="fas fa-check fa-3x" style="color:#3ba071"></i>
+                    <div class="ps-4 ">
+                        <h5 class="mb-3" style="font-family:Roboto;">Suku Bunga Rendah</h5>
+                        <span style="font-family:Roboto;">Skema pembiayaan diberikan dengan bunga yang ringan dan disesuaikan dengan kebutuhan pendanaan.</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="d-flex align-items-start">
+                    <i class="far fa-smile fa-4x" style="color:#3ba071"></i>
+                    <div class="ps-4">
+                        <h5 class="mb-3" style="font-family:Roboto;">Solusi Baik</h5>
+                        <span style="font-family:Roboto;">Kami memberikan dukungan pendanaan yang membantu berbagai kebutuhan finansial secara aman dan nyaman.</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="d-flex align-items-start">
+                    <i class="fab fa-gratipay fa-4x" style="color:#3ba071"></i>
+                    <div class="ps-4">
+                        <h5 class="mb-3" style="font-family:Roboto;">Pelayanan Maksimal</h5>
+                        <span style="font-family:Roboto;">Kami memberikan pelayanan dengan respon yang cepat, komunikasi yang baik, dan pendampingan pada setiap proses layanan.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Features End -->
+
+<!-- Roadmap Start -->
+<div class="container-fluid hero-header bg-light py-5 mb-5">
+    <div class="row g-5 col-md-12">
+        <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+            <h1 class="display-6" style="font-family:Roboto;">Sejarah Perusahaan</h1>
+            <p class="fs-5 mb-5" style="font-family:Roboto;">Perjalanan Kami</p>
+        </div>
+        <div class="owl-carousel roadmap-carousel wow fadeInUp" data-wow-delay="0.1s">
+            <div class="roadmap-item">
+                <div class="roadmap-point"><span></span></div>
+                <h5 style="font-family:Roboto;">12 April 2019</h5>
+                <span style="font-family:Roboto;">Berdirinya PT.Solid Fintek Indonesia (AdaModal)</span>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-point"><span></span></div>
+                <h5 style="font-family:Roboto;">30 Oktober 2019</h5>
+                <span style="font-family:Roboto;">Terdaftar di OJK</span>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-point"><span></span></div>
+                <h5 style="font-family:Roboto;">Tahun 2019</h5>
+                <span style="font-family:Roboto;">Telah menjadi anggota AFPI sejak 2019</span>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-point"><span></span></div>
+                <h5 style="font-family:Roboto;">03 December 2020</h5>
+                <span style="font-family:Roboto;">Tersertifikasi ISO27001:2013</span>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-point"><span></span></div>
+                <h5 style="font-family:Roboto;">20 April 2021</h5>
+                <span style="font-family:Roboto;">Tanda terdaftar Penyelenggara Sistem Elektronik di
+                        Kemkominfo</span>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-point"><span></span></div>
+                <h5 style="font-family:Roboto;">08 September 2021</h5>
+                <span style="font-family:Roboto;">Berizin OJK</span>
+            </div>
+            <div class="roadmap-item">
+                <div class="roadmap-point"><span></span></div>
+                <h5 style="font-family:Roboto;">13 Desember 2024</h5>
+                <span style="font-family:Roboto;">Tersertifikasi ISO27001:2022</span>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Roadmap End -->
+
+<!-- Footer Start -->
+<br>
+<div class="container-xxl py-5" data-wow-delay="0.1s">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-3 col-md-6">
+                <h6 class="mb-4" style="font-family:Roboto;">Alamat Kantor Pusat</h6>
+                <p style="font-family:Roboto;"><i class="fa fa-map-marker-alt me-3"></i>PERWATA TOWER Lt.2 - CBD
+                    Pluit Jl. Pluit Selatan Raya Kav 1 RT. 21/RW. 08 Penjaringan, RT.23/RW.8, Pluit, Kec.
+                    Penjaringan, Jkt Utara, Daerah Khusus Ibukota Jakarta 14440</p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h6 class="mb-4" style="font-family:Roboto;">Alamat Pusat Pelayanan dan Pengaduan</h6>
+                <p style="font-family:Roboto;"><i class="fa fa-map-marker-alt me-3"></i>Komplek Green Lake City,
+                    Rukan Great Wall Blok B no.27 Kel. Gondrong, Kec.Cipondoh, Kota Tanggerang, Provinsi Banten,
+                    15147</p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h6 class="mb-4" style="font-family:Roboto;">Hubungi Kami</h6>
+                <p><i class="fa fa-phone-alt me-3"></i> 021-31196780</p>
+                <p><i class="fa-regular fa-calendar-days me-3"></i> Senin - Sabtu: 08.30 - 17.30</p>
+                <p><i class="fa fa-envelope me-3"></i> help@adamodal.co.id</p>
+                <p><i class="fa-solid fa-user-clock me-3"></i>Layanan Pengaduan Tersedia 24 Jam</p>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h6 class="mb-4" style="font-family:Roboto;">Kunjungi</h6>
+                <div class="d-flex">
+                    <a href="https://www.instagram.com/adamodal.co.id" target="_blank"><img
+                                width="48" height="48" src="https://img.icons8.com/fluency/48/instagram-new.png"
+                                alt="instagram-new" /></a>
+                    <a href="https://www.linkedin.com/company/pt-solid-fintek-indonesia-adamodal-p2p-lending/"
+                       target="_blank"><img width="48" height="48"
+                                            src="https://img.icons8.com/fluency/48/linkedin.png" alt="linkedin" /></a>
+                </div>
+            </div>
+        </div>
+        <br><br>
+        <div class="row g-5">
+            <div class="col-lg-3 col-md-6">
+                <h6 class="mb-4" style="font-family:Roboto;">Anggota dari:</h6>
+                <a href="https://afpi.or.id/profilemember/AdaModal" target="_blank"><img src="img/afpi-2.png"
+                                                                                         width="55%"></a>
+                <img src="img/Afpi.png" width="40%">
+                <img src="/img/fintexh-indonesia.png" id="aftech-logo" />
+                <style type="text/css">
+                    #aftech-logo {
+                        object-fit: cover;
+                        width: 10vw;
+                        height: 6vw;
+                    }
+                    @media  screen and (max-width: 767px) {
+                        #aftech-logo {
+                            width: 40vw;
+                            height: 24vw;
+                        }
+                    }
+                </style>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h6 class="mb-4" style="font-family:Roboto;">Berizin dan diawasi oleh OJK</h6>
+                <a href="https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/Penyelenggara%20Fintech%20Lending%20Berizin%20per%205%20Januari%202023.pdf"
+                   target="_blank"><img src="img/logo-ojk.png" width="85%"></a>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h6 class="mb-4" style="font-family:Roboto;">Dapatkan di:</h6>
+                <div>
+                    <a href="https://play.google.com/store/apps/details?id=com.adamodal.fintech"
+                       target="_blank"><img src="img/google-play.png" width="55%"></img></a>
+                </div>
+                <div style="margin-top: 5px">
+                    <a href="https://apps.apple.com/id/app/adamodal/id1589371137" target="_blank">
+                        <img class="img-fluid" src="img/app-store.png" alt="" width="55%">
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <h6 style="font-family:Roboto;" class="mb-4">Tersertifikasi:</h6>
+                <div class="d-flex">
+                    <img src="img/ISO-27001.jpg" width="30%" height="30%">
+                    <img src="img/kan2.png" width="35%"></img>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- Footer End -->
+
+<!-- Disclaimer -->
+<div class="container-fluid bg-light footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s" style="text-align:justify;">
+    <div class="container">
+        <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+            <h2 class="text-primary fs-5 mb-5"><span style="font-family:Roboto; color:#3ba071;">Disclaimer</span>
+            </h2>
+        </div>
+        <div class="row content">
+            <div class="col-lg-6 pt-4 pt-lg-0">
+                <p style="font-size: 11px; font-family:Roboto;">
+                    1. Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara
+                    Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan
+                    tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+                </p>
+                <p style="font-size: 11px; font-family:Roboto;">
+                    2. Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga
+                    atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.
+                </p>
+                <p style="font-size: 11px; font-family:Roboto;">
+                    3. Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau
+                    Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data
+                    pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk
+                    smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen
+                    elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan
+                    memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang
+                    bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+                </p>
+                <p style="font-size: 11px; font-family:Roboto;">
+                    4. Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan
+                    untuk tidak menggunakan layanan ini.
+                </p>
+                <p style="font-size: 11px; font-family:Roboto;">
+                    5. Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai
+                    dengan kemampuan dalam melunasi pinjaman.
+                </p>
+                <p style="font-size: 11px; font-family:Roboto;">
+                    6. Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas
+                    di media sosial.
+                </p>
+                <p style="font-size: 11px; font-family:Roboto;">
+                    7. Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi
+                    Pinjaman atau Penerima Pinjaman.
+                </p>
+                <p style="font-size: 11px; font-family:Roboto;">
+                    8. Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap
+                    pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman
+                    (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan
+                    perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi
+                    Pinjaman dan/atau Penerima Pinjaman.
+                </p>
+            </div>
+            <div class="col-lg-6 pt-4 pt-lg-0">
+                <p style="font-size: 11px; font-family:Roboto;">
+                    9. Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam
+                    meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman
+                    wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan
+                    berdasarkan Peraturan Otoritas Jasa Keuangan NOMOR 10 /POJK.05/2022 TENTANG LAYANAN PENDANAAN
+                    BERSAMA BERBASIS TEKNOLOGI INFORMASI.
+                </p>
+                <p style="font-size: 11px; font-family:Roboto;">
+                    10. PT.SOLID FINTEK INDONESIA merupakan badan hukum yang didirikan berdasarkan Hukum Republik
+                    Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa
+                    Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan interfacing sebagai penghubung pihak
+                    yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu,
+                    organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak
+                    menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs
+                    ini.
+                </p>
+                <p style="font-size: 11px; font-family:Roboto;">
+                    11. Isi dan materi yang tersedia pada situs AdaModal/WEBSITE dimaksudkan untuk memberikan
+                    informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun
+                    rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya.
+                    Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.
+                </p>
+                <p style="font-size: 11px; font-family:Roboto;">
+                    12. Pendanaan dan pinjaman yang ditempatkan di rekening AdaModal adalah tidak dan tidak akan
+                    dianggap sebagai simpanan yang diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan
+                    Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai,
+                    Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap
+                    gangguan atau masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya
+                    persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.</p>
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- Disclaimer End -->
+
+    <!-- copyright -->
+    <div class="container">
+        <div class="row">
+            <div style="font-size: 10px; font-family:Roboto;" class="text-center">
+                <br>
+                &copy; <a href="#" style="font-size: 11px; font-family:Roboto;">2022 PT.SOLID FINTEK INDONESIA
+                    (AdaModal)</a>, © All Right Reserved.
+            </div>
+        </div>
+    </div>
+</div>
+<!-- copyright end -->
+
+<a href="tel:021-31196780" class="fa-3x" style="position: fixed; right: 0%; bottom: 14%;"><img
+            src="img/orang-telepon.png" style="height: 90px; width: 90px;"></a>
+<a href="https://www.instagram.com/adamodal.co.id" target="_blank" class="fa-3x"
+   style="position: fixed; right: 0%; height: 1%; bottom: 13%;"><img style="height: 90px; width: 90px;"
+                                                                     src="https://img.icons8.com/fluency/48/instagram-new.png" alt="instagram-new" /></a>
+
+<!-- <a href="mailto:webmaster@example.com" class="fa-1x" style="position: fixed; right: 90px; bottom: 80px; height: 1px; width: 1px;"><img src="img/whatsapp.png" style="height: 60px; width: 60px;"></a> -->
+
+<!-- <button class="btn-lg-square rounded-circle" style="background-color:#3ba071; border-style: none; position: fixed; bottom: 23px; right: 28px; height: 60px; ;width: 60px; cursor: pointer; opacity: 0.8; color:#daf4e5;" onclick="openForm()"><i class="fas fa-comments fa-2x"></i></button>
+
+<div class="chat-popup" id="myForm">
+<form action="#" class="form-container">
+
+            <div class="col-md-3 m-0 chat-main">
+                <div class="row">
+                    <div class="col-md-12  chat-content p-0 bg-white border border-top-0">
+                    <div class="col-md-12 rounded-top p-2">
+                        <div class="row" style="border-radius: 300px;">
+                            <div class="col-md-2 image">
+                                <img src="http://nicesnippets.com/demo/man01.png" class="rounded">
+                            </div>
+                            <div class="col-md-7 user-detail pt-2">
+                                <h6 class="pt-1">AdaModal</h6>
+                                <i class="fa fa-circle active ml-1" aria-hidden="true"></i>
+                            </div>
+                            <div class="col-md-3 options text-right pt-2">
+                            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                <i class="fa fa-times hide-chat-box" onclick="closeForm()"></i>
+                            </div>
+                        </div>
+                    </div>
+                        <ul class="pl-3 pr-3 pt-1 mb-1" style="border-radius: 4%;">
+                            <li class="p-2 mb-1 text-white" style="border-radius: 4%; background-color: #3ba071 !important;">
+                                <span class="float-right time text-white">12:10</span>
+                                <p class="m-0">Good Morning.</p>
+                            </li>
+                            <li class="p-2 mb-1 " style="border-radius: 4%;">
+                                <p class="m-0">Hi. Good Morning.</p>
+                            </li><hr>
+                        </ul>
+                        <p class="text-center mb-2 sender font-italic">AdaModal</p>
+                        <div class="msg-box p-2">
+                            <div class="row">
+                                <div class="col-md-9">
+                                    <input type="text" class="form-control" style="height:60px;" placeholder="message ...">
+                                </div>
+                                <div class="col-md-3 pl-1" >
+                                    <button class="btn btn-success" style="border-radius: 4%; background-color: #3ba071 !important;">Send</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+</form>
+</div> -->
+<!-- live chat end -->
+
+<!-- JavaScript Libraries -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://adamodal.co.id/lib/wow/wow.min.js"></script>
+<script src="https://adamodal.co.id/lib/easing/easing.min.js"></script>
+<script src="https://adamodal.co.id/lib/waypoints/waypoints.min.js"></script>
+<script src="https://adamodal.co.id/lib/owlcarousel/owl.carousel.min.js"></script>
+<script src="https://adamodal.co.id/lib/counterup/counterup.min.js"></script>
+
+<!-- Template Javascript -->
+<script src="https://adamodal.co.id/js2/main.js"></script>
+<script>
+    function openForm() {
+        document.getElementById("myForm").style.display = "block";
+    }
+
+    function closeForm() {
+        document.getElementById("myForm").style.display = "none";
+    }
+</script>
+<script>
+    $(document).ready(function() {
+        $("#myModal").modal('show');
+    });
+</script>
+
+<script type="text/javascript">
+    var _homeData = {"beginning_lender_num":5,"beginning_borrower_num":"459164","beginning_loan_num":"825395","beginning_loan_amount":"920723340400","this_year_lender_num":"5","this_year_borrower_num":"46611","this_year_loan_num":"67268","this_year_loan_amount":"76691799900","outstanding_loan_num":"21437","outstanding_loan_amount":"21398835400","current_lender_num":5,"max_disburse_time":"2026-08-09 23:59:59"};
+</script>
+</body>
+
+</html>

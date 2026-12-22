@@ -1,0 +1,1007 @@
+	<!doctype html>
+<html lang="en-us">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:url" content="https://avantee.co.id/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Avantee" />
+    <meta property="og:title" content="Avantee | Fintech P2P Layanan Penyedia Dana dan Modal" />
+    <meta property="og:description" content="Avantee, platform fintech P2P yang menawarkan solusi inovatif penyedia dana dan modal. Kami menghubungkan penyedia dana dengan penerima dana." />
+    <meta property="og:image" content="https://avantee.co.id/assets/images/logo.png" />
+    <meta name="Description" CONTENT="Avantee, platform fintech P2P yang menawarkan solusi inovatif penyedia dana dan modal. Kami menghubungkan penyedia dana dengan penerima dana.">
+    <meta name="Keywords " CONTENT="avantee, avantee.co.id, p2p, lending, pinjaman, bunga, menguntungkan, proses, cepat, investasi, peminjam, investor, borrower, jakarta, indonesia, ukm, bisnis, terpercaya, diandalkan, pendanaan">
+    <meta name="google-site-verification" content="m0Cnu3h6cOym-69vHBXYiDgAPM_KZQT-EsZX2trW5a8" />
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2E9947">
+    <meta name="msapplication-navbutton-color" content="#2E9947">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#2E9947">
+
+    <title>Avantee | Fintech P2P Layanan Penyedia Dana dan Modal</title>
+    <link rel="shortcut icon" type="image/x-icon" href="https://avantee.co.id/assets/images/icon.png?v=1" />
+    <link href="https://avantee.co.id/assets/plugins/sweetalert2/css/sweetalert2.min.css" rel="stylesheet">
+    <link type="text/css" rel="stylesheet" href="https://avantee.co.id/assets/css/font-awesome.min.css">
+    <link href="https://avantee.co.id/assets/plugins/owlcarousel2/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="https://avantee.co.id/assets/newfonts/iconsfont/css/iconsfont.css" rel="stylesheet" />
+    <link type="text/css" rel="stylesheet" href="https://avantee.co.id/assets/style/avtstyle_new.css" />
+    <link type="text/css" rel="stylesheet" href="https://avantee.co.id/assets/style/avtstyle_new_v2.css?v=20251206092912" />
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;700&family=Lato:wght@300;400;700&family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+    <link type="text/css" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.4.1/jquery.fancybox.min.css" />
+    <script type="text/javascript">
+        var baseurl = 'https://avantee.co.id/';
+    </script>
+    <script type='application/ld+json'>
+        {
+            "@context": "http://schema.org",
+            "@type": "Organization",
+            "name": "Avantee",
+            "url": "https://avantee.co.id",
+            "logo": "https://avantee.co.id/assets/images/logo.png",
+            "contactPoint": [{
+                "@type": "ContactPoint",
+                "telephone": "+6221 5738288",
+                "contactType": "customer service"
+            }]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "http://schema.org",
+            "@type": "Person",
+            "name": "Avantee",
+            "url": "https://avantee.co.id/",
+            "sameAs": [
+                "https://www.facebook.com/avantee.id",
+                "https://www.linkedin.com/company/avantee-p2p-indonesia",
+                "https://www.instagram.com/avantee.id"
+            ]
+        }
+    </script>
+    <noscript>
+        <style>
+            body * {
+                display: none;
+            }
+
+            h1 {
+                display: block;
+                text-align: center;
+            }
+        </style>
+        <h1>JavaScript is not enabled, please check your browser settings.</h1>
+    </noscript>
+</head>
+
+<body>
+    <div id="preloader">
+        <div class="load-img">
+            <img src="https://avantee.co.id/assets/images/logo-loading.png">
+        </div>
+        <div class="preloader--bounce">
+            <span class="line line-1"></span>
+            <span class="line line-2"></span>
+            <span class="line line-3"></span>
+            <span class="line line-4"></span>
+            <span class="line line-5"></span>
+            <span class="line line-6"></span>
+            <span class="line line-7"></span>
+            <span class="line line-8"></span>
+            <div class="load">Loading</div>
+        </div>
+    </div>
+
+    <div id="background">
+        <div id="responsive-menu">
+            <div id="list-responsive">
+                <a href="https://avantee.co.id/investasi">Pendanaan</a>
+                <a href="https://avantee.co.id/pinjaman">Peminjaman</a>
+                <a href="https://dana-gajian.avantee.co.id/" target="_blank">#DuluanGajian</a>
+                <a href="https://avantee.co.id/tentang-kami">Tentang Kami</a>
+                <a href="https://avantee.co.id/informasi">Informasi</a>
+            </div>
+
+            <div class="row" style="text-align: center;padding-top: 50px;">
+                                    <a class="col-xs-12" href="https://avantee.co.id/register">
+                        <button class="btn-primary-responsive">Daftar</button>
+                    </a>
+                    <a class="col-xs-12" href="https://avantee.co.id/login">
+                        <button class="btn-secondary-responsive" style="margin-bottom: 20px;">Masuk</button>
+                    </a>
+                            </div>
+        </div>
+    </div>
+
+    <div id="nav-responsive">
+        <div style="display:flex;justify-content: space-between;align-items: center;">
+            <div style="align-self:center;padding: 33px 20px;" id="icon-bar">
+                <a href="javascript:void(0);" class="icon">
+                    <img src="https://avantee.co.id/assets/images/bar-menu.png" />
+                </a>
+            </div>
+            <div style="align-self:center;">
+                <a href="https://avantee.co.id/">
+                    <img src="https://avantee.co.id//assets/images/logo.png" alt="Logo Avantee" style="width: 120px;">
+                </a>
+            </div>
+            <div class="tkb-m">
+                <li id="tkb0-m">
+                    <p id="tkb-info">TKB0 <i class="fa fa-info-circle" aria-hidden="true"></i></p>
+                    <div class="tkb-info-card">
+                        TKB0 adalah ukuran tingkat keberhasilan penyelenggara fintech peer-to-peer (P2P) lending dalam memfasilitasi penyelesaian kewajiban
+                        pinjam meminjam dalam jangka waktu sampai dengan 0 hari terhitung sejak jatuh tempo
+                    </div>
+                    <p class="textPersen">100%</p>
+                </li>
+                <li id="tkb30-m">
+                    <p id="tkb-info">TKB30 <i class="fa fa-info-circle" aria-hidden="true"></i></p>
+                    <div class="tkb-info-card">
+                        TKB30 adalah ukuran tingkat keberhasilan penyelenggara fintech peer-to-peer (P2P) lending dalam memfasilitasi penyelesaian kewajiban
+                        pinjam meminjam dalam jangka waktu sampai dengan 30 hari terhitung sejak jatuh tempo
+                    </div>
+                    <p class="textPersen">37.46%</p>
+                </li>
+                <li id="tkb60-m">
+                    <p id="tkb-info">TKB60 <i class="fa fa-info-circle" aria-hidden="true"></i></p>
+                    <div class="tkb-info-card">
+                        TKB60 adalah ukuran tingkat keberhasilan penyelenggara fintech peer-to-peer (P2P) lending dalam memfasilitasi penyelesaian kewajiban
+                        pinjam meminjam dalam jangka waktu sampai dengan 60 hari terhitung sejak jatuh tempo
+                    </div>
+                    <p class="textPersen">100%</p>
+                </li>
+                <li id="tkb90-m">
+                    <p id="tkb-info">TKB90 <i class="fa fa-info-circle" aria-hidden="true"></i></p>
+                    <div class="tkb-info-card">
+                        TKB90 adalah ukuran tingkat keberhasilan penyelenggara fintech peer-to-peer (P2P) lending dalam memfasilitasi penyelesaian kewajiban
+                        pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo
+                    </div>
+                    <p class="textPersen">62.54%</p>
+                </li>
+            </div>
+        </div>
+        <div style="display: flex;justify-content: center;align-items: center;">
+                                </div>
+    </div>
+
+    <nav class="navbar navbar-expand  navbar-light navbarAvantee navbarDesktop fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="https://avantee.co.id/">
+                <img src="https://avantee.co.id//assets/images/logo.png" alt="Logo Avantee">
+            </a>
+
+            <div class="navbarCollapse collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbarNav navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="navLink nav-link dropdown-toggle" href="Javascript:void(0)" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Pendanaan
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="navLink dropdown-item" href="https://avantee.co.id/investasi">Pemberi Dana</a></li>
+                            <li><a class="navLink dropdown-item" href="https://avantee.co.id/pinjaman">Penerima Dana</a></li>
+                        </ul>
+                    </li>
+                    <li class=" nav-item">
+                        <a class="navLink nav-link" aria-current="page" href="https://dana-gajian.avantee.co.id/" target="_blank">#DuluanGajian</a>
+                    </li>
+                    <li class=" nav-item">
+                        <a class="navLink nav-link" aria-current="page" href="https://avantee.co.id/tentang-kami">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="navLink nav-link" aria-current="page" href="https://avantee.co.id/faq">Informasi</a>
+                    </li>
+                </ul>
+                <ul class="boxGroup navbar-nav">
+                                            <li>
+                            <a href="https://avantee.co.id/login">
+                                <button class="btnAvt btnGreenPrimaryOutline">Masuk</button>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://avantee.co.id/register">
+                                <button class="btnAvt btnGreenPrimary">Daftar</button>
+                            </a>
+                        </li>
+                                        <div class="tkb">
+                        <li id="tkb0">
+                            <p id="tkb-info">TKB0 <i class="fa fa-info-circle" aria-hidden="true"></i></p>
+                            <div class="tkb-info-card">
+                                TKB0 adalah ukuran tingkat keberhasilan penyelenggara fintech peer-to-peer (P2P) lending dalam memfasilitasi penyelesaian kewajiban
+                                pinjam meminjam dalam jangka waktu sampai dengan 0 hari terhitung sejak jatuh tempo
+                            </div>
+                            <p class="textPersen">100%</p>
+                        </li>
+                        <li id="tkb30">
+                            <p id="tkb-info">TKB30 <i class="fa fa-info-circle" aria-hidden="true"></i></p>
+                            <div class="tkb-info-card">
+                                TKB30 adalah ukuran tingkat keberhasilan penyelenggara fintech peer-to-peer (P2P) lending dalam memfasilitasi penyelesaian kewajiban
+                                pinjam meminjam dalam jangka waktu sampai dengan 30 hari terhitung sejak jatuh tempo
+                            </div>
+                            <p class="textPersen">37.46%</p>
+                        </li>
+                        <li id="tkb60">
+                            <p id="tkb-info">TKB60 <i class="fa fa-info-circle" aria-hidden="true"></i></p>
+                            <div class="tkb-info-card">
+                                TKB60 adalah ukuran tingkat keberhasilan penyelenggara fintech peer-to-peer (P2P) lending dalam memfasilitasi penyelesaian kewajiban
+                                pinjam meminjam dalam jangka waktu sampai dengan 60 hari terhitung sejak jatuh tempo
+                            </div>
+                            <p class="textPersen">100%</p>
+                        </li>
+                        <li id="tkb90">
+                            <p id="tkb-info">TKB90 <i class="fa fa-info-circle" aria-hidden="true"></i></p>
+                            <div class="tkb-info-card">
+                                TKB90 adalah ukuran tingkat keberhasilan penyelenggara fintech peer-to-peer (P2P) lending dalam memfasilitasi penyelesaian kewajiban
+                                pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo
+                            </div>
+                            <p class="textPersen">62.54%</p>
+                        </li>
+                    </div>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<section class="frontPageSlider front-page-slider">
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carouselItem carousel-item active">
+                <img src="https://avantee.co.id/assets/images/next/container/pages/home/front-page-slider/banner-new/Frontpage-min.png" alt="">
+                <img class="img-mobile" src="https://avantee.co.id/assets/images/next/container/pages/home/front-page-slider/banner-new/Frontpagephone-min.png" alt="">
+                <div class="carousel-caption carouselBoxTextBtn  d-md-block">
+                    <h3><span>Alternatif</span>
+                        Pendanaan UMKM
+                    </h3>
+                    <p>Avantee siap menjadi sarana pendanaan UMKM dengan sistem peer-to-peer</p>
+                    <p>Dukung kemajuan dan kesejahteraan UMKM Indonesia</p>
+                </div>
+            </div>
+            <div class="carouselItem carousel-item">
+                <img src="https://avantee.co.id/assets/images/next/container/pages/home/front-page-slider/banner-new/Frontpage-1-min.png" alt="">
+                <img class="img-mobile" src="https://avantee.co.id/assets/images/next/container/pages/home/front-page-slider/banner-new/Frontpagephone-1-min.png" alt="">
+                <div class="carousel-caption carouselBoxTextBtn  d-md-block">
+                    <h3><span>Alternatif</span>
+                        Pendanaan UMKM
+                    </h3>
+                    <p>Avantee siap menjadi sarana pendanaan UMKM dengan sistem peer-to-peer</p>
+                    <p>Dukung kemajuan dan kesejahteraan UMKM Indonesia</p>
+                </div>
+            </div>
+            <div class="carouselItem carousel-item">
+                <img src="https://avantee.co.id/assets/images/next/container/pages/home/front-page-slider/banner-new/Frontpage-2-min.png" alt="">
+                <img class="img-mobile" src="https://avantee.co.id/assets/images/next/container/pages/home/front-page-slider/banner-new/Frontpagephone-2-min.png" alt="">
+                <div class="carousel-caption carouselBoxTextBtn  d-md-block">
+                    <h3><span>Alternatif</span>
+                        Pendanaan UMKM
+                    </h3>
+                    <p>Avantee siap menjadi sarana pendanaan UMKM dengan sistem peer-to-peer</p>
+                    <p>Dukung kemajuan dan kesejahteraan UMKM Indonesia</p>
+                </div>
+            </div>
+            <div class="carouselItem carousel-item">
+                <img src="https://avantee.co.id/assets/images/next/container/pages/home/front-page-slider/banner-new/Frontpage-3-min.png" alt="">
+                <img class="img-mobile" src="https://avantee.co.id/assets/images/next/container/pages/home/front-page-slider/banner-new/Frontpagephone-3-min.png" alt="">
+                <div class="carousel-caption carouselBoxTextBtn  d-md-block">
+                    <h3><span>Alternatif</span>
+                        Pendanaan UMKM
+                    </h3>
+                    <p>Avantee siap menjadi sarana pendanaan UMKM dengan sistem peer-to-peer</p>
+                    <p>Dukung kemajuan dan kesejahteraan UMKM Indonesia</p>
+                </div>
+            </div>
+            <div class="carouselItem carousel-item">
+                <img src="https://avantee.co.id/assets/images/next/container/pages/home/front-page-slider/banner-new/Frontpage-4-min.png" alt="">
+                <img class="img-mobile" src="https://avantee.co.id/assets/images/next/container/pages/home/front-page-slider/banner-new/Frontpagephone-4-min.png" alt="">
+                <div class="carousel-caption carouselBoxTextBtn  d-md-block">
+                    <h3><span>Alternatif</span>
+                        Pendanaan UMKM
+                    </h3>
+                    <p>Avantee siap menjadi sarana pendanaan UMKM dengan sistem peer-to-peer</p>
+                    <p>Dukung kemajuan dan kesejahteraan UMKM Indonesia</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+<section class="nomor">
+    <div class="container">
+        <div class="boxNomor">
+            <div class="boxNominal">
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="boxInformation">
+                            <h3>
+                                <span>Rp</span>
+                                1,409.88<small>M</small>                            </h3>
+                            <p>Jumlah Pendanaan Tersalurkan Sejak Berdiri</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="boxInformation line">
+                            <h3>
+                                <span>Rp</span>
+                                161.84<small>J</small>                            </h3>
+                            <p>Jumlah Pendanaan Tersalurkan Tahun Berjalan</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="boxInformation lastChild">
+                            <h3>
+                                <span>Rp</span>
+                                173.50<small>J</small>                            </h3>
+                            <p>
+                                Jumlah Pendanaan <br /> Berjalan
+                            </p>
+                        </div>
+                    </div>
+                    </row>
+                </div>
+            </div>
+            <div class="boxAmountBorrower">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="boxInformation">
+                            <h3>3644</h3>
+                            <p>Jumlah Penerima Dana Sejak Berdiri</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="boxInformation lastChild">
+                            <h3>1</h3>
+                            <p>Jumlah Penerima Dana Active</p>
+                        </div>
+                    </div>
+                    </row>
+                </div>
+
+                <div class="row mt-4">
+                    <div class="col-lg-6">
+                        <div class="boxInformation">
+                            <h3>194</h3>
+                            <p>Jumlah Pemberi Dana Sejak Berdiri</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="boxInformation lastChild">
+                            <h3>5</h3>
+                            <p>Jumlah Pemberi Dana Active</p>
+                        </div>
+                    </div>
+                    </row>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="penawaran empty">
+    </section>
+
+<div class="modal fade section-penawaran-modal-box-information" id="loan_detail" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-xl">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title h4 loan_type"></div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <ul class="box-loan-by-publikasi">
+                    <li><span>Kode Pendanaan</span>
+                        <h4 class="loan_no"></h4>
+                    </li>
+                    <li><span>Oleh</span>
+                        <h4 class="borrower_code"></h4>
+                    </li>
+                    <li><span>Batas Publikasi</span>
+                        <h4 class="publikasi_end"></h4>
+                    </li>
+                </ul>
+                <ul class="box-total-pendanaan">
+                    <li><span class="funding"></span></li>
+                    <li><span class="nominal_pinjaman"></span></li>
+                </ul>
+                <ul class="box-progress">
+                    <li>
+                        <div class="progress percent"></div>
+                    </li>
+                </ul>
+                <ul class="box-paragraf">
+                    <li>
+                        <p><span class="deskripsi_peminjam"></span></p>
+                    </li>
+                </ul>
+                <ul class="box-title-pendanaan">
+                    <li>
+                        <h5>Informasi Pendanaan</h5>
+                    </li>
+                </ul>
+                <div class="box-information-pendanaan">
+                    <ul>
+                        <li>
+                            <h6 class="fw-bold">Suku Bunga</h6><span class="invest_bunga"></span>
+                        </li>
+                        <li>
+                            <h6 class="fw-bold">Lokasi</h6><span class="lokasi"></span>
+                        </li>
+                    </ul>
+                    <ul>
+                        <li>
+                            <h6 class="fw-bold">Durasi Pendanaan</h6><span class="jumlah_hari_pinjam"></span>
+                        </li>
+                        <li>
+                            <h6 class="fw-bold">Industri</h6><span class="bussiness_type"></span>
+                        </li>
+                    </ul>
+                    <ul>
+                        <li>
+                            <h6 class="fw-bold">Perkiraan Tanggal Pengembalian Pendanaan</h6><span class="tanggal_lunas"></span>
+                        </li>
+                        <li>
+                            <h6 class="fw-bold">Jaminan Aset Tetap</h6><span class="jaminan_status"></span>
+                        </li>
+                    </ul>
+                </div>
+                                    <div class="box-button">
+                        <a href="https://avantee.co.id/funding" class="btnAvt btnGreenPrimary">Mulai Pendanaan</a>
+                    </div>
+                
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="pemberiDana">
+    <div class=" container">
+        <div class="boxPemberiDana">
+            <div class="image">
+                <img src="https://avantee.co.id/assets/images/next/container/general-section/pemberi-dana/pemberi-dana.svg" alt="Image Pemberi Dana">
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="boxInformation">
+                        <h4>Pemberi Dana</h4>
+                        <p>Raih Cuan Maksimal dan Bantu Pertumbuhan UMKM Indonesia!</p>
+                        <!-- <a href="#">
+                            <button class="btnAvt btnWhite">Baca Selengkapnya</button>
+                        </a> -->
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <ul class="boxPoint">
+                        <li>
+                            <h3>01</h3>
+                            <p>Telah Berizin dan Beranggota OJK</p>
+                        </li>
+                        <li>
+                            <h3>02</h3>
+                            <p>Imbal Hasil Hingga 20% p.a.</p>
+                        </li>
+                        <li>
+                            <h3>03</h3>
+                            <p>Aman dengan Perlindungan Asuransi Kredit</p>
+                        </li>
+                        <li>
+                            <h3>04</h3>
+                            <p>Mendukung <br>UMKM</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="penerimaDana">
+    <div class=" container">
+        <div class="boxPenerimaDana">
+            <div class="image">
+                <img src="https://avantee.co.id/assets/images/next/container/general-section/penerima-dana/penerima-dana.svg" alt="Image Penerima Dana">
+            </div>
+            <div class="row">
+                <div class="order-1 order-lg-0 col-lg-6">
+                    <ul class="boxPoint">
+                        <li>
+                            <h3>01</h3>
+                            <p>Telah Berizin dan Beranggota OJK</p>
+                        </li>
+                        <li>
+                            <h3>02</h3>
+                            <p>Bunga <br>Kompetitif</p>
+                        </li>
+                        <li>
+                            <h3>03</h3>
+                            <p>Cepat dan Transparan</p>
+                        </li>
+                        <li>
+                            <h3>04</h3>
+                            <p>Program <br>Referal</p>
+                        </li>
+                    </ul>
+                </div>
+                <div class="order-0 order-lg-1 col-lg-6">
+                    <div class="boxInformation">
+                        <h4>Penerima Dana</h4>
+                        <p>Dapatkan Pendanaan Lebih Mudah dan Cepat!</p>
+
+                        <!-- <a href="#">
+                            <button class="btnAvt btnWhite">Baca Selengkapnya</button>
+                        </a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="simulasi" ui-jp="select2">
+    <div class="container" ui-jp="dashboard">
+        <div class="boxSimulasiNew">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 col-lg-5">
+                        <ul class="nav navPills nav-tabs" id="myTab" role="tablist">
+                            <li class="nav-item navItem" role="presentation">
+                                <button class="nav-link nav-link-pemberi-dana active" id="pemberi-tab" data-bs-toggle="tab" data-bs-target="#pemberi-dana" type="button" role="tab">Pemberi Dana</button>
+                            </li>
+                            <li class="nav-item navItem" role="presentation">
+                                <button class="nav-link nav-link-penerima-dana" id="penerima-tab" data-bs-toggle="tab" data-bs-target="#penerima-dana" type="button" role="tab">Penerima Dana</button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="tab-content">
+                    <div class="tab-pane active" id="pemberi-dana" role="tabpanel" aria-labelledby="pemberi-tab">
+                        <div class="row">
+                            <div class="col-md-12 col-lg-5">
+                                <div class="boxForm">
+                                    <h5>Simulasi Pendanaan</h5>
+                                    <div class="boxKalkulasi">
+                                        <div class="mb-3">
+                                            <label class="formLabel form-label">Jumlah Pendanaan</label>
+                                            <input type="text" class="formControl form-control" name="nominal_invest" aria-label="nominal">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="formLabel form-label">Jangka Waktu</label>
+                                            <select class="formSelect form-select" name="jangka_waktu_invest" style="width: 100%">
+                                                                                                    <option value="1">1 Bulan</option>
+                                                                                                    <option value="2">2 Bulan</option>
+                                                                                                    <option value="3">3 Bulan</option>
+                                                                                                    <option value="4">4 Bulan</option>
+                                                                                                    <option value="5">5 Bulan</option>
+                                                                                                    <option value="6">6 Bulan</option>
+                                                                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="boxButton">
+                                        <button type="button" class="btnAvt btnGreenPrimary hitung_invest">Hitung</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-12 col-lg-7">
+                                <div class="boxHasil">
+                                    <ul class="box1">
+                                        <li>
+                                            <h5>Hasil Simulasi</h5>
+                                        </li>
+                                    </ul>
+                                    <ul class="box2 pendanaan">
+                                        <li>
+                                            <h6>Jumlah Pendanaan</h6>
+                                        </li>
+                                        <li>
+                                            <h4>Rp 0</h4>
+                                        </li>
+                                    </ul>
+                                    <ul class="box2 bunga mb-1">
+                                        <li>
+                                            <h6>Total Bunga</h6>
+                                        </li>
+                                        <li>
+                                            <h4>Rp 0</h4>
+                                        </li>
+                                    </ul>
+                                    <ul class="box3 asumsi">
+                                        <li><span>1 x Rp 0</span><span>Asumsi bunga 18% per tahun.</span></li>
+                                    </ul>
+                                    <ul class="box4 imbal">
+                                        <li>
+                                            <h6>Total Estimasi Imbal Hasil</h6>
+                                        </li>
+                                        <li>
+                                            <h4>Rp 0</h4>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="penerima-dana" role="tabpanel" aria-labelledby="penerima-tab">
+                        <div class="row">
+                            <div class="col-md-12 col-lg-5">
+                                <div class="boxForm">
+                                    <h5>Simulasi Penerimaan Dana</h5>
+                                    <div class="boxKalkulasi">
+                                        <div class="mb-3">
+                                            <label class="formLabel form-label">Nilai Proyek/Kontrak/Tagihan/PO</label>
+                                            <input type="text" class="formControl form-control" name="nominal_pinjam" aria-label="nominal">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="formLabel form-label">Jangka Waktu</label>
+                                            <select class="formSelect form-select" name="jangka_waktu_pinjam" style="width: 100%;">
+                                                                                                    <option value="1">1 Bulan</option>
+                                                                                                    <option value="2">2 Bulan</option>
+                                                                                                    <option value="3">3 Bulan</option>
+                                                                                                    <option value="4">4 Bulan</option>
+                                                                                                    <option value="5">5 Bulan</option>
+                                                                                                    <option value="6">6 Bulan</option>
+                                                                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="boxButton">
+                                        <button type="button" class="btnAvt btnBlueSecondary hitung_pinjam">Hitung</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-12 col-lg-7">
+                                <div class="boxHasil cBlue">
+                                    <ul class="box1">
+                                        <li>
+                                            <h5>Hasil Simulasi</h5>
+                                        </li>
+                                    </ul>
+                                    <ul class="box2 pinjaman">
+                                        <li>
+                                            <h6>Maksimal Dana yang Diterima</h6>
+                                        </li>
+                                        <li>
+                                            <h4>Rp 0</h4>
+                                        </li>
+                                    </ul>
+                                    <ul class="box3 maksimal">
+                                        <li><span>90% x Rp 0</span><span>Asumsi 90% dari pendanaan yang dibutuhkan.</span></li>
+                                    </ul>
+                                    <ul class="box2 komisi">
+                                        <li>
+                                            <h6>Biaya Komisi dll</h6>
+                                        </li>
+                                        <li>
+                                            <h4>Rp 0</h4>
+                                        </li>
+                                    </ul>
+                                    <ul class="box3">
+                                        <li><span>Termasuk biaya Komisi, Biaya </span><span>Admin, dan lain lain.</span></li>
+                                    </ul>
+                                    <ul class="box4 cBlue estimasi">
+                                        <li>
+                                            <h6>Total Estimasi Pendanaan Diterima</h6>
+                                        </li>
+                                        <li>
+                                            <h4>Rp 0</h4>
+                                        </li>
+                                    </ul>
+                                    <ul class="box2 cBlue total_bunga">
+                                        <li>
+                                            <h6>Total Bunga</h6>
+                                        </li>
+                                        <li>
+                                            <h4>Rp 0</h4>
+                                        </li>
+                                    </ul>
+                                    <ul class="box3 cBlue bunga-bulanan">
+                                        <li><span>1 x Rp 0</span></li>
+                                    </ul>
+                                    <ul class="box2 cBlue pengembalian">
+                                        <li>
+                                            <h6>Total Pengembalian</h6>
+                                        </li>
+                                        <li>
+                                            <h4>Rp 0</h4>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="joinNow">
+    <div class="container">
+        <div class="boxJoinNow">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="boxImg">
+                        <img src="https://avantee.co.id/assets/images/next/container/general-section/join-now/join-now.png" alt="Image Join Now">
+                        <img class="img-responsive" src="https://avantee.co.id/assets/images/next/container/general-section/join-now/join-now-small.png" alt="Image Join Now">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="boxInformation">
+                        <h3>Avantee Menjembatani Pemberi Dana dan Penerima Dana</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="achievementys">
+    <div class="container">
+        <div class="boxAchievementys">
+            <div class="row">
+                                            <div class="col-md-12 col-lg-4">
+                                <div class="boxInformation">
+                                    <h5>Telah Berizin dan Diawasi oleh</h5>
+                                                                            <img src="https://avantee.co.id/assets/images/logo/74ce287148216df62aa5a90cb6e37fa0.png" width="200" height="auto">
+                                                                    </div>
+                            </div>
+                                            <div class="col-md-12 col-lg-4">
+                                <div class="boxInformation">
+                                    <h5>Anggota dari</h5>
+                                                                            <img src="https://avantee.co.id/assets/images/logo/973ea6499c41477eb65de8bf30112683.png" width="270" height="auto">
+                                                                    </div>
+                            </div>
+                                            <div class="col-md-12 col-lg-4">
+                                <div class="boxInformation">
+                                    <h5>Pencapaian</h5>
+                                                                            <img src="https://avantee.co.id/assets/images/logo/75789e800b93e3ae32f997da88cc3ea7.jpg" width="270" height="auto">
+                                                                    </div>
+                            </div>
+                            </div>
+        </div>
+    </div>
+</section>
+
+            <div class="img-ojk">
+            <a class="image-popup-vertical-fit" href="https://avantee.co.id/assets/images/advertisement/03d87f4c3560467e92cb7f6a8011fab4.jpeg" title="Avantee 2025"></a>
+        </div>
+    <footer class="footer">
+    <div class="container">
+        <div class="boxFooter">
+            <div class="row">
+                <div class="col-lg-5 col-md-4 col-sm-12">
+                    <div class="boxListMenu">
+                        <ul>
+                            <li>
+                                <h5>Explore</h5>
+                            </li>
+                        </ul>
+                        <ul class="listMenu">
+                            <li><a href="https://avantee.co.id/hubungi-kami">Hubungi Kami</a></li>
+                            <li class="blog"><a href="https://avantee.co.id/blog">Blog</a></li>
+                            <li class="informasi"><a href="https://avantee.co.id/informasi">Informasi</a></li>
+                            <li class="karir"><a href="https://avantee.co.id/karir">Karir</a></li>
+                            <li class="syaratKetentuan"><a href="https://avantee.co.id/syarat-ketentuan">Syarat &amp; Ketentuan</a></li>
+                            <li class="laporanKeuangan"><a href="https://avantee.co.id/laporan">Laporan Keuangan</a></li>
+                            <li class="kebijakanPrivasi"><a href="https://avantee.co.id/kebijakan-privasi">Kebijakan Privasi</a></li>
+                            <li class="kebijakanPrivasi"><a href="https://forms.gle/298j212hsL6yJW9FA" target="_blank">Whistleblowing</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12">
+                    <div class="boxContact">
+                        <ul>
+                            <li>
+                                <h5>Email</h5>
+                                <p>info@avantee.co.id</p>
+                            </li>
+                            <li>
+                                <h5>Customer Service</h5>
+                                <p>0812 1781 0077 (Whatsapp)</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-12">
+                    <div class="boxAddressSosmed">
+                        <ul class="boxAddress">
+                            <li>
+                                <h5>Alamat</h5>
+                            </li>
+                            <li>
+                                <p class="text-pt">PT Grha Dana Bersama</p>
+                            </li>
+                            <li>
+                                <p>ATRIA @ SUDIRMAN Lt 10</p>
+                            </li>
+                            <li>
+                                <p>Jl Jend. Sudirman Kav 33A</p>
+                            </li>
+                            <li>
+                                <p>Jakarta 10220</p>
+                            </li>
+                        </ul>
+                        <ul class="boxSosmed">
+                            <li>
+                                <a aria-label="linkedin" target="_blank" rel="noreferrer noopener" class="btnAvt btnSosmed" href="https://www.linkedin.com/company/avantee-p2p-indonesia">
+                                    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"></path>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a aria-label="instagram" target="_blank" rel="noreferrer noopener" class="btnAvt btnSosmed" href="https://www.instagram.com/avantee.id">
+                                    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 448 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path>
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a aria-label="facebook" target="_blank" rel="noreferrer noopener" class="btnAvt btnSosmed" href="https://www.facebook.com/avantee.id">
+                                    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 320 512" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path>
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="boxDisclaimer">
+                        <h4><span>Disclaimer</span> Risiko</h4>
+                        <div>
+                            <ul class="icons-list icon-arrow-right-3-list big">
+		<li>
+			<p>Layanan Pendanaan Bersama Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Dana dengan Penerima Dana, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</p>
+		</li>
+		<li>
+			<p>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</p>
+		</li>
+		<li>
+			<p>Pemberi Dana harus memahami beberapa jenis Risiko yang terdapat dalam Pendanaan di Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi sebagaimana diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 42 Tahun 2024 tentang Penerapan Manajemen Risiko Bagi Lembaga Pembiayaan, Perusahaan Modal Ventura, Lembaga Keuangan Mikro, dan Lembaga Jasa Keuangan Lainnya.</p>
+		</li>
+		<li>
+			<p>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Dana dan/atau Penerima Dana) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</p>
+		</li>
+		<li>
+			<p>Tindakan pemrosesan data pribadi dilakukan sesuai dengan dengan prinsip-prinsip pelindungan data yang diatur dalam Undang - Undang Nomor 27 Tahun 2022 Tentang Pelindungan Data Pribadi.</p>
+		</li>
+		<li>
+			<p>Pemberi Dana yang belum memiliki pengetahuan dan pengalaman pendanaan, disarankan untuk tidak menggunakan layanan ini.</p>
+		</li>
+		<li>
+			<p>Penerima Dana harus mempertimbangkan tingkat bunga pendanaan, dan biaya lainnya sesuai dengan kemampuan dalam melunasi pendanaan.</p>
+		</li>
+		<li>
+			<p>Pemberi Dana tidak akan menyalurkan dana kepada Calon Penerima Dana yang tidak memenuhi syarat sebagaimana yang diatur dalam Peraturan Otoritas Jasa Keuangan dan ketentuan pelaksanaannya, seperti salah satu contohnya, bahwa Pemberi Dana dan/atau Penyelenggara akan menolak Calon Penerima Dana yang telah dan masih terdapat pendanaan dari 3 (tiga) Perusahaan Layanan Pendanaan Bersama Berbasis Teknologi Informasi lainnya sebelum melalui Penyelenggara.</p>
+		</li>
+		<li>
+			<p>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</p>
+		</li>
+		<li>
+			<p>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Dana atau Penerima Dana.</p>
+		</li>
+		<li>
+			<p>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Dana maupun Penerima Dana (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Dana dan/atau Penerima Dana.</p>
+		</li>
+		<li>
+			<p>Setiap transaksi dan kegiatan pendanaan atau pelaksanaan kesepakatan mengenai pendanaan antara atau yang melibatkan Penyelenggara, Pemberi Dana dan/atau Penerima Dana wajib dilakukan melalui <i>escrow account</i> dan <i>virtual account</i> sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 40 Tahun 2024 tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</p></p>
+		</li>
+	</ul>
+	<section class="text-justified">	
+		<p>
+			PT. Grha Dana Bersama (Perusahaan) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Perusahaan tidak menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini. Isi dan materi yang tersedia pada situs <a href="https://www.avantee.co.id" target="_blank" style="color:white;font-weight:bold">https://avantee.co.id</a> dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk mendanai, Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.
+		</p>
+		<p>
+			PT. Grha Dana Bersama (Perusahaan) adalah pemilik tunggal atau pemegang sah semua hak atas merek dagang, merek jasa, nama dagang, logo dan ikon Avantee. Logo dan/atau merek atas nama Avantee mencakup hak milik intelektual yang dilindungi oleh undang-undang atas merek dan undang-undang yang melindungi kekayaan intelektual lainnya yang berlaku di seluruh dunia. Penggunaan Anda atas merek dagang dan/atau merek jasa yang ditampilkan dalam situs ini, atau setiap isi lainnya dalam situs ini, kecuali sebagaimana ditentukan dalam Ketentuan Penggunaan ini, dilarang dengan keras menggunakan, mengubah atau memasang atas merek Avantee tersebut.
+		</p>
+	</section>                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="boxCopyRight">
+                        <h4>© 2018 Avantee All Rights Reserved</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<div class="modal fade" id="myModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.4.min.js" integrity="sha256-oP6HI9z1XaZNBrJURtCoUT5SUnxFr8s3BzRl+cbzUq8=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="https://avantee.co.id/assets/javascripts/plugins/lazyload.js?v=092912"></script>
+<script src="https://avantee.co.id/assets/javascripts/plugins/ui-load.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/df-number-format/2.1.6/jquery.number.min.js"></script>
+<script src="https://avantee.co.id/assets/plugins/sweetalert2/js/sweetalert2.min.js"></script>
+<script src="https://avantee.co.id/assets/javascripts/plugins/avantee_new.min.js"></script>
+<script src="https://avantee.co.id/assets/plugins/bootstrap-datepicker/js/bootstrap-datepicker.min.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-117413906-1"></script>
+<script>
+    $(document).ready(function() {
+        fadeInOut();
+        fadeInOutMobile();
+        $('#tkb30, #tkb60, #tkb90, #tkb30-m, #tkb60-m, #tkb90-m').hide();
+
+        $('#tkb0, #tkb30, #tkb60, #tkb90, #tkb0-m, #tkb30-m, #tkb60-m, #tkb90-m').hover(function() {
+            $('.tkb-info-card').css("display", "block");
+        }, function() {
+            $('.tkb-info-card').css("display", "none");
+        });
+    });
+
+    document.documentElement.style.setProperty('--bs-font-sans-serif', 'Lato');
+
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'UA-117413906-1');
+</script>
+<script>
+    function fadeInOut() {
+        $("#tkb0").delay(3000).fadeOut("slow", function() {
+            $(this).next().fadeIn("slow", function() {
+                $('#tkb30').delay(3000).fadeOut("slow", function() {
+                    $(this).next().fadeIn("slow", function() {
+                        $('#tkb60').delay(3000).fadeOut("slow", function() {
+                            $(this).next().fadeIn("slow", function() {
+                                $('#tkb90').delay(3000).fadeOut("slow", function() {
+                                    $("#tkb0").fadeIn("slow");
+                                    fadeInOut();
+                                })
+                            });
+                        })
+                    });
+                });
+            });
+        });
+    }
+
+    function fadeInOutMobile() {
+        $("#tkb0-m").delay(3000).fadeOut("slow", function() {
+            $(this).next().fadeIn("slow", function() {
+                $('#tkb30-m').delay(3000).fadeOut("slow", function() {
+                    $(this).next().fadeIn("slow", function() {
+                        $('#tkb60-m').delay(3000).fadeOut("slow", function() {
+                            $(this).next().fadeIn("slow", function() {
+                                $('#tkb90-m').delay(3000).fadeOut("slow", function() {
+                                    $("#tkb0-m").fadeIn("slow");
+                                    fadeInOutMobile();
+                                })
+                            });
+                        })
+                    });
+                });
+            });
+        });
+    }
+</script>
+</body>
+
+</html>

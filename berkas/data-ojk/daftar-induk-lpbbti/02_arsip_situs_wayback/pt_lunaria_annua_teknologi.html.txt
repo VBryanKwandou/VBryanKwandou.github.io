@@ -1,0 +1,3462 @@
+<!DOCTYPE html>
+<!--[if IE 9 ]> <html lang="en-GB" class="ie9 loading-site no-js"> <![endif]-->
+<!--[if IE 8 ]> <html lang="en-GB" class="ie8 loading-site no-js"> <![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!--><html lang="en-GB" class="loading-site no-js"> <!--<![endif]-->
+<head>
+	<meta charset="UTF-8" />
+	<link rel="profile" href="https://gmpg.org/xfn/11" />
+	<link rel="pingback" href="https://koinp2p.com/xmlrpc.php" />
+
+	<script>(function(html){html.className = html.className.replace(/\bno-js\b/,'js')})(document.documentElement);</script>
+<title>KoinP2P | Pionir Peer to Peer (P2P) Lending Indonesia</title>
+<meta name='robots' content='max-image-preview:large' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+
+<meta name="description" content="KoinP2P adalah pionir platform P2P Lending di Indonesia. Tingkatkan pengembalian aset kamu dengan pendanaan yang produktif melalui Peer to Peer Lending."/>
+<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+<link rel="canonical" href="https://koinp2p.com/" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="KoinP2P | Pionir Peer to Peer (P2P) Lending Indonesia" />
+<meta property="og:description" content="KoinP2P adalah pionir platform P2P Lending di Indonesia. Tingkatkan pengembalian aset kamu dengan pendanaan yang produktif melalui Peer to Peer Lending." />
+<meta property="og:url" content="https://koinp2p.com/" />
+<meta property="og:site_name" content="KoinP2P" />
+<meta property="og:image" content="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P.png" />
+<meta property="og:image:secure_url" content="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="KoinP2P adalah pionir platform P2P Lending di Indonesia. Tingkatkan pengembalian aset kamu dengan pendanaan yang produktif melalui Peer to Peer Lending." />
+<meta name="twitter:title" content="KoinP2P | Pionir Peer to Peer (P2P) Lending Indonesia" />
+<meta name="twitter:image" content="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P.png" />
+<script type='application/ld+json' class='yoast-schema-graph yoast-schema-graph--main'>{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://koinp2p.com/#website","url":"https://koinp2p.com/","name":"KoinP2P","potentialAction":{"@type":"SearchAction","target":"https://koinp2p.com/?s={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"ImageObject","@id":"https://koinp2p.com/#primaryimage","url":"https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P.png","width":1200,"height":630,"caption":"KoinP2P"},{"@type":"WebPage","@id":"https://koinp2p.com/#webpage","url":"https://koinp2p.com/","inLanguage":"en-GB","name":"KoinP2P | Pionir Peer to Peer (P2P) Lending Indonesia","isPartOf":{"@id":"https://koinp2p.com/#website"},"primaryImageOfPage":{"@id":"https://koinp2p.com/#primaryimage"},"datePublished":"2020-06-16T12:21:18+07:00","dateModified":"2025-07-30T11:30:21+07:00","description":"KoinP2P adalah pionir platform P2P Lending di Indonesia. Tingkatkan pengembalian aset kamu dengan pendanaan yang produktif melalui Peer to Peer Lending."}]}</script>
+<!-- / Yoast SEO Premium plugin. -->
+
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net' />
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel='dns-prefetch' href='//use.fontawesome.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="KoinP2P &raquo; Feed" href="https://koinp2p.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="KoinP2P &raquo; Comments Feed" href="https://koinp2p.com/comments/feed/" />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='cookie-law-info-css' href='https://koinp2p.com/wp-content/plugins/cookie-law-info/public/css/cookie-law-info-public.css?ver=1.8.8' type='text/css' media='all' />
+<link rel='stylesheet' id='cookie-law-info-gdpr-css' href='https://koinp2p.com/wp-content/plugins/cookie-law-info/public/css/cookie-law-info-gdpr.css?ver=1.8.8' type='text/css' media='all' />
+<link rel='stylesheet' id='cc-nested-ol-css' href='https://koinp2p.com/wp-content/plugins/nested-ordered-lists/css/nested-ol.css?ver=1.3.0' type='text/css' media='all' />
+<link rel='stylesheet' id='flatsome-icons-css' href='https://koinp2p.com/wp-content/themes/koinworks/assets/css/fl-icons.css?ver=3.3' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-official-css' href='https://use.fontawesome.com/releases/v6.5.2/css/all.css' type='text/css' media='all' integrity="sha384-PPIZEGYM1v8zp5Py7UjFb79S58UeqCL9pYVnVPURKEqvioPROaVAJKKLzvH2rDnI" crossorigin="anonymous" />
+<link rel='stylesheet' id='SplideCSS-css' href='https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css?ver=1787268703' type='text/css' media='' />
+<link rel='stylesheet' id='flatsome-main-css' href='https://koinp2p.com/wp-content/themes/koinworks/assets/css/flatsome.css?ver=1.0.0' type='text/css' media='all' />
+<link rel='stylesheet' id='flatsome-style-css' href='https://koinp2p.com/wp-content/themes/koinworks-child/style.css?ver=2.4.0' type='text/css' media='all' />
+<link rel='stylesheet' id='flatsome-googlefonts-css' href='//fonts.googleapis.com/css?family=Source+Sans+Pro%3Aregular%2C700%2Cregular%2Cregular%2Cregular&#038;display=swap&#038;ver=3.9' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-official-v4shim-css' href='https://use.fontawesome.com/releases/v6.5.2/css/v4-shims.css' type='text/css' media='all' integrity="sha384-XyvK/kKwgVW+fuRkusfLgfhAMuaxLPSOY8W7wj8tUkf0Nr2WGHniPmpdu+cmPS5n" crossorigin="anonymous" />
+<script type="text/javascript" src="https://koinp2p.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://koinp2p.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" id="cookie-law-info-js-extra">
+/* <![CDATA[ */
+var Cli_Data = {"nn_cookie_ids":[],"cookielist":[]};
+var log_object = {"ajax_url":"https:\/\/koinp2p.com\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://koinp2p.com/wp-content/plugins/cookie-law-info/public/js/cookie-law-info-public.js?ver=1.8.8" id="cookie-law-info-js"></script>
+
+<!-- Google tag (gtag.js) snippet added by Site Kit -->
+<!-- Google Analytics snippet added by Site Kit -->
+<script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=GT-57VM6RG" id="google_gtagjs-js" async></script>
+<script type="text/javascript" id="google_gtagjs-js-after">
+/* <![CDATA[ */
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["koinp2p.com"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-57VM6RG");
+/* ]]> */
+</script>
+<link rel="https://api.w.org/" href="https://koinp2p.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://koinp2p.com/wp-json/wp/v2/pages/6698" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://koinp2p.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.7.5" />
+<link rel='shortlink' href='https://koinp2p.com/' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://koinp2p.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkoinp2p.com%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://koinp2p.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkoinp2p.com%2F&#038;format=xml" />
+
+<script type="text/javascript" src='//koinp2p.com/wp-content/uploads/custom-css-js/7699.js?v=8112'></script>
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.financial-title {
+  margin: 0 !important;
+}
+.financial-title h2 {
+  font-size: 2em;
+  font-weight: 400;
+  color: #071E35;
+}
+.financial-block {
+  margin: 0 !important;
+}
+.financial-block p {
+  margin: 0;
+}
+.financial-block h1 {
+  font-size: 2.5em;
+}
+
+</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.footer-wrapper .large-columns-4 > .widget_text h2 {
+    font-style: normal!important;
+    font-weight: normal!important;
+    font-size: 16px!important;
+    line-height: 26px!important;
+    color: #071E35!important;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.salaryadvance h3 {
+  font-family: Source Sans Pro;
+font-style: normal;
+font-weight: bold;
+font-size: 24px;
+line-height: 41px;
+/* or 121% */
+letter-spacing: 0.41px;
+color: #2B486D;
+}  
+
+.salaryadvance p {
+ font-family: Source Sans Pro;
+font-style: normal;
+font-weight: normal;
+font-size: 17px;
+line-height: 22px;
+letter-spacing: -0.41px;
+color: #2B486D; 
+}  
+
+.bannerfeatures,
+.regularloan {
+    position: relative;
+    background-color: transparent!important;
+    width: 100%;
+    min-height: 30px;
+}  
+.lightbluebutton {
+ background: #378DF4;
+border-radius: 3px; 
+}
+
+.regularloan h3,
+.regularloan p {
+  color: #ffffff;
+}
+
+.tryit h2 {
+ font-family: Source Sans Pro;
+font-style: normal;
+font-weight: bold;
+font-size: 54px;
+line-height: 64px;
+text-align: center;
+letter-spacing: 0.41px;
+color: #2B486D; 
+}
+
+.stratecigsol h2 {
+font-family: Source Sans Pro;
+font-style: normal;
+font-weight: 600;
+font-size: 54px;
+line-height: 64px;
+letter-spacing: 0.41px;
+color: #071E35;
+} 
+
+.stratecigsol h4 {
+font-family: Source Sans Pro;
+font-style: normal;
+font-weight: bold;
+font-size: 20px;
+line-height: 25px;
+letter-spacing: 0.38px;
+color: #2B486D; 
+} 
+
+.stratecigsol p {
+font-family: Source Sans Pro;
+font-style: normal;
+font-weight: normal;
+font-size: 17px;
+line-height: 22px;
+letter-spacing: -0.41px;
+color: #566068;
+} 
+
+.solcta h5 {
+  	text-align: center;
+    margin-bottom: 0 !important;
+    font-weight: bold;
+    font-size: 20px;
+    color: #2D2D2D;
+}
+.solcta p {
+ font-family: Source Sans Pro;
+font-style: normal;
+font-weight: normal;
+font-size: 20px;
+line-height: 150.2%;
+color: #378DF4;
+  text-align: center;
+}
+
+.solcta a {
+font-weight: normal;
+    font-size: 20px;
+    color: #378DF4;
+}
+
+.koinemployeenapplynowheader {
+  background: #378DF4;
+border-radius: 3px;
+color: #FFFFFF;
+}
+
+.buttonsignin {
+  border: 2px solid #378DF4!important;
+box-sizing: border-box;
+border-radius: 3px;
+  color: #378DF4!important;
+}
+.buttonsignin:hover {
+  background: #378DF4!important;
+border-radius: 3px;
+color: #FFFFFF!important;
+}
+
+.salaryadvancepopup {
+font-family: Source Sans Pro;
+font-style: normal;
+font-weight: normal;
+font-size: 17px;
+letter-spacing: -0.41px;
+color: #566068;
+}
+
+.salaryadvanvepopup h3,
+.regularloanpopup h3 {
+  font-family: Source Sans Pro;
+font-style: normal;
+font-weight: bold;
+font-size: 28px;
+line-height: 34px;
+letter-spacing: 0.337647px;
+color: #2B486D;
+}
+
+#salaryadvanvepopup,
+#regularloanpopup {
+box-shadow: 0px 0px 16px rgba(0, 0, 0, 0.25);
+}
+.salaryadvancepopup li,
+.regularloanpopup li {
+ margin-bottom: 0px!important; 
+}
+
+.salaryadvanceboxmobile h3 {
+  font-family: Source Sans Pro;
+font-style: normal;
+font-weight: bold;
+font-size: 24px;
+line-height: 41px;
+/* or 121% */
+letter-spacing: 0.41px;
+color: #2B486D;
+}  
+
+.salaryadvanceboxmobile p {
+ font-family: Source Sans Pro;
+font-style: normal;
+font-weight: normal;
+font-size: 17px;
+line-height: 22px;
+letter-spacing: -0.41px;
+color: #2B486D; 
+}
+
+.regularloanboxmobile h3,
+.regularloanboxmobile p {
+  color: #ffffff;
+}
+.regularloanboxmobile h3 {
+   font-family: Source Sans Pro;
+font-style: normal;
+font-weight: bold;
+font-size: 24px;
+line-height: 41px;
+/* or 121% */
+letter-spacing: 0.41px; 
+}
+.regularloanboxmobile p {
+ font-family: Source Sans Pro;
+font-style: normal;
+font-weight: normal;
+font-size: 17px;
+line-height: 22px;
+letter-spacing: -0.41px;
+}
+.tryitmobile h2 {
+font-family: Source Sans Pro;
+font-style: normal;
+font-weight: bold;
+font-size: 34px;
+line-height: 44px;
+letter-spacing: 0.41px;
+color: #2B486D;
+}
+.headerdownloadctatitlemobile p {
+  font-family: Source Sans Pro;
+font-style: normal;
+font-weight: normal;
+font-size: 20px;
+line-height: 25px;
+color: #2D2D2D;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.watchbutton-mobile {
+    color: #ffffff!important;
+    font-weight: bold!important;
+    font-size: 17px;
+    text-transform: capitalize;
+  margin-top: 40px;
+}
+.watchbutton-desktop {
+    color: #ffffff!important;
+    font-weight: bold!important;
+    text-transform: capitalize;
+}
+@media only screen and (max-width: 767px) and (min-width: 320px) {
+body .home-key-visual h1 {
+    width: 100%;
+}
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+@media (max-width: 767px) and (min-width: 320px) {
+.footer-wrapper .row {
+    margin-top: 30px;
+}
+}  
+.header.transparent:not(.stuck) .header-inner ul.header-nav > li:nth-child(1),
+.header.transparent:not(.stuck) .header-inner ul.header-nav > li:nth-child(2),
+.header.transparent:not(.stuck) .header-inner ul.header-nav > li:nth-child(3) {
+    font-weight: bold;
+    text-shadow: 2px 2px #2d2d2d;
+}
+.nav-dropdown.nav-dropdown-default>li>a {
+	font-weight: normal!important;
+    text-shadow: none!important;
+}
+.row-ojk-long .col-tkb .box-tkb {
+    float: unset !important;
+    margin-top: 50px !important;
+}
+@media (max-width: 767px) and (min-width: 549px) {
+.page-id-6698 #content .row-ojk-long .col-tkb .box-tkb {
+    margin-top: -17px !important;
+    margin-left: 107px;
+}
+}
+@media (max-width: 767px) and (min-width: 320px) {
+.page-id-6698 #content .row-ojk-long .col-tkb .box-tkb {
+    margin-top: 28px !important;
+    margin-left: 60px !important;
+}
+}
+@media (max-width: 549px) and (min-width: 320px) {
+.page-id-6698 #content .row-ojk-long .col-tkb .box-tkb {
+    margin-left: 45px; 
+}
+}
+.row-ojk-long .col-tkb .box-tkb {
+	width: 157px;
+	height: 33px;
+	margin-top: 15px;
+	margin-right: -45px;
+	background: rgba(255, 255, 255, 0.75);
+	border-radius: 3px;
+	-webkit-border-radius: 3px;
+	-moz-border-radius: 3px;
+	float: right;
+}
+.row-ojk-long .col-tkb .box-tkb h3 {
+	font-style: normal;
+	font-weight: bold;
+	font-size: 17px;
+	line-height: 33px;
+	color: #071E35;
+	text-align: center;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.home-choose-koinworks .button {
+    width: 100%;
+    height: 48px;
+    max-width: 130px;
+    background: #2B486D;
+  display: inline-block;
+}
+.home-choose-koinworks .button span {
+    font-size: 13px;
+    text-align: center;
+    font-weight: bold;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.job-counts {
+    display: none!important;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+@media (min-width: 320px) and (max-width: 767px) {
+  
+  .slider-accessible .banner img {
+    max-width: 190px!important;
+    max-height: 179px!important;
+  }
+  
+  .trusted-partners-robo .img .img-inner, .trusted-partners-robo .img .img-inner img {
+    width: 171px !important;
+    height: 120px !important;
+    margin-bottom: -100px;
+  }
+
+  .text-inner .text-inner__body {
+  	margin-top: 30px;
+  }
+  
+  .text-inner .text-inner__body p {
+    font-size: 22px;
+  }
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+
+.mfp-ready .mfp-close {
+    opacity: 0.3!important;
+    margin-right: 7px!important;
+}
+
+.nav.nav-vertical {
+    margin-top: 30px!important;
+}
+</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+@media only screen and (min-width: 768px) {
+.trusted-partners-p2p p {
+    margin-bottom: 50px;
+}
+}
+
+@media (min-width: 320px) and (max-width: 767px) {
+.trusted-partners-p2p p {
+    width: 90% !important;
+    font-size: 17px;
+    line-height: 1.3;
+    margin-bottom: 30px;
+}
+}
+.trusted-partners-p2p h1 {
+    font-weight: 400;
+    font-size: 48px;
+    text-align: center;
+    color: #2B486D;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+@media (min-width: 320px) and (max-width: 767px) {
+  
+  .slider-accessible .banner img {
+    max-width: 190px!important;
+    max-height: 179px!important;
+  }
+  
+  .trusted-partners-robo .img .img-inner, .trusted-partners-robo .img .img-inner img {
+    width: 171px !important;
+    height: 120px !important;
+    margin-bottom: -100px;
+  }
+
+  .text-inner .text-inner__body {
+  	margin-top: 30px;
+  }
+  
+  .text-inner .text-inner__body p {
+    font-size: 22px;
+  }
+}
+
+</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.contact-us-header .contact-us-left .contact-us-location .map-icon img a,
+.map-icon img a,
+.map-icon a,
+.map-icon img {
+  text-align: left!important;
+  float: left !important;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.off-canvas-left .mfp-content {
+    width: 70% !important;
+}
+.off-canvas-left .mfp-close {
+    opacity: 0.3!important;
+    margin-right: 32%!important;
+}
+.nav.nav-vertical {
+    margin-top: 30px!important;
+}
+.lightbox .mfp-ready .mfp-close {
+    opacity: 0.3!important;
+}
+
+.lightbox .modal-footer button.close-tkb {
+  opacity: 1!important;
+}  </style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.page-id-5317 .header .header-wrapper #logo img, 
+.page-id-5317 .header .header-wrapper.stuck #logo img {
+    content: url("//stag.koinp2p.com/wp-content/uploads/2020/06/logo-koinp2p.png");
+}
+.page-id-5317 .header-wrapper .header-inner ul.header-nav > li > a,
+.page-id-5317 .header-wrapper.stuck .header-inner ul.header-nav > li > a {
+    color: #2B486D !important;
+}
+.page-id-5317 .header-inner ul.header-nav > li:nth-child(6) {
+    background: #fff;
+}
+.page-id-5317 .header-wrapper .header-inner ul.header-nav > li:nth-child(6),
+.page-id-5317 .header-wrapper.stuck .header-inner ul.header-nav > li:nth-child(6) {
+    background: #378DF4 !important;
+}
+.page-id-5317 .header-inner ul.header-nav > li:nth-child(6) > a {
+    color: #378DF4;
+}
+html body.page-id-5317 .header-wrapper .header-inner ul.header-nav > li:nth-child(6) > a,
+html body.page-id-5317 .header-wrapper.stuck .header-inner ul.header-nav > li:nth-child(6) > a {
+    color: #fff !important;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.videoWrapper {
+	position: relative;
+	padding-bottom: 56.25%; /* 16:9 */
+	padding-top: 25px;
+	height: 0;
+}
+.videoWrapper iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+}</style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+/* custom modal tkb */
+.blue-bold-big {
+  font-size: 24px;
+  color: #2c486d;
+  font-weight: bold;
+}
+.splide__slide {
+  background-color: #eef7fd;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+.mb-0{
+  margin-bottom: 0px;
+}
+.border-0{
+  border: 0px;
+}
+.border-0 td{
+  border: 0px;
+}
+.border-0 tr{
+  border: 0px;
+}
+/* end custom modal tkb */
+.success-rate-modal .modal-content .modal-header .modal-title {
+    font-family: "Helvetica";
+    font-size: 24px;
+    color: #2B486D;
+    text-align: center;
+}
+.modal-title {
+    margin: 0;
+    line-height: 1.42857143;
+}
+.modal-header {
+    min-height: 16.42857143px;
+    padding: 15px;
+    border-bottom: 1px solid #e5e5e5;
+}
+.success-rate-modal .modal-content .modal-body {
+    max-width: 460px;
+    margin: 0 auto;
+    display: block;
+    padding: 20px 15px;
+}
+.modal-body {
+    position: relative;
+    padding: 15px;
+}
+.success-rate-modal .modal-content .modal-body .rate-content__text .table tbody tr:nth-child(1) td {
+    border-top: 0;
+}
+.success-rate-modal .modal-content .modal-body .rate-content__text .table tbody tr td {
+    font-size: 13px;
+    font-weight: 600;
+    color: #575756;
+    text-align: center;
+    border-top: 1px solid #000;
+}
+.success-rate-modal .modal-content .modal-body .rate-content {
+    position: relative;
+    display: block;
+}
+.success-rate-modal .modal-content .modal-body .rate-content__image img {
+    max-width: 100%;
+}
+.success-rate-modal .modal-content .modal-body .rate-content__image {
+    width: 120px;
+    margin: 0 auto 20px;
+    text-align: center;
+}
+.modal-header .close {
+    margin-top: -2px;
+}
+button.close {
+    -webkit-appearance: none;
+    padding: 0;
+    cursor: pointer;
+    background: 0 0;
+    border: 0;
+}
+.success-rate-modal .modal-content .modal-body .rate-content__text p {
+    font-size: 13px;
+    color: #575756;
+    margin: 0 0 10px;
+}
+.lightbox-content {
+    position: relative;
+    background-color: #fff;
+    -webkit-background-clip: padding-box;
+    background-clip: padding-box;
+    border: 1px solid #999;
+    border: 1px solid rgba(0,0,0,0.2);
+    border-radius: 6px;
+    outline: 0;
+    -webkit-box-shadow: 0 3px 9px rgba(0,0,0,0.5);
+    box-shadow: 0 3px 9px rgba(0,0,0,0.5);
+}
+@media (min-width: 768px) {
+.lightbox-content {
+    -webkit-box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+}
+.modal-footer .close-tkb {
+    font-size: 10px !important;
+    font-weight: bold!important;
+    background-color: #2b476c!important;
+    color: #ffffff !important;
+    cursor: pointer;
+    outline: none;
+    z-index: 1046;
+    box-shadow: none;
+    bottom: 0!important;
+    top: auto!important;
+    left: 0!important;
+    margin-left: auto!important;
+    text-decoration: none;
+    margin-right: auto!important;
+    text-align: center;
+    opacity: 1!important;
+    padding: 0;
+    mix-blend-mode: unset!important;
+    margin: auto!important;
+    font-style: normal;
+    min-height: 0;
+    width: 80px!important;
+    -webkit-backface-visibility: hidden;
+    height: 40px;
+    line-height: 40px;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Source Sans Pro", sans-serif!important;
+} </style>
+<!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<script>
+!function(t,e,n,s,a,c,i,o,p){t.AppsFlyerSdkObject=a,t.AF=t.AF||function(){(t.AF.q=t.AF.q||[]).push([Date.now()].concat(Array.prototype.slice.call(arguments)))},t.AF.id=t.AF.id||i,t.AF.plugins={},o=e.createElement(n),p=e.getElementsByTagName(n)[0],o.async=1,o.src="https://websdk.appsflyer.com?"+(c.length>0?"st="+c.split(",").sort().join(",")+"&":"")+(i.length>0?"af_id="+i:""),p.parentNode.insertBefore(o,p)}(window,document,"script",0,"AF","banners",{banners: {key: "6c387256-5496-418c-9d8d-50d8aef47ed4"}})
+AF('banners', 'showBanner')
+</script><!-- end Simple Custom CSS and JS -->
+<!-- start Simple Custom CSS and JS -->
+<script type="text/javascript">
+jQuery(document).ready(function($) {
+  var lang = window.location.pathname;
+  	lang = "en" + lang;
+	lang = lang.replace("koinp2p", "koinp2p");
+  	lang = lang.replace("koinrobo", "koinrobo");  
+	lang = lang.replace("koinbisnis", "koinbisnis");
+  	lang = lang.replace("koinemployee", "koinemployee");
+  	lang = lang.replace("fitur", "features"); 
+  	lang = lang.replace("diversifikasi", "diversification");  
+  	lang = lang.replace("karir", "career");
+  	lang = lang.replace("tentang-kami", "about-us");
+  	lang = lang.replace("hubungi-kami", "contact-us");
+  	lang = lang.replace("faq", "faq");
+  	lang = lang.replace("kebijakan-privasi", "privacy-policy");
+  	lang = lang.replace("syarat-penggunaan", "terms-of-use");
+  	lang = lang.replace("syarat-ketentuan", "terms-conditions");   
+  	lang = lang.replace("faq-superapp", "faq-superapp");
+  	lang = lang.replace("faq-koinp2p", "faq-koinp2p");
+  	lang = lang.replace("faq-koinbisnis", "faq-koinbisnis");
+  	lang = lang.replace("faq-koinrobo", "faq-koinrobo");
+  	lang = lang.replace("faq-pintar", "faq-pintar");
+  	lang = lang.replace("faq-koinemployee", "faq-koinemployee");  
+  
+	 var link_indo = document.getElementById('button_indo'); 
+	if (link_indo){
+	  link_indo.href = window.location.pathname;	
+	}
+     
+	 var link_en = document.getElementById('button_english'); 
+	if (link_en){
+	  link_en.href = window.location.protocol+ "//" + window.location.host + '/' + lang
+	}
+  
+  	 var link_indomobile = document.getElementById('button_indomobile'); 
+	if (link_indomobile){
+	  link_indomobile.href = window.location.pathname;	
+	}
+     
+	 var link_enmobile = document.getElementById('button_englishmobile'); 
+	if (link_enmobile){
+	  link_enmobile.href = window.location.protocol+ "//" + window.location.host + '/' + lang;	
+	}
+});</script>
+<!-- end Simple Custom CSS and JS -->
+<meta name="generator" content="Site Kit by Google 1.183.0" /><script type="text/javascript" src="//koinp2p.com/?wordfence_syncAttackData=1787268703.7347" async></script><style>.bg{opacity: 0; transition: opacity 1s; -webkit-transition: opacity 1s;} .bg-loaded{opacity: 1;}</style><!--[if IE]><link rel="stylesheet" type="text/css" href="https://koinp2p.com/wp-content/themes/koinworks/assets/css/ie-fallback.css"><script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.6.1/html5shiv.js"></script><script>var head = document.getElementsByTagName('head')[0],style = document.createElement('style');style.type = 'text/css';style.styleSheet.cssText = ':before,:after{content:none !important';head.appendChild(style);setTimeout(function(){head.removeChild(style);}, 0);</script><script src="https://koinp2p.com/wp-content/themes/koinworks/assets/libs/ie-flexibility.js"></script><![endif]--><meta name="generator" content="Elementor 3.26.0; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<link rel="icon" href="https://koinp2p.com/wp-content/uploads/2019/12/cropped-fav-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://koinp2p.com/wp-content/uploads/2019/12/cropped-fav-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://koinp2p.com/wp-content/uploads/2019/12/cropped-fav-180x180.png" />
+<meta name="msapplication-TileImage" content="https://koinp2p.com/wp-content/uploads/2019/12/cropped-fav-270x270.png" />
+<style id="custom-css" type="text/css">:root {--primary-color: #446084;}.full-width .ubermenu-nav, .container, .row{max-width: 1210px}.row.row-collapse{max-width: 1180px}.row.row-small{max-width: 1202.5px}.row.row-large{max-width: 1240px}.header-main{height: 83px}#logo img{max-height: 83px}#logo{width:176px;}.header-bottom{min-height: 10px}.header-top{min-height: 30px}.transparent .header-main{height: 30px}.transparent #logo img{max-height: 30px}.has-transparent + .page-title:first-of-type,.has-transparent + #main > .page-title,.has-transparent + #main > div > .page-title,.has-transparent + #main .page-header-wrapper:first-of-type .page-title{padding-top: 30px;}.header.show-on-scroll,.stuck .header-main{height:70px!important}.stuck #logo img{max-height: 70px!important}.header-bg-color, .header-wrapper {background-color: rgba(255,255,255,0.9)}.header-bottom {background-color: #f1f1f1}.header-main .nav > li > a{line-height: 16px }.stuck .header-main .nav > li > a{line-height: 50px }.header-bottom-nav > li > a{line-height: 16px }@media (max-width: 549px) {.header-main{height: 70px}#logo img{max-height: 70px}}body{font-size: 100%;}@media screen and (max-width: 549px){body{font-size: 100%;}}body{font-family:"Source Sans Pro", sans-serif}body{font-weight: 0}.nav > li > a {font-family:"Source Sans Pro", sans-serif;}.nav > li > a {font-weight: 0;}h1,h2,h3,h4,h5,h6,.heading-font, .off-canvas-center .nav-sidebar.nav-vertical > li > a{font-family: "Source Sans Pro", sans-serif;}h1,h2,h3,h4,h5,h6,.heading-font,.banner h1,.banner h2{font-weight: 700;}.alt-font{font-family: "Source Sans Pro", sans-serif;}.alt-font{font-weight: 0!important;}.absolute-footer, html{background-color: #f6f6f8}/* Custom CSS */ol.custom-footer-list {list-style: lower-alpha;}.label-new.menu-item > a:after{content:"New";}.label-hot.menu-item > a:after{content:"Hot";}.label-sale.menu-item > a:after{content:"Sale";}.label-popular.menu-item > a:after{content:"Popular";}</style>		<style type="text/css" id="wp-custom-css">
+			.home .header-inner ul.header-nav > li:nth-child(4) > a {
+    color: #378DF4;
+    text-shadow: none!important;
+}
+
+.header.transparent:not(.stuck) .header-inner ul.header-nav > li:nth-child(1),
+.header.transparent:not(.stuck) .header-inner ul.header-nav > li:nth-child(2),
+.header.transparent:not(.stuck) .header-inner ul.header-nav > li:nth-child(6),
+.header.transparent:not(.stuck) .header-inner ul.header-nav > li:nth-child(3),
+.header.transparent:not(.stuck) .header-inner ul.header-nav > li:nth-child(5) {
+    font-weight: bold;
+    text-shadow: none;
+}
+.nav-dropdown.nav-dropdown-default>li>a {
+	font-weight: normal!important;
+    text-shadow: none!important;
+}
+
+.schema-faq-question {
+	color: #378DF4;
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 22px;
+letter-spacing: -0.41px;
+}
+
+.faqsearch input[type='search'] {
+	border-right: 0px solid #fff;
+}
+
+.faqsearch .secondary {
+	background: transparent;
+}
+.faqsearch .button.icon {
+    color: rgba(0, 0, 0, 0.25);
+	border: 1px solid #ddd;
+	box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+    transition: color .3s, border .3s, background .3s, opacity .3s;
+		border-left: 0px solid #fff;
+}
+.faqtitlesection .faqtitle {
+	font-size: 32px;
+	letter-spacing: 0.41px;
+	font-weight: 400;
+}
+.faqtitlesection .faqsubtitle {
+font-style: normal;
+font-weight: normal;
+font-size: 20px;
+line-height: 25px;
+letter-spacing: 0.38px;
+color: #071E35;
+}
+.features-key-visual {
+    height: 100vh;
+}
+
+.faq-list-title {
+	color: #378DF4;
+    line-height: 22px;
+    letter-spacing: -0.41px;
+}
+.faq-list-content {
+	font-size: 17px;
+}
+
+span.widget-title {
+	font-style: normal;
+	font-weight: 400;
+	font-size: 20px;
+	line-height: 22px;
+	letter-spacing: -0.41px;
+	color: #2D2D2D;
+	text-transform: none;
+}
+.widget .is-divider {
+    display: none;
+}
+.topik-pilihan-faq a {
+	margin-left: 0.1em;
+	text-align: left;
+	margin-top: 10px;
+	color: #378DF4;
+	font-weight: 500;
+}
+.faq-sidebar ul li {
+	margin-left: auto!important;
+}
+.faq-sidebar {
+	margin-top: 10px;
+}
+.job-opportunity-titlesection h3 {
+	font-weight: 400;
+	color: #378df4;
+	font-size: 20px;
+}
+
+.job-opportunity-titlesection h2 {
+	font-size: 40px;
+    font-weight: 400;
+    text-align: center;
+    color: #071E35;
+}
+.job-opportunity-titlesection p {
+	width: 60%;
+    margin: 0 auto;
+    font-weight: normal;
+    font-size: 22px;
+    color: #566068;
+}    
+.stuck .header-main .nav > li > a {
+    line-height: 15px!important;
+}
+.entry-category {
+	display: none;
+}
+.copyright-footer {
+
+    font-size: 12px;
+    font-family: 'Source Sans Pro',arial,sans-serif;
+	text-align: center;
+	padding: 10px
+}
+.absolute-footer {
+    background-color: #f6f6f8 !important;
+}
+.our-team-mobile {
+	    margin-left: auto!important;
+    margin-right: auto!important;
+    padding: 20px 0 20px 20px!important;
+}
+.team-mobile-title h1 {
+    margin-bottom: 0 !important;
+    font-style: normal;
+    font-weight: bold;
+    font-size: 32px;
+    color: #2B486D;
+}
+/* Home Page */
+html body.home .nav>li.has-icon>a>i {
+    color: rgba(102,102,102,0.85);
+}
+.home .header-wrapper.stuck .header-inner ul.header-nav > li > a {
+	color: #2B486D !important;
+}
+.home .header-inner ul.header-nav > li:nth-child(4) {
+	background: #fff;
+}
+.home .header-wrapper.stuck .header-inner ul.header-nav > li:nth-child(4) {
+    background: #378DF4 !important;
+}
+.home .header-inner ul.header-nav > li:nth-child(4) > a {
+	color: #378DF4;
+}
+.home .header-inner ul.header-nav > li:nth-child(4){
+	cursor: pointer;
+}
+html body.home .header-wrapper.stuck .header-inner ul.header-nav > li:nth-child(4) > a {
+	color: #fff !important;
+}
+
+.nav-dropdown.nav-dropdown-default>li.menu-item-has-children a {
+	font-size: .8em;
+  line-height: 15px;
+  border-bottom: none !important;
+  color: #2B486D;
+}
+
+.nav-dropdown.nav-dropdown-default>li.menu-item-has-children ul li a {
+	padding-left: 16px;
+}
+
+/* Profil Pemegang Saham */
+.profile-title > .col {
+	padding: 0;
+}
+
+.profile-title h1 {
+	width: 55%;
+  margin: 0 auto;
+  font-size: 38px;
+  font-weight: 400;
+  color: #071E35;
+  position: relative;
+}
+
+.profile-intro h2 {
+	width: 65%;
+	font-size: 38px;
+	font-weight: 400;
+	color: #071E35;
+	margin-bottom: .5em;
+}
+
+.profile-intro h3 {
+	width: 65%;
+	font-size: 31px;
+	font-weight: 400;
+	color: #071E35;
+	margin-bottom: .5em;
+}
+
+body span.caption {
+	font-size: 20px;
+  font-weight: 400;
+  color: #378DF4;
+}
+
+.profile-intro .section-content {
+	max-width: 1200px;
+	margin: auto;
+}
+
+.profile-intro .section-content p {
+	font-size: 18px;
+  font-weight: normal;
+  text-align: left;
+  color: #566068;
+	margin-bottom: 10px;
+}
+
+.profile-intro .profile-intro__company {
+	padding: 32px 24px;
+	margin: 30px 0;
+}
+
+.profile-intro__person {
+	margin: 40px 0;
+}
+
+.profile-intro__person .profile-intro__person-image {
+    padding: 40px 0;
+    border: 5px dotted #2B486D;
+    border-radius: 5px;
+    background-image: url(https://koinp2p.com/wp-content/uploads/2019/12/koinp2p-mob.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.profile-intro__person:nth-child(odd) .profile-intro__person-desc {
+	display: flex;
+	align-items: center;
+	margin-right: 60px;
+	flex: 1;
+}
+
+.profile-intro__person:nth-child(even) .profile-intro__person-desc {
+	display: flex;
+	align-items: center;
+	margin-left: 60px;
+	flex: 1;
+}
+
+.profile-intro__notes {
+	margin-top: 100px;
+}
+
+.profile-intro__notes > .col {
+  padding: 40px 60px;
+  border: 2px solid #dbdbdb;
+  border-radius: 10px;
+}
+
+.profile-intro__notes p {
+	margin: 0 !important;
+}
+
+/* About KoinP2P */
+.kw-image--cover img {
+	height: auto !important;
+	object-fit: cover;
+}
+
+.laporan-keuangan h1 {
+	font-size: 38px;
+  font-weight: 400;
+  line-height: 50px;
+  color: #071E35;
+}
+
+.laporan-keuangan .laporan-keuangan__col .col-inner {
+	border: 1px solid #dedede;
+	border-radius: 12px;
+}
+
+.laporan-keuangan {
+	padding-top: 0 !important;
+}
+
+.download-laporan-button {
+	margin-top: 32px;
+}
+
+/* About KoinBisnis */
+ul li {
+	color: #777 !important;
+}
+
+.section {
+	overflow: hidden !important;
+}
+
+.section > .section-content {
+	max-width: 1240px !important;
+	margin: auto;
+}
+
+.koinbisnis-column-wrapper {
+	gap: 32px;
+	flex-wrap: nowrap;
+	margin-bottom: 32px;
+}
+
+.koinbisnis-product-col {
+	padding: 40px !important;
+	border: 1px solid;
+	background-color: #fff;
+}
+
+@media (min-width: 320px) and (max-width: 767px) {
+	#content .home-key-visual .section-bg {
+    background: url(//koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Hero-Mobile.png);
+    background-size: cover;
+}
+	.section.profile-title {
+		padding-top: 45px !important;
+		padding-bottom: 45px !important;
+	}
+	.section.profile-title h1 {
+		width: 100%;
+		font-size: 27px;
+	}
+	.section.profile-intro {
+		padding-top: 30px !important;
+		padding-bottom: 80px !important;
+	}
+	.profile-intro__notes > .col {
+		padding: 20px;
+	}
+	.section.profile-intro .profile-intro__company {
+		margin: 0;
+		padding: 32px 5px;
+	}
+	.profile-intro .section-content p {
+	font-size: 16px;
+	}
+	.profile-intro h2 {
+    width: 100%;
+    font-size: 26px;
+    margin-bottom: 0.5em;
+	}
+	.profile-intro h3 {
+    width: 100%;
+    font-size: 24px;
+	}
+	.profile-intro__person {
+		padding: 0 20px;
+	}
+	.profile-intro__person .profile-intro__person-desc {
+		margin: 0 !important;
+		margin-top: 20px !important;
+	}
+	.profile-intro__person:nth-child(odd) {
+		display: flex;
+		flex-direction: column-reverse;
+	}
+	.profile-intro__notes {
+		padding: 0 20px;
+		margin-top: 40px;
+	}
+	.koinbisnis-column-wrapper {
+		flex-wrap: nowrap !important;
+		flex-direction: column !important;
+	}
+}		</style>
+		</head>
+
+<body data-rsssl=1 class="home page-template-default page page-id-6698 nested-list full-width lightbox nav-dropdown-has-arrow page-template-blank page-template-blank-php elementor-default elementor-kit-8210">
+
+	<div class="mfp-bg mfp-ready"></div>
+	<div class="mfp-wrap mfp-auto-cursor mfp-ready" tabindex="-1" style="overflow: hidden auto;">
+	  <div class="mfp-container mfp-s-ready mfp-inline-holder">
+		<div class="mfp-content">
+		  <div id="tkb" class="lightbox-by-id lightbox-content lightbox-white" style="max-width:600px ;padding:20px">
+			<p></p>
+			<div class="modal fade success-rate-modal" id="SuccesRateModal" tabindex="-1" role="dialog" aria-labelledby="timingModal">
+			  <div class="modal-dialog" role="document">
+				<div class="modal-content">
+				  <div class="modal-header">
+					<h4 class="modal-title">Tingkat Keberhasilan <br>
+					</h4>
+					<p></p>
+				  </div>
+				  <div class="modal-body">
+					<div class="rate-content">
+					  <div class="rate-content__image">
+						<img src="//koinp2p.com/wp-content/uploads/2019/12/logo-ojk-footer.png" alt="Ojk">
+					  </div>
+					  <p></p>
+					</div>
+					<div class="rate-content__text">
+					  <p>Berdasarkan aturan terbaru mengenai Publikasi Tingkat Keberhasilan Penyelesaian Kewajiban Pinjam-Meminjam oleh OJK No. No. S-227/NB.21/2019 pada 9 April 2019, KoinWorks sebagai penyelenggara teknologi finansial (tekfin) wajib memublikasikan tingkat keberhasilan penyelesaian kewajiban pinjam-meminjam pada halaman utama kami (TKB90).</p>
+					  <p>Semakin tinggi persentase TKB90 yang tertera, semakin baik pula penyelenggaraan pinjam-meminjam yang dijalankan tekfin tersebut.</p>
+					  <p>Rumus perhitungan yang digunakan untuk menghitungnya adalah sebagai berikut:</p>
+						<div class="rate-content__slide-group splide" role="group" aria-label="Rate Perhitungan Masing-masing TKB">
+						  <div class="splide__track">
+								<div class="splide__list">
+									<div class="splide__slide">
+										  <div class="text-center blue-bold-big">
+											TKB 90 = <span data-sheets-root="1">19.73%</span>										  </div>
+										  <p>
+											<strong>TKB 90 = 100% - NPL90</strong>
+										  </p>
+										  <table class="table mb-0 border-0">
+											<tbody>
+											  <tr>
+												<td rowspan="2">NPL90 =</td>
+												<td>Outstanding kredit macet di atas 90 hari</td>
+												<td rowspan="2">x 100%</td>
+											  </tr>
+											  <tr>
+												<td>Outstanding keseluruhan</td>
+											  </tr>
+											</tbody>
+										  </table>
+									</div>
+									<div class="splide__slide">
+										  <div class="text-center blue-bold-big">
+											<strong>TKB 60 = <span data-sheets-root="1">9.87%</span></strong>
+										  </div>
+										  <p>
+											<strong>TKB 60 = 100% - NPL60</strong>
+										  </p>
+										  <table  class="table mb-0 border-0">
+											<tbody>
+											  <tr>
+												<td rowspan="2">NPL60 =</td>
+												<td>Outstanding kredit macet di atas 60 hari</td>
+												<td rowspan="2">x 100%</td>
+											  </tr>
+											  <tr>
+												<td>Outstanding keseluruhan</td>
+											  </tr>
+											</tbody>
+										  </table>
+									</div>
+									<div class="splide__slide">
+										  <div class="text-center blue-bold-big">
+											<strong>TKB 30 = <span data-sheets-root="1">7.10%</span></strong>
+										  </div>
+										  <p>
+											<strong>TKB 30 = 100% - NPL30</strong>
+										  </p>
+										  <table  class="table mb-0 border-0">
+											<tbody>
+											  <tr>
+												<td rowspan="2">NPL30 =</td>
+												<td>Outstanding kredit macet di atas 30 hari</td>
+												<td rowspan="2">x 100%</td>
+											  </tr>
+											  <tr>
+												<td>Outstanding keseluruhan</td>
+											  </tr>
+											</tbody>
+										  </table>
+									</div>
+									<div class="splide__slide">
+										  <div class="text-center blue-bold-big">
+											<strong>TKB 0 = <span data-sheets-root="1">2.12%</span></strong>
+										  </div>
+										  <p>
+											<strong>TKB 0 = 100% - NPL0</strong>
+										  </p>
+										  <table  class="table mb-0 border-0">
+											<tbody>
+											  <tr>
+												<td rowspan="2">NPL0 =</td>
+												<td>Outstanding kredit macet di atas 0 hari</td>
+												<td rowspan="2">x 100%</td>
+											  </tr>
+											  <tr>
+												<td>Outstanding keseluruhan</td>
+											  </tr>
+											</tbody>
+										  </table>
+									</div>
+								</div>
+						  </div>
+						</div>
+					</div>
+				  </div>
+				  <div class="modal-footer">
+					<button title="Tutup" type="button" class="mfp-close close-tkb">Tutup</button>
+				  </div>
+				  <p></p>
+				</div>
+			  </div>
+			</div>
+			<p></p>
+		  </div>
+		</div>
+		<div class="mfp-preloader">Loading...</div>
+	  </div>
+	  <div class="last-updated">
+		TKB diperbaharui pada: <span class="last-updated__text"></span>  
+	  </div>
+	  <button title="Close (Esc)" type="button" class="mfp-close">
+		<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x">
+		  <line x1="18" y1="6" x2="6" y2="18"></line>
+		  <line x1="6" y1="6" x2="18" y2="18"></line>
+		</svg>
+	  </button>
+	</div>
+	
+<a class="skip-link screen-reader-text" href="#main">Skip to content</a>
+
+<div id="wrapper">
+
+	
+	<header id="header" class="header ">
+		<div class="header-wrapper">
+			<div id="masthead" class="header-main hide-for-sticky has-sticky-logo">
+      <div class="header-inner flex-row container logo-left" role="navigation">
+
+          <!-- Logo -->
+          <div id="logo" class="flex-col logo">
+            <!-- Header logo -->
+<a href="https://koinp2p.com/" title="KoinP2P - Pionir Peer to Peer (P2P) Lending Indonesia" rel="home">
+    <img width="176" height="83" src="https://koinp2p.com/wp-content/uploads/2023/12/logo-koinp2p.png" class="header-logo-sticky" alt="KoinP2P"/><img width="176" height="83" src="https://koinp2p.com/wp-content/uploads/2023/12/logo-koinp2p.png" class="header_logo header-logo" alt="KoinP2P"/><img  width="176" height="83" src="https://koinp2p.com/wp-content/uploads/2020/06/logo-koinp2p-white.png" class="header-logo-dark" alt="KoinP2P"/></a>
+          </div>
+
+          <!-- Mobile Left Elements -->
+          <div class="flex-col show-for-medium flex-left">
+            <ul class="mobile-nav nav nav-left ">
+                          </ul>
+          </div>
+
+          <!-- Left Elements -->
+          <div class="flex-col hide-for-medium flex-left
+            flex-grow">
+            <ul class="header-nav header-nav-main nav nav-left  nav-uppercase" >
+                          </ul>
+          </div>
+
+          <!-- Right Elements -->
+          <div class="flex-col hide-for-medium flex-right">
+            <ul class="header-nav header-nav-main nav nav-right  nav-uppercase">
+              <li id="menu-item-8585" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children  menu-item-8585 has-dropdown"><a href="#" class="nav-top-link">Pendanaan<i class="icon-angle-down" ></i></a>
+<ul class='nav-dropdown nav-dropdown-default'>
+	<li id="menu-item-8586" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children  menu-item-8586 nav-dropdown-col"><a href="#vidkoinp2pdesktop">KOINP2P</a>
+	<ul class='nav-column nav-dropdown-default'>
+		<li id="menu-item-8587" class="menu-item menu-item-type-post_type menu-item-object-page  menu-item-8587"><a href="https://koinp2p.com/tentang-koinp2p/">Tentang KoinP2P</a></li>
+		<li id="menu-item-8588" class="menu-item menu-item-type-post_type menu-item-object-page  menu-item-8588"><a href="https://koinp2p.com/auto-purchase/">Pembaruan Fitur Auto Purchase KoinP2P</a></li>
+		<li id="menu-item-8844" class="menu-item menu-item-type-post_type menu-item-object-page  menu-item-8844"><a href="https://koinp2p.com/rupd/">Rapat Umum Pemberi Dana (RUPD)</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-8589" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children  menu-item-8589 has-dropdown"><a href="#" class="nav-top-link">Pinjaman<i class="icon-angle-down" ></i></a>
+<ul class='nav-dropdown nav-dropdown-default'>
+	<li id="menu-item-8590" class="menu-item menu-item-type-custom menu-item-object-custom  menu-item-8590"><a href="https://koinbisnis.koinp2p.com/">KoinBisnis</a></li>
+	<li id="menu-item-8591" class="menu-item menu-item-type-custom menu-item-object-custom  menu-item-8591"><a href="https://koininvoice.koinp2p.com/">KoinBisnis &#8211; Invoice</a></li>
+</ul>
+</li>
+<li id="menu-item-8592" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children  menu-item-8592 has-dropdown"><a href="#" class="nav-top-link">Perusahaan<i class="icon-angle-down" ></i></a>
+<ul class='nav-dropdown nav-dropdown-default'>
+	<li id="menu-item-8593" class="menu-item menu-item-type-post_type menu-item-object-page  menu-item-8593"><a href="https://koinp2p.com/tentang-kami/">Tentang Kami</a></li>
+	<li id="menu-item-8594" class="menu-item menu-item-type-post_type menu-item-object-page  menu-item-8594"><a href="https://koinp2p.com/tentang-kami/profil-pemegang-saham/">Profil Pemegang Saham</a></li>
+	<li id="menu-item-8595" class="menu-item menu-item-type-post_type menu-item-object-page  menu-item-8595"><a href="https://koinp2p.com/hubungi-kami/">Hubungi Kami</a></li>
+	<li id="menu-item-8607" class="menu-item menu-item-type-taxonomy menu-item-object-category  menu-item-8607"><a href="https://koinp2p.com/media/">Media</a></li>
+	<li id="menu-item-8597" class="menu-item menu-item-type-post_type menu-item-object-page  menu-item-8597"><a href="https://koinp2p.com/faq/">FAQ</a></li>
+</ul>
+</li>
+<li id="menu-item-8598" class="menu-item menu-item-type-custom menu-item-object-custom  menu-item-8598"><a href="https://app.koinp2p.com/login" class="nav-top-link">Masuk</a></li>
+<div class="tkb"><a href="#" class="tkb__item tkb__item--90 active"><div class="tkb__item-inner"><span class="tkb__item-title">TKB 90</span> <i class="fas fa-info-circle"></i></div><span class="tkb__item-number"><span data-sheets-root="1">19.73%</span></span></a></a></a></a></div>            </ul>
+          </div>
+
+          <!-- Mobile Right Elements -->
+          <div class="flex-col show-for-medium flex-right">
+            <ul class="mobile-nav nav nav-right ">
+              <li class="nav-icon has-icon">
+  <div class="header-button">		<a href="#" data-open="#main-menu" data-pos="right" data-bg="main-menu-overlay" data-color="" class="icon primary button circle is-small" aria-label="Menu" aria-controls="main-menu" aria-expanded="false">
+		
+		  <i class="icon-menu" ></i>
+		  		</a>
+	 </div> </li>            </ul>
+          </div>
+
+      </div><!-- .header-inner -->
+     
+            <!-- Header divider -->
+      <div class="container"><div class="top-divider full-width"></div></div>
+      </div><!-- .header-main -->
+<div class="header-bg-container fill"><div class="header-bg-image fill"></div><div class="header-bg-color fill"></div></div><!-- .header-bg-container -->		</div><!-- header-wrapper-->
+	</header>
+
+	
+	<main id="main" class="">
+
+
+<div id="content" role="main" class="content-area">
+
+		
+			<div class="nolwrap">
+<div class="row row-full-width home-mobile show-for-medium"  id="row-2126718724"> <div class="col no-padding small-12 large-12"  ><div class="col-inner"  > 	<section class="section home-key-visual dark is-full-height" id="section_1990739027">
+		<div class="bg section-bg fill bg-fill  bg-loaded" >
+
+			
+			
+			
+
+		</div><!-- .section-bg -->
+
+		<div class="section-content relative">
+			 <div class="row row-ojk-long"  id="row-397009453"> <div class="col medium-4 small-6 large-4"  ><div class="col-inner"  > 	<div class="img has-hover ojk-logo-long hidden x md-x lg-x y md-y lg-y" id="image_443205598">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="346" height="68" src="https://koinp2p.com/wp-content/uploads/2020/06/OJK-mobile-white.png" class="attachment-original size-original" alt="OJK mobile white" srcset="https://koinp2p.com/wp-content/uploads/2020/06/OJK-mobile-white.png 346w, https://koinp2p.com/wp-content/uploads/2020/06/OJK-mobile-white-300x59.png 300w" sizes="(max-width: 346px) 100vw, 346px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_443205598 {
+  width: 100%;
+}
+</style>
+	</div>
+	 </div></div> <div class="col col-tkb medium-4 small-6 large-4"  ><div class="col-inner"  > <div class="tkb">
+
+&nbsp;
+<a href="#" class="tkb__item tkb__item--90 active">
+<div class="tkb__item-inner"><span class="tkb__item-title"><span style="color: grey;">TKB 90</span></span> <i class="fas fa-info-circle"></i></div>
+<span class="tkb__item-number"><span data-sheets-root="1">19.73%</span></span>
+</a>
+
+</div> </div></div> 
+<style scope="scope">
+
+</style>
+</div>
+<h1>Pendanaan untuk Beragam Kebutuhan Finansial</h1>
+<h2>Mulai dari mengembangkan aset hingga meminjam dana untuk kebutuhan pribadi atau bisnis bisa kamu temukan di sini.</h2>
+		</div><!-- .section-content -->
+
+		
+<style scope="scope">
+
+#section_1990739027 {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  min-height: 100vh;
+  background-color: rgb(255, 255, 255);
+}
+</style>
+	</section>
+	 	<section class="section home-mini-banner" id="section_1996472511">
+		<div class="bg section-bg fill bg-fill  bg-loaded" >
+
+			
+			
+			
+
+		</div><!-- .section-bg -->
+
+		<div class="section-content relative">
+			 	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_2078387392">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="750" height="1334" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peer-to-Peer-Lending-Indonesia-KoinWorks.jpg" class="attachment-original size-original" alt="KoinP2P Peer to Peer Lending Indonesia KoinWorks" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peer-to-Peer-Lending-Indonesia-KoinWorks.jpg 750w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peer-to-Peer-Lending-Indonesia-KoinWorks-169x300.jpg 169w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peer-to-Peer-Lending-Indonesia-KoinWorks-576x1024.jpg 576w" sizes="(max-width: 750px) 100vw, 750px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_2078387392 {
+  width: 100%;
+}
+</style>
+	</div>
+	 		</div><!-- .section-content -->
+
+		
+<style scope="scope">
+
+#section_1996472511 {
+  padding-top: 0px;
+  padding-bottom: 0px;
+  min-height: 320px;
+}
+
+
+@media (min-width:550px) {
+
+  #section_1996472511 {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+}
+</style>
+	</section>
+	 </div></div> 
+<style scope="scope">
+
+</style>
+</div> 	<section class="section home-key-visual dark hide-for-medium is-full-height" id="section_304135277">
+		<div class="bg section-bg fill bg-fill  " >
+
+			
+			
+			
+
+		</div><!-- .section-bg -->
+
+		<div class="section-content relative">
+			 <div class="row row-ojk-long"  id="row-280055321"> <div class="col medium-3 small-12 large-3"  ><div class="col-inner"  > 	<div class="img has-hover ojk-logo-long hidden x md-x lg-x y md-y lg-y" id="image_287093602">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="1152" height="264" src="https://koinp2p.com/wp-content/uploads/2020/06/Licensed-by-OJK-ID-white.png" class="attachment-original size-original" alt="Licensed-by-OJK-ID-white" srcset="https://koinp2p.com/wp-content/uploads/2020/06/Licensed-by-OJK-ID-white.png 1152w, https://koinp2p.com/wp-content/uploads/2020/06/Licensed-by-OJK-ID-white-300x69.png 300w, https://koinp2p.com/wp-content/uploads/2020/06/Licensed-by-OJK-ID-white-1024x235.png 1024w, https://koinp2p.com/wp-content/uploads/2020/06/Licensed-by-OJK-ID-white-768x176.png 768w" sizes="(max-width: 1152px) 100vw, 1152px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_287093602 {
+  width: 75%;
+}
+</style>
+	</div>
+	 </div></div> 
+<style scope="scope">
+
+</style>
+</div>
+<h1>Pendanaan untuk Beragam Kebutuhan Finansial</h1>
+<h2>Mulai dari mengembangkan aset hingga meminjam dana untuk kebutuhan pribadi atau bisnis bisa kamu temukan di sini.</h2>
+ 		</div><!-- .section-content -->
+
+		
+<style scope="scope">
+
+#section_304135277 {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  min-height: 100vh;
+  background-color: rgb(0, 0, 0);
+}
+#section_304135277 .section-bg.bg-loaded {
+  background-image: url(https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peer-to-Peer-Lending-Indonesia-1.jpg);
+}
+</style>
+	</section>
+	 	<section class="section hide-for-medium" id="section_670565235">
+		<div class="bg section-bg fill bg-fill  bg-loaded" >
+
+			
+			
+			
+
+		</div><!-- .section-bg -->
+
+		<div class="section-content relative">
+			 <div id="statistic_desktop">	<section class="section slider-statistic" id="section_816710936">
+		<div class="bg section-bg fill bg-fill  bg-loaded" >
+
+			
+			
+			
+
+		</div><!-- .section-bg -->
+
+		<div class="section-content relative">
+			<div class="row"  id="row-1775337403">
+
+<div class="col small-12 large-12"  ><div class="col-inner"  >
+<h2>Statistik KoinP2P (Oktober 2025)</h2>
+</div></div>
+
+</div>
+<div class="slider-wrapper relative slider-main" id="slider-255402024" >
+    <div class="slider slider-nav-circle slider-nav-large slider-nav-light slider-style-normal"
+        data-flickity-options='{
+            "cellAlign": "center",
+            "imagesLoaded": true,
+            "lazyLoad": 1,
+            "freeScroll": false,
+            "wrapAround": true,
+            "autoPlay": 6000,
+            "pauseAutoPlayOnHover" : true,
+            "prevNextButtons": false,
+            "contain" : true,
+            "adaptiveHeight" : true,
+            "dragThreshold" : 10,
+            "percentPosition": true,
+            "pageDots": true,
+            "rightToLeft": false,
+            "draggable": true,
+            "selectedAttraction": 0.1,
+            "parallax" : 0,
+            "friction": 0.6        }'
+        >
+        
+
+<div class="row align-center row-stat"  id="row-1852089004">
+
+<div class="col medium-4 small-6 large-4"  ><div class="col-inner" style="background-color:rgb(246, 246, 248);" >
+
+
+		<div class="icon-box featured-box icon-box-top text-left"  >
+					<div class="icon-box-img" style="width: 130px">
+				<div class="icon">
+					<div class="icon-inner" >
+						<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending.png" class="attachment-medium size-medium" alt="KoinP2P Total Pinjaman Sejak Berdiri P2P Lending" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />					</div>
+				</div>
+			</div>
+				<div class="icon-box-text last-reset">
+									
+<h3>Rp 35,400,922,888,387</h3>
+Total Pinjaman Sejak Berdiri
+
+		</div>
+	</div><!-- .icon-box -->
+	
+	
+
+</div></div>
+<div class="col medium-4 small-6 large-4"  ><div class="col-inner" style="background-color:rgb(246, 246, 248);" >
+
+
+		<div class="icon-box featured-box icon-box-top text-left"  >
+					<div class="icon-box-img" style="width: 130px">
+				<div class="icon">
+					<div class="icon-inner" >
+						<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini.png" class="attachment-medium size-medium" alt="KoinP2P Total Pinjaman Tahun Ini" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />					</div>
+				</div>
+			</div>
+				<div class="icon-box-text last-reset">
+									
+<h3>Rp 835,712,176,763</h3>
+Total Pinjaman Tahun Ini
+
+		</div>
+	</div><!-- .icon-box -->
+	
+	
+
+</div></div>
+<div class="col medium-4 small-6 large-4"  ><div class="col-inner" style="background-color:rgb(246, 246, 248);" >
+
+
+		<div class="icon-box featured-box icon-box-top text-left"  >
+					<div class="icon-box-img" style="width: 130px">
+				<div class="icon">
+					<div class="icon-inner" >
+						<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas.png" class="attachment-medium size-medium" alt="KoinP2P Total Pinjaman yang Belum Lunas" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />					</div>
+				</div>
+			</div>
+				<div class="icon-box-text last-reset">
+									
+<h3>Rp 523,795,089,109</h3>
+Total Pinjaman yang Belum Lunas
+
+		</div>
+	</div><!-- .icon-box -->
+	
+	
+
+</div></div>
+<div class="col medium-4 small-6 large-4"  ><div class="col-inner" style="background-color:rgb(246, 246, 248);" >
+
+
+		<div class="icon-box featured-box icon-box-top text-left"  >
+					<div class="icon-box-img" style="width: 130px">
+				<div class="icon">
+					<div class="icon-inner" >
+						<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu.png" class="attachment-medium size-medium" alt="KoinP2P Peminjam Individu" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />					</div>
+				</div>
+			</div>
+				<div class="icon-box-text last-reset">
+									
+<h3>32.462 Pengguna</h3>
+Peminjam Individu
+
+		</div>
+	</div><!-- .icon-box -->
+	
+	
+
+</div></div>
+<div class="col medium-4 small-6 large-4"  ><div class="col-inner" style="background-color:rgb(246, 246, 248);" >
+
+
+		<div class="icon-box featured-box icon-box-top text-left"  >
+					<div class="icon-box-img" style="width: 130px">
+				<div class="icon">
+					<div class="icon-inner" >
+						<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Institusional.png" class="attachment-medium size-medium" alt="KoinP2P Peminjam Institusional" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Institusional.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Institusional-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />					</div>
+				</div>
+			</div>
+				<div class="icon-box-text last-reset">
+									
+<h3>2,023 Pengguna</h3>
+Peminjam Institusional
+
+		</div>
+	</div><!-- .icon-box -->
+	
+	
+
+</div></div>
+
+
+<style scope="scope">
+
+</style>
+</div>
+<div class="row align-center row-stat"  id="row-1562882674">
+
+<div class="col medium-4 small-6 large-4"  ><div class="col-inner" style="background-color:rgb(246, 246, 248);" >
+
+
+		<div class="icon-box featured-box icon-box-top text-left"  >
+					<div class="icon-box-img" style="width: 130px">
+				<div class="icon">
+					<div class="icon-inner" >
+						<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending.png" class="attachment-medium size-medium" alt="KoinP2P Total Pinjaman Sejak Berdiri P2P Lending" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />					</div>
+				</div>
+			</div>
+				<div class="icon-box-text last-reset">
+									
+<h3>295 Pengguna</h3>
+Peminjam Tahun Ini
+
+		</div>
+	</div><!-- .icon-box -->
+	
+	
+
+</div></div>
+<div class="col medium-4 small-6 large-4"  ><div class="col-inner" style="background-color:rgb(246, 246, 248);" >
+
+
+		<div class="icon-box featured-box icon-box-top text-left"  >
+					<div class="icon-box-img" style="width: 130px">
+				<div class="icon">
+					<div class="icon-inner" >
+						<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas.png" class="attachment-medium size-medium" alt="KoinP2P Total Pinjaman yang Belum Lunas" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />					</div>
+				</div>
+			</div>
+				<div class="icon-box-text last-reset">
+									
+<h3>1,275 Pengguna</h3>
+Dengan Status Pinjaman Belum Lunas
+
+		</div>
+	</div><!-- .icon-box -->
+	
+	
+
+</div></div>
+<div class="col medium-4 small-6 large-4"  ><div class="col-inner" style="background-color:rgb(246, 246, 248);" >
+
+
+		<div class="icon-box featured-box icon-box-top text-left"  >
+					<div class="icon-box-img" style="width: 130px">
+				<div class="icon">
+					<div class="icon-inner" >
+						<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu.png" class="attachment-medium size-medium" alt="KoinP2P Peminjam Individu" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />					</div>
+				</div>
+			</div>
+				<div class="icon-box-text last-reset">
+									
+<h3>111,771 Pengguna</h3>
+Pemberi Pinjaman
+
+		</div>
+	</div><!-- .icon-box -->
+	
+	
+
+</div></div>
+<div class="col medium-4 small-6 large-4"  ><div class="col-inner" style="background-color:rgb(246, 246, 248);" >
+
+
+		<div class="icon-box featured-box icon-box-top text-left"  >
+					<div class="icon-box-img" style="width: 130px">
+				<div class="icon">
+					<div class="icon-inner" >
+						<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individual-Aktif.png" class="attachment-medium size-medium" alt="KoinP2P Peminjam Individual Aktif" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individual-Aktif.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individual-Aktif-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />					</div>
+				</div>
+			</div>
+				<div class="icon-box-text last-reset">
+									
+<h3>12,134 Pengguna</h3>
+Pemberi Pinjaman Aktif
+
+		</div>
+	</div><!-- .icon-box -->
+	
+	
+
+</div></div>
+<div class="col medium-4 small-6 large-4"  ><div class="col-inner" style="background-color:rgb(246, 246, 248);" >
+
+
+		<div class="icon-box featured-box icon-box-top text-left"  >
+					<div class="icon-box-img" style="width: 130px">
+				<div class="icon">
+					<div class="icon-inner" >
+						<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini.png" class="attachment-medium size-medium" alt="KoinP2P Total Pinjaman Tahun Ini" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />					</div>
+				</div>
+			</div>
+				<div class="icon-box-text last-reset">
+									
+<h3>14,828 Pengguna</h3>
+Pemberi Pinjaman Tahun Ini
+
+		</div>
+	</div><!-- .icon-box -->
+	
+	
+
+</div></div>
+
+
+<style scope="scope">
+
+</style>
+</div>
+
+     </div>
+
+     <div class="loading-spin dark large centered"></div>
+
+     <style scope="scope">
+             </style>
+</div><!-- .ux-slider-wrapper -->
+
+
+
+		</div><!-- .section-content -->
+
+		
+<style scope="scope">
+
+#section_816710936 {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  min-height: 455px;
+  background-color: rgb(248, 252, 255);
+}
+</style>
+	</section>
+	
+<div class="rata-rata-imbalhasil" style="margin-top: 30px; text-align: center;">
+<h3 style="font-size: 22px; margin-bottom: 15px;">Rata-rata Imbal Hasil Pengguna</h3>
+<div style="overflow-x: auto; display: inline-block; max-width: 100%;">
+<table style="border-collapse: collapse; width: 100%; max-width: 500px; margin: auto; font-size: 16px;">
+<thead style="background: #f6f6f8;">
+<tr>
+<th style="border: 1px solid #ddd; padding: 8px; text-align: left;">Tahun</th>
+<th style="border: 1px solid #ddd; padding: 8px;">2022</th>
+<th style="border: 1px solid #ddd; padding: 8px;">2023</th>
+<th style="border: 1px solid #ddd; padding: 8px;">2024</th>
+<th style="border: 1px solid #ddd; padding: 8px;">2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #ddd; padding: 8px; text-align: left;">Rata-rata Imbal Hasil Pengguna</td>
+<td style="border: 1px solid #ddd; padding: 8px;">14.36%</td>
+<td style="border: 1px solid #ddd; padding: 8px;">14.09%</td>
+<td style="border: 1px solid #ddd; padding: 8px;">13.52%</td>
+<td style="border: 1px solid #ddd; padding: 8px;">17.67%*</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="font-size: 13px; margin-top: 5px;">* Bulan berjalan</p>
+
+</div>
+</div> 		</div><!-- .section-content -->
+
+		
+<style scope="scope">
+
+#section_670565235 {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+</style>
+	</section>
+	 	<section class="section show-for-small" id="section_1536967514">
+		<div class="bg section-bg fill bg-fill  bg-loaded" >
+
+			
+			
+			
+
+		</div><!-- .section-bg -->
+
+		<div class="section-content relative">
+			 <div id="statistic_mobile">
+
+	<section class="section slider-accessible show-for-small" id="section_689045913">
+		<div class="bg section-bg fill bg-fill  bg-loaded" >
+
+			
+			
+			
+
+		</div><!-- .section-bg -->
+
+		<div class="section-content relative">
+			
+<h2>Statistik KoinP2P
+<small>(September 2025)</small></h2>
+<div class="slider-wrapper relative slider-bisnis" id="slider-585573078" >
+    <div class="slider slider-nav-circle slider-nav-large slider-nav-light slider-style-normal"
+        data-flickity-options='{
+            "cellAlign": "center",
+            "imagesLoaded": true,
+            "lazyLoad": 1,
+            "freeScroll": false,
+            "wrapAround": true,
+            "autoPlay": 6000,
+            "pauseAutoPlayOnHover" : true,
+            "prevNextButtons": true,
+            "contain" : true,
+            "adaptiveHeight" : true,
+            "dragThreshold" : 10,
+            "percentPosition": true,
+            "pageDots": true,
+            "rightToLeft": false,
+            "draggable": true,
+            "selectedAttraction": 0.1,
+            "parallax" : 0,
+            "friction": 0.6        }'
+        >
+        
+
+
+  <div class="banner has-hover" id="banner-1889516404">
+          <div class="banner-inner fill">
+        <div class="banner-bg fill" >
+            <div class="bg fill bg-fill "></div>
+                        <div class="overlay"></div>            
+                    </div><!-- bg-layers -->
+        <div class="banner-layers container">
+            <div class="fill banner-link"></div>            
+
+   <div id="text-box-1673846240" class="text-box banner-layer x50 md-x50 lg-x50 y50 md-y50 lg-y50 res-text">
+                                <div class="text dark">
+              
+              <div class="text-inner text-center">
+                  
+
+	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1904977127">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending.png" class="attachment-original size-original" alt="KoinP2P Total Pinjaman Sejak Berdiri P2P Lending" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_1904977127 {
+  width: 100%;
+}
+</style>
+	</div>
+	
+<h3>Rp 35,392,696,488,387</h3>
+<font color="black"> Total Pinjaman Sejak Berdiri </font>
+
+              </div>
+           </div><!-- text-box-inner -->
+                            
+<style scope="scope">
+
+#text-box-1673846240 {
+  width: 60%;
+}
+#text-box-1673846240 .text {
+  font-size: 100%;
+}
+</style>
+    </div><!-- text-box -->
+ 
+
+        </div><!-- .banner-layers -->
+      </div><!-- .banner-inner -->
+
+            
+<style scope="scope">
+
+#banner-1889516404 {
+  padding-top: 320px;
+  background-color: rgb(255, 255, 255);
+}
+#banner-1889516404 .overlay {
+  background-color: rgb(248, 252, 255);
+}
+
+
+@media (min-width:550px) {
+
+  #banner-1889516404 {
+    padding-top: 500px;
+  }
+  #banner-1889516404 .overlay {
+    background-color: rgba(0, 0, 0, 0.17);
+  }
+
+}
+</style>
+  </div><!-- .banner -->
+
+
+
+  <div class="banner has-hover" id="banner-1761045423">
+          <div class="banner-inner fill">
+        <div class="banner-bg fill" >
+            <div class="bg fill bg-fill "></div>
+                        <div class="overlay"></div>            
+                    </div><!-- bg-layers -->
+        <div class="banner-layers container">
+            <div class="fill banner-link"></div>            
+
+   <div id="text-box-1063914007" class="text-box banner-layer x50 md-x50 lg-x50 y50 md-y50 lg-y50 res-text">
+                                <div class="text dark">
+              
+              <div class="text-inner text-center">
+                  
+
+	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1616506156">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini.png" class="attachment-original size-original" alt="KoinP2P Total Pinjaman Tahun Ini" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_1616506156 {
+  width: 100%;
+}
+</style>
+	</div>
+	
+<h3>Rp 827,485,776,763</h3>
+<font color="black"> Total Pinjaman Tahun Ini </font>
+
+              </div>
+           </div><!-- text-box-inner -->
+                            
+<style scope="scope">
+
+#text-box-1063914007 {
+  width: 60%;
+}
+#text-box-1063914007 .text {
+  font-size: 100%;
+}
+</style>
+    </div><!-- text-box -->
+ 
+
+        </div><!-- .banner-layers -->
+      </div><!-- .banner-inner -->
+
+            
+<style scope="scope">
+
+#banner-1761045423 {
+  padding-top: 320px;
+  background-color: rgb(255, 255, 255);
+}
+#banner-1761045423 .overlay {
+  background-color: rgb(248, 252, 255);
+}
+
+
+@media (min-width:550px) {
+
+  #banner-1761045423 {
+    padding-top: 500px;
+  }
+  #banner-1761045423 .overlay {
+    background-color: rgba(0, 0, 0, 0.17);
+  }
+
+}
+</style>
+  </div><!-- .banner -->
+
+
+
+  <div class="banner has-hover" id="banner-737966251">
+          <div class="banner-inner fill">
+        <div class="banner-bg fill" >
+            <div class="bg fill bg-fill "></div>
+                        <div class="overlay"></div>            
+                    </div><!-- bg-layers -->
+        <div class="banner-layers container">
+            <div class="fill banner-link"></div>            
+
+   <div id="text-box-1899961252" class="text-box banner-layer x50 md-x50 lg-x50 y50 md-y50 lg-y50 res-text">
+                                <div class="text dark">
+              
+              <div class="text-inner text-center">
+                  
+
+	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1117482422">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas.png" class="attachment-original size-original" alt="KoinP2P Total Pinjaman yang Belum Lunas" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_1117482422 {
+  width: 100%;
+}
+</style>
+	</div>
+	
+<h3>Rp 529,382,528,979</h3>
+<font color="black"> Total Pinjaman yang Belum Lunas </font>
+
+              </div>
+           </div><!-- text-box-inner -->
+                            
+<style scope="scope">
+
+#text-box-1899961252 {
+  width: 60%;
+}
+#text-box-1899961252 .text {
+  font-size: 100%;
+}
+</style>
+    </div><!-- text-box -->
+ 
+
+        </div><!-- .banner-layers -->
+      </div><!-- .banner-inner -->
+
+            
+<style scope="scope">
+
+#banner-737966251 {
+  padding-top: 320px;
+  background-color: rgb(255, 255, 255);
+}
+#banner-737966251 .overlay {
+  background-color: rgb(248, 252, 255);
+}
+
+
+@media (min-width:550px) {
+
+  #banner-737966251 {
+    padding-top: 500px;
+  }
+  #banner-737966251 .overlay {
+    background-color: rgba(0, 0, 0, 0.17);
+  }
+
+}
+</style>
+  </div><!-- .banner -->
+
+
+
+
+  <div class="banner has-hover" id="banner-741745769">
+          <div class="banner-inner fill">
+        <div class="banner-bg fill" >
+            <div class="bg fill bg-fill "></div>
+                        <div class="overlay"></div>            
+                    </div><!-- bg-layers -->
+        <div class="banner-layers container">
+            <div class="fill banner-link"></div>            
+
+   <div id="text-box-878426271" class="text-box banner-layer x50 md-x50 lg-x50 y50 md-y50 lg-y50 res-text">
+                                <div class="text dark">
+              
+              <div class="text-inner text-center">
+                  
+
+	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_135861345">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu.png" class="attachment-original size-original" alt="KoinP2P Peminjam Individu" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_135861345 {
+  width: 100%;
+}
+</style>
+	</div>
+	
+<h3>32,462 Pengguna</h3>
+<font color="black"> Peminjam Individu </font>
+
+              </div>
+           </div><!-- text-box-inner -->
+                            
+<style scope="scope">
+
+#text-box-878426271 {
+  width: 60%;
+}
+#text-box-878426271 .text {
+  font-size: 100%;
+}
+</style>
+    </div><!-- text-box -->
+ 
+
+        </div><!-- .banner-layers -->
+      </div><!-- .banner-inner -->
+
+            
+<style scope="scope">
+
+#banner-741745769 {
+  padding-top: 320px;
+  background-color: rgb(255, 255, 255);
+}
+#banner-741745769 .overlay {
+  background-color: rgb(248, 252, 255);
+}
+
+
+@media (min-width:550px) {
+
+  #banner-741745769 {
+    padding-top: 500px;
+  }
+  #banner-741745769 .overlay {
+    background-color: rgba(0, 0, 0, 0.17);
+  }
+
+}
+</style>
+  </div><!-- .banner -->
+
+
+
+  <div class="banner has-hover" id="banner-637416520">
+          <div class="banner-inner fill">
+        <div class="banner-bg fill" >
+            <div class="bg fill bg-fill "></div>
+                        <div class="overlay"></div>            
+                    </div><!-- bg-layers -->
+        <div class="banner-layers container">
+            <div class="fill banner-link"></div>            
+
+   <div id="text-box-1107349114" class="text-box banner-layer x50 md-x50 lg-x50 y50 md-y50 lg-y50 res-text">
+                                <div class="text dark">
+              
+              <div class="text-inner text-center">
+                  
+
+	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_943030571">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Institusional.png" class="attachment-original size-original" alt="KoinP2P Peminjam Institusional" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Institusional.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Institusional-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_943030571 {
+  width: 100%;
+}
+</style>
+	</div>
+	
+<h3>2,023 Pengguna</h3>
+<font color="black"> Peminjam Institusional </font>
+
+              </div>
+           </div><!-- text-box-inner -->
+                            
+<style scope="scope">
+
+#text-box-1107349114 {
+  width: 60%;
+}
+#text-box-1107349114 .text {
+  font-size: 100%;
+}
+</style>
+    </div><!-- text-box -->
+ 
+
+        </div><!-- .banner-layers -->
+      </div><!-- .banner-inner -->
+
+            
+<style scope="scope">
+
+#banner-637416520 {
+  padding-top: 320px;
+  background-color: rgb(255, 255, 255);
+}
+#banner-637416520 .overlay {
+  background-color: rgb(248, 252, 255);
+}
+
+
+@media (min-width:550px) {
+
+  #banner-637416520 {
+    padding-top: 500px;
+  }
+  #banner-637416520 .overlay {
+    background-color: rgba(0, 0, 0, 0.17);
+  }
+
+}
+</style>
+  </div><!-- .banner -->
+
+
+
+  <div class="banner has-hover" id="banner-716301835">
+          <div class="banner-inner fill">
+        <div class="banner-bg fill" >
+            <div class="bg fill bg-fill "></div>
+                        <div class="overlay"></div>            
+                    </div><!-- bg-layers -->
+        <div class="banner-layers container">
+            <div class="fill banner-link"></div>            
+
+   <div id="text-box-1583993228" class="text-box banner-layer x50 md-x50 lg-x50 y50 md-y50 lg-y50 res-text">
+                                <div class="text dark">
+              
+              <div class="text-inner text-center">
+                  
+
+	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1627951396">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending.png" class="attachment-original size-original" alt="KoinP2P Total Pinjaman Sejak Berdiri P2P Lending" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Sejak-Berdiri-P2P-Lending-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_1627951396 {
+  width: 100%;
+}
+</style>
+	</div>
+	
+<h3>293</h3>
+<font color="black"> Peminjam Tahun Ini </font>
+
+              </div>
+           </div><!-- text-box-inner -->
+                            
+<style scope="scope">
+
+#text-box-1583993228 {
+  width: 60%;
+}
+#text-box-1583993228 .text {
+  font-size: 100%;
+}
+</style>
+    </div><!-- text-box -->
+ 
+
+        </div><!-- .banner-layers -->
+      </div><!-- .banner-inner -->
+
+            
+<style scope="scope">
+
+#banner-716301835 {
+  padding-top: 320px;
+  background-color: rgb(255, 255, 255);
+}
+#banner-716301835 .overlay {
+  background-color: rgb(248, 252, 255);
+}
+
+
+@media (min-width:550px) {
+
+  #banner-716301835 {
+    padding-top: 500px;
+  }
+  #banner-716301835 .overlay {
+    background-color: rgba(0, 0, 0, 0.17);
+  }
+
+}
+</style>
+  </div><!-- .banner -->
+
+
+
+  <div class="banner has-hover" id="banner-1581805689">
+          <div class="banner-inner fill">
+        <div class="banner-bg fill" >
+            <div class="bg fill bg-fill "></div>
+                        <div class="overlay"></div>            
+                    </div><!-- bg-layers -->
+        <div class="banner-layers container">
+            <div class="fill banner-link"></div>            
+
+   <div id="text-box-2007228319" class="text-box banner-layer x50 md-x50 lg-x50 y50 md-y50 lg-y50 res-text">
+                                <div class="text dark">
+              
+              <div class="text-inner text-center">
+                  
+
+	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1212696257">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas.png" class="attachment-original size-original" alt="KoinP2P Total Pinjaman yang Belum Lunas" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-yang-Belum-Lunas-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_1212696257 {
+  width: 100%;
+}
+</style>
+	</div>
+	
+<h3>1,301 Pengguna</h3>
+<font color="black"> Dengan Status Pinjaman Belum Lunas </font>
+
+              </div>
+           </div><!-- text-box-inner -->
+                            
+<style scope="scope">
+
+#text-box-2007228319 {
+  width: 60%;
+}
+#text-box-2007228319 .text {
+  font-size: 100%;
+}
+</style>
+    </div><!-- text-box -->
+ 
+
+        </div><!-- .banner-layers -->
+      </div><!-- .banner-inner -->
+
+            
+<style scope="scope">
+
+#banner-1581805689 {
+  padding-top: 320px;
+  background-color: rgb(255, 255, 255);
+}
+#banner-1581805689 .overlay {
+  background-color: rgb(248, 252, 255);
+}
+
+
+@media (min-width:550px) {
+
+  #banner-1581805689 {
+    padding-top: 500px;
+  }
+  #banner-1581805689 .overlay {
+    background-color: rgba(0, 0, 0, 0.17);
+  }
+
+}
+</style>
+  </div><!-- .banner -->
+
+
+
+
+  <div class="banner has-hover" id="banner-197745535">
+          <div class="banner-inner fill">
+        <div class="banner-bg fill" >
+            <div class="bg fill bg-fill "></div>
+                        <div class="overlay"></div>            
+                    </div><!-- bg-layers -->
+        <div class="banner-layers container">
+            <div class="fill banner-link"></div>            
+
+   <div id="text-box-835770092" class="text-box banner-layer x50 md-x50 lg-x50 y50 md-y50 lg-y50 res-text">
+                                <div class="text dark">
+              
+              <div class="text-inner text-center">
+                  
+
+	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_689786945">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu.png" class="attachment-original size-original" alt="KoinP2P Peminjam Individu" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individu-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_689786945 {
+  width: 100%;
+}
+</style>
+	</div>
+	
+<h3>111,754 Pengguna</h3>
+<font color="black"> Pemberi Pinjaman </font>
+
+              </div>
+           </div><!-- text-box-inner -->
+                            
+<style scope="scope">
+
+#text-box-835770092 {
+  width: 60%;
+}
+#text-box-835770092 .text {
+  font-size: 100%;
+}
+</style>
+    </div><!-- text-box -->
+ 
+
+        </div><!-- .banner-layers -->
+      </div><!-- .banner-inner -->
+
+            
+<style scope="scope">
+
+#banner-197745535 {
+  padding-top: 320px;
+  background-color: rgb(255, 255, 255);
+}
+#banner-197745535 .overlay {
+  background-color: rgb(248, 252, 255);
+}
+
+
+@media (min-width:550px) {
+
+  #banner-197745535 {
+    padding-top: 500px;
+  }
+  #banner-197745535 .overlay {
+    background-color: rgba(0, 0, 0, 0.17);
+  }
+
+}
+</style>
+  </div><!-- .banner -->
+
+
+
+
+  <div class="banner has-hover" id="banner-307902545">
+          <div class="banner-inner fill">
+        <div class="banner-bg fill" >
+            <div class="bg fill bg-fill "></div>
+                        <div class="overlay"></div>            
+                    </div><!-- bg-layers -->
+        <div class="banner-layers container">
+            <div class="fill banner-link"></div>            
+
+   <div id="text-box-1058919413" class="text-box banner-layer x50 md-x50 lg-x50 y50 md-y50 lg-y50 res-text">
+                                <div class="text dark">
+              
+              <div class="text-inner text-center">
+                  
+
+	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_188945486">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individual-Aktif.png" class="attachment-original size-original" alt="KoinP2P Peminjam Individual Aktif" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individual-Aktif.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Peminjam-Individual-Aktif-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_188945486 {
+  width: 100%;
+}
+</style>
+	</div>
+	
+<h3>12,147 Pengguna</h3>
+<font color="black"> Pemberi Pinjaman Aktif </font>
+
+              </div>
+           </div><!-- text-box-inner -->
+                            
+<style scope="scope">
+
+#text-box-1058919413 {
+  width: 60%;
+}
+#text-box-1058919413 .text {
+  font-size: 100%;
+}
+</style>
+    </div><!-- text-box -->
+ 
+
+        </div><!-- .banner-layers -->
+      </div><!-- .banner-inner -->
+
+            
+<style scope="scope">
+
+#banner-307902545 {
+  padding-top: 320px;
+  background-color: rgb(255, 255, 255);
+}
+#banner-307902545 .overlay {
+  background-color: rgb(248, 252, 255);
+}
+
+
+@media (min-width:550px) {
+
+  #banner-307902545 {
+    padding-top: 500px;
+  }
+  #banner-307902545 .overlay {
+    background-color: rgba(0, 0, 0, 0.17);
+  }
+
+}
+</style>
+  </div><!-- .banner -->
+
+
+
+  <div class="banner has-hover" id="banner-2106809022">
+          <div class="banner-inner fill">
+        <div class="banner-bg fill" >
+            <div class="bg fill bg-fill "></div>
+                        <div class="overlay"></div>            
+                    </div><!-- bg-layers -->
+        <div class="banner-layers container">
+            <div class="fill banner-link"></div>            
+
+   <div id="text-box-1115265376" class="text-box banner-layer x50 md-x50 lg-x50 y50 md-y50 lg-y50 res-text">
+                                <div class="text dark">
+              
+              <div class="text-inner text-center">
+                  
+
+	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1881448082">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="200" height="200" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini.png" class="attachment-original size-original" alt="KoinP2P Total Pinjaman Tahun Ini" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini.png 200w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-Total-Pinjaman-Tahun-Ini-150x150.png 150w" sizes="(max-width: 200px) 100vw, 200px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_1881448082 {
+  width: 100%;
+}
+</style>
+	</div>
+	
+<h3>14,811 Pengguna</h3>
+<font color="black"> Pemberi Pinjaman Tahun Ini </font>
+
+              </div>
+           </div><!-- text-box-inner -->
+                            
+<style scope="scope">
+
+#text-box-1115265376 {
+  width: 60%;
+}
+#text-box-1115265376 .text {
+  font-size: 100%;
+}
+</style>
+    </div><!-- text-box -->
+ 
+
+        </div><!-- .banner-layers -->
+      </div><!-- .banner-inner -->
+
+            
+<style scope="scope">
+
+#banner-2106809022 {
+  padding-top: 320px;
+  background-color: rgb(255, 255, 255);
+}
+#banner-2106809022 .overlay {
+  background-color: rgb(248, 252, 255);
+}
+
+
+@media (min-width:550px) {
+
+  #banner-2106809022 {
+    padding-top: 500px;
+  }
+  #banner-2106809022 .overlay {
+    background-color: rgba(0, 0, 0, 0.17);
+  }
+
+}
+</style>
+  </div><!-- .banner -->
+
+
+
+     </div>
+
+     <div class="loading-spin dark large centered"></div>
+
+     <style scope="scope">
+             </style>
+</div><!-- .ux-slider-wrapper -->
+
+
+
+		</div><!-- .section-content -->
+
+		
+<style scope="scope">
+
+#section_689045913 {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  min-height: 250px;
+  background-color: rgb(248, 252, 255);
+}
+</style>
+	</section>
+	
+
+</div>
+
+<div class="rata-rata-imbalhasil" style="margin-top:30px; text-align:center;">
+  <h3 style="font-size:22px; margin-bottom:15px;">Rata-rata Imbal Hasil Pengguna</h3>
+
+  <div style="overflow-x:auto; display:inline-block; max-width:100%;">
+    <table style="border-collapse:collapse; width:100%; max-width:500px; margin:auto; font-size:16px;">
+      <thead style="background:#f6f6f8;">
+        <tr>
+          <th style="border:1px solid #ddd; padding:8px; text-align:left;">Tahun</th>
+          <th style="border:1px solid #ddd; padding:8px;">2022</th>
+          <th style="border:1px solid #ddd; padding:8px;">2023</th>
+          <th style="border:1px solid #ddd; padding:8px;">2024</th>
+          <th style="border:1px solid #ddd; padding:8px;">2025</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="border:1px solid #ddd; padding:8px; text-align:left;">Rata-rata Imbal Hasil Pengguna</td>
+          <td style="border:1px solid #ddd; padding:8px;">14.36%</td>
+          <td style="border:1px solid #ddd; padding:8px;">14.09%</td>
+          <td style="border:1px solid #ddd; padding:8px;">13.52%</td>
+          <td style="border:1px solid #ddd; padding:8px;">14.61%*</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="font-size:13px; margin-top:5px;">* Bulan berjalan</p>
+</div>
+ 		</div><!-- .section-content -->
+
+		
+<style scope="scope">
+
+#section_1536967514 {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+</style>
+	</section>
+	 	<div class="img has-hover show-for-small x md-x lg-x y md-y lg-y" id="image_1675222425">
+								<div class="img-inner dark" style="margin:0px 0px 0px 0px;">
+									
+					</div>
+								
+<style scope="scope">
+
+#image_1675222425 {
+  width: 100%;
+}
+
+
+@media (min-width:550px) {
+
+  #image_1675222425 {
+    width: 100%;
+  }
+
+}
+</style>
+	</div>
+	 	<section class="section home-choose-koinworks" id="section_1746531525">
+		<div class="bg section-bg fill bg-fill  bg-loaded" >
+
+			
+			
+			
+
+		</div><!-- .section-bg -->
+
+		<div class="section-content relative">
+			 <div class="row hide-for-medium"  id="row-1322148859"> <div class="col medium-4 small-12 large-3"  ><div class="col-inner"  > </div></div> <div class="col medium-7 small-12 large-8"  ><div class="col-inner"  > 	<div class="img has-hover hide-for-medium x md-x lg-x y md-y lg-y" id="image_797206534">
+								<div class="img-inner dark" style="margin:0px 0px 0px px;">
+									
+					</div>
+								
+<style scope="scope">
+
+#image_797206534 {
+  width: 73%;
+}
+</style>
+	</div>
+	 </div></div> <div class="col medium-1 small-12 large-1"  ><div class="col-inner"  > </div></div> 
+<style scope="scope">
+
+</style>
+</div> <div class="row row-full-width"  id="row-1267388268"> <div class="col medium-6 small-12 large-6 small-col-first"  ><div class="col-inner"  > 	<div id="gap-1960303660" class="gap-element clearfix" style="display:block; height:auto;">
+		
+<style scope="scope">
+
+#gap-1960303660 {
+  padding-top: 50px;
+}
+</style>
+	</div>
+	 	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1427405914">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="540" height="440" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-by-KoinWorks.jpg" class="attachment-large size-large" alt="KoinP2P by KoinWorks" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-by-KoinWorks.jpg 540w, https://koinp2p.com/wp-content/uploads/2020/06/KoinP2P-by-KoinWorks-300x244.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_1427405914 {
+  width: 100%;
+}
+</style>
+	</div>
+	 </div></div> <div class="col the-first-text medium-6 small-12 large-6"  ><div class="col-inner"  > 	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_47656945">
+								<div class="img-inner dark" >
+									
+					</div>
+								
+<style scope="scope">
+
+#image_47656945 {
+  width: 50%;
+}
+</style>
+	</div>
+	
+<p>Pendanaan P2P Lending dengan modal awal rendah hanya Rp100.000 dan imbal hasil efektif mulai dari 18% p.a.</p>
+<a href="https://app.koinp2p.com/" target="_self" class="button primary hide-for-small"  style="border-radius:3px;">
+    <span>Masuk</span>
+  </a>
+ <a href="https://app.koinp2p.com/" target="_self" class="button primary show-for-medium"  style="border-radius:3px;">
+    <span>Masuk</span>
+  </a>
+ </div></div> 
+<style scope="scope">
+
+</style>
+</div> <p><div id="vidkoinp2pdesktop"
+    class="lightbox-by-id lightbox-content mfp-hide lightbox-white "
+    style="max-width:820px ;padding:20px">
+    </p>
+<div class="videoWrapper"><iframe width="800" height="450" src="https://www.youtube.com/embed/GRCZRqEy2_Q" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p></div>
+
+</p> <p><div id="vidkoinp2pmobile"
+    class="lightbox-by-id lightbox-content mfp-hide lightbox-white "
+    style="max-width:340px ;padding:10px">
+    </p>
+<div class="videoWrapper"><iframe width="320" height="180" src="https://www.youtube.com/embed/GRCZRqEy2_Q" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p></div>
+
+</p>
+<p><!--
+</p></p></p></p></p></p></p>
+&#091;row label="Right Text - KoinRobo" width="full-width"&#093;
+
+&#091;col span="6" span__sm="12"&#093;
+
+&#091;gap height="50px"&#093;
+
+&#091;ux_image id="6880"&#093;
+
+
+&#091;/col&#093;
+&#091;col span="6" span__sm="12" class="the-first-text"&#093;
+
+&#091;ux_image id="6891" width="50"&#093;
+
+<p>Pendanaan P2P Lending dengan imbal hasil terprediksi yang akan terdiversifikasi secara otomatis ke beragam pinjaman bisnis berdampak sosial .</p>
+&#091;button text="Lihat  Video" radius="3" link="#vidkoinrobodesktop" visibility="hide-for-small"&#093;
+
+&#091;button text="Lihat  Video" radius="3" link="#vidkoinrobomobile" visibility="show-for-medium"&#093;
+
+
+&#091;/col&#093;
+
+&#091;/row&#093;
+<p>--></p>
+<p><div id="vidkoinrobodesktop"
+    class="lightbox-by-id lightbox-content mfp-hide lightbox-white "
+    style="max-width:820px ;padding:20px">
+    </p>
+<div class="videoWrapper"><iframe width="800" height="450" src="https://www.youtube.com/embed/LhJbuCrf0Zo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p></div>
+
+</p> <p><div id="vidkoinrobomobile"
+    class="lightbox-by-id lightbox-content mfp-hide lightbox-white "
+    style="max-width:340px ;padding:10px">
+    </p>
+<div class="videoWrapper"><iframe width="320" height="180" src="https://www.youtube.com/embed/LhJbuCrf0Zo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p></div>
+
+</p> <div class="row row-full-width"  id="row-556879181"> <div class="col the-first-text medium-6 small-12 large-6"  ><div class="col-inner"  > 	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_465835477">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="1020" height="112" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon-1024x112.png" class="attachment-large size-large" alt="KoinBisnis logo icon" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon-1024x112.png 1024w, https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon-300x33.png 300w, https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon-768x84.png 768w, https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon-1536x168.png 1536w, https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon.png 1897w" sizes="(max-width: 1020px) 100vw, 1020px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_465835477 {
+  width: 50%;
+}
+</style>
+	</div>
+	
+<p>Pembiayaan bisnis melalui metode P2P Lending hingga Rp2 Miliar dan bunga rendah mulai 0,75% per bulan.</p>
+<a rel="noopener noreferrer" href="https://koinbisnis.koinp2p.com/" target="_blank" class="button primary show-for-medium"  style="border-radius:3px;">
+    <span>Masuk</span>
+  </a>
+ <a href="https://koinbisnis.koinp2p.com/" target="_self" class="button primary hide-for-small"  style="border-radius:3px;">
+    <span>Masuk</span>
+  </a>
+ </div></div> <div class="col medium-6 small-12 large-6 small-col-first"  ><div class="col-inner"  > 	<div id="gap-2130983532" class="gap-element clearfix" style="display:block; height:auto;">
+		
+<style scope="scope">
+
+#gap-2130983532 {
+  padding-top: 50px;
+}
+</style>
+	</div>
+	 	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_2064120508">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="540" height="440" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-by-KoinWorks.jpg" class="attachment-large size-large" alt="KoinBisnis by KoinWorks" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-by-KoinWorks.jpg 540w, https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-by-KoinWorks-300x244.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_2064120508 {
+  width: 100%;
+}
+</style>
+	</div>
+	 </div></div> 
+<style scope="scope">
+
+</style>
+</div> <p><div id="vidkoinbisnisdesktop"
+    class="lightbox-by-id lightbox-content mfp-hide lightbox-white "
+    style="max-width:820px ;padding:20px">
+    </p>
+<div class="videoWrapper"><iframe width="800" height="450" src="https://www.youtube.com/embed/F8KMxvHpn4E" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p></div>
+
+</p> <p><div id="vidkoinbisnismobile"
+    class="lightbox-by-id lightbox-content mfp-hide lightbox-white "
+    style="max-width:340px ;padding:10px">
+    </p>
+<div class="videoWrapper"><iframe width="320" height="180" src="https://www.youtube.com/embed/F8KMxvHpn4E" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p></div>
+
+</p> <div class="row row-full-width"  id="row-1673986851"> <div class="col medium-6 small-12 large-6"  ><div class="col-inner"  > 	<div id="gap-473995314" class="gap-element clearfix" style="display:block; height:auto;">
+		
+<style scope="scope">
+
+#gap-473995314 {
+  padding-top: 50px;
+}
+</style>
+	</div>
+	 	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_893564884">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="540" height="440" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinInvoice-by-KoinWorks.jpg" class="attachment-large size-large" alt="KoinInvoice by KoinWorks" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinInvoice-by-KoinWorks.jpg 540w, https://koinp2p.com/wp-content/uploads/2020/06/KoinInvoice-by-KoinWorks-300x244.jpg 300w" sizes="(max-width: 540px) 100vw, 540px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_893564884 {
+  width: 100%;
+}
+</style>
+	</div>
+	 </div></div> <div class="col the-first-text medium-6 small-12 large-6"  ><div class="col-inner"  > 	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_1599907032">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="1020" height="112" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon-1024x112.png" class="attachment-large size-large" alt="KoinBisnis logo icon" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon-1024x112.png 1024w, https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon-300x33.png 300w, https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon-768x84.png 768w, https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon-1536x168.png 1536w, https://koinp2p.com/wp-content/uploads/2020/06/KoinBisnis-logo-icon.png 1897w" sizes="(max-width: 1020px) 100vw, 1020px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_1599907032 {
+  width: 23%;
+}
+</style>
+	</div>
+	 	<div class="img has-hover x md-x lg-x y md-y lg-y" id="image_709062354">
+								<div class="img-inner dark" >
+			<img loading="lazy" decoding="async" width="1020" height="125" src="https://koinp2p.com/wp-content/uploads/2020/06/KoinInvoice-logo-icon-1024x125.png" class="attachment-large size-large" alt="KoinInvoice logo icon" srcset="https://koinp2p.com/wp-content/uploads/2020/06/KoinInvoice-logo-icon-1024x125.png 1024w, https://koinp2p.com/wp-content/uploads/2020/06/KoinInvoice-logo-icon-300x37.png 300w, https://koinp2p.com/wp-content/uploads/2020/06/KoinInvoice-logo-icon-768x94.png 768w, https://koinp2p.com/wp-content/uploads/2020/06/KoinInvoice-logo-icon-1536x188.png 1536w, https://koinp2p.com/wp-content/uploads/2020/06/KoinInvoice-logo-icon.png 1887w" sizes="(max-width: 1020px) 100vw, 1020px" />						
+					</div>
+								
+<style scope="scope">
+
+#image_709062354 {
+  width: 50%;
+}
+</style>
+	</div>
+	
+<p>Modal bisnis tambahan dengan menjaminkan pembiayaan tagihan atau invoice financing yang sedang berjalan.</p>
+<a href="https://koininvoice.koinp2p.com/" target="_self" class="button primary"  style="border-radius:3px;">
+    <span>Masuk</span>
+  </a>
+ </div></div> 
+<style scope="scope">
+
+</style>
+</div>  <div class="row"  id="row-98499420"> <div class="col small-12 large-12"  ><div class="col-inner"  > 	<div id="gap-1126986785" class="gap-element clearfix" style="display:block; height:auto;">
+		
+<style scope="scope">
+
+#gap-1126986785 {
+  padding-top: 100px;
+}
+</style>
+	</div>
+	 </div></div> </div> 		</div><!-- .section-content -->
+
+		
+<style scope="scope">
+
+#section_1746531525 {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  min-height: 673px;
+}
+</style>
+	</section>
+	
+</div>		
+				
+</div>
+
+
+
+</main><!-- #main -->
+
+<footer id="footer" class="footer-wrapper">
+
+	
+<!-- FOOTER 1 -->
+<div class="footer-widgets footer footer-1">
+		<div class="row large-columns-4 mb-0">
+	   		<div id="text-2" class="col pb-0 widget widget_text">			<div class="textwidget"><p>KoinP2P adalah produk yang dikembangkan dan dimiliki oleh PT Lunaria Annua Teknologi. Berizin dan diawasi oleh OJK. Hak Cipta © 2020 KoinWorks.</p>
+<p><img loading="lazy" decoding="async" class="alignleft size-medium wp-image-6807" src="//koinp2p.com/wp-content/uploads/2023/12/logo-koinp2p.png" alt="logo koinp2p" width="150" height="39" /></p>
+</div>
+		</div><div id="nav_menu-3" class="col pb-0 widget widget_nav_menu"><span class="widget-title">Perusahaan</span><div class="is-divider small"></div></div><div id="nav_menu-4" class="col pb-0 widget widget_nav_menu"><span class="widget-title">Produk</span><div class="is-divider small"></div></div><div id="nav_menu-2" class="col pb-0 widget widget_nav_menu"><span class="widget-title">Legal</span><div class="is-divider small"></div></div>        
+		</div><!-- end row -->
+</div><!-- footer 1 -->
+
+
+<!-- FOOTER 2 -->
+<div class="footer-widgets footer footer-2 dark">
+		<div class="row dark large-columns-4 mb-0">
+	   		<div id="custom_html-4" class="widget_text col pb-0 widget widget_custom_html"><div class="textwidget custom-html-widget"><div class="row row-full-width row-logo">
+<div class="col"><p>Berizin &amp; Diawasi oleh Otoritas Jasa Keuangan (OJK)</p></div>
+<div class="col"><p>Anggota dari</p></div>
+<div class="col"><img class="afpi" src="//koinp2p.com/wp-content/uploads/2022/01/logo-afpi-new.png" width="191px" height="50px" /></div>
+</div>
+<div class="row row-full-width">
+<div class="col col-attention medium-12 small-12 large-12"><p><b>Perhatian</b></p></div>
+<div class="col col-left medium-6 small-12 large-6">
+<ol class="one">
+ 	<li>
+<p align="justify">Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</p>
+</li>
+ 	<li>
+<p align="justify">Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</p>
+</li>
+ 	<li>
+<p align="justify">Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("<b>Pemanfaatan Data</b>") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</p>
+</li>
+ 	<li>
+<p align="justify">Untuk menggunakan platform Penyelenggara, Pengguna juga setuju untuk memberikan akses kepada Penyelenggara untuk mengungkapkan Data Pribadi Pengguna kepada pihak ketiga atau kepada pihak yang dirasa oleh Penyelenggara perlu sesuai dengan ketentuan perundang-undangan yang berlaku, termasuk tetapi tidak terbatas kepada:
+	<ol class="custom-footer-list">
+		<li>direktur, komisaris, atau karyawan Penyelenggara;</li>
+		<li>mitra serta penyedia jasa penunjang atas aktivitas usaha Penyelenggara, termasuk mitra kerjasama <i>channeling</i>, penyedia <i>payment gateway</i>, penyedia sistem analisis <i>psychometric</i>, bank, penyelenggara sertifikasi elektronik untuk pembuatan tanda tangan elektronik, agen penjual efek reksa dana, konsultan atau penyedia jasa penilaian kelayakan usaha dan kredit, perusahaan asuransi kredit, konsultan hukum, konsultan keuangan, konsultan teknis, konsultan pajak, dan penyedia jasa aplikasi pajak yang ditunjuk Penyelenggara untuk memberikan jasa penunjang yang relevan;</li>
+		<li>Fintech Data Center (FDC) yang didirikan oleh Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI), untuk keperluan pelaporan data kredit Pengguna sebagai Penerima Dana di Platform Penyelenggara</li>
+		<li>pihak-pihak lain yang terkait dengan kegiatan usaha Penyelenggara; dan</li>
+		<li>Otoritas Jasa Keuangan, Pusat Pelaporan dan Analisis Transaksi Keuangan, serta pihak yang berwenang lainnya sesuai dengan ketentuan peraturan perundang-undangan.</li>
+	</ol>
+</p>
+</li>
+</ol>
+</div>
+<div class="col medium-6 small-12 large-6">
+<ol class="two" start="5">
+	<li>
+<p align="justify">Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk mempelajari dan memahami dulu layanan ini sebelum bertransaksi.</p>
+</li>
+ 	<li>
+<p align="justify">Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</p>
+</li>
+ 	<li>
+<p align="justify">Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</p>
+</li>
+ 	<li>
+<p align="justify">Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</p>
+</li>
+ 	<li>
+<p align="justify">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</p>
+</li>
+<li>
+	<p align="justify">Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 40 tahun 2024 Tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</p>
+</li>
+<li>
+	<p align="justify" style="font-size: 14px; font-weight: 800;">HATI-HATI, TRANSAKSI INI BERESIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI.</p>
+</li>
+</ol>
+</div>
+<div class="col col-attention col-attention medium-12 small-12 large-12">
+<p align="justify">PT Lunaria Annua Teknologi (Perusahaan) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan interfacing sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.</p>
+<p align="justify">Isi dan materi yang tersedia pada situs KoinP2P dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif. Pendanaan dan pinjaman yang ditempatkan di rekening KoinP2P adalah tidak dan tidak akan dianggap sebagai simpanan yang diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia.
+	Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.</p>
+</div>
+<div class="col col-attention col-attention medium-12 small-12 large-12">
+<p align="justify">© 2016 - 2025 • KoinP2P, PT Lunaria Annua Teknologi. All Rights Reserved.</p>
+
+</div>
+</div></div></div>        
+		</div><!-- end row -->
+</div><!-- end footer 2 -->
+
+
+
+<div class="absolute-footer light medium-text-center text-center">
+  <div class="container clearfix">
+
+    
+    <div class="footer-primary pull-left">
+                          <div class="copyright-footer">
+              </div>
+          </div><!-- .left -->
+  </div><!-- .container -->
+</div><!-- .absolute-footer -->
+<a href="#top" class="back-to-top button icon invert plain fixed bottom z-1 is-outline round hide-for-medium" id="top-link"><i class="icon-angle-up" ></i></a>
+
+</footer><!-- .footer-wrapper -->
+
+</div><!-- #wrapper -->
+
+<!-- Mobile Sidebar -->
+<div id="main-menu" class="mobile-sidebar no-scrollbar mfp-hide">
+    <div class="sidebar-menu no-scrollbar ">
+        <ul class="nav nav-sidebar  nav-vertical nav-uppercase">
+              <li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8585"><a href="#" class="nav-top-link">Pendanaan</a>
+<ul class=children>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8586"><a href="#vidkoinp2pdesktop">KOINP2P</a>
+	<ul class=nav-sidebar-ul>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8587"><a href="https://koinp2p.com/tentang-koinp2p/">Tentang KoinP2P</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8588"><a href="https://koinp2p.com/auto-purchase/">Pembaruan Fitur Auto Purchase KoinP2P</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8844"><a href="https://koinp2p.com/rupd/">Rapat Umum Pemberi Dana (RUPD)</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8589"><a href="#" class="nav-top-link">Pinjaman</a>
+<ul class=children>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8590"><a href="https://koinbisnis.koinp2p.com/">KoinBisnis</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8591"><a href="https://koininvoice.koinp2p.com/">KoinBisnis &#8211; Invoice</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-8592"><a href="#" class="nav-top-link">Perusahaan</a>
+<ul class=children>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8593"><a href="https://koinp2p.com/tentang-kami/">Tentang Kami</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8594"><a href="https://koinp2p.com/tentang-kami/profil-pemegang-saham/">Profil Pemegang Saham</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8595"><a href="https://koinp2p.com/hubungi-kami/">Hubungi Kami</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8607"><a href="https://koinp2p.com/media/">Media</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8597"><a href="https://koinp2p.com/faq/">FAQ</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8598"><a href="https://app.koinp2p.com/login" class="nav-top-link">Masuk</a></li>
+<div class="tkb"><a href="#" class="tkb__item tkb__item--90 active"><div class="tkb__item-inner"><span class="tkb__item-title">TKB 90</span> <i class="fas fa-info-circle"></i></div><span class="tkb__item-number"><span data-sheets-root="1">19.73%</span></span></a></a></a></a></div><li class="nav-icon has-icon">
+  <div class="header-button">		<a href="#" data-open="#main-menu" data-pos="right" data-bg="main-menu-overlay" data-color="" class="icon primary button circle is-small" aria-label="Menu" aria-controls="main-menu" aria-expanded="false">
+		
+		  <i class="icon-menu" ></i>
+		  		</a>
+	 </div> </li><li><a class="element-error tooltip" title="WooCommerce needed">-</a></li>WooCommerce not Found<li><a href="https://koinp2p.com/wp-admin/customize.php?url=https://koinp2p.com/&autofocus%5Bsection%5D=menu_locations">Assign a menu in Theme Options > Menus</a></li><li class="header-search header-search-dropdown has-icon has-dropdown menu-item-has-children">
+		<a href="#" aria-label="Search" class="is-small"><i class="icon-search" ></i></a>
+		<ul class="nav-dropdown nav-dropdown-default">
+	 	<li class="header-search-form search-form html relative has-icon">
+	<div class="header-search-form-wrapper">
+		<div class="searchform-wrapper ux-search-box relative is-normal"><form method="get" class="searchform" action="https://koinp2p.com/" role="search">
+		<div class="flex-row relative">
+			<div class="flex-col flex-grow">
+	   	   <input type="search" class="search-field mb-0" name="s" value="" id="s" placeholder="Ketikkan kata kunci dan temukan jawabannya..." />
+			</div><!-- .flex-col -->
+			<div class="flex-col">
+				<button type="submit" class="ux-search-submit submit-button secondary button icon mb-0" aria-label="Submit">
+					<i class="icon-search" ></i>				</button>
+			</div><!-- .flex-col -->
+		</div><!-- .flex-row -->
+    <div class="live-search-results text-left z-top"></div>
+</form>
+</div>	</div>
+</li>	</ul><!-- .nav-dropdown -->
+</li>
+<li class="header-search-form search-form html relative has-icon">
+	<div class="header-search-form-wrapper">
+		<div class="searchform-wrapper ux-search-box relative is-normal"><form method="get" class="searchform" action="https://koinp2p.com/" role="search">
+		<div class="flex-row relative">
+			<div class="flex-col flex-grow">
+	   	   <input type="search" class="search-field mb-0" name="s" value="" id="s" placeholder="Ketikkan kata kunci dan temukan jawabannya..." />
+			</div><!-- .flex-col -->
+			<div class="flex-col">
+				<button type="submit" class="ux-search-submit submit-button secondary button icon mb-0" aria-label="Submit">
+					<i class="icon-search" ></i>				</button>
+			</div><!-- .flex-col -->
+		</div><!-- .flex-row -->
+    <div class="live-search-results text-left z-top"></div>
+</form>
+</div>	</div>
+</li><li class="html header-social-icons ml-0">
+	<div class="social-icons follow-icons" ></div></li><li class="header-contact-wrapper">
+		<ul id="header-contact" class="nav nav-divided nav-uppercase header-contact">
+		
+					
+			
+				</ul>
+</li><li class="html header-button-1">
+	<div class="header-button">
+	<a href="/en/" class="button primary"  >
+    <span>Sign Up</span>
+  </a>
+	</div>
+</li>
+
+
+<li class="html header-button-2">
+	<div class="header-button">
+	<a href="/" class="button plain is-outline"  >
+    <span>Join</span>
+  </a>
+	</div>
+</li>
+<li><a class="element-error tooltip" title="WooCommerce needed">-</a></li><li class="header-newsletter-item has-icon">
+
+  <a href="#header-newsletter-signup" class="tooltip" title="">
+
+    <i class="icon-envelop"></i>
+    <span class="header-newsletter-title">
+          </span>
+  </a><!-- .newsletter-link -->
+
+</li><li>
+	<a href="#">
+		Languages			</a>
+	<ul class="children">
+		<li><a>You need Polylang or WPML plugin for this to work. You can remove it from Theme Options.</a></li>	</ul>
+</li>
+<li class="header-divider"></li><li class="header-divider"></li><li class="header-divider"></li><li class="header-divider"></li><li class="header-divider"></li><li class="header-block"><div class="header-block-block-1"><p><mark>No block ID is set</mark></p></div></li><li class="header-block"><div class="header-block-block-2"><p><mark>No block ID is set</mark></p></div></li><li class="html custom html_topbar_left"><li class="html header-button-1">
+  <div class="header-button">
+    <a href="/en" class="button primary" id="button_english">
+      <span>EN</span>
+    </a>
+  </div>
+</li>
+<li class="html header-button-2">
+  <div class="header-button">
+    <a href="/" class="button plain is-outline" id="button_indo">
+      <span>ID</span>
+    </a>
+  </div>
+</li>
+<li class="html header-button-2 header-search header-search-dropdown has-icon has-dropdown menu-item-has-children">
+  <div class="header-button"> 
+    <a href="#" aria-label="Search" class="icon primary button round is-small"><i
+      class="icon-search"></i>
+    </a>
+  </div>
+  <ul class="nav-dropdown nav-dropdown-default">
+    <li class="header-search-form search-form html relative has-icon">
+      <div class="header-search-form-wrapper">
+        <div class="searchform-wrapper ux-search-box relative form-flat is-normal">
+          <form method="get" class="searchform" action="https://stag.koinp2p.com/" role="search">
+            <div class="flex-row relative">
+              <div class="flex-col flex-grow" data-children-count="1">
+                <input type="search" class="search-field mb-0" name="s" value="" id="s"
+                  placeholder="Ketikkan kata kunci dan temukan jawabannya..." autocomplete="off">
+              </div><!-- .flex-col -->
+              <div class="flex-col">
+                <button type="submit" class="ux-search-submit submit-button secondary button icon mb-0"
+                  aria-label="Submit">
+                  <i class="icon-search"></i></button>
+              </div><!-- .flex-col -->
+            </div><!-- .flex-row -->
+            <div class="live-search-results text-left z-top">
+              <div class="autocomplete-suggestions"
+                style="position: absolute; display: none; max-height: 300px; z-index: 9999;"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </li>
+  </ul><!-- .nav-dropdown -->
+</li></li><li class="html custom html_topbar_right"><a href="https://koinworks.onelink.me/ty8d/web" target="_blank" rel="nofollow noopener"><img class="alignnone wp-image-6411 size-full alignleft" src="//koinp2p.com/wp-content/uploads/2019/12/menu-download-button.png" alt="Download Super Financial App KoinWorks" width="611" height="86" /></a></li><li class="html custom html_top_right_text"><li class="html header-button-1">
+	<div class="header-button">
+	<a href="/en" class="button primary"  id="button_englishmobile">
+    <span>EN</span>
+  </a>
+	</div>
+</li>
+<li class="html header-button-2">
+	<div class="header-button">
+	<a href="/" class="button plain is-outline"  id="button_indomobile">
+    <span>ID</span>
+  </a>
+	</div>
+</li>
+
+<li class="html header-button-2 header-search header-search-dropdown has-icon has-dropdown menu-item-has-children">
+<div class="header-button">	<a href="#" aria-label="Search" class="icon primary button round is-small"><i class="icon-search"></i></a>
+</div>	<ul class="nav-dropdown nav-dropdown-default">
+<li class="header-search-form search-form html relative has-icon">
+<div class="header-search-form-wrapper">
+<div class="searchform-wrapper ux-search-box relative form-flat is-normal"><form method="get" class="searchform" action="https://koinworks.com/super-app/" role="search">
+<div class="flex-row relative">
+<div class="flex-col flex-grow" data-children-count="1">
+<input type="search" class="search-field mb-0" name="s" value="" id="s" placeholder="Ketikkan kata kunci dan temukan jawabannya..." autocomplete="off">
+</div><!-- .flex-col -->
+<div class="flex-col">
+<button type="submit" class="ux-search-submit submit-button secondary button icon mb-0" aria-label="Submit">
+<i class="icon-search"></i></button>
+</div><!-- .flex-col -->
+</div><!-- .flex-row -->
+<div class="live-search-results text-left z-top"><div class="autocomplete-suggestions" style="position: absolute; display: none; max-height: 300px; z-index: 9999;"></div></div>
+</form>
+</div>	</div>
+</li>	</ul><!-- .nav-dropdown -->
+</li></li><li class="html custom html_nav_position_text"><div id="newsTicker">
+<p style="text-align: center">
+<strong>Pemberitahuan Penting:</strong> Baca pesan dari Founder kami mengenai TKB90. <a href="https://koinp2p.com/koinp2p-berita-terbaru" target="_blank">Klik di sini untuk informasi selengkapnya
+</a></p>
+</div></li>        </ul>
+    </div><!-- inner -->
+</div><!-- #mobile-menu -->
+<!--googleoff: all--><div id="cookie-law-info-bar"><span>Situs web ini menggunakan cookie untuk meningkatkan pengalaman Anda. Kami akan menganggap Anda setuju dengan ini, tetapi Anda dapat menyisih jika diinginkan.<a role='button' tabindex='0' class="cli_settings_button" style="margin:5px 20px 5px 20px;" >Cookie settings</a><a role='button' tabindex='0' data-cli_action="accept" id="cookie_action_close_header"  class="medium cli-plugin-button cli-plugin-main-button cookie_action_close_header cli_action_button" style="display:inline-block;  margin:5px; ">SETUJU</a></span></div><div id="cookie-law-info-again" style="display:none;"><span id="cookie_hdr_showagain">Privacy & Cookies Policy</span></div><div class="cli-modal" id="cliSettingsPopup" tabindex="-1" role="dialog" aria-labelledby="cliSettingsPopup" aria-hidden="true">
+  <div class="cli-modal-dialog" role="document">
+    <div class="cli-modal-content cli-bar-popup">
+      <button type="button" class="cli-modal-close" id="cliModalClose">
+        <svg class="" viewBox="0 0 24 24"><path d="M19 6.41l-1.41-1.41-5.59 5.59-5.59-5.59-1.41 1.41 5.59 5.59-5.59 5.59 1.41 1.41 5.59-5.59 5.59 5.59 1.41-1.41-5.59-5.59z"></path><path d="M0 0h24v24h-24z" fill="none"></path></svg>
+        <span class="wt-cli-sr-only">Close</span>
+      </button>
+      <div class="cli-modal-body">
+        <div class="cli-container-fluid cli-tab-container">
+    <div class="cli-row">
+        <div class="cli-col-12 cli-align-items-stretch cli-px-0">
+            <div class="cli-privacy-overview">
+                <h4>Privacy Overview</h4>                                   
+                <div class="cli-privacy-content">
+                    <div class="cli-privacy-content-text">This website uses cookies to improve your experience while you navigate through the website. Out of these cookies, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may have an effect on your browsing experience.</div>
+                </div>
+                <a class="cli-privacy-readmore" data-readmore-text="Show more" data-readless-text="Show less"></a>            </div>
+        </div>  
+        <div class="cli-col-12 cli-align-items-stretch cli-px-0 cli-tab-section-container">
+              
+                            <div class="cli-tab-section">
+                    <div class="cli-tab-header">
+                        <a role="button" tabindex="0" class="cli-nav-link cli-settings-mobile" data-target="necessary" data-toggle="cli-toggle-tab" >
+                            Necessary 
+                        </a>
+                    
+                    <span class="cli-necessary-caption">Always Enabled</span>                     </div>
+                    <div class="cli-tab-content">
+                        <div class="cli-tab-pane cli-fade" data-id="necessary">
+                            <p>Necessary cookies are absolutely essential for the website to function properly. This category only includes cookies that ensures basic functionalities and security features of the website. These cookies do not store any personal information.</p>
+                        </div>
+                    </div>
+                </div>
+              
+                            <div class="cli-tab-section">
+                    <div class="cli-tab-header">
+                        <a role="button" tabindex="0" class="cli-nav-link cli-settings-mobile" data-target="non-necessary" data-toggle="cli-toggle-tab" >
+                            Non-necessary 
+                        </a>
+                    <div class="cli-switch">
+                        <input type="checkbox" id="wt-cli-checkbox-non-necessary" class="cli-user-preference-checkbox"  data-id="checkbox-non-necessary" checked />
+                        <label for="wt-cli-checkbox-non-necessary" class="cli-slider" data-cli-enable="Enabled" data-cli-disable="Disabled"><span class="wt-cli-sr-only">Non-necessary</span></label>
+                    </div>                    </div>
+                    <div class="cli-tab-content">
+                        <div class="cli-tab-pane cli-fade" data-id="non-necessary">
+                            <p>Any cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies. It is mandatory to procure user consent prior to running these cookies on your website.</p>
+                        </div>
+                    </div>
+                </div>
+                       
+        </div>
+    </div> 
+</div> 
+      </div>
+    </div>
+  </div>
+</div>
+<div class="cli-modal-backdrop cli-fade cli-settings-overlay"></div>
+<div class="cli-modal-backdrop cli-fade cli-popupbar-overlay"></div>
+<script type="text/javascript">
+  /* <![CDATA[ */
+  cli_cookiebar_settings='{"animate_speed_hide":"500","animate_speed_show":"500","background":"#FFF","border":"#b1a6a6c2","border_on":false,"button_1_button_colour":"#2b486d","button_1_button_hover":"#223a57","button_1_link_colour":"#fff","button_1_as_button":true,"button_1_new_win":false,"button_2_button_colour":"#333","button_2_button_hover":"#292929","button_2_link_colour":"#444","button_2_as_button":false,"button_2_hidebar":false,"button_3_button_colour":"#000","button_3_button_hover":"#000000","button_3_link_colour":"#fff","button_3_as_button":true,"button_3_new_win":false,"button_4_button_colour":"#000","button_4_button_hover":"#000000","button_4_link_colour":"#2b486d","button_4_as_button":false,"font_family":"inherit","header_fix":false,"notify_animate_hide":true,"notify_animate_show":false,"notify_div_id":"#cookie-law-info-bar","notify_position_horizontal":"right","notify_position_vertical":"bottom","scroll_close":false,"scroll_close_reload":false,"accept_close_reload":false,"reject_close_reload":false,"showagain_tab":true,"showagain_background":"#fff","showagain_border":"#000","showagain_div_id":"#cookie-law-info-again","showagain_x_position":"100px","text":"#000000","show_once_yn":false,"show_once":"10000","logging_on":false,"as_popup":false,"popup_overlay":true,"bar_heading_text":"","cookie_bar_as":"banner","popup_showagain_position":"bottom-right","widget_position":"left"}';
+  /* ]]> */
+</script>
+<!--googleon: all-->			<script type='text/javascript'>
+				const lazyloadRunObserver = () => {
+					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+						entries.forEach( ( entry ) => {
+							if ( entry.isIntersecting ) {
+								let lazyloadBackground = entry.target;
+								if( lazyloadBackground ) {
+									lazyloadBackground.classList.add( 'e-lazyloaded' );
+								}
+								lazyloadBackgroundObserver.unobserve( entry.target );
+							}
+						});
+					}, { rootMargin: '200px 0px 200px 0px' } );
+					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+						lazyloadBackgroundObserver.observe( lazyloadBackground );
+					} );
+				};
+				const events = [
+					'DOMContentLoaded',
+					'elementor/lazyload/observe',
+				];
+				events.forEach( ( event ) => {
+					document.addEventListener( event, lazyloadRunObserver );
+				} );
+			</script>
+			<script type="text/javascript" src="https://koinp2p.com/wp-content/themes/koinworks/inc/extensions/flatsome-live-search/flatsome-live-search.js?ver=1.0.0" id="flatsome-live-search-js"></script>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js?ver=1787268703" id="SplideJS-js"></script>
+<script type="text/javascript" src="https://koinp2p.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2" id="hoverIntent-js"></script>
+<script type="text/javascript" id="flatsome-js-js-extra">
+/* <![CDATA[ */
+var flatsomeVars = {"ajaxurl":"https:\/\/koinp2p.com\/wp-admin\/admin-ajax.php","rtl":"","sticky_height":"70","lightbox":{"close_markup":"<button title=\"%title%\" type=\"button\" class=\"mfp-close\"><svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"feather feather-x\"><line x1=\"18\" y1=\"6\" x2=\"6\" y2=\"18\"><\/line><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"><\/line><\/svg><\/button>","close_btn_inside":false},"user":{"can_edit_pages":false}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://koinp2p.com/wp-content/themes/koinworks/assets/js/flatsome.js?ver=1.0.0" id="flatsome-js-js"></script>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"0e784d4cbd9c4d6f90546d0734704d15","r":1}' crossorigin="anonymous"></script>
+</body>
+</html>

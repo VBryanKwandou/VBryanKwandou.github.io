@@ -1,0 +1,1074 @@
+{
+  "batch": "A",
+  "entitas": [
+    {
+      "kode": "S011",
+      "nama_pt": "PT Gradana Teknoruci Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Beranda arsip (Wayback 2026) berisi data biner, bukan teks. Tambahan Wayback untuk gradana.co.id hanya menghasilkan halaman template tanpa isi (2017); tidak ada kutipan yang bisa dipakai. Seluruh isian kosong."
+    },
+    {
+      "kode": "S012",
+      "nama_pt": "PT Kredit Utama Fintech Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Rupiah Cepat beroperasi di bawah naungan PT Kredit Utama Fintech Indonesia (KUFI), perusahaan fintech yang bertujuan mempermudah akses pinjaman dengan memanfaatkan teknologi.",
+          "kutipan": "Rupiah Cepat beroperasi di bawah naungan PT. Kredit Utama Fintech Indonesia (KUFI), sebuah perusahaan finansial tekhnologi yang memiliki misi mempermudah akses pinjaman dengan memanfaatkan teknologi",
+          "berkas": "S012__about_index_html.txt",
+          "url": "https://web.archive.org/web/20240723114909/https://www.rupiahcepat.co.id/about/index.html"
+        },
+        "segmen": {
+          "isi": "Konsumen individu (masyarakat Indonesia) yang membutuhkan pinjaman kecil untuk pengeluaran diskresioner.",
+          "kutipan": "Target konsumen dari RupiahCepat yaitu ratusan juta masyarakat Indonesia yang aktif bergerak di bidang teknologi yang juga membutuhkan pinjaman kecil untuk pengeluaran diskresioner mereka",
+          "berkas": "S012__about_index_html.txt",
+          "url": "https://web.archive.org/web/20240723114909/https://www.rupiahcepat.co.id/about/index.html"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Ratusan juta masyarakat Indonesia yang aktif bergerak di bidang teknologi.",
+          "kutipan": "ratusan juta masyarakat Indonesia yang aktif bergerak di bidang teknologi",
+          "berkas": "S012__about_index_html.txt",
+          "url": "https://web.archive.org/web/20240723114909/https://www.rupiahcepat.co.id/about/index.html"
+        },
+        "produk": {
+          "isi": "Pinjaman multiguna tanpa agunan dengan nama Rupiah Cepat.",
+          "kutipan": "Tipe Produk: Pinjaman Multiguna",
+          "berkas": "S012__riplay_index_html.txt",
+          "url": "https://web.archive.org/web/20251011015216/https://rupiahcepat.co.id/riplay/index.html"
+        },
+        "layanan": {
+          "isi": "Aplikasi layanan pinjam-meminjam tanpa agunan yang membantu memenuhi kebutuhan dana tunai.",
+          "kutipan": "Rupiah Cepat merupakan aplikasi layanan pinjam-meminjam tanpa agunan melalui perangkat seluler yang membantu memenuhi kebutuhan dana tunai secara mudah, aman, dan cepat",
+          "berkas": "S012__riplay_index_html.txt",
+          "url": "https://web.archive.org/web/20251011015216/https://rupiahcepat.co.id/riplay/index.html"
+        },
+        "saluran": {
+          "isi": "Aplikasi seluler yang diunduh dari Google Play Store atau Apple Store.",
+          "kutipan": "Unduh aplikasi Rupiah Cepat melalui Google Play Store atau Apple Store.",
+          "berkas": "S012__riplay_index_html.txt",
+          "url": "https://web.archive.org/web/20251011015216/https://rupiahcepat.co.id/riplay/index.html"
+        },
+        "wilayah": {
+          "isi": "Seluruh wilayah Indonesia.",
+          "kutipan": "Untuk saat ini kami melayani seluruh wilayah di Indonesia.",
+          "berkas": "S012__faq.txt",
+          "url": "https://web.archive.org/web/20210522052844/https://www.rupiahcepat.co.id/FAQ"
+        },
+        "jenis_pendanaan": {
+          "isi": "Konsumen (pinjaman untuk pengeluaran pribadi atau diskresioner).",
+          "kutipan": "Target konsumen dari RupiahCepat yaitu ratusan juta masyarakat Indonesia yang aktif bergerak di bidang teknologi yang juga membutuhkan pinjaman kecil untuk pengeluaran diskresioner mereka",
+          "berkas": "S012__about_index_html.txt",
+          "url": "https://web.archive.org/web/20240723114909/https://www.rupiahcepat.co.id/about/index.html"
+        },
+        "pendapatan": {
+          "isi": "Bunga dan biaya dari penerima pinjaman: 0,3% flat per hari yang mencakup bunga dan biaya lainnya untuk jangka waktu sama dengan atau kurang dari 180 hari.",
+          "kutipan": "0,3% flat per hari yang mencakup bunga dan biaya lainnya untuk pinjaman dengan jangka waktu sama dengan atau kurang dari 180 hari",
+          "berkas": "S012__riplay_index_html.txt",
+          "url": "https://web.archive.org/web/20251011015216/https://rupiahcepat.co.id/riplay/index.html"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Plafon Rp200.000 sampai Rp200.000.000 dengan jangka waktu 1, 3, 6, 9, 12, atau 17 bulan.",
+          "kutipan": "Nominal batas pinjaman tersedia mulai dari Rp 200.000,- hingga Rp 200.000.000,-\nJangka Waktu Pinjaman\n1, 3, 6, 9, 12, atau 17 bulan.",
+          "berkas": "S012__riplay_index_html.txt",
+          "url": "https://web.archive.org/web/20251011015216/https://rupiahcepat.co.id/riplay/index.html"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Jika penerima dana wanprestasi, penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada pemberi dan penerima dana.",
+          "kutipan": "Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan yang dilakukan oleh Penerima Dana",
+          "berkas": "S012__riplay_index_html.txt",
+          "url": "https://web.archive.org/web/20251011015216/https://rupiahcepat.co.id/riplay/index.html"
+        },
+        "rencana_data": {
+          "isi": "Data dan informasi pribadi pengguna disimpan dengan aman di wilayah Republik Indonesia.",
+          "kutipan": "Data dan Informasi Pribadi Anda sesuai dengan Kebijakan Privasi ini disimpan dengan aman di wilayah Republik Indonesia.",
+          "berkas": "S012__privacy.txt",
+          "url": "https://web.archive.org/web/20240523232213/https://www.rupiahcepat.co.id/privacy/"
+        },
+        "rencana_sdm": {
+          "isi": "Anna menempati posisi Direktur PT Kredit Utama Fintech Indonesia dengan pengalaman lebih dari sembilan belas tahun di perbankan dan keuangan.",
+          "kutipan": "Memiliki pengalaman lebih dari sembilan belas tahun di dunia perbankan dan keuangan, Anna menempati posisi Direktur di PT. Kredit Utama Fintech Indonesia",
+          "berkas": "S012__about_index_html.txt",
+          "url": "https://web.archive.org/web/20240723114909/https://www.rupiahcepat.co.id/about/index.html"
+        }
+      },
+      "masih_kosong": [
+        "biaya"
+      ],
+      "catatan": "Beranda arsip berisi data biner. Isian diambil dari halaman about, FAQ, RIPLAY (2025), dan kebijakan privasi. Biaya perusahaan dan jumlah karyawan tidak ditemukan. Komisaris Utama Milko Hutabarat tercantum di halaman about namun tidak dimasukkan karena isian tidak memuat jabatannya di kutipan."
+    },
+    {
+      "kode": "S013",
+      "nama_pt": "PT Piranti Alphabet Perkasa",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "PAPITUPI Syariah menyelenggarakan produk pembiayaan untuk pegawai perusahaan anggota koperasi karyawan dan karyawan perusahaan.",
+          "kutipan": "Menyelenggarakan produk pembiayaan bagi pegawai perusahaan anggota koperasi karyawan dan karyawan perusahaan.",
+          "berkas": "S013__layanan_papitupi.txt",
+          "url": "https://web.archive.org/web/20200809231502/https://www.papitupisyariah.com/layanan-papitupi"
+        },
+        "segmen": {
+          "isi": "Pegawai perusahaan anggota koperasi karyawan dan karyawan perusahaan.",
+          "kutipan": "Menyelenggarakan produk pembiayaan bagi pegawai perusahaan anggota koperasi karyawan dan karyawan perusahaan.",
+          "berkas": "S013__layanan_papitupi.txt",
+          "url": "https://web.archive.org/web/20200809231502/https://www.papitupisyariah.com/layanan-papitupi"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Karyawan perusahaan yang menjadi anggota Koperasi Karyawan.",
+          "kutipan": "Papi Fund merupakan produk fasilitas pembiayaan anggota Koperasi Karyawan dengan skema bagi hasil (Mudharabah) untuk membantu Koperasi Karyawan menyejahterakan karyawan perusahaannya",
+          "berkas": "S013__product_papifund.txt",
+          "url": "https://web.archive.org/web/20200809222407/https://www.papitupisyariah.com/product/papifund"
+        },
+        "produk": {
+          "isi": "Papi Fund: fasilitas pembiayaan anggota Koperasi Karyawan dengan skema bagi hasil (Mudharabah).",
+          "kutipan": "Papi Fund merupakan produk fasilitas pembiayaan anggota Koperasi Karyawan dengan skema bagi hasil (Mudharabah)",
+          "berkas": "S013__product_papifund.txt",
+          "url": "https://web.archive.org/web/20200809222407/https://www.papitupisyariah.com/product/papifund"
+        },
+        "layanan": {
+          "isi": "Penyediaan inovasi teknologi berbasis online untuk mengakses produk dan layanan keuangan.",
+          "kutipan": "Menyediakan inovasi teknologi berbasis online yang menawarkan kemudahan untuk mengakses produk dan layanan keuangan",
+          "berkas": "S013__layanan_papitupi.txt",
+          "url": "https://web.archive.org/web/20200809231502/https://www.papitupisyariah.com/layanan-papitupi"
+        },
+        "saluran": {
+          "isi": "Platform berbasis online.",
+          "kutipan": "Menyediakan inovasi teknologi berbasis online yang menawarkan kemudahan untuk mengakses produk dan layanan keuangan",
+          "berkas": "S013__layanan_papitupi.txt",
+          "url": "https://web.archive.org/web/20200809231502/https://www.papitupisyariah.com/layanan-papitupi"
+        },
+        "jenis_pendanaan": {
+          "isi": "Campuran: kebutuhan produktif dan konsumtif karyawan, dengan skema syariah.",
+          "kutipan": "untuk membantu Koperasi Karyawan menyejahterakan karyawan perusahaannya di dalam memenuhi kebutuhan produktif dan konsumen karyawan",
+          "berkas": "S013__product_papifund.txt",
+          "url": "https://web.archive.org/web/20200809222407/https://www.papitupisyariah.com/product/papifund"
+        },
+        "pendapatan": {
+          "isi": "Bagi hasil dengan skema Mudharabah atas fasilitas pembiayaan.",
+          "kutipan": "dengan skema bagi hasil (Mudharabah)",
+          "berkas": "S013__product_papifund.txt",
+          "url": "https://web.archive.org/web/20200809222407/https://www.papitupisyariah.com/product/papifund"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko pembiayaan atau gagal bayar ditanggung sepenuhnya oleh pemberi pembiayaan.",
+          "kutipan": "Risiko pembiayaan atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pembiayaan.",
+          "berkas": "S013__layanan_papitupi.txt",
+          "url": "https://web.archive.org/web/20200809231502/https://www.papitupisyariah.com/layanan-papitupi"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses dan menggunakan data pribadi pengguna setelah mendapat persetujuan pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pembiayaan dan/atau Penerima Pembiayaan) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "S013__layanan_papitupi.txt",
+          "url": "https://web.archive.org/web/20200809231502/https://www.papitupisyariah.com/layanan-papitupi"
+        }
+      },
+      "masih_kosong": [
+        "wilayah",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_sdm"
+      ],
+      "catatan": "Beranda arsip berisi data biner; isian diambil dari halaman layanan PAPITUPI Syariah dan produk Papi Fund (arsip 2020). Wilayah, plafon, tenor, biaya, dan SDM tidak ditemukan."
+    },
+    {
+      "kode": "S014",
+      "nama_pt": "PT Mitrausaha Indonesia Grup",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Modalku (PT Mitrausaha Indonesia Grup) menjalankan layanan pinjam meminjam uang berbasis teknologi informasi.",
+          "kutipan": "Modalku adalah PT Mitrausaha Indonesia Grup yang menjalankan kegiatan usaha layanan pinjam meminjam uang berbasis teknologi informasi",
+          "berkas": "S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+          "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk"
+        },
+        "segmen": {
+          "isi": "Pelaku usaha online yang berjualan barang dagangan (bukan jasa) dan terdaftar sebagai penjual pada platform e-commerce.",
+          "kutipan": "yang terdaftar sebagai penjual pada platform e-commerce online",
+          "berkas": "S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+          "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Calon peminjam di wilayah Jabodetabek, Bandung, dan Surabaya.",
+          "kutipan": "Calon peminjam berada di wilayah Jabodetabek, Bandung, Surabaya.",
+          "berkas": "S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+          "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk"
+        },
+        "produk": {
+          "isi": "Fasilitas Modal Kawan Mikro: dana tunai sebagai modal tambahan kebutuhan usaha peminjam.",
+          "kutipan": "Fasilitas Modal Kawan Mikro adalah penyediaan pinjaman berbentuk sejumlah dana tunai yang dicairkan oleh Pemberi Pinjaman yang dapat dimanfaatkan sebagai modal tambahan dalam kebutuhan usaha Peminjam.",
+          "berkas": "S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+          "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk"
+        },
+        "layanan": {
+          "isi": "Pembiayaan multiguna dengan angsuran tetap untuk mendukung permodalan usaha.",
+          "kutipan": "Mendukung kebutuhan permodalan usaha dengan pembiayaan multiguna dengan angsuran tetap.",
+          "berkas": "S014_pt_mitrausaha_indonesia_grup.txt",
+          "url": "https://web.archive.org/web/20260808154400/https://modalku.co.id/"
+        },
+        "saluran": {
+          "isi": "Situs www.modalku.co.id dan formulir pinjaman di landing page.",
+          "kutipan": "melalui situs www.modalku.co.id berikut setiap bentuk aplikasi daripadanya",
+          "berkas": "S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+          "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk"
+        },
+        "wilayah": {
+          "isi": "Jabodetabek, Bandung, dan Surabaya.",
+          "kutipan": "Calon peminjam berada di wilayah Jabodetabek, Bandung, Surabaya.",
+          "berkas": "S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+          "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk"
+        },
+        "jenis_pendanaan": {
+          "isi": "Produktif (UMKM): pinjaman sebagai modal tambahan kebutuhan usaha.",
+          "kutipan": "dapat dimanfaatkan sebagai modal tambahan dalam kebutuhan usaha Peminjam.",
+          "berkas": "S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+          "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk"
+        },
+        "pendapatan": {
+          "isi": "Bunga pinjaman dengan suku bunga kompetitif dan terjangkau.",
+          "kutipan": "Suku bunga kompetitif dan terjangkau",
+          "berkas": "S014__borrow_sme_loan.txt",
+          "url": "https://web.archive.org/web/20230328213320/https://modalku.co.id/borrow/sme-loan"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Pendanaan hingga Rp 2 miliar dengan tenor fleksibel sampai 90 hari sesuai tenor invoice.",
+          "kutipan": "Nominal pendanaan hingga Rp 2 miliar\nTenor fleksibel hingga 90 hari sesuai tenor invoice",
+          "berkas": "S014__borrow_sme_loan.txt",
+          "url": "https://web.archive.org/web/20230328213320/https://modalku.co.id/borrow/sme-loan"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Asesmen, penilaian, dan verifikasi permohonan dilakukan maksimal 3x24 jam hari kerja setelah dokumen lengkap diterima.",
+          "kutipan": "Proses asesmen, penilaian dan verifikasi permohonan Modal Kawan Mikro Peminjam, akan dilakukan dalam jangka waktu maksimal 3x24 jam hari kerja setelah dokumen lengkap diterima oleh Modalku.",
+          "berkas": "S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+          "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk"
+        },
+        "rencana_data": {
+          "isi": "Calon peminjam menyetujui pemanfaatan, penyimpanan, pengelolaan, dan penerusan data mereka oleh Modalku.",
+          "kutipan": "Calon Peminjam dan/atau Peminjam menyetujui setiap pemanfaatan, penyimpanan, pengelolaan dan penerusan data dan informasi Calon Peminjam",
+          "berkas": "S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+          "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk"
+        }
+      },
+      "masih_kosong": [
+        "biaya",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber bercampur antara produk e-commerce, SME loan, dan Modal Karyawan (fasilitas untuk karyawan Modalku, tidak dicatat sebagai segmen). Biaya perusahaan, jumlah karyawan, dan direksi tidak ditemukan. Pendanaan sisi pemberi dana (bunga menguntungkan) tidak dipakai."
+    },
+    {
+      "kode": "S015",
+      "nama_pt": "PT KrediFazz Digital Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "KrediFazz adalah penyelenggara pinjam meminjam uang berbasis teknologi informasi yang telah memperoleh izin OJK.",
+          "kutipan": "telah memperoleh izin dari Otoritas Jasa Keuangan (\"OJK\") sebagai Perusahaan Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi",
+          "berkas": "S015__faq_html.txt",
+          "url": "https://web.archive.org/web/20220519030257/https://kredifazz.id/faq.html"
+        },
+        "produk": {
+          "isi": "Layanan pinjaman tunai KrediFazz.",
+          "kutipan": "KrediFazz tidak pernah meminta kamu mentransfer balik dana pinjaman tunai via email atau SMS dengan alasan apa pun.",
+          "berkas": "S015_pt_kredifazz_digital_indonesia.txt",
+          "url": "https://web.archive.org/web/20260716005306/https://kredifazz.id/"
+        },
+        "layanan": {
+          "isi": "Tim Customer Service menyediakan layanan pengaduan dan permintaan informasi terkait produk.",
+          "kutipan": "Tim Customer Service KrediFazz menyediakan layanan bagi pengguna untuk menyampaikan pengaduan atau meminta informasi terkait produk",
+          "berkas": "S015__user_services_html.txt",
+          "url": "https://web.archive.org/web/20220627031652/https://kredifazz.id/user-services.html"
+        },
+        "saluran": {
+          "isi": "Layanan chat dalam Aplikasi KrediFazz untuk menghubungi Customer Service.",
+          "kutipan": "Layanan Chat Pengguna dapat menguhubungi Customer Service melalui chat yang tersedia dalam Aplikasi KrediFazz",
+          "berkas": "S015__user_services_html.txt",
+          "url": "https://web.archive.org/web/20220627031652/https://kredifazz.id/user-services.html"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko kredit atau gagal bayar dan seluruh kerugian ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+          "kutipan": "Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+          "berkas": "S015__faq_html.txt",
+          "url": "https://web.archive.org/web/20220519030257/https://kredifazz.id/faq.html"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses dan menggunakan data pribadi Pengguna setelah mendapat persetujuan Pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "S015__faq_html.txt",
+          "url": "https://web.archive.org/web/20220519030257/https://kredifazz.id/faq.html"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber sangat tipis (FAQ, privasi, layanan pengaduan dari arsip 2022, dan beranda 2026 yang hanya berisi peringatan penipuan). Nama di FAQ adalah PT FinAccel Digital Indonesia (KrediFazz), tercatat sebagai nama lain di Direktori. Segmen, plafon, tenor, bunga, biaya, wilayah, dan SDM tidak ditemukan."
+    },
+    {
+      "kode": "S016",
+      "nama_pt": "PT Finansia Aira Teknologi",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "PT Finansia Aira Teknologi (IVOJI) adalah penyelenggara layanan pendanaan bersama berbasis teknologi informasi yang berizin dari OJK.",
+          "kutipan": "Adalah Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi dengan Surat Tanda Bukti Berizin dari OJK",
+          "berkas": "S016__kontak.txt",
+          "url": "https://web.archive.org/web/20250326113530/https://ivoji.id/kontak"
+        },
+        "segmen": {
+          "isi": "Pengguna yang membutuhkan pinjaman harian untuk kebutuhan mendadak, cukup dengan KTP.",
+          "kutipan": "Pinjaman harian dengan nominal terjangkau yang dapat digunakan untuk kebutuhan mendadak, proses cepat dan cukup gunakan KTP saja.",
+          "berkas": "S016__produk_pinjaman_html.txt",
+          "url": "https://web.archive.org/web/20200812063401/https://www.ivoji.id/produk-pinjaman.html"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Calon peminjam harus Warga Negara Indonesia (WNI).",
+          "kutipan": "Warga Negara Indonesia (WNI).",
+          "berkas": "S016__services_faq.txt",
+          "url": "https://web.archive.org/web/20250326115958/https://ivoji.id/services/faq"
+        },
+        "produk": {
+          "isi": "Produk IVOCASH: pendanaan harian untuk digunakan secara fleksibel.",
+          "kutipan": "IVOCASH\nPendanaan harian untuk digunakan secara Fleksibel.",
+          "berkas": "S016__pinjaman.txt",
+          "url": "https://web.archive.org/web/20250326100042/https://ivoji.id/pinjaman"
+        },
+        "layanan": {
+          "isi": "Pinjaman multiguna untuk kebutuhan bisnis maupun personal, dengan jaminan yang disepakati.",
+          "kutipan": "Pinjaman multiguna dengan nominal yang dapat mendukung kebutuhan Anda baik bisnis maupun personal, dengan jaminan yang disepakati.",
+          "berkas": "S016__produk_pinjaman_html.txt",
+          "url": "https://web.archive.org/web/20200812063401/https://www.ivoji.id/produk-pinjaman.html"
+        },
+        "saluran": {
+          "isi": "Melalui aplikasi dan laman website.",
+          "kutipan": "Fintech Lending, baik melalui aplikasi maupun laman website.",
+          "berkas": "S016__services_faq.txt",
+          "url": "https://web.archive.org/web/20250326115958/https://ivoji.id/services/faq"
+        },
+        "jenis_pendanaan": {
+          "isi": "Campuran: pinjaman harian dan pinjaman multiguna untuk bisnis maupun personal.",
+          "kutipan": "Pinjaman multiguna dengan nominal yang dapat mendukung kebutuhan Anda baik bisnis maupun personal",
+          "berkas": "S016__produk_pinjaman_html.txt",
+          "url": "https://web.archive.org/web/20200812063401/https://www.ivoji.id/produk-pinjaman.html"
+        },
+        "pendapatan": {
+          "isi": "Biaya layanan 0,3% per hari dan biaya denda 0,3% per hari.",
+          "kutipan": "0.3% per hari + 0.3% per hari (biaya denda + biaya layanan)",
+          "berkas": "S016__pinjaman.txt",
+          "url": "https://web.archive.org/web/20250326100042/https://ivoji.id/pinjaman"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Jangka waktu 14 hari dengan nominal Rp400 ribu sampai Rp10 juta.",
+          "kutipan": "Jangka Waktu:\n14 hari\nNominal Pinjaman:\nRp. 400 ribu s.d Rp. 10 juta",
+          "berkas": "S016__pinjaman.txt",
+          "url": "https://web.archive.org/web/20250326100042/https://ivoji.id/pinjaman"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+          "kutipan": "Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman",
+          "berkas": "S016__produk_pinjaman_html.txt",
+          "url": "https://web.archive.org/web/20200812063401/https://www.ivoji.id/produk-pinjaman.html"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses dan menggunakan data pribadi Pengguna setelah mendapat persetujuan Pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "S016__produk_pinjaman_html.txt",
+          "url": "https://web.archive.org/web/20200812063401/https://www.ivoji.id/produk-pinjaman.html"
+        }
+      },
+      "masih_kosong": [
+        "wilayah",
+        "biaya",
+        "rencana_sdm"
+      ],
+      "catatan": "Beranda arsip tidak terbaca. Isian diambil dari halaman pinjaman RIPLAY (2025), FAQ, dan halaman produk (2020). Wilayah, biaya perusahaan, dan SDM tidak ditemukan."
+    },
+    {
+      "kode": "S017",
+      "nama_pt": "PT Abadi Sejahtera Finansindo",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "PT Abadi Sejahtera Finansindo adalah penyelenggara LPBBTI yang didirikan berdasarkan hukum Republik Indonesia dan diawasi OJK (SingaFund).",
+          "kutipan": "PT Abadi Sejahtera Finansindo merupakan penyelenggara LPBBTI yang didirikan berdasarkan Hukum Republik Indonesia.",
+          "berkas": "S017_pt_abadi_sejahtera_finansindo.txt",
+          "url": "https://web.archive.org/web/20260808005801/https://www.singa.id/"
+        },
+        "segmen": {
+          "isi": "Pemberi dana (lender) yang aktif di platform peer-to-peer lending.",
+          "kutipan": "Sobat Lender, sebagai pemberi dana aktif dalam platform peer-to-peer lending",
+          "berkas": "S017__agar_pendanaan_aman_terapkan_5_cara_kelola_risiko_.txt",
+          "url": "https://web.archive.org/web/20250813191720/https://www.singa.id/agar-pendanaan-aman-terapkan-5-cara-kelola-risiko-ini/"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Pemilik dana menganggur yang bingung memanfaatkannya secara optimal.",
+          "kutipan": "Pernahkah Sobat Lender memiliki dana menganggur dan bingung bagaimana memanfaatkannya secara optimal?",
+          "berkas": "S017__biar_cuan_maksimal_5_cara_investasi_p2p_lending_un.txt",
+          "url": "https://web.archive.org/web/20251009200806/https://www.singa.id/biar-cuan-maksimal-5-cara-investasi-p2p-lending-untuk-lender-pemula/"
+        },
+        "produk": {
+          "isi": "SingaFund: aplikasi pendanaan daring terpercaya.",
+          "kutipan": "SingaFund, Aplikasi Pendanaan Daring Terpercaya",
+          "berkas": "S017__agar_pendanaan_aman_terapkan_5_cara_kelola_risiko_.txt",
+          "url": "https://web.archive.org/web/20250813191720/https://www.singa.id/agar-pendanaan-aman-terapkan-5-cara-kelola-risiko-ini/"
+        },
+        "layanan": {
+          "isi": "Pendanaan daring terpercaya melalui aplikasi SingaFund.",
+          "kutipan": "Dengan aplikasi ini, Sobat Lender bisa melakukan pendanaan daring terpercaya",
+          "berkas": "S017__agar_pendanaan_aman_terapkan_5_cara_kelola_risiko_.txt",
+          "url": "https://web.archive.org/web/20250813191720/https://www.singa.id/agar-pendanaan-aman-terapkan-5-cara-kelola-risiko-ini/"
+        },
+        "saluran": {
+          "isi": "Aplikasi SingaFund di Google Play Store dan App Store.",
+          "kutipan": "segera unduh aplikasi SingaFund langsung dari Google Play Store atau App Store",
+          "berkas": "S017__agar_pendanaan_aman_terapkan_5_cara_kelola_risiko_.txt",
+          "url": "https://web.archive.org/web/20250813191720/https://www.singa.id/agar-pendanaan-aman-terapkan-5-cara-kelola-risiko-ini/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "SingaFund menyediakan fitur untuk lender yang ingin menyalurkan dana tanpa khawatir risiko borrower telat bayar.",
+          "kutipan": "Untuk Sobat Lender yang ingin menyalurkan dana secara efisien tanpa perlu khawatir risiko borrower telat bayar, kini ada platform SingaFund yang menyediakan:",
+          "berkas": "S017__agar_pendanaan_aman_terapkan_5_cara_kelola_risiko_.txt",
+          "url": "https://web.archive.org/web/20250813191720/https://www.singa.id/agar-pendanaan-aman-terapkan-5-cara-kelola-risiko-ini/"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses, memperoleh, menyimpan, mengelola, dan menggunakan data pribadi pengguna.",
+          "kutipan": "mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "S017__agar_pendanaan_aman_terapkan_5_cara_kelola_risiko_.txt",
+          "url": "https://web.archive.org/web/20250813191720/https://www.singa.id/agar-pendanaan-aman-terapkan-5-cara-kelola-risiko-ini/"
+        }
+      },
+      "masih_kosong": [
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_sdm"
+      ],
+      "catatan": "Seluruh sumber adalah artikel blog edukasi untuk lender (arsip 2025), bukan halaman profil perusahaan. Plafon disebut hanya sebagai filter pencarian, tanpa angka. Biaya, bunga, tenor, wilayah, dan SDM tidak ditemukan."
+    },
+    {
+      "kode": "S018",
+      "nama_pt": "PT Fintech Bina Bangsa",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Edufund adalah solusi pinjaman dana pendidikan untuk biaya kuliah, sekolah, dan kursus.",
+          "kutipan": "Edufund - Solusi Pinjaman Dana Pendidikan",
+          "berkas": "S018__about_team.txt",
+          "url": "https://web.archive.org/web/20240228231543/https://edufund.co.id/about/team"
+        },
+        "segmen": {
+          "isi": "Pelajar dan pekerja di Indonesia.",
+          "kutipan": "membantu setiap pelajar dan pekerja di Indonesia dengan menyediakan akses pembiayaan pendidikan",
+          "berkas": "S018__about_team.txt",
+          "url": "https://web.archive.org/web/20240228231543/https://edufund.co.id/about/team"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Mahasiswa jenjang S1, S2, dan S3.",
+          "kutipan": "Jenjang pendidikan yang dapat difasilitasi oleh EduCollege, yaitu S1, S2 dan S3.",
+          "berkas": "S018__blog_faq_produk_edufund.txt",
+          "url": "https://web.archive.org/web/20230928101214/https://edufund.co.id/blog/faq-produk-edufund/"
+        },
+        "produk": {
+          "isi": "Layanan EduCollege, EduSchool, EduCourse, EduCash, dan Finable by Edufund.",
+          "kutipan": "EduCollege EduSchool EduCourse EduCash Finable by Edufund",
+          "berkas": "S018__about_team.txt",
+          "url": "https://web.archive.org/web/20240228231543/https://edufund.co.id/about/team"
+        },
+        "layanan": {
+          "isi": "Pinjaman dana untuk pembayaran biaya kuliah dengan cicilan ringan hingga 24 bulan.",
+          "kutipan": "EduCollege adalah salah satu layanan Edufund yang memberikan pinjaman dana untuk pembayaran biaya kuliah atau/ dan uang pangkal dengan metode cicilan ringan hingga 24 bulan",
+          "berkas": "S018__blog_faq_produk_edufund.txt",
+          "url": "https://web.archive.org/web/20230928101214/https://edufund.co.id/blog/faq-produk-edufund/"
+        },
+        "saluran": {
+          "isi": "Pinjam-meminjam hanya dilakukan secara online melalui situs edufund.",
+          "kutipan": "Seluruh aktivitas pinjam-meminjam baik perdana maupun pengajuan pinjaman hanya dapat dilakukan secara online melalui edufund",
+          "berkas": "S018__about_team.txt",
+          "url": "https://web.archive.org/web/20240228231543/https://edufund.co.id/about/team"
+        },
+        "wilayah": {
+          "isi": "Dapat digunakan di seluruh Indonesia.",
+          "kutipan": "dapat digunakan di seluruh Indonesia",
+          "berkas": "S018__blog_faq_produk_edufund.txt",
+          "url": "https://web.archive.org/web/20230928101214/https://edufund.co.id/blog/faq-produk-edufund/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Konsumen (pinjaman pendidikan untuk perorangan).",
+          "kutipan": "pinjaman dana untuk pembayaran biaya kuliah",
+          "berkas": "S018__blog_faq_produk_edufund.txt",
+          "url": "https://web.archive.org/web/20230928101214/https://edufund.co.id/blog/faq-produk-edufund/"
+        },
+        "pendapatan": {
+          "isi": "Bunga rendah yang dibebankan kepada peminjam.",
+          "kutipan": "Bunga yang rendah, limit hingga Rp70 juta, dan cicilan hingga 24 bulan.",
+          "berkas": "S018__blog_faq_produk_edufund.txt",
+          "url": "https://web.archive.org/web/20230928101214/https://edufund.co.id/blog/faq-produk-edufund/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Limit hingga Rp70 juta dan cicilan hingga 24 bulan.",
+          "kutipan": "Bunga yang rendah, limit hingga Rp70 juta, dan cicilan hingga 24 bulan.",
+          "berkas": "S018__blog_faq_produk_edufund.txt",
+          "url": "https://web.archive.org/web/20230928101214/https://edufund.co.id/blog/faq-produk-edufund/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Jika cicilan terlambat tanpa komunikasi, tim Edufund akan menghubungi orang terdekat termasuk kontak darurat.",
+          "kutipan": "Jika kamu tidak mengkomunikasikan hal tersebut, maka tim Edufund akan mencoba menghubungi orang-orang terdekatmu, termasuk kontak darurat.",
+          "berkas": "S018__blog_faq_produk_edufund.txt",
+          "url": "https://web.archive.org/web/20230928101214/https://edufund.co.id/blog/faq-produk-edufund/"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses dan menggunakan data pribadi pengguna setelah mendapat persetujuan pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "S018__about_team.txt",
+          "url": "https://web.archive.org/web/20240228231543/https://edufund.co.id/about/team"
+        },
+        "rencana_sdm": {
+          "isi": "Tim dengan pembagian kerja yang sesuai dengan kemampuan dan peran masing-masing; jumlah karyawan dan direksi tidak tercantum.",
+          "kutipan": "Dalam membentuk tim yang efektif, kami memiliki pembagian kerja yang sesuai dan cocok dengan kemampuan dan perannya masing-masing",
+          "berkas": "S018__about_team.txt",
+          "url": "https://web.archive.org/web/20240228231543/https://edufund.co.id/about/team"
+        }
+      },
+      "masih_kosong": [
+        "biaya"
+      ],
+      "catatan": "Isian diambil dari halaman tim (2024) dan FAQ produk (2023). Denda keterlambatan EduSchool 0,2% per hari dari total tagihan (minimal Rp5.000) tercatat di FAQ tetapi tidak dipakai sebagai isian pendapatan. Biaya perusahaan tidak ditemukan."
+    },
+    {
+      "kode": "S019",
+      "nama_pt": "PT Indosaku Digital Teknologi",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "PT Sens Teknologi Indonesia (Indosaku) adalah platform p2p lending yang berizin dan diawasi OJK.",
+          "kutipan": "PT Sens Teknologi Indonesia (Indosaku) adalah perusahaan platform p2p lending yang berizin dan di awasi oleh Otoritas Jasa Keuangan.",
+          "berkas": "S019__riplay_html.txt",
+          "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html"
+        },
+        "segmen": {
+          "isi": "Pengguna smartphone Android di Indonesia.",
+          "kutipan": "Pinjaman Indosaku adalah Kredit Tanpa Agunan (KTA) yang ditawarkan secara eksklusif kepada pengguna smartphone Android di Indonesia",
+          "berkas": "S019__riplay_html.txt",
+          "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Pengguna berusia produktif 18 sampai 55 tahun.",
+          "kutipan": "Usia Produktif 18 – 55 tahun.",
+          "berkas": "S019__riplay_html.txt",
+          "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html"
+        },
+        "produk": {
+          "isi": "Pinjaman Indosaku berupa Kredit Tanpa Agunan (KTA).",
+          "kutipan": "Pinjaman Indosaku adalah Kredit Tanpa Agunan (KTA)",
+          "berkas": "S019__riplay_html.txt",
+          "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html"
+        },
+        "layanan": {
+          "isi": "Produk Pinjaman UMKM dengan limit tinggi dan tenor panjang.",
+          "kutipan": "Limit Tinggi Tenor Panjang",
+          "berkas": "S019__pinjaman_umkm_html.txt",
+          "url": "https://web.archive.org/web/20220521055341/https://www.indosaku.id/Pinjaman-UMKM.html"
+        },
+        "saluran": {
+          "isi": "Aplikasi Indosaku di Google Play Store.",
+          "kutipan": "Install aplikasi Indosaku di Google Play Store.",
+          "berkas": "S019__riplay_html.txt",
+          "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html"
+        },
+        "wilayah": {
+          "isi": "Berdomisili di wilayah Indonesia (WNI).",
+          "kutipan": "Berdomisili di wilayah Indonesia (Warga Negara Indonesia).",
+          "berkas": "S019__riplay_html.txt",
+          "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html"
+        },
+        "jenis_pendanaan": {
+          "isi": "Campuran: pinjaman konsumtif dan pinjaman produktif (UMKM).",
+          "kutipan": "Pinjaman Konsumtif\nPinjaman Produktif",
+          "berkas": "S019__pinjaman_umkm_html.txt",
+          "url": "https://web.archive.org/web/20220521055341/https://www.indosaku.id/Pinjaman-UMKM.html"
+        },
+        "pendapatan": {
+          "isi": "Bunga 0,2% sampai 0,3% per hari dari nilai pinjaman.",
+          "kutipan": "Bunga sebesar 0.2% - 0.3% per harinya dari nilai pinjaman Anda.",
+          "berkas": "S019__riplay_html.txt",
+          "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Pinjaman mulai dari Rp 10 juta sampai Rp 100 juta dengan tenor 61 sampai 360 hari (produk UMKM).",
+          "kutipan": "Pinjaman mulai dari\nRp 10jt – Rp 100 juta\ndengan tenor 61-360 hari",
+          "berkas": "S019__pinjaman_umkm_html.txt",
+          "url": "https://web.archive.org/web/20220521055341/https://www.indosaku.id/Pinjaman-UMKM.html"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Pinjaman hanya diberikan kepada pemohon yang lolos uji kelayakan kredit dan verifikasi data.",
+          "kutipan": "Indosaku memberikan pinjaman hanya kepada pemohon yang lolos proses uji kelayakan kredit dan verifikasi data",
+          "berkas": "S019__riplay_html.txt",
+          "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengakses dan menggunakan data pribadi pengguna setelah mendapat persetujuan pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima",
+          "berkas": "S019_pt_indosaku_digital_teknologi.txt",
+          "url": "https://web.archive.org/web/20260809161849/https://www.indosaku.id/"
+        },
+        "rencana_sdm": {
+          "isi": "Didirikan oleh berbagai tim generasi digital natives dengan pengalaman yang luas; jumlah karyawan dan direksi tidak tercantum.",
+          "kutipan": "Indosaku didirikan oleh berbagai tim dengan generasi digital natives yang memiliki berbagai pengalaman yang sangat luas",
+          "berkas": "S019__riplay_html.txt",
+          "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html"
+        }
+      },
+      "masih_kosong": [
+        "biaya"
+      ],
+      "catatan": "Nama direktori PT Indosaku Digital Teknologi; sumber memakai nama PT Sens Teknologi Indonesia yang tercatat sebagai nama lain di Direktori. Tenor produk cash loan pada RIPLAY (arsip 2024) adalah 120 hari, berbeda dengan produk Pinjaman UMKM (61-360 hari); keduanya dicatat sesuai sumbernya. Biaya perusahaan tidak ditemukan."
+    },
+    {
+      "kode": "S020",
+      "nama_pt": "PT Info Tekno Siaga",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Adapundi berizin dan diawasi OJK serta resmi tergabung di AFPI.",
+          "kutipan": "Adapundi berizin dan diawasi OJK, serta resmi tergabung di AFPI",
+          "berkas": "S020_pt_info_tekno_siaga.txt",
+          "url": "https://web.archive.org/web/20260721171303/https://www.adapundi.com/"
+        },
+        "segmen": {
+          "isi": "Pengguna untuk kebutuhan keuangan mendesak hingga kebutuhan usaha.",
+          "kutipan": "Dari kebutuhan mendesak hingga usaha, pinjaman daring 24 jam Adapundi hadir memberikan solusi keuangan yang aman",
+          "berkas": "S020_pt_info_tekno_siaga.txt",
+          "url": "https://web.archive.org/web/20260721171303/https://www.adapundi.com/"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Pemilik KTP dan nomor HP yang ingin pinjaman cepat cair.",
+          "kutipan": "Dapatkan pinjaman cepat cair hanya dengan KTP dan nomor HP",
+          "berkas": "S020_pt_info_tekno_siaga.txt",
+          "url": "https://web.archive.org/web/20260721171303/https://www.adapundi.com/"
+        },
+        "produk": {
+          "isi": "Pinjaman dengan KTP, limit hingga Rp100.000.000.",
+          "kutipan": "Dengan KTP dapat meminjam hingga Rp100.000.000",
+          "berkas": "S020_pt_info_tekno_siaga.txt",
+          "url": "https://web.archive.org/web/20260721171303/https://www.adapundi.com/"
+        },
+        "layanan": {
+          "isi": "Pinjaman daring 24 jam untuk kebutuhan mendesak hingga usaha.",
+          "kutipan": "pinjaman daring 24 jam Adapundi hadir memberikan solusi keuangan yang aman",
+          "berkas": "S020_pt_info_tekno_siaga.txt",
+          "url": "https://web.archive.org/web/20260721171303/https://www.adapundi.com/"
+        },
+        "saluran": {
+          "isi": "Aplikasi Adapundi di Google Play dan App Store.",
+          "kutipan": "Download aplikasi Adapundi di Google Play dan App Store.",
+          "berkas": "S020_pt_info_tekno_siaga.txt",
+          "url": "https://web.archive.org/web/20260721171303/https://www.adapundi.com/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Campuran: kebutuhan mendesak dan usaha.",
+          "kutipan": "Dari kebutuhan mendesak hingga usaha",
+          "berkas": "S020_pt_info_tekno_siaga.txt",
+          "url": "https://web.archive.org/web/20260721171303/https://www.adapundi.com/"
+        },
+        "pendapatan": {
+          "isi": "Bunga harian rendah mulai dari 0,03%.",
+          "kutipan": "Bunga harian rendah mulai dari 0,03% untuk ajukan pinjaman",
+          "berkas": "S020_pt_info_tekno_siaga.txt",
+          "url": "https://web.archive.org/web/20260721171303/https://www.adapundi.com/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Plafon hingga Rp100.000.000 dengan KTP; tenor tidak tercantum pada sumber.",
+          "kutipan": "Dengan KTP dapat meminjam hingga Rp100.000.000",
+          "berkas": "S020_pt_info_tekno_siaga.txt",
+          "url": "https://web.archive.org/web/20260721171303/https://www.adapundi.com/"
+        },
+        "rencana_data": {
+          "isi": "Mengklaim sertifikasi perlindungan manajemen keamanan informasi ISO/IEC 27001:2022.",
+          "kutipan": "Adapundi adalah pinjaman daring legal dengan sertifikasi perlindungan manajemen keamanan informasi ISO/IEC 27001:2022",
+          "berkas": "S020_pt_info_tekno_siaga.txt",
+          "url": "https://web.archive.org/web/20260721171303/https://www.adapundi.com/"
+        }
+      },
+      "masih_kosong": [
+        "wilayah",
+        "biaya",
+        "rencana_gagal_bayar",
+        "rencana_sdm"
+      ],
+      "catatan": "Beranda arsip hanya sebagian terbaca; isian diambil dari bagian beranda yang terbaca dan artikel blog. Alamat kantor tercatat, tetapi tidak dipakai sebagai wilayah. Kantor cabang Petojo disebut sudah tidak beroperasi (blog). Penagihan dan SDM tidak ditemukan."
+    },
+    {
+      "kode": "S021",
+      "nama_pt": "PT Esta Kapital Fintek",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "PT Esta Kapital Fintek merupakan badan hukum Indonesia yang berizin sebagai penyelenggara fintech P2P lending dari OJK.",
+          "kutipan": "PT Esta Kapital Fintek merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia, yang telah mendapatkan izin usaha sebagai Penyelenggara Layanan pinjam meminjam uang berbasis teknologi informasi atau Fintech Peer to Peer (P2P) Lending",
+          "berkas": "S021_pt_esta_kapital_fintek.txt",
+          "url": "https://web.archive.org/web/20260811110127/https://www.estakapital.co.id/"
+        },
+        "segmen": {
+          "isi": "Peminjam (borrower) pelaku usaha yang tampil di marketplace dengan data usaha dan lokasi usahanya.",
+          "kutipan": "Anda dapat mengetahui data-data Peminjam/Borrower yang ada di marketplace berupa nama, usaha, lokasi usaha, lama usaha, pengajuan pinjaman, dan bunga.",
+          "berkas": "S021__faq_pemberian_pinjaman.txt",
+          "url": "https://web.archive.org/web/20250216023811/https://estakapital.co.id/faq-pemberian-pinjaman"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Pemberi dana (EstaLender) yang memperoleh suku bunga 11,5% sampai 15% flat per tahun.",
+          "kutipan": "Suku bunga yang akan Anda dapatkan adalah sebesar 11.5%-15% flat per tahun",
+          "berkas": "S021__faq_pemberian_pinjaman.txt",
+          "url": "https://web.archive.org/web/20250216023811/https://estakapital.co.id/faq-pemberian-pinjaman"
+        },
+        "produk": {
+          "isi": "Pendanaan EstaLender dengan angsuran pokok dan bunga dari borrower.",
+          "kutipan": "EstaLender akan menerima angsuran pinjaman pokok dan bunga setiap minggu/bulan dari Peminjam/Borrower",
+          "berkas": "S021__faq_angsuran.txt",
+          "url": "https://web.archive.org/web/20250216021841/https://estakapital.co.id/faq-angsuran"
+        },
+        "layanan": {
+          "isi": "Marketplace pendanaan P2P; saldo angsuran dapat dipakai untuk pendanaan kembali.",
+          "kutipan": "Bisa. Ketika angsuran masuk dan menjadi saldo Anda di dalam platform EstaKapital, Anda dapat memberikan pinjaman kembali menggunakan saldo tersebut",
+          "berkas": "S021__faq_angsuran.txt",
+          "url": "https://web.archive.org/web/20250216021841/https://estakapital.co.id/faq-angsuran"
+        },
+        "saluran": {
+          "isi": "Aplikasi EstaKapital dapat diunduh.",
+          "kutipan": "Download aplikasi",
+          "berkas": "S021_pt_esta_kapital_fintek.txt",
+          "url": "https://web.archive.org/web/20260811110127/https://www.estakapital.co.id/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Produktif: pendanaan kepada pelaku usaha.",
+          "kutipan": "Anda dapat mengetahui data-data Peminjam/Borrower yang ada di marketplace berupa nama, usaha, lokasi usaha, lama usaha",
+          "berkas": "S021__faq_pemberian_pinjaman.txt",
+          "url": "https://web.archive.org/web/20250216023811/https://estakapital.co.id/faq-pemberian-pinjaman"
+        },
+        "pendapatan": {
+          "isi": "Biaya provisi dan premi perlindungan asuransi pada produk pendanaan tertentu, hingga 1% dari nilai pendanaan.",
+          "kutipan": "Pendanaan di EstaKapital dikenakan biaya provisi dan premi perlindungan asuransi pada produk pendanaan tertentu, hingga sebesar 1% dari nilai pendanaan.",
+          "berkas": "S021__faq_pemberian_pinjaman.txt",
+          "url": "https://web.archive.org/web/20250216023811/https://estakapital.co.id/faq-pemberian-pinjaman"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Tenor pendanaan 20 minggu sampai 18 bulan.",
+          "kutipan": "Lama waktu / Tenor Pendanaan mulai 20 minggu s/d 18 bulan.",
+          "berkas": "S021__faq_pemberian_pinjaman.txt",
+          "url": "https://web.archive.org/web/20250216023811/https://estakapital.co.id/faq-pemberian-pinjaman"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Besaran suku bunga peminjam ditentukan EstaKapital berdasarkan Credit Score hasil analisis risiko dan kelayakan.",
+          "kutipan": "EstaKapital yang menentukan besaran suku bunga tersebut berdasarkan Credit Score yang dihitung dari analisis resiko dan kelayakan.",
+          "berkas": "S021__faq_pemberian_pinjaman.txt",
+          "url": "https://web.archive.org/web/20250216023811/https://estakapital.co.id/faq-pemberian-pinjaman"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara menggunakan data pribadi pengguna setelah memperoleh persetujuan pengguna.",
+          "kutipan": "memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "S021__faq_administrasi.txt",
+          "url": "https://web.archive.org/web/20250216015603/https://estakapital.co.id/faq-administrasi"
+        }
+      },
+      "masih_kosong": [
+        "wilayah",
+        "biaya",
+        "rencana_sdm"
+      ],
+      "catatan": "Sebagian besar FAQ menjelaskan pendanaan bagi pemberi dana (EstaLender). Biaya-biaya flat p.a. di FAQ berlaku untuk pemberi dana, bukan biaya perusahaan, sehingga tidak dicatat sebagai biaya. Wilayah, biaya perusahaan, dan SDM tidak ditemukan."
+    },
+    {
+      "kode": "S022",
+      "nama_pt": "PT Lentera Dana Nusantara",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "SPinjam dari PT Lentera Dana Nusantara adalah layanan pinjaman daring legal yang telah berizin dan diawasi OJK.",
+          "kutipan": "SPinjam dari PT Lentera Dana Nusantara adalah layanan pinjaman daring legal yang telah berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK).",
+          "berkas": "S022__products_spinjam.txt",
+          "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam"
+        },
+        "segmen": {
+          "isi": "Pengguna yang membutuhkan dana tunai cepat untuk kebutuhan mendesak atau biaya pengobatan tak terduga.",
+          "kutipan": "Dapatkan dana tunai cepat untuk kebutuhan mendesak atau biaya pengobatan tak terduga",
+          "berkas": "S022__products_spinjam.txt",
+          "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Pengguna yang ingin mengatur pengeluaran rutin belanja bulanan atau tagihan listrik dan air dengan bunga rendah.",
+          "kutipan": "Atur pengeluaran rutin belanja bulanan atau tagihan listrik serta air dengan bunga rendah",
+          "berkas": "S022__products_spinjam.txt",
+          "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam"
+        },
+        "produk": {
+          "isi": "Produk SPinjam: pinjaman daring dengan bunga rendah.",
+          "kutipan": "SPinjam - Pinjaman daring bunga rendah",
+          "berkas": "S022__products_spinjam.txt",
+          "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam"
+        },
+        "layanan": {
+          "isi": "Layanan pinjaman dana tunai di aplikasi Shopee dan ShopeePay.",
+          "kutipan": "SPinjam adalah layanan pinjaman dana tunai yang tersedia di aplikasi Shopee dan ShopeePay.",
+          "berkas": "S022__blog_cara_bayar_spinjam_lewat_dana.txt",
+          "url": "https://web.archive.org/web/20260114132825/https://www.lenteradana.co.id/blog/cara-bayar-spinjam-lewat-dana"
+        },
+        "saluran": {
+          "isi": "Aplikasi Shopee atau ShopeePay untuk melihat informasi tagihan SPinjam.",
+          "kutipan": "di aplikasi Shopee atau ShopeePay untuk melihat informasi tagihan Anda.",
+          "berkas": "S022__blog_cara_bayar_spinjam_lewat_alfamart.txt",
+          "url": "https://web.archive.org/web/20260420131455/https://www.lenteradana.co.id/blog/cara-bayar-spinjam-lewat-alfamart"
+        },
+        "jenis_pendanaan": {
+          "isi": "Konsumen (dana tunai untuk kebutuhan pribadi dan mendesak).",
+          "kutipan": "Dapatkan dana tunai cepat untuk kebutuhan mendesak atau biaya pengobatan tak terduga",
+          "berkas": "S022__products_spinjam.txt",
+          "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam"
+        },
+        "pendapatan": {
+          "isi": "Bunga SPinjam mulai dari 0,06% per hari dengan tenor 2 sampai 24 bulan.",
+          "kutipan": "Bunga SPinjam mulai dari 0,06% per hari, dengan pilihan tenor fleksibel dari 2 hingga 24 bulan",
+          "berkas": "S022__products_spinjam.txt",
+          "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Pilihan tenor 2, 3, 6, 12, atau 24 bulan; plafon tidak tercantum pada sumber.",
+          "kutipan": "Pilihan Tenor Pinjaman 2, 3, 6, 12, atau 24 bulan",
+          "berkas": "S022__products_spinjam.txt",
+          "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara dapat mengakses, memperoleh, menyimpan, dan menggunakan data pribadi pengguna setelah mendapat persetujuan.",
+          "kutipan": "Penyelenggara dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna",
+          "berkas": "S022__blog_cara_bayar_spinjam_lewat_alfamart.txt",
+          "url": "https://web.archive.org/web/20260420131455/https://www.lenteradana.co.id/blog/cara-bayar-spinjam-lewat-alfamart"
+        }
+      },
+      "masih_kosong": [
+        "wilayah",
+        "biaya",
+        "rencana_gagal_bayar",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber terdiri dari halaman produk dan lima artikel cara bayar (arsip 2026). Halaman profil perusahaan tidak ada. Gratis biaya admin untuk pinjaman pertama adalah biaya borrower, tidak dicatat sebagai biaya perusahaan. Plafon, wilayah, penagihan, dan SDM tidak ditemukan."
+    },
+    {
+      "kode": "S023",
+      "nama_pt": "PT Bursa Akselerasi Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Indofund.id dioperasikan oleh PT Bursa Akselerasi Indonesia.",
+          "kutipan": "Kebijakan Privasi ini berlaku untuk Indofund.id, www.indofund.id dan dioperasikan oleh PT Bursa Akselerasi Indonesia.",
+          "berkas": "S023__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20190325061914/http://indofund.id:80/privacy-policy"
+        },
+        "saluran": {
+          "isi": "Informasi finansial dan pribadi dikumpulkan saat pengguna memakai laman Indofund.id.",
+          "kutipan": "Kami mengumpulkan informasi finansial dan pribadi dari anda sewaktu Anda menggunakan laman kami",
+          "berkas": "S023__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20190325061914/http://indofund.id:80/privacy-policy"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Kelayakan peminjam dinilai melalui proses credit-scoring.",
+          "kutipan": "menentukan kelayakan peminjam atas aplikasi pinjamannya melalui proses credit-scoring kami",
+          "berkas": "S023__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20190325061914/http://indofund.id:80/privacy-policy"
+        },
+        "rencana_data": {
+          "isi": "Hanya sejumlah staf yang memiliki akses ke data pengguna.",
+          "kutipan": "Hanya sejumlah staf kami yang memiliki akses ke data pengguna",
+          "berkas": "S023__tambahan_1.txt",
+          "url": "https://web.archive.org/web/20190325061914/http://indofund.id:80/privacy-policy"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_sdm"
+      ],
+      "catatan": "Beranda arsip hanya berisi kata \"Indofund\" tanpa teks. Ditambahkan satu halaman Wayback (kebijakan privasi, 2019) sebagai berkas tambahan. Upaya mengambil halaman about-us dan FAQ gagal. Segmen, produk, pendapatan, biaya, tenor, wilayah, dan SDM tidak ditemukan."
+    },
+    {
+      "kode": "S024",
+      "nama_pt": "PT Harapan Fintech Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Klik Kami adalah aplikasi pinjaman untuk karyawan dan pekerja di seluruh Indonesia, berizin dan diawasi OJK.",
+          "kutipan": "Klik Kami adalah sebuah aplikasi untuk pinjaman kepada karyawan / pekerja di seluruh Indonesia",
+          "berkas": "S024__about.txt",
+          "url": "https://web.archive.org/web/20220817053346/https://www.klikkami.co.id/about"
+        },
+        "segmen": {
+          "isi": "Karyawan dan pekerja.",
+          "kutipan": "pinjaman kepada karyawan / pekerja",
+          "berkas": "S024__about.txt",
+          "url": "https://web.archive.org/web/20220817053346/https://www.klikkami.co.id/about"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Karyawan dan pelaku UMKM untuk penambahan modal usaha.",
+          "kutipan": "Anda dapat mengajukan pinjaman karyawan dan penambahan modal usaha (UMKM).",
+          "berkas": "S024__faq.txt",
+          "url": "https://web.archive.org/web/20220817051833/https://www.klikkami.co.id/faq"
+        },
+        "produk": {
+          "isi": "Jumlah pinjaman awal Rp300.000 dan maksimal Rp3.000.000 (produk Klik Kami).",
+          "kutipan": "Jumlah Pinjaman awal adalah Rp.300.000,- dan Jumlah Maksimal Rp.3.000.000,-",
+          "berkas": "S024__product.txt",
+          "url": "https://web.archive.org/web/20220817032622/https://www.klikkami.co.id/product"
+        },
+        "layanan": {
+          "isi": "Pengajuan pinjaman melalui aplikasi dengan mudah dan cepat.",
+          "kutipan": "Apapun kebutuhan Anda, ajukan aplikasi pinjaman dengan mudah dan cepat",
+          "berkas": "S024__product.txt",
+          "url": "https://web.archive.org/web/20220817032622/https://www.klikkami.co.id/product"
+        },
+        "saluran": {
+          "isi": "Aplikasi Klik Kami.",
+          "kutipan": "Apapun kebutuhan Anda, ajukan aplikasi pinjaman dengan mudah dan cepat",
+          "berkas": "S024__product.txt",
+          "url": "https://web.archive.org/web/20220817032622/https://www.klikkami.co.id/product"
+        },
+        "wilayah": {
+          "isi": "Seluruh Indonesia.",
+          "kutipan": "pinjaman kepada karyawan / pekerja di seluruh Indonesia",
+          "berkas": "S024__about.txt",
+          "url": "https://web.archive.org/web/20220817053346/https://www.klikkami.co.id/about"
+        },
+        "jenis_pendanaan": {
+          "isi": "Campuran: pinjaman karyawan dan penambahan modal usaha UMKM.",
+          "kutipan": "Anda dapat mengajukan pinjaman karyawan dan penambahan modal usaha (UMKM).",
+          "berkas": "S024__faq.txt",
+          "url": "https://web.archive.org/web/20220817051833/https://www.klikkami.co.id/faq"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Jumlah pinjaman awal Rp300.000 dan maksimal Rp3.000.000; tenor tidak tercantum pada sumber.",
+          "kutipan": "Jumlah Pinjaman awal adalah Rp.300.000,- dan Jumlah Maksimal Rp.3.000.000,-",
+          "berkas": "S024__product.txt",
+          "url": "https://web.archive.org/web/20220817032622/https://www.klikkami.co.id/product"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Penyelenggara dapat melakukan pemeriksaan data, pemeriksaan referensi, dan verifikasi berdasarkan data yang diberikan.",
+          "kutipan": "Melakukan pemeriksaan data, pemeriksaan referensi, mengajukan pertanyaan dan verifikasi berdasarkan data dan informasi yang diberikan kepada",
+          "berkas": "S024__about.txt",
+          "url": "https://web.archive.org/web/20220817053346/https://www.klikkami.co.id/about"
+        },
+        "rencana_data": {
+          "isi": "Melindungi kerahasiaan dan keamanan seluruh data pribadi pengguna.",
+          "kutipan": "Melindungi Kerahasiaan dan keamanan Informasi seluruh data pribadi pengguna.",
+          "berkas": "S024__about.txt",
+          "url": "https://web.archive.org/web/20220817053346/https://www.klikkami.co.id/about"
+        },
+        "rencana_sdm": {
+          "isi": "Sally menjabat sebagai Direktur Utama PT Harapan Fintech Indonesia.",
+          "kutipan": "Sally, warga negara Indonesia dan berkedudukan di Jakarta menjabat sebagai Direktur Utama di PT. Harapan Fintech Indonesia.",
+          "berkas": "S024__about.txt",
+          "url": "https://web.archive.org/web/20220817053346/https://www.klikkami.co.id/about"
+        }
+      },
+      "masih_kosong": [
+        "pendapatan",
+        "biaya"
+      ],
+      "catatan": "Beranda mengembalikan 403 Forbidden; isian diambil dari lima halaman arsip (about, contact, faq, product, riplay). Pemegang saham CIL (Hongkong) tercantum di about namun bukan isian yang diminta. Bunga, biaya, dan tenor perusahaan tidak ditemukan."
+    },
+    {
+      "kode": "S025",
+      "nama_pt": "PT Ammana Fintek Syariah",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Ammana adalah platform LPBBTI yang berizin dan diawasi OJK.",
+          "kutipan": "adalah platform Layanan Pendanaan Berbasis Teknologi Informasi (LPBBTI) yang berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK)",
+          "berkas": "S025__riplay.txt",
+          "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay"
+        },
+        "segmen": {
+          "isi": "Masyarakat Indonesia, terutama yang tidak memiliki rekening bank.",
+          "kutipan": "terutama bagi mereka yang tidak memiliki rekening bank",
+          "berkas": "S025__riplay.txt",
+          "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Masyarakat yang tidak memiliki rekening bank dan kurang memiliki akses produk keuangan.",
+          "kutipan": "terutama bagi mereka yang tidak memiliki rekening bank dan kurang memiliki akses produk",
+          "berkas": "S025__riplay.txt",
+          "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay"
+        },
+        "produk": {
+          "isi": "Pinjaman dana tunai tanpa agunan dengan pembayaran harian 21 atau 28 hari.",
+          "kutipan": "Produk pinjaman dana tunai tanpa agunan, dengan pilihan metode pembayaran harian, 21 atau 28 hari",
+          "berkas": "S025__riplay.txt",
+          "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay"
+        },
+        "layanan": {
+          "isi": "Produk untuk kebutuhan produktif maupun konsumtif dengan pengajuan cepat dan mudah.",
+          "kutipan": "baik untuk kebutuhan produktif maupun konsumtif dengan proses pengajuan cepat dan mudah",
+          "berkas": "S025__riplay.txt",
+          "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay"
+        },
+        "saluran": {
+          "isi": "Situs web dan aplikasi mobile Ammana.",
+          "kutipan": "pengguna aplikasi mobile",
+          "berkas": "S025__privacy_policy.txt",
+          "url": "https://web.archive.org/web/20240129101301/https://ammana.id/privacy-policy"
+        },
+        "wilayah": {
+          "isi": "Seluruh masyarakat yang berada di wilayah Indonesia.",
+          "kutipan": "bagi seluruh masyarakat yang berada di wilayah Indonesia",
+          "berkas": "S025__riplay.txt",
+          "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay"
+        },
+        "jenis_pendanaan": {
+          "isi": "Campuran: kebutuhan produktif maupun konsumtif.",
+          "kutipan": "baik untuk kebutuhan produktif maupun konsumtif",
+          "berkas": "S025__riplay.txt",
+          "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay"
+        },
+        "pendapatan": {
+          "isi": "Biaya layanan atau bunga pinjaman maksimal 0,3% per hari, mengikuti ketentuan OJK dan AFPI.",
+          "kutipan": "Biaya layanan atau bunga pinjaman Ammana mengikuti ketentuan yang diatur oleh OJK dan AFPI, dimana tidak melebihi 0,3% per hari",
+          "berkas": "S025__riplay.txt",
+          "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Pembayaran harian dengan pilihan 21 atau 28 hari; plafon tidak tercantum pada sumber.",
+          "kutipan": "Produk pinjaman dana tunai tanpa agunan, dengan pilihan metode pembayaran harian, 21 atau 28 hari",
+          "berkas": "S025__riplay.txt",
+          "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko gagal bayar ditanggung sepenuhnya oleh pemberi pembiayaan, bukan penyelenggara.",
+          "kutipan": "Risiko pembiayaan atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pembiayaan.",
+          "berkas": "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt",
+          "url": "https://web.archive.org/web/20220124012439/https://ammana.id/blog/post/gambaran-berapa-estimasi-biaya-berangkat-haji"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara mengumpulkan informasi finansial dan pribadi pengguna saat memakai aplikasi.",
+          "kutipan": "Kami mengumpulkan informasi finansial dan pribadi dari anda sewaktu Anda menggunakan aplikasi kami",
+          "berkas": "S025__privacy_policy.txt",
+          "url": "https://web.archive.org/web/20240129101301/https://ammana.id/privacy-policy"
+        }
+      },
+      "masih_kosong": [
+        "biaya",
+        "rencana_sdm"
+      ],
+      "catatan": "Isian diambil dari halaman RIPLAY, kebijakan privasi, dan artikel blog (arsip 2026). Alamat kantor (Gedung Saharjo Square) tercatat tetapi tidak dipakai sebagai wilayah. Biaya perusahaan, SDM, dan kebijakan penagihan tidak ditemukan."
+    }
+  ]
+}

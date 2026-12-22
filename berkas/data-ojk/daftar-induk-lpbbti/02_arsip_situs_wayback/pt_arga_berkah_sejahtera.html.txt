@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="csrf-token" content="FP7bBenyHivDE7mu2eOVWn7ARGiFTroxO51popPy">
+    <meta name="yandex-verification" content="09a325fd21fbfbce" />
+    <title>Fintech P2P Lending | Untuk #AlirkanKebaikan - ArgaPro</title>
+<meta name="description" content="Menciptakan akses finansial serta kolaborasi yang bermanfaat dengan nilai tambah yang unik untuk masyarakat Indonesia. Terdaftar dan diawasi oleh Otoritas Jasa Keuangan.">
+<meta name="keywords" content="argapro, ArgaPro, Fintech, peer-to-peer, P2P, peer-to-peer lending">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="author" href="https://www.linkedin.com/company/argaproindonesia">
+<link rel="publisher" href="https://www.linkedin.com/company/argaproindonesia">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fintech P2P Lending | Untuk #AlirkanKebaikan">
+<meta property="og:description" content="Menciptakan akses finansial serta kolaborasi yang bermanfaat dengan nilai tambah yang unik untuk masyarakat Indonesia. Terdaftar dan diawasi oleh Otoritas Jasa Keuangan.">
+<meta property="og:site_name" content="ArgaPro">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@argaproid">
+<meta name="twitter:title" content="Fintech P2P Lending | Untuk #AlirkanKebaikan">
+<meta name="twitter:description" content="Menciptakan akses finansial serta kolaborasi yang bermanfaat dengan nilai tambah yang unik untuk masyarakat Indonesia. Terdaftar dan diawasi oleh Otoritas Jasa Keuangan.">
+    <link rel="shortcut icon" href="https://argapro.id/frontend/img/argapro/favicon.png" type="image/x-icon">
+    <link rel="icon" href="https://argapro.id/frontend/img/argapro/favicon.png" type="image/x-icon">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Bootstrap core CSS -->
+    <link href="https://argapro.id/frontend/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Material Design Bootstrap -->
+    <link href="https://argapro.id/frontend/css/mdb.min.css" rel="stylesheet">
+    <!-- Your custom styles (optional) -->
+    <link href="https://argapro.id/frontend/css/style.min.css" rel="stylesheet">
+
+    
+  </head>
+
+  <body>
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark scrolling-navbar">
+      <div class="container">
+
+        <!-- Brand -->
+        <a class="navbar-brand" href="/">
+          <img src="https://argapro.id/frontend/img/argapro/Logo.png" style="width: 150px;" alt="ArgaPro" title="ArgaPro">
+        </a>
+
+        <div class="ml-auto d-xl-none">
+          <span class="tkb float-right"><b class="tkb90" style="">TKB90</b> <a data-toggle="modal" data-target="#infoTKB"><i class="fa fa-info-circle"></i></a> </br><p class="onehundred">100%</p></span>
+        </div>
+
+        <!-- Collapse -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Links -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+          <!-- Left -->
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link font-menu" href="/mitras">MITRA PEMASOK ARGAPRO
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/news">BLOG & BERITA</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/about">TENTANG KAMI</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/career">KARIR</a>
+            </li>
+            <li class="nav-item">
+              <a data-toggle="modal" data-target="#subscribe" class="d-inline-flex pl-4 pr-4 nav-link border border-light ml-2" style="background-color: #f3f5f5;color:#168893;font-weight: bold;opacity: 0.95;border-radius: 26.5px;font-size: 14px;font-style: normal;">
+                MASUK
+              </a>
+            </li>
+          </ul>
+
+        </div>
+
+        <div class="ml-auto d-none d-xl-block">
+          <span class="tkb float-right"><b class="tkb90" style="">TKB90</b> <a data-toggle="modal" data-target="#infoTKB"><i class="fa fa-info-circle"></i></a> </br><p class="onehundred">100%</p></span>
+        </div>
+
+      </div>
+
+    </nav>
+    <!-- Navbar -->
+
+    <!--Carousel Wrapper-->
+    <div id="carousel-example-1z" class="carousel slide carousel-fade" data-ride="carousel">
+
+      <!--Indicators-->
+      <ol class="carousel-indicators">
+        <li data-target="#carousel-example-1z" data-slide-to="0" class="active"></li>
+        <li data-target="#carousel-example-1z" data-slide-to="1"></li>
+      </ol>
+      <!--/.Indicators-->
+
+      <!--Slides-->
+      <div class="carousel-inner" role="listbox">
+
+        <!--First slide-->
+        
+
+  <!--Second slide-->
+  <div class="carousel-item active" data-interval="10000">
+   <div class="view homeheader" style="background-image: url(https://argapro.id/frontend/img/argapro/home-header.png);background-repeat: no-repeat;background-size: cover;">
+    <!-- Mask & flexbox options-->
+    <div class="mask rgba-black-light d-flex justify-content-center align-items-center" style="padding-top: 250px !important;">
+
+      <div class="container">
+        <div class="row no-gutters">
+          <div class="col-12 col-sm-6 col-md-8">
+          </div>
+          <div class="col-12 col-md-4">
+            <h2 class="cr mb-2 pt-5 mt-5"><b>Layanan pendanaan <br>untuk usaha mikro</b> </h2>
+            <p class="mb-4">
+              <strong class="ca">Menyalurkan kebaikan dari anda, untuk anda.</strong>
+            </p>
+
+            <p class="mt-5 mt-sm-0">
+              <strong class="ca">Telah Terdaftar dan Diawasi oleh</strong>
+            </p>
+
+            <div class="row">
+              <img src="https://argapro.id/frontend/img/argapro/logo-ojk-header.png" style="width: 150px;height: 70px;object-fit: contain;" class="pl-3" alt="ArgaPro">
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- Mask & flexbox options-->
+
+  </div>
+</div>
+<!--/Second slide-->
+
+<!--Second slide-->
+<div class="carousel-item" data-interval="10000">
+  <div class="view homeheader2" style="background-image: url(https://argapro.id/frontend/img/argapro/ArgaProTeam.png);background-repeat: no-repeat;background-size: cover; background-position: right;">
+
+    <!-- Mask & flexbox options-->
+    <div class="mask rgba-black-light d-flex justify-content-center align-items-center mobile-view">
+      <!-- Content -->
+      <div class="text-center white-text mx-5 wow fadeIn">
+        <h2 class="career mb-4 mobile">Kembangkan diri bersama ArgaPro</h2>
+
+        <a href="/career" class="btn btn-lg btn-mobile" style="background-color: #168893;color:#ffff;font-weight:bold;border-radius: 26.5px ;font-size: 18px;font-style: normal;"><span>
+          Bergabung Menjadi ArgaTeam
+        </span>
+      </a>
+    </div>
+    <!-- Content -->
+  </div>
+  <!-- Mask & flexbox options-->
+
+</div>
+</div>
+<!--/Second slide-->
+        <!--/First slide-->
+
+      </div>
+      <!--/.Slides-->
+
+      <!--Controls-->
+      <a class="carousel-control-prev" href="#carousel-example-1z" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+      </a>
+      <a class="carousel-control-next" href="#carousel-example-1z" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+      </a>
+      <!--/.Controls-->
+
+    </div>
+    <!--/.Carousel Wrapper-->
+
+    <!--Main layout-->
+    <main>
+      <div class="container">
+
+        <!--Section-->
+<section class="mt-5">
+
+  <!--Grid row-->
+  <div class="row pt-0">
+
+    <!--Grid column-->
+    <div class="col-md-6 mb-4">
+
+      <!-- Main heading -->
+      <h2 class="h2 about-us-text mb-4">Tentang kami</h2>
+
+      <p class="content-about-us mb-3 text-justify">ArgaPro adalah platform teknologi finansial (tekfin) jasa keuangan berbentuk layanan pinjam meminjam uang berbasis teknologi informasi (LPMUBTI) yang menghubungkan para pendana, pelaku usaha mikro dan mitra pemasok dalam proses pembiayaan rantai pasok.</p>
+
+      <p class="content-about-us mb-3 text-justify">ArgaPro menawarkan keuntungan yang bersaing bagi pendana, serta turut serta dalam dampak sosial untuk akselerasi UMKM Indonesia. #AlirkanKebaikan</p>
+
+      <p class="content-about-us mb-5">Bekerja sama dengan:</p>
+      <div class="row">
+        <div class="col-3 ml-5 ml-sm-0 mb-3 ml-sm-0">
+          <img src="https://argapro.id/frontend/img/argapro/DNS.png" style="width: 100px;height: 100px;" class="float-left" alt="ArgaPro">
+        </div>
+        <div class="col-3 ml-5 ml-sm-0 mb-3 ml-sm-0">
+          <img src="https://argapro.id/frontend/img/argapro/Rice.png" style="width: 100px;height: 70px;" class="float-left" alt="ArgaPro">
+        </div>
+        <div class="col-3 ml-5 ml-sm-0 mb-3 ml-sm-0">
+          <img src="https://argapro.id/frontend/img/argapro/Rays.png" style="width: 101px;height: 101px;" class="float-left" alt="ArgaPro">
+        </div>
+        <div class="col-3 ml-5 ml-sm-0 mb-3 ml-sm-0">
+          <img src="https://argapro.id/frontend/img/argapro/Peach.png" style="width: 83px;height: 82px;" class="float-left" alt="ArgaPro">
+        </div>
+      </div>
+
+
+    </div>
+    <!--Grid column-->
+
+    <!--Grid column-->
+    <div class="col-md-6 mb-4 wow slideInRight">
+
+      <img src="https://argapro.id/frontend/img/argapro/about-us.png" class="img-fluid" alt="ArgaPro">
+
+    </div>
+    <!--Grid column-->
+
+
+
+  </div>
+  <!--Grid row-->
+
+</section>
+<!--Section-->
+
+<!--Section-->
+<section class="section-bg pt-5 pb-5">
+  <div class="container">
+    <div class="row wow fadeIn">
+      <div class="col-md-12">
+        <h2 class="h2 about-us-text pb-2 mb-5">Kenapa harus ArgaPro?</h2>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="member">
+          <div class="pic mb-4">
+            <img src="https://argapro.id/frontend/img/argapro/Proses.png" class="mx-auto d-block card-img-top img-why" alt="ArgaPro">
+          </div>
+          <h5 class="title-why mb-5">Proses Transparan</h5>
+
+          <p class="card-text text-why pt-xl-5">
+            Seluruh Aktivitas keuangan dilakukan secara transparan tanpa ada biaya tersembunyi.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="member">
+          <div class="pic mb-4">
+            <img src="https://argapro.id/frontend/img/argapro/Bekerjasama.png" class="mx-auto d-block card-img-top img-why" alt="ArgaPro">
+          </div>
+          <h5 class="title-why mb-5">Bekerjasama dengan mitra pemasok terkemuka</h5>
+
+          <p class="card-text text-why pt-xl-4">
+            Pendanaan modal kerja dalam rantai bisnis dalam rangka penyediaan pasokan barang dagang atau jasa dari pihak pemasok kepada pihak pembeli (UMKM).
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="member">
+          <div class="pic mb-4">
+            <img src="https://argapro.id/frontend/img/argapro/Persyaratan.png" class="mx-auto d-block card-img-top img-why" alt="ArgaPro">
+          </div>
+          <h5 class="title-why mb-5">Persyaratan yang mudah dan tanpa agunan</h5>
+
+          <p class="card-text text-why pt-xl-4">
+            Hanya memerlukan data diri dan dokumen pendukung, waktu yang cepat, tidak memerlukan jaminan.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="member">
+          <div class="pic mb-4">
+            <img src="https://argapro.id/frontend/img/argapro/Layanan.png" class="mx-auto d-block card-img-top img-why" alt="ArgaPro">
+          </div>
+          <h5 class="title-why mb-5">Menyediakan pendampingan dalam proses pengajuan pinjaman</h5>
+          <p class="card-text text-why">
+            Dukungan petugas lapangan dan layanan pengguna ArgaPro sebelum, saat pengajuan, pembayaran dan setelah proses pinjaman.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!--Section-->
+
+<!--Section-->
+<section class="section-bg bg-statistik bg-m-statistik">
+  <div class="container">
+
+    <div class="row wow fadeIn pt-5 pb-5">
+
+     <div class="col-lg-4 col-md-6 card-border card-s-border pb-3">
+      <!-- Card -->
+      <div class="bg-border">
+        <div class="card-body">
+          <div class="pic mb-4">
+          </div>
+          <!-- Card Logo -->
+          <img src="https://argapro.id/frontend/img/argapro/Total-Pinjaman-Sejak-Berdiri.png" class="icon-statistik icon-statistik-m" alt="ArgaPro">
+          <!-- Title <-->
+                    <p class="total-title total-title-m">62,97</p>
+          <p class="juta-title juta-title-m">Milyar</p>
+                    <p class="rupiah-title rupiah-title-m">Rupiah</p>
+          <!-- Title -->
+          <!-- Text -->
+          <p class="statistik-text text-statistik" align="center">Total Pinjaman sejak berdiri</p>  
+          <!-- Text -->
+        </div>
+      </div>
+      <!-- Card -->
+    </div>
+
+    <div class="col-lg-4 col-md-6 card-border card-s-border pb-3">
+      <!-- Card -->
+      <div class="bg-border">
+        <div class="card-body">
+          <div class="pic mb-4">
+          </div>
+          <!-- Card Logo -->
+          <img src="https://argapro.id/frontend/img/argapro/Total-Pinjaman-Tahun-Ini.png" class="icon-statistik icon-statistik-m" alt="ArgaPro">
+          <!-- Title -->
+          
+                    <p class="total-title total-title-m">23,03</p>
+                    <p class="juta-title juta-title-m">Milyar</p>
+                    <p class="rupiah-title rupiah-title-m">Rupiah</p>
+          <!-- Title -->
+          <!-- Text -->
+          <p class="statistik-text text-statistik" align="center">Total Pinjaman tahun ini</p>  
+          <!-- Text -->
+        </div>
+      </div>
+      <!-- Card -->
+    </div>
+
+    <div class="col-lg-4 col-md-6 card-border card-s-border pb-3">
+      <!-- Card -->
+      <div class="bg-border">
+        <div class="card-body">
+          <div class="pic mb-4">
+          </div>
+          <!-- Card Logo -->
+          <img src="https://argapro.id/frontend/img/argapro/Total-Outstanding-Pinjaman.png" class="icon-statistik icon-statistik-m" alt="ArgaPro">
+          <!-- Title -->
+                    <p class="total-title total-title-m">35,38</p>
+          <p class="juta-title juta-title-m">Milyar</p>
+                    <p class="rupiah-title rupiah-title-m">Rupiah</p>
+          <!-- Title -->
+          <!-- Text -->
+          <p class="statistik-text text-statistik" align="center">Total Outstanding Pinjaman</p>  
+          <!-- Text -->
+        </div>
+      </div>
+      <!-- Card -->
+    </div>
+  </div>
+
+  <div class="row wow fadeIn pb-5">
+
+   <div class="col-lg-4 col-md-6 card-border pb-5">
+    <!-- Card -->
+    <div>
+      <div class="card-body">
+        <div class="pic mb-4">
+        </div>
+        <!-- Title -->
+        <p class="judul-statistik peminjaman judul-m-statistik jds" align="center">Jumlah Peminjam</p>  
+        <!-- Title -->
+        <!-- Text -->
+                <p class="total-individu-title total-individu-m-title">39702</p>
+                <p class="individu-title individu-m-title">Individu</p>
+                <p class="total-badan-hukum-title total-badan-hukum-m-title">2</p>
+                <p class="badan-hukum-title badan-hukum-m-title">Badan Hukum</p>
+        <!-- Text -->
+      </div>
+    </div>
+    <!-- Card -->
+  </div>
+
+  <div class="col-lg-4 col-md-6 card-border pb-5 pb-s">
+    <!-- Card -->
+    <div>
+      <div class="card-body">
+        <div class="pic mb-4">
+        </div>
+        <!-- Title -->
+        <p class="judul-statistik jumpeminjaman judul-m-statistik jdsa" align="center">Jumlah Peminjam Aktif</p>  
+        <!-- Title -->
+        <!-- Text -->
+                <p class="total-individu-title total-individu-m-title">33883</p>
+                <p class="individu-title individu-m-title">Individu</p>
+                <p class="total-badan-hukum-title total-badan-hukum-m-title">0</p>
+                <p class="badan-hukum-title badan-hukum-m-title">Badan Hukum</p>
+        <!-- Text -->
+      </div>
+    </div>
+    <!-- Card -->
+  </div>
+
+  <div class="col-lg-4 col-md-6 card-border pb-5 pb-s">
+    <!-- Card -->
+    <div>
+      <div class="card-body">
+        <!-- Card Logo -->
+        <div class="pic mb-4">
+        </div>
+        <!-- Card Logo -->
+        <img src="https://argapro.id/frontend/img/argapro/Nilai-Pinjaman-Tertinggi.png" class="icon-pinjaman-statistik icon-peminjaman-tertinggi icon-m-statistik icms" alt="ArgaPro">
+        <!-- Title -->
+        <p class="judul-statistik pinjaman-tertinggi judul-m-statistik jdsa" align="center">Nilai Pinjaman Tertinggi</p>  
+        <p class="hover-text hover-m-text" align="center">Yang diterima</p>  
+        <!-- Title -->
+        <!-- Text -->
+                        <p class="pinjaman-total-l-title">1</p>
+                <p class="pinjaman-juta-title pinjaman-juta-m-title">Milyar</p>
+                <p class="pinjaman-rupiah-title pinjaman-rupiah-m-title">Rupiah</p>
+        <!-- Text -->
+      </div>
+    </div>
+    <!-- Card -->
+  </div>
+
+</div>
+
+<div class="row wow fadeIn pb-3">
+
+ <div class="col-lg-4 col-md-6 card-border pb-5 hide">
+ </div>
+
+ <div class="col-lg-4 col-md-6 card-border pb-5 hide">
+ </div>
+
+ <div class="col-lg-4 col-md-6 card-border pb-5 mb-5 pb-ss">
+  <!-- Card -->
+  <div>
+    <div class="card-body">
+      <div class="pic mb-4">
+      </div>
+      <!-- Card Logo -->
+      <img src="https://argapro.id/frontend/img/argapro/Nilai-Pinjaman-Terendah.png" class="icon-statistik icon-peminjaman-terendah icon-m-statistik icms" alt="ArgaPro">
+      <!-- Title -->
+      <p class="judul-statistik judul-peminjaman-terendah judul-m-statistik jdsa" align="center">Nilai Pinjaman Terendah</p> 
+      <p class="hover-text hover-peminjaman-terendah hover-peminjaman-m-terendah hover-m-text" align="center">Yang diterima</p>
+      <!-- Title -->
+      <!-- Text -->
+
+                  <p class="pinjaman-total-title total-peminjaman-terendah pinjaman-total-m-title">135</p>
+            <p class="pinjaman-juta-title juta-peminjaman-terendah pinjaman-juta-m-title">Ribu</p>
+            <p class="pinjaman-rupiah-title rupiah-peminjaman-terendah pinjaman-rupiah-m-title">Rupiah</p>  
+      <!-- Text -->
+    </div>
+  </div>
+  <!-- Card -->
+</div>
+
+</div>
+
+</div>
+</section>
+<!--Section-->
+
+
+<!--Section-->
+<section class="section-bg pt-5 pb-5">
+  <div class="container">
+    <div class="row wow fadeIn">
+      <div class="col-md-12">
+        <h2 class="h2 about-us-text pb-2 mb-5">Cara meminjam di ArgaPro</h2>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <div class="member">
+          <div class="pic mb-4">
+            <img src="https://argapro.id/frontend/img/argapro/Dokumen.png" class="mx-auto d-block card-img-top img-why" alt="ArgaPro">
+          </div>
+          <h5 class="title-why mb-5">1. Siapkan Data & Dokumen Peminjam</h5>
+          <p class="card-text text-why pt-xl-4">
+            Dokumen dan data penting terkait berupa nomor telepon seluler, alamat surel, dan KTP peminjam.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="member">
+          <div class="pic mb-4">
+            <img src="https://argapro.id/frontend/img/argapro/Daftar.png" class="mx-auto d-block card-img-top img-why" alt="ArgaPro">
+          </div>
+          <h5 class="title-why mb-5">2. Melakukan pendaftaran dan unggah dokumen tersebut</h5>
+          <p class="card-text text-why">
+            Proses pendaftaran dan penyerahan dokumen dilakukan dalam jaringan melalui situs web atau aplikasi ArgaPro.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="member">
+          <div class="pic mb-4">
+            <img src="https://argapro.id/frontend/img/argapro/Procedure.png" class="mx-auto d-block card-img-top img-why" alt="ArgaPro">
+          </div>
+          <h5 class="title-why mb-5">3. Beli produk yang diinginkan</h5>
+          <p class="card-text text-why pt-xl-5">
+            Lakukan transaksi barang usaha melalui mitra pemasok ArgaPro dan konfirmasi metode pembayaran menggunakan ArgaPro kepada mitra terkait.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="member">
+          <div class="pic mb-4">
+            <img src="https://argapro.id/frontend/img/argapro/Mulai.png" class="mx-auto d-block card-img-top img-why" alt="ArgaPro">
+          </div>
+          <h5 class="title-why mb-5">4. Pendanaan berhasil!</h5>
+          <p class="card-text text-why pt-xl-5">
+            Setelah proses transaksi dan verifikasi selesai, barang akan dikirimkan oleh Mitra Pemasok ArgaPro. Kebaikan berhasil dialirkan, selamat menjalankan usaha dan sampai bertemu di pendanaan selanjutnya!
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!--Section-->
+
+<!--Section-->
+<section class="mt-5 pt-0">
+
+  <!--Grid row-->
+  <div class="row">
+
+    <!--Grid column-->
+    <div class="col-md-6 mb-4">
+
+      <h2 class="h2 about-us-text mb-4">Mengapa menjadi Pendana dan Mengalirkan Kebaikan bersama ArgaPro?</h2>
+
+      <p class="content-about-us mb-3">Kami percaya bahwa kebaikan dapat dilakukan dimana saja dan oleh siapa saja. ArgaPro sebagai sebuah platform teknologi finansial Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi untuk Pembiayaan Rantai Pasok mempermudah akses pendanaan untuk keperluan produktif sehingga para pendana akan turut serta dalam akselerasi pertumbuhan UMKM sebagai tulang punggung perekonomian Indonesia. Mari bersama ArgaPro #AlirkanKebaikan melalui pendanaan yang aman dan menguntungkan.</p>
+
+      <p class="content-about-us mb-3">Berminat menjadi pendana dan ikut mengalirkan kebaikan bersama ArgaPro? Untuk informasi lebih lanjut, silahkan mengisi data dibawah dan tim kami akan menghubungi anda.</p>
+
+    </div>
+    <!--Grid column-->
+
+    <!--Grid column-->
+    <div class="col-md-6 mb-4">
+
+    </div>
+    <!--Grid column-->
+
+  </div>
+  <!--Grid row-->
+
+  <div class="row">
+    <div class="col-md-4 mb-4">
+      <p class="content-about-us mb-3">Informasi Pendana:</p>
+      <!-- Default form login -->
+      <form id="formDaftarSebagai" method="POST" action="https://argapro.id/register-lender-borrower">
+        <input type="hidden" name="_token" value="FP7bBenyHivDE7mu2eOVWn7ARGiFTroxO51popPy">
+        <input type="text" class="form-control mb-4" name="name" placeholder="Nama Lengkap" required oninvalid="this.setCustomValidity('Nama Lengkap harus diisi!')" oninput="setCustomValidity('')">
+
+        <input type="tel" pattern="[0-9]{10,}" minlength="10" class="form-control mb-4" name="phone" placeholder="Nomor Telepon/Telepon Seluler" oninvalid="this.setCustomValidity('Nomor Telepon/Telepon Seluler harus diisi! Minimal 10 karakter dan harus berisikan nomor')" oninput="setCustomValidity('')"  required>
+
+        <input type="email" class="form-control mb-4" name="email" placeholder="Alamat Surel" oninvalid="this.setCustomValidity('Alamat Surel harus diisi! Isi dengan format Alamat Surel yang benar!')" oninput="setCustomValidity('')" required>
+
+        <p class="content-about-us mb-3">Daftar sebagai?</p>
+
+        <!-- Material inline 1 -->
+        <div class="form-check form-check-inline pr-5">
+          <input checked type="radio" class="form-check-input" id="perorangan" name="sebagai" value="perorangan" required>
+          <label class="form-check-label" for="materialInline1"> Perorangan</label>
+        </div>
+
+        <!-- Material inline 2 -->
+        <div class="form-check form-check-inline pr-5 pb-3">
+          <input type="radio" class="form-check-input" id="badan" name="sebagai" value="badan" required>
+          <label class="form-check-label" for="materialInline2"> Badan</label>
+        </div>
+        <br>
+        <div id="signup_id" style="display: none;"></div>
+        <button id="daftar-lender-borrower" type="submit" class="btn btn-lg waves-effect waves-light" style="background-color: #168893;color:#ffff;font-size:14px; margin-top: 26px;opacity: 0.95;border-radius: 26.5px;font-style: normal;">
+          DAFTAR SEBAGAI PERORANGAN
+        </button>
+
+      </form>
+      
+      <!-- Default form login -->
+    </div>
+
+    <div class="col-md-8 mb-4 wow slideInRight">
+
+      <img src="https://argapro.id/frontend/img/argapro/selamat-proses-regis-berhasil.png" class="img-fluid img-selamat-register" alt="ArgaPro">
+
+    </div>
+  </div>
+
+</section>
+
+<!--Section-->
+<section class="section-bg pt-5 pb-5">
+
+  <div class="container">
+   <div class="row">
+    <div class="col-md-12">
+      <h2 class="about-us-text pb-2 mb-5">Pertanyaan umum</h2>
+    </div>
+    <div class=" col-md-4">
+      <h4 class="title-pertanyaan">Apa itu Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (LPMUBTI)?</h4>
+      <p class="text-left">
+        Salah satu inovasi pada sektor jasa keuangan dengan pemanfaatan teknologi yang memungkinkan pemberi pinjaman dan penerima pinjaman melakukan transaksi pinjam meminjam tanpa harus bertemu langsung. Mekanisme transaksi pinjam meminjam dilakukan melalui sistem yang telah disediakan oleh Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (LPMUBTI), baik melalui aplikasi maupun laman situs web.
+      </p>
+      <h4 class="title-pertanyaan">Apakah ada peraturan pemerintah mengenai Pinjam meminjam secara daring ?</h4>
+      <p class="text-left">Ya, tertuang dalam Peraturan Otoritas Jasa Keuangan (POJK) Nomor 77/POJK.01/2016 mengenai Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (LPMUBTI).
+      </p>
+
+    </div>
+    <div class="col-md-4">
+      <h4 class="title-pertanyaan">Bagaimana cara kerja Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (LPMUBTI)?</h4>
+      <p class="text-left">
+        Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (LPMUBTI) hanya berperan sebagai perantara yang mempertemukan pemberi pinjaman dan penerima pinjaman. Pemberi pinjaman dan penerima pinjaman terlebih dahulu harus melakukan registrasi dan mengisi data diri yang diperlukan sebelum dapat mengajukan pemberian pinjaman ataupun permohonan pinjaman.
+      </p>
+    </div>
+    <div class="col-md-4 wow fadeIn">
+      <img src="https://argapro.id/frontend/img/argapro/Questionmark.png" class="d-none d-xl-block img-question" alt="ArgaPro">
+    </div>
+  </div>
+
+  <a class="lihat-pertanyaan-link" href="/question">Lihat pertanyaan yang lain >></a>
+
+</div>
+
+</section>
+
+<!--Section-->
+<section class="pt-5 pb-5">
+
+  <div class="container">
+    <!-- Container -->
+    <div class="row">
+      <div class="col-md-12">
+        <h2 class="about-us-text pb-2 mb-5">Diliput Oleh</h2>
+
+        <div class="row wow fadeIn">
+         <div class="col-md-3">
+          <a href="https://money.kompas.com/read/2020/03/10/195036326/fintech-peer-to-peer-lending-ini-khusus-beri-pinjaman-untuk-umkm?_ga=2.134978417.123902589.1578762462-amp-3dqp_gG2P589DA5hs3ZanyTbxLGbptD3W_S05MQ_4AR_6T82A8E2nUY7m1A6-8veFC" target="_blank">  <img src="https://argapro.id/frontend/img/logomedia/kompas.com-logo.png" class ="kompas-logo img-sosmed" style="width: auto;height: 35px; display:block; margin-top:3px; margin-left:30px" alt="ArgaPro"> </a>
+        </div>
+        <div class="col-md-3">
+         <a href="https://www.beritasatu.com/ekonomi/607147/argapro-hadirkan-layanan-p2p-lending-untuk-umkmFC" target="_blank"> <img src="https://argapro.id/frontend/img/logomedia/BeritaSatu-logo.png" class ="beritasatu-logo img-sosmed berita-sd" style="width: auto;height: 30px; display:block; margin-top:5px; margin-left:50px" alt="ArgaPro"> </a>
+       </div>
+       <div class="col-md-3">
+         <a href="https://id.techinasia.com/rangkuman-berita-startup-teknologi-13-maret-2020" target="_blank"> <img src="https://argapro.id/frontend/img/logomedia/techinasia-logo.png" class ="techinasia-logo img-sosmed" style="width: auto;height: 40px; display:block; margin-left:60px" alt="ArgaPro"> </a>
+       </div>
+       <div class="col-md-3">
+         <a href="https://www.wartaekonomi.co.id/read275825/ikut-ramaikan-industri-fintech-p2p-lending-argapro-fokus-ke-umkmFC" target="_blank"> <img src="https://argapro.id/frontend/img/logomedia/warta-ekonomi-logo.png" class ="wartaekonomi-logo img-sosmed" style="width: auto;height: 45px; display:block; margin-top:-3px; margin-left:80px" alt="ArgaPro"> </a>
+       </div>
+
+       <div class="col-md-3">
+        <a href="https://marketing.co.id/argapro-hadirkan-layanan-p2p-lending-untuk-umkm/" target="_blank"> <img src="https://argapro.id/frontend/img/logomedia/marketing.co.id-logo.png" class ="marketing-logo img-sosmed" style="width: auto;height: 35px; display:block; margin-top:40px; margin-left:30px" alt="ArgaPro"> </a>
+      </div>
+      <div class="col-md-3">
+        <a href="http://marketplus.co.id/2020/03/argapro-hadirkan-layanan-p2p-lending-untuk-umkm/" target="_blank"><img src="https://argapro.id/frontend/img/logomedia/marketplus.co.id-logo.png" class ="marketplus-logo img-sosmed" style="width: auto;height: 40px; display:block; margin-top:35px; margin-left:65px" alt="ArgaPro"></a>
+      </div>
+      <div class="col-md-3">
+        <a href="http://www.neraca.co.id/article/129068/agrapro-rilis-layanan-p2p-lending-umkmFC" target="_blank"> <img src="https://argapro.id/frontend/img/logomedia/neraca-logo.png" class ="neraca-logo img-sosmed" style="width: auto;height: 28px; display:block; margin-top:40px; margin-left:80px" alt="ArgaPro"> </a>
+      </div>
+      <div class="col-md-3">
+       <a href="https://ekbis.sindonews.com/berita/1552042/178/dorong-akses-permodalan-bagi-umkm-argapro-hadirkan-layanan-p2p-lending" target="_blank"><img src="https://argapro.id/frontend/img/logomedia/sindonews-com-logo.png" class ="sindonews-logo img-sosmed" style="width: auto;height: 23px; display:block; margin-top:45px; margin-left:70px" alt="ArgaPro"></a>
+     </div>
+
+     <div class="col-md-4">
+      <a href="https://akuratnews.com/argapro-hadirkan-layanan-p2p-lending-untuk-umkm/" target="_blank">  <img src="https://argapro.id/frontend/img/logomedia/Akuratnews.com-logo.png" class ="akuratnews-logo img-sosmed" style="width: auto;height: 40px; display:block; margin-top:50px;margin-left:200px" alt="ArgaPro"> </a>
+    </div>
+    <div class="col-md-4">
+     <a href="https://www.industry.co.id/read/62057/ramaikan-industri-fintek-argapro-hadirkan-layanan-p2p-lending-untuk-umkm" target="_blank"> <img src="https://argapro.id/frontend/img/logomedia/Industry.co.id-logo.jpg" class ="industry-logo img-sosmed" style="width: auto;height: 45px; display:block; margin-top:55px; margin-left:100px" alt="ArgaPro"> </a>
+   </div>
+   <div class="col-md-4">
+    <a href="https://swa.co.id/youngster-inc/youngsterinc-startup/argapro-fokus-layanan-p2p-lending-supply-chain" target="_blank">  <img src="https://argapro.id/frontend/img/logomedia/swa.co.id-logo.png" class ="swa-logo img-sosmed" style="width: auto;height: 30px; display:block; margin-top:60px; margin-left:60px" alt="ArgaPro"> </a>
+  </div>
+</div>
+</div>
+
+</div>
+<!-- Container -->
+</div>
+
+</section>
+
+<!--Section-->
+<section class="pt-5 pb-5">
+
+  <div class="container">
+    <!-- Container -->
+    <div class="row">
+      <div class="col-md-12">
+        <h2 class="about-us-text pb-2 mb-5">Prestasi Kami</h2>
+
+        <div class="row wow fadeIn">
+         <div class="col-md-3">
+           <a href="https://www.designthinking.id/2019/12/02/pgn-energi-bootcamp-pitching-day" target="_blank"> <img src="https://argapro.id/frontend/img/argapro/pgn-competition.png" style="width: auto;height: 120px; display:block;margin-left: 50px;" class ="pgn" alt="ArgaPro"> </a>
+           <p class ="text-center" style="font-weight: 600;font-size:20px">Finalis</p>
+         </div>
+
+       </div>
+     </div>
+
+   </div>
+   <!-- Container -->
+ </div>
+
+</section>
+
+<!--Section-->
+<section class="section-bg pt-5 pb-5">
+
+  <div class="container">
+    <!-- Container -->
+    <div class="row">
+      <div class="col-md-6">
+        <h2 class="about-us-text pb-2 mb-5">Mitra Kami</h2>
+
+        <div class="row wow fadeIn">
+
+          <div class="col-4 ml-4 ml-sm-0 mb-4 ml-sm-0 mr-md-5">
+            <img src="https://argapro.id/frontend/img/argapro/Privy.png" class="lgo-4 privy" style="width: auto;height: 40px; display:block;" alt="ArgaPro">
+          </div>
+          <div class="col-4 ml-4 ml-sm-0 mb-4 ml-sm-5 mr-md-5">
+            <img src="https://argapro.id/frontend/img/argapro/BNI.png" class="lgo-4 bni" style="width: auto;height: 40px; display:block;" alt="ArgaPro">
+          </div>
+          <div class="col-4 ml-4 ml-sm-0 mb-4 ml-sm-0 mr-md-5">
+           <img src="https://argapro.id/frontend/img/argapro/instamoney.png" class="lgo-4 instamoney" style="width: auto;height: 37px; display:block;" alt="ArgaPro">
+         </div>
+         <div class="col-4 ml-4 ml-sm-0 mb-4 ml-sm-5 mr-md-5">
+          <img src="https://argapro.id/frontend/img/argapro/izidata.png" class="lgo-4 izidata" style="width: auto;height: 40px; display:block;" alt="ArgaPro">
+        </div>
+        
+        </div>
+
+      </div>
+
+      <div class="col-md-6 wow fadeIn">
+        <img src="https://argapro.id/frontend/img/argapro/Handshake.png" class="float-right handshake" height="100%" width="400px" alt="ArgaPro">
+      </div>
+    </div>
+    <!-- Container -->
+  </div>
+</section>
+<!--Section-->
+
+        <!--Section-->
+<section class="section-last pt-5 wow fadeIn">
+  <!-- Container -->
+  <h3 class="text-center mb-4 kebaikan-tagline">#AlirkanKebaikan</h3>
+  <div class="d-flex justify-content-center align-items-center">
+   <a data-toggle="modal" data-target="#subscribe" class="btn btn-lg text-center mb-5" style="background-color: #168893;color:#ffff;font-weight: bold;opacity: 0.95;border-radius: 26.5px;font-size: 18px;font-style: normal;">Ikuti perkembangan kami</a>
+ </div>
+ <img src="https://argapro.id/frontend/img/argapro/IllustrationIbu.png" class="img-fluid pt-5 ibu-ibu wow fadeIn">
+
+</section>
+<!--Section-->
+
+
+<!--Footer-->
+<footer class="page-footer green-footer section-last text-center font-small">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-lg-12 col-md-12">
+        <div class="row">
+
+          <div class="col-md-3 pt-5">
+            <h5 class="socilamedia text-left mb-5">Telah Terdaftar dan <br>Diawasi oleh</h5>
+            <a href="https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/Penyelenggara%20terdaftar_berizin%2014%20agustus%202020.pdf" target="_blank"> <img src="https://argapro.id/frontend/img/argapro/ojk-logo2.png" style="width: 150px; display:block;margin-top:-46px;" class ="img-sosmed ojkpad" alt="ArgaPro"> </a>
+             <a href="https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/Penyelenggara%20terdaftar_berizin%2014%20agustus%202020.pdf" target="_blank"><p class="text-left ket-ojk img-sosmed" style="font-weight: 500;font-size:14px;margin-left:25px;">S -720/NB.213/2019</p></a>
+          </div>
+
+          <div class="col-md-3 pt-5">
+            <h5 class="socilamedia text-left mb-5">Anggota dari</h5>
+            <a href="https://afpi.or.id/profilemember/ArgaPro" target="_blank"> <img src="https://argapro.id/frontend/img/argapro/afpi-logo.png" style="width: 220px; display:block;margin-top:53px;margin-left:-45px;" class ="img-sosmed afpipad" alt="ArgaPro"> </a>
+            <a href="https://afpi.or.id/profilemember/ArgaPro" target="_blank"><p class ="text-left ket-afpi img-sosmed" style="font-weight: 500;font-size:14px;margin-left:5px;margin-top:35px;">0151/REG/AFPI/2019</p> </a>
+          </div>
+
+          <div class="col-md-2 pt-5">
+            <h5 class="socilamedia text-left mb-5 kominfo" style="margin-left:-15px;">Terdaftar Di</h5>
+            <a href="https://pse.kominfo.go.id/sistem/1980" target="_blank"> <img src="https://argapro.id/frontend/img/argapro/logo-kominfo.png" style="width: 90px; display:block;margin-top:-15px" class ="img-sosmed kominfopad" alt="ArgaPro"> </a>
+            <a href="https://pse.kominfo.go.id/sistem/1980" target="_blank"><p class ="text-left ket-kominfo img-sosmed" style="font-weight: 500;font-size:14px;margin-left:-25px;margin-top:10px;">01470/DJAI.PSE/04/2019</p> </a>
+          </div>
+
+          <div class="col-md-3 pt-5">
+            <h5 class="socilamedia text-left mb-5 iso">Telah Tersertifikasi</h5>
+            <a href="https://register.saiglobal.com/client/schedule.aspx?setID=SF01&custID=AS752771&appCertNo=ITGOV40251" target="_blank"> <img src="https://argapro.id/frontend/img/argapro/iso_27001_sai.png" style="width: 120px; display:block;margin-top:-5px;margin-left:20px;" class ="img-sosmed isopad" alt="ArgaPro"> </a>
+            <a href="https://register.saiglobal.com/client/schedule.aspx?setID=SF01&custID=AS752771&appCertNo=ITGOV40251" target="_blank"><p class ="text-left ket-iso img-sosmed" style="font-weight: 500;font-size:14px;margin-left:45px;margin-top:18px;">ITGOV40251</p> </a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="col-lg-12 col-md-12">
+        <div class="row">
+
+         <div class="col-md-3 text-left pt-5">
+          <img class="pb-5" src="https://argapro.id/frontend/img/argapro/Logo.png" style="width: 150px;" alt="ArgaPro" title="ArgaPro">
+          <a style="display: block!important" href="/syarat-ketentuan"><p class="footer-sk">Syarat & Ketentuan</p></a>
+          <a style="display: block!important" href="/kebijakan-privasi"><p class="footer-sk">Kebijakan Privasi</p></a>
+          <a style="display: block!important" href="/ekyc-argapro"><p class="footer-sk">E-KYC ArgaPro</p></a>
+          <a style="display: block!important" href="/anti-money-laundry"><p class="footer-sk">Anti Pencucian Uang</p></a>
+          <a style="display: block!important" href="/hubungi-kami"><p class="footer-sk">Hubungi Kami</p></a>
+          <a style="display: block!important" href="/prosedur-layanan-pengaduan"><p class="footer-sk">Prosedur Layanan Pengaduan</p></a>
+          <a style="display: block!important" href="/kalender-kegiatan"><p class="footer-sk">Kalender Kegiatan</p></a>
+          <a style="display: block!important" href="/publikasi-penanganan-pengaduan"><p class="footer-sk">Publikasi Penanganan Pengaduan</p></a>
+        </div>
+
+        <div class="col-md-6 pt-5">
+          <h5 class="socilamedia text-left mb-3">Temukan kami di</h5>
+          <div class="text-left">
+            <a target="_blank" href="https://www.linkedin.com/company/argaproindonesia">
+              <img src="https://argapro.id/frontend/img/argapro/ln.png" class="mr-4 mr-md-4 pt-lg-0 img-sosmed" style="width: 39px; height: 39px; margin-top:8px;" alt="ArgaPro" title="ArgaPro">
+            </a>
+            <a target="_blank" href="https://www.facebook.com/argaproindonesia">
+              <img src="https://argapro.id/frontend/img/argapro/fb.png" class="mr-3 mr-md-4 pt-lg-0 img-sosmed" style="width: 25px; height: 39px; margin-top:10px;" alt="ArgaPro" title="ArgaPro">
+            </a>
+            <a target="_blank" href="https://instagram.com/argapro.id?igshid=1k9ve5013iibs">
+              <img src="https://argapro.id/frontend/img/argapro/ig.png" class="mr-3 mr-md-4 pt-lg-0 img-sosmed" style="width: 39px; height: 39px; margin-top:10px;" alt="ArgaPro" title="ArgaPro">
+            </a>
+            <a target="_blank" href="https://twitter.com/argaproid">
+              <img src="https://argapro.id/frontend/img/argapro/tw.png" class="mr-3 mr-md-4 pt-lg-0 img-sosmed" style="width: 45px; height: 39px; margin-top:10px;" alt="ArgaPro" title="ArgaPro">
+            </a>
+            <a target="_blank" href="https://www.youtube.com/channel/UC9_Olh5Fh17DAlL_J62KI6w">
+              <img src="https://argapro.id/frontend/img/argapro/yt.png" class="mr-3 mr-md-4 pt-lg-0 img-sosmed" style="width: 39px; height: 39px; margin-top:8px;" alt="ArgaPro" title="ArgaPro">
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="row pt-5">
+    <div class="col-md-12">
+      <p class="text-footer2 text-left">Hak Cipta PT Arga Berkah Sejahtera © 2019</p>
+      <p class="text-footer2 pt-4 text-left">PERHATIAN:</p>
+      <ol class="text-footer2 pt-3 pb-5 text-justify">
+        <li>Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (“LPMUBTI”) merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+        <li>Risiko pendanaan atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.</li>
+        <li>Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+        <li class="justify">Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di dalam benda, perangkat elektronik (termasuk ponsel pintar atau telepon seluler), perangkat keras maupun lunak, dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+        <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+        <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+        <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+        <li class="justify">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman
+        (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+        <li class="justify">Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima
+          Pinjaman wajib dilakukan melalui rekening escrow dan rekening virtual sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam
+          Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga
+          Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang
+        menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+</footer>
+<!--/.Footer-->
+
+<!--Modal: Login with Avatar Form-->
+<div class="modal fade" id="subscribe" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
+aria-hidden="true">
+<div class="modal-dialog cascading-modal modal-avatar modal-md" role="document">
+  <!--Content-->
+  <div class="modal-content">
+    <!--Header-->
+    <div class="modal-header">
+      <img src="https://argapro.id/frontend/img/argapro/Email1.png" alt="avatar" class="rounded-circle img-responsive">
+    </div>
+
+    <!--Body-->
+    <div class="modal-body text-center mb-1">
+      <h2 class="mt-1 mb-2">Berlangganan Buletin Surel ArgaPro</h2>
+      <p class="text-justify">Untuk mengikuti setiap perkembangan dan menerima info terbaru dari ArgaPro, silahkan mengisi data diri anda di kolom di bawah:</p>
+      <form class="text-center" id="formSubscribe" method="POST" action="https://argapro.id/subscribe">
+        <input type="hidden" name="_token" value="FP7bBenyHivDE7mu2eOVWn7ARGiFTroxO51popPy">
+        <div class="form-row mb-4">
+          <div class="col">
+            <!-- First name -->
+            <input type="text" name="first_name" id="defaultRegisterFormFirstName" class="form-control" placeholder="Nama depan" required oninvalid="this.setCustomValidity('Nama Depan harus diisi!')" oninput="setCustomValidity('')">
+          </div>
+          <div class="col">
+            <!-- Last name -->
+            <input type="text" name="last_name" id="defaultRegisterFormLastName" class="form-control" placeholder="Nama belakang" required oninvalid="this.setCustomValidity('Nama Belakang harus diisi!')" oninput="setCustomValidity('')">
+          </div>
+        </div>
+
+        <!-- E-mail -->
+        <input type="email" name="email"  id="defaultRegisterFormEmail" class="form-control mb-4" placeholder="Alamat Surel" required oninvalid="this.setCustomValidity('Alamat Surel harus diisi! Isi dengan format Alamat Surel yang benar!')" oninput="setCustomValidity('')">
+        <div id="contact_us_id" style="display: none;"></div>
+        <div class="text-center mt-4 mb-3">
+          <button type="submit" id="kirimSubscriber" class="btn btn-cyan mt-1">Kirim <i class="fa fa-envelope-open-o  ml-1"></i></button>
+        </div>
+        <a data-dismiss="modal" style="font-size:10px;">Tutup</button>
+        </form>
+        
+      </div>
+
+    </div>
+    <!--/.Content-->
+  </div>
+</div>
+
+
+      </div>
+    </main>
+    <!-- Central Modal Small -->
+    <div class="modal fade" id="infoTKB" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
+    aria-hidden="true">
+
+    <!-- Change class .modal-md to change the size of the modal -->
+    <div class="modal-dialog modal-md" role="document">
+
+
+        <div class="modal-content">
+        <div class="modal-header">
+            <h4 class="modal-title w-100" id="myModalLabel">Tingkat Keberhasilan 90</h4>
+            <a class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+            </a>
+        </div>
+        <div class="modal-body" style="font-size: 13px;">
+            <div class="text-center mb-3">
+                <img src="https://argapro.id/frontend/img/argapro/logo-ojk-header.png" style="height:70px;">
+            </div>
+            <p>
+                Dalam rangka menjalankan prinsip transparansi sesuai dengan Pasal 29 huruf a Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pembiayaan Berbasis Teknologi Informasi, Penyelenggara Layanan Pembiayaan Berbasis Teknologi Informasi wajib mempublikasikan tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban Pendanaan antara Penerima Pendanaan dengan Pemberi Pendanaan dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo (“Tingkat Keberhasilan 90 atau TKB90”).
+            </p>
+            <p>
+                Rumus perhitungan yang digunakan untuk menentukan TKB90 adalah sebagai berikut:
+            </p>
+            <p class="text-center font-weight-bold">
+                TKB90 = 100% - TWP90
+            </p>
+            <p>
+                    TWP90 ditentukan menggunakan rumus perhitungan:
+            </p>
+            <table style="width: 100%; max-width: 100%;">
+                <tbody>
+                <tr>
+                    <td class="font-weight-bold" rowspan="2">TWP90 = </td>
+                    <td class="text-center font-weight-bold">Saldo piutang pendanaan macet di atas 90 hari</td>
+                    <td class="font-weight-bold" rowspan="2"> &nbsp; x 100%</td>
+                </tr>
+                <tr>
+                    <td class="text-center font-weight-bold" style="border-top: 1px solid #000;">Saldo piutang keseluruhan</td>
+                </tr>
+                </tbody>
+            </table>
+            <p class="mt-3">
+                Semakin tinggi persentase TKB90 yang dimiliki oleh Penyelenggara, maka semakin baik pula Penyelenggara dalam menjalankan Layanan Pendanaan Berbasis Teknologi Informasi.
+            </p>
+
+            <p class="mt-3">
+                TKB90 adalah ukuran tingkat keberhasilan penyelenggara tekfin LPMUBTI dalam memfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari sejak tanggal jatuh tempo.
+            </p>
+
+            <p class="mt-3">
+                TWP90 adalah ukuran tingkat wanprestasi atau kelalaian penyelesaian kewajiban yang tertera dalam perjanjian sampai dengan 90 hari sejak tanggal jatuh tempo.
+            </p>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Central Modal Small -->
+
+    <!-- Modal -->
+    <div class="modal fade" id="Disclamer" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
+    aria-hidden="true">
+
+    <!-- Change class .modal-md to change the size of the modal -->
+    <div class="modal-dialog modal-lg" role="document">
+
+
+        <div class="modal-content">
+
+        <div class="modal-body" style="font-size: 13px;">
+            <div class="text-center mb-3 pt-3">
+                <img src="https://argapro.id/frontend/img/argapro/Logo-01.png" style="width: 150px;" alt="ArgaPro" title="ArgaPro">
+            </div>
+            <h4>PERHATIAN</h4>
+            <ol class="text-footer2 pt-3 pb-5">
+                <li>Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (“LPMUBTI”) merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                <li>Risiko pendanaan atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.</li>
+                <li>Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+                <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di dalam benda, perangkat elektronik (termasuk ponsel pintar atau telepon seluler), perangkat keras maupun lunak, dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+                <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+                <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+                <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman
+                  (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+                <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima
+                  Pinjaman wajib dilakukan melalui rekening escrow dan rekening virtual sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam
+                  Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga
+                  Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang
+                  menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+            </ol>
+        </div>
+        <div class="modal-footer">
+            <button id="discaimerBtn"  data-dismiss="modal" type="button" class="btn btn-light-green mt-1">Konfirmasi <i class="fa fa-check ml-1"></i></button>
+        </div>
+        </div>
+    </div>
+    </div>
+    <!-- Modal -->
+    
+    
+    <!-- SCRIPTS -->
+    <!-- JQuery -->
+    <script type="text/javascript" src="https://argapro.id/frontend/js/jquery-3.3.1.min.js"></script>
+    <!-- Bootstrap tooltips -->
+    <script type="text/javascript" src="https://argapro.id/frontend/js/popper.min.js"></script>
+    <!-- Bootstrap core JavaScript -->
+    <script type="text/javascript" src="https://argapro.id/frontend/js/bootstrap.min.js"></script>
+    <!-- MDB core JavaScript -->
+    <script type="text/javascript" src="https://argapro.id/frontend/js/mdb.min.js"></script>
+
+        <script type="text/javascript">
+      new WOW().init();
+
+    $('#formSubscribe').submit(function(){
+        if (!$("#formSubscribe input:invalid").length) {
+            $('#kirimSubscriber').replaceWith( '<button type="submit" class="btn btn-cyan mt-1" disabled>Mengirim <i class="fa fa-spinner fa-spin  ml-1"></i></button>');
+        }
+    });
+
+    $('#perorangan').change(function(){
+        $("#daftar-lender-borrower").html('Daftar Sebagai Perorangan');
+    })
+
+    $('#badan').change(function(){
+        $("#daftar-lender-borrower").html('Daftar Sebagai Badan');
+
+    })
+
+    $('#formDaftarSebagai').submit(function(){
+        if (!$("#formDaftarSebagai input:invalid").length) {
+            $('#daftar-lender-borrower').replaceWith( '<button id="daftar-lender-borrower" type="submit" class="btn btn-lg waves-effect waves-light" style="background-color: #168893;color:#ffff;font-size:14px; margin-top: 26px;opacity: 0.95;border-radius: 26.5px;font-style: normal;" disabled>Mengirim Permohonan <i class="fa fa-spinner fa-spin  ml-1"></i></button>');
+        }
+    });
+    </script>
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-146489965-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'UA-146489965-1');
+	</script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.js"></script>
+    <script>
+    $(document).ready(function() {
+        if ($.cookie('pop') == null) {
+            $('#Disclamer').modal({backdrop: 'static', keyboard: false});
+            $('#discaimerBtn').click(function(){
+                $.cookie('pop', '1');
+            })
+        }
+    });
+    </script>
+        <script src="https://argapro.id/vendor/sweetalert/sweetalert.all.js"></script>
+        <script >
+                                            var clientsignup_id;
+                                                             var clientcontact_us_id;
+                         
+        function onloadCallback() {
+                                                            if (document.getElementById('signup_id')) {
+                            clientsignup_id = grecaptcha.render('signup_id', {
+                            'sitekey': '6LeJX8YUAAAAAL-SdYyyaR63U1ZMO4QtdyApn6xT',
+                             'badge': 'inline',                             'size': 'invisible',
+                            'hl': 'en',
+                            'callback': function() {}
+                        });
+                        grecaptcha.ready(function () {
+                            grecaptcha.execute(clientsignup_id, {
+                                action: 'signup'
+                            });
+                        });
+                    }
+                                                                if (document.getElementById('contact_us_id')) {
+                            clientcontact_us_id = grecaptcha.render('contact_us_id', {
+                            'sitekey': '6LeJX8YUAAAAAL-SdYyyaR63U1ZMO4QtdyApn6xT',
+                             'badge': 'inline',                             'size': 'invisible',
+                            'hl': 'en',
+                            'callback': function() {}
+                        });
+                        grecaptcha.ready(function () {
+                            grecaptcha.execute(clientcontact_us_id, {
+                                action: 'contact_us'
+                            });
+                        });
+                    }
+                                }
+    </script>
+    <script id='gReCaptchaScript' src="https://www.google.com/recaptcha/api.js?render=explicit&onload=onloadCallback"
+            defer
+            async ></script>
+
+<script >
+    function refreshReCaptchaV3(fieldId,action){
+        grecaptcha.reset(window['client'+fieldId]);
+        grecaptcha.ready(function () {
+            grecaptcha.execute(window['client'+fieldId], {
+                action: action
+            });
+        });
+    }
+
+    function getReCaptchaV3Response(fieldId){
+        return grecaptcha.getResponse(window['client'+fieldId])
+    }
+</script>
+
+
+  </body>
+
+</html>

@@ -1,0 +1,488 @@
+<!DOCTYPE html> 
+<html lang="en">
+	<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0">
+	<title>.:: Tolongku | Sedia Membantu ::.</title>
+	<link type="image/x-icon" href="images/favicon.png" rel="icon">
+	<link rel="stylesheet" href="assets/css/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/plugins/fontawesome/css/fontawesome.min.css">
+	<link rel="stylesheet" href="assets/plugins/fontawesome/css/all.min.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+</head>	<body>
+		<div class="main-wrapper">
+			<header class="header">
+	<nav class="navbar navbar-expand-lg header-nav">
+		<div class="navbar-header">
+			<a id="mobile_btn" href="javascript:void(0);">
+				<span class="bar-icon">
+					<span></span>
+					<span></span>
+					<span></span>
+				</span>
+			</a>
+			<a href="index" class="navbar-brand logo" style="width:300px;">
+				<img src="images/tolongku_ojk_logo.png" class="img-fluid" alt="Logo">
+			</a>
+		</div>
+		<div class="main-menu-wrapper">
+			<div class="menu-header">
+				<a href="index" class="menu-logo">
+					<img src="images/tolongku_ojk_logo.png" class="img-fluid" alt="Logo">
+				</a>
+				<a id="menu_close" class="menu-close" href="javascript:void(0);">
+					<i class="fas fa-times"></i>
+				</a>
+			</div>
+			<ul class="main-nav">
+				
+				<li class="login-link">
+					<a href="login">Masuk</a>
+				</li>
+			</ul>		 
+		</div>		 
+		<ul class="nav header-navbar-rht">
+		    <li class="active"><a href="index">Home</a></li>
+				<!--<li class=""><a href="index_proses_pinjaman">Proses Pinjaman</a></li>-->
+				<!--<li class=""><a href="index_keuntungan">Keuntungan</a></li>-->
+				<li class=""><a href="index_tentang_kami">Tentang Kami</a></li>
+				<!--<li class=""><a href="index_pinjaman">Pinjaman</a></li>-->
+				<li class=""><a href="index_faq">FAQ</a></li>
+				<li class=""><a href="index_hubungi_kami">Hubungi Kami</a></li>
+			<li class="nav-item contact-item">
+				<div class="header-contact-img">
+					<img src="images/report_green100.png" style="width:50px;">					
+				</div>
+				<div class="header-contact-detail">
+					<p class="contact-header"><b>TKB90</b></p>
+					<p class="contact-info-header">100.00%</p>
+				</div>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link header-login" href="login">Masuk</a>
+			</li>
+		</ul>
+	</nav>
+</header>			<section class="section section-search" style="background-image:url('images/search-bg_v2.png');">
+				<div class="container-fluid">
+					<div class="banner-wrapper">
+						<div class="banner-header text-center">
+							<h1>Fintech Peer-To-Peer (P2P)</h1>
+							<p>Layanan Pinjam meminjam uang berbasis teknologi informasi di Indonesia</p>
+							<br /><br />
+							<a href="index_proses_pinjaman" class="btn btn-primary">Info Lebih Lanjut</a>
+						</div>
+					</div>
+				</div>
+			</section>
+			<section class="section section-specialities">
+				<div class="container-fluid">
+					<div class="section-header text-center">
+						<h2>Cara Kerja Tolongku</h2>
+						<p class="sub-title" style="max-width:60%; text-align: justify;">Target segmentasi yang hendak kami layani adalah masyarakat yang membutuhkan penyediaan layanan keuangan untuk keperluan kegiatan usaha (productive loan) dan kebutuhan dana yang bersifat mendadak yang sulit untuk mendapatkan layanan jasa keuangan dari lembaga keuangan konvensional.</p>
+					</div>
+					<div class="row justify-content-center">
+						<div class="col-md-9">
+							<div class="specialities-slider slider">
+								<div class="speicality-item text-center">
+									<div class="speicality-img">
+										<img src="images/1download.png" class="img-fluid" alt="Speciality">
+										<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+									</div>
+									<p>Download Aplikasi</p>
+								</div>	
+								<div class="speicality-item text-center">
+									<div class="speicality-img">
+										<img src="images/2mengaju_pinjaman.png" class="img-fluid" alt="Speciality">
+										<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+									</div>
+									<p>Mengajukan Pinjaman</p>	
+								</div>							
+								<div class="speicality-item text-center">
+									<div class="speicality-img">
+										<img src="images/3tim_memproses.png" class="img-fluid" alt="Speciality">
+										<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+									</div>	
+									<p>Tim Memproses</p>	
+								</div>							
+								<div class="speicality-item text-center">
+									<div class="speicality-img">
+										<img src="images/4pemberi_pinjaman.png" class="img-fluid" alt="Speciality">
+										<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+									</div>	
+									<p>Pemberi Pinjaman <br />Memilih</p>	
+								</div>							
+								<div class="speicality-item text-center">
+									<div class="speicality-img">
+										<img src="images/5terima_pinjaman.png" class="img-fluid" alt="Speciality">
+										<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+									</div>	
+									<p>Peminjam Menerima <br />Pinjaman</p>
+								</div>	
+								<div class="speicality-item text-center">
+									<div class="speicality-img">
+										<img src="images/6bunga.png" class="img-fluid" alt="Speciality">
+										<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+									</div>	
+									<p>Pemberi Pinjaman <br />Menerima Bunga</p>
+								</div>
+								<div class="speicality-item text-center">
+									<div class="speicality-img">
+										<img src="images/7melunas_pinjaman.png" class="img-fluid" alt="Speciality">
+										<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+									</div>	
+									<p>Peminjam Melunasi <br />Pinjaman</p>
+								</div>
+								<div class="speicality-item text-center">
+									<div class="speicality-img">
+										<img src="images/8menerima_pokok.png" class="img-fluid" alt="Speciality">
+										<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+									</div>	
+									<p>Pemberi Pinjaman <br />Pokok Pinjaman</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>   
+			</section>
+			<section class="section section-doctor">
+				<div class="container-fluid">
+				   <div class="row">
+						<div class="col-md-4 features-img">
+							<img src="images/iPhone_v2.png" class="img-fluid" alt="Feature">
+						</div>
+						<div class="col-md-8">
+							<div class="section-header">	
+								<h2 class="mt-2">Tolongku - Siap Membantu</h2>
+								<p>PT. Asia Ocean Fintek adalah penyedia layanan pinjaman Gotong Royong Online (P2P Lending) di Indonesia</p>
+							</div>	
+							<div class="features-slider slider">
+								<div class="feature-item text-center">
+									<img src="images/9tanpa_jaminan.png" class="img-fluid" alt="Feature">
+									<p>TANPA JAMINAN</p>
+								</div>
+								<div class="feature-item text-center">
+									<img src="images/10pinjaman_cicilan.png" class="img-fluid" alt="Feature">
+									<p>PINJAMAN CICILAN</p>
+								</div>
+								<div class="feature-item text-center">
+									<img src="images/11pinjaman_cepat.png" class="img-fluid" alt="Feature">
+									<p>PINJAM CEPAT</p>
+								</div>
+								<div class="feature-item text-center">
+									<img src="images/12pelayan_berkualitas.png" class="img-fluid" alt="Feature">
+									<p>PELAYANAN BERKUALITAS</p>
+								</div>
+								<div class="feature-item text-center">
+									<img src="images/13aman_terpercaya.png" class="img-fluid" alt="Feature">
+									<p>AMAN dan TERPERCAYA</p>
+								</div>
+								<div class="feature-item text-center">
+									<img src="images/14penawaran eksklusif.png" class="img-fluid" alt="Feature">
+									<p>PENAWARAN EKSKLUSIF</p>
+								</div>
+							</div>
+						</div>
+				   </div>
+				</div>
+			</section>
+			<section class="section section-features">
+				<div class="container-fluid" style="max-width:80%; text-align:center;">
+				   <div class="row">
+						<div class="col-md-12" style="padding-bottom:50px;">
+							<div class="section_title_container text-center">
+								<h2 class="section_title">Simulasi Pendanaan</h2>
+							</div> 
+							<hr style="border-color:#384158;">
+							<div class="row">
+								<div class="col-md-8 offset-md-2" style="color:#384158;text-align:center;">
+									<p style="color:#384158;font-size:14px;">Simulasi Pendanaan yang dicantumkan tidak mutlak atau nominal yang dicantumkan 
+									berdasarkan hasil dari credit risk rating sheet masing-masing Peminjam.</p>
+								</div>
+							</div>
+						
+						</div>
+						<hr>
+						<div class="col-md-8" style="border:2px solid #2f2f2f;padding-right:0px;padding-left:0px;">
+							<div class="row" style="height:100%;">
+								<div class="col-md-5" style="padding:35px;">
+									<label style="color:black;">Jumlah Pinjaman Anda</label>
+									<input type="text" class="form-control" value="" id="tamount" placeholder="Masukkan Jumlah Pinjaman Anda" 
+									onkeyup="this.nextSibling.innerHTML = formatCurrency(this.value);"/>
+									<span style="color:red;" id="amount_error"></span>
+									<br />
+									<label style="color:black;">Pilih Durasi Peminjaman Anda</label>
+									<select class="form-control" id="tduration" onchange="simulation();">
+										<option value="3">3 Bulan</option>
+										<option value="6">6 Bulan</option>
+										<option value="9">9 Bulan</option>
+										<option value="12">12 Bulan</option>
+									</select>
+									<br />
+									<label style="color:black;">Suku Bunga</label>
+									<select class="form-control" id="tinterest" onchange="simulation();">
+																				<option value="3.00">3.00%</option>
+																				<option value="4.00">4.00%</option>
+																				<option value="5.00">5.00%</option>
+																				<option value="6.00">6.00%</option>
+																				<option value="7.00">7.00%</option>
+																			</select>
+								</div>
+								<div class="col-md-7" style="background:#2f2f2f;padding:35px;height:100%;">
+									<div class="row">
+										<div class="col-md-12"><h3><span class="lender_word">Pemberi Pinjaman</span></h3></div>
+										<div class="col-md-12" style="margin-bottom:25px;">
+											<p style="color:white;">Jumlah yang diperoleh<span style="color:#b3afaf;">*</span></p>
+											<h4 style="color:white;" id="lender_get">&nbsp; Rp. 0</h4>
+										</div>
+									</div>
+									<div class="row">
+										<div class="col-md-12"><h3><span class="borrower_word">Peminjam</span></h3></div>
+										<div class="col-md-6" style="margin-bottom:15px;">
+											<p style="color:white;">Jumlah yang Diperoleh<span style="color:#b3afaf;">**</span></p>
+											<h4 style="color:white;" id="borrower_receive">&nbsp; Rp. 0</h4>
+										</div>
+										<div class="col-md-6" style="margin-bottom:15px;">
+											<p style="color:white;">Biaya Admin Peminjam</p>
+											<h4 style="color:white;" id="admin_charge">&nbsp; Rp. 0</h4>
+										</div>
+										<div class="col-md-6" style="margin-bottom:15px;">
+											<p style="color:white;">Jumlah yang Dibayarkan</p>
+											<h4 style="color:white;" id="shouldpay">&nbsp; Rp. 0 <span class='smallword'>/Bulan</span></h4>
+										</div>
+										<div class="col-md-6" style="margin-bottom:15px;">
+											<p style="color:white;">Jumlah Bunga</p>
+											<h4 style="color:white;" id="interest_amount">&nbsp; Rp. 0 <span class='smallword'>/Bulan</span></h4>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-4" style="padding-right:0px;padding-left:0px;">
+							<div style="background:#2B4CD3; padding:25px; padding-left:25px;">
+								<div class="row">
+										<div class="col-md-12">
+											<p style="color:#fff;">Mulai dari</p><br />
+											<h4 style="color:#fff;">&nbsp; Rp. 3,000,000 &nbsp; <span style="font-size:14px;">ke</span> &nbsp;  Rp. 10,000,000</h4>
+										</div>
+									</div>
+									<div class="row" style="margin-top:10%;">    
+										<div class="col-md-12">
+											<p style="color:#fff;">Suku Bunga (per bulan)</p><br />
+											<h4 style="color:#fff;">&nbsp; 3.00% - 7.00%</h4>
+										</div>
+										<div class="col-md-12" style="margin-top:10%;">
+											<p style="color:#fff;">Tingkat suku bunga disesuaikan dengan hasil <i>credit risk rating sheet</i> dengan komisi sebesar 1% untuk penyelenggara</p>
+											<br /><br />
+										</div>
+									</div>
+							</div>
+						</div>
+						<div class="col-md-12" style="height:25px">
+							<p style="color:black;">Jumlah yang diperoleh pemberi pinjaman sudah dipotong komisi penyelenggara<br />
+							Biaya admin sebesar maksimal 5% dikenakan kepada peminjam</p>
+						</div>
+						<div class="" style="height:35px"></div>
+					</div>
+				</div>
+			</section>
+		   		
+		   <section class="section section-blogs">
+				<div class="container-fluid">
+					<div class="section-header text-center">
+						<h2>PERHATIAN</h2>
+						<hr />
+							<ol class="section-header text-center" style="padding-left:10%; padding-right:10%;">
+								<li style="text-align:justify; font-size:12px;">Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+								</li><li style="text-align:justify; font-size:12px;">Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.
+								</li><li style="text-align:justify; font-size:12px;">Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+								</li><li style="text-align:justify; font-size:12px;">Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.
+								</li><li style="text-align:justify; font-size:12px;">Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.
+								</li><li style="text-align:justify; font-size:12px;">Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+								</li><li style="text-align:justify; font-size:12px;">Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.
+								</li><li style="text-align:justify; font-size:12px;">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+								</li><li style="text-align:justify; font-size:12px;">Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+								</li>
+							</ol>
+					</div>
+					
+				</div>
+			</section>
+			<footer class="footer">
+	<div class="footer-top">
+		<div class="container-fluid">
+			<div class="row">
+				<div class="col-lg-4 col-md-6">
+					<div class="footer-widget footer-about">
+						<div class="footer-logo">
+							<img src="images/tolongku_logo_h_v2.png" alt="logo" style="width:300px;">
+						</div>
+						<div class="footer-about-content">
+							<p style="text-align:justify;">Menyediakan solusi pinjaman dana yang dapat digunakan untuk mengembangkan usaha, menambah stok inventori barang maupun menjaga arus kas usaha yang anda butuhkan.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-3 col-md-6">
+					<div class="footer-widget footer-contact">
+						<h2 class="footer-title">Layanan kami</h2>
+						<div class="footer-contact-info">
+							<div class="footer-address">
+								<span><i class="fas fa-map-marker-alt"></i></span>
+								<p>	PT Asia Ocean Fintek<br />
+									Jl. Balirejo No.23, Muja Muju, Kec. <br />
+    								Umbulharjo, Kota Yogyakarta <br />
+    								Daerah Istimewa Yogyakarta <br />
+									55165 Indonesia
+								</p>
+							</div>
+							<p>
+								<i class="fas fa-phone-alt"></i>
+								+62 21108741
+							</p>
+							<p class="mb-0">
+								<i class="fas fa-envelope"></i>
+								cs@tolongku.id
+							</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-5 col-md-6">
+					<div class="footer-widget footer-menu">
+						<h2 class="footer-title">Telah Terdaftar dan Diawasi Oleh:</h2>
+						<h6 style="color:white;">OJK Surat Tanda Terdaftar: S -725/NB.213/2019</h6>
+						<img src="images/ojk_afpi.png" style="background-color:white; height:60px;">
+						<br /><br />
+						<img src="images/kominfo.png" style="background-color:white; height:35px;">
+						<img src="images/googleplay.png" style="background-color:white; height:35px;">
+						<img src="images/ios.png" style="background-color:white; height:35px;">
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="footer-bottom">
+		<div class="container-fluid">
+			<div class="copyright">
+				<div class="row">
+					<div class="col-md-6 col-lg-6">
+						<div class="copyright-text">
+							<p class="mb-0">&copy; 2020 PT. Asia Ocean Fintek. All rights reserved.</p>
+						</div>
+					</div>
+					<div class="col-md-6 col-lg-6">
+						<div class="copyright-menu">
+							<ul class="policy-menu">
+								<li><a href="index_syarat">Syarat & Ketentuan</a></li>
+								<li><a href="index_privasi">Kebijakan Privasi</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>	   </div>
+	   
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/popper.min.js"></script>
+		<script src="assets/js/bootstrap.min.js"></script>
+		<script src="assets/js/slick.js"></script>
+		<script src="assets/js/script.js"></script>
+		<script type="text/javascript">
+			var rupiah = document.getElementById('tamount');
+			rupiah.addEventListener('keyup', function(e){
+				// tambahkan 'Rp.' pada saat form di ketik
+				// gunakan fungsi formatRupiah() untuk mengubah angka yang di ketik menjadi format angka
+				rupiah.value = formatRupiah(this.value, 'Rp. ');
+			});
+			/* Fungsi formatRupiah */
+			function formatRupiah(angka, prefix){
+				var number_string = angka.replace(/[^,\d]/g, '').toString(),
+				split   		= number_string.split(','),
+				sisa     		= split[0].length % 3,
+				rupiah     		= split[0].substr(0, sisa),
+				ribuan     		= split[0].substr(sisa).match(/\d{3}/gi);
+				// tambahkan titik jika yang di input sudah menjadi angka ribuan
+				if(ribuan){
+					separator = sisa ? '.' : '';
+					rupiah += separator + ribuan.join('.');
+				}
+				rupiah = split[1] != undefined ? rupiah + ',' + split[1] : rupiah;
+				return prefix == undefined ? rupiah : (rupiah ? 'Rp. ' + rupiah : '');
+			}
+		</script>
+		<script>
+		function currencyFormat(num) {
+			return num.toFixed(0).replace(/(\d)(?=(\d{3})+(?!\d))/g, '$1,')
+		}
+		function simulation(){
+			var tamount3=$('#tamount').val();
+			var tduration2=$('#tduration').val();
+			var tinterest = $('#tinterest').val();
+			
+			let tamount2 = tamount3.replace(/\./g, '');
+			let tamount1 = tamount2.replace('Rp', '');
+			
+			tamount = parseInt(tamount1);
+			tduration = parseInt(tduration2);
+			
+			//borrower receive
+			var borrower_receive1 = tamount*0.95;
+			var borrower_receive = currencyFormat(borrower_receive1);
+			var admin_charge1 = tamount*0.05;
+			var admin_charge = currencyFormat(admin_charge1);
+			
+			//borrower should pay & interest
+			var month_interest_rate = tinterest*tduration2;
+			var month_interest_amount = tamount*(month_interest_rate/100);
+			var month_total_amount = tamount+month_interest_amount;
+			var shouldpay1 = month_total_amount/tduration2;
+			var shouldpay = currencyFormat(shouldpay1);
+			var interest_amount1 = month_interest_amount/tduration2;
+			var interest_amount = currencyFormat(interest_amount1);
+			
+			//lender received  
+			var platform_rate = 1.0;
+			var lender_rate = tinterest-platform_rate;
+			var lender_get = tamount+(tamount*(lender_rate*tduration2/100));
+			var lender_get2 = currencyFormat(lender_get);
+			if(tamount>10000000){
+				$("#amount_error").html("<span class='redbox'>Jumlah lebih besar dari Rp. 10,000,000</span>");
+				$('#lender_get').html("&nbsp; Rp. 0");
+				
+				$('#borrower_receive').html("&nbsp; Rp. 0");
+				$('#admin_charge').html("&nbsp; Rp. 0");
+				$('#shouldpay').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+				$('#interest_amount').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+			}else if(tamount<3000000){
+				$("#amount_error").html("<span class='redbox'>Jumlah kurang dari Rp. 3,000,000</span>");
+				$('#lender_get').html("&nbsp; Rp. 0");
+				
+				$('#borrower_receive').html("&nbsp; Rp. 0");
+				$('#admin_charge').html("&nbsp; Rp. 0");
+				$('#shouldpay').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+				$('#interest_amount').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+			}else if(tamount==""||tamount==0||isNaN(tamount)){
+				$("#amount_error").html("<span class='redbox'>Silakan masuk jumlah.</span>");
+				$('#lender_get').html("&nbsp; Rp. 0");
+				
+				$('#borrower_receive').html("&nbsp; Rp. 0");
+				$('#admin_charge').html("&nbsp; Rp. 0");
+				$('#shouldpay').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+				$('#interest_amount').html("&nbsp; Rp. 0 <span class='smallword'>/Bulan</span>");
+			}else{
+				$("#amount_error").html("");
+				$('#lender_get').html("&nbsp; Rp. "+lender_get2);
+				
+				$('#borrower_receive').html("&nbsp; Rp. "+borrower_receive);
+				$('#admin_charge').html("&nbsp; Rp. "+admin_charge);
+				$('#shouldpay').html("&nbsp; Rp. "+shouldpay+" <span class='smallword'>/Bulan</span>");
+				$('#interest_amount').html("&nbsp; Rp. "+interest_amount+" <span class='smallword'>/Bulan</span>");
+			}
+		}
+		$("#tamount").keyup(function() {
+			simulation();
+		});
+		</script>
+	</body>
+</html>

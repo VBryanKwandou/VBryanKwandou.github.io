@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinjaman Multiguna Tanpa Agunan, Terdaftar OJK</title>
+    <script type="module" crossorigin src="/assets/index-DZKcDXiO.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D5mab67d.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <body>
+    <div id="app"></div>
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2W392FGBJH"></script>
+
+    <!-- Cloudflare Web Analytics -->
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "78527dc17cd2413787cc6888143d3818"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+     
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-2W392FGBJH');
+    </script>
+  </body>
+</html>

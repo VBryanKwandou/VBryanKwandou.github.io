@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en-US" class="no-js">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width">
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+	<link rel="pingback" href="https://mitrapendanaan.co.id/xmlrpc.php">
+
+	
+	<title>MITRA P2P Lending</title>
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="MITRA P2P Lending &raquo; Feed" href="https://mitrapendanaan.co.id/feed/" />
+<link rel="alternate" type="application/rss+xml" title="MITRA P2P Lending &raquo; Comments Feed" href="https://mitrapendanaan.co.id/comments/feed/" />
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/11.2.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/11.2.0\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/mitrapendanaan.co.id\/wp-includes\/js\/wp-emoji-release.min.js?ver=5.1.6"}};
+			!function(a,b,c){function d(a,b){var c=String.fromCharCode;l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,a),0,0);var d=k.toDataURL();l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,b),0,0);var e=k.toDataURL();return d===e}function e(a){var b;if(!l||!l.fillText)return!1;switch(l.textBaseline="top",l.font="600 32px Arial",a){case"flag":return!(b=d([55356,56826,55356,56819],[55356,56826,8203,55356,56819]))&&(b=d([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]),!b);case"emoji":return b=d([55358,56760,9792,65039],[55358,56760,8203,9792,65039]),!b}return!1}function f(a){var c=b.createElement("script");c.src=a,c.defer=c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var g,h,i,j,k=b.createElement("canvas"),l=k.getContext&&k.getContext("2d");for(j=Array("flag","emoji"),c.supports={everything:!0,everythingExceptFlag:!0},i=0;i<j.length;i++)c.supports[j[i]]=e(j[i]),c.supports.everything=c.supports.everything&&c.supports[j[i]],"flag"!==j[i]&&(c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&c.supports[j[i]]);c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&!c.supports.flag,c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.everything||(h=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",h,!1),a.addEventListener("load",h,!1)):(a.attachEvent("onload",h),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),g=c.source||{},g.concatemoji?f(g.concatemoji):g.wpemoji&&g.twemoji&&(f(g.twemoji),f(g.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+	<link rel='stylesheet' id='wp-block-library-css'  href='https://mitrapendanaan.co.id/wp-includes/css/dist/block-library/style.min.css?ver=5.1.6' type='text/css' media='all' />
+<link rel='stylesheet' id='wc-block-style-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/woocommerce/assets/css/blocks/style.css?ver=3.6.2' type='text/css' media='all' />
+<link rel='stylesheet' id='contact-form-7-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=4.9.1' type='text/css' media='all' />
+<link rel='stylesheet' id='rs-plugin-settings-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/revslider/public/assets/css/settings.css?ver=5.3.1.5' type='text/css' media='all' />
+<style id='rs-plugin-settings-inline-css' type='text/css'>
+#rs-demo-id {}
+</style>
+<link rel='stylesheet' id='ce_responsive-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/simple-embed-code/css/video-container.min.css?ver=5.1.6' type='text/css' media='all' />
+<link rel='stylesheet' id='woocommerce-layout-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=3.6.2' type='text/css' media='all' />
+<link rel='stylesheet' id='woocommerce-smallscreen-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=3.6.2' type='text/css' media='only screen and (max-width: 768px)' />
+<link rel='stylesheet' id='woocommerce-general-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=3.6.2' type='text/css' media='all' />
+<style id='woocommerce-inline-inline-css' type='text/css'>
+.woocommerce form .form-row .required { visibility: visible; }
+</style>
+<link rel='stylesheet' id='noanet-theme-fonts-css'  href='https://fonts.googleapis.com/css?family=Lato:300,400,400i,900|Raleway:600,700,800,900|Roboto:400,700&#038;subset=latin%2Clatin-ext' type='text/css' media='all' />
+<link rel='stylesheet' id='noanet-template-css'  href='https://mitrapendanaan.co.id/wp-content/themes/noanet/css/template.css?ver=3.2' type='text/css' media='all' />
+<link rel='stylesheet' id='noanet-style-css'  href='https://mitrapendanaan.co.id/wp-content/themes/noanet/style.css?ver=3.2' type='text/css' media='all' />
+<link rel='stylesheet' id='font-awesome-css'  href='https://mitrapendanaan.co.id/wp-content/themes/noanet/css/font-awesome.css?ver=4.5.0' type='text/css' media='all' />
+<link rel='stylesheet' id='font-monia-css'  href='https://mitrapendanaan.co.id/wp-content/themes/noanet/css/font-monia.css?ver=1.8.0' type='text/css' media='all' />
+<link rel='stylesheet' id='animate-css'  href='https://mitrapendanaan.co.id/wp-content/themes/noanet/css/animate.css?ver=3.5.0' type='text/css' media='all' />
+<link rel='stylesheet' id='bootstrap-css'  href='https://mitrapendanaan.co.id/wp-content/themes/noanet/css/bootstrap.css?ver=3.2.0' type='text/css' media='all' />
+<link rel='stylesheet' id='perfect-scrollbar-css'  href='https://mitrapendanaan.co.id/wp-content/themes/noanet/css/perfect-scrollbar.css?ver=2.3.2' type='text/css' media='all' />
+<link rel='stylesheet' id='magnific-popup-css'  href='https://mitrapendanaan.co.id/wp-content/themes/noanet/js/magnific/magnific-popup.css?ver=1.1.0' type='text/css' media='all' />
+<link rel='stylesheet' id='lato-css'  href='//fonts.googleapis.com/css?family=Lato%3A100%2C100italic%2C300%2C300italic%2Cregular%2Citalic%2C700%2C700italic%2C900%2C900italic&#038;subset=latin%2Clatin-ext&#038;ver=2.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='kc-general-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/kingcomposer/assets/frontend/css/kingcomposer.min.css?ver=2.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='kc-animate-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/kingcomposer/assets/css/animate.css?ver=2.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='kc-icon-1-css'  href='https://mitrapendanaan.co.id/wp-content/themes/noanet/css/font-monia.css?ver=2.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='kc-icon-2-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/kingcomposer/assets/css/icons.css?ver=2.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='owl-theme-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/kingcomposer/includes/frontend/vendors/owl-carousel/owl.theme.css?ver=2.8.2' type='text/css' media='all' />
+<link rel='stylesheet' id='owl-carousel-css'  href='https://mitrapendanaan.co.id/wp-content/plugins/kingcomposer/includes/frontend/vendors/owl-carousel/owl.carousel.css?ver=2.8.2' type='text/css' media='all' />
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-includes/js/jquery/jquery.js?ver=1.12.4'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.4.1'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/plugins/revslider/public/assets/js/jquery.themepunch.tools.min.js?ver=5.3.1.5'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/plugins/revslider/public/assets/js/jquery.themepunch.revolution.min.js?ver=5.3.1.5'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wpgmza_google_api_status = {"message":"Enqueued","code":"ENQUEUED"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/plugins/wp-google-maps/wpgmza_data.js?ver=5.1.6'></script>
+<link rel='https://api.w.org/' href='https://mitrapendanaan.co.id/wp-json/' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://mitrapendanaan.co.id/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://mitrapendanaan.co.id/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 5.1.6" />
+<meta name="generator" content="WooCommerce 3.6.2" />
+<link rel="canonical" href="https://mitrapendanaan.co.id/" />
+<link rel='shortlink' href='https://mitrapendanaan.co.id/' />
+<link rel="alternate" type="application/json+oembed" href="https://mitrapendanaan.co.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmitrapendanaan.co.id%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://mitrapendanaan.co.id/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmitrapendanaan.co.id%2F&#038;format=xml" />
+<script type="text/javascript">var kc_script_data={ajax_url:"https://mitrapendanaan.co.id/wp-admin/admin-ajax.php"}</script>	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<meta name="generator" content="Powered by Slider Revolution 5.3.1.5 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface." />
+<link rel="icon" href="https://mitrapendanaan.co.id/wp-content/uploads/2018/03/cropped-Logo-2-03-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://mitrapendanaan.co.id/wp-content/uploads/2018/03/cropped-Logo-2-03-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon-precomposed" href="https://mitrapendanaan.co.id/wp-content/uploads/2018/03/cropped-Logo-2-03-180x180.png" />
+<meta name="msapplication-TileImage" content="https://mitrapendanaan.co.id/wp-content/uploads/2018/03/cropped-Logo-2-03-270x270.png" />
+<!-- ******************************************************************** --><!-- * Theme Options Styles ********************************************* --><!-- ******************************************************************** --><style>/* check main color *//* Custom CSS */@media screen and (min-width: 992px) {#apus-main-content {transform: translateY(-40px);}}@media screen and (max-width: 692px) {.kc_text_block .intro .title {font-size: 20px;}}#apus-topbar {display: none;}.header-inner > .row > .p-static {transform: translateX(25px);}#apus-header.header-v2 .header-main{transform: translateY(-23px);}.btn.btn-sm.btn-danger.btn-offcanvas.btn-toggle-canvas.offcanvas {display: none;}.owl-carousel .owl-controls {top: 100%;}.auto-margin {margin: auto;}#apus-header-mobile > .container > .row {width: 100vw;}div, section {outline: none !important;}.contact-info {width: 100%;text-align: center;display: inline-block;}.contact-info > .media {padding-right: 10px;margin-right: 10px;}@media (max-width: 992px) {.contact-info > .media {text-align: center;}.contact-info .media-body {width: 100%;}.contact-info .phone {text-align: center;width: 100%;}.contact-info > .kc-elm {background: red;}.contact-info + .kc-elm:last-child {height: 12px ;}}.header-main.clearfix.main-sticky-header-wrapper {transform: unset !important;height: 80px !important;}.header-main.clearfix.main-sticky-header-wrapper > .main-sticky-header {height: 90px;}.header-main.clearfix.main-sticky-header-wrapper > .main-sticky-header > .container {margin-top: -20px;}#apus-header-mobile {position: fixed;border-bottom: solid 1px #9d9d9d;box-shadow: 0px 1px 5px 0px #6a6a6a;}#apus-header-mobile > .container > .row {width: 100% !important;}.mitra-loginButtonWrapper {position: absolute;right: 10px;top: 50%;transform: translateY(-50%);z-index: 1000;}.mitra-loginButton {color: #018afb;border: 1px solid #018afb;background: white;outline: none;border-radius: 2px;font-family: 'Clear Sans';cursor: pointer;font-size: 22px;padding: 0px 20px 2px 20px;}.mitra-loginButton:hover {opacity: .75;}.mitra-loginButton:active {background: #d5ecff;opacity: .7;}#apus-header-mobile .mitra-loginButton {font-size: 16px;}</style><style type="text/css" title="dynamic-css" class="options-output">body, .kc_text_block .intro .title, .kc_vertical_tabs > .kc_wrapper > ul.ui-tabs-nav > li > a{opacity: 1;visibility: visible;-webkit-transition: opacity 0.24s ease-in-out;-moz-transition: opacity 0.24s ease-in-out;transition: opacity 0.24s ease-in-out;}.wf-loading body, .kc_text_block .intro .title, .kc_vertical_tabs > .kc_wrapper > ul.ui-tabs-nav > li > a,{opacity: 0;}.ie.wf-loading body, .kc_text_block .intro .title, .kc_vertical_tabs > .kc_wrapper > ul.ui-tabs-nav > li > a,{visibility: hidden;}h1{opacity: 1;visibility: visible;-webkit-transition: opacity 0.24s ease-in-out;-moz-transition: opacity 0.24s ease-in-out;transition: opacity 0.24s ease-in-out;}.wf-loading h1,{opacity: 0;}.ie.wf-loading h1,{visibility: hidden;}h2{opacity: 1;visibility: visible;-webkit-transition: opacity 0.24s ease-in-out;-moz-transition: opacity 0.24s ease-in-out;transition: opacity 0.24s ease-in-out;}.wf-loading h2,{opacity: 0;}.ie.wf-loading h2,{visibility: hidden;}h3{opacity: 1;visibility: visible;-webkit-transition: opacity 0.24s ease-in-out;-moz-transition: opacity 0.24s ease-in-out;transition: opacity 0.24s ease-in-out;}.wf-loading h3,{opacity: 0;}.ie.wf-loading h3,{visibility: hidden;}h4{opacity: 1;visibility: visible;-webkit-transition: opacity 0.24s ease-in-out;-moz-transition: opacity 0.24s ease-in-out;transition: opacity 0.24s ease-in-out;}.wf-loading h4,{opacity: 0;}.ie.wf-loading h4,{visibility: hidden;}h5{opacity: 1;visibility: visible;-webkit-transition: opacity 0.24s ease-in-out;-moz-transition: opacity 0.24s ease-in-out;transition: opacity 0.24s ease-in-out;}.wf-loading h5,{opacity: 0;}.ie.wf-loading h5,{visibility: hidden;}h6{opacity: 1;visibility: visible;-webkit-transition: opacity 0.24s ease-in-out;-moz-transition: opacity 0.24s ease-in-out;transition: opacity 0.24s ease-in-out;}.wf-loading h6,{opacity: 0;}.ie.wf-loading h6,{visibility: hidden;}</style><script type="text/javascript"></script><style type="text/css" id="kc-css-general">.kc-off-notice{display: inline-block !important;}.apus-user-login{  display:none;}.kc-container{max-width:1170px;}</style><style type="text/css" id="kc-css-render">@media only screen and (min-width:1000px) and (max-width:5000px){body.kc-css-system .kc-css-860987{width:100%;}body.kc-css-system .kc-css-925257{width:100%;}body.kc-css-system .kc-css-808952{width:100%;}body.kc-css-system .kc-css-445331{width:16.66%;}body.kc-css-system .kc-css-710812{width:66.66%;}body.kc-css-system .kc-css-371855{width:16.66%;}body.kc-css-system .kc-css-152089{width:50%;}body.kc-css-system .kc-css-250339{width:50%;}body.kc-css-system .kc-css-231617{width:20.14%;}body.kc-css-system .kc-css-912052{width:59.36%;}body.kc-css-system .kc-css-108824{width:20.47%;}body.kc-css-system .kc-css-158535{width:100%;}body.kc-css-system .kc-css-81521{width:25%;}body.kc-css-system .kc-css-920020{width:25%;}body.kc-css-system .kc-css-840497{width:25%;}body.kc-css-system .kc-css-500923{width:25%;}}body.kc-css-system .kc-css-719186{max-with:1920px;}body.kc-css-system .kc-css-719186 .kc-container{max-width:100%;}body.kc-css-system .kc-css-489051{padding-right:0px;padding-left:0px;}body.kc-css-system .kc-css-615648{background:#ffffff;margin-top:-30px;margin-bottom:0px;.contact-info width:100%; text-align:center; display:inline-block;.contact-info :gt:.media padding-right:10px; margin-right:10px;@media (max-width:992px) .contact-info :gt:.media text-align:center; .contact-info .media-body width:100%; .contact-info .phone text-align:center; width:100%; .contact-info :gt:.kc-elm background:red; .contact-info + .kc-elm:last-child height:12px !important; ;}body.kc-css-system .kc-css-577800{background:rgba(255, 255, 255, 0);}body.kc-css-system .kc-css-159967.kc_title,body.kc-css-system .kc-css-159967 .kc_title,body.kc-css-system .kc-css-159967 .kc_title a.kc_title_link{font-size:24px;}body.kc-css-system .kc-css-461586{text-align:center;display:flex;float:inherit;margin-top:10px;margin-bottom:10px;}body.kc-css-system .kc-css-43946 .kc-cta-desc h2{color:#000000;text-align:left;}body.kc-css-system .kc-css-43946 .kc-cta-desc .kc-cta-text{color:#000000;font-family:Lato;font-size:16px;line-height:26px;font-weight:400;text-align:left;}body.kc-css-system .kc-css-43946 .kc-cta-button a{color:#222222;background-color:#ffffff;font-family:Raleway;font-size:12px;line-height:12px;font-weight:700;text-align:center;border-radius:50px 50px 50px 50px;padding:20px 56px 20px 56px;margin-top:15px;}body.kc-css-system .kc-css-43946 .kc-cta-button a:hover{color:#1e73be;}body.kc-css-system .kc-css-43946{background:rgba(255, 255, 255, 0);padding-top:17px;padding-right:150px;padding-left:150px;}body.kc-css-system .kc-css-397978 .kc-cta-desc h2{color:#000000;text-align:left;}body.kc-css-system .kc-css-397978 .kc-cta-desc .kc-cta-text{color:#000000;font-family:Lato;font-size:16px;line-height:26px;font-weight:400;text-align:left;margin-top:-30px;}body.kc-css-system .kc-css-397978 .kc-cta-button a{color:#222222;background-color:#ffffff;font-family:Raleway;font-size:12px;line-height:12px;font-weight:700;text-align:center;border-radius:50px 50px 50px 50px;padding:20px 56px 20px 56px;margin-top:15px;}body.kc-css-system .kc-css-397978 .kc-cta-button a:hover{color:#1e73be;}body.kc-css-system .kc-css-397978{background:rgba(255, 255, 255, 0);padding-top:17px;padding-right:150px;padding-left:150px;}body.kc-css-system .kc-css-392442 .kc-cta-desc h2{color:#000000;text-align:left;}body.kc-css-system .kc-css-392442 .kc-cta-desc .kc-cta-text{color:#000000;font-family:Lato;font-size:16px;line-height:26px;font-weight:400;text-align:left;margin-top:-30px;}body.kc-css-system .kc-css-392442 .kc-cta-button a{color:#222222;background-color:#ffffff;font-family:Raleway;font-size:12px;line-height:12px;font-weight:700;text-align:center;border-radius:50px 50px 50px 50px;padding:20px 56px 20px 56px;margin-top:15px;}body.kc-css-system .kc-css-392442 .kc-cta-button a:hover{color:#1e73be;}body.kc-css-system .kc-css-392442{background:rgba(255, 255, 255, 0);padding-top:17px;padding-right:150px;padding-left:150px;}body.kc-css-system .kc-css-939092 .kc-cta-desc h2{color:#000000;text-align:left;}body.kc-css-system .kc-css-939092 .kc-cta-desc .kc-cta-text{color:#000000;font-family:Lato;font-size:16px;line-height:26px;font-weight:400;text-align:left;margin-top:-30px;}body.kc-css-system .kc-css-939092 .kc-cta-button a{color:#222222;background-color:#ffffff;font-family:Raleway;font-size:12px;line-height:12px;font-weight:700;text-align:center;border-radius:50px 50px 50px 50px;padding:20px 56px 20px 56px;margin-top:15px;}body.kc-css-system .kc-css-939092 .kc-cta-button a:hover{color:#1e73be;}body.kc-css-system .kc-css-939092{background:rgba(255, 255, 255, 0);padding-top:17px;padding-right:150px;padding-left:150px;}body.kc-css-system .kc-css-483216.kc_title,body.kc-css-system .kc-css-483216 .kc_title,body.kc-css-system .kc-css-483216 .kc_title a.kc_title_link{font-size:23px;}body.kc-css-system .kc-css-783062 .read-more{margin-bottom:5px;margin-left:5px;}body.kc-css-system .kc-css-94223.kc_title,body.kc-css-system .kc-css-94223 .kc_title,body.kc-css-system .kc-css-94223 .kc_title a.kc_title_link{font-size:24px;}body.kc-css-system .kc-css-584653 .kc_button{background-color:#34495e;font-family:Lato;font-size:16px;text-transform:uppercase;letter-spacing:2px;text-shadow:1;width:180px;}body.kc-css-system .kc-css-584653{text-align:center;}body.kc-css-system .kc-css-584653 .kc_button i{padding-right:3px;}body.kc-css-system .kc-css-584653 .kc_button:hover{color:#ffffff;background-color:#0286f8;}body.kc-css-system .kc-css-602380.kc_title,body.kc-css-system .kc-css-602380 .kc_title,body.kc-css-system .kc-css-602380 .kc_title a.kc_title_link{font-size:23px;}body.kc-css-system .kc-css-153870 ,body.kc-css-system .kc-css-153870 p{line-height:26px;text-align:center;}body.kc-css-system .kc-css-153870{margin-top:20px;}body.kc-css-system .kc-css-516037{background:transparent url(https://mitrapendanaan.co.id/wp-content/uploads/2016/11/2.png) center center/cover no-repeat local;}body.kc-css-system .kc-css-2582 ,body.kc-css-system .kc-css-2582 p{color:#ffffff;}body.kc-css-system .kc-css-514286 ,body.kc-css-system .kc-css-514286 p{color:#ffffff;font-size:16.5px;}body.kc-css-system .kc-css-68701 .kc_button{color:#34495e;background-color:#ffffff;}body.kc-css-system .kc-css-68701 .kc_button:hover{color:#ffffff;background-color:#527394;}body.kc-css-system .kc-css-227331.kc_title,body.kc-css-system .kc-css-227331 .kc_title,body.kc-css-system .kc-css-227331 .kc_title a.kc_title_link{font-size:24px;}body.kc-css-system .kc-css-5259 ,body.kc-css-system .kc-css-5259 p{line-height:26px;text-align:center;}body.kc-css-system .kc-css-357901.kc_title,body.kc-css-system .kc-css-357901 .kc_title,body.kc-css-system .kc-css-357901 .kc_title a.kc_title_link{font-size:24px;}body.kc-css-system .kc-css-476747{.kc-team .content-image max-width:375px;;}@media only screen and (max-width:999px){body.kc-css-system .kc-css-461586 img{height:250px;}body.kc-css-system .kc-css-43946{padding:0px 10px 0px 10px;}body.kc-css-system .kc-css-397978 .kc-cta-desc h2{margin-right:10px;margin-left:10px;}body.kc-css-system .kc-css-397978{padding-right:10px;padding-left:10px;}body.kc-css-system .kc-css-392442{padding-right:10px;padding-left:10px;}body.kc-css-system .kc-css-939092{padding-right:10px;padding-left:10px;}body.kc-css-system .kc-css-2582 ,body.kc-css-system .kc-css-2582 p{font-size:20px !important;}}@media only screen and (max-width:479px){body.kc-css-system .kc-css-43946 .kc-cta-desc h2{margin-right:10px;margin-left:10px;}body.kc-css-system .kc-css-397978{padding-right:10px;padding-left:10px;}body.kc-css-system .kc-css-2582 ,body.kc-css-system .kc-css-2582 p{font-size:20px;}}</style></head>
+<body class="home page-template-default page page-id-2121 kingcomposer kc-css-system woocommerce-no-js apus-body-loading image-lazy-loading">
+	<div class="apus-page-loading">
+	  	<div id="loader"></div>
+	  	<div class="loader-section section-left"></div>
+	  	<div class="loader-section section-right"></div>
+	</div>
+<div id="wrapper-container" class="wrapper-container">
+
+	<div id="apus-mobile-menu" class="apus-offcanvas hidden-lg hidden-md"> 
+    <div class="apus-offcanvas-body">
+        <div class="offcanvas-head bg-primary">
+            <button type="button" class="btn btn-toggle-canvas btn-danger" data-toggle="offcanvas">
+                <i class="fa fa-close"></i> 
+            </button>
+            <strong>MENU</strong>
+        </div>
+
+        <nav class="navbar navbar-offcanvas navbar-static" role="navigation">
+            <div class="navbar-collapse navbar-offcanvas-collapse"><ul id="main-mobile-menu" class="nav navbar-nav"><li id="menu-item-2359" class="menu-item-2359"><a href="#Home">Home</a></li>
+<li id="menu-item-2360" class="menu-item-2360"><a href="#News">News</a></li>
+<li id="menu-item-2361" class="menu-item-2361"><a href="#Screenshots">Screenshots</a></li>
+<li id="menu-item-2362" class="menu-item-2362"><a href="#FAQ">FAQ</a></li>
+<li id="menu-item-2363" class="menu-item-2363"><a href="#S-TRADE">S-TRADE</a></li>
+<li id="menu-item-2357" class="menu-item-2357"><a href="#Contact">Contact</a></li>
+<li id="menu-item-2558" class="menu-item-2558"><a>TKB=100%</a></li>
+</ul></div>        </nav>
+
+    </div>
+</div>
+	<div id="apus-header-mobile" class="header-mobile hidden-lg hidden-md clearfix">
+    <div class="container">
+    <div class="row">
+        <div class="col-xs-4">
+            <div class="active-mobile pull-left">
+                <button data-toggle="offcanvas" class="btn btn-sm btn-danger btn-offcanvas btn-toggle-canvas offcanvas" type="button">
+                   <i class="fa fa-bars"></i>
+                </button>
+            </div>
+            
+        </div>
+        <div class="col-xs-4">
+            
+                            <div class="logo">
+                    <a href="https://mitrapendanaan.co.id/" >
+                        <img src="https://mitrapendanaan.co.id/wp-content/uploads/2018/06/Logo-Mitra-P2P-01.png" alt="MITRA P2P Lending">
+                    </a>
+                </div>
+                    </div>
+        <div class="col-xs-4">
+            
+        </div>
+    </div>
+    </div>
+</div>
+		<header id="apus-header" class="site-header header-v2 hidden-sm hidden-xs" role="banner">
+	<div id="apus-topbar" class="apus-topbar">
+        <div class="container">
+            <div class="topbar-inner clearfix">
+
+                                    <div class="pull-left contact-topbar-2">
+                        <aside id="text-7" class="widget widget_text">			<div class="textwidget"><div class="contact">
+<span class="phone">
+Phone: (800) 154 2545 , 548 2457
+</span>
+<span class="email">
+Email : <a href="#">noanet@example.com</a> 
+</span>
+</div></div>
+		</aside>                    </div>
+                
+                                    <div class="pull-right widget-social">
+                        <div id="apus_socials_widget-4" class=" widget_apus_socials_widget"><ul class="social list-unstyled list-inline bo-sicolor">
+                    <li>
+                    <a href="#" class="facebook">
+                        <i class="fa fa-facebook bo-social-facebook">&nbsp;</i><span class="hidden">Facebook</span>
+                    </a>
+                </li>
+                    <li>
+                    <a href="#" class="twitter">
+                        <i class="fa fa-twitter bo-social-twitter">&nbsp;</i><span class="hidden">Twitter</span>
+                    </a>
+                </li>
+                    <li>
+                    <a href="#" class="youtube">
+                        <i class="fa fa-youtube bo-social-youtube">&nbsp;</i><span class="hidden">Youtube</span>
+                    </a>
+                </li>
+                    <li>
+                    <a href="#" class="linkedin">
+                        <i class="fa fa-linkedin bo-social-linkedin">&nbsp;</i><span class="hidden">LinkedIn</span>
+                    </a>
+                </li>
+    </ul></div>                    </div>
+                            </div>
+        </div> 
+    </div>
+    <div class="header-main clearfix main-sticky-header-wrapper">
+        <div class="main-sticky-header">
+            <div class="container">
+                <div class="header-inner">
+                        <div class="row">
+                        <!-- LOGO -->
+                            <div class="col-md-2">
+                                <div class="logo-in-theme pull-left">
+                                    
+    <div class="logo">
+        <a href="https://mitrapendanaan.co.id/" >
+            <img src="https://mitrapendanaan.co.id/wp-content/uploads/2018/06/Logo-Mitra-P2P-01.png" alt="MITRA P2P Lending">
+        </a>
+    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-10 p-static">
+                               
+
+                                                                    <div class="main-menu pull-left">
+                                        <nav data-duration="400" class="hidden-xs hidden-sm apus-megamenu slide animate navbar" role="navigation">
+                                        <div class="collapse navbar-collapse"><ul id="primary-menu" class="nav navbar-nav megamenu"><li class="menu-item-2359 aligned-left"><a href="#Home">Home</a></li>
+<li class="menu-item-2360 aligned-left"><a href="#News">News</a></li>
+<li class="menu-item-2361 aligned-left"><a href="#Screenshots">Screenshots</a></li>
+<li class="menu-item-2362 aligned-left"><a href="#FAQ">FAQ</a></li>
+<li class="menu-item-2363 aligned-left"><a href="#S-TRADE">S-TRADE</a></li>
+<li class="menu-item-2357 aligned-left"><a href="#Contact">Contact</a></li>
+<li class="menu-item-2558 aligned-left"><a>TKB=100%</a></li>
+</ul></div>                                        </nav>
+                                    </div>
+                                
+                                                                                                    <a href="#apus-user-login" class="apus-user-login btn"><i class="mn-icon-410"></i> Login</a>                                                            </div>
+                        </div>
+                        
+                        <div class="full-top-search-form">
+                                                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>	<div id="apus-main-content">
+<section id="main-container" class="container-fluid inner">
+	<div class="row">
+				<div id="main-content" class="main-page clearfix">
+			<main id="main" class="site-main" role="main">
+
+				<div class="kc_clfw"></div><section id="Home" class="kc-elm kc-css-719186 kc_row"><div class="kc-row-container  kc-container"><div class="kc-wrap-columns"><div class="kc-elm kc-css-489051 kc_col-sm-12 kc_column kc_col-sm-12"><div class="kc-col-container">
+<div class="widget-revslider ">
+	<link href="https://fonts.googleapis.com/css?family=Lato:400|Raleway:800" rel="stylesheet" property="stylesheet" type="text/css" media="all">
+<div id="rev_slider_2_1_wrapper" class="rev_slider_wrapper fullwidthbanner-container" data-source="gallery" style="margin:0px auto;background-color:transparent;padding:0px;margin-top:0px;margin-bottom:0px;">
+<!-- START REVOLUTION SLIDER 5.3.1.5 auto mode -->
+	<div id="rev_slider_2_1" class="rev_slider fullwidthabanner tp-overflow-hidden" style="display:none;" data-version="5.3.1.5">
+<ul>	<!-- SLIDE  -->
+	<li data-index="rs-3" data-transition="fade" data-slotamount="default" data-hideafterloop="0" data-hideslideonmobile="off"  data-easein="default" data-easeout="default" data-masterspeed="300"  data-rotate="0"  data-saveperformance="off"  data-title="Slide" data-param1="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-param10="" data-description="">
+		<!-- MAIN IMAGE -->
+		<img src="https://mitrapendanaan.co.id/wp-content/uploads/2018/06/1-V2.png"  alt="" title="1-V2"  width="2694" height="1230" data-bgposition="center center" data-bgfit="cover" data-bgrepeat="no-repeat" data-bgparallax="off" class="rev-slidebg" data-no-retina>
+		<!-- LAYERS -->
+
+		<!-- LAYER NR. 1 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-3-layer-8" 
+			 data-x="['left','left','left','left']" data-hoffset="['-3','-3','-23','-41']" 
+			 data-y="['top','top','top','top']" data-voffset="['-296','-296','-38','-68']" 
+						data-width="none"
+			data-height="none"
+			data-whitespace="nowrap"
+			data-visibility="['off','on','on','on']"
+ 
+			data-type="image" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":10,"speed":290,"frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"wait","speed":290,"frame":"999","to":"opacity:0;","ease":"Power3.easeInOut"}]'
+			data-textAlign="['inherit','inherit','inherit','inherit']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 5;"><img src="https://mitrapendanaan.co.id/wp-content/uploads/2018/05/Phone-Cover.png" alt="" data-ww="['1262px','1262px','837px','750px']" data-hh="['2245px','2245px','1490px','1334px']" width="576" height="1024" data-no-retina> </div>
+
+		<!-- LAYER NR. 2 -->
+		<div class="tp-caption  " 
+			 id="slide-3-layer-2" 
+			 data-x="['left','left','left','left']" data-hoffset="['288','288','33','19']" 
+			 data-y="['top','top','top','top']" data-voffset="['263','263','144','118']" 
+						data-fontsize="['32','32','25','25']"
+			data-color="['rgba(247, 247, 247, 1.00)','rgba(247, 247, 247, 1.00)','rgba(255, 255, 255, 1.00)','rgba(255, 255, 255, 1.00)']"
+			data-width="none"
+			data-height="none"
+			data-whitespace="nowrap"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":500,"speed":280,"frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power2.easeInOut"},{"delay":"wait","speed":290,"frame":"999","to":"opacity:0;","ease":"nothing"}]'
+			data-textAlign="['left','left','left','left']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 6; white-space: nowrap; font-size: 32px; line-height: 22px; font-weight: 400; color: rgba(247, 247, 247, 1.00);font-family:Lato;text-transform:uppercase;">Aman dan Terpercaya </div>
+
+		<!-- LAYER NR. 3 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-3-layer-4" 
+			 data-x="['left','left','left','left']" data-hoffset="['288','288','33','23']" 
+			 data-y="['top','top','top','top']" data-voffset="['311','311','209','166']" 
+						data-fontsize="['22','22','16','16']"
+			data-width="['606','606','684','446']"
+			data-height="['223','223','224','none']"
+			data-whitespace="normal"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":500,"speed":1480,"frame":"0","from":"x:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;","mask":"x:0px;y:0px;s:inherit;e:inherit;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"wait","speed":290,"frame":"999","to":"opacity:0;","ease":"nothing"}]'
+			data-textAlign="['left','left','left','left']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 7; min-width: 606px; max-width: 606px; max-width: 223px; max-width: 223px; white-space: normal; font-size: 22px; line-height: 22px; font-weight: 400; color: rgba(255, 255, 255, 1.00);font-family:Lato;min-width:600px;"><div class="tab-content">
+<div class="row">
+<div class="col-xs-6">
+<ul class='slider-list'>
+ 	<li>P2P Lending Teraman</li>
+ 	<li>Bekerja Sama dengan Broker AB*</li>
+ 	<li>Suku Bunga Terbaik dan Transparan</li>
+ 	<li>Transaksi Instan dan Hemat Biaya</li>
+	<li>TKB = 100%</li>
+</ul>
+<p>
+<img src="https://mitrapendanaan.co.id/wp-content/uploads/2020/01/TerdaftarOJK3.png"/> 
+<!--width="180" height="100"/>-->
+</div>
+</div>
+</div> </div>
+
+		<!-- LAYER NR. 4 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-3-layer-1" 
+			 data-x="['left','left','left','left']" data-hoffset="['289','289','30','19']" 
+			 data-y="['top','top','top','top']" data-voffset="['200','200','90','79']" 
+						data-fontsize="['53','53','46','32']"
+			data-lineheight="['46','46','46','35']"
+			data-width="none"
+			data-height="none"
+			data-whitespace="nowrap"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":500,"speed":1480,"frame":"0","from":"z:0;rX:0;rY:0;rZ:0;sX:0.9;sY:0.9;skX:0;skY:0;opacity:0;","to":"o:1;","ease":"Power3.easeInOut"},{"delay":"wait","speed":290,"frame":"999","to":"opacity:0;","ease":"nothing"}]'
+			data-textAlign="['left','left','left','left']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 8; white-space: nowrap; font-size: 53px; line-height: 46px; font-weight: 800; color: rgba(255, 255, 255, 1.00);font-family:Raleway;text-transform:uppercase;">Peer to peer lending </div>
+
+		<!-- LAYER NR. 5 -->
+		<div class="tp-caption   tp-resizeme" 
+			 id="slide-3-layer-13" 
+			 data-x="['left','left','left','left']" data-hoffset="['299','299','41','21']" 
+			 data-y="['top','top','top','top']" data-voffset="['716','716','633','441']" 
+						data-fontsize="['15','15','25','15']"
+			data-color="['rgba(247, 247, 247, 1.00)','rgba(247, 247, 247, 1.00)','rgba(255, 255, 255, 1.00)','rgba(255, 255, 255, 1.00)']"
+			data-width="['288','288','none','none']"
+			data-height="none"
+			data-whitespace="['normal','normal','nowrap','nowrap']"
+ 
+			data-type="text" 
+			data-responsive_offset="on" 
+
+			data-frames='[{"delay":500,"speed":280,"frame":"0","from":"opacity:0;","to":"o:1;","ease":"Power2.easeInOut"},{"delay":"wait","speed":290,"frame":"999","to":"opacity:0;","ease":"nothing"}]'
+			data-textAlign="['left','left','left','left']"
+			data-paddingtop="[0,0,0,0]"
+			data-paddingright="[0,0,0,0]"
+			data-paddingbottom="[0,0,0,0]"
+			data-paddingleft="[0,0,0,0]"
+
+			style="z-index: 9; min-width: 288px; max-width: 288px; white-space: normal; font-size: 15px; line-height: 22px; font-weight: 400; color: rgba(247, 247, 247, 1.00);font-family:Lato;">*AB = Anggota Bursa Efek Indonesia </div>
+	</li>
+</ul>
+<div class="tp-bannertimer" style="height: 5px; background-color: rgba(0, 0, 0, 0.15);"></div>	</div>
+<script>var htmlDiv = document.getElementById("rs-plugin-settings-inline-css"); var htmlDivCss="";
+				if(htmlDiv) {
+					htmlDiv.innerHTML = htmlDiv.innerHTML + htmlDivCss;
+				}else{
+					var htmlDiv = document.createElement("div");
+					htmlDiv.innerHTML = "<style>" + htmlDivCss + "</style>";
+					document.getElementsByTagName("head")[0].appendChild(htmlDiv.childNodes[0]);
+				}
+			</script>
+		<script type="text/javascript">
+						/******************************************
+				-	PREPARE PLACEHOLDER FOR SLIDER	-
+			******************************************/
+
+			var setREVStartSize=function(){
+				try{var e=new Object,i=jQuery(window).width(),t=9999,r=0,n=0,l=0,f=0,s=0,h=0;
+					e.c = jQuery('#rev_slider_2_1');
+					e.responsiveLevels = [1240,1240,778,480];
+					e.gridwidth = [1920,1024,778,480];
+					e.gridheight = [878,768,800,480];
+							
+					e.sliderLayout = "auto";
+					if(e.responsiveLevels&&(jQuery.each(e.responsiveLevels,function(e,f){f>i&&(t=r=f,l=e),i>f&&f>r&&(r=f,n=e)}),t>r&&(l=n)),f=e.gridheight[l]||e.gridheight[0]||e.gridheight,s=e.gridwidth[l]||e.gridwidth[0]||e.gridwidth,h=i/s,h=h>1?1:h,f=Math.round(h*f),"fullscreen"==e.sliderLayout){var u=(e.c.width(),jQuery(window).height());if(void 0!=e.fullScreenOffsetContainer){var c=e.fullScreenOffsetContainer.split(",");if (c) jQuery.each(c,function(e,i){u=jQuery(i).length>0?u-jQuery(i).outerHeight(!0):u}),e.fullScreenOffset.split("%").length>1&&void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0?u-=jQuery(window).height()*parseInt(e.fullScreenOffset,0)/100:void 0!=e.fullScreenOffset&&e.fullScreenOffset.length>0&&(u-=parseInt(e.fullScreenOffset,0))}f=u}else void 0!=e.minHeight&&f<e.minHeight&&(f=e.minHeight);e.c.closest(".rev_slider_wrapper").css({height:f})
+					
+				}catch(d){console.log("Failure at Presize of Slider:"+d)}
+			};
+			
+			setREVStartSize();
+			
+						var tpj=jQuery;
+			
+			var revapi2;
+			tpj(document).ready(function() {
+				if(tpj("#rev_slider_2_1").revolution == undefined){
+					revslider_showDoubleJqueryError("#rev_slider_2_1");
+				}else{
+					revapi2 = tpj("#rev_slider_2_1").show().revolution({
+						sliderType:"standard",
+jsFileLocation:"//mitrapendanaan.co.id/wp-content/plugins/revslider/public/assets/js/",
+						sliderLayout:"auto",
+						dottedOverlay:"none",
+						delay:9000,
+						navigation: {
+							onHoverStop:"off",
+						},
+						responsiveLevels:[1240,1240,778,480],
+						visibilityLevels:[1240,1240,778,480],
+						gridwidth:[1920,1024,778,480],
+						gridheight:[878,768,800,480],
+						lazyType:"none",
+						parallax: {
+							type:"mouse",
+							origo:"enterpoint",
+							speed:400,
+							levels:[1,2,3,4,5,6,7,10,15,20,25,30,35,40,45,55],
+							disable_onmobile:"on"
+						},
+						shadow:0,
+						spinner:"spinner0",
+						stopLoop:"off",
+						stopAfterLoops:-1,
+						stopAtSlide:-1,
+						shuffle:"off",
+						autoHeight:"off",
+						hideThumbsOnMobile:"off",
+						hideSliderAtLimit:0,
+						hideCaptionAtLimit:0,
+						hideAllCaptionAtLilmit:0,
+						debugMode:false,
+						fallbacks: {
+							simplifyAll:"off",
+							nextSlideOnWindowFocus:"off",
+							disableFocusListener:false,
+						}
+					});
+				}
+			});	/*ready*/
+		</script>
+		</div><!-- END REVOLUTION SLIDER --></div><div class="kc-elm kc-css-571070" style="height: 20px; clear: both; width:100%;"></div></div></div></div></div></section><section id="MITRA" class="kc-elm kc-css-615648 kc_row"><div class="kc-row-container  kc-container"><div class="kc-wrap-columns"><div class="kc-elm kc-css-860987 kc_col-sm-12 kc_column kc_col-sm-12"><div class="kc-col-container"><div class="kc-elm kc-css-577800 kc-animated kc-animate-eff-fadeInUp kc_row kc_row_inner"><div class="kc-elm kc-css-925257 kc_col-sm-12 kc_column_inner kc_col-sm-12"><div class="kc_wrapper kc-col-inner-container"><div class="kc-elm kc-css-380961" style="height: 20px; clear: both; width:100%;"></div>
+<div class="kc-elm kc-css-159967 kc-title-wrap   dark">
+
+	<div class="title-wrapper" ><h3 class="kc_title"><span>Apa itu</span> MITRA P2P Lending ?</h3></div>
+</div>
+<div class="kc-elm kc-css-746949" style="height: 20px; clear: both; width:100%;"></div><div class="kc-elm kc-css-461586 kc_shortcode kc_single_image">
+
+        <img src="https://mitrapendanaan.co.id/wp-content/uploads/2019/12/MITRA-P2P-LENDING-1024x656.png" class="auto-margin" alt="" />    </div>
+
+<div class="kc-elm kc-css-43946 kc-call-to-action kc-cta-3">
+
+	<div class="kc-cta-desc"><div class="kc-cta-text"><b>MITRA P2P Lending</b> adalah Fintech Peer to Peer Lending pertama di Indonesia yang menyediakan layanan pinjam meminjam dana dengan menggunakan rekening efek Borrower di Perusahaan Efek (Broker) sebagai acuan bagi Sistem Manajemen Risiko di S-TRADE Online Trading untuk melindungi kepentingan Lender dan demi menjaga kemampuan Borrower sendiri dalam melunasi pinjamannya.
+</div></div>
+</div>
+
+<div class="kc-elm kc-css-397978 kc-call-to-action kc-cta-3">
+
+	<div class="kc-cta-desc"><div class="kc-cta-text"><b>MITRA P2P Lending</b> memberikan proses yang cepat, menggunakan tanda-tangan elektronik, tanpa tatap muka, full online digital, biaya yang transparan dan murah. </div></div>
+</div>
+
+<div class="kc-elm kc-css-392442 kc-call-to-action kc-cta-3">
+
+	<div class="kc-cta-desc"><div class="kc-cta-text"><b>MITRA P2P Lending</b> memberikan keterbukaan informasi bagi Lender dan Borrower, sehingga Lender dapat melakukan mitigasi risiko yang optimal, dan sebaliknya Borrower dapat memilih Lender dengan score terbaik.
+</div></div>
+</div>
+
+<div class="kc-elm kc-css-939092 kc-call-to-action kc-cta-3">
+
+	<div class="kc-cta-desc"><div class="kc-cta-text"><b>MITRA P2P Lending</b> telah terdaftar dan diawasi oleh Otoritas Jasa Keuangan (OJK).</div></div>
+</div>
+<div class="kc-elm kc-css-366379 hidden-md hidden-lg" style="height: 33px; clear: both; width:100%;"></div></div></div></div></div></div></div></div></section><section id="News" class="kc-elm kc-css-45136 kc-animate-delay-400 kc_row"><div class="kc-row-container  kc-container"><div class="kc-wrap-columns"><div class="kc-elm kc-css-467578 kc_col-sm-12 kc_column kc_col-sm-12"><div class="kc-col-container"><div class="kc-elm kc-css-456427 hidden-sm hidden-xs" style="height: 45px; clear: both; width:100%;"></div><div class="kc-elm kc-css-307458 hidden-sm hidden-xs" style="height: 45px; clear: both; width:100%;"></div>
+<div class="kc-elm kc-css-483216 kc-title-wrap   dark">
+
+	<div class="title-wrapper" ><h3 class="kc_title"><span>NEWS</span> & EVENTS</h3></div>
+</div>
+<div class="kc-carousel-post kc-elm kc-css-783062"><div class="kc-owl-post-carousel owl-carousel list-post category " data-owl-options='{"items":"1","mobile":"1","tablet":"2","speed":500,"navigation":"","pagination":"","autoheight":"yes","autoplay":""}'>		<div class="item list-item post-2379">
+
+			<div class="post-content">
+
+				<h3 class="title"><a href="https://mitrapendanaan.co.id/2018/04/04/grand-launching-mitra/">Grand Launching MITRA P2P Lending</a></h3>
+				
+				<div class="in-post-content">Persiapkan Anda untuk menghadiri Grand Launching MITRA P2P Lending terintegrasi dengan S-TRADE Online Trading. Tanggal, tempat dan waktu akan segera kami informasikan lebih lanjut.</div>
+							</div>
+
+		</div>
+		</div></div><div class="kc-elm kc-css-575918" style="height: 50px; clear: both; width:100%;"></div></div></div></div></div></section><section id="Screenshots" class="kc-elm kc-css-250259 kc-animate-delay-400 kc_row"><div class="kc-row-container  kc-container"><div class="kc-wrap-columns"><div class="kc-elm kc-css-935728 kc_col-sm-12 kc_column kc_col-sm-12"><div class="kc-col-container"><div class="kc-elm kc-css-370555 hidden-sm hidden-xs" style="height: 60px; clear: both; width:100%;"></div><div class="kc-elm kc-css-326800 hidden-md hidden-lg" style="height: 30px; clear: both; width:100%;"></div><div class="kc-elm kc-css-527830 kc_row kc_row_inner"><div class="kc-elm kc-css-808952 kc_col-sm-12 kc_column_inner kc_col-sm-12"><div class="kc_wrapper kc-col-inner-container"><div class="kc-elm kc-css-998922" style="height: 20px; clear: both; width:100%;"></div>
+<div class="kc-elm kc-css-94223 kc-title-wrap   dark">
+
+	<div class="title-wrapper" ><h3 class="kc_title"><span>SCREEN</span>SHOTS</h3></div>
+</div>
+<div class="kc-elm kc-css-652622" style="height: 20px; clear: both; width:100%;"></div><div class="kc-elm kc-css-771834">
+	<div class="kc-carousel_images kc-elm kc-css-771834">
+	
+		<div class="kc-carousel-images owl-carousel-images kc-sync1  owl-nav-arrow" data-owl-i-options='{"items":"1","tablet":"2","mobile":"1","speed":"500","navigation":"yes","pagination":"yes","autoheight":"","progressbar":"","delay":"8","autoplay":"yes","showthumb":"","num_thumb":"5"}'>
+	
+					<div class="item">
+	
+							<img src="https://mitrapendanaan.co.id/wp-content/uploads/2016/11/ScreenS2-V2.png"  alt=""/>
+	
+				
+			</div>
+	
+					<div class="item">
+	
+							<img src="https://mitrapendanaan.co.id/wp-content/uploads/2016/11/screen2-1.png"  alt=""/>
+	
+				
+			</div>
+	
+			
+		</div>
+	
+			</div>
+</div>
+</div></div></div><div class="kc-elm kc-css-818803" style="height: 33px; clear: both; width:100%;"></div><div class="kc-elm kc-css-790772" style="height: 33px; clear: both; width:100%;"></div>
+<div class="kc-elm kc-css-584653">
+	<a class="kc_button" href="#" onclick="">
+		<i class="sl-book-open"></i>  USER GUIDE	</a>
+</div>
+<div class="kc-elm kc-css-836577" style="height: 33px; clear: both; width:100%;"></div></div></div></div></div></section><section id="FAQ" class="kc-elm kc-css-539634 kc_row"><div class="kc-row-container  kc-container"><div class="kc-wrap-columns"><div class="kc-elm kc-css-349624 kc_col-sm-12 kc_column kc_col-sm-12"><div class="kc-col-container"><div class="kc-elm kc-css-652860 hidden-md hidden-lg" style="height: 30px; clear: both; width:100%;"></div><div class="kc-elm kc-css-844536 hidden-sm hidden-xs" style="height: 88px; clear: both; width:100%;"></div><div class="kc-elm kc-css-87725 kc_row kc_row_inner"><div class="kc-elm kc-css-445331 kc_col-sm-2 kc_column_inner kc_col-sm-2"><div class="kc_wrapper kc-col-inner-container"></div></div><div class="kc-elm kc-css-710812 kc_col-sm-8 kc_column_inner kc_col-sm-8"><div class="kc_wrapper kc-col-inner-container">
+<div class="kc-elm kc-css-602380 kc-title-wrap   dark">
+
+	<div class="title-wrapper" ><h3 class="kc_title"><span>FAQ</span></h3></div>
+</div>
+<div class="kc-elm kc-css-153870 kc_text_block"></p>
+<ol>
+<li style="text-align: left;"><strong>Apakah Borrower harus memiliki account terlebih dahulu di Broker?</strong>
+<ul>
+<li style="text-align: left;"><em>Ya, Borrower harus memiliki account terlebih dahulu di Broker yang telah bekerjasama dengan Mitra P2P Lending.</em></li>
+</ul>
+</li>
+<li style="text-align: left;"><strong>Saham apa saja yang bisa digunakan untuk melakukan pinjaman?</strong>
+<ul>
+<li><em>Saham yang dapat digunakan untuk melakukan pinjaman adalah saham yang listed di Bursa Efek Indonesia dan menjadi hak Lender sepenuhnya untuk menentukan.</em></li>
+<li><em>Setiap saham memiliki Grade yang ditentukan oleh Mitra P2P Lending.</em></li>
+<li><em>Lender dapat menentukan Grade saham terendah yang dimiliki Borrower sebagai syarat dalam perjanjian pinjaman.</em></li>
+</ul>
+</li>
+<li style="text-align: left;"><strong>Bagaimana jika Borrower tidak dapat melunasi pinjaman ke Lender?</strong>
+<ul>
+<li style="text-align: left;"><em>Sistem Mitra P2P Lending terintegrasi dengan sistem S-TRADE Online Trading di Broker yang memiliki fitur Auto Sell.</em></li>
+<li style="text-align: left;"><em>Borrower dari awal harus memberikan persetujuan untuk memberikan standing instruction ke sistem S-TRADE Online Trading untuk melakukan Auto Sell jika Borrower dalam kondisi tidak dapat melunasi pinjaman ke Lender.</em></li>
+</ul>
+</li>
+<li style="text-align: left;"><strong>Apa saja jenis pinjaman yang terdapat di Mitra P2P Lending?</strong>
+<ul>
+<li><em>S-Loan yaitu pinjaman yang berdasarkan nilai likuiditas portofolio saham milik Borrower. </em></li>
+<li><em>M+ yaitu pinjaman yang digunakan untuk melunasi transaksi pembelian saham oleh Borrower.</em></li>
+<li><em>Sell+ yaitu pinjaman yang diberikan setelah Borrower melakukan penjualan saham.</em></li>
+</ul>
+</li>
+<li style="text-align: left;"><strong>Berapa minimal dan maksimal pinjaman yang dapat diajukan?</strong>
+<ul>
+<li><em>Minimal Rp. 1,000,000.</em></li>
+<li><em>Maksimal Rp. 2,000,000,000.</em></li>
+</ul>
+</li>
+<li style="text-align: left;"><strong>Siapa saja Broker yang telah bekerjasama dengan Mitra P2P Lending?</strong>
+<ul>
+<li style="text-align: left;"><em>Erdikha Elit Sekuritas.</em></li>
+<li style="text-align: left;"><em>Mega Capital Sekuritas.</em></li>
+<li style="text-align: left;"><em>Layanan akan segera disediakan di bulan Juni 2020..</em></li>
+</ul>
+</li>
+</ol>
+<p>
+</div><div class="kc-elm kc-css-144944 hidden-sm hidden-xs" style="height: 30px; clear: both; width:100%;"></div></div></div><div class="kc-elm kc-css-371855 kc_col-sm-2 kc_column_inner kc_col-sm-2"><div class="kc_wrapper kc-col-inner-container"></div></div></div><div class="kc-elm kc-css-714336" style="height: 80px; clear: both; width:100%;"></div></div></div></div></div></section><section id="S-TRADE" class="kc-elm kc-css-516037 kc_row"><div class="kc-row-container  kc-container"><div class="kc-wrap-columns"><div class="kc-elm kc-css-784121 kc_col-sm-12 kc_column kc_col-sm-12"><div class="kc-col-container"><div class="kc-elm kc-css-39083 kc_row kc_row_inner"><div class="kc-elm kc-css-152089 kc_col-sm-6 kc-animated kc-animate-eff-fadeInLeft kc_column_inner kc_col-sm-6"><div class="kc_wrapper kc-col-inner-container"><div class="kc-elm kc-css-929896 hidden-md hidden-lg" style="height: 10px; clear: both; width:100%;"></div><div class="kc-elm kc-css-858779 hidden-sm hidden-xs" style="height: 139px; clear: both; width:100%;"></div><div class="kc-elm kc-css-2582 kc_text_block"></p>
+<div class="intro">
+<div class="title">Transaksi Saham di <span style="font-style: inherit; font-family: -apple-system, BlinkMacSystemFont,;">S-TRADE Online Trading &#8211; </span><span style="font-style: inherit;">Single Stock-Trading Service</span></div>
+</div>
+<p>
+</div><div class="kc-elm kc-css-14525" style="height: 30px; clear: both; width:100%;"></div><div class="kc-elm kc-css-514286 kc_text_block"></p>
+<div class="description">MITRA P2P Lending bekerja sama dengan S-TRADE Online Trading &#8211; Single Stock-Trading Service.</div>
+<div> </div>
+<div class="description">Sebagai Borrower, mulai lakukan pinjaman dana di MITRA P2P Lending, dan gunakan <span style="font-style: inherit; font-family: -apple-system, BlinkMacSystemFont,;">S‑TRADE sebagai tool Stock-Trading Anda.</span></div>
+<div> </div>
+<div class="description">Sebagai Lender, pinjamkan dana Anda secara aman di MITRA P2P Lending dan S<span style="font-style: inherit; font-family: -apple-system, BlinkMacSystemFont,;">‑</span><span style="font-style: inherit; font-family: -apple-system, BlinkMacSystemFont,;">TRADE akan mengendalikan risiko yang timbul terhadap dana Anda.</span></div>
+<p>
+</div><div class="kc-elm kc-css-829527" style="height: 30px; clear: both; width:100%;"></div>
+<div class="kc-elm kc-css-68701">
+	<a class="kc_button" href="https://s-trade.co.id/" target="_blank" title="" onclick="">
+		Go to S-TRADE	</a>
+</div>
+<div class="kc-elm kc-css-637806 hidden-md hidden-lg" style="height: 60px; clear: both; width:100%;"></div><div class="kc-elm kc-css-763795 hidden-sm hidden-xs" style="height: 180px; clear: both; width:100%;"></div></div></div><div class="kc-elm kc-css-250339 kc_col-sm-6 kc_column_inner kc_col-sm-6"><div class="kc_wrapper kc-col-inner-container"></div></div></div></div></div></div></div></section><section id="Contact" class="kc-elm kc-css-147570 kc_row"><div class="kc-row-container  kc-container"><div class="kc-wrap-columns"><div class="kc-elm kc-css-421888 kc_col-sm-12 kc_column kc_col-sm-12"><div class="kc-col-container"><div class="kc-elm kc-css-916306 hidden-sm hidden-xs" style="height: 88px; clear: both; width:100%;"></div><div class="kc-elm kc-css-409975 kc_row kc_row_inner"><div class="kc-elm kc-css-231617 kc_col-of-5 kc_column_inner kc_col-of-5"><div class="kc_wrapper kc-col-inner-container"></div></div><div class="kc-elm kc-css-912052 kc_col-sm-7 kc_column_inner kc_col-sm-7"><div class="kc_wrapper kc-col-inner-container">
+<div class="kc-elm kc-css-227331 kc-title-wrap   dark">
+
+	<div class="title-wrapper" ><h3 class="kc_title"><span>Mitra</span> Support</h3></div>
+</div>
+<div class="kc-elm kc-css-100515" style="height: 20px; clear: both; width:100%;"></div><div class="kc-elm kc-css-5259 kc_text_block"></p>
+<p>Anda dapat melakukan permintaan support secara online dengan mengirim Email tentang masalah yang dihadapi, melakukan kontak ke Help Desk atau datang ke kantor kami.</p>
+<p>
+</div><div class="kc-elm kc-css-975811" style="height: 20px; clear: both; width:100%;"></div><div class="kc-elm kc-css-287818 kc_google_maps kc_shortcode"><div style="height: 150px" class="kc-google-maps"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.755157370401!2d106.81605571476886!3d-6.163535895537626!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xe991de503d69acda!2sMitra%20P2P%20Lending!5e0!3m2!1sen!2sid!4v1575863993030!5m2!1sen!2sid" width="100%" height="150" frameborder="0" style="border:0;" allowfullscreen=""></iframe></div></div><div class="kc-elm kc-css-746195" style="height: 20px; clear: both; width:100%;"></div>	<div class="contact-info dark">
+					<div class="media">
+			  	<div class="media-left">
+			    			            	<i class="fa-star"></i>
+				    			  	</div>
+			  	<div class="media-body">
+			    	<div class="phone"><span>Help Desk</span> <br/>
+<span>(021)63858581</span> <br/>
+
+</div>			  	</div>
+			</div>
+					<div class="media">
+			  	<div class="media-left">
+			    			            	<i class="fa-star"></i>
+				    			  	</div>
+			  	<div class="media-body">
+			    	PT. Mitra Pendanaan Mandiri <br/>
+Jl. Alaydrus 71 Jakarta 10130 Indonesia<br/>
+Email : <a href="#">support@mitrapendanaan.co.id</a><br/>			  	</div>
+			</div>
+			</div>
+<div class="kc-elm kc-css-280268" style="height: 50px; clear: both; width:100%;"></div></div></div><div class="kc-elm kc-css-108824 kc_col-of-5 kc_column_inner kc_col-of-5"><div class="kc_wrapper kc-col-inner-container"></div></div></div></div></div></div></div></section><section id="OurTeam" class="kc-elm kc-css-44945 kc_row"><div class="kc-row-container  kc-container"><div class="kc-wrap-columns"><div class="kc-elm kc-css-297664 kc_col-sm-12 kc_column kc_col-sm-12"><div class="kc-col-container"><div class="kc-elm kc-css-341527 hidden-sm hidden-xs" style="height: 88px; clear: both; width:100%;"></div><div class="kc-elm kc-css-485354 kc_row kc_row_inner"><div class="kc-elm kc-css-158535 kc_col-sm-12 kc_column_inner kc_col-sm-12"><div class="kc_wrapper kc-col-inner-container">
+<div class="kc-elm kc-css-357901 kc-title-wrap   dark">
+
+	<div class="title-wrapper" ><h3 class="kc_title"><span>Our</span> Team</h3></div>
+</div>
+<div class="kc-elm kc-css-650970" style="height: 20px; clear: both; width:100%;"></div><div class="kc-elm kc-css-476747 kc_row kc_row_inner"><div class="kc-elm kc-css-81521 kc_col-sm-3 kc_column_inner kc_col-sm-3"><div class="kc_wrapper kc-col-inner-container">
+<div class="kc-elm kc-css-403737 kc-team kc-team-1">
+
+	<figure class="content-image"><img src="https://mitrapendanaan.co.id/wp-content/uploads/2019/12/DidikHariadi-White-e1575903753624.png" alt=""></figure><div class="content-title">Didik Hariadi</div><div class="content-subtitle">Direktur Utama</div><div class="content-desc">Bekal pengetahuan dan pengalaman 20 tahun dalam rancang bangun sistem Brokerage Office bagi sebagian besar Anggota Bursa Efek Indonesia, mendorongnya mengembangkan sistem P2P Lending dengan acuan risiko pada nilai portofolio saham yang dimiliki Borrower </div><div class="content-socials"><a href="#" target="_blank"><i class="fab-facebook-f"></i></a><a href="#" target="_blank"><i class="fab-twitter"></i></a><a href="#" target="_blank"><i class="fab-google-plus-g"></i></a></div>
+</div>
+</div></div><div class="kc-elm kc-css-920020 kc_col-sm-3 kc_column_inner kc_col-sm-3"><div class="kc_wrapper kc-col-inner-container">
+<div class="kc-elm kc-css-198147 kc-team kc-team-1">
+
+	<figure class="content-image"><img src="https://mitrapendanaan.co.id/wp-content/uploads/2019/11/JohannesCL-e1575377900953.jpg" alt=""></figure><div class="content-title">Johannes C. Leuwol</div><div class="content-subtitle">Direktur</div><div class="content-desc">Pengalaman 20 tahun dalam perdagangan efek di Pasar Modal Indonesia menjadi motivasinya untuk terjun menekuni pengelolaan bisnis P2P Lending dengan acuan risiko pada nilai portofolio saham.</div><div class="content-socials"><a href="#" target="_blank"><i class="fab-facebook-f"></i></a><a href="#" target="_blank"><i class="fab-twitter"></i></a><a href="#" target="_blank"><i class="fab-google-plus-g"></i></a></div>
+</div>
+</div></div><div class="kc-elm kc-css-840497 kc_col-sm-3 kc_column_inner kc_col-sm-3"><div class="kc_wrapper kc-col-inner-container">
+<div class="kc-elm kc-css-71928 kc-team kc-team-1">
+
+	<figure class="content-image"><img src="https://mitrapendanaan.co.id/wp-content/uploads/2019/11/BasukiSetio-e1575904151899.jpg" alt=""></figure><div class="content-title">Basuki Setio</div><div class="content-subtitle">Komisaris Utama</div><div class="content-desc">Pengalaman kerjanya di beberapa perusahaan internasional dan sebagai dosen pengajar di salah satu universitas ternama di Indonesia menunjang perannya sebagai komisaris utama di PT. Mitra Pendanaan Mandiri. </div><div class="content-socials"><a href="#" target="_blank"><i class="fab-facebook-f"></i></a><a href="#" target="_blank"><i class="fab-twitter"></i></a><a href="#" target="_blank"><i class="fab-google-plus-g"></i></a></div>
+</div>
+</div></div><div class="kc-elm kc-css-500923 kc_col-sm-3 kc_column_inner kc_col-sm-3"><div class="kc_wrapper kc-col-inner-container">
+<div class="kc-elm kc-css-585061 kc-team kc-team-1">
+
+	<figure class="content-image"><img src="https://mitrapendanaan.co.id/wp-content/uploads/2019/11/HerryHarto.jpeg" alt=""></figure><div class="content-title">Herry Harto</div><div class="content-subtitle">Komisaris</div><div class="content-desc">Pengalaman 20 tahun dalam menggeluti pembiayaan di Pasar Modal Indonesia layak menjadi referensi dalam pengelolaan bisnis P2P Lending dengan acuan risiko pada nilai portofolio saham.</div><div class="content-socials"><a href="#" target="_blank"><i class="fab-facebook-f"></i></a><a href="#" target="_blank"><i class="fab-twitter"></i></a><a href="#" target="_blank"><i class="fab-google-plus-g"></i></a></div>
+</div>
+</div></div></div><div class="kc-elm kc-css-86704" style="height: 0px; clear: both; width:100%;"></div><div class="kc-elm kc-css-531990" style="height: 50px; clear: both; width:100%;"></div></div></div></div><div class="kc-elm kc-css-564495 hidden-sm hidden-xs" style="height: 56px; clear: both; width:100%;"></div></div></div></div></div></section><section class="kc-elm kc-css-425868 kc_row"><div class="kc-row-container  kc-container"><div class="kc-wrap-columns"><div class="kc-elm kc-css-950972 kc_col-sm-12 kc_column kc_col-sm-12"><div class="kc-col-container"><div class="kc-elm kc-css-898620 kc-raw-code"><style>
+.kc-team .content-socials {
+    display: none;
+}
+
+.kc-team .content-title {
+    margin-bottom: 0px;
+}
+
+.kc-team {
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+</style>
+
+<script>
+setTimeout(function () {
+    var pElem = document.querySelector(".main-sticky-header.sticky-header > .container  > .header-inner > .row");
+    var buttonHtml = "<div class='mitra-loginButtonWrapper'><button class='mitra-loginButton' onclick='window.location.href=\"https://app.mitrapendanaan.co.id/app/\";'>Login</button></div>"; 
+    if (pElem) {
+    	pElem.style.position = "relative";
+    	pElem.insertAdjacentHTML("afterbegin", buttonHtml);
+    }
+    
+    var pElem2 = document.querySelector("#apus-header-mobile > .container  > .row");
+    if (pElem2) {
+    	pElem2.insertAdjacentHTML("afterbegin", buttonHtml);
+    }
+}, 500);
+</script></div></div></div></div></div></section>			</main><!-- .site-main -->
+
+		</div><!-- .content-area -->
+				
+	</div>
+</section>
+
+	</div><!-- .site-content -->
+
+	<footer id="apus-footer" class="apus-footer" role="contentinfo">
+					<div class="footer-builder-wrapper dark"><style type="text/css">@media only screen and (min-width: 1000px) and (max-width: 5000px){body.kc-css-system .kc-css-301494{width: 28.42%;}body.kc-css-system .kc-css-460351{width: 71.57%;}}body.kc-css-system .kc-css-700497 img{padding: 10px 10px 10px 10px;}</style><section class="kc-elm kc-css-904832 kc_row"><div class="kc-row-container  kc-container"><div class="kc-wrap-columns"><div class="kc-elm kc-css-607259 kc_col-sm-12 kc_column kc_col-sm-12"><div class="kc-col-container"><div class="kc-elm kc-css-584179 hidden-sm hidden-xs" style="height: 65px; clear: both; width:100%;"></div><div class="kc-elm kc-css-583005 kc_row kc_row_inner"><div class="kc-elm kc-css-301494 kc_col-sm-3 kc_column_inner kc_col-sm-3"><div class="kc_wrapper kc-col-inner-container"><div class="kc-elm kc-css-799680 kc_shortcode kc_single_image">
+
+        <img src="https://mitrapendanaan.co.id/wp-content/uploads/2018/06/Logo-Mitra-P2P-01.png" class="" alt="" />    </div>
+<div class="kc-elm kc-css-700497 kc_shortcode kc_single_image">
+
+        <img src="https://mitrapendanaan.co.id/wp-content/uploads/2020/01/ojk-2.png" class="" alt="" />    </div>
+</div></div><div class="kc-elm kc-css-460351 kc_col-sm-9 kc_column_inner kc_col-sm-9"><div class="kc_wrapper kc-col-inner-container"><div class="kc-elm kc-css-723967 kc_text_block"><p>
+<span style="box-sizing: border-box; color: #888888; font-family: Arial; font-size: 20px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: 0.25px; orphans: 2; text-align: justify; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial; padding-left: 10px;">PERHATIAN:</span></p>
+<ol style="box-sizing: border-box; margin-top: 10px; margin-bottom: 10px; -webkit-padding-start: 20px; line-height: 20px;">
+<li style="box-sizing: border-box; margin-bottom: 10px;">Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+<li style="box-sizing: border-box; margin-bottom: 10px;">Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+<li style="box-sizing: border-box; margin-bottom: 10px;">Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+<li style="box-sizing: border-box; margin-bottom: 10px;">Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+<li style="box-sizing: border-box; margin-bottom: 10px;">Pengguna harus membaca informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman</li>
+<li style="box-sizing: border-box; margin-bottom: 10px;">Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+<li style="box-sizing: border-box; margin-bottom: 10px;">Pengguna harus&nbsp; memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+<li style="box-sizing: border-box; margin-bottom: 10px;">Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+<li style="box-sizing: border-box; margin-bottom: 10px;">Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing - masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+</ol>
+<p><span style="box-sizing: border-box; color: #888888; font-family: Arial; font-size: 14px; letter-spacing: 0.25px; text-align: justify;"><br style="box-sizing: border-box;">PT Mitra Pendanaan Mandiri ("Mitra") telah terdaftar di Otoritas Jasa Keuangan ("OJK") sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelaksanaan kegiatan usahanya akan diawasi secara ketat oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi</span><span style="color: #888888; font-family: Arial; font-size: 14px; letter-spacing: 0.25px; text-align: justify;">&nbsp;</span></p>
+</div><div class="kc-elm kc-css-185832 hidden-sm hidden-xs" style="height: 65px; clear: both; width:100%;"></div></div></div></div></div></div></div></div></section></div>				
+	</footer><!-- .site-footer -->
+			<a href="#" id="back-to-top">
+			<i class="fa fa-angle-up"></i>
+		</a>
+	
+</div><!-- .site -->
+
+<div class="hidden" id="apus_login_forgot_form_wrapper">
+	<div class="form-acount" id="apus_login_forgot_form" tabindex="-1" role="dialog">
+		
+		<div class="inner">
+			<ul role="tablist" class="nav nav-tabs">
+				<li class="active">
+					<a href="#tab-login-form" data-toggle="tab">Login Form</a>
+				</li>
+				<li>
+					<a href="#tab-register-form" data-toggle="tab">Register Form</a>
+				</li>
+			</ul>
+			<div class="tab-content">
+				<div id="tab-login-form" class="tab-pane active">
+					<div id="apus_login_form" class="form-container">
+						<form class="apus-login-form" action="/" method="post">
+
+						<h3>Login</h3>
+						<div class="form-group">
+							<label for="username_or_email">Username Or Email</label>
+			                <sup class="apus-required-field">*</sup>
+							<input autocomplete="off" type="text" name="username" class="form-control" id="username_or_email">
+						</div>
+						<div class="form-group">
+							<label for="login_password">Password</label>
+			                <sup class="apus-required-field">*</sup>
+							<input name="password" type="password" class="password required form-control" id="login_password">
+						</div>
+						<div class="row">
+							<div class="col-sm-6">
+								<div class="form-group">
+									<label for="apus-user-remember">
+										<input type="checkbox" name="remember" id="apus-user-remember" value="true"> Remember Me									</label>
+								</div>
+							</div>
+							<div class="col-sm-6">
+								<p>
+									<a href="#apus_forgot_password_form" class="back-link" title="Forgot Password">Lost Your Password?</a>
+								</p>
+							</div>
+						</div>
+						
+						<div class="form-group">
+							<input type="submit" class="btn btn-sm btn-warning" name="submit" value="Log In"/>
+							<input type="button" class="btn btn-sm btn-default btn-cancel" name="cancel" value="Cancel"/>
+						</div>
+						<input type="hidden" id="security_login" name="security_login" value="59b82cc72c" /><input type="hidden" name="_wp_http_referer" value="/" />						</form>
+					</div>
+					<!-- reset form -->
+					<div id="apus_forgot_password_form" class="form-container">
+						<form name="forgotpasswordform" class="forgotpassword-form" action="https://mitrapendanaan.co.id/wp-login.php?action=lostpassword" method="post">
+							<h3>Reset Password</h3>
+							<div class="lostpassword-fields">
+								<div class="form-group">
+									<label for="lostpassword_username">Username or E-mail</label>
+			                		<sup class="apus-required-field">*</sup>
+									<input type="text" name="user_login" class="user_login form-control" id="lostpassword_username"/>
+								</div>
+																<div class="form-group">
+									<input type="submit" class="btn btn-sm btn-warning" name="wp-submit" value="Get New Password" tabindex="100" />
+									<input type="button" class="btn btn-sm btn-default btn-cancel" value="Cancel" tabindex="101" />
+								</div>
+							</div>
+		 					<div class="lostpassword-link"><a href="#apus_login_form" class="back-link">Back To Login</a></div>
+						</form>
+					</div>
+				</div>
+				<div id="tab-register-form" class="tab-pane">
+					
+<div class="form-wrapper">
+	<div class="container-form">
+        <form name="apusRegisterForm" method="post" class="apus-register-form">
+            <h3>Register</h3>
+            <div id="apus-reg-loader-info" class="apus-loader" style="display:none;">
+                <span>Please wait ...</span>
+            </div>
+            <div id="apus-register-alert" class="alert alert-danger" role="alert" style="display:none;"></div>
+            <div id="apus-mail-alert" class="alert alert-danger" role="alert" style="display:none;"></div>
+
+           	<div class="form-group">
+              	<label for="username">Username</label>
+              	<sup class="apus-required-field">*</sup>
+              	<input type="text" class="form-control" name="username" id="username">
+          	</div>
+          	<div class="form-group">
+              	<label for="email">Email</label>
+              	<sup class="apus-required-field">*</sup>
+              	<input type="text" class="form-control" name="email" id="email">
+          	</div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <sup class="apus-required-field">*</sup>
+                <input type="password" class="form-control" name="password" id="password">
+            </div>
+            <div class="form-group">
+                <label for="confirmpassword">Confirm Password</label>
+                <sup class="apus-required-field">*</sup>
+                <input type="password" class="form-control" name="confirmpassword" id="confirmpassword">
+            </div>
+
+            <input type="hidden" id="security" name="security" value="323e88543b" /><input type="hidden" name="_wp_http_referer" value="/" />            <button type="submit" class="btn btn-warning" name="submitRegister">
+                Register            </button>
+        </form>
+	</div>
+</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>	<script type="text/javascript">
+		var c = document.body.className;
+		c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+		document.body.className = c;
+	</script>
+			<script type="text/javascript">
+			function revslider_showDoubleJqueryError(sliderID) {
+				var errorMessage = "Revolution Slider Error: You have some jquery.js library include that comes after the revolution files js include.";
+				errorMessage += "<br> This includes make eliminates the revolution slider libraries, and make it not work.";
+				errorMessage += "<br><br> To fix it you can:<br>&nbsp;&nbsp;&nbsp; 1. In the Slider Settings -> Troubleshooting set option:  <strong><b>Put JS Includes To Body</b></strong> option to true.";
+				errorMessage += "<br>&nbsp;&nbsp;&nbsp; 2. Find the double jquery.js include and remove it.";
+				errorMessage = "<span style='font-size:16px;color:#BC0C06;'>" + errorMessage + "</span>";
+					jQuery(sliderID).show().html(errorMessage);
+			}
+		</script>
+		<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-includes/js/underscore.min.js?ver=1.8.3'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-includes/js/backbone.min.js?ver=1.2.3'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wpApiSettings = {"root":"https:\/\/mitrapendanaan.co.id\/wp-json\/","nonce":"d7f8624792","versionString":"wp\/v2\/"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-includes/js/api-request.min.js?ver=5.1.6'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-includes/js/wp-api.min.js?ver=5.1.6'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wpcf7 = {"apiSettings":{"root":"https:\/\/mitrapendanaan.co.id\/wp-json\/contact-form-7\/v1","namespace":"contact-form-7\/v1"},"recaptcha":{"messages":{"empty":"Please verify that you are not a robot."}}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/plugins/contact-form-7/includes/js/scripts.js?ver=4.9.1'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.70'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wc_add_to_cart_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/?wc-ajax=%%endpoint%%","i18n_view_cart":"View cart","cart_url":"https:\/\/mitrapendanaan.co.id\/cart\/","is_cart":"","cart_redirect_after_add":"no"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=3.6.2'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var woocommerce_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/?wc-ajax=%%endpoint%%"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=3.6.2'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var wc_cart_fragments_params = {"ajax_url":"\/wp-admin\/admin-ajax.php","wc_ajax_url":"\/?wc-ajax=%%endpoint%%","cart_hash_key":"wc_cart_hash_a15728825b8ed9126032f52a923938f7","fragment_name":"wc_fragments_a15728825b8ed9126032f52a923938f7","request_timeout":"5000"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js?ver=3.6.2'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/themes/noanet/js/bootstrap.js?ver=20150330'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/themes/noanet/js/owl.carousel.js?ver=2.0.0'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/themes/noanet/js/perfect-scrollbar.jquery.js?ver=2.0.0'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/themes/noanet/js/magnific/jquery.magnific-popup.js?ver=1.1.0'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/themes/noanet/js/jquery.unveil.js?ver=20150330'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var noanet_ajax = {"ajaxurl":"https:\/\/mitrapendanaan.co.id\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/themes/noanet/js/functions.js?ver=20150330'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-content/plugins/kingcomposer/assets/frontend/js/kingcomposer.min.js?ver=2.8.2'></script>
+<script type='text/javascript' src='https://mitrapendanaan.co.id/wp-includes/js/wp-embed.min.js?ver=5.1.6'></script>
+</body>
+</html>

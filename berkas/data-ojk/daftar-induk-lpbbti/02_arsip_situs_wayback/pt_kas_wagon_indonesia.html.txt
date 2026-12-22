@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Cashwagon</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.ico" rel="icon">
+  <!-- <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"> -->
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
+  <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ======= Top Bar ======= -->
+  <div id="topbar" class="d-none d-lg-flex align-items-center fixed-top">
+    <div class="container d-flex">
+      <div class="contact-info mr-auto">
+        <i class="icofont-envelope"></i> <a href="mailto:customercare@cashwagon.id">customercare@cashwagon.id</a>
+        <i class="icofont-phone"></i> 021 30002656
+	<i class="icofont-whatsapps"></i> <a href="https://web.whatsapp.com/send?phone=6281222335590&text=Halo%20Kaswagon%20Indonesia%20Bisakah%20informasii%20lebih%20lanjut,%20apakah%20bisa%20di%20bantu?">Whatsapp  Cashwagon</a>
+      </div>
+      <div class="social-links">
+        <a href="https://web.facebook.com/cashwagonidn/" target="_blank" class="facebook"><i class="icofont-facebook"></i></a>
+        <a href="https://www.instagram.com/cashwagonid/" target="_blank" class="instagram"><i class="icofont-instagram"></i></a>
+	
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center">
+
+      <h1 class="logo mr-auto"><a href="index.html">Cashwagon</a></h1>
+      
+      <nav class="nav-menu d-none d-lg-block">
+        <ul>
+          <li class="active"><a href="index.html">Home</a></li>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#services">Syarat & Ketentuan</a></li>
+          <li><a href="#kegiatan">Kegiatan</a></li>
+          <li><a href="#shareholder">Shareholder</a></li>
+          <li><a href="#contact">Kontak</a></li>
+	  <li><a href="https://drive.google.com/file/d/1NjKcmrXS_dbhEq-yVhQcltSed5w_4RGj/view?usp=sharing">Laporan Keuangan</a></li>
+	  <li><a href="https://form.jotform.com/212722259453455">Ajukan Pinjaman</a></li>
+	  <li><a href="#TKB">TKB=94,31%</a></li>
+        </ul>
+      </nav><!-- .nav-menu -->
+    </div>
+  </header><!-- End Header -->
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-ride="carousel">
+
+      <ol class="carousel-indicators" id="hero-carousel-indicators"></ol>
+
+      <div class="carousel-inner" role="listbox">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active" style="background-image: url(assets/img/download.png)">
+          <div class="carousel-container">
+            <div class="container">
+              <h2 class="animate__animated animate__fadeInDown">Selamat datang di <span>Cashwagon</span></h2>
+              <p class="animate__animated animate__fadeInUp">Cashwagon adalah platform penyedia kebutuhan pembiayaan online sesuai permintaan Anda. Layanan kami menawarkan cara termudah dan tercepat untuk mendapatkan pinjaman online cepat tanpa repot</p>
+              <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Lebih Lanjut</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <!-- <div class="carousel-item" style="background-image: url(assets/img/download.png)">
+          <div class="carousel-container">
+            <div class="container">
+              <h2 class="animate__animated animate__fadeInDown">Lorem Ipsum Dolor</h2>
+              <p class="animate__animated animate__fadeInUp">Ut velit est quam dolor ad a aliquid qui aliquid. Sequi ea ut et est quaerat sequi nihil ut aliquam. Occaecati alias dolorem mollitia ut. Similique ea voluptatem. Esse doloremque accusamus repellendus deleniti vel. Minus et tempore modi architecto.</p>
+              <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Read More</a>
+            </div>
+          </div>
+        </div> -->
+
+        <!-- Slide 3 -->
+        <!-- <div class="carousel-item" style="background-image: url(assets/img/slide/slide-3.jpg)">
+          <div class="carousel-container">
+            <div class="container">
+              <h2 class="animate__animated animate__fadeInDown">Sequi ea ut et est quaerat</h2>
+              <p class="animate__animated animate__fadeInUp">Ut velit est quam dolor ad a aliquid qui aliquid. Sequi ea ut et est quaerat sequi nihil ut aliquam. Occaecati alias dolorem mollitia ut. Similique ea voluptatem. Esse doloremque accusamus repellendus deleniti vel. Minus et tempore modi architecto.</p>
+              <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Read More</a>
+            </div>
+          </div>
+        </div> -->
+
+      </div>
+
+      <a class="carousel-control-prev" href="#heroCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon icofont-simple-left" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+      </a>
+
+      <a class="carousel-control-next" href="#heroCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon icofont-simple-right" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+      </a>
+
+    </div>
+  </section><!-- End Hero -->
+
+  <main id="main">
+
+    <!-- ======= Featured Services Section ======= -->
+    <section id="featured-services" class="featured-services section-bg">
+      <div class="container">
+        <div class="row no-gutters">
+          <div class="col-lg-4 col-md-6">
+            <div class="icon-box">
+              <div class="icon"><i class="icofont-tasks-alt"></i></div>
+              <h4 class="title"><a href="">Rp. 1.392.972.500.000</a></h4>
+              <p class="description">Total Akumulasi Pinjaman sejak didirikan</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="icon-box">
+              <div class="icon"><i class="icofont-tasks-alt"></i></div>
+              <h4 class="title"><a href="">Rp. 245.339.500.000</a></h4>
+              <p class="description">Total Akumulasi Pinjaman pada tahun berjalan</h2></p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="icon-box">
+              <div class="icon"><i class="icofont-tasks-alt"></i></div>
+              <h4 class="title"><a href="">Rp. 32.968.700.000</a></h4>
+              <p class="description">Total Pinjaman yang beredar</h2></p>
+            </div>
+          </div>
+        </div>
+        <div class="row no-gutters">
+          <div class="col-lg-4 col-md-6">
+            <div class="icon-box">
+              <div class="icon"><i class="icofont-tasks-alt"></i></div>
+              <h4 class="title"><a href="">378.081</a></h4>
+              <p class="description">Jumlah Akumulasi Peminjam</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="icon-box">
+              <div class="icon"><i class="icofont-tasks-alt"></i></div>
+              <h4 class="title"><a href="">19.191</a></h4>
+              <p class="description">Jumlah Peminjam Aktif</h2></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- End Featured Services Section -->
+
+    <!-- ======= About Us Section ======= -->
+    <section id="about" class="about">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Tentang</h2>
+          <p>
+            Cashwagon adalah penyedia layanan teknologi keuangan. Kami menyediakan akses ke solusi teknologi keuangan di Indonesia. Fokus utama Cashwagon di Indonesia adalah pembiayaan konsumen online, di mana kami memberikan akses ke pinjaman uang tanpa jaminan. Tak perlu lagi prosedur persetujuan yang rumit atau jangka waktu pinjaman dana hibah yang lama.
+            Layanan keuangan Cashwagon dirancang untuk memenuhi kebutuhan sehari-hari masyarakat Indonesia dengan cara yang inovatif. Nasabah yang mengajukan solusi keuangan dari kami dapat menyelesaikan seluruh proses secara online—menghapuskan dokumen, prosedur persetujuan yang kompleks, dan kewajiban jaminan pada saat yang sama. Oleh karena itu, kami memperkenalkan angin segar ke pasar keuangan Indonesia, dengan menambahkan nilai lebih kepada masyarakat Indonesia.
+            PT. Kas Wagon Indonesia adalah penyedia layanan pinjaman online dengan nama Cashwagon merupakan perusahaan finansial teknologi yang telah terdaftar dan diawasi oleh Otoritas Jasa Keuangan di Indonesia dengan nomor registrasi S-5475/NB.111/2017. Sesuai dengan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi.
+          </p>
+        </div>
+
+	<p>
+	
+	<div class="container">
+	<div class="row justify-content-center align-items-center">	
+			
+	
+                <img src="assets/img/logo_afpi.jpg"class="img-fluid alt="">
+
+		<img src="assets/img/logo_ojk.jpg"class="img-fluid alt="">
+
+		<img src="assets/img/logo_iso.jpg"class="img-fluid  alt="">
+	</div>
+	</p>
+
+
+
+	<div class="row justify-content-center align-items-center">
+       <button type="button" class="btn btn-danger">
+        Terdaftar dan diawasi oleh OJK  
+     	 </button>
+        </div>
+
+
+
+
+
+
+        <div class="row">
+          <div class="col-lg-6 order-1 order-lg-2">
+            <img src="assets/img/unnamed.jpg" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-6 pt-4 pt-lg-0 order-2 order-lg-1 content">
+            <h3>Kenapa Cashwagon ?</h3>
+            <p class="font-italic">
+              Cashwagon adalah layanan pinjaman uang terbaik di Indonesia untuk pinjaman dana cepat dan online bagi setiap kebutuhan yang mendesak dengan dana cepat hingga Rp5.000.000 dalam tempo 180 hari, serta penyaluran dana tunai pada hari yang sama. Dijamin!.
+            </p>
+            <ul>
+              <li><i class="icofont-check-circled"></i> Pinjaman tunai online instan hingga Rp5.000.000</li>
+              <li><i class="icofont-check-circled"></i> Jangka waktu pinjaman hingga 6 bulan (180 hari)</li>
+              <li><i class="icofont-check-circled"></i> Pencairan uang cepat pada hari yang sama</li>
+              <li><i class="icofont-check-circled"></i> Layanan 24/7</li>
+              <li><i class="icofont-check-circled"></i> Hanya 1 dokumen yang diperlukan - KTP</li>
+              <li><i class="icofont-check-circled"></i> Persetujuan segera hanya 20 menit</li>
+              <li><i class="icofont-check-circled"></i> Keamanan Data Pengguna dijamin</li>
+            </ul>
+            <a href="https://play.google.com/store/apps/details?id=ph.cashwagon.mobile&hl=in&gl=US" target="_blank">
+            <p>
+              Download Aplikasi
+            </p>
+              <div class="col-lg-6 order-1 order-lg-2">
+                <img src="assets/img/playstore.png" class="img-fluid" alt="">
+              </div>
+            </a>
+              
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End About Us Section -->
+
+    <!-- ======= Services Section ======= -->
+    <section id="services" class="services">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Syarat & Ketentuan</h2>
+          <!-- <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="100">
+            <div class="icon-box iconbox-blue">
+              <div class="icon">
+                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,521.0016835830174C376.1290562159157,517.8887921683347,466.0731472004068,529.7835943286574,510.70327084640275,468.03025145048787C554.3714126377745,407.6079735673963,508.03601936045806,328.9844924480964,491.2728898941984,256.3432110539036C474.5976632858925,184.082847569629,479.9380746630129,96.60480741107993,416.23090153303,58.64404602377083C348.86323505073057,18.502131276798302,261.93793281208167,40.57373210992963,193.5410806939664,78.93577620505333C130.42746243093433,114.334589627462,98.30271207620316,179.96522072025542,76.75703585869454,249.04625023123273C51.97151888228291,328.5150500222984,13.704378332031375,421.85034740162234,66.52175969318436,486.19268352777647C119.04800174914682,550.1803526380478,217.28368757567262,524.383925680826,300,521.0016835830174"></path>
+                </svg>
+                <i class="bx bx-file"></i>
+              </div>
+              <h4><a href="ketentuan.html">Ketentuan Peminjaman</a></h4>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0" data-aos="zoom-in" data-aos-delay="200">
+            <div class="icon-box iconbox-orange ">
+              <div class="icon">
+                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,582.0697525312426C382.5290701553225,586.8405444964366,449.9789794690241,525.3245884688669,502.5850820975895,461.55621195738473C556.606425686781,396.0723002908107,615.8543463187945,314.28637112970534,586.6730223649479,234.56875336149918C558.9533121215079,158.8439757836574,454.9685369536778,164.00468322053177,381.49747125262974,130.76875717737553C312.15926192815925,99.40240125094834,248.97055460311594,18.661163978235184,179.8680185752513,50.54337015887873C110.5421016452524,82.52863877960104,119.82277516462835,180.83849132639028,109.12597500060166,256.43424936330496C100.08760227029461,320.3096726198365,92.17705696193138,384.0621239912766,124.79988738764834,439.7174275375508C164.83382741302287,508.01625554203684,220.96474134820875,577.5009287672846,300,582.0697525312426"></path>
+                </svg>
+                <i class="bx bx-file"></i>
+              </div>
+              <h4><a href="prosedur_pembayaran.html">Prosedur Pembayaran</a></h4>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0" data-aos="zoom-in" data-aos-delay="300">
+            <div class="icon-box iconbox-pink">
+              <div class="icon">
+                <svg width="100" height="100" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke="none" stroke-width="0" fill="#f5f5f5" d="M300,541.5067337569781C382.14930387511276,545.0595476570109,479.8736841581634,548.3450877840088,526.4010558755058,480.5488172755941C571.5218469581645,414.80211281144784,517.5187510058486,332.0715597781072,496.52539010469104,255.14436215662573C477.37192572678356,184.95920475031193,473.57363656557914,105.61284051026155,413.0603344069578,65.22779650032875C343.27470386102294,18.654635553484475,251.2091493199835,5.337323636656869,175.0934190732945,40.62881213300186C97.87086631185822,76.43348514350839,51.98124368387456,156.15599469081315,36.44837278890362,239.84606092416172C21.716077023791087,319.22268207091537,43.775223500013084,401.1760424656574,96.891909868211,461.97329694683043C147.22146801428983,519.5804099606455,223.5754009179313,538.201503339737,300,541.5067337569781"></path>
+                </svg>
+                <i class="bx bx-file"></i>
+              </div>
+              <h4><a href="disclaimer.html">Disclaimer</a></h4>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section><!-- End Services Section -->
+
+    <!-- ======= Why Us Section ======= -->
+    <section id="kegiatan" class="why-us">
+      <div class="container">
+        <div class="section-title">
+          <h2>Laporan kegiatan yang telah di lakukan</h2></br>
+          <p>Sesuai Pasal 9 POJk No. 77 Tahun 2016 </p>
+          <!-- <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
+        </div>
+        <div class="row no-gutters">
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=WluSxMngMec" target="_blank">
+            <span>22-23 Maret 2018</span>
+            <h4>OJK Fintech Day</h4>
+            <p>Santika Premiere Hotel Medan</p>
+            </a>
+          </div>
+         
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=zVA8i22oz6s" target="_blank">
+            <span>13-15 Juli 2018</span>
+            <h4>Indonesia Fintech Fair 2018</h4>
+            <p>Mall Taman Anggrek Jakarta Barat</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=uPj_EaXL6oQ" target="_blank">
+            <span>27 Juli 2018</span>
+            <h4>Sosialisasi dan Inklusi Keuangan Fintech</h4>
+            <p>Institut Agama Islam Negeri Ternate</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=bsRuVl5a1BA" target="_blank">
+            <span>8-9 Agustus 2018</span>
+            <h4>OJK Fintech Day</h4>
+            <p>Four Points by Sheraton Manado</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=YIUV-CO-Oes" target="_blank">
+            <span>14-15 September 2018</span>
+            <h4>OJK Fintech Day</h4>
+            <p>Nagoya Hill - Batam</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=LW2xAzWNxlc" target="_blank">
+            <span>21 September 2018</span>
+            <h4>Pekan Tekfin Dalam Mendorong Inklusi Keuangan</h4>
+            <p>Exotic Komodo Hotel Labuan Bajo</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=_3rYTDT3Ay0" target="_blank">
+            <span>28 September 2018</span>
+            <h4>Sosialisasi dan Inklusi Keuangan Fintech</h4>
+            <p>Universitas Gajah Mada Yogyakarta </p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=EOumFTjXMXo" target="_blank">
+            <span>12-13 Oktober 2018</span>
+            <h4>Sosialisasi dan Inklusi Keuangan</h4>
+            <p>Pakuwon Mall Surabaya</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=rYNFqS--w_0" target="_blank">
+            <span>25-27 Oktober 2018</span>
+            <h4>OJK Fintech Day</h4>
+            <p>Trans Resort Bali</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=5R9RP0NjfJU" target="_blank">
+            <span>2 November 2018</span>
+            <h4>Sosialisasi dan Inklusi Keuangan</h4>
+            <p>Universitas Negeri Padang</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=I8AQTLf8MRw" target="_blank">
+            <span>4 November 2018</span>
+            <h4>Sosialisasi dan Inklusi Keuangan</h4>
+            <p>Mall Pekanbaru</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="" target="_blank">
+            <span>24 November 2018</span>
+            <h4>Sosialisasi dan Inklusi Keuangan</h4>
+            <p>Serpong Tangerang Selatan</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="" target="_blank">
+            <span>28-29 November 2018</span>
+            <h4>Sosialisasi dan Inklusi Keuangan</h4>
+            <p>Universitas Trisakti Jakarta Barat</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=-1NzS_mj2aw" target="_blank">
+            <span>1-3 Mei 2019</span>
+            <h4>Fintech days Palembang</h4>
+            <p>Universitas Sriwijaya Palembang</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://cashwagon.id/blog/fintektok-talkshow-purwakarta/" target="_blank">
+            <span>19 Juli 2019</span>
+            <h4>Fintecktok #8</h4>
+            <p>Purwakarta</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=MyqRQaQtYtM" target="_blank">
+            <span>1-3 Augustus 2019</span>
+            <h4>Membuka Potensi Daerah Dengan Fintech Lending</h4>
+            <p>Four Points by Sheraton Manado</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=CsE-oH-U9Fg" target="_blank">
+            <span>23 Augustus 2019</span>
+            <h4>Digital Banking and fintech ecosystem gathering</h4>
+            <p>Grand Inna Bali</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://cashwagon.id/blog/fintech-days-2019-samarinda/" target="_blank">
+            <span>02-05 September 2019</span>
+            <h4>Fintech Days 2019 Samarinda 2019</h4>
+            <p>Samarinda</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=3kokaCcvODA" target="_blank">
+            <span>19 September 2019</span>
+            <h4>Fintektok Goes To Campus #9</h4>
+            <p>Universitas Pakuan Bogor</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=wV0iVcbrfqY" target="_blank">
+            <span>24 September 2019</span>
+            <h4>IFSE</h4>
+            <p>Jakarta, JHCC</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:6590078302600421376/" target="_blank">
+            <span>15 Oktober 2019</span>
+            <h4>Fintech Talks in Campus</h4>
+            <p>Universitas Diponegoro, Semarang</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:6599985188632125440/" target="_blank">
+            <span>2 November 2019</span>
+            <h4>Open House Yasporbi</h4>
+            <p>Yasporbi Jakarta</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.instagram.com/p/B5kNcfhF3dw/" target="_blank">
+            <span>29, 30 Nov - 1 Desember 2019</span>
+            <h4>Fintech Exhibition</h4>
+            <p>SSC Pakuwon Mall Surabaya</p>
+            </a>
+          </div>
+
+          <div class="col-lg-4 col-md-6 content-item">
+            <a href="https://www.youtube.com/watch?v=KQ0GDxtQ_1A" target="_blank">
+            <span>20 Januari 2020</span>
+            <h4>Rich Club</h4>
+            <p>The Maj Senayan Jakarta</p>
+            </a>
+          </div>
+
+
+
+	  
+
+
+
+
+
+
+
+
+        </div>
+
+      </div>
+    </section><!-- End Why Us Section -->
+   
+     <!-- ======= Team Section ======= -->
+     <section id="shareholder" class="team section-bg">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Shareholder</h2>
+          <!-- <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="assets/img/team/ceo.jpeg" alt="">
+              <h4>Asri Anjarsari</h4>
+              <span>Director and Shareholder</span>
+              <p>
+                Indonesian citizen, born in Jakarta, and completed education at the Perbanas  Institute (1999), more than 15 years of experience in the Security and Risk  Management System in the Indonesian financial industry has made Asri Anjarsari  sensitive to indications of crime in companies through digital networks, so that she  can provide new ideas and be able to build healthy company management.</br>
+                Asri Anjarsari began her career in the banking industry by joining Citibank Jakarta  in 1999, ABN AMRO Bank, RBS Bank, and finally at CTBC Bank until 2014 before  deciding to move into the multi-finance industry by joining Home Credit Indonesia  since 2014 as Head of Anti -Fraud, Furthermore, Asri Anjarsari continued his career  in the Financial Technology (Fintech) industry since 2016 as Chief Risk O!cer at  PT. Digital Solutions Indonesia (DRRUPIAH), Jakarta, then joined PT. BFI Finance  Tbk Jakarta as Head of Digital Project Management O!ce in 2017 and finally  established PT. Kas Wagon Indonesia on June 2017.              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="assets/img/team/president_komisaris.jpeg" alt="">
+              <h4>H. Nurmandjito, S.H., M.H</h4>
+              <span>President Commissioner & Shareholder</span>
+              <p>
+                Born in Yogyakarta and completed his education at  Trisakti University (1976) & Master of Law STIH IBLAM  (2001).
+                Began career as legal in the bureaucracy and  government administration since 1978 has made  Nurmadjito a veteran in the administration and  regulation in Indonesia.
+                His last position was the Expert Sta" of the  Minister before retiring in 2009.
+                After retiring, he continued his career as an  Advocate and became the Chairman in a one  of foundation owned by the Government of  DKI Jakarta.
+              </p>
+            
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="member">
+              <img src="assets/img/team/komisaris.jpeg" alt="">
+              <h4>Ferry Andriansyah</h4>
+              <span>Commissioner</span>
+              <p>
+                Indonesian citizen, born in Jakarta, January 8, 1980, began  working in 2002 following the ODP XI program of PT. Bank  Panin Tbk. and placed in the operations, Credit and  Marketing division until 2006, in 2006 joined the Bank  ABN Amro NV / RBS for the unsecured consumable
+                loans and unsecured loans for productive until 2009.
+                From 2009 to 2016, he joined PT. Bank CTBC  Indonesia in the Retail credit risk section.
+                From 2016 to 2017, he joined several Fintech  companies.
+                Joined PT Kas Wagon Indonesia since  October 2017 as a Commissioner until now.  Completed his studies at Trisakti University  at the Faculty of Economics in 2002.                </p>
+              
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section><!-- End Team Section -->
+
+   
+    <!-- ======= Contact Section ======= -->
+    <section id="contact" class="contact">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Kontak</h2>
+          <p>Apabila anda memiliki pertanyaan atau pendapat mengenai kebijakan privasi ini, atau apabila anda percaya bahwa akun anda akan disalahgunakan, anda dapat menghubungi kami melalui</p>
+        </div>
+
+        <div class="info">
+          <div class="address">
+            <i class="icofont-google-map"></i>
+            <h4>Lokasi:</h4>
+            <p>Oleos 2 building
+              Jalan Kebagusan 1 Kav. 6, Kebagusan, Pasar Minggu, RT.2/RW.1, Kebagusan, Kec. Ps. Minggu, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12520</p>
+          </div>
+
+          <div class="email">
+            <i class="icofont-envelope"></i>
+            <h4>Email:</h4>
+	    <p><a href:"mailto:customercare@cashwagon.id">customercare@cashwagon.id</a></p>
+          </div>
+
+          <div class="phone">
+            <i class="icofont-phone"></i>
+            <h4>Telepon:</h4>
+	    <p> 021 30002656</p>
+          </div>
+                 
+
+	  <div class="WhatsApp">
+		  <i class="icofont-whatsapp"></i>
+		  <h4>WhatsApp:</h4>
+		  <p><a href:"https://web.whatsapp.com/send?phone=6281222335590&text=Halo%20Kaswagon%20Indonesia%20Bisakah%20informasii%20lebih%20lanjut,%20apakah%20bisa%20di%20bantu?">08122335590</a></p>
+	  </div>
+		 
+			  
+
+
+
+
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d991.4325489244776!2d106.82926158057256!3d-6.299140685850396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69edf7c9fbc705%3A0x2069199c73ba6be9!2sOleos%202%20building!5e0!3m2!1sen!2sid!4v1622790048956!5m2!1sen!2sid" frameborder="0" style="border:0" width="100%" height="290px" style="border:0;" allowfullscreen=""></iframe>
+            
+        </div>
+
+      </div>
+    </section><!-- End Contact Section -->
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer">
+    <div class="container">
+      <h3>Cashwagon</h3>
+      <div class="social-links">
+        <a href="https://web.facebook.com/cashwagonidn/" target="_blank" class="facebook"><i class="bx bxl-facebook"></i></a>
+        <a href="https://www.instagram.com/cashwagonid/" target="_blank" class="instagram"><i class="bx bxl-instagram"></i></a>
+	<a href="https://web.whatsapp.com/send?phone=6281222335590&text=Halo%20Kaswagon%20Indonesia%20Bisakah%20informasii%20lebih%20lanjut,%20apakah%20bisa%20di%20bantu?"  target="_https://api.whatsapp.com/send?phone=081222335590" class="whatsapp"><i class="bx bxl-whatsapp"></i></a>
+      </div>
+      <div class="copyright">
+        &copy; Copyright <strong><span>cashwagon.id</span></strong>. All Rights Reserved
+      </div>
+      
+    </div>
+  </footer><!-- End Footer -->
+
+  <a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/venobox/venobox.min.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+
+</html>
+
+
+
+
+</html>

@@ -1,0 +1,1101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" type="image/png" href="assets/img/favicon.png">
+
+    <title>Aplikasi Instan Pinjaman Daring Tunai | Indosaku </title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-onix-digital.css">
+    <link rel="stylesheet" href="assets/css/animated.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+<!--
+
+TemplateMo 565 Onix Digital
+
+https://templatemo.com/tm-565-onix-digital
+
+-->
+<style>
+  body{
+    overflow-x: hidden;
+  }
+  .down-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .call-button a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .call-button a p{
+    color: #fd4816;
+  }
+  .layanan_pelanggan{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .disp_r{display: flex;display: flex;}
+  .call-button {padding-left: 10px;}
+  .call-button p a{display: inline-block;margin-left: 5px !important;}
+  .call-button p {margin-top: 5px !important;}
+
+  @media (max-width: 575.98px) { 
+    #close-notify{
+      padding: 10px !important;
+    }
+  }
+
+
+  .modal {
+      display: none;
+      position: fixed;
+      z-index: 199;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.4);
+  }
+  .modal-content {
+      background-color: #fefefe;
+      margin: 15% auto;
+      padding: 20px;
+      border: 1px solid #888;
+      width: 80%;
+      max-width: 720px;
+      position: relative;
+  }
+  .close {
+      color: #aaa;
+      position: absolute;
+      right: 20px;
+      top: 10px;
+      font-size: 28px;
+      font-weight: bold;
+  }
+  .close:hover,
+  .close:focus {
+      color: black;
+      text-decoration: none;
+      cursor: pointer;
+  }
+
+
+  .box p {
+    font-size: 10px;
+  }
+  
+
+  .box {
+    z-index: 200;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      height: 30px;
+      display: flex;
+      vertical-align: center;
+      justify-content: center;
+      overflow: hidden;
+      background-color: #cf4428
+  }
+
+
+  .text-container {
+      position: absolute;
+      white-space: nowrap;
+      animation: moveText 30s linear infinite;
+  }
+  @keyframes moveText {
+      0% { left: 100%; }
+      50% { left: 0%; }
+      100% { left: -100%; }
+  }
+
+  @media screen and (max-width: 1000px) {
+    #openModalBtn {
+      display: none;
+    }
+    
+    .box{
+      height: 65px;
+      padding: 10px 5px;
+    }
+
+    .box p {
+      line-height: 16px;
+      font-size: 7px;
+      text-align: center;
+    }
+  }
+
+</style>
+  </head>
+<body>
+
+  <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+
+    <!-- Start Header Area -->
+    <header class="header navbar-area" style="padding: 0 !important;">
+      <div class="row align-items-center fixed-top" style="background-color: #cf4428; position: relative;" id="notify"> 
+        <div class="col-lg-12 font-warning">
+            <div class="nav-inner d-flex justify-content-center" style="padding: 10px;">
+                <!-- Start Navbar -->
+                <p style="color: #ffff; text-align: center;"><b>Waspada Penipuan: Hati-hati terhadap pihak manapun yang mengatasnamakan Indosaku! </b><br>
+                  <span >Website resmi Indosaku hanya beralamat di <a href="https://indosaku.id/" style="color: rgb(253, 253, 253); border-bottom: 2px solid white;">Indosaku.id</a> dan memberikan pendanaan atau pinjaman melalui aplikasi yang resmi di PlayStore <a href="https://play.google.com/store/apps/details?id=com.indosk.sensid&hl=en&gl=US&pli=1" style="color: rgb(253, 253, 253); border-bottom: 2px solid white;"><b>link berikut ini</b></a>
+                    <br />
+                  </span></p>
+                <button type="button" class="btn-close" aria-label="Close" style="background-color: #ffff; padding: 3px; margin-left: 10px;" id="close-notify"></button>
+                <!-- End Navbar -->
+              </div>
+              
+            </div>
+      </div> <!-- row -->
+      
+      <div class="background-header2" style="width: 100%; background-color: white; height: 100% !important;">
+        <div style="margin: 0 auto;" class="container">
+          <div class="row align-items-center" id="navbar-mr" >
+              <div class="col-lg-12" >
+                  <div class="nav-inner"  >
+                      <!-- Start Navbar -->
+                      <nav class="navbar navbar-expand-lg"  >
+                          <a class="navbar-brand" href="index.html">
+                              <img src="assets/img/logo-indosaku.png" alt="Logo">
+                          </a>
+                          <button class="navbar-toggler mobile-menu-btn" type="button" data-bs-toggle="collapse"
+                              data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                              aria-expanded="false" aria-label="Toggle navigation">
+                              <span class="toggler-icon"></span>
+                              <span class="toggler-icon"></span>
+                              <span class="toggler-icon"></span>
+                          </button>
+                          <div class="collapse navbar-collapse sub-menu-bar" id="navbarSupportedContent" >
+                              <ul id="nav" class="navbar-nav ms-auto">
+                                  <li class="nav-item">
+                                      <a  class="dd-menu active collapsed warna" href="index.html" data-bs-toggle="collapse"
+                                          data-bs-target="#submenu-1-1" aria-controls="navbarSupportedContent"
+                                          aria-expanded="false" aria-label="Toggle navigation">Beranda</a>
+
+                                  </li>
+                                  <li class="nav-item">
+                                    <a href="Pinjaman-tunai.html" aria-label="Toggle navigation">Pinjaman</a>
+                                  </li>
+                                 <li class="nav-item">
+										  <a class="dd-menu collapsed" href="#" aria-label="Toggle navigation">Tentang Kami</a>
+										  
+                                          <ul class="sub-menu collapse" id="submenu-1-3">
+                                              <li class="nav-item"><a href="Tentang Kami.html">Tentang Kami</a>
+                                              </li>
+                                              <li class="nav-item"><a href="#">RIPLAY</a></li>
+                                              
+                                          </ul> 
+                                        
+                                      </li>
+                                  <li class="nav-item">
+                                    <a class="dd-menu collapsed" href="faq.html"
+                                    data-bs-target="#submenu-1-1" aria-controls="navbarSupportedContent"
+                                    aria-expanded="false" aria-label="Toggle navigation">FAQ</a>
+                                        <!-- <a class="dd-menu collapsed" href="javascript:void(0)" data-bs-toggle="collapse"
+                                            data-bs-target="#submenu-1-3" aria-controls="navbarSupportedContent"
+                                            aria-expanded="false" aria-label="Toggle navigation">Legal</a>
+                                        <ul class="sub-menu collapse" id="submenu-1-3">
+                                            <li class="nav-item"><a href="faq.html">FaQ</a>
+                                            </li>
+                                            <li class="nav-item"><a href="Syarat dan ketentuan.html">Syarat dan Ketentuan</a></li>
+                                            <li class="nav-item"><a href="privacy policy.html">Kebijakan Privasi</a></li>
+                                        </ul> -->
+                                  </li>
+                                  <li class="nav-item">
+                                      <a href="Hubungi-kami.html" aria-label="Toggle navigation">Hubungi Kami</a>
+                                  </li>
+                              </ul>
+                            </div> <!-- navbar collapse -->
+                            <div class="button">
+                                <div class="button dropdown">
+                                  <a target="_blank" href="#" class="signin dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">TKB90 : 100%</a>
+                                  <ul class="dropdown-menu">
+								   <li><a class="dropdown-item" href="#"><pre class="signin92">MACET : 0%</pre></a></li>
+                                      <li><a class="dropdown-item" href="#"><pre class="signin90">DIRAGUKAN : 0%</pre></a></li>
+                                      <li><a class="dropdown-item" href="#"><pre class="signin60">KURANG LANCAR: 0%</pre></a></li>
+                                      <li><a class="dropdown-item" href="#"><pre class="signin30">DPK : 0%</pre></a></li>
+                                      <li><a class="dropdown-item" href="#"><pre class="signin0">LANCAR  : 0%</pre></a></li>  
+                                  </ul>
+                              </div>
+                            </div>
+                            <img src="./assets/question.svg" style="width: 40px; height: 40px; margin-left: 8px; cursor: pointer;" id="openModalBtn"></img>
+                      </nav>
+                      <!-- End Navbar -->
+                  </div>
+              </div>
+          </div> <!-- row -->
+        </div>
+      </div> <!-- container -->
+    </header>
+  <!-- End Header Area -->
+  
+
+ <!--
+  <div class="box">
+    <div class=""><p style="color: #fff; ">
+      <b>
+
+        
+                PERINGATAN:
+                  “HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI
+                  KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERUTANG JIKA TIDAK
+                  MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK
+                  SEBELUM BERTRANSAKSI.”
+      </b>
+      
+    </p>
+    </div>
+</div>
+-->
+
+
+  <div class="main-banner" id="top">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="row">
+            <div class="col-lg-6 align-self-center">
+              <!-- owl-carousel owl-banner -->
+              <div class="owl-carousel owl-banner">
+                <div class="item header-text">
+                  <h6>Selamat Datang di Indosaku</h6>
+                  <h2>Daftar sekarang dan dapatkan pinjaman dengan cepat</h2>
+                  <!-- <p>Daftar sekarang dan dapatkan pinjaman dengan cepat</p> -->
+                  <div class="down-buttons">
+                    <div class="main-blue-button-hover">
+                      <a target="blank" href="https://play.google.com/store/apps/details?id=com.indosk.sensid">Pinjam Sekarang</a>
+                    </div>
+                    <div class="call-button ">
+                      
+                      
+                        <i class="fa fa-phone"></i>
+                        <p class="">
+                          <span><a target="blank" class="customerServiceTelephoneShow" href=""></a></span>
+                          <span><a target="blank" class="customerServiceWhatsappShow" href=""></a></span>
+                        </p>
+
+                    </div>
+                  </div>
+				  <!--
+                  <img class="header-img" src="./assets/images/logo_ojk_afpi.png" alt="logo_ojk_afpi.png">
+				  -->
+                </div>
+                <div class="item header-text">
+                  <h6>Selamat Datang di Indosaku</h6>
+                  <h2>Dapatkan Pinjaman mulai dari </br> <em> RP. 500.000 </em> sampai <span> Rp. 80.000.000 </span></h2>
+                  <p>Syarat mudah, Bunga Rendah, Persetujuan Cepat, Data Pribadi Aman</p>
+                  <div class="down-buttons">
+                    <div class="main-blue-button-hover">
+                      <a target="blank" href="https://play.google.com/store/apps/details?id=com.indosk.sensid">Pinjam Sekarang</a>
+                    </div>
+                    <div class="call-button">
+                      
+                        <i class="fa fa-phone"></i>
+                        <p >
+                        <span><a target="blank" class="customerServiceTelephoneShow" href=""></a></span>
+                        <span><a target="blank" class="customerServiceWhatsappShow" href=""></a></span>
+
+                        </p>
+
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- <div class="item header-text">
+                  <h6>Pinjaman Produktif</h6>
+                  <h2>Dapatkan Pinjaman Mulai dari <br><em> Rp. 10.000.000 </em> Sampai <span> Rp. 100.000.000 </span></h2>
+                  <p>Syarat mudah, Bunga Rendah, Tenor Panjang, Data Pribadi Aman</p>
+                  <div class="down-buttons">
+                    <div class="main-blue-button-hover">
+                      <a target="blank" href="https://play.google.com/store/apps/details?id=com.indosk.sensid">Pinjam Sekarang</a>
+                    </div>
+                    <div class="call-button">
+
+                        <i class="fa fa-phone"></i>
+                        <p >
+                            <span><a target="blank" class="customerServiceTelephoneShow" href=""></a></span>
+                            <span><a target="blank" class="customerServiceWhatsappShow" href=""></a></span>
+                        </p>
+
+                    </div>
+                  </div>
+                </div> -->
+               
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- modal -->
+    <div id="myModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h5 style="text-align: center;">Penjelasan</h5>
+        <div style="font-size: 14px !important; line-height: 14px !important; margin-top: 40px; overflow-y: scroll; height: 300px; text-align: justify; padding-right: 20px;">
+          
+          <p>
+              <img src="./assets/bullet.svg" style="width: 20px; "/>
+              LANCAR adalah Pembayaran pokok dan bunga tepat waktu <br /><br />
+<img src="./assets/bullet.svg" style="width: 20px;"/>  
+            DPK adalah Keterlambatan ≤ 30 hari <br /><br />
+              <img src="./assets/bullet.svg" style="width: 20px;"/>  
+            KURANG LANCAR adalah Keterlambatan 31–60 hari <br /><br />
+            <img src="./assets/bullet.svg" style="width: 20px;"/>
+          DIRAGUKAN adalah Keterlambatan 61–90 hari <br /><br />
+          <img src="./assets/bullet.svg" style="width: 20px;"/>
+          MACET adalah Keterlambatan > 90 hari 
+          </p>
+        </div>
+    </div>
+  </div>
+    <!-- Modal content -->
+<div id="modalPeringatan" class="modal">
+<div class="modal-content" >
+  <div class="modal-header">
+    <span class="close">&times;</span>
+    <h2>PERINGATAN:</h2>
+  </div>
+  <div class="modal-body">
+    <p> HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI
+                  KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERUTANG JIKA TIDAK
+                  MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK
+                  SEBELUM BERTRANSAKSI.</p>
+  </div>
+  
+</div>
+</div>
+
+  <div id="services" class="our-services section">
+    <div class="services-left-dec">
+        <img src="assets/images/services-left-dec.png" alt="">
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 offset-lg-3">
+          <div class="section-heading">
+            <h2><span>Cara Kerja Pinjaman</span></h2>
+            
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="owl-carousel owl-services">
+            <div class="item">
+              <h4>Download Aplikasi Indosaku</h4>
+              <div class="icon"><img src="assets/images/service-icon-01.png" alt=""></div>
+              <p>Tahap Pertama</p>
+            </div>
+            <div class="item">
+              <h4>Ajukan Pinjaman dan
+                Lengkapi Data</h4>
+              <div class="icon"><img src="assets/images/service-icon-02.png" alt=""></div>
+              <p>Tahap Kedua</p>
+            </div>
+            <div class="item">
+              <h4>Menunggu Notifikasi
+                Telah Disetujui</h4>
+              <div class="icon"><img src="assets/images/service-icon-03.png" alt=""></div>
+              <p>Tahap Ketiga</p>
+            </div>
+            <div class="item">
+              <h4>Dapatkan uang
+                pinjaman anda</h4>
+              <div class="icon"><img src="assets/images/service-icon-04.png" alt=""></div>
+              <p>Selesai</p>
+            </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="pricing" class="pricing-tables">
+    <!-- <div class="tables-left-dec">
+      <img src="assets/images/tables-left-dec.png" alt="">
+    </div> -->
+    <div class="tables-right-dec">
+      <img src="assets/images/tables-right-dec.png" alt="">
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 offset-lg-3">
+          <div class="section-heading">
+            <h2><span>Produk Pinjaman</span></h2>
+            
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-2">
+
+        </div>
+          <div class="col-lg-2">
+
+        </div>
+        <div class="col-lg-4">
+          <div class="item first-item">
+            <!-- <h4>Pinjaman Konsumtif</h4> -->
+            <span style="font-size: 20px;">Rp. 500.000 - <br> Rp. 80.000.000</span>
+            <ul>
+              <li>Syarat Mudah</li>
+              <li>Bunga Rendah</li>
+              <li>Persetujuan Cepat</li>
+              <li>Data pribadi aman</li>
+            </ul>
+            <div class="main-blue-button-hover">
+              <a target="blank" href="https://play.google.com/store/apps/details?id=com.indosk.sensid">Pinjam Sekarang</a>
+            </div>
+          </div>
+        </div>
+        <!--
+        <div class="col-lg-4">
+          <div class="item third-item">
+            <h4>Pinjaman Produktif</h4>
+            <span style="font-size: 20px;">Rp. 10.000.000 - <br> Rp. 100.000.000</span>
+            <ul>
+              <li>Syarat Mudah</li>
+              <li>Bunga Rendah</li>
+              <li>Tenor Panjang</li>
+              <li>Data pribadi aman</li>
+            </ul>
+            <div class="main-blue-button-hover">
+              <a target="blank" href="https://play.google.com/store/apps/details?id=com.indosk.sensid">Pinjam Sekarang</a>
+            </div>
+          </div>
+        </div>
+        -->
+        <div class="col-lg-2">
+          
+        </div>
+      </div>
+    </div>
+  </div>
+ 
+
+  <div id="portfolio" class="our-portfolio section">
+    <!-- <div class="portfolio-left-dec">
+      <img src="assets/images/portfolio-left-dec.png" alt="">
+    </div> -->
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 offset-lg-3">
+          <div class="section-heading">
+            <h2>Pengalaman Meminjam di <span>INDOSAKU</span></h2>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-2">
+
+        </div>
+        <div class="col-lg-8">
+          <div class="owl-carousel owl-portfolio">
+            <div class="item">
+              <div class="thumb">
+                <img src="assets/images/portfolio-01.png" alt="">
+                <div class="hover-effect">
+                  <div class="inner-content">
+                    <a  rel="sponsored" href="https://play.google.com/store/apps/details?id=com.indosk.sensid&showAllReviews=true" 
+                    target="blank"><h4>Lihat Halaman</h4></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="thumb">
+                <img src="assets/images/portfolio-02.png" alt="">
+                <div class="hover-effect">
+                  <div class="inner-content">
+                    <a  rel="sponsored" href="https://play.google.com/store/apps/details?id=com.indosk.sensid&showAllReviews=true" 
+                    target="blank"><h4>Lihat Halaman</h4></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="thumb">
+                <img src="assets/images/portfolio-03.png" alt="">
+                <div class="hover-effect">
+                  <div class="inner-content">
+                    <a  rel="sponsored" href="https://play.google.com/store/apps/details?id=com.indosk.sensid&showAllReviews=true" 
+                    target="blank"><h4>Lihat Halaman</h4></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-2">
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  
+
+
+
+  <!-- <div id="video" class="our-videos section">
+    <div class="videos-left-dec">
+      <img src="assets/images/videos-left-dec.png" alt="">
+    </div>
+    <div class="videos-right-dec">
+      <img src="assets/images/videos-right-dec.png" alt="">
+    </div>
+    <div class="container">
+      <div class="row">
+
+
+        <div class="col-lg-2">
+          
+        </div>
+
+        <div class="col-lg-12">
+          <div class="naccs">
+            <div class="grid">
+              <div class="row">
+                <div class="col-lg-8">
+                  <ul class="nacc">
+
+
+                    <li class="active">
+                      <div>
+                        <div class="thumb">
+                          <iframe width="100%" height="auto" src="assets/images/pinjam-tunai.mp4"  
+                          title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
+                          encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                          <div class="overlay-effect">
+                            <a href="#"><h4>Pinjaman Tunai</h4></a>
+                            <span>Indosaku</span>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                    
+
+
+
+                    <li>
+                      <div>
+                        <div class="thumb">
+                          <iframe width="100%" height="auto" src="assets/images/pinjam-modal.mp4" 
+                          title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
+                          encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                          <div class="overlay-effect">
+                            <a href="#"><h4>Pinjaman Modal Usaha</h4></a>
+                            <span> Indosaku</span>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+
+
+                    <li>
+                      <div>
+                        <div class="thumb">
+                          <iframe width="100%" height="auto" src="https://www.youtube.com/embed/ZlfAjbQiL78" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                          <div class="overlay-effect">
+                            <a href="#"><h4>Coming Soon</h4></a>
+                            <span>Indosaku</span>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                    <li>
+                      <div>
+                        <div class="thumb">
+                          <iframe width="100%" height="auto" src="https://www.youtube.com/embed/mx1WseE7-0Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                          <div class="overlay-effect">
+                            <a href="#"><h4>Coming Soon</h4></a>
+                            <span>Indosaku</span>
+                          </div>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-lg-4">
+                  <div class="menu">
+                    <div class="active">
+                      <div class="thumb">
+                        <img src="assets/images/video-thumb-01.png" alt="">
+                        <div class="inner-content">
+                          <h4>Pinjaman Tunai</h4>
+                          <span> Rp.600.000 - Rp. 2.000.000</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="thumb">
+                        <img src="assets/images/video-thumb-02.png" alt="">
+                        <div class="inner-content">
+                          <h4>Pinjaman Modal Usaha</h4>
+                          <span>Rp.10.000.000 - Rp. 100.000.000</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="thumb">
+                        <img src="assets/images/video-thumb-03.png" alt="Marketing">
+                        <div class="inner-content">
+                          <h4>Coming Soon</h4>
+                          <span> &amp; </span>
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="thumb">
+                        <img src="assets/images/video-thumb-04.png" alt="SEO Work">
+                        <div class="inner-content">
+                          <h4>Coming Soon</h4>
+                          <span> &amp; </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>             
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </div> -->
+
+
+
+
+  <div id="subscribe2" class="subscribe2">
+    <div class="row">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="inner-content container">
+            <div class="container">
+              <div class="col-lg-12">
+                <h2>Kami ada untuk kamu <br> 
+                  yang sedang mewujudkan <br>
+                  impian dalam hidup</h2>       
+              </div>
+              <a target="_blank" href="https://play.google.com/store/apps/details?id=com.indosk.sensid">
+              <img src="assets/images/gplay.svg" alt="" style="max-width: 15%;margin-top: -10%;">
+              </a>
+              <a  target="_blank"  href="https://apps.apple.com/id/app/indosaku/id1619439034">
+              <!-- <img href="" src="./assets/images/IOS.jpg" alt="" style="max-width: 15%;margin-top: -10%;border-radius:0px;"> -->
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <!-- <div class="footer-dec">
+    <img src="assets/images/footer-dec.png" alt="">
+  </div> -->
+  <div class="line"></div>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3">
+          <div class="community footer-item">
+            <h4>Informasi </h4>
+             <ul>
+                      <li><a href="faq.html">FAQ</a></li>
+                      <li><a href="Syarat dan ketentuan.html">Syarat dan Ketentuan</a></li>
+                      <li><a href="privacy policy.html">Kebijakan Privasi</a></li>
+					  <li><a href="assets/documents/layanan_pengguna.pdf">Panduan Layanan Pengaduan</a></li>
+                      <li><a href="karir.html">Karir</a></li>
+                    </ul>
+          </div>
+        </div>
+
+
+        <div class="col-lg-6">
+          <div class="services footer-item">
+            <h4>Alamat Kantor</h4>
+            <ul>
+              <!-- <li><a>Jalan Jalur Sutera,</a></li>
+              <li><a>Ruko Spectra Kav.23B No 1. RT.002/RW.006,</a></li>
+              <li><a>Alam Sutera,Kec. Serpong Utara, Kota Tangerang Selatan,</a></li>
+              <li><a>Banten 15325</a></li> -->
+
+              <!-- <li><a> Jl. Pluit Barat Raya  Penjaringan,  </a></li>
+              <li><a> No.1-A.1 Blok F Kavling No.1 & 2, </a></li>
+              <li><a> Kota Jakarta Utara, </a></li>
+              <li><a> DKI Jakarta 14450       </a></li> -->
+
+              <li><a>Ruko Spectra,</a></li>
+              <li><a>Jalan Jalur Sutera Kav. 23B Nomor 1 dan Nomor 2,</a></li>
+              <li><a>Rukun Tetangga 002, Rukun Warga 003, Kelurahan Panunggangan Timur, Kecamatan Pinang,  Alam Sutera, Kota Tangerang,</a></li>
+              
+              <li><a>Banten 15143</a></li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="col-lg-3">
+          <div class="about footer-item">
+            <div class="logo">
+              <a href="#"><img src="assets/img/logo-indosaku.png" alt="" ></a>
+            </div>
+            <li><a href="#">service@indosaku.id</a><br></li>
+            <li>
+              
+                <p class="layanan_pelanggan">
+                  <span><a target="blank" class="customerServiceTelephoneShow" href=""></a></span>
+                  <span><a target="blank" class="customerServiceWhatsappShow" href=""></a></span>
+
+              </p>
+            </li>
+              <ul>
+			      <li><a target="_blank" href="https://www.instagram.com/indosaku/"><img src="assets/images/logo-ig.svg" /></i></a></li>
+				  <li><a target="_blank" href="https://www.tiktok.com/@indosaku.id"><img src="assets/images/logo-tt.svg" /></a></li>
+                <li><a target="_blank" href="https://www.facebook.com/indosakuofficial"><img src="assets/images/logo-fb.svg" /></a></li>
+                <li><a target="_blank" href="https://x.com/indosaku_id"><img src="assets/images/logo-x.svg" /></a></li>
+              </ul>
+            <a  target="_blank"  href="https://play.google.com/store/apps/details?id=com.indosk.sensid">
+              <img href="" src="assets/images/gplay.svg" alt="" style="max-width: 50%;">
+
+            </a>
+            <a  target="_blank"  href="https://apps.apple.com/id/app/indosaku/id1619439034">
+              <!-- <img href="" src="./assets/images/IOS.jpg" alt="" style="max-width: 50%;border-radius:5px;border:1px solid #ccc;padding:0px 0;"> -->
+            </a>
+          </div>
+        </div>
+        <!-- <div class="row">
+          <div class="col-lg-3">
+            <div class="community footer-item">
+              <h4>Anggota dari  :</h4>
+              <ul>
+                <li>
+                  <a target="_blank" href="https://www.afpi.or.id/profilemember/Indosaku#">
+                    <img src="assets/images/Logo-AFPI.svg" alt="" style="max-width: 90% ; margin-left: -10%;">
+                  </a>
+                </li>
+                <li>
+                  <a target="_blank" href="">
+                    <img src="assets/images/Aftech-Logo.png" alt="" style="max-width: 90% ; margin-left: -10%;">
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="community footer-item">
+              <h4>Telah Berizin dan Diawasi Oleh:</h4>
+              <ul>
+                <li>
+                <a target="_blank" href="https://www.ojk.go.id/id/kanal/iknb/financial-technology/Pages/Penyelenggara-Fintech-Lending-Terdaftar-dan-Berizin-di-OJK-per-6-Oktober-2021.aspx">        
+                  
+                  <img src="assets/images/Logo-OJK.svg" alt="" style="max-width: 35%;">
+                                
+                </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-3">
+            <div class="community footer-item">
+              <ul>
+                <li><br><br>
+                  <a target="_blank" href="https://www.cbqaglobal.com/validation/company/pt-sens-teknologi-indonesia-indosaku/">
+                    <img src="assets/images/ISO-KAN.svg" alt="" style="max-width: 60%;">
+                  </a>
+                  
+                  
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div> -->
+      <div class="row">
+          <div class="col-lg-4 col-md-4 col-12 wow fadeInUp" data-wow-delay=".4s">
+            <!-- Start Single Service -->
+            <div class="single-service one" style="height: 250px;">
+             
+              <ul class="text-center">
+                <li>
+                  <a target="_blank" href="https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Documents/Daftar%20Penyelenggara%20Fintech%20Lending%2010%20Maret%202025.pdf">        
+                    <img src="assets/images/logo-ojk.png" alt="" class="img-fluid">              
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <!-- End Single Service -->
+          </div>
+          <div class="col-lg-4 col-md-4 col-12 wow fadeInUp" data-wow-delay=".4s">
+            <!-- Start Single Service -->
+            <div class="single-service one" style="height: 250px;">
+              
+              <ul class="text-center">
+                <li>
+                  <a target="_blank" href="https://www.afpi.or.id/profilemember/Indosaku#">
+                    <img src="assets/images/logo-afpi.png" alt="" class="img-fluid" >
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <!-- End Single Service -->
+          </div>
+          <div class="col-lg-4 col-md-4 col-12 wow fadeInUp" data-wow-delay=".4s">
+            <!-- Start Single Service -->
+            <div class="single-service one" style="height: 250px;">
+             
+              <ul class="text-center">
+                <li>
+                  <a target="_blank" href="https://fintech.id/id/member/detail/494">
+                    <img src="assets/images/logo-aftech.png" alt="" class="img-fluid" >
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <!-- End Single Service -->
+          </div>
+          <div class="col-lg-4 col-md-4 col-12 wow fadeInUp" data-wow-delay=".4s">
+            <!-- Start Single Service -->
+            <div class="single-service one" style="height: 250px;">
+            
+              <ul class="text-center">
+                <li>
+                  <a target="_blank" href="https://www.cbqaglobal.com/validation/company/pt-sens-teknologi-indonesia-indosaku/">
+                    <img src="assets/images/logo-iso.png" alt="" class="img-fluid">
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <!-- End Single Service -->
+          </div>
+          <div class="col-lg-4 col-md-4 col-12 wow fadeInUp" data-wow-delay=".4s">
+            <!-- Start Single Service -->
+            <div class="single-service one" style="height: 250px;">
+             
+              <ul class="text-center">
+                <li>
+                  <a target="_blank" href="https://pse.komdigi.go.id/pse">
+                    <img src="assets/images/logo-komdigi.png" alt="" class="img-fluid" >
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <!-- End Single Service -->
+          </div>
+          <div class="col-lg-4 col-md-4 col-12 wow fadeInUp" data-wow-delay=".4s">
+            <!-- Start Single Service -->
+            <div class="single-service one" style="height: 250px;">
+             
+              <ul class="text-center">
+                <li>
+                  <a target="_blank" href="https://lapssjk.id/daftar-anggota/">
+                    <img src="assets/images/logo-laps.png" alt="" class="img-fluid" >
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <!-- End Single Service -->
+          </div>
+      </div>
+
+    </div>
+    <br><br> <br>
+
+  </footer>
+  <section id="about" class="about">
+    <div class="container-fluid p-3 mb-5 bg-light text-dark">
+    <div class="container " >
+      
+      <br>
+      <div class="section-heading" >
+        <br><br>
+
+        <h2><span>Disclaimer</span></h2>  
+        <br>
+      </div>
+
+      <div class="row content">        
+
+          <div class="col-lg-6 pt-4 pt-lg-0">
+            <p style="font-size: 10px; ">
+            1.  Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi 
+            Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut 
+            ditanggung sepenuhnya oleh masing-masing pihak.
+            </p>
+            <p style="font-size: 10px;">
+              2.  Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas
+              negara yang bertanggung jawab atas risiko gagal bayar ini.
+            </p>
+            <p style="font-size: 10px;">
+              3.  Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima
+              Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna 
+              ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), 
+              perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik 
+              Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan
+              Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+
+            </p>
+            <p style="font-size: 10px;">
+              4.  Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak
+              menggunakan layanan ini.
+            </p>
+            <p style="font-size: 10px;">
+              5.  Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan
+              dalam melunasi pinjaman.
+            </p>
+
+          </div>
+        <div class="col-lg-6 pt-4 pt-lg-0">
+          <p style="font-size: 10px;">
+            6.  Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+          </p>
+          <p style="font-size: 10px;">
+            7.  Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman
+            atau Penerima Pinjaman.
+          </p>
+          <p style="font-size: 10px;">
+            8.  Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau
+            ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau
+            kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan
+            antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+          </p>
+          <p style="font-size: 10px;">
+            9.  Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara
+            atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui
+            escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan
+            Nomor 10/POJK.01/2022 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran
+            atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh
+            Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna
+            sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita
+            kerugian menurut Kitab Undang-Undang Hukum Perdata.
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+  
+
+  </section>
+	
+
+
+  <div class="container">
+    <div class="copyright" style="margin-top: -7%;">
+      &copy; Copyright <strong><span>Indosaku </span></strong>- All Rights Reserved
+    </div>
+  </div>
+
+  
+
+  
+
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/owl-carousel.js"></script>
+  <script src="assets/js/animation.js"></script>
+  <script src="assets/js/imagesloaded.js"></script>
+  <script src="assets/js/custom.js"></script>
+  <script src="./assets/js/app.js?v=1.1" defer></script>
+
+  <script>
+  // Acc
+    $(document).on("click", ".naccs .menu div", function() {
+      var numberIndex = $(this).index();
+
+      if (!$(this).is("active")) {
+          $(".naccs .menu div").removeClass("active");
+          $(".naccs ul li").removeClass("active");
+
+          $(this).addClass("active");
+          $(".naccs ul").find("li:eq(" + numberIndex + ")").addClass("active");
+
+          var listItemHeight = $(".naccs ul")
+            .find("li:eq(" + numberIndex + ")")
+            .innerHeight();
+          $(".naccs ul").height(listItemHeight + "px");
+        }
+    });
+
+    $(document).on("click", "#close-notify", function() {
+      $( "#notify" ).remove();
+      $("#navbar-mr").css("margin-top", 0)
+    });
+  </script>
+  <script>
+    $(document).ready(function() {
+		
+		var modalPeringatan = $('#modalPeringatan');
+        var modal = $('#myModal');
+        var btn = $('#openModalBtn');
+        var span = $('.close');
+		
+		modalPeringatan.show();
+
+        btn.on('click', function() {
+            modal.show();
+        });
+
+        span.on('click', function() {
+            modal.hide();
+			modalPeringatan.hide();
+        });
+
+        $(window).on('click', function(event) {
+            if ($(event.target).is(modal)) {
+                modal.hide();
+            }
+        });
+    });
+</script>
+</body>
+</html>

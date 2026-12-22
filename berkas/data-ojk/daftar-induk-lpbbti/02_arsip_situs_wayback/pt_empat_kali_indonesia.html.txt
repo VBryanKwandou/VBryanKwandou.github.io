@@ -1,0 +1,1127 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" >
+
+	<title>EmpatKali | Bayar Belakangan, Bunga 0%</title>
+	<link type="image/png" rel="icon" href="https://images.empatkali.co.id/favicon.png">
+
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"
+  		integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A=="
+  		crossorigin=""/>
+
+	<script>
+	(function() {
+	    // Boomerang Loader Snippet version 14
+	    if (window.BOOMR && (window.BOOMR.version || window.BOOMR.snippetExecuted)) {
+	        return;
+	    }
+
+	    window.BOOMR = window.BOOMR || {};
+	    window.BOOMR.snippetStart = new Date().getTime();
+	    window.BOOMR.snippetExecuted = true;
+	    window.BOOMR.snippetVersion = 14;
+
+	    window.BOOMR.url = "https://c.go-mpulse.net/boomerang/" +
+	      "8LUKS-8E27E-58W9D-V6YWA-7QB3A";
+
+	    var // document.currentScript is supported in all browsers other than IE
+	        where = document.currentScript || document.getElementsByTagName("script")[0],
+	        // Parent element of the script we inject
+	        parentNode = where.parentNode,
+	        // Whether or not Preload method has worked
+	        promoted = false,
+	        // How long to wait for Preload to work before falling back to iframe method
+	        LOADER_TIMEOUT = 3000;
+
+	    // Tells the browser to execute the Preloaded script by adding it to the DOM
+	    function promote() {
+	        if (promoted) {
+	            return;
+	        }
+
+	        var script = document.createElement("script");
+	        script.id = "boomr-scr-as";
+	        script.src = window.BOOMR.url;
+
+	        // Not really needed since dynamic scripts are async by default and the script is already in cache at this point,
+	        // but some naive parsers will see a missing async attribute and think we're not async
+	        script.async = true;
+
+	        parentNode.appendChild(script);
+
+	        promoted = true;
+	    }
+
+	    // Non-blocking iframe loader (fallback for non-Preload scenarios) for all recent browsers.
+	    // For IE 6/7, falls back to dynamic script node.
+	    function iframeLoader(wasFallback) {
+	        promoted = true;
+
+	        var dom, doc = document, bootstrap, iframe, iframeStyle, win = window;
+
+	        window.BOOMR.snippetMethod = wasFallback ? "if" : "i";
+
+	        // Adds Boomerang within the iframe
+	        bootstrap = function(parent, scriptId) {
+	            var script = doc.createElement("script");
+	            script.id = scriptId || "boomr-if-as";
+	            script.src = window.BOOMR.url;
+
+	            BOOMR_lstart = new Date().getTime();
+
+	            parent = parent || doc.body;
+	            parent.appendChild(script);
+	        };
+
+	        // For IE 6/7, we'll just load the script in the current frame, as those browsers don't support 'about:blank'
+	        // for an iframe src (it triggers warnings on secure sites).  This means loading on IE 6/7 may cause SPoF.
+	        if (!window.addEventListener && window.attachEvent && navigator.userAgent.match(/MSIE [67]\./)) {
+	            window.BOOMR.snippetMethod = "s";
+
+	            bootstrap(parentNode, "boomr-async");
+	            return;
+	        }
+
+	        // The rest of this function is IE8+ and other browsers that don't support Preload hints but will work with CSP & iframes
+	        iframe = document.createElement("IFRAME");
+
+	        // An empty frame
+	        iframe.src = "about:blank";
+
+	        // We set title and role appropriately to play nicely with screen readers and other assistive technologies
+	        iframe.title = "";
+	        iframe.role = "presentation";
+
+	        // Ensure we're not loaded lazily
+	        iframe.loading = "eager";
+
+	        // Hide the iframe
+	        iframeStyle = (iframe.frameElement || iframe).style;
+	        iframeStyle.width = 0;
+	        iframeStyle.height = 0;
+	        iframeStyle.border = 0;
+	        iframeStyle.display = "none";
+
+	        // Append to the end of the current block
+	        parentNode.appendChild(iframe);
+
+	        // Try to get the iframe's document object
+	        try {
+	            win = iframe.contentWindow;
+	            doc = win.document.open();
+	        }
+	        catch (e) {
+	            // document.domain has been changed and we're on an old version of IE, so we got an access denied.
+	            // Note: the only browsers that have this problem also do not have CSP support.
+
+	            // Get document.domain of the parent window
+	            dom = document.domain;
+
+	            // Set the src of the iframe to a JavaScript URL that will immediately set its document.domain to match the parent.
+	            // This lets us access the iframe document long enough to inject our script.
+	            // Our script may need to do more domain massaging later.
+	            iframe.src = "javascript:var d=document.open();d.domain='" + dom + "';void 0;";
+	            win = iframe.contentWindow;
+
+	            doc = win.document.open();
+	        }
+
+	        if (dom) {
+	            // Unsafe version for IE8 compatibility. If document.domain has changed, we can't use win, but we can use doc.
+	            doc._boomrl = function() {
+	                this.domain = dom;
+	                bootstrap();
+	            };
+
+	            // Run our function at load.
+	            // Split the string so HTML code injectors don't get confused and add code here.
+	            doc.write("<bo" + "dy onload='document._boomrl();'>");
+	        }
+	        else {
+	            // document.domain hasn't changed, regular method should be OK
+	            win._boomrl = function() {
+	                bootstrap();
+	            };
+
+	            if (win.addEventListener) {
+	                win.addEventListener("load", win._boomrl, false);
+	            }
+	            else if (win.attachEvent) {
+	                win.attachEvent("onload", win._boomrl);
+	            }
+	        }
+
+	        // Finish the document
+	        doc.close();
+	    }
+
+	    // See if Preload is supported or not
+	    var link = document.createElement("link");
+
+	    if (link.relList &&
+	        typeof link.relList.supports === "function" &&
+	        link.relList.supports("preload") &&
+	        ("as" in link)) {
+	        window.BOOMR.snippetMethod = "p";
+
+	        // Set attributes to trigger a Preload
+	        link.href = window.BOOMR.url;
+	        link.rel  = "preload";
+	        link.as   = "script";
+
+	        // Add our script tag if successful, fallback to iframe if not
+	        link.addEventListener("load", promote);
+	        link.addEventListener("error", function() {
+	            iframeLoader(true);
+	        });
+
+	        // Have a fallback in case Preload does nothing or is slow
+	        setTimeout(function() {
+	            if (!promoted) {
+	                iframeLoader(true);
+	            }
+	        }, LOADER_TIMEOUT);
+
+	        // Note the timestamp we started trying to Preload
+	        BOOMR_lstart = new Date().getTime();
+
+	        // Append our link tag
+	        parentNode.appendChild(link);
+	    }
+	    else {
+	        // No Preload support, use iframe loader
+	        iframeLoader(false);
+	    }
+
+	    // Save when the onload event happened, in case this is a non-NavigationTiming browser
+	    function boomerangSaveLoadTime(e) {
+	        window.BOOMR_onload = (e && e.timeStamp) || new Date().getTime();
+	    }
+
+	    if (window.addEventListener) {
+	        window.addEventListener("load", boomerangSaveLoadTime, false);
+	    }
+	    else if (window.attachEvent) {
+	        window.attachEvent("onload", boomerangSaveLoadTime);
+	    }
+	})();
+	</script>     		
+
+  	<style>
+  		#menu-toggle:checked + #c4x-menu {
+  			display: block;
+  		}
+  	</style>
+
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v16.2 - https://yoast.com/wordpress/plugins/seo/ -->
+	<meta name="description" content="Bayar Belakangan, Bunga 0%" />
+	<link rel="canonical" href="https://www.empatkali.co.id/" />
+	<link rel="next" href="https://www.empatkali.co.id/page/2/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="EmpatKali - Bayar Belakangan, Bunga 0%" />
+	<meta property="og:description" content="Bayar Belakangan, Bunga 0%" />
+	<meta property="og:url" content="https://www.empatkali.co.id/" />
+	<meta property="og:site_name" content="EmpatKali" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@empatkali_ID" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.empatkali.co.id/#organization","name":"EmpatKali","url":"https://www.empatkali.co.id/","sameAs":["https://www.facebook.com/empatkali.co.id","https://www.instagram.com/empatkali.id/","https://www.youtube.com/channel/UCMBhcYeYknQv6XxxbRQsx_g","https://twitter.com/empatkali_ID"],"logo":{"@type":"ImageObject","@id":"https://www.empatkali.co.id/#logo","inLanguage":"en-US","url":"https://www.empatkali.co.id/wp-content/uploads/2021/01/empatkali-logo.png","contentUrl":"https://www.empatkali.co.id/wp-content/uploads/2021/01/empatkali-logo.png","width":328,"height":70,"caption":"EmpatKali"},"image":{"@id":"https://www.empatkali.co.id/#logo"}},{"@type":"WebSite","@id":"https://www.empatkali.co.id/#website","url":"https://www.empatkali.co.id/","name":"EmpatKali","description":"Bayar Belakangan, Bunga 0%","publisher":{"@id":"https://www.empatkali.co.id/#organization"},"potentialAction":[{"@type":"SearchAction","target":"https://www.empatkali.co.id/?s={search_term_string}","query-input":"required name=search_term_string"}],"inLanguage":"en-US"},{"@type":"CollectionPage","@id":"https://www.empatkali.co.id/#webpage","url":"https://www.empatkali.co.id/","name":"EmpatKali - Bayar Belakangan, Bunga 0%","isPartOf":{"@id":"https://www.empatkali.co.id/#website"},"about":{"@id":"https://www.empatkali.co.id/#organization"},"description":"Bayar Belakangan, Bunga 0%","breadcrumb":{"@id":"https://www.empatkali.co.id/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://www.empatkali.co.id/"]}]},{"@type":"BreadcrumbList","@id":"https://www.empatkali.co.id/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.empatkali.co.id/#webpage"}}]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link href="https://unpkg.com" rel="preconnect"><link href="https://www.googletagmanager.com" rel="preconnect"><link href="https://cdn.moengage.com" rel="preconnect"><link href="https://connect.facebook.net" rel="preconnect"><link href="https://images.empatkali.co.id" rel="preconnect"><link href="https://www.google-analytics.com" rel="preconnect"><link href="https://www.googleadservices.com" rel="preconnect"><link href="https://googleads.g.doubleclick.net" rel="preconnect"><link href="https://www.google.com" rel="preconnect"><link href="https://www.google.com.ph" rel="preconnect"><link href="https://empatkali.co.id/wp-content/themes/empatkali/assets/fonts/montserrat-bold.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="https://empatkali.co.id/wp-content/themes/empatkali/assets/fonts/montserrat-regular.woff2" rel="preload" as="font" type="font/woff" crossorigin><link href="https://empatkali.co.id/wp-content/themes/empatkali/assets/fonts/montserrat-ultralight.woff2" rel="preload" as="font" type="font/woff" crossorigin><link rel='stylesheet' id='fontawesome-styles-css'  href='https://www.empatkali.co.id/wp-content/themes/empatkali/node_modules/@fortawesome/fontawesome-free/css/all.css' type='text/css' media='all' />
+<link rel='stylesheet' id='empatkali-styles-css'  href='https://www.empatkali.co.id/wp-content/themes/empatkali/assets/css/app.css' type='text/css' media='all' />
+<link rel="https://api.w.org/" href="https://www.empatkali.co.id/wp-json/" /><!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NQHMD6L');</script>
+<!-- End Google Tag Manager -->		<script>
+			document.documentElement.className = document.documentElement.className.replace( 'no-js', 'js' );
+		</script>
+				<style>
+			.no-js img.lazyload { display: none; }
+			figure.wp-block-image img.lazyloading { min-width: 150px; }
+							.lazyload, .lazyloading { opacity: 0; }
+				.lazyloaded {
+					opacity: 1;
+					transition: opacity 400ms;
+					transition-delay: 0ms;
+				}
+					</style>
+		
+</head>
+
+<body data-rsssl=1 class="bg-white text-c-38424b" class="home blog">
+
+<header class="header bg-white fixed w-full text-gray-500" style="--bg-opacity: 0.95;">
+	<div class="lg:w-10/12 md:w-10/12 w-11/12 mx-auto flex lg:flex-row md:flex-row flex-col justify-between lg:py-0 md:py-0 py-5 relative">
+		<div class="flex lg:flex-row md:flex-row flex-col items-center lg:justify-start md:justify-start justify-center lg:py-3 md:py-3 py-0">
+			<a href="https://www.empatkali.co.id">
+				<img   alt="" data-src="https://www.empatkali.co.id/wp-content/themes/empatkali/assets/images/empatkali-logo.png" class="w-40 lg:mb-0 md:mb-0 mb-4 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://www.empatkali.co.id/wp-content/themes/empatkali/assets/images/empatkali-logo.png" class="w-40 lg:mb-0 md:mb-0 mb-4" alt=""></noscript>
+			</a>
+			<div class="inline-flex items-center lg:border-l md:border-l border-0 border-gray-500 py-3 lg:pl-5 md:pl-5 pl-0 lg:ml-5 md:ml-5 ml-0 lg:mb-0 md:mb-0 mb-3">
+				<img   alt="" data-src="https://images.empatkali.co.id/ojk-gray.png" class="w-48 -mt-2 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/ojk-gray.png" class="w-48 -mt-2" alt=""></noscript>
+                                <span class="border-2 border-c-primary text-xs px-1 ml-4 mt-1 text-gray-700 font-semibold">TKB90: 98.73%</span>
+			</div>
+		</div>
+
+		<label for="menu-toggle" class="cursor-pointer lg:hidden block absolute top-0 mt-6">
+			<svg class="fill-current text-gray-900" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><title>menu</title><path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z"></path></svg>
+		</label>
+		<input class="hidden" type="checkbox" id="menu-toggle" />
+
+		<div class="hidden lg:flex md:flex lg:mb-0 md:mb-0 mb-5" id="c4x-menu">
+		<div class="menu-main-nav-container"><ul id="menu-main-nav" class="menu"><li id="menu-item-1014" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1014"><a href="https://empatkali.co.id/">Home</a></li>
+<li id="menu-item-1018" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1018"><a href="https://www.empatkali.co.id/merchant/">For Merchant</a></li>
+<li id="menu-item-1019" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1019"><a href="https://www.empatkali.co.id/partnership/">Partnership</a></li>
+<li id="menu-item-1017" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1017"><a href="https://www.empatkali.co.id/about/">About</a></li>
+<li id="menu-item-1016" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1016"><a href="https://www.empatkali.co.id/blog/">Blog</a></li>
+<li id="menu-item-1015" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1015"><a href="https://www.empatkali.co.id/faq/">FAQ</a></li>
+</ul></div>		</div>
+	</div>
+
+	<div class="c-download bg-white px-4 pt-2 lg:hidden md:hidden block">
+		<img src="https://view.adjust.com/impression/1ar4n2t?label=Web_Sticky_Download_Label&engagement_type=fallback_click&redirect_android=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Did.empatkali&redirect_ios=https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fempatkali%2Fid1440454442" alt="">
+		<label class="text-black block mb-1 text-xs">Belum punya aplikasi EmpatKali?</label>
+		<div class="flex justify-between items-center pb-2">
+			<div class="flex items-center">
+				<a href="https://app.adjust.com/1ar4n2t?label=Web_Sticky_Download_Label&engagement_type=fallback_click&redirect_android=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Did.empatkali&redirect_ios=https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fempatkali%2Fid1440454442" target="_blank" class="mr-2">
+					<img  alt=""  data-src="https://images.empatkali.co.id/download-istore.png" class="h-10 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/download-istore.png" alt="" class="h-10"></noscript>
+				</a>
+				<a href="https://app.adjust.com/1ar4n2t?label=Web_Sticky_Download_Label&engagement_type=fallback_click&redirect_android=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Did.empatkali&redirect_ios=https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fempatkali%2Fid1440454442" target="_blank">
+					<img  alt=""  data-src="https://images.empatkali.co.id/download-play-store.png" class="h-10 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/download-play-store.png" alt="" class="h-10"></noscript>
+				</a>
+			</div>
+			<a href="#" class="text-black text-2xl border-2 border-black inline-block w-5 h-5 flex items-center justify-center rounded-full close">&times;</a>
+		</div>
+	</div>
+</header>
+
+<section class="pt-20 bg-c-primary text-white c4x-slide-container relative overflow-hidden">
+
+	<!-- =================================== Slider =================================== -->
+	<div class="bg-c-primary c4x-slides h-full hidden bg-cover fade" onclick="window.open('https://www.empatkali.co.id/2021/04/14/ramadan-empatkali/')">
+		<div class="xl:w-10/12 lg:w-10/12 md:w-11/12 w-11/12 mx-auto flex flex-col md:items-center items-start justify-start z-10 lg:pt-0 md:pt-12">
+			<div class="w-full flex md:flex-row flex-col">
+				<div class="border-frame-img md:w-5/12 w-full">
+					<img  alt=""  data-src="https://empatkali.co.id/wp-content/uploads/2021/03/EmpatKali_Logo-only_white.png" class="lg:w-5/12 md:w-3/6 w-2/6 md:my-3 mt-5 mb-16 lg:mt-8 md:mx-0 mx-auto lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/03/EmpatKali_Logo-only_white.png" alt="" class="lg:w-5/12 md:w-3/6 w-2/6 md:my-3 mt-5 mb-16 lg:mt-8 md:mx-0 mx-auto"></noscript>
+				</div>
+				<div class="md:w-7/12 md:block hidden"></div>
+			</div>
+			<div class="w-full flex md:flex-row flex-col">
+				<div class="md:w-5/12 md:block hidden"></div>
+				<div class="md:w-7/12 w-full text-center text-black relative">
+					
+					<p class="lg:mt-12 md:mt-5 lg:text-2xl md:text-lg text-sm md:leading-none leading-tight"><b class="font-bold">Belanja</b> Sekarang!</p>
+					<p class="lg:text-5.5xl md:text-4xl text-3xl md:leading-none leading-tight font-bold">Bayar Nanti</p>
+					<p class="lg:text-4xl md:text-2xl text-2xl md:leading-none leading-tight mb-4">Setelah <b class="font-bold">Lebaran</b></p>
+					<div class="frame-border-img xl:-mt-8"></div>
+				</div>
+			</div>
+			<div class="w-full flex md:flex-row flex-col">
+				<div class="md:w-5/12 w-full md:h-auto h-32 relative" style="z-index: -2;">
+					<div class="w-full md:absolute md:mt-10 md:hidden">
+						<img  alt=""  data-src="https://www.empatkali.co.id/wp-content/uploads/2021/04/OBJECT-1.png" class="w-full mx-auto lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://www.empatkali.co.id/wp-content/uploads/2021/04/OBJECT-1.png" alt="" class="w-full mx-auto"></noscript>
+					</div>
+				</div>
+				<div class="disc-div md:w-7/12 w-full z-50 relative">
+					<img  alt=""  data-src="https://www.empatkali.co.id/wp-content/uploads/2021/04/DISC.png" class="w-10/12 z-50 lg:mt-12 mt-8 mb-4 mx-auto lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://www.empatkali.co.id/wp-content/uploads/2021/04/DISC.png" alt="" class="w-10/12 z-50 lg:mt-12 mt-8 mb-4 mx-auto"></noscript>
+				</div>
+			</div>
+
+			<div class="w-full flex md:flex-row-reverse flex-col">
+				<div class="disc-div md:w-7/12 w-10/12 mx-auto flex flex-col">
+					<div class="md:w-10/12 mx-auto w-full">
+						<img  alt=""  data-src="https://www.empatkali.co.id/wp-content/uploads/2021/04/CORE-PROP.png" class="w-full mx-auto lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://www.empatkali.co.id/wp-content/uploads/2021/04/CORE-PROP.png" alt="" class="w-full mx-auto"></noscript>
+					</div>
+					<div class="md:w-10/12 mx-auto w-full flex md:text-xxs text-mob-xxs text-black py-4">
+						<div class="w-2/3">
+							<p><b class="font-semibold">*Syarat & Ketentuan Berlaku</b></p>
+							<p>info promo lebih lanjut, lihat di aplikasi empatkali.</p>
+						</div>
+						<div class="w-1/3 text-right">
+							<p><b>Periode promo:</b></p>
+							<p>15 April - 15 Mei 2021</p>
+						</div>
+					</div>
+				</div>
+				<div class="md:w-5/12 w-10/12 mx-auto flex items-center md:flex-col flex-row">
+					<div class="md:w-11/12 md:mx-auto w-9/12">
+						<div class="w-full rounded-md bg-c-b0fce2 flex items-center px-1 py-2 text-black">
+							<div class="lg:w-2/12 w-3/12 text-right lg:text-sm text-xsm">
+								<p class="leading-none">REDEEM<br>VOUCHER<br>CODE</p>
+							</div>
+							<div class="lg:w-10/12 w-9/12">
+								<p class="lg:text-5xl text-2xl px-1 md:text-center"><b>RAMADAN4X</b></p>
+							</div>
+						</div>
+					</div>
+
+					<div class="md:w-full w-3/12 text-center pl-1 md:mt-4">
+						<a href="https://apps.apple.com/us/app/empatkali/id1440454442" target="_blank" class="lg:w-32 md:w-24 w-full md:mb-0 mb-1 md:inline-block block">
+							<img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" alt=""></noscript></noscript></noscript>
+						</a>
+						<a href="https://play.google.com/store/apps/details?id=id.empatkali" target="_blank" class="lg:w-32 md:w-24 w-full md:inline-block block">
+							<img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" alt=""></noscript></noscript></noscript>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- =================================== ./ Slider =================================== -->
+
+	<!-- =================================== Slider =================================== -->
+	<div class="bg-c-primary c4x-slides h-full hidden bg-cover fade">
+		<div class="w-10/12 mx-auto flex flex-col items-center justify-center">
+			<div class="w-full flex md:flex-row flex-col">
+				<div class="md:w-3/6 w-full xl:pl-3 md:text-left text-center">
+					<img  alt=""  data-src="https://empatkali.co.id/wp-content/uploads/2021/03/EmpatKali_Logo-only_white.png" class="md:w-5/12 w-2/4 md:mt-4 mb-5 md:ml-0 mx-auto lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/03/EmpatKali_Logo-only_white.png" alt="" class="md:w-5/12 w-2/4 md:mt-4 mb-5 md:ml-0 mx-auto"></noscript>
+					<h4 class="md:text-4xl text-3xl leading-snug md:mb-2 mb-6">Indonesia's only <span class="md:lowercase md:inline block uppercase font-bold">free to use</span> instalment solution</h4>
+				</div>
+				<div class="md:w-3/6 w-full relative">
+					<div class="w-full md:absolute md:mt-10">
+						<img  alt=""  data-src="https://empatkali.co.id/wp-content/uploads/2021/03/biweekly.png" class="3xl:w-5/12 2xl:w-6/12 xl:w-3/5 lg:w-3/4 md:w-auto w-9/12 mx-auto lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/03/biweekly.png" alt="" class="3xl:w-5/12 2xl:w-6/12 xl:w-3/5 lg:w-3/4 md:w-auto w-9/12 mx-auto"></noscript>
+					</div>
+				</div>
+			</div>
+
+			<div class="w-full flex flex-row items-center">
+				<div class="md:w-3/6 w-full pt-8 2xl:pb-10 md:pb-4">
+					<img  alt=""  data-src="https://empatkali.co.id/wp-content/uploads/2021/03/keuntungan-2.png" class="2xl:w-8/12 md:w-10/12 w-full md:mx-0 mx-auto lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/03/keuntungan-2.png" alt="" class="2xl:w-8/12 md:w-10/12 w-full md:mx-0 mx-auto"></noscript>
+
+					<p class="text-xxxs mt-4 mb-0 text-center md:hidden">*Bebas biaya admin <span class="font-thin">khusus cicilan</span> biweekly<span class="font-thin">/ per 2 minggu<span></p>	
+				</div>
+				<div class="w-3/6 md:block hidden"></div>
+			</div>
+
+			<div class="w-full flex md:flex-row flex-col-reverse items-center md:pt-4">
+				<div class="md:w-3/6 w-4/6 flex md:flex-row flex-col items-center">
+					<div class="xl:w-5/12 md:w-7/12 w-full flex items-center">
+						<a href="https://play.google.com/store/apps/details?id=id.empatkali" target="_blank" class="md:mr-3 mr-1 flex-1">
+							<img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" alt=""></noscript></noscript></noscript>
+						</a>
+						<a href="https://apps.apple.com/us/app/empatkali/id1440454442" target="_blank" class="md:ml-3 ml-1 flex-1">
+							<img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" alt=""></noscript></noscript></noscript>
+						</a>
+					</div>
+
+					<div class="xl:w-3/6 md:w-5/12 w-full items-center">
+						<img   alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/ojk.png" class="xl:w-2/5 w-3/5 md:ml-8 md:mt-0 mt-2 mx-auto lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/ojk.png" class="xl:w-2/5 w-3/5 md:ml-8 md:mt-0 mt-2 mx-auto" alt=""></noscript>
+					</div>
+				</div>
+				<div class="md:w-3/6 w-4/6 text-center">
+					<a href="https://empatkali.co.id/2019/07/28/cicilan-tanpa-bunga-empatkali/" class="bg-c-fbe521 text-gray-800 py-2 px-6 inline-block lg:text-2xl md:text-xl text-xs font-semibold uppercase my-4 md:ml-10 md:w-auto w-full">Buy Now, Pay Later</a>
+				</div>
+			</div>
+
+			<div class="text-left w-full md:block hidden">
+				<p class="text-xs my-4">*Bebas biaya admin <span class="font-thin">khusus cicilan</span> biweekly<span class="font-thin">/ per 2 minggu<span></p>	
+			</div>
+		</div>
+	</div>
+	<!-- =================================== ./ Slider =================================== -->
+
+	<!-- =================================== Slider =================================== -->
+	<div class="bg-c-primary c4x-slides h-full hidden bg-cover fade">
+		<div class="lg:w-8/12 md:w-8/12 w-11/12 mx-auto flex items-center justify-end">
+			<div class="lg:w-1/2 md:w-1/2 w-full flex flex-col lg:items-end md:items-end items-center">
+				<h4 class="lg:text-4xl md:text-4xl text-3xl leading-none mb-5">Sekarang Bayar</h4>
+				<img   alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/cicilan-x-empatkali.png" class="mb-5 lg:w-3/4 md:w-3/4 w-5/6 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/cicilan-x-empatkali.png" class="mb-5 lg:w-3/4 md:w-3/4 w-5/6" alt=""></noscript>
+				<img   alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/makin-mudah-pakai-gopay.png" class="mb-5 w-5/6 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/makin-mudah-pakai-gopay.png" class="mb-5 w-5/6" alt=""></noscript>
+				<img   alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/keuntungan-1.png" class="mb-10 keuntungan-1 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/keuntungan-1.png" class="mb-10 keuntungan-1" alt=""></noscript>
+
+				<a href="https://empatkali.co.id/2021/02/23/empatkali-gopay-launch/" class="bg-c-fbe521 text-black text-lg py-1 px-10 inline-block rounded-lg lg:text-3xl md:text-3xl text-base font-semibold lg:mb-10 md:mb-10 mb-5">LEARN MORE</a>
+
+				<div class="flex lg:flex-row md:flex-row flex-col justify-end">
+					<div class="flex lg:w-1/2 md:w-1/2 w-full lg:justify-start md:justify-start justify-center lg:mb-0 md:mb-0 mb-2">
+						<a href="https://play.google.com/store/apps/details?id=id.empatkali" target="_blank" class="mr-2 lg:w-full md:w-full w-24">
+							<img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/download-play-store-en.png" alt=""></noscript></noscript></noscript>
+						</a>
+						<a href="https://apps.apple.com/us/app/empatkali/id1440454442" target="_blank" class=" lg:w-full md:w-full w-24">
+							<img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img  alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/download-app-store-en.png" alt=""></noscript></noscript></noscript>
+						</a>
+					</div>
+					<img   alt="" data-src="https://empatkali.co.id/wp-content/uploads/2021/02/ojk.png" class="lg:w-1/3 md:w-1/3 w-24 lg:ml-5 md:ml-5 mx-auto lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://empatkali.co.id/wp-content/uploads/2021/02/ojk.png" class="lg:w-1/3 md:w-1/3 w-24 lg:ml-5 md:ml-5 mx-auto" alt=""></noscript>
+				</div>
+
+			</div>
+		</div>
+	</div>
+	<!-- =================================== ./ Slider =================================== -->
+
+	<div class="absolute text-right inset-x-0 bottom-0 lg:mb-3 md:mb-3 mb-0 mr-3 z-50">
+		<span class="dot"></span>
+		<span class="dot"></span>
+		<span class="dot"></span>
+	</div>
+</section>
+
+
+<section class="bg-c-F3F3F3">
+	<div class="w-10/12 mx-auto text-center lg:py-20 md:py-20 py-16">
+		<h4 class="lg:w-8/12 md:w-8/12 w-full mx-auto text-3xl font-hairline lg:leading-none md:leading-none leading-tight mb-10 pb-5 border-b border-c-primary">KEUNTUNGAN PAKAI <strong class="font-bold">EMPATKALI</strong>?</h4>
+		<div class="flex lg:flex-row md:flex-row flex-col">
+			<figure class="lg:w-1/4 md:w-1/4 w-full lg:mb-0 md:mb-0 mb-10 px-5">
+				<img   alt="" data-src="https://images.empatkali.co.id/rebranding/pilih-barang-incaranmu.png" class="h-24 mx-auto mb-4 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/rebranding/pilih-barang-incaranmu.png" class="h-24 mx-auto mb-4" alt=""></noscript>
+				<h5 class="font-bold mb-1">Cari Barang Incaran</h5>
+				<p class="text-sm">Beli apapun yang kamu mau di merchant yang bekerja sama dengan kami.</p>
+			</figure>
+			<figure class="lg:w-1/4 md:w-1/4 w-full lg:mb-0 md:mb-0 mb-10 px-5">
+				<img   alt="" data-src="https://images.empatkali.co.id/rebranding/cicil-4x.png" class="h-24 mx-auto mb-4 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/rebranding/cicil-4x.png" class="h-24 mx-auto mb-4" alt=""></noscript>
+				<h5 class="font-bold mb-1">Cicil 4X</h5>
+				<p class="text-sm">Bayar 25% pertama saat checkout. Bayar 75% sisanya dalam tempo 42 hari atau 90 hari</p>
+			</figure>
+			<figure class="lg:w-1/4 md:w-1/4 w-full lg:mb-0 md:mb-0 mb-10 px-5">
+				<img   alt="" data-src="https://images.empatkali.co.id/rebranding/bunga-0-selamanya.png" class="h-24 mx-auto mb-4 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/rebranding/bunga-0-selamanya.png" class="h-24 mx-auto mb-4" alt=""></noscript>
+				<h5 class="font-bold mb-1">Bunga 0% Selamanya</h5>
+				<p class="text-sm">Bebas bunga untuk setiap transaksi</p>
+			</figure>
+			<figure class="lg:w-1/4 md:w-1/4 w-full lg:mb-0 md:mb-0 px-5">
+				<img   alt="" data-src="https://images.empatkali.co.id/rebranding/pengajuan-mudah.png" class="h-24 mx-auto mb-4 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/rebranding/pengajuan-mudah.png" class="h-24 mx-auto mb-4" alt=""></noscript>
+				<h5 class="font-bold mb-1">Pengajuan Mudah</h5>
+				<p class="text-sm">Gak perlu kartu kredit, cuma butuh 2 menit untuk mendaftar. Setelah terverifikasi, bisa langsung belanja!</p>
+			</figure>
+		</div>
+	</div>
+</section>
+
+
+<section>
+	<div class="w-10/12 mx-auto text-center lg:py-20 md:py-20 py-16">
+		<h4 class="lg:w-8/12 md:w-8/12 w-full mx-auto text-3xl font-hairline lg:leading-none md:leading-none leading-tight mb-10 pb-5 border-b border-c-primary">SEBELUM DAFTAR, PASTIKAN KAMU</h4>
+		<div class="flex lg:flex-row md:flex-row flex-col">
+			<div class="bg-c-primary lg:w-1/5 md:w-1/5 w-full lg:mb-0 md:mb-0 mb-5 flex flex-col justify-between border border-c-primary rounded-xl overflow-hidden mr-5">
+            	<svg class="h-20 mx-auto my-6" data-name="Berusia 21 tahun keatas pada saat mendaftar" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 115.43 115.43"><title>Berusia 21 tahun keatas pada saat mendaftar</title><path d="M75.22,392.95a57.72,57.72,0,1,1,57.72-57.72A57.78,57.78,0,0,1,75.22,392.95Zm0-110.43a52.72,52.72,0,1,0,52.72,52.72A52.78,52.78,0,0,0,75.22,282.51Z" transform="translate(-17.5 -277.51)" style="fill:#fff"/><path d="M57.85,327.39c0-2.39-1.93-3.78-5.17-3.78a13.17,13.17,0,0,0-8.28,3.66l-2-3.82a17.88,17.88,0,0,1,11-4.2c5.76,0,9.66,2.9,9.66,7.43,0,2.94-2.31,6.26-5.55,9.62l-8.07,8.15h15v4.45H42.89v-3.65l11.22-11.59C56.33,331.42,57.85,329.07,57.85,327.39Z" transform="translate(-17.5 -277.51)" style="fill:#fff"/><path d="M80.74,319.45V348.9h-5v-25H69.44v-4.45h11.3Z" transform="translate(-17.5 -277.51)" style="fill:#fff"/><path d="M108,332.69H98.88v9.12H95v-9.12H85.74v-4.12H95v-9.12h3.91v9.12H108v4.12Z" transform="translate(-17.5 -277.51)" style="fill:#fff"/><path d="M75.07,385.95a50.72,50.72,0,1,1,50.72-50.72A50.77,50.77,0,0,1,75.07,385.95Zm0-100.43a49.72,49.72,0,1,0,49.72,49.72A49.77,49.77,0,0,0,75.07,285.51Z" transform="translate(-17.5 -277.51)" style="fill:#fff"/></svg>
+              	<span class="bg-white block p-4 text-xs">Berusia 21 tahun keatas pada saat mendaftar</span>
+			</div>
+			<div class="bg-c-primary lg:w-1/5 md:w-1/5 w-full lg:mb-0 md:mb-0 mb-5 flex flex-col justify-between border border-c-primary rounded-xl overflow-hidden mr-5">
+				<svg class="h-20 mx-auto my-6" data-name="Memiliki pekerjaan penuh waktu (full-time job)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 115.43 90.54"><title>Memiliki pekerjaan penuh waktu (full-time job)</title><path d="M255.43,306.06H229v-7.61a7.51,7.51,0,0,0-7.5-7.5H188.91a7.51,7.51,0,0,0-7.5,7.5v7.61H155a7.51,7.51,0,0,0-7.5,7.5V374a7.51,7.51,0,0,0,7.5,7.5H255.43a7.51,7.51,0,0,0,7.5-7.5V313.56A7.51,7.51,0,0,0,255.43,306.06Zm-69-7.61a2.5,2.5,0,0,1,2.5-2.5h32.61a2.5,2.5,0,0,1,2.5,2.5v7.61H186.41v-7.61ZM155,311.06H255.43a2.5,2.5,0,0,1,2.5,2.5V329l-32.87,9.31h-7.88v-4.05a7.51,7.51,0,0,0-7.5-7.5h-9.11a7.51,7.51,0,0,0-7.5,7.5v4.05h-7.88L152.5,329V313.56A2.5,2.5,0,0,1,155,311.06Zm57.19,23.16v9.11a2.5,2.5,0,0,1-2.5,2.5h-9.11a2.5,2.5,0,0,1-2.5-2.5v-9.11a2.5,2.5,0,0,1,2.5-2.5h9.11A2.5,2.5,0,0,1,212.19,334.23Zm43.24,42.27H155a2.5,2.5,0,0,1-2.5-2.5V330l32.5,9.25h8.08v4.06a7.51,7.51,0,0,0,7.5,7.5h9.11a7.51,7.51,0,0,0,7.5-7.5v-4.05h8L257.93,330v44A2.5,2.5,0,0,1,255.43,376.5Z" transform="translate(-147.5 -290.96)" style="fill:#fff"/></svg>
+				<span class="bg-white block p-4 text-xs">Memiliki pekerjaan penuh waktu (full-time job)</span>
+			</div>
+			<div class="bg-c-primary lg:w-1/5 md:w-1/5 w-full lg:mb-0 md:mb-0 mb-5 flex flex-col justify-between border border-c-primary rounded-xl overflow-hidden mr-5">
+              <svg class="h-20 mx-auto my-6" data-name="Berpenghasilan tetap setiap bulannya" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 115.43 114.06"><title>Berpenghasilan tetap setiap bulannya</title><path d="M389,318.34L339.8,280.39a7.5,7.5,0,0,0-9.16,0l-49.17,37.95a7.5,7.5,0,0,0-4,6.61v60.43a7.51,7.51,0,0,0,7.5,7.5H385.43a7.51,7.51,0,0,0,7.5-7.5V325A7.51,7.51,0,0,0,389,318.34Zm-1,6.61v60.43a2.48,2.48,0,0,1-.38,1.32l-31.16-32.48h9.08l22.36-29.95A2.47,2.47,0,0,1,387.93,325Zm-42.86,28.27c-2.38-3.57-5.91-5.85-9.85-5.85s-7.47,2.27-9.85,5.85h-19.9l-9.31-12.47,0.36,0H374.3L365,353.22h-19.9ZM282.88,386.7a2.48,2.48,0,0,1-.38-1.32V325a2.47,2.47,0,0,1,.1-0.68L305,354.22H314ZM285,322.45H385.43a2.48,2.48,0,0,1,.91.18l0.93,0.72-3,4.08-87.95,8.3H292.4l-9.24-12.37,0.93-.72A2.48,2.48,0,0,1,285,322.45Zm93,13.27H349.52l30.68-2.89Zm-44.34-51.37a2.5,2.5,0,0,1,3.06,0l42.89,33.1H290.8ZM285,387.88a2.48,2.48,0,0,1-1.43-.46l31.86-33.21H355l31.86,33.21a2.48,2.48,0,0,1-1.43.46H285Z" transform="translate(-277.5 -278.83)" style="fill:#fff"/></svg>
+				<span class="bg-white block p-4 text-xs">Berpenghasilan tetap setiap bulannya</span>
+			</div>
+			<div class="bg-c-primary lg:w-1/5 md:w-1/5 w-full lg:mb-0 md:mb-0 mb-5 flex flex-col justify-between border border-c-primary rounded-xl overflow-hidden mr-5">
+				<img  alt="Mempunyai nomor KTP yang sah"  data-src="https://images.empatkali.co.id/rebranding/mempunyai-nomor-ktp-yang-sah.png" class="h-20 mx-auto my-6 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" /><noscript><img src="https://images.empatkali.co.id/rebranding/mempunyai-nomor-ktp-yang-sah.png" alt="Mempunyai nomor KTP yang sah" class="h-20 mx-auto my-6" /></noscript>
+				<span class="bg-white block p-4 text-xs">Mempunyai nomor KTP yang sah</span>
+			</div>
+			<div class="bg-c-primary lg:w-1/5 md:w-1/5 w-full flex flex-col justify-between border border-c-primary rounded-xl overflow-hidden">
+				<svg class="h-20 mx-auto my-6" data-name="Mempunyai kartu 3D Secured untuk transaksi online" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 89.56 115.3"><title>Mempunyai kartu 3D Secured untuk transaksi online</title><path d="M722.57,353.37c0-2.35-1.72-3.85-4.16-4.22l-0.77-.11,4.16-3.87v-2.33H711l0,3.1H717l-3.61,3.45v2.16H716c1.72,0,2.66.64,2.66,1.87s-0.95,1.92-2.64,1.92a5.76,5.76,0,0,1-4.14-1.92l-1.63,3.1a10.48,10.48,0,0,0,6.07,1.89C720.13,358.41,722.57,356.34,722.57,353.37Z" transform="translate(-680.44 -277.58)" style="fill:#fff"/><path d="M739.93,350.51c0-4.58-3.32-7.7-8.21-7.7h-6.65v15.42h6.49C736.56,358.24,739.93,355.11,739.93,350.51Zm-10.83-4.42h2.53a4.14,4.14,0,0,1,4.18,4.47c0,2.64-1.65,4.42-4,4.42H729.1v-8.89Z" transform="translate(-680.44 -277.58)" style="fill:#fff"/><path d="M703.22,366.5c0-.38.35-0.58,0.88-0.58a6.53,6.53,0,0,1,2.71.9l0.83-1.74a6.45,6.45,0,0,0-3.36-.95c-2,0-3.36,1-3.36,2.57,0,3,4.43,2.11,4.43,3.54,0,0.44-.41.68-1.06,0.68a5.37,5.37,0,0,1-3-1.27l-0.85,1.71a6.31,6.31,0,0,0,3.87,1.34c1.87,0,3.38-.88,3.38-2.59C707.65,367.09,703.22,367.89,703.22,366.5Z" transform="translate(-680.44 -277.58)" style="fill:#fff"/><polygon points="30.52 91.72 34.53 91.72 34.53 89.97 30.52 89.97 30.52 88.4 34.96 88.4 34.96 86.65 28.33 86.65 28.33 95.06 35.08 95.06 35.08 93.31 30.52 93.31 30.52 91.72" style="fill:#fff"/><path d="M720.86,370.78a2.38,2.38,0,0,1,0-4.75,2.86,2.86,0,0,1,2.09,1.1l1.27-1.52a4.83,4.83,0,0,0-3.39-1.44,4.29,4.29,0,1,0-.08,8.56,5,5,0,0,0,3.49-1.56l-1.28-1.38A3.12,3.12,0,0,1,720.86,370.78Z" transform="translate(-680.44 -277.58)" style="fill:#fff"/><path d="M730.58,369.11a1.59,1.59,0,0,1-1.64,1.75,1.64,1.64,0,0,1-1.71-1.75v-4.88H725v4.88c0,2.22,1.52,3.62,3.9,3.62s3.85-1.4,3.85-3.62v-4.88h-2.19v4.88Z" transform="translate(-680.44 -277.58)" style="fill:#fff"/><path d="M741.55,367.18c0-1.87-1.27-3-3.5-3h-3.78v8.41h2.2v-2.33h1.63l1.22,2.33h2.48L740,369.89A2.84,2.84,0,0,0,741.55,367.18Zm-3.49,1.38h-1.59V366h1.59a1.21,1.21,0,0,1,1.4,1.27A1.23,1.23,0,0,1,738.06,368.56Z" transform="translate(-680.44 -277.58)" style="fill:#fff"/><polygon points="64.71 91.72 68.72 91.72 68.72 89.97 64.71 89.97 64.71 88.4 69.15 88.4 69.15 86.65 62.52 86.65 62.52 95.06 69.27 95.06 69.27 93.31 64.71 93.31 64.71 91.72" style="fill:#fff"/><path d="M762.5,320.52h-8.72V306.13a28.56,28.56,0,0,0-57.11,0v14.39h-8.72a7.51,7.51,0,0,0-7.5,7.5v57.35a7.51,7.51,0,0,0,7.5,7.5H762.5a7.51,7.51,0,0,0,7.5-7.5V328A7.51,7.51,0,0,0,762.5,320.52Zm-60.84-14.39a23.56,23.56,0,0,1,47.11,0v14.39H701.66V306.13ZM765,385.38a2.5,2.5,0,0,1-2.5,2.5H687.94a2.5,2.5,0,0,1-2.5-2.5V328a2.5,2.5,0,0,1,2.5-2.5H762.5A2.5,2.5,0,0,1,765,328v57.35Z" transform="translate(-680.44 -277.58)" style="fill:#fff"/><path d="M761.5,327.52H688.94a1.5,1.5,0,0,0-1.5,1.5v55.35a1.5,1.5,0,0,0,1.5,1.5H761.5a1.5,1.5,0,0,0,1.5-1.5V329A1.5,1.5,0,0,0,761.5,327.52Zm0.5,56.85a0.5,0.5,0,0,1-.5.5H688.94a0.5,0.5,0,0,1-.5-0.5V329a0.5,0.5,0,0,1,.5-0.5H761.5a0.5,0.5,0,0,1,.5.5v55.35Z" transform="translate(-680.44 -277.58)" style="fill:#fff"/></svg>
+				<span class="bg-white block p-4 text-xs">Mempunyai kartu <a href="/faq" class="a-3d-secured">3D Secured</a> untuk transaksi online</span>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<section>
+	<div class="lg:w-10/12 md:w-10/12 w-10/12 mx-auto text-center lg:py-20 md:py-20 py-16">
+		<h4 class="lg:w-10/12 md:w-10/12 w-full mx-auto text-3xl font-hairline lg:leading-none md:leading-none leading-tight mb-10 pb-5 border-b border-c-primary flex lg:flex-row md:flex-row flex-col items-center justify-center">
+			GAK PUNYA KARTU 3D SECURE? BISA PAKAI
+			<img   alt="" data-src="https://images.empatkali.co.id/logo/logo-dana.png" class="h-12 ml-3 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/logo/logo-dana.png" class="h-12 ml-3" alt=""></noscript>
+		</h4>
+		<div class="flex lg:flex-row md:flex-row flex-col justify-center">
+			<iframe  width="560" height="315"  frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen data-src="https://www.youtube.com/embed/OKFbS4Bu2U4" class="mr-6 w-full lg:mb-0 md:mb-0 mb-5 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></iframe>
+
+			<iframe  width="560" height="315"  frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen data-src="https://www.youtube.com/embed/ff2xtsew17g" class="w-full lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></iframe>
+		</div>
+	</div>
+</section>
+
+
+<section class="c-rasakan-pengalaman-baru-berbelanja-pakai-empatkali bg-c-primary text-white">
+	<div class="flex lg:flex-row md:flex-row flex-col items-center mx-auto">
+		<div class="lg:w-1/2 md:w-1/2 w-full">
+			<img  alt="" data-src="https://images.empatkali.co.id/rebranding/home-rasakan-pengalaman-baru-berbelanja-pakai.png" class="lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/rebranding/home-rasakan-pengalaman-baru-berbelanja-pakai.png" alt=""></noscript>
+		</div>
+		<div class="lg:w-1/2 md:w-1/2 w-full lg:pr-10 md:pr-10 pr-0 lg:py-0 md:py-0 py-10">
+			<h4 class="text-left text-3xl font-hairline leading-tight mb-10 pb-5 border-b border-white lg:mx-0 md:mx-0 mx-5">
+				RASAKAN PENGALAMAN BARU BERBELANJA PAKAI <strong>EMPATKALI</strong>
+			</h4>
+			<ol class="lg:mx-0 md:mx-0 mx-5">
+				<li class="flex">
+					<span class="flex bg-white text-c-primary rounded-full w-10 h-10 justify-center items-center">1</span>
+					<div class="ml-4 mb-6">
+						<h6 class="text-lg">Buat Akun</h6>
+						<p class="text-sm font-hairline">Segera buat akun mu diaplikasi <strong>EMPATKALI</strong> dan dapatkan limit belanja</p>
+					</div>
+				</li>
+				<li class="flex">
+					<span class="flex bg-white text-c-primary rounded-full w-10 h-10 justify-center items-center">2</span>
+					<div class="ml-4 mb-6">
+						<h6 class="text-lg">Cari Barang</h6>
+						<p class="text-sm font-hairline">Cari barang yang ingin kamu beli di website partner merchant kami</p>
+					</div>
+				</li>
+				<li class="flex">
+					<span class="flex bg-white text-c-primary rounded-full w-10 h-10 justify-center items-center">3</span>
+					<div class="ml-4 mb-6">
+						<h6 class="text-lg">Pilih Metode Pembayaran</h6>
+						<p class="text-sm font-hairline">Pilih EMPATKALI sebagai metode pembayaranmu.</p>
+					</div>
+				</li>
+				<li class="flex">
+					<span class="flex bg-white text-c-primary rounded-full w-10 h-10 justify-center items-center">4</span>
+					<div class="ml-4">
+						<h6 class="text-lg">Pembayaran Sukses</h6>
+						<p class="text-sm font-hairline">Bawa pulang belanjaanmu dan pantau jadwal cicilan di aplikasi EMPATKALI</p>
+					</div>
+				</li>
+			</ol>
+		</div>
+	</div>
+</section>
+
+<section class="partners">
+	<div class="lg:w-10/12 md:w-10/12 w-11/12 mx-auto lg:py-20 md:py-20 py-16 text-center">
+		<h4 class="w-8/12 mx-auto text-3xl font-hairline lg:leading-none md:leading-none leading-tight mb-10 pb-5 border-b border-c-primary">PARTNER MERCHANTS</h4>
+
+		<ul class="flex justify-center mb-4 lg:flex-no-wrap md:flex-no-wrap flex-wrap">
+		<li class="w-40 h-40 mr-4 last:mr-0 relative"><div class="hidden absolute top-0 left-0 w-full h-full flex flex-col items-center justify-center rounded bg-c-primary bg-opacity-75 text-white px-4">
+							<strong class="">Mrjn Store</strong></div><img   alt="" data-src="https://images.empatkali.co.id/partners/2021/05/MRJN_ComingSoon.jpg" class="rounded h-full object-contain shadow lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/partners/2021/05/MRJN_ComingSoon.jpg" class="rounded h-full object-contain shadow" alt=""></noscript></li><li class="w-40 h-40 mr-4 last:mr-0 relative"><div class="hidden absolute top-0 left-0 w-full h-full flex flex-col items-center justify-center rounded bg-c-primary bg-opacity-75 text-white px-4">
+							<strong class="">Saturdays</strong><a href="https://saturdays.com" class="text-xs inline-block border-t border-white block w-full pt-2 mt-2">Visit partner</a></div><img   alt="" data-src="https://images.empatkali.co.id/partners/2021/05/Saturdays_New.jpg" class="rounded h-full object-contain shadow lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/partners/2021/05/Saturdays_New.jpg" class="rounded h-full object-contain shadow" alt=""></noscript></li><li class="w-40 h-40 mr-4 last:mr-0 relative"><div class="hidden absolute top-0 left-0 w-full h-full flex flex-col items-center justify-center rounded bg-c-primary bg-opacity-75 text-white px-4">
+							<strong class="">Surfer Girl</strong><a href="https://surfer-girl.com" class="text-xs inline-block border-t border-white block w-full pt-2 mt-2">Visit partner</a></div><img   alt="" data-src="https://images.empatkali.co.id/partners/2021/05/Surfergirl_New.jpg" class="rounded h-full object-contain shadow lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/partners/2021/05/Surfergirl_New.jpg" class="rounded h-full object-contain shadow" alt=""></noscript></li><li class="w-40 h-40 mr-4 last:mr-0 relative"><div class="hidden absolute top-0 left-0 w-full h-full flex flex-col items-center justify-center rounded bg-c-primary bg-opacity-75 text-white px-4">
+							<strong class="">Happyfit Indonesia</strong><a href="https://happyfit.co.id" class="text-xs inline-block border-t border-white block w-full pt-2 mt-2">Visit partner</a></div><img   alt="" data-src="https://images.empatkali.co.id/partners/2021/05/HappyFit_New.jpg" class="rounded h-full object-contain shadow lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/partners/2021/05/HappyFit_New.jpg" class="rounded h-full object-contain shadow" alt=""></noscript></li><li class="w-40 h-40 mr-4 last:mr-0 relative"><div class="hidden absolute top-0 left-0 w-full h-full flex flex-col items-center justify-center rounded bg-c-primary bg-opacity-75 text-white px-4">
+							<strong class="">Molay Tactical</strong><a href="https://molaytactical.com" class="text-xs inline-block border-t border-white block w-full pt-2 mt-2">Visit partner</a></div><img   alt="" data-src="https://images.empatkali.co.id/partners/2021/05/Molay_New.jpg" class="rounded h-full object-contain shadow lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/partners/2021/05/Molay_New.jpg" class="rounded h-full object-contain shadow" alt=""></noscript></li>		</ul>
+		<a href="/view-partners" class="inline-block lg:mt-3 md:mt-3 mt-5">View all &rarr;</a>
+	</div>
+</section>
+
+<section class="bg-c-primary text-white">
+	<div class="w-10/12 mx-auto py-20 text-center">
+		<h4 class="mx-auto text-3xl font-hairline leading-tight mb-10 pb-5 border-b border-white">TAWARKAN ALTERNATIF CICILAN TANPA BUNGA <strong>EMPATKALI</strong> UNTUK PELANGGAN ANDA</h4>
+		<p class="text-sm mb-10">Punya toko online atau offline? Ingin meningkatkan penjualan?<br />Tambahkan EMPATKALI sebagai metode pembayaran bagi Customer kamu.</p>
+		<a href="/merchant" class="text-white bg-c-secondary inline-block py-3 px-6 rounded-full">LEBIH LANJUT</a>
+	</div>
+</section>
+
+<footer class="footer text-white">
+
+	<div class="bg-c-4D539C">
+		<div class="flex lg:flex-row md:flex-row flex-col w-10/12 mx-auto lg:py-0 md:py-0 py-10">
+			<div class="lg:w-1/2 md:w-1/2 w-full inline-flex lg:flex-row md:flex-row flex-col items-center">
+				<img   alt="" data-src="https://www.empatkali.co.id/wp-content/themes/empatkali/assets/images/empatkali-logo-all-white.png" class="h-12 lg:mr-4 md:mr-4 mr-0 lg:-mt-1 md:-mt-1 mt-0 lg:mb-0 md:mb-0 mb-1 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://www.empatkali.co.id/wp-content/themes/empatkali/assets/images/empatkali-logo-all-white.png" class="h-12 lg:mr-4 md:mr-4 mr-0 lg:-mt-1 md:-mt-1 mt-0 lg:mb-0 md:mb-0 mb-1" alt=""></noscript>
+				<p class="font-light text-base">Aplikasi Pay Later mudah & aman</p>
+			</div>
+
+			<div class="lg:w-1/2 md:w-1/2 w-full flex lg:flex-row md:flex-row flex-col justify-end items-center lg:py-5 md:py-5 py-0 lg:mt-0 md:mt-0 mt-6">
+				<a href="https://www.ojk.go.id/id/berita-dan-kegiatan/publikasi/Pages/Penyelenggara-Fintech-Terdaftar-di-OJK-per-8-April-2019.aspx" target="_blank" class="lg:mr-3 md:mr-3 mr-0">
+					<img   alt="" data-src="https://images.empatkali.co.id/ojk.png" class="h-10 lg:-mt-3 md:-mt-3 mt-0 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/ojk.png" class="h-10 lg:-mt-3 md:-mt-3 mt-0" alt=""></noscript>
+				</a>
+				<!-- AFPI -->
+				<div class="inline-flex items-center lg:mr-3 md:mr-3 mr-0 lg:mt-0 md:mt-0 mt-6 lg:mb-0 md:mb-0 mb-4">
+					<img   alt="" data-src="https://www.empatkali.co.id/wp-content/themes/empatkali/assets/images/afpi/logo.png" class="mr-1 h-10 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://www.empatkali.co.id/wp-content/themes/empatkali/assets/images/afpi/logo.png" class="mr-1 h-10" alt=""></noscript>
+					<img   alt="" data-src="https://www.empatkali.co.id/wp-content/themes/empatkali/assets/images/afpi/text-logo.png" class="lg:h-10 md:h-10 h-10 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://www.empatkali.co.id/wp-content/themes/empatkali/assets/images/afpi/text-logo.png" class="lg:h-10 md:h-10 h-10" alt=""></noscript>
+				</div>
+				<img   alt="" data-src="https://www.empatkali.co.id/wp-content/themes/empatkali/assets/images/cbqa-kan.png" class="h-12 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://www.empatkali.co.id/wp-content/themes/empatkali/assets/images/cbqa-kan.png" class="h-12" alt=""></noscript>
+			</div>
+		</div>
+	</div>
+
+
+	<div class="bg-c-6166A8">
+		<div class="flex lg:flex-row md:flex-row flex-col w-10/12 mx-auto lg:py-20 md:py-20 py-10">
+			<div class="lg:w-1/3 md:w-1/3 w-full lg:mb-0 md:mb-0 mb-10 flex">
+				<ul id="menu-footer-menu1" class="w-1/2 nav1"><li id="menu-item-1020" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1020"><a href="https://empatkali.co.id/">Home</a></li>
+<li id="menu-item-1023" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1023"><a href="https://www.empatkali.co.id/merchant/">For Merchant</a></li>
+<li id="menu-item-1024" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1024"><a href="https://www.empatkali.co.id/partnership/">Partnership</a></li>
+<li id="menu-item-1022" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1022"><a href="https://www.empatkali.co.id/about/">About</a></li>
+<li id="menu-item-1084" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1084"><a href="https://www.empatkali.co.id/blog/">Blog</a></li>
+<li id="menu-item-1021" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1021"><a href="https://www.empatkali.co.id/contact-us/">Contact Us</a></li>
+</ul><ul id="menu-footer-menu2" class="w-1/2 nav2"><li id="menu-item-1029" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1029"><a href="https://www.empatkali.co.id/faq/">FAQ</a></li>
+<li id="menu-item-1028" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1028"><a href="https://www.empatkali.co.id/disclaimer/">Disclaimer</a></li>
+<li id="menu-item-1027" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1027"><a href="https://www.empatkali.co.id/hak-pelanggan/">Hak Pelanggan</a></li>
+<li id="menu-item-1026" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1026"><a href="https://www.empatkali.co.id/ketentuan-penggunaan/">Ketentuan Penggunaan</a></li>
+<li id="menu-item-1025" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1025"><a href="https://www.empatkali.co.id/kebijakan-privasi/">Kebijakan Privasi</a></li>
+</ul>			</div>
+			<div class="lg:w-1/3 md:w-1/3 w-full lg:mx-5 md:mx-5 mx-0 lg:mb-0 md:mb-0 mb-10">
+				<p class="text-sm mb-2">Langganan newsletter kami untuk mendapatkan informasi dan penawaran menarik</p>
+				<div class="mb-4">
+					<div class="mt-1 relative rounded-md shadow-sm">
+						<form id="frmNewsletterSubscription">
+							<input type="email" class="focus:outline-none block w-full pl-3 pr-16 sm:text-sm border-gray-300 rounded-full text-black py-2" placeholder="Masukkan email Kamu" name="email" required>
+							<div class="absolute inset-y-0 right-0 flex items-center">
+								<button class="text-white rounded-full bg-c-primary w-10 h-full">
+									<i class="fas fa-angle-right"></i>
+								</button>
+							</div>
+						</form>
+					</div>
+				</div>
+				<div class="flex text-sm">
+					<label class="mr-5">Stay Connected</label>
+					<ul class="flex">
+						<li class="mr-3">
+							<a href="https://www.instagram.com/empatkali.id" target="_blank">
+								<i class="fab fa-instagram text-lg"></i>
+							</a>
+						</li>
+						<li class="mr-3">
+							<a href="https://www.facebook.com/empatkali.co.id" target="_blank">
+								<i class="fab fa-facebook-f text-lg"></i>
+							</a>
+						</li>
+						<li class="mr-3">
+							<a href="https://www.youtube.com/channel/UCMBhcYeYknQv6XxxbRQsx_g?view_as=subscriber" target="_blank">
+								<i class="fab fa-youtube text-lg"></i>
+							</a>
+						</li>
+						<li>
+							<a href="https://twitter.com/empatkali_ID" target="_blank">
+								<i class="fab fa-twitter text-lg"></i>
+							</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<div class="lg:w-1/3 md:w-1/3 w-full">
+				<div class="flex justify-center items-center mb-5">
+					<a href="https://apps.apple.com/us/app/empatkali/id1440454442" target="_blank" class="mr-3">
+						<img   alt="" data-src="https://images.empatkali.co.id/download-istore.png" class="w-40 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/download-istore.png" class="w-40" alt=""></noscript>
+					</a>
+					<a href="https://play.google.com/store/apps/details?id=id.empatkali" target="_blank">
+						<img   alt="" data-src="https://images.empatkali.co.id/download-play-store.png" class="w-40 lazyload" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><noscript><img src="https://images.empatkali.co.id/download-play-store.png" class="w-40" alt=""></noscript>
+					</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="copyright bg-c-primary text-white text-center py-5">
+		<p class="lg:text-sm md:text-sm text-xs">Copyright &copy; 2020 <strong>PT EMPAT KALI INDONESIA</strong>. All Rights Reserved.</p>
+	</div>
+
+
+	<!-- Modal -->
+	<!-- Customer hotline -->
+	<a href="#" class="fixed bottom-0 right-0 bg-c-secondary mb-5 mr-5 lg:px-5 md:px-5 px-3 py-3 border-2 border-c-primary rounded-full flex items-center z-50" onclick="openModal(event, 'CustomerHotline')">
+		<i class="far fa-question-circle text-2xl lg:mr-2 md:mr-2 mr-0"></i>
+		<span class="lg:inline-block md:inline-block hidden">Customer Help</span>
+	</a>
+	<div class="hidden modal-customer-help flex-col fixed bottom-0 right-0 lg:mb-5 md:mb-5 mb-0 lg:mr-5 md:mr-5 mr-0 border border-c-primary bg-white rounded-lg overflow-hidden lg:w-2/6 md:w-2/6 w-full" style="z-index: 9999">
+		<h4 class="bg-c-primary text-center text-xl py-3 relative">
+			Customer Hotline
+			<a href="#" class="close text-white text-3xl absolute right-0 top-0 pr-5 mt-1">&times;</a>
+		</h4>
+		<div class="px-5 py-5">
+			<form id="frmCustomerHotline">
+				<div class="mb-3">
+					<label for="frmCustomerHotlineName" class="block text-sm font-medium text-gray-700">Name</label>
+					<input type="text" name="name" id="frmCustomerHotlineName" class="mt-1 focus:outline-none block w-full shadow-sm sm:text-sm border border-c-secondary rounded-lg text-c-primary py-2 px-3" required>
+				</div>
+				<div class="mb-3">
+					<label for="frmCustomerHotlineMobileNo" class="block text-sm font-medium text-gray-700">Mobile No.</label>
+					<input type="text" name="mobile_no" id="frmCustomerHotlineMobileNo" class="mt-1 focus:outline-none block w-full shadow-sm sm:text-sm border border-c-secondary rounded-lg text-c-primary py-2 px-3" required>
+				</div>
+				<div class="mb-3">
+					<label for="frmCustomerHotlineEMail" class="block text-sm font-medium text-gray-700">E-mail</label>
+					<input type="email" name="email" id="frmCustomerHotlineEMail" class="mt-1 focus:outline-none block w-full shadow-sm sm:text-sm border border-c-secondary rounded-lg text-c-primary py-2 px-3" required>
+				</div>
+				<div class="mb-5">
+					<label for="frmCustomerHotlineIssue" class="block text-sm font-medium text-gray-700">Issue</label>
+					<textarea name="issue" id="frmCustomerHotlineIssue" rows="5" class="mt-1 focus:outline-none block w-full shadow-sm sm:text-sm border border-c-secondary rounded-lg text-c-primary py-2 px-3" required></textarea>
+				</div>
+				<div class="flex">
+					<button type="button" class="border border-c-primary text-c-primary w-1/2 rounded-lg py-2 mr-5">Cancel</button>
+					<input type="submit" class="w-1/2 bg-c-primary text-white py-2 rounded-lg cursor-pointer" value="Send">
+				</div>
+			</form>
+		</div>
+	</div>
+
+
+
+	<div class="announcement-modal fixed top-0 left-0 flex justify-center w-full h-full" style="z-index: 9999">
+		<div class="w-full max-h-screen overflow-auto">
+			<div class="absolute top-0 left-0 w-full h-full bg-black opacity-50 z-0"></div>
+			<div class="border border-c-primary bg-white rounded-lg xl:w-10/12 lg:w-10/12 sm:w-10/12 w-11/12 p-10 relative mx-auto lg:mt-16 mt-5">
+				<a href="#" class="close text-black text-3xl absolute right-0 top-0 pr-5 mt-1">&times;</a>
+			
+				<p class="text-gray-700 font-normal mb-4">Dear Sahabat EmpatKali,</p>
+
+				<p class="text-gray-700 font-normal mb-4">Dengan berat hati kami sampaikan bahwa PT. Empat Kali Indonesia tidak lagi mendapatkan perizinan penuh untuk beroperasi di Indonesia terhitung pada tanggal 8 Mei 2021.</p>
+
+				<p class="text-gray-700 font-normal mb-4">Kami memahami bahwa ini adalah berita mengecewakan bagi para pelanggan setia EmpatKali. Untuk itu kami sangat menghargai setiap dukungan dari sahabat Empatkali.</p>
+
+				<p class="text-gray-700 font-normal mb-4">Kami akan tetap berkomitmen terhadap upaya investasi kami di Asia, khususnya Indonesia sebagai bagian dari rencana jangka panjang kami.</p>
+
+				<p class="text-gray-700 font-normal mb-4">Kami akan terus bekerja sama dengan Otoritas Jasa Keuangan Indonesia untuk memahami peluang masa depan kami di kawasan ini.</p>
+
+				<p class="text-gray-700 font-normal mb-4">Penting diingat bagi para pelanggan yang masih memiliki cicilan transaksi yang belum selesai masih harus berkewajiban secara hukum untuk menyelesaikan pembayaran atas pinjaman tersebut secara tepat waktu, termasuk biaya keterlambatan pembayaran.</p>
+
+				<p class="text-gray-700 font-normal mb-4">Dan pihak EmpatKali masih memiliki hak untuk menghubungi para pelanggan untuk memproses segala transaksi yang belum selesai.</p>
+
+				<p class="text-gray-700 font-normal mb-4">Terima kasih atas kepercayaan sahabat EmpatKali yang selama ini terjalin baik bersama PT. Empat Kali Indonesia.</p>
+
+			
+			</div>
+		</div>
+	</div>
+	
+</footer>
+
+
+<script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"
+  integrity="sha512-XQoYMqMTK8LvdxXYG3nZ448hOEQiglfqkJs1NOQV44cWnUrBc8PkAOcXy20w0vlaXaVUearIOBhiXZ5V3ynxwA=="
+  crossorigin=""></script>
+
+<script>
+	function ready(fn) {
+		if (document.readyState != 'loading'){
+			fn();
+		} else {
+			document.addEventListener('DOMContentLoaded', fn);
+		}
+	}
+
+	ready(function () {
+		let frmCustomerHotline = document.getElementById('frmCustomerHotline'),
+			frmNewsletterSubscription = document.getElementById('frmNewsletterSubscription');
+		// Cancel
+		frmCustomerHotline.querySelector('button').addEventListener('click', function (e) {
+			document.querySelector('.modal-customer-help').style.display = 'none';
+		});
+		// x button
+		document.querySelector('.modal-customer-help a.close').addEventListener('click', function (e) {
+			e.preventDefault();
+			document.querySelector('.modal-customer-help').style.display = 'none';
+		})
+		// Submit
+		frmCustomerHotline.addEventListener('submit', function (e) {
+			e.preventDefault();
+			// let formData = new FormData( frmCustomerHotline );
+			// console.log('aa', formData)
+			let formData = {
+				name: frmCustomerHotline.querySelector('input[name=name]').value,
+				email: frmCustomerHotline.querySelector('input[name=email]').value,
+				mobileNumber: frmCustomerHotline.querySelector('input[name=mobile_no]').value,
+				issue: frmCustomerHotline.querySelector('textarea[name=issue]').value,
+			}
+			// Check mobile number existency
+			fetch(`https://api.empatkali.co.id/user/api/users/check/${formData.mobileNumber}`)
+				.then(response => response.json())
+				.then(res => {
+					if (!res.exists) {
+						alert('Sorry, the mobile number you input is not registered!');
+						return;
+					}
+
+					let requestBody = {
+						request: {
+							requester: {
+								name: formData.name,
+								email: formData.email
+							},
+							subject: 'Customer Help Line - ' + formData.mobileNumber,
+							comment: {
+								body: formData.issue
+							}
+						}
+					}
+					fetch('https://empatkali.zendesk.com/api/v2/requests.json', {
+						method: 'POST',
+						headers: {
+							'Content-Type': 'application/json'
+						},
+						body: JSON.stringify(requestBody)
+					})
+					.then(response2 => response2.json())
+					.then(res2 => {
+						alert('Issue successfully sent!');
+						document.querySelector('.modal-customer-help').style.display = 'none';
+					})
+
+				})
+		});
+
+		// Newsletter Subscription
+		frmNewsletterSubscription.addEventListener('submit', function (e) {
+			e.preventDefault();
+			let requestBody = {
+				email_address: this.querySelector('input[name=email]').value
+			}
+
+			let url = window.location.origin + '/wp-json/subscription/create';
+			fetch(url, {
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/json'
+				},
+				body: JSON.stringify(requestBody)
+			})
+			.then(response2 => response2.json())
+			.then(res2 => {
+				if (res2.status != 400) {
+					alert('Subscribed successfully!');
+					this.querySelector('input[name=email]').value = '';
+				} else {
+					alert('E-mail subscribed already!');
+				}
+			})
+			.catch(err => {
+				console.log('err', err)
+			})
+		})
+
+		document.querySelector('.c-download a.close').addEventListener('click', function (e) {
+			e.preventDefault();
+			document.querySelector('.c-download').style.display = 'none';
+		});
+
+
+		// x button
+		document.querySelector('.announcement-modal a.close').addEventListener('click', function (e) {
+			e.preventDefault();
+			document.querySelector('.announcement-modal').style.display = 'none';
+		})
+
+		// if(document.documentElement.clientWidth < 768){
+		// 	console.log(document.documentElement.clientWidth);
+		// 	document.getElementById("mob-c-dowload").innerHTML += '<img src="https://view.adjust.com/impression/1ar4n2t?label=Web_Sticky_Download_Label&engagement_type=fallback_click&redirect_android=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Did.empatkali&redirect_ios=https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fempatkali%2Fid1440454442" alt="">';
+		// }
+	});
+
+	function openModal(evt, modalType) {
+		evt.preventDefault();
+
+		switch (modalType) {
+			case 'CustomerHotline':
+				let frmCustomerHotline = document.getElementById('frmCustomerHotline');
+				// reset value
+				frmCustomerHotline.querySelector('input[name=name]').value = '';
+				frmCustomerHotline.querySelector('input[name=email]').value = '';
+				frmCustomerHotline.querySelector('input[name=mobile_no]').value = '';
+				frmCustomerHotline.querySelector('textarea[name=issue]').value = '';
+				document.querySelector('.modal-customer-help').style.display = 'flex';
+				break
+
+			case 'CloseModalEvent':
+				document.querySelector('.modal-event').style.display = 'none';
+				break
+		}
+	}
+</script>
+
+		<script type="text/javascript">
+		
+(function( w ){
+	"use strict";
+	// rel=preload support test
+	if( !w.loadCSS ){
+		w.loadCSS = function(){};
+	}
+	// define on the loadCSS obj
+	var rp = loadCSS.relpreload = {};
+	// rel=preload feature support test
+	// runs once and returns a function for compat purposes
+	rp.support = (function(){
+		var ret;
+		try {
+			ret = w.document.createElement( "link" ).relList.supports( "preload" );
+		} catch (e) {
+			ret = false;
+		}
+		return function(){
+			return ret;
+		};
+	})();
+
+	// if preload isn't supported, get an asynchronous load by using a non-matching media attribute
+	// then change that media back to its intended value on load
+	rp.bindMediaToggle = function( link ){
+		// remember existing media attr for ultimate state, or default to 'all'
+		var finalMedia = link.media || "all";
+
+		function enableStylesheet(){
+			// unbind listeners
+			if( link.addEventListener ){
+				link.removeEventListener( "load", enableStylesheet );
+			} else if( link.attachEvent ){
+				link.detachEvent( "onload", enableStylesheet );
+			}
+			link.setAttribute( "onload", null ); 
+			link.media = finalMedia;
+		}
+
+		// bind load handlers to enable media
+		if( link.addEventListener ){
+			link.addEventListener( "load", enableStylesheet );
+		} else if( link.attachEvent ){
+			link.attachEvent( "onload", enableStylesheet );
+		}
+
+		// Set rel and non-applicable media type to start an async request
+		// note: timeout allows this to happen async to let rendering continue in IE
+		setTimeout(function(){
+			link.rel = "stylesheet";
+			link.media = "only x";
+		});
+		// also enable media after 3 seconds,
+		// which will catch very old browsers (android 2.x, old firefox) that don't support onload on link
+		setTimeout( enableStylesheet, 3000 );
+	};
+
+	// loop through link elements in DOM
+	rp.poly = function(){
+		// double check this to prevent external calls from running
+		if( rp.support() ){
+			return;
+		}
+		var links = w.document.getElementsByTagName( "link" );
+		for( var i = 0; i < links.length; i++ ){
+			var link = links[ i ];
+			// qualify links to those with rel=preload and as=style attrs
+			if( link.rel === "preload" && link.getAttribute( "as" ) === "style" && !link.getAttribute( "data-loadcss" ) ){
+				// prevent rerunning on link
+				link.setAttribute( "data-loadcss", true );
+				// bind listeners to toggle media back
+				rp.bindMediaToggle( link );
+			}
+		}
+	};
+
+	// if unsupported, run the polyfill
+	if( !rp.support() ){
+		// run once at least
+		rp.poly();
+
+		// rerun poly on an interval until onload
+		var run = w.setInterval( rp.poly, 500 );
+		if( w.addEventListener ){
+			w.addEventListener( "load", function(){
+				rp.poly();
+				w.clearInterval( run );
+			} );
+		} else if( w.attachEvent ){
+			w.attachEvent( "onload", function(){
+				rp.poly();
+				w.clearInterval( run );
+			} );
+		}
+	}
+
+
+	// commonjs
+	if( typeof exports !== "undefined" ){
+		exports.loadCSS = loadCSS;
+	}
+	else {
+		w.loadCSS = loadCSS;
+	}
+}( typeof global !== "undefined" ? global : this ) );
+		</script>
+		<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-133445843-1"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'UA-133445843-1');
+</script>
+
+<!-- Facebook Pixel Code -->
+<script>
+	!function(f,b,e,v,n,t,s)
+	{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+	n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+	if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+	n.queue=[];t=b.createElement(e);t.async=!0;
+	t.src=v;s=b.getElementsByTagName(e)[0];
+	s.parentNode.insertBefore(t,s)}(window,document,'script',
+	'https://connect.facebook.net/en_US/fbevents.js');
+	fbq('init', '399006504230859'); 
+	fbq('track', 'PageView');
+</script>
+
+<!-- Global site tag (gtag.js) - Google Ads: 786153224 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-786153224"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'AW-786153224');
+</script>
+
+<noscript>
+	<img height="1" width="1" 
+	src="https://www.facebook.com/tr?id=399006504230859&ev=PageView
+	&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->    <script>
+		function ready(fn) {
+			if (document.readyState != 'loading'){
+				fn();
+			} else {
+				document.addEventListener('DOMContentLoaded', fn);
+			}
+		}
+
+		ready(function () {
+			let slideIndex = 0;
+			let slides = document.getElementsByClassName('c4x-slides'),
+					dots = document.getElementsByClassName("dot");
+			showSlides();
+			addDotListeners();
+
+			function showSlides() {
+				slideIndex++;
+				if ( slideIndex > slides.length ) {
+					slideIndex = 1;
+				}
+				hideAllSliders();
+				removeDotActiveClass();
+				
+				slides[slideIndex-1].style.display = 'flex';
+				dots[slideIndex-1].className += " active";
+				setTimeout(showSlides, 5000);
+			}
+
+			function hideAllSliders()	{
+				for (let i = 0; i < slides.length; i++ ) {
+					slides[i].style.display = 'none';
+				}
+			}
+
+			function removeDotActiveClass()	{
+				for (let i = 0; i < dots.length; i++) {
+					dots[i].className = dots[i].className.replace(" active", "");
+				}
+			}
+
+			function addDotListeners(){
+				for (let i = 0; i < dots.length; i++) {
+					dots[i].addEventListener('click', function (e) {
+						slideIndex = i
+						hideAllSliders();
+						removeDotActiveClass();
+						dots[i].className += " active";
+						slides[i].style.display = 'flex';
+					})
+				}
+			}
+
+		});
+    </script>
+    <script type='text/javascript' src='https://www.empatkali.co.id/wp-content/plugins/wp-smushit/app/assets/js/smush-lazy-load.min.js' id='smush-lazy-load-js'></script>
+<script type='text/javascript' src='https://www.empatkali.co.id/wp-includes/js/wp-embed.min.js' id='wp-embed-js'></script>
+
+</body>
+</html>
+<!--
+Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3-total-cache/
+
+
+Served from: www.empatkali.co.id @ 2021-05-18 05:18:17 by W3 Total Cache
+-->

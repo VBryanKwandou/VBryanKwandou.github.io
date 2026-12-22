@@ -1,0 +1,707 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="facebook-domain-verification" content="yhi65988uv6ige1xd88rbcd2fjns3k" />
+    <meta name="viewport" content="width=device-width,height=device-height,user-scalable=no,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0">
+    <title>DanaBagus - Beranda</title>
+    <link rel="shortcut icon" href="/static/website/img/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600,700" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/CACHE/css/output.bfbe3e6c6201.css" type="text/css">
+
+    <link rel="stylesheet" href="/static/website/css/components/navbar.css">
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-140137790-1"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-745111263"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'UA-140137790-1'); 
+        gtag('config', 'AW-745111263'); 
+    </script>
+
+    <!-- Event snippet for Website lead (2) conversion page --> 
+    <script> gtag('event', 'conversion', {'send_to': 'AW-745111263/xcolCLaT8OoYEN_9peMC'}); </script> 
+
+    <!-- Facebook Pixel Code -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window,document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '454341718719485'); 
+        fbq('track', 'PageView');
+    </script>
+
+
+    <script>
+        function dropdownClick() {
+            document.getElementById("dropdown-menu").classList.toggle("show");
+        }
+
+        window.onclick = function(event) {
+            if (!event.target.matches('.dropdownButton')) {
+                var dropdowns = document.getElementsByClassName("submenu");
+                var i;
+                for (i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+    <noscript>
+        <img height="1" width="1" src="https://www.facebook.com/tr?id=454341718719485&ev=PageView &noscript=1"/>
+    </noscript>
+    <!-- End Facebook Pixel Code -->
+</head>
+
+<body class="home">
+    <div class="content nav">
+        <div class="box_content">
+            <a href="/" class="logo"></a>
+            <ul class="website">
+                <li><a href="/" class="active">Beranda</a></li>
+                
+                    <li><a href="#" onclick="return dropdownClick();" class="dropdownButton ">Produk <b class="caret"></b></a>
+                        <ul class="submenu" id="dropdown-menu">
+                            
+                                <li><a href="/product/1">Siaga (2x24 jam)</a></li>
+                            
+                                <li><a href="/product/3">Dana Khusus UKT</a></li>
+                            
+                        </ul>
+                    </li>
+                
+                <li><a href="/borrower/" >Peminjam</a></li>
+                <li><a href="/about/" >Tentang Kami</a></li>
+                <li><a href="/faq/" >FAQ</a></li>
+                <li><a href="/contact/" >Hubungi Kami</a></li>
+            </ul>
+            
+
+
+<link rel="stylesheet" href="/static/website/css/carousel.css">
+
+<div class="navbar-status glass" data-dialog-open="tkp-info-modals">
+    <span class="label" data-short="TKP">Tingkat Kualitas Pendanaan</span>
+    <div class="status-carousel">
+        <div class="status-track">
+            <div class="status-item">
+                <strong data-short="L">Lancar</strong>
+                <span>97,52%</span>
+            </div>
+
+            <div class="status-item">
+                <strong data-short="DPK">Dalam Perhatian Khusus</strong>
+                <span>0,09%</span>
+            </div>
+
+            <div class="status-item">
+                <strong data-short="KL">Kurang Lancar</strong>
+                <span>0,03%</span>
+            </div>
+
+            <div class="status-item">
+                <strong data-short="D">Diragukan</strong>
+                <span>0,00%</span>
+            </div>
+
+            <div class="status-item">
+                <strong data-short="M">Macet</strong>
+                <span>2,36%</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+const items = document.querySelectorAll(".status-item");
+
+let current = 0;
+
+function rotate() {
+    items.forEach(item => item.classList.remove("active"));
+
+    items[current].classList.add("active");
+
+    current = (current + 1) % items.length;
+}
+
+rotate();
+setInterval(rotate, 2500);
+</script>
+
+
+            <div class="button_container" id="toggle">
+                <span class="top"></span>
+                <span class="middle"></span>
+                <span class="bottom"></span>
+            </div>
+
+            <div class="overlay" id="overlay">
+                <nav class="overlay-menu">
+                <ul>
+                    <li><a href="/">Beranda</a></li>
+                    
+                    <li><a href="#" onclick="return dropdownClick();" class="dropdownButton ">Produk <b class="caret"></b></a>
+                        <ul class="submenu" id="dropdown-menu">
+                            
+                                <li><a href="/product/1">Siaga (2x24 jam)</a></li>
+                            
+                                <li><a href="/product/3">Dana Khusus UKT</a></li>
+                            
+                        </ul>
+                    </li>
+                    
+                    <li><a href="/borrower/">Peminjam</a></li>
+                    <li><a href="/about/">Tentang Kami</a></li>
+                    <li><a href="/faq/">FAQ</a></li>
+                    <li><a href="/contact/">Hubungi Kami</a></li>
+                </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+    <div class="content_wrapper">
+        
+    <div class="content quotes">
+        <div class="image">
+        <div class="box_content">
+            <h1>
+                Pendanaan Cerdas Mahasiswa
+            </h1>
+            <div class="detail">
+                <div class="list">
+                    <i></i> Maksimalkan pendidikan dengan pendanaan mudah
+                </div>
+                <div class="list">
+                    <i></i> Mendapatkan pendanaan dengan bunga yang kompetitif
+                </div>
+                <div class="list">
+                    <i></i> Proses cepat dan transparan
+                </div>
+            </div>
+            <div class="join">
+                <a href="https://play.google.com/store/apps/details?id=mobile.danabagus.android" target="_blank" class="button light_blue_color">&nbsp;</a>
+                <span>
+                    Ajukan pendanaanmu sekarang melalui aplikasi DanaBagus!
+                </span>
+            </div>
+        </div>
+        </div>
+    </div>
+    <div class="content info">
+        <div class="box_content">
+            <div class="phone"></div>
+        </div>
+    </div>
+    <div class="content info_bottom">
+        <div class="box_content">
+        <div class="info_wrapper">
+            <div class="bottom borrower_needs">
+                <div>
+                    <div class="total">Memenuhi Kebutuhan Pendidikan</div>
+                    <div class="lists">
+                    <div class="list">
+                        <img src="/static/website/img/IconDB-1-uangkuliah.png"/>
+                        Uang Kuliah / Pendidikan
+                    </div>
+                    <div class="list">
+                        <img src="/static/website/img/IconDB-2-laptop.png"/>
+                        Notebook
+                    </div>
+                    <div class="list">
+                        <img src="/static/website/img/IconDB-3-handphone.png"/>
+                        Handphone
+                    </div>
+                    <div class="list">
+                        <img src="/static/website/img/IconDB-4-tempattinggal.png"/>
+                        Tempat Tinggal
+                    </div>
+                    <div class="list">
+                        <img src="/static/website/img/IconDB-5-motor.png"/>
+                        Kendaraan
+                    </div>
+                    <div class="list">
+                        <img src="/static/website/img/IconDB-6-buku.png"/>
+                        Buku Mata Kuliah
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <div class="content ekyc">
+        <img class="bg-borrower" src="/static/website/img/home_background_cropped.jpg"/>
+        <img class="bg-lines" src="/static/website/img/blue-swiggly-line.png"/>
+        <div class="wrapper">
+            <div class="content">
+                <div class="card requirement">
+                    <h3>Persyaratan Pengajuan</h3>
+                    <ul>
+                        <li><img src="/static/website/img/checkmark.png"/>Terdaftar Sebagai Mahasiswa Aktif</li>
+                        <li><img src="/static/website/img/checkmark.png"/>KTP & KTM Calon Peminjam</li>
+                        <li><img src="/static/website/img/checkmark.png"/>Foto Diri Calon Peminjam</li>
+                    <ul>
+                </div>
+                <div class="card step">
+                    <h3>Cara Meminjam</h3>
+                    <img src="/static/website/img/CaraPinjam_Steps-v2.png"/>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content why">
+        <div class="box_content">
+            <h2>
+                Mengapa DanaBagus?
+            </h2>
+            <div class="lists">
+                <div class="list">
+                    <img src="/static/website/img/proses-cepat.png"/>
+                    <h3>Proses Cepat</h3>
+                    <p>
+                        Proses yang cepat mulai dari registrasi hingga pencairan dana
+                    </p>
+                </div>
+                <div class="list">
+                    <img src="/static/website/img/aman.png"/>
+                    <h3>Aman</h3>
+                    <p>
+                        Keamanan peminjam terjamin, serta DanaBagus telah terdaftar dan diawasi oleh OJK
+                    </p>
+                </div>
+                <div class="list">
+                    <img src="/static/website/img/bersahabat.png"/>
+                    <h3>Bersahabat</h3>
+                    <p>
+                        Menyediakan pelayanan terbaik untuk menghadirkan kenyamanan dalam setiap proses
+                    </p>
+                </div>
+                <div class="list">
+                    <img src="/static/website/img/transparan.png"/>
+                    <h3>Transparan</h3>
+                    <p>
+                        Aktifitas pendanaan dapat dipantau dengan mudah, kapan saja dan di mana saja melalui aplikasi
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="content follow">
+        <div class="box_content">
+            <div class="left">
+                <h2>Ajukan Pendanaanmu Sekarang</h2>
+                <a href="https://play.google.com/store/apps/details?id=mobile.danabagus.android" target="_blank">
+                    <img src="/static/website/img/button-download-putih1.png" class="app" />
+                </a>
+            </div>
+            <div class="right">
+                <h2>Follow Sosmed Kami</h2>
+                <div class="sosmed-wrapper">
+                    <div class="sosmed">
+                    <a href="https://www.facebook.com/danabagus.id" target="_blank" class="icon">
+                        <img src="/static/website/img/facebook.png" />
+                    </a>
+                    <a href="https://www.instagram.com/danabagus.id/" target="_blank" class="icon">
+                        <img src="/static/website/img/instagram.png" />
+                    </a>
+                    <a href="https://twitter.com/danabagusid" target="_blank" class="icon">
+                        <img src="/static/website/img/twitter.png" />
+                    </a>
+                    <a href="https://www.tiktok.com/@danabagus.id" target="_blank" class="icon">
+                        <img src="/static/website/img/tiktok-white.png" />
+                    </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="content whistleblower">
+        <img class="background" src="/static/website/img/antifraud-banner-dark-blue.jpg">
+        <div class="box_content">
+            <div class="content">
+                <h2>Whistleblowing<br/>Penipuan</h2>
+                <hr/>
+                <p>
+                    Tetap waspada dan segera laporkan kepada layanan pengaduan penipuan DanaBagus apabila Anda
+                    menjadi korban dari penipuan pinjaman online yang mengatasnamakan DanaBagus Indonesia.
+                </p>
+                <a class="button" href="/anti-fraud/">Laporkan</a>
+            </div>
+        </div>
+    </div>
+
+        
+
+
+<link rel="stylesheet" href="/static/website/css/modals.css">
+
+<div class="dialog" id="tkp-info-modals" data-dialog aria-hidden="true">
+    <div class="dialog-backdrop" data-dialog-close></div>
+
+    <section
+        class="dialog-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="tkp-info-modals-title"
+    >
+        
+
+        <main class="dialog-body">
+            
+
+<section class="content">
+    <header>
+        <h2>Tingkat Kualitas Pendanaan</h2>
+    </header>
+
+    <dl>
+        <dt>Lancar (L)</dt>
+        <dd>
+            Apabila tidak terdapat keterlambatan pembayaran pokok dan/atau
+            manfaat ekonomi Pendanaan.
+        </dd>
+
+        <dt>Dalam Perhatian Khusus (DPK)</dt>
+        <dd>
+            Apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat
+            ekonomi Pendanaan yang telah melampaui jatuh tempo sampai dengan
+            30 (tiga puluh) hari kalender.
+        </dd>
+
+        <dt>Kurang Lancar (KL)</dt>
+        <dd>
+            Apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat
+            ekonomi Pendanaan yang telah melampaui jatuh tempo 30 (tiga puluh)
+            hari kalender sampai dengan 60 (enam puluh) hari kalender.
+        </dd>
+
+        <dt>Diragukan (D)</dt>
+        <dd>
+            Apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat
+            ekonomi Pendanaan yang telah melampaui jatuh tempo 60 (enam puluh)
+            hari kalender sampai dengan 90 (sembilan puluh) hari kalender.
+        </dd>
+
+        <dt>Macet (M)</dt>
+        <dd>
+            Apabila terdapat keterlambatan pembayaran pokok dan/atau manfaat
+            ekonomi Pendanaan yang telah melampaui jatuh tempo lebih dari
+            90 (sembilan puluh) hari kalender.
+        </dd>
+    </dl>
+    <table>
+        <thead>
+            <tr>
+                <th class="ta-left">Tingkat Kualitas Pendanaan</th>
+                <th class="ta-right">Hasil</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Lancar (L)</td>
+                <td class="ta-right">97,52%</td>
+            </tr>
+            <tr>
+                <td>Dalam Perhatian Khusus (DPK)</td>
+                <td class="ta-right">0,09%</td>
+            </tr>
+            <tr>
+                <td>Kurang Lancar (KL)</td>
+                <td class="ta-right">0,03%</td>
+            </tr>
+            <tr>
+                <td>Diragukan (D)</td>
+                <td class="ta-right">0,00%</td>
+            </tr>
+            <tr>
+                <td>Macet (M)</td>
+                <td class="ta-right">2,36%</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+        </main>
+
+        
+    </section>
+</div>
+
+<script src="/static/website/js/modals_v2.js"></script>
+    </div>
+
+    <script src="/static/jquery/dist/jquery.min.js"></script>
+    <script src="/static/website/js/script.js"></script>
+    
+<script type="module">
+    import Modals from "/static/website/js/modals.js"
+
+    document.addEventListener('DOMContentLoaded', function(e) {
+        let tkbIndex = 0;
+        showItems();
+        setInterval(showItems, 4000); // Change every 4 seconds
+        function showItems() {
+            let i;
+            let tkbItems = document.getElementsByClassName('tkb');
+
+            for (i = 0; i < tkbItems.length; i++) {
+                tkbItems[i].classList.add('hide');
+            }
+            tkbIndex++;
+            if (tkbIndex > tkbItems.length) {
+                tkbIndex = 1;
+            }
+            tkbItems[tkbIndex-1].classList.remove('hide');
+        }
+
+        let modals = new Modals('body', false, false, false);
+        modals.init();
+        modals.set_body(`<h1>Tentang TKB </h1>
+<p>penjelasan mengenai TKB sebagai berikut:</p>
+<ul class="justify">
+    <li>TKB0 adalah ukuran tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban Pendanaan dalam jangka waktu sampai dengan 0 (nol) hari kalender terhitung sejak jatuh tempo;</li>
+    <li>TKB30 adalah ukuran tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban Pendanaan dalam jangka waktu sampai dengan 30 (tiga puluh) hari kalender terhitung sejak jatuh tempo;</li>
+    <li>TKB60 adalah ukuran tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban Pendanaan dalam jangka waktu sampai dengan 60 (enam puluh) hari kalender terhitung sejak jatuh tempo; dan</li>
+    <li>TKB90 adalah ukuran tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban Pendanaan dalam jangka waktu sampai dengan 90 (sembilan puluh) hari kalender terhitung sejak jatuh tempo;</li>
+</ul>
+`);
+
+        let infoIcons = document.querySelectorAll('.info-logo');
+        infoIcons.forEach(function(e) {
+            e.addEventListener("click", function() {
+                modals.show();
+            })
+        });
+    });
+</script>
+
+    
+    <!-- FRESHCHAT -->
+    <script src="https://snippets.freshchat.com/js/fc-pre-chat-form-v2.js"></script>
+    <script>
+      var preChatTemplate = {
+        mainbgColor: '#186799',
+        maintxColor: '#fff',
+        heading: 'Selamat Datang',
+        textBanner: 'Silahkan isi data terlebih dahulu, sebelum kami berdiskusi dengan anda.',
+        SubmitLabel: 'Mulai',
+        fields : {
+          field1 : {
+            type: "name",
+            label: "Nama",
+            fieldId: "name",
+            required: "yes",
+            error: "Mohon masukan nama anda"
+          },
+          field2 : {
+            type: "email",
+            label: "Email",
+            fieldId: "email",
+            required: "yes",
+            error: "Mohon masukan email yang valid"
+          },
+          field3 : {
+            type: "phone",
+            label: "No Telepon",
+            fieldId: "phone",
+            required: "yes",
+            error: "Mohon masukan nomor telepon yang valid"
+          },
+        }
+      };
+      window.fcSettings = {
+        token: "0deb1476-a60d-44a4-99b1-a120383b6daf",
+        host: "https://wchat.freshchat.com",
+        config: {
+          cssNames: {
+            widget: 'custom_fc_frame',
+            expanded: 'custom_fc_expanded'
+          }
+        },
+        onInit: function() {
+          console.log('widget init');
+          fcPreChatform.fcWidgetInit(preChatTemplate);
+        }
+      };
+    </script>
+    <script src="https://wchat.freshchat.com/js/widget.js" async></script>
+
+    
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon='{"version":"2024.11.0","token":"bffe266da5814d11a9057e30a854c72b","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+
+<div class="content disclaimer">
+    <div class="box_content">
+        <ol>
+            <h4>Perhatian :</h4>
+            <li>
+            Layanan Pendanaan Bersama Berbasis Teknologi Informasi merupakan kesepakatan perdata
+            antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari
+            kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+            </li>
+            <li>
+            Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.
+            </li>
+            <li>
+            Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+            </li>
+            <li>
+            Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.
+            </li>
+            <li>
+            Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.
+            </li>
+            <li>
+            Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+            </li>
+            <li>
+            Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.
+            </li>
+            <li>
+            Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+            </li>
+            <li>
+            Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan POJK NO.10/POJK05/2022 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+            <br />
+            PT Dana Bagus Indonesia merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan interfacing  sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.
+            <br />
+            Isi dan materi yang tersedia pada situs DanaBagus/danabagus.id dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.
+            Pendanaan dan pinjaman yang ditempatkan di rekening DanaBagus/danabagus.id adalah tidak dan tidak akan dianggap sebagai simpanan yang diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs Perusahaan.
+            </li>
+            <li class="uppercase">
+            Hati-hati, transaksi ini berisiko tinggi. Anda dapat saja mengalami kerugian atau kehilangan uang.
+            Jangan berutang jika tidak memiliki kemampuan membayar. Pertimbangkan secara bijak sebelum bertransaksi.
+            </li>
+        </ol> 
+    </div>
+</div>
+
+<footer>
+    <div class="blue">
+        <div class="box_content">
+            <i class="logo_footer"></i>
+            <div class="list_wrapper">
+            <div class="list">
+                <h2>Hubungi Kami</h2>
+                <a href="tel:02129585858"><i class="phone"></i>021 29585858</a>
+                <a href="/cdn-cgi/l/email-protection#543c3538383b1430353a3536353321277a3d30"><i class="email"></i> <span class="__cf_email__" data-cfemail="583039343437183c3936393a393f2d2b76313c">[email&#160;protected]</span></a>
+                <a href="/anti-fraud/"><i class="anti-fraud-logo"></i>Pengaduan Penipuan</a>
+            </div>
+            <div class="list">
+                <h2>Social Media</h2>
+                <a href="https://www.facebook.com/danabagus.id" target="_blank"><i class="facebook"></i> DanaBagus</a>
+                <a href="https://www.instagram.com/danabagus.id/" target="_blank"><i class="instagram"></i> DanaBagus</a>
+                <a href="https://twitter.com/danabagusid" target="_blank"><i class="twitter"></i> DanaBagus</a>
+                <a href="https://www.tiktok.com/@danabagus.id" target="_blank"><i class="tiktok"></i> DanaBagus</a>
+            </div>
+            <div class="list">
+                <h2>Kantor Pusat</h2>
+                <p>
+                    The Koppel Building Suite 4B,
+                    Jl. Pluit Selatan Raya No. 10,
+                    Jakarta Utara
+                </p>
+            </div>
+            
+            <div class="list">
+                <h2>Telah Terdaftar dan Tersertifikasi oleh</h2>
+                <img src="/static/website/img/Regulator-Icon-web-footer-no-ojk.png"/>
+            </div>
+            </div>
+        </div>
+        <div class="clear"></div>
+        <div class="box_content">
+            <div class="bottom_info">
+                DanaBagus Indonesia telah resmi berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK).
+                Layanan Pendanaan Bersama Berbasis Teknologi Informasi telah diatur dalam POJK NO.10/POJK05/2022.
+            </div>
+        </div>
+    </div>
+    <div class="gray">
+        <div class="footer_wrapper">
+        <div class="left">
+            <div class="menu">
+                <div class="list"><a href="/terms/">Syarat dan Ketentuan</a></div>
+                <div class="list"><a href="/privacy/">Kebijakan privasi</a></div>
+                <div class="list"><a href="/cookie/">Kebijakan Cookie</a></div>
+            </div>
+        </div>
+        <div class="right copyright">
+            © Copyright 2026, DanaBagus. All Rights Reserved.
+        </div>
+        </div>
+    </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module">
+    import Modals from "/static/website/js/modals.js"
+
+    document.addEventListener('DOMContentLoaded', function(e) {
+        let tkbInfoModal = new Modals('body', false, false, false);
+        tkbInfoModal.init();
+        tkbInfoModal.set_body(`
+            <div class="tkb-modal-content-wrapper">
+                
+
+
+
+<div class="content">
+    <p>
+        TKB adalah ukuran tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian
+        kewajiban Pendanaan dalam jangka waktu tertentu terhitung sejak jatuh tempo. TKB 0 (>0 Hari),
+        TKB 30 (>30 Hari), TKB 60 (>60 Hari), TKB 90 (>90 Hari).
+    </p>
+    <table class="tkb-table">
+        <tr class="table-header">
+            <th>TKB</th>
+            <th>Hasil (%)</th>
+        <tr>
+        <tr>
+            <td>TKB 0</td>
+            <td>97,74%</td>
+        </tr>
+        <tr>
+            <td>TKB 30</td>
+            <td>97,77%</td>
+        </tr>
+        <tr>
+            <td>TKB 60</td>
+            <td>97,81%</td>
+        </tr>
+        <tr>
+            <td>TKB 90</td>
+            <td>97,83%</td>
+        </tr>
+    </table>
+<div>
+
+            </div>
+        `);
+
+        let tkbChip = document.getElementsByClassName("tkb-info-mobile")[0]
+        tkbChip.addEventListener("click", (e) => {
+            tkbInfoModal.show()
+        })
+    });
+</script>
+
+</html>

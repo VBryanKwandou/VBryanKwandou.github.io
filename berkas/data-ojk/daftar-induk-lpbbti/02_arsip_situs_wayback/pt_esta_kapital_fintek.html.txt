@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+   <meta charset="utf-8">
+   <meta name="description" content="Esta Kapital Fintek senantiasa ingin berkontribusi dalam pergerakan pertumbuhan ekonomi Indonesia serta pemerataan kesejahteraan ekonomi masyarakat.">
+   <meta name="keywords" content="P2P Lending, cara investasi, Investasi Online, Investasi, peer to peer lending, financial technology, otoritas layanan keuangan, Pemberi Modal Usaha, Fintech OJK P2P Indonesia, inklusi keuangan">
+   
+
+    <meta content="https://estakapital.co.id/assets/img/logo-dark1.png" property="og:image" />
+    <meta property="og:site_name" content="Estakapital" />
+    <meta property="og:type" content="website" />
+    <meta name="robots" content="all" />
+    <meta property="og:url" content="https://estakapital.co.id" />
+    <meta property="og:title" content="Investasi Terarah Pada UMKM Untuk Ekonomi Indonesia Yang Lebih Merata" />
+    <meta content="id_ID" property="og:locale">
+    <meta content="website" property="og:type">
+    <meta property="og:description" content="Esta Kapital Fintek senantiasa ingin berkontribusi dalam pergerakan pertumbuhan ekonomi Indonesia serta pemerataan kesejahteraan ekonomi masyarakat." />
+
+   <meta name="author" content="PT Esta Kapital Fintek">
+   <meta name="theme-color" content="#ec971f" />
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="csrf-token" content="CXdhP3ZzTMN0AtxpKGQ3325gHP2TXXoQ1s9uxhHg">
+   <link rel="icon" href="https://www.estakapital.co.id/assets/front2019/images/favicon.png?v=2" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+   <title>Esta Kapital Fintek | Fintech P2P Lending Indonesia</title>
+   <!-- Styles -->
+   <link href="https://www.estakapital.co.id/assets/front2019/css/bootstrap.min.css?v=5" rel="stylesheet">
+   <link href="https://www.estakapital.co.id/assets/front2019/css/fontawesome/all.min.css?v=5" rel="stylesheet">
+   <link href="https://www.estakapital.co.id/assets/front2019/fonts/icomoon/style.css?v=5" rel="stylesheet">
+   <link href="https://www.estakapital.co.id/assets/front2019/css/app.css?v=5" rel="stylesheet">
+   <link href="https://www.estakapital.co.id/assets/front2019/css/carousel.css?v=5" rel="stylesheet">
+   <link href="https://www.estakapital.co.id/assets/front2019/css/aos.css?v=5" rel="stylesheet">
+   <link href="https://www.estakapital.co.id/assets/front2019/css/main.css?v=5" rel="stylesheet">
+   <link href="https://www.estakapital.co.id/assets/front2019/css/custom.css?v=5" rel="stylesheet">
+   <link href="https://www.estakapital.co.id/assets/front2019/css/colorbox.css?v=5" rel="stylesheet">
+   <link href="https://www.estakapital.co.id/assets/front2019/css/mediaQuery.css?v=5" rel="stylesheet">
+   
+             <link rel="stylesheet" href="https://www.estakapital.co.id/assets/front2019/css/owl-carousel/owl.carousel.min.css" />
+    <link rel="stylesheet" href="https://www.estakapital.co.id/assets/front2019/css/media-release.css">
+    <link rel="stylesheet" href="https://www.estakapital.co.id/assets/front2019/css/animate.css">
+    <link rel="stylesheet" href="https://www.estakapital.co.id/assets/front2019/css/testimonial.css">
+    <link rel="stylesheet" href="https://www.estakapital.co.id/assets/front2019/css/swiper.min.css?v=1.7">
+    <link rel="stylesheet" href="https://www.estakapital.co.id/css/home/2023.css" />
+
+    <style>
+        .noscroll {
+            overflow: hidden;
+        }
+
+        .pop-screen {
+            background: #000;
+            opacity: 0.9;
+            filter: alpha(opacity=90);
+            position: fixed;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 9994;
+            display: none;
+        }
+
+        .pop-wrap {
+            position: fixed;
+            left: 0;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            z-index: 9995;
+            overflow: auto;
+            display: none;
+        }
+
+        .pop-container {
+            margin: 40px auto;
+            display: block;
+            width: 700px !important;
+            background: white;
+            position: relative;
+        }
+
+        .pop-block {
+            position: relative;
+        }
+
+        .pop-content {
+            padding: 20px;
+            color: #333;
+            word-wrap: break-word;
+            overflow: auto;
+            max-height: 350px;
+        }
+
+        .pop-content h1:first-child, .pop-content h2:first-child, .pop-content p:first-child {
+            margin-top: 0;
+        }
+
+        .pop-action-block {
+            background: #F89B28;
+            padding: 15px 20px;
+            border-top: 1px solid #ccc;
+            text-align: center;
+        }
+
+        .pop-title {
+            margin: 0;
+            padding-bottom: 10px;
+            font-size: 26px;
+            font-weight: bold;
+            line-height: 28px;
+            padding: 20px;
+            margin-bottom: 0;
+        }
+
+        /*.pop-btn-close {
+            cursor:pointer;
+        }
+        */
+        .pop-btn-close {
+            font-family: arial, sans-serif;
+            position: absolute;
+            color: #888;
+            font-size: 28px;
+            width: 30px;
+            height: 30px;
+            line-height: 31px;
+            text-align: center;
+            cursor: pointer;
+            right: 0px;
+            top: 0px;
+            background: white;
+        }
+
+        .morepast {
+            background: unset !important;
+            color: #f58b27 !important;
+        }
+
+        .morepast:hover {
+            background: #f58b27 !important;
+            color: #fff !important;
+        }
+
+        .moreevent {
+            background: unset !important;
+            color: #f58b27 !important;
+        }
+
+        .moreevent:hover {
+            background: #f58b27 !important;
+            color: #fff !important;
+        }
+
+        .card-img-top {
+            height: 100% !important;
+        }
+
+        .card-body {
+            padding: 10px 20px !important;
+        }
+
+        #tkb {
+            color:#515769;
+            text-decoration:none;
+        }
+        #tkb:hover {
+                    color:#515769;
+                    text-decoration:underline;
+            }
+
+        .accordion > .card .card-header {
+            margin-bottom: -1px;
+            padding: 10px;
+        }
+        .card-header .accicon {
+            float: right;
+            /*font-size: 20px;
+            width: 1.2em;*/
+        }
+        .card-header{
+            cursor: pointer;
+            border-bottom: none;
+        }
+        .title-dtl {
+            font-weight: 700;
+            font-style: normal;
+        }
+        .card{
+            border: 1px solid #ddd;
+        }
+        .card-body{
+            border-top: 1px solid #ddd;
+            padding: 10px !important;
+        }
+        .card-header:not(.collapsed) .rotate-icon {
+            transform: rotate(180deg);
+        }
+
+        @media  only screen and (max-width: 724px) {
+            /* .first-slide {
+                display:none;
+            }
+            */
+            #myCarousel {
+                height: 16rem;
+            }
+
+            .carousel-item > img {
+                /*height: 16rem;
+                */
+                height: 20rem;
+            }
+
+            .counting {
+                /*margin-top: 50px;
+                */
+                /* margin-top: 102px;
+                */
+                margin-top: 60px;
+            }
+
+            .overlap-counting {
+                border-radius: 6px !important;
+                /* padding-top: 10% !important;
+                */
+            }
+
+            .card-img-top {
+                height: 100% !important;
+            }
+
+            .borrower-front {
+                padding-bottom: 4% !important
+            }
+
+            /* .tron {
+                border-bottom-color: #515769;
+                border-bottom-style: solid;
+                border-bottom-width: 2px;
+            }
+            */
+        }
+
+        .tableInEvent {
+            width: 90%;
+        }
+
+        .Calculator {
+            padding-top: 6.5rem !important;
+            z-index: 2;
+        }
+
+        @media (min-width: 320px) and (max-width: 480px) {
+            .tableInEvent {
+                width: 100% !important;
+                padding: unset !important;
+            }
+
+            .carousel-item {
+                background-color: #fff;
+            }
+
+            .Calculator {
+                padding-top: 1.5rem !important;
+                z-index: 1;
+            }
+        }
+
+        @media (min-width: 481px) and (max-width: 767px) {
+            .col-lg-3 {
+                padding-bottom: 2% !important;
+            }
+
+            .tableInEvent {
+                width: 100% !important;
+                padding: unset !important;
+            }
+
+            .carousel-item {
+                background-color: #fff;
+            }
+
+            .Calculator {
+                padding-top: 1.5rem !important;
+                z-index: 1;
+            }
+        }
+
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .col-lg-3 {
+                padding-bottom: 2% !important;
+            }
+
+            .tableInEvent {
+                width: 100% !important;
+                padding: unset !important;
+            }
+        }
+
+        /* ##Device = Tablets, Ipads (landscape) ##Screen = B/w 768px to 1024px */
+        @media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+            .col-lg-3 {
+                padding-bottom: 2% !important;
+            }
+        }
+    </style>
+
+    <style>
+      
+      h5 > a {
+        position: relative;
+        color: white;
+        text-decoration: none;
+      }
+
+      h5 > a:hover {
+        color: white;
+      }
+
+      h5 > a:before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 2px;
+        bottom: 0;
+        left: 0;
+        background-color: white;
+        visibility: hidden;
+        -webkit-transform: scaleX(0);
+        transform: scaleX(0);
+        -webkit-transition: all 0.3s ease-in-out 0s;
+        transition: all 0.3s ease-in-out 0s;
+      }
+
+      h5 > a:hover:before {
+        visibility: visible;
+        -webkit-transform: scaleX(1);
+        transform: scaleX(1);
+      }
+
+
+      .dark {
+          background-color: #222;
+          color: #e6e6e6;
+          border-color: #e6e6e6;
+      }
+      .card .dark {
+        background-color: #3e3e3e;
+        color: #101010;
+      }
+      #overlay{
+        position:fixed;
+        z-index:99999;
+        top:0;
+        left:0;
+        bottom:0;
+        right:0;
+        background:#fff;
+        /* background:rgba(0,0,0,0.9); */
+        transition: 1s 0.4s;
+      }
+      #progress{
+        height:1px;
+        background:#ff9607;
+        position:absolute;
+        width:0;
+        top:50%;
+      }
+      #progstat{
+        font-size:0.7em;
+        letter-spacing: 3px;
+        position:absolute;
+        top:50%;
+        margin-top:-40px;
+        width:100%;
+        text-align:center;
+        color:#ff9607;
+      }
+      #whatsapp-cs {
+        box-sizing: content-box;
+        padding: 5px 0px 0px 5px;
+        font-family: arial;
+        font-size: 12px;
+        transition: 1s;
+        position: fixed;
+        /* bottom: 55px;
+        right: 5px; */
+        bottom: 92px;
+        right: 10px;
+        z-index: 9000;
+      }
+      #whatsapp-cs #icon-wa {
+        background: url('assets/front2019/images/icons/CS-icon.png') no-repeat center;
+      }
+      #whatsapp-cs .wacs-icon {
+        -webkit-border-radius: 47px;
+        /* border-radius: 47px; */
+        /* -webkit-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+        -moz-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5);
+        /* box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+        text-decoration: none;
+        height: 60px;
+        width: 60px;
+        font-weight: bold;
+        /* color: #ffffff; */
+        display: block;
+        padding: 10px;
+      }
+      .triggerButton + label {
+        background: url('assets/img/icon/customer-service.png') no-repeat center;
+        cursor: pointer;
+        background-size: cover;
+        position: relative;
+        right: 5px;
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        z-index: 2147483648;
+      }
+      .triggerButton {
+        display: none;
+      }
+
+      #faq_floating_fab {
+        box-sizing: content-box;
+        padding: 5px 0px 0px 5px;
+        font-family: arial;
+        font-size: 12px;
+        transition: 1s;
+        position: fixed;
+        bottom: 40px;
+        right: 10px;
+        z-index: 9000;
+      }
+      #faq_floating_fab #icon {
+        background: url('assets/img/icon/faq.png') no-repeat center;
+      }
+      #faq_floating_fab .faq-icon {
+        -webkit-border-radius: 47px;
+        /* border-radius: 47px; */
+        /* -webkit-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+        -moz-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5);
+        /* box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+        text-decoration: none;
+        height: 60px;
+        width: 60px;
+        font-weight: bold;
+        /* color: #ffffff; */
+        display: block;
+        padding: 10px;
+      }
+      #calculator_floating {
+        box-sizing: content-box;
+        /* padding: 5px 0px 0px 5px; */
+        font-family: arial;
+        font-size: 12px;
+        transition: 1s;
+        position: fixed;
+        bottom: 75%;
+        right: 10px;
+        z-index: 9000;
+      }
+      #calculator_floating #icon {
+        background: url('assets/img/icon/faq.png') no-repeat center;
+      }
+      #calculator_floating .faq-icon {
+        -webkit-border-radius: 47px;
+        /* border-radius: 47px; */
+        /* -webkit-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+        -moz-box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5);
+        /* box-shadow: 0px 0px 17px rgba(50, 50, 50, 0.5); */
+        text-decoration: none;
+        height: 60px;
+        width: 60px;
+        font-weight: bold;
+        /* color: #ffffff; */
+        display: block;
+        padding: 10px;
+      }
+
+      .triggerCal + label {
+        background:  url('assets/img/icon/cal.png?v=2') no-repeat center;
+        cursor: pointer;
+        background-size: cover;
+        position: relative;
+        right: 5px;
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        z-index: 2147483648;
+      }
+      .triggerCal {
+        display: none;
+      }
+
+      #calculator_floating:hover .card-simulasi,
+      #calculator_floating:hover + .card-simulasi,
+      #calculator_floating:hover > .card-simulasi,
+      #calculator_floating:hover ~ .card-simulasi{
+            background-color: #000;
+        }
+
+      .demo-modal {
+        /* background-color: #FFF; */
+        /* box-shadow: 0 11px 15px -7px rgba(0, 0, 0, 0.2), 0 24px 38px 3px rgba(0, 0, 0, 0.14), 0 9px 46px 8px rgba(0, 0, 0, 0.12); */
+        /* padding: 24px; */
+        /* width: 60%; */
+        position: relative;
+        display: none;
+      }
+      /* .calculator-push {
+        box-shadow: 0 11px 15px -7px rgba(0, 0, 0, 0.2), 0 24px 38px 3px rgba(0, 0, 0, 0.14), 0 9px 46px 8px rgba(0, 0, 0, 0.12);
+      } */
+
+      @media  screen and (max-width: 767px) {
+        .demo-modal-multiple-1 {
+          width: 60%;
+        }
+      }
+
+      .triggerButton:checked ~ .one {
+          background: url('assets/img/icon/whatsapp-cs.png') no-repeat center;
+          transform: translateX(-5em);
+          transition-delay: .2s;
+      }
+      .triggerButton:checked ~ .one, .triggerButton:checked ~ .two, .triggerButton:checked ~ .three {
+          opacity: 1;
+      }
+      .one, .two, .three {
+        cursor: pointer;
+        position: absolute;
+        right: 1em;
+        bottom: 1em;
+        padding: 1em;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        opacity: 0;
+        z-index: 1;
+        transform: rotateZ(90deg);
+        font-size: 1em;
+        color: #fff;
+        transition-property: all;
+        transition-duration: .35s;
+        transition-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+      .triggerButton:checked ~ .two {
+        background: url('assets/img/icon/call-cs.png') no-repeat center;
+        transform: translateX(-3.5em) translateY(-4.2em);
+        transition-delay: .1s;
+        background-size: 44px;
+      }
+      .site-navbar .site-navigation .site-menu > li > a {
+        padding: 4px 10px !important;
+      }
+      .site-navbar .site-navigation .site-menu .has-children > a::before {
+        left: 90%;
+        right: unset !important;
+      }
+
+      @media (min-width: 481px) and (max-width: 767px) {
+        .site-mobile-menu .site-mobile-menu-header {
+          padding-left: 13% !important;
+        }
+        .site-mobile-menu .site-mobile-menu-header .site-mobile-menu-close span {
+          font-size: 22px !important;
+          text-align: center !important;
+          vertical-align: middle !important;
+        }
+        .site-mobile-menu .site-nav-wrap .arrow-collapse:hover {
+          color: #ff9607;
+        }
+      }
+      @media (min-width: 320px) and (max-width: 480px) {
+        .site-mobile-menu .site-mobile-menu-header {
+          padding-left: 13% !important;
+        }
+        .site-mobile-menu .site-mobile-menu-header .site-mobile-menu-close span {
+          font-size: 22px !important;
+          text-align: center !important;
+          vertical-align: middle !important;
+        }
+        .site-mobile-menu .site-nav-wrap .arrow-collapse:hover {
+          color: #ff9607;
+        }
+      }
+
+    </style>
+    <style>
+    .jBox-Modal .jBox-content {
+      padding: unset !important;
+    }
+    </style>
+</head>
+
+<body>
+
+
+
+    <div id="whatsapp-cs">
+        <input id="triggerButton" class="triggerButton" type="checkbox" />
+      <label for="triggerButton"></label>
+      <div class="one" onclick="window.open('https://api.whatsapp.com/send?phone=6282298983782', '_blank')"></div>
+      <div class="two" onclick="window.open('tel:+6282123560303', '_blank')"></div>
+      
+    </div>
+    <div id="faq_floating_fab">
+      <a id="icon" class="faq-icon" href="./faq"></a>
+    </div>
+    
+    
+      <div id="overlay">
+            <div id="progstat"></div>
+            <div id="progress"></div>
+          </div>
+   <header class="header_area">
+          <div class="site-mobile-menu">
+   <div class="site-mobile-menu-header">
+      
+               <a href="https://www.estakapital.co.id/login"><button class="btn border border-warning rounded" style="">Masuk</button></a>
+         <a href="https://www.estakapital.co.id/registrasi-lender/individu/step-1"><button class="btn border border-warning rounded" style="background-color: #ff9607;color: #fff !important;">Daftar</button></a>
+            <div class="site-mobile-menu-close mt-3">
+         <span class="icon-close2 js-menu-toggle"></span>
+      </div>
+   </div>
+   <div class="site-mobile-menu-body"></div>
+</div>
+<!-- .site-mobile-menu -->
+
+<div class="site-navbar-wrap js-site-navbar">
+      <div class="site-navbar">
+         <nav class="navbar fixed-top site-navigation text-right">
+            <div class="navbar-brand">
+                  <a  href="https://www.estakapital.co.id">
+                                    <img height="40" class="logo-img logo-img-active front-ekf" style="padding-left:20px;padding-top:5px" src="https://www.estakapital.co.id/assets/front2019/images/logo-dark1.png?v=2" alt="Esta Kapital Fintek">
+                                    </a>
+                  <!-- <img width="150" class="logo-img logo-img-active" src="https://www.estakapital.co.id/assets/front2019/images/portrait/terdaftar-dan-diawasi-ojk.png?v=4" alt="Esta Kapital Fintek"> -->
+            </div>
+            
+            <div class="d-inline-block d-lg-none py-3">
+               <a href="javascript:void(0)" class="site-menu-toggle js-menu-toggle text-black"><span class="icon-menu h3"></span></a>
+            </div>
+
+            <ul class="site-menu js-clone-nav d-none d-lg-block">
+               <li class="has-children active">
+                  <a href="#" style="color:black !important;">Pendanaan</a>
+                  <ul class="dropdown arrow-top">
+                     <li><a href="https://www.estakapital.co.id/individu">Individu</a></li>
+                     <li><a href="https://www.estakapital.co.id/institusi">Institusi</a></li>
+                     <li><a href="https://www.estakapital.co.id/kemitraan">Kemitraan</a></li>
+                  </ul>
+               </li>
+               <li><a href="https://www.estakapital.co.id/tentang-kami">Profile</a></li>
+               <!-- <li><a href="">Blog</a></li> -->
+               <li><a href="https://www.estakapital.co.id/hubungi-kami">Hubungi Kami</a></li>
+                                                            </ul>
+         </nav>
+      </div>
+</div>
+   </header>
+
+       <!-- Slider main container -->
+        <div class="swiper-container" style="padding-top:70px">
+    
+
+<!-- Additional required wrapper -->
+    <div class="swiper-wrapper">
+		
+				
+		
+		<div class="swiper-slide">
+			<a href="https://www.estakapital.co.id/esta-november">
+				<img class="third-slide" src="https://www.estakapital.co.id/assets/front2019/images/portrait/home3.jpg?v=1" width="100%" alt="Promo Cashback November 2022">
+			</a>
+		</div>
+
+		<div class="swiper-slide">
+			<a href="https://www.estakapital.co.id/esta-bpkb">
+				<img class="five-slide" src="https://www.estakapital.co.id/assets/front2019/images/portrait/home5.jpg?v=1" width="100%" alt="Pendanaan dengan jaminan asset BPKB kendaraan">
+			</a>
+		</div>
+
+		<div class="swiper-slide">
+			<a href="https://www.estakapital.co.id/esta-proteksi">
+				<img class="six-slide" src="https://www.estakapital.co.id/assets/front2019/images/portrait/home6.jpg?v=1" width="100%" alt="EstaProteksi untuk EstaLender">
+			</a>
+		</div>
+		
+
+
+    
+
+    
+    
+    <!-- End Slides -->
+  </div>
+            <div class="swiper-pagination" style="top:85% !important;"></div>
+        
+</div>
+
+       
+            <div class="container counting">
+            <div class="row justify-content-center overlap-section overlap-counting py-3" style="z-index: 2;">
+                <div class="col-md-4 text-center tron">
+                    <h1 class="count" data-timer="2000" data-val="167599">167599</h1>
+                    Pengusaha Mikro Yang Telah Dibiayai
+                </div>
+                <div class="col-md-4 text-center tron">
+                    <h1 class="count" data-val="654.23" data-prefix="M" data-real="654.23">654.23</h1>
+                    Total Pembiayaan Yang Telah Disalurkan
+                </div>
+                <div class="col-md-4 text-center tron">
+                    <h1 class="count" data-val="86.24" data-prefix="%">86.24 %</h1>
+                    <a href="javascript:void(0)" id="tkb">
+                        Tingkat Keberhasilan < 90
+						
+                        <i class="fa fa-info-circle infotkb90" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    
+    <div class="container-fluid bg-light" style=" margin-top: -40px;">
+        <div class="row justify-content-left" style="align-items: center;">
+            <div class="col-lg-6" style=" padding-left: 4rem; padding-right: 2rem; ">
+                                    <h1 class="titlei text-left" style="color: black;margin-top: 3rem;">Doing Good,<br>While Doing Well.
+                    </h1>
+                    <h5 style="line-height: 1.5em">
+                        <p style=" margin-bottom: 2rem;">Kembangkan dana Anda bersama EstaKapital dan nikmati imbal hasil
+                            <a style="background-color: #ff8423;color:#fff;padding: 2px">flat hingga 15% p.a.</a><br><br>Tidak hanya mendapatkan passive income, dengan melakukan pendanaan di EstaKapital, dana yang Anda kembangkan memiliki dampak sosial terhadap pertumbuhan ekonomi UMKM di Indonesia.
+                        </p></h5>
+                            </div>
+                            <div class="col-lg-6-no-padding">
+                    <img src="https://www.estakapital.co.id/assets/images/home/goingwell.png" class="img-fluid" alt="Responsive image">
+                </div>
+                    </div>
+    </div>
+
+    <div class="container-fluid bg-white">
+        <div class="row">
+            <div class="col-lg-6-no-padding">
+                <img src="https://www.estakapital.co.id/assets/images/home/workimg.png" class="img-fluid" alt="Responsive image">
+            </div>
+            <div class="col-lg-6" style=" padding-left: 4rem; padding-right: 2rem; ">
+                                    <h2 class="title text-left" style="color: black;margin-top: 3rem;">
+                        <a style="background-color: #ff8423;color:#fff;padding: 2px">CARA KERJA<br></a>P2P LENDING ESTAKAPITAL
+                    </h2>
+                    <h5 style="line-height: 1.5em">
+                        <p style="">EstaKapital adalah salah satu platform Peer-to-Peer (P2P) Lending yang memungkinkan pemberi dana dan penerima dana untuk terhubung
+                            <a style="background-color: #ff8423;color:#fff;padding: 2px">langsung secara online.</a><br><br>EstaKapital memiliki cara kerja yang
+                            <br><a style="background-color: #ff8423;color:#fff;padding: 2px">efisien dan transparan</a> dalam menyediakan akses ke layanan keuangan kepada pelaku usaha mikro kecil menengah.<br><br>Anda
+                            <a style="background-color: #ff8423;color:#fff;padding: 2px">sebagai Lender,</a> menyalurkan dana yang ingin Anda kembangkan melalui platform EstaKapital dengan skema sebagai berikut.
+                        </p></h5>
+                            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid bg-light">
+        <div class="row justify-content-left" style="align-items: center;">
+            <div class="col-lg-6" style=" padding-left: 4rem; padding-right: 2rem; ">
+                                    <h2 class="title text-left" style="color: black;margin-top: 3rem;">
+                        <a style="background-color: #ff8423;color:#fff;padding: 2px">MENGAPA MEMILIH</a> ESTAKAPITAL
+                    </h2>
+                    <h5 style="line-height: 1.5em">
+                        <p style=" margin-bottom: 3rem;">Mengembangkan dana tidak pernah
+                            <a style="background-color: #ff8423;color:#fff;padding: 2px">semudah dan se-cuan ini.</a><br><br>EstaKapital menawarkan imbal hasil yang menarik,
+                            <br><a style="background-color: #ff8423;color:#fff;padding: 2px">flat hingga 15% p.a.</a> dan dengan sistem pengembalian mingguan, para Lender akan dapat menikmati imbal hasilnya dengan cepat
+                        </p></h5>
+                            </div>
+            <div class="col-lg-6-no-padding" style="padding-left: 4%;padding-right: 4%;">
+                <img src="https://www.estakapital.co.id/assets/images/home/products.png" class="img-fluid" alt="Responsive image">
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid bg-white">
+        <div class="row justify-content-center" style="align-items: center;">
+
+            <div class="col-lg-6-no-padding">
+                                    <img src="https://www.estakapital.co.id/assets/images/home/mobileinhand.png" class="img-fluid" alt="Responsive image" style="padding:28px;">
+                            </div>
+            <div class="col-lg-6" style=" padding-left: 4rem; padding-right: 2rem; ">
+
+                                    <h2 class="title text-left" style="color: black;margin-top: 1rem;">SEMUA
+                        <a style="background-color: #ff8423;color:#fff;padding: 2px">DALAM GENGGAMAN<br></a></h2>
+                    <h5 style="line-height: 1.5em">
+                        <p style=" margin-bottom: 3rem;">Unduh aplikasi EstaKapital di Google Play Store & Apple App Store sekarang dan segera
+                            <a style="background-color: #ff8423;color:#fff;padding: 2px">dapatkan passive income</a> dengan melakukan pendanaan produktif secara nyaman untuk memperoleh imbal hasil.<br><br><a style="background-color: #ff8423;color:#fff;padding: 2px">Di mana pun & kapan pun.</a>
+                        </p></h5>
+                                                    <br>
+                    <br>
+                                <br>
+                <div class="text-left" style="margin-left: -0.8rem;">
+                    <a href="https://apps.apple.com/id/app/id1529211227" target="_blank">
+                        <img class="img-fluid justify-content-left" src="https://www.estakapital.co.id/assets/images/home/LogoAppsStore.png" alt="App Store Download" width="152">
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.estakapital.investor&hl=en_US" target="_blank">
+                        <img class="img-fluid" src="https://www.estakapital.co.id/assets/images/home/LogoPlayStore.png" alt="Play Store Download" width="152">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid bg-light">
+        <div class="row justify-content-center" style="align-items: center;">
+
+            <div class="col-lg-6" style=" padding-left: 4rem; padding-right: 2rem; ">
+                                    <h2 class="title text-left" style="color: black;margin-top: 3rem;">KALKULATOR
+                        <a style="background-color: #ff8423;color:#fff;padding: 2px">IMBAL HASIL<br></a></h2>
+                    <h5 style="line-height: 1.5em">
+                        <p style="margin-bottom: 2rem;">Platform P2P Lending EstaKapital menawarkan peluang bagi para Lender untuk mengembangkan dana mereka dan memperoleh imbal hasil yang menarik.<br><br>Dengan menggunakan kalkulator ini, Lender dapat
+                            <br><a style="background-color: #ff8423;color:#fff;padding: 2px">memproyeksikan imbal hasil</a> yang akan didapat.
+                        </p></h5>
+                            </div>
+
+            <div class="col-lg-6-no-padding" style=" padding-left: 5%; padding-right: 8%;  padding-top: 1.5rem; padding-bottom: 1.5rem;">
+                <div class="card-simulasi-with-bg">
+                    <div class="form-group">
+                        <p style="color: #fff">Dana yang Ingin Dikembangkan</p>
+                        <input type="number" class="form-control" id="nominal_pendanaan" maxlength="12" oninput="maxnumber(this);" style="font-size: 18px;color: #000;background-color: #fff;">
+                        <small id="text_nominal" style="color: white;"></small> <small style="float:right;"><i>
+                                <p style="color: #fff">* Sudah Termasuk Biaya Provisi 1%</p></i></small>
+                        <br />
+                        <small id="notif_nominal" style="color: white;"></small>
+                    </div>
+                    <div>
+                        <div class="form-group">
+                            <p style="color: #fff">Tingkat Risiko</p>
+                            <select class="form-control" id="risiko">
+                                <option value="R">Rendah</option>
+                                <option value="M">Menengah</option>
+                                <option value="T">Tinggi</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <p style="color: #fff">Bunga Flat</p>
+                            <span class="ganti_risiko">
+                      <select class="form-control" id="bunga" onchange="CekRicek()">
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                      </select>
+                    </span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <p style="color: #fff">Estimasi Pengembalian</p>
+                        <input type="text" class="form-control" id="estimasi" style="font-size: 24px;color: #000;background-color: #fff;" disabled>
+                        <small style="float:right;"><i><p style="color: #fff">** Tenor pinjaman 40 minggu</p>
+                            </i></small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid bg-white">
+        <div class="row justify-content-center" style="align-items: center; padding-top: 4rem; padding-bottom: 4rem;">
+
+                            <div class="col-lg-6-no-padding" style=" padding-left: 3rem; padding-right: 2rem; ">
+                    <img class="img-fluid" src="https://www.estakapital.co.id/assets/images/home/products/estaweekly.png" alt="App Store Download" width="30%" style="padding-left: 8px;padding-right: 8px;">
+                    <img class="img-fluid" src="https://www.estakapital.co.id/assets/images/home/products/estamonthly.png" alt="App Store Download" width="30%" style="padding-left: 8px;padding-right: 8px;">
+                    <img class="img-fluid" src="https://www.estakapital.co.id/assets/images/home/products/estaquickly.png?v=2" alt="Play Store Download" width="30%" style="padding-left: 8px;padding-right: 8px;">
+                </div>
+            
+            <div class="col-lg-6" style=" padding-left: 4rem; padding-right: 2rem; ">
+                                    <h2 class="title text-left" style="color: black;">PILIH JENIS PASSIVE INCOME<br><a style="background-color: #ff8423;color:#fff;padding: 2px">YANG SESUAI</a> DENGAN ANDA
+                    </h2>
+                    <h5 style="line-height: 1.5em">
+                        <p style=" margin-bottom: 3rem;">Terdapat
+                            <a style="background-color: #ff8423;color:#fff;padding: 2px">3 pilihan produk EstaKapital:</a> Esta Weekly, Esta Monthly dan EstaQuickly.<br><br>Anda bisa memilih produk pendanaan sesuai dengan
+                            <a style="background-color: #ff8423;color:#fff;padding: 2px">kenyamanan Anda</a> dalam mengembangkan dana.
+                        </p></h5>
+                            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid bg-light">
+                    <h2 class="title text-left" style="color: black; padding-left: 3rem; padding-top: 2.5rem;">
+                <a style="background-color: #ff8423;color:#fff;padding:2px">MARKETPLACE</a></h2>
+                <div style="margin-top: 3rem;">
+                            <div class="owl-carousel galerimitra p-4">
+                    <div><img src="https://www.estakapital.co.id/assets/images/home/mitra/mitra1.png" class="galerithumb"></div>
+                    <div><img src="https://www.estakapital.co.id/assets/images/home/mitra/mitra2.png" class="galerithumb"></div>
+                    <div><img src="https://www.estakapital.co.id/assets/images/home/mitra/mitra3.png" class="galerithumb"></div>
+                    <div><img src="https://www.estakapital.co.id/assets/images/home/mitra/mitra4.png" class="galerithumb"></div>
+                    <div><img src="https://www.estakapital.co.id/assets/images/home/mitra/mitra5.png" class="galerithumb"></div>
+                    <div><img src="https://www.estakapital.co.id/assets/images/home/mitra/mitra6.png" class="galerithumb"></div>
+                    <div><img src="https://www.estakapital.co.id/assets/images/home/mitra/mitra7.png" class="galerithumb"></div>
+                </div>
+                    </div>
+        <br>
+    </div>
+
+    <div class="container-fluid bg-white  p-4 ">
+                    <h2 class="title text-left" style="color: black; padding-left: 3rem; padding-top: 2.5rem;">APA KATA
+                <a style="background-color: #ff8423; color: #fff; padding: 2px;">MEREKA</a></h2>
+                <div class="owl-carousel galerivideo pop" style="margin-top: 3.4rem; margin-bottom: 1rem;">
+            <div data-ytb="testimoni">
+                <img src="https://www.estakapital.co.id/assets/images/home/testimoni/testimoni4.png" class="galerithumb"></div>
+            <div data-ytb="testimoni">
+                <img src="https://www.estakapital.co.id/assets/images/home/testimoni/testimoni.png" class="galerithumb"></div>
+            <div data-ytb="testimoni">
+                <img src="https://www.estakapital.co.id/assets/images/home/testimoni/testimoni1.png" class="galerithumb"></div>
+            <div data-ytb="testimoni">
+                <img src="https://www.estakapital.co.id/assets/images/home/testimoni/testimoni2.png" class="galerithumb"></div>
+            <div data-ytb="testimoni">
+                <img src="https://www.estakapital.co.id/assets/images/home/testimoni/testimoni3.png" class="galerithumb"></div>
+        </div>
+    </div>
+
+    <div class="container-fluid bg-light  p-4 ">
+                    <h2 class="title text-left" style="color: black; padding-left: 3rem; padding-top: 2.5rem;">GALERI
+                <a style="background-color: #ff8423;color:#fff;padding:2px">VIDEO ESTAKAPITAL</a></h2>
+                <div class="owl-carousel galerivideo" style="margin-top: 3.4rem; margin-bottom: 1rem;">
+            <div data-ytb="sDr_sHW-1Vk"><img src="https://www.estakapital.co.id/assets/images/home/video1.png" class="galerithumb"></div>
+            <div data-ytb="Qmkm8ziXFj0"><img src="https://www.estakapital.co.id/assets/images/home/video2.png" class="galerithumb"></div>
+            <div data-ytb="eRGY9N6HXq4"><img src="https://www.estakapital.co.id/assets/images/home/video3.png" class="galerithumb"></div>
+            <div data-ytb="mC-38tK3J88"><img src="https://www.estakapital.co.id/assets/images/home/video4.png" class="galerithumb"></div>
+        </div>
+    </div>
+
+    <div class="container-fluid bg-white">
+                    <h2 class="title text-left" style="color: black; padding-left: 3rem; padding-top: 2.5rem;">
+                <a style="background-color: #ff8423;color: #fff;padding: 2px">MITRA KAMI</a></h2>
+                <div style=" margin-top: 3.4rem; ">
+            <div class="owl-carousel galeriicon" style="margin-bottom: 2.5rem;">
+                <img class="images-client" src="https://www.estakapital.co.id/assets/images/home/partners/edv.png" width="260">
+                <img class="images-client" src="https://www.estakapital.co.id/assets/images/home/partners/bni.png" width="260">
+                <img class="images-client" src="https://www.estakapital.co.id/assets/images/home/partners/bri.png" width="260">
+                <img class="images-client" src="https://www.estakapital.co.id/assets/images/home/partners/digisign.png" width="260">
+                <img class="images-client" src="https://www.estakapital.co.id/assets/images/home/partners/privy.png" width="260">
+                <img class="images-client" src="https://www.estakapital.co.id/assets/images/home/partners/sinarmas.png" width="260">
+                <img class="images-client" src="https://www.estakapital.co.id/assets/images/home/partners/src.png" width="260">
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal" tabindex="-1" role="dialog" id="ModalGaleriVideo">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal fade" id="imagemodal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <img src="" class="imagepreview" style="width: 100%;">
+        </div>
+    </div>
+
+    
+    <div class="modal fade" id="tkbmodal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header no-border-header text-center">
+                    <h5 class="modal-title">Tingkat Keberhasilan (TKB)</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div>
+                        <p>
+                            Sesuai dengan ketentuan OJK, Tingkat Keberhasilan atau disingkat TKB merupakan tingkat keberhasilan penyelenggara P2P Lending dalam memfasilitasi penyelesaian kewajiban pinjam meminjam antara peminjam kepada pemberi dana dalam jangka waktu tertentu hari sejak jatuh tempo.
+                        </p>
+                    </div>
+                    <div class="accordion" id="accordionTkb">
+                        <div class="card">
+                            <div class="card-header collapsed" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                <span class="title-dtl">TKB0: 1.96%</span>
+                                <span class="accicon"><i class="fas fa-angle-down rotate-icon"></i></span>
+                            </div>
+                            <div id="collapseOne" class="collapse" data-parent="#accordionTkb">
+                                <div class="card-body">
+                                    TKB0 adalah ukuran tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban Pendanaan dalam jangka waktu sampai dengan 0 (nol) hari kalender terhitung sejak jatuh tempo. Rate TKB0 didapat dari perhitungan sebagai berikut:
+                                    <br><br><span class="tkb-rate-desc">TKB0 = 100% - TWP0</span><br><br> TWP0= (Outstanding wanprestasi diatas hari jatuh tempo / Total Outstanding) x 100%
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-header collapsed" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                <span class="title-dtl">TKB30: 15.119%</span>
+                                <span class="accicon"><i class="fas fa-angle-down rotate-icon"></i></span>
+                            </div>
+                            <div id="collapseTwo" class="collapse" data-parent="#accordionTkb">
+                                <div class="card-body">
+                                    TKB30 adalah ukuran tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban Pendanaan dalam jangka waktu sampai dengan 30 (tiga puluh) hari kalender terhitung sejak jatuh tempo. Rate TKB30 didapat dari perhitungan sebagai berikut:
+                                    <br><br><span class="tkb-rate-desc">TKB30 = 100% - TWP30</span><br><br> TWP30= (Outstanding wanprestasi diatas 30 hari / Total Outstanding) x 100%
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-header collapsed" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false">
+                                <span class="title-dtl">TKB60: 66.45%</span>
+                                <span class="accicon"><i class="fas fa-angle-down rotate-icon"></i></span>
+                            </div>
+                            <div id="collapseThree" class="collapse" data-parent="#accordionTkb">
+                                <div class="card-body">
+                                    TKB60 adalah ukuran tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban Pendanaan dalam jangka waktu sampai dengan 60 (enam puluh) hari kalender terhitung sejak jatuh tempo. Rate TKB60 didapat dari perhitungan sebagai berikut:
+                                    <br><br><span class="tkb-rate-desc">TKB60 = 100% - TWP60</span><br><br> TWP60= (Outstanding wanprestasi diatas 60 hari / Total Outstanding) x 100%
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-header collapsed" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false">
+                                <span class="title-dtl">TKB90: 90.13%</span>
+                                <span class="accicon"><i class="fas fa-angle-down rotate-icon"></i></span>
+                            </div>
+                            <div id="collapseFour" class="collapse" data-parent="#accordionTkb">
+                                <div class="card-body">
+                                    TKB90 adalah ukuran tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban Pendanaan dalam jangka waktu sampai dengan 90 (sembilan puluh) hari kalender terhitung sejak jatuh tempo. Rate TKB90 didapat dari perhitungan sebagai berikut:
+                                    <br><br><span class="tkb-rate-desc">TKB90 = 100% - TWP90</span><br><br> TWP90= (Outstanding wanprestasi diatas 90 hari / Total Outstanding) x 100%
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+       <div class="modal" id="myModalLoader" role="dialog" style="z-index: 10050;opacity:1;" style="padding-top: 300px !important;">
+   
+</div> 
+   <footer class="footer text-center">
+      <div class="container">
+   <div class="row">
+      <div class="row col-24 col-sm-12 col-lg-8 text-center">
+         <div class="col-12 col-sm-2 col-lg-6">
+            <div class="text-left">
+            <h5> <a href="https://www.estakapital.co.id/kebijakan-privasi" style="color:white;"> Kebijakan Privasi </a></h5>
+            
+            <br/>
+            <h5>HUBUNGI KAMI</h5>
+            <div class="row">
+               <div class="col-md-1" style="padding-right:0"><i class="fas fa-map-marker-alt"></i></div>
+               <div class='col text-left'>
+                  <div class="col-md-12" style="padding:0 1rem">Synergy Building, Lt. 7, Unit 3 <br>
+                     Jl. Jalur Sutera Barat Kav.17, ALAM SUTERA
+                     Kel. Panunggangan Timur, Kec. Pinang
+                     Kota Tangerang, Banten 15143, INDONESIA. 
+                  </div>
+               </div>
+            </div>
+            </div>
+         </div>
+         <div class="col-12 col-sm-2 col-lg-6 text-left">
+            <h5> <a href="https://www.estakapital.co.id/kebijakan-privasi" style="color:white;">  </a></h5>
+            
+            <br/>
+            <br/>
+                        <br/>
+            <div class="row">
+               <div class="col-1" style="padding-right:0"><i class="fas fa-phone"></i></div>
+               <div class="col-11" style="padding:0 1rem">0822 9898 3782</div>
+            </div>
+            <div class="row">
+               <div class="col-1" style="padding-right:0"><i class="fab fa-whatsapp"></i></div>
+               <div class="col-11" style="padding:0 1rem">0822 9898 3782</div>
+            </div>
+            <div class="row">
+               <div class="col-1" style="padding-right:0"><i class="far fa-envelope"></i></div>
+               <div class="col-11" style="padding:0 1rem">support@estakapital.co.id</div>
+            </div>
+            <div class="col-md-8" style="padding-top: 0.5rem">
+               <ul class="media-sosial text-center p-0">
+                  <li><a class="text-white fab fa-facebook-f fb" target="_blank" href="https://www.facebook.com/estakapitalfintek/"></a></li>
+                  <li><a class="text-white fab fa-instagram ig" target="_blank" href="https://www.instagram.com/esta.kapital/"></a></li>
+                  <li><a class="text-white fab fa-youtube yt" target="_blank" href="https://www.youtube.com/channel/UCHyCdsmXOU56X89Vz2_4NWQ"></a></li>
+               </ul>
+            </div>
+         </div>
+         
+         <div class="col-lg-10 text-center">
+            <h6 class="text-white">Esta Kapital Fintek berizin dan diawasi oleh Otoritas Jasa Keuangan</h6>
+            <a href="https://www.ojk.go.id/en/berita-dan-kegiatan/pengumuman/Pages/OJK-Certifies-Esta-Kapital-Fintek-as-Registered-IT-Based-Money-Lending-Services-Provider.aspx">S-5961/NB.111/2017</a> <br>
+            <a href="https://www.ojk.go.id/en/berita-dan-kegiatan/pengumuman/Pages/OJK-Certifies-Esta-Kapital-Fintek-as-Registered-IT-Based-Money-Lending-Services-Provider.aspx">KEP-129/D.05/2019</a>
+         </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 text-left">
+            <div class="row text-left mb-3">
+                <div class="col-sm-12 col-md-12">
+                                        <h5 class="text-left" style="margin-left:3px">Download aplikasi</h5>
+                                    </div>
+                <div class="col-sm-12 col-md-12" style="margin-left: -10px;">
+                                        <a class="ml-1 mb-1" href="https://apps.apple.com/id/app/id1529211227" target="_blank">
+                        <img class="img-fluid" src="https://www.estakapital.co.id/assets/front2019/images/home/LogoAppsStore.png" alt="App Store Download" width="45%">
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.estakapital.investor&hl=en_US" target="_blank">
+                        <img class="img-fluid" src="https://www.estakapital.co.id/assets/front2019/images/home/LogoPlayStore.png" alt="Play Store Download" width="45%">
+                    </a>
+                                    </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 col-md-12">
+                                       <img src="https://www.estakapital.co.id/assets/front2019/images/mitra/LogoAFPI&amp;SSL.png" alt="AFPI" width="90%" class="img-fluid">
+                                  </div>
+            </div>
+			
+			<div class="row text-left mb-3">
+                <div class="col-sm-12 col-md-12">
+                   
+                </div>
+                <div class="col-sm-12 col-md-12" style="margin-left: -10px;">
+                                        <a class="ml-1 mb-1" href="https://lapssjk.id/" target="_blank">
+                        <img class="img-fluid" style="margin-left: 3%;background-color: #ffffff;border-radius: 10px;" src="https://www.estakapital.co.id/assets/front2019/laps-sjk.png" alt="App Store Download" width="45%">
+                    </a>
+               
+                                    </div>
+            </div>
+      </div>
+   </div>
+</div>
+
+<div class="container line mb-3 mt-2"></div>
+<div class="container">
+   <div class="text-justify" style="padding-right: 15px;padding-left: 15px;">
+      <h6>Perhatian:</h6>
+      
+	  &nbsp;&nbsp;&nbsp;&nbsp;Hati-hati, transaksi ini berisiko tinggi. Anda dapat saja mengalami kerugian atau kehilangan uang. Jangan berutang jika tidak memiliki kemampuan membayar. Pertimbangkan secara bijak sebelum bertransaksi
+      <ol class="">
+         
+		 <li>LPBBTI adalah penyelenggaraan layanan jasa keuangan untuk
+			mempertemukan Pemberi Dana dengan Penerima Dana dalam
+			melakukan Pendanaan konvensional atau berdasarkan Prinsip
+			Syariah secara langsung melalui Sistem Elektronik dengan
+			menggunakan internet;</li>
+		 <li>kegiatan usaha LPBBTI tunduk kepada seluruh ketentuan
+			peraturan perundang-undangan yang terkait dengan LPBBTI;</li>
+		 <li>Penyelenggara adalah badan hukum Indonesia yang
+			menyediakan, mengelola, dan mengoperasikan LPBBTI baik
+			secara konvensional atau berdasarkan Prinsip Syariah;</li>
+		 <li>Penyelenggara berizin dan diawasi oleh Otoritas Jasa
+			Keuangan;</li>
+		 <li>Penyelenggara hanya dapat mengakses, memperoleh,
+			menyimpan, mengelola, memproses, dan/atau menggunakan
+			Data Pribadi Pengguna setelah mendapatkan persetujuan dari
+			Pengguna;</li>
+		 <li>Penyelenggara hanya dapat mengakses kamera, lokasi, dan
+			mikrofon pada gawai milik Pengguna;</li>
+		 <li>Pengguna harus memahami transaksi dan isi perjanjian
+			LPBBTI, termasuk batas atas fasilitas Pendanaan disesuaikan
+			dengan kemampuan Pengguna dalam melakukan transaksi;</li>
+		 <li>seluruh risiko Pendanaan yang timbul dalam transaksi LPBBTI
+			ditanggung sepenuhnya oleh Pemberi Dana. Penyelenggara
+			bertanggung jawab dalam hal terjadi kelalaian atau kesalahan
+			yang disebabkan oleh Penyelenggara dan menimbulkan
+			kerugian bagi Pemberi Dana;</li>
+		 <li>Pengguna menjamin keaslian seluruh dokumen yang
+			disampaikan. Atas setiap pemalsuan dokumen atau tindak
+			pidana lain yang dilakukan oleh Pengguna, Penyelenggara
+			dapat melakukan upaya hukum termasuk memproses
+			tindakan yang dimaksud kepada pihak yang berwenang;</li>
+		 <li>Penyelenggara tidak mengenakan biaya apa pun kepada
+			Pengguna atas pelayanan pengaduan;</li>
+		 <li>Penyelenggara menyampaikan prosedur penyelesaian dan
+			penagihan kepada Pemberi Dana dan Penerima Dana dalam
+			hal terjadi wanprestasi Pendanaan yang dilakukan oleh
+			Penerima Dana; dan</li>
+		 <li>hal lain yang perlu diperhatikan terkait karakteristik produk
+			yang dimiliki oleh Penyelenggara.</li>
+      </ol>
+      <p>
+         PT Esta Kapital Fintek merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia, yang telah mendapatkan izin usaha sebagai Penyelenggara Layanan pinjam meminjam uang berbasis teknologi informasi atau Fintech Peer to Peer (P2P) Lending dari Otoritas Jasa Keuangan (OJK) dengan surat keterangan nomor KEP-129/D.05/2019 pada tanggal 13 Desember 2019.
+      </p>
+      <p>
+         Dengan demikian, pelaksanaan kegiatannya diawasi secara ketat berdasarkan Peraturan POJK No 40 Tahun 2024 tentang Layanan
+         Pendanaan Bersama Berbasis Teknologi Informasi.
+      </p>
+      <p>
+         Pendanaan yang ditempatkan di rekening Esta Kapital Fintek adalah tidak dan tidak akan dianggap sebagai simpanan
+         yang diselenggarakan oleh Esta Kapital Fintek seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan
+         di Indonesia. Esta Kapital Fintek tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang
+         terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada situs estakapital.co.id.
+      </p>
+   </div>
+</div>
+<div class="container line thin mb-2"></div>
+<div class="container text-left">&copy; 2025 PT. Esta Kapital Fintek. All Rights Reserved.
+<p> </p>
+<br/>
+</div>   </footer>
+
+   <a href="javascript:void(0);" class="js-back-to-top back-to-top back-to-top-is-visible">
+   <i class="fa fa-angle-up" style="font-size:25px;color:grey !important;"></i>
+   <!--<i style="font-size:25px;color:grey;" class="fa"></i></a>-->
+  
+   <!-- Bootstrap core JavaScript  -->
+   
+   <script src="https://www.estakapital.co.id/assets/front2019/js/jquery-3.3.1.min.js" type="text/javascript"></script>
+      <script src="https://www.estakapital.co.id/assets/front2019/js/bootstrap.min.js" type="text/javascript"></script>
+   <script src="https://www.estakapital.co.id/assets/front2019/js/aos.js" type="text/javascript"></script>
+   <script src="https://www.estakapital.co.id/assets/front2019/js/main.js" type="text/javascript"></script>
+   <script src="https://www.estakapital.co.id/assets/front2019/js/custom.js" type="text/javascript"></script>
+   <script src="https://www.estakapital.co.id/assets/vendor/jquery.back-to-top.js" type="text/javascript"></script>
+   <script src="https://www.estakapital.co.id/assets/front2019/js/jquery.colorbox.js" type="text/javascript"></script>
+   
+   
+   
+   
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/bootbox.js/5.3.3/bootbox.min.js"></script>
+   <!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-117437879-1"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'UA-117437879-1');
+	</script>
+
+   <script>
+
+
+$(function() {
+    $('#calculator_floating').hover(function(){
+        $('.Calculator').css("display", "block"); 
+    }),
+
+    $("#Calculator").hover(function(){
+        $('.Calculator').css("display", "block");
+        }, function(){
+        $('.Calculator').css("display", "none");
+    });
+
+    $('#calculator_floating').on('click',function(){
+        $('.Calculator').css("display", "none");
+    })
+    
+});
+
+   </script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'UA-117437879-1');
+  </script>
+   <script>
+      $(function() {
+         $(".ajax").colorbox();
+         $(".iframe").colorbox({iframe:true, width:"80%", height:"80%"});
+      });
+
+   </script>
+
+   <script>
+   ;(function(){
+  function id(v){return document.getElementById(v); }
+  function loadbar() {
+    var ovrl = id("overlay"),
+        prog = id("progress"),
+        stat = id("progstat"),
+        img = document.images,
+        c = 0;
+        tot = img.length;
+
+    function imgLoaded(){
+      c += 1;
+      var perc = ((100/tot*c) << 0) +"%";
+    //   prog.style.width = perc;
+    //   stat.innerHTML = "Loading "+ perc;
+        // image1 = new Image();
+        // image1.src = 'assets/images/home/loading.gif';
+        stat.innerHTML = "<img src=https://www.estakapital.co.id/assets/images/home/loading.gif width='120' height='120' style='margin-bottom:24px'>";
+      if(c===tot) 
+      
+      return doneLoading();
+    }
+    function doneLoading(){
+      ovrl.style.opacity = 0;
+      setTimeout(function(){ 
+        ovrl.style.display = "none";
+      }, 1200);
+    }
+    for(var i=0; i<tot; i++) {
+      var tImg     = new Image();
+      tImg.onload  = imgLoaded;
+      tImg.onerror = imgLoaded;
+      tImg.src     = img[i].src;
+    }    
+  }
+  document.addEventListener('DOMContentLoaded', loadbar, false);
+}());
+   </script>
+               <script src="https://www.estakapital.co.id/assets/front2019/js/lending-calc.js?v=1"></script>
+            <script src="https://www.estakapital.co.id/assets/front2019/js/owl.carousel.min.js"></script>
+            <script src="https://www.estakapital.co.id/assets/js/popelt.min.js?v=01" type="text/javascript"></script>
+            <script src="https://www.estakapital.co.id/assets/front2019/js/swiper.min.js"></script>
+			
+			<script src="https://cdn.jsdelivr.net/npm/sweetalert2@9"></script>
+            <script type="text/javascript">
+
+                //document.addEventListener('contextmenu', event=> event.preventDefault());
+                document.onkeydown = function (e) {
+                    if (event.keyCode == 123) {
+                        return false;
+                    }
+                    if (e.ctrlKey && e.shiftKey && e.keyCode == 'I'.charCodeAt(0)) {
+                        return false;
+                    }
+                    if (e.ctrlKey && e.shiftKey && e.keyCode == 'C'.charCodeAt(0)) {
+                        return false;
+                    }
+                    if (e.ctrlKey && e.shiftKey && e.keyCode == 'J'.charCodeAt(0)) {
+                        return false;
+                    }
+                    if (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) {
+                        return false;
+                    }
+                }
+				
+			  setTimeout(function(){ 
+				Swal.fire({
+				  text: "Hati-hati, transaksi ini berisiko tinggi. Anda dapat saja mengalami kerugian atau kehilangan uang. Jangan berutang jika tidak memiliki kemampuan membayar. Pertimbangkan secara bijak sebelum bertransaksi",
+				  title: "Information!",
+				  customClass: {
+					confirmButton: 'order-2',
+				  },
+				  confirmButtonColor: '#ff8300',
+				});
+			  }, 1200);
+
+            </script>
+            <script>
+                function loading(classID) {
+                    $('#' + classID).html('');
+                    $('#' + classID).append('<td colspan="3"><div style="text-align:center; color: #ff9607;"><span class="fa fa-2x fa-spin fa-cog"></span></div></td>');
+                }
+
+                $(document).ready(function (e) {
+                    $('.moreevent').on('click', function (e) {
+                        var rowCount = $('#PastEvent >tbody >tr').length - 1;
+                        var types = $(this).attr('data-type');
+                        $.ajax({
+                            type: 'POST',
+                            url: 'https://www.estakapital.co.id/more-event-ekf',
+                            data: {
+                                "_token": "CXdhP3ZzTMN0AtxpKGQ3325gHP2TXXoQ1s9uxhHg",
+                                "type": types,
+                                "page": rowCount
+                            },
+                            dataType: 'json',
+                            beforeSend: function () {
+                                if (types === 'past') {
+                                    loading('morePastEvent');
+                                } else {
+                                    loading('moreIncommingEvent');
+                                }
+                            },
+                            success: function (result) {
+                                if (result['response'] == 'OK') {
+                                    if (types === 'past') {
+                                        $('#morePastEvent').html('');
+                                        result['msg'].forEach(function (item) {
+                                            var showData = '<tr>' +
+                                                '<td>' + item['event'] + '</td>' +
+                                                '<td>' + item['tanggal'] + '</td>' +
+                                                '<td>' + item['lokasi'] + '</td>' +
+                                                '</tr>';
+                                            var e = $("#PastEvent");
+                                            // e.hide();
+                                            e.append(showData);
+                                            e.fadeIn('slow');
+                                        });
+                                    } else {
+                                        $('#moreIncommingEvent').html('');
+                                        result['msg'].forEach(function (item) {
+                                            var showData = '<tr>' +
+                                                '<td>' + item['event'] + '</td>' +
+                                                '<td>' + item['tanggal'] + '</td>' +
+                                                '<td>' + item['lokasi'] + '</td>' +
+                                                '</tr>';
+                                            var e = $("#InEvent");
+                                            // e.hide();
+                                            e.append(showData);
+                                            e.fadeIn('slow');
+                                        });
+                                    }
+                                }
+                            }
+                        });
+
+                    });
+                    $('.morepast').on('click', function (e) {
+                        var rowCount = $('#InEvent >tbody >tr').length - 1;
+                        $.ajax({
+                            type: 'POST',
+                            url: 'https://www.estakapital.co.id/more-event-ekf',
+                            data: {
+                                "_token": "CXdhP3ZzTMN0AtxpKGQ3325gHP2TXXoQ1s9uxhHg",
+                                "type": "INCOMING",
+                                "page": rowCount
+                            },
+                            dataType: 'json',
+                            beforeSend: function () {
+                                loading('moreInEvent');
+                            },
+                            success: function (result) {
+
+                                if (result['response'] == 'OK') {
+                                    $('#moreInEvent').html('');
+                                    result['msg'].forEach(function (item) {
+                                        var datess = item['event_start'];
+                                        if (item['event_days'] === 0) datess = item['event_start'] + ' - ' + item['event_end'];
+                                        var showData = '<tr>' +
+                                            '<td>' + item['event_name'] + '</td>' +
+                                            '<td>' + datess + '</td>' +
+                                            '<td>' + item['event_location'] + '</td>' +
+                                            '</tr>';
+                                        var e = $("#InEvent");
+                                        // e.hide();
+                                        e.append(showData);
+                                        e.fadeIn('slow');
+                                    });
+                                }
+                            }
+                        });
+
+                    });
+                });
+            </script>
+            <script>
+                $(document).ready(function (e) {
+
+                    $('#tkb').click(function () {
+                        $('#tkbmodal').modal('show');
+                    });
+
+
+                    $mySwiper = new Swiper('.swiper-container', {
+                        // Optional parameters
+                        touchEventsTarget: 'wrapper',
+                        autoplay: {
+                            delay: 15000,
+                        },
+                        initialSlide: 0,
+                        navigation: {
+                            nextEl: '.swiper-button-next',
+                            prevEl: '.swiper-button-prev',
+                        },
+                        speed: 300,
+                        calculateHeight: true,
+                        pagination: {
+                            el: '.swiper-pagination',
+                            clickable: true,
+                        },
+                        loop: true
+                    });
+
+                    $('.infotkb90').mouseover(function () {
+                        $('.infotkb').show();
+                    });
+                    $('.infotkb90').mouseout(function () {
+                        $('.infotkb').hide();
+                    });
+
+                    $('.count').not('finish').each(function () {
+                        var $this = $(this),
+                            countTo = $this.data('val') || $this.text();
+                        prefix = $this.data('prefix') || '';
+                        durasi = parseFloat($this.data('timer') || 3000);
+
+                        countTo = $this.data('real') || countTo;
+                        $({countNum: 0}).animate({
+                                countNum: countTo
+                            },
+                            {
+                                duration: durasi,
+                                easing: 'linear',
+                                step: function () {
+                                    if (isNaN(countTo)) {
+                                        $this.text('-');
+                                    } else {
+                                        $this.text(Math.floor(this.countNum));
+                                    }
+                                },
+                                complete: function () {
+                                    var countNum = this.countNum;
+                                    $this.fadeIn('slow', function () {
+                                        $this.text($this.data('val') + ' ' + ($this.data('prefix') || ''))
+                                    })
+                                }
+                            });
+                    });
+//////////////////////////////////////////////////////////////////////////////
+
+                    // $('.pop').on('click', function() {
+                    //                         // });
+
+//////////////////////////////////////////////////////////////////////////////
+
+                    $("#Carousel-home").owlCarousel({
+                        items: 1,
+                        nav: true,
+                        pagination: true,
+                        navText: ["", ""],
+                        autoPlay: false
+                    });
+                    $("#mdrelease-slider").owlCarousel({
+                        items: 1,
+                        pagination: true,
+                        nav: true,
+                        navText: ["", ""],
+                        autoPlay: true
+                    });
+
+                    /////////////////////////////////////////////////////////////////////////
+
+                    $('.galeriicon').owlCarousel({
+                        loop: true,
+                        responsiveClass: true,
+                        autoplayHoverPause: false,
+                        responsive: {
+                            600: {
+                                items: 3,
+                                margin: 5,
+                                nav: false,
+                            },
+                            1000: {
+                                items: 6,
+                                margin: 30,
+                                nav: false,
+                            }
+                        }
+                    });
+
+                    $('.galerimitra').owlCarousel({
+                        loop: true,
+                        margin: 15,
+                        responsiveClass: true,
+                        autoplayHoverPause: false,
+                        responsive: {
+                            600: {
+                                items: 3,
+                                margin: 5,
+                                nav: false,
+                            },
+                            1000: {
+                                items: 5,
+                                margin: 30,
+                                nav: false,
+                            }
+                        }
+                    });
+
+                    //////////////////////////////////////////////////////////////////////
+
+                    var $owl = $('.galerivideo');
+
+                    $owl.children().each(function (index) {
+                        $(this).attr('data-position', index); // NB: .attr() instead of .data()
+                    });
+
+                    $owl.owlCarousel({
+                        center: true,
+                        loop: true,
+                        items: 3,
+                        autoplay: false,
+                        autoplayTimeout: 5000,
+                        autoplayHoverPause: false,
+                        responsiveClass: true,
+                        responsive: {
+                            600: {
+                                margin: 0,
+                            },
+                            1000: {
+                                margin: 100,
+                            }
+                        }
+                    });
+
+                    $(document)
+                        .on('click', '.owl-item>div', function () {
+                            //   $owl.trigger('to.owl.carousel', $(this).data( 'position' ) );
+                        })
+                        .on('click', '.owl-item.active.center', function () {
+                            var ytb = $(this).find('div:first').data('ytb');
+                            if (ytb == 'testimoni') {
+                                // if($agent->isMobile()) {
+                                                                // }
+                                // $('#ModalGaleriVideo').modal('show');
+                                // $( '<div class="modal-body"><iframe width="100%" height="315" src="https://www.youtube.com/embed/'+ytb+'?autoplay=1&rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>' ).replaceAll( ".modal-body" );
+
+                            } else if (ytb != '') {
+                                // $('.imagepreview').attr('src',$(this).find('img').attr('src'));
+                                // $('#imagemodal').modal('show');
+                                $('#ModalGaleriVideo').modal('show');
+                                $('<div class="modal-body"><iframe width="100%" height="315" src="https://www.youtube.com/embed/' + ytb + '?autoplay=1&rel=0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>').replaceAll(".modal-body");
+
+                            }
+                        });
+
+                    $('#ModalGaleriVideo').on('hidden.bs.modal', function (e) {
+                        $('<div class="modal-body"></div>').replaceAll(".modal-body");
+                    });
+
+                    var read = localStorage.getItem('TG9yZW0gaXBzdW0gZG9sb3Igc2l0IGFtZXQ30');
+                    if (!read) {
+                        var contentpop = [
+                            '<div class="row">' +
+                            '<div class="col-sm-12 col-xs-12 text-left"><img src="assets/img/logo-dark1.png" width="100"></div>' +
+                            '<div class="col-sm-12 col-xs-12"><h3 style="padding-left: 1%; color: #f89b28; font-weight: 700;"><u>DISCLAIMER</u></h3></div>' +
+                            '</div>' +
+                            '<ol class="text-justify">'
+                        ];
+
+                        contentpop.push('<li>', ' Layanan Pinjam-Meminjam melalui Teknologi Informasi (online) ini merupakan kesepakatan perdata dan keputusan antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko dan akibat hukum sepenuhnya ditanggung oleh masing-masing pihak.</li><li>Risiko kredit atau gagal bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam-meminjam sepenuhnya ditanggung oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar yang terjadi.</li><li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi pinjaman dan/atau Penerima pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (“Pemanfaatan Data”) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li><li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman mengenai pinjam-meminjam yang memadai disarankan untuk tidak menggunakan layanan ini.</li><li>Penerima Pinjaman wajib mempertimbangkan tingkat suku bunga pinjaman berikut biaya-biaya lain sesuai dengan kemampuan dalam melunasi pinjaman.</li><li>Setiap kecurangan yang terjadi atau dilakukan secara sengaja akan tercatat secara digital di dunia maya dan berpotensi dapat diketahui masyarakat luas, serta dapat menjadi alat bukti hukum yang sah menurut peraturan mengenai informasi dan transaksi elektronik dalam proses hukum.</li><li>Pengguna layanan ini disarankan untuk terlebih dahulu membaca dan memahami seluruh informasi yang diberikan sebelum membuat keputusan untuk bergabung menjadi Pemberi atau Penerima Pinjaman.</li><li>Pemerintah dalam hal ini Otoritas Jasa Keuangan (OJK), tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan Perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi pinjaman dan/atau Penerima pinjaman.</li><li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi pinjaman dan/atau Penerima pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.', '</li>');
+                        contentpop.push('</ol>' +
+                            '<hr>' +
+                            '<p style="font-size: 16px;font-weight: bold;"class="mb-0"></p>' // Biaya-biaya (flat p.a.)
+                            /*+
+                           '<p>Bunga Bersih: 8-12%</p>' +
+                           '<p>Biaya Jasa Platform: 1%</p>' +
+                           '<p>Collection Fee : 10-14%</p>' +
+                           '<p>Admin Fee : 8-10%</p>' +
+                           '<p style="margin-bottom:0">Training Fee : 8-13%</p>' */);
+                        var p = new Popelt({
+                            content: contentpop.join(' '),
+                            focus: true,
+                            responsive: true,
+                            closeButton: false,
+                            escClose: false
+                        });
+                        p.addButton('Ya, Saya mengerti', function () {
+                            localStorage.setItem('TG9yZW0gaXBzdW0gZG9sb3Igc2l0IGFtZXQ30', 'Y29uc2VjdGV0dXJhZGlwaXNjaW5n2');
+                            p.close();
+                        });
+                        p.show();
+                        $(".pop-btn").hide();
+                        $(".pop-content").scroll(function (d) {
+                            var $this = $(this);
+                            var docHeight = $('.pop-content')[0].scrollHeight;
+                            //var bottom_position = $(document).height() -($(window).scrollTop() + $(window).height());
+                            var bottom_position = docHeight - ($this.scrollTop() + $this.outerHeight());
+                            //console.log(bottom_position)
+                            //$this.find('p:last').text(parseInt(bottom_position));
+                            if (parseInt(bottom_position) <= 0) {
+                                //if(!bottom_position){
+                                $(".pop-btn").slideDown(function () {
+                                    $(this).prop('disabled', false);
+                                    $this.unbind('scroll');
+                                })
+                            }
+
+                        })
+                        $(".xpop-content").scroll(function (d) {
+                            // var containter = document.querySelector('.pop-content');
+                            // containter.scrollTop = $(this)[0].scrollHeight;
+                            // var viewTop = $('.pop-container').scrollTop();
+                            // var viewBottom = viewTop + $('.pop-container').height();
+                            // var elemTop = $('#footerdisclaimer').offset().top;
+                            // var elemBottm = elemTop + $('.pop-container').height();
+
+                            // if(elemBottm <= viewBottom && elemTop >= viewTop) {
+                            //   $(".pop-btn").slideDown(function(){
+                            //     $(this).prop('disabled',false);
+                            //   })
+                            //   alert('asdf');
+                            // }  else alert('ddd');
+
+                            // var offset = $("#footerdisclaimer").offset().top;
+
+                            // if ($(window).scrollTop() >= offset) {
+                            //     alert("hello");
+                            // }
+                            // return;
+                            var scroll = $(this).scrollTop() + $(this).innerHeight();
+                            var deviceheight = $(this)[0].scrollHeight;
+
+                            if (scroll >= deviceheight) {
+                                $(".pop-btn").slideDown(function () {
+                                    $(this).prop('disabled', false);
+                                })
+                            } else {
+                                //  $(".pop-btn").slideUp(function(){
+                                //     $(this).prop('disabled',false);
+                                //   })
+                                $('.pop-btn').prop('disabled', false);
+                            }
+                        });
+                        // localStorage.setItem('TG9yZW0gaXBzdW0gZG9sb3Igc2l0IGFtZXQ3','Y29uc2VjdGV0dXJhZGlwaXNjaW5n');
+
+                    }// end if read
+
+                });
+            </script>
+</body>
+</html>
+
+<script src="https://www.estakapital.co.id/assets/front2019/js/lending-calc.js?v=1"></script>
+

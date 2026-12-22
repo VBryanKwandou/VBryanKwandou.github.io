@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script data-ad-client="ca-pub-7601898521570014" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <meta name="author" content="">
+
+  <title> Plaza Pinjaman | Fintech</title>
+  <link rel="icon" href="https://plazapinjaman.id/media/images/favicon.png" type="icon">
+  <!-- Bootstrap Core CSS -->
+  <link href="https://plazapinjaman.id/media/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+  <link href="https://plazapinjaman.id/media/css/ionicons.min.css" rel="stylesheet" type="text/css">
+  <link href="https://plazapinjaman.id/media/css/animate.min.css" rel="stylesheet" type="text/css">
+  <link href="https://plazapinjaman.id/media/css/typicons.min.css" rel="stylesheet" type="text/css">
+  <!-- <link href="/media/css/material.indigo-pink.min.css" rel="stylesheet" type="text/css"> -->
+
+  <!-- Custom CSS -->
+  <link href="https://plazapinjaman.id/media/css/custom.css" rel="stylesheet" type="text/css">
+
+  <!-- Core JavaScript Files -->
+  <script type="text/javascript" src="https://plazapinjaman.id/media/js/jquery-1.10.2.js"></script>
+  <script type="text/javascript" src="https://plazapinjaman.id/media/js/bootstrap.min.js"></script>
+
+  <!-- Custom Theme JavaScript -->
+  <script type="text/javascript" src="https://plazapinjaman.id/media/js/wow.js"></script>
+  <script type="text/javascript" src="https://plazapinjaman.id/media/js/jquery.easing.min.js"></script>
+  <script type="text/javascript" src="https://plazapinjaman.id/media/js/custom.js"></script>
+
+  <script type="text/javascript" src="https://plazapinjaman.id/media/js/ajax_kota.js"></script>
+  
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.3/css/select2.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/select2-bootstrap-theme/0.1.0-beta.10/select2-bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.3/js/select2.min.js"></script>
+
+  <link href="https://fonts.googleapis.com/css?family=Mali" rel="stylesheet">
+<style>
+  .disclaim > li{
+    list-style-type: decimal;
+    padding-left: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: justify;
+    color: #c3c3c3;
+  }
+
+  .footer-desc{
+    margin-top: 25px;
+    margin-left: 25px;
+    margin-right: 25px;
+    color: #c3c3c3;
+  }
+
+  p.footing {
+    text-align: justify;
+  }
+
+  p.footing > b, .color-special {
+    color: #FF8C00;
+  }
+
+  .title.color-special{
+    margin-left: 25px;
+  }
+
+  .p-address{
+    margin-bottom: 0px;
+    font-size: 16px;
+  }
+
+  .alamat-footer{
+    width: 100%;
+    display: grid;
+    margin-bottom: 20px;
+    grid-template-columns: 60px 1fr;
+    grid-gap: 20px;
+  }
+
+  .alamat-footer > .icon {
+    margin-top: 3px;
+    align-self: start;
+    background-color: #c3c3c3;
+    border-radius: 999px;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    padding: 5px;
+    padding-top: 0px;
+  }
+
+  .alamat-footer > .icon > i{
+    font-size: 44px;
+    color: #262626;
+  }
+
+  .alamat-footer > .desc {
+    align-self: center;
+  }
+
+  .info-linking{
+    padding-left: 20px;
+  }
+
+  .info-linking > li{
+    margin-bottom: 15px;
+  }
+</style>
+</head>
+<body>
+
+  <nav class="navbar navbar-default navbar-static-top">
+    <div class="container navbar-container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="https://plazapinjaman.id/" style="color: #fff; margin-top: -14px; font-family: 'Mali', cursive;">Plaza Pinjaman</a>
+      </div>
+      <div id="navbar" class="collapse navbar-collapse">
+        <!--
+        <ul class="nav navbar-nav navbar-left hidden-xs">
+           <li> <img src="https://plazapinjaman.id/media/images/ojk-id.png" class="img-responsive" alt="MOU" width="60%" style="margin-top: -14px;"></li>
+        </ul>
+        -->
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="https://plazapinjaman.id/">Home</a></li>
+          <li><a href="https://plazapinjaman.id/faq">FAQs</a></li>
+          <li><a href="https://plazapinjaman.id/kontak">Tentang Kami</a></li>
+          <li><a href="https://plazapinjaman.id/cara-kerja">Cara Kerja</a></li>
+          <li><a href="https://dashboard.plazapinjaman.id/login"> Login <i  class="typcn typcn-lock-closed-outline" style="color: #fff"></i></a></li>
+          <li class="hotline hidden-xs">
+            <ul class="hotline__list">
+              <li>Hotline pengaduan</li>
+              <li>Telepon: +6221 7883 8282</li>
+              <li><a href="mailto:info@plazapinjaman.id">E-mail: info@plazapinjaman.id</a></li>
+            </ul>
+          </li>
+          <!-- <li><a href="#">Aotlet</a></li> -->
+        </ul>
+      </div><!-- /.nav-collapse -->
+    </div><!-- /.container -->
+  </nav><!-- /.navbar -->
+<!-- Sliding Background Left -->
+
+<section class="hero bg-blue">
+  <div class="container">
+    <div class="col-md-12">
+      <div class="row">
+        <div class="hero-content center-row-sm text-center">
+          <h1 class="hero-title">Kami siap melayani Anda <br/>
+          di Peer To Peer Lending Plazapinjaman</h1>
+        </div>
+        <div class="row grid-divider">
+          <div class="col-sm-4">
+            <div class="col-padding animated bounceInLeft">
+              <strong>850.123++</strong>
+              <p>Potensial Lender Plaza Pinjaman</p>
+            </div>
+          </div>
+          <div class="col-sm-4">
+            <div class="col-padding animated bounceInDown">
+             <strong>4.502.132++</strong>
+             <p>Micro, Small & Medium Enterprise</p>
+           </div>
+         </div>
+         <div class="col-sm-4">
+          <div class="col-padding animated bounceInRight">
+            <strong>90.593.871++</strong>
+            <p>Potensial Member Plaza Pinjaman</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <center>
+        <a href="https://dashboard.plazapinjaman.id/daftar/borrower" class="btn btn-lg btn-default animated bounce"><i class="typcn typcn-clipboard"></i> Register Sebagai Peminjam</a> 
+        <a href="https://dashboard.plazapinjaman.id/daftar/lender" class="btn btn-lg btn-default animated bounce"><i class="typcn typcn-clipboard"></i> Register Sebagai Pemberi Pinjaman</a> 
+    </center>
+  </div>
+</div>
+</section>
+<!-- End Sliding Background Left -->
+
+
+<section class="secction">
+  <br><br>
+  <div class="container">
+   <div class="row">
+    <div class="order-process-step2">
+      <div class="fontsize-jumbo u-marginbottom-60">
+        <center>
+         Cara mudah mendapatkan pinjaman dana
+         <div class="fontweight-semibold">dengan layanan Online P2P lending Plaza Pinjaman</div></div>
+       </center>
+       <hr class="hrd">
+     </div>
+   </div>
+
+
+   <div class="container">
+    <div class="row">
+      <div class="col-md-5 col-xs-12">
+        <!-- begin panel group -->
+        <div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
+
+          <!-- panel 1 -->
+          <div class="panel panel-default">
+            <!--wrap panel heading in span to trigger image change as well as collapse -->
+            <span class="side-tab" data-target="#tab1" data-toggle="tab" role="tab" aria-expanded="false">
+              <div class="panel-heading" role="tab" id="headingOne" data-toggle="collapse" data-parent="#accordion" href="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                <h4 class="panel-title"><i class="typcn typcn-clipboard"></i> Registrasi Member</h4>
+              </div>
+            </span>
+
+            <div id="collapseOne" class="panel-collapse collapse in" role="tabpanel" aria-labelledby="headingOne">
+              <div class="panel-body">
+                <!-- Tab content goes here -->
+                Buat akun member dan tunggu verifikasi informasi yang anda berikan dalam waktu 1 x 24 jam akan di verifikasi oleh admin <strong class="text-danger">Plaza Pinjaman</strong>.
+              </div>
+            </div>
+          </div>
+          <!-- / panel 1 -->
+
+          <!-- panel 2 -->
+          <div class="panel panel-default">
+            <!--wrap panel heading in span to trigger image change as well as collapse -->
+            <span class="side-tab" data-target="#tab2" data-toggle="tab" role="tab" aria-expanded="false">
+              <div class="panel-heading" role="tab" id="headingTwo" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                <h4 class="panel-title collapsed"><i class="typcn typcn-sort-numerically-outline"></i> Credit Scoring</h4>
+              </div>
+            </span>
+
+            <div id="collapseTwo" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingTwo">
+              <div class="panel-body">
+                <!-- Tab content goes here -->
+                Isi data diri dan isi form credit score anda sebagai penilaian kami untuk memudahkan mempertemukan Anda dengan lender-lender kami.
+              </div>
+            </div>
+          </div>
+          <!-- / panel 2 -->
+
+          <!--  panel 3 -->
+          <div class="panel panel-default">
+            <!--wrap panel heading in span to trigger image change as well as collapse -->
+            <span class="side-tab" data-target="#tab3" data-toggle="tab" role="tab" aria-expanded="false">
+              <div class="panel-heading" role="tab" id="headingThree"  class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                <h4 class="panel-title"><i class="typcn typcn-arrow-repeat-outline"></i> Proses Pengajuan Pinjaman</h4>
+              </div>
+            </span>
+
+            <div id="collapseThree" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingThree">
+              <div class="panel-body">
+                <!-- tab content goes here -->
+                Isi form pengajuan pinjaman Anda dan tunggu kami Lender kami untuk memberikan penawaran terhadap pengajuan pinjaman anda.
+              </div>
+            </div>
+          </div>
+
+          <!--  panel 4 -->
+          <div class="panel panel-default">
+            <!--wrap panel heading in span to trigger image change as well as collapse -->
+            <span class="side-tab" data-target="#tab4" data-toggle="tab" role="tab" aria-expanded="false">
+              <div class="panel-heading" role="tab" id="headingFour"  class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                <h4 class="panel-title"><i class="typcn typcn-business-card"></i> Peminjaman Dari Lender</h4>
+              </div>
+            </span>
+
+            <div id="collapseFour" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingFour">
+              <div class="panel-body">
+                <!-- tab content goes here -->
+                Dengan pengajuan pinjaman anda dan credit score yang telah anda isi dengan baik, anda hanya perlu menunggu Lender kami untuk memberikan pinjaman.
+              </div>
+            </div>
+          </div>
+
+
+          <!--  panel 5 -->
+          <div class="panel panel-default">
+            <!--wrap panel heading in span to trigger image change as well as collapse -->
+            <span class="side-tab" data-target="#tab5" data-toggle="tab" role="tab" aria-expanded="false">
+              <div class="panel-heading" role="tab" id="headingFive"  class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                <h4 class="panel-title"><i class="typcn typcn-arrow-sync-outline"></i> Pencairan Dana</h4>
+              </div>
+            </span>
+
+            <div id="collapseFive" class="panel-collapse collapse" role="tabpanel" aria-labelledby="headingFive">
+              <div class="panel-body">
+                <!-- tab content goes here -->
+                Dana pinjaman akan ditransfer setelah proses selesai dan pengembalian serta bunga dilakukan sesuai dengan kesepakatan antara Lender dengan Borrower
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> <!-- /col-md-4 -->
+
+
+      <div class="col-md-1 hidden-xs hidden-sm">
+        <i class="ion ion-arrow-right-c" style="font-size: 4em; margin:10px; margin-top: 110px;"></i>
+      </div>
+
+      <div class="col-md-6 hidden-xs">
+        <!-- begin macbook pro mockup -->
+        <div class="md-macbook-pro md-glare">
+          <div class="md-lid">
+            <div class="md-camera"></div>
+            <div class="md-screen">
+              <!-- content goes here -->
+              <div class="tab-featured-image">
+                <div class="tab-content">
+                  <div class="tab-pane  in active" id="tab1">
+                    <img src="https://plazapinjaman.id/media/images/support/reg.png" alt="tab1" class="img img-responsive" width="100%">
+                  </div>
+                  <div class="tab-pane " id="tab2">
+                    <img src="https://plazapinjaman.id/media/images/support/profile.png" class="img-responsive" width="100%">
+                  </div>
+                  <div class="tab-pane fade" id="tab3">
+                    <img src="https://plazapinjaman.id/media/images/support/jumlah.png" alt="tab1" class="img img-responsive" width="100%">
+                  </div>
+                  <div class="tab-pane fade" id="tab4">
+                    <center>
+                      <img src="https://plazapinjaman.id/media/images/support/data.png" alt="tab1" class="img img-responsive" width="100%">
+                    </center>
+                  </div>
+                  <div class="tab-pane fade" id="tab5">
+                    <center>
+                      <img src="https://plazapinjaman.id/media/images/support/money.png" alt="tab1" class="img img-responsive" width="70%">
+                    </center>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="md-base"></div>
+        </div> <!-- end macbook pro mockup -->
+
+
+
+      </div> <!-- / .col-md-8 -->
+
+      <div tabindex="-1" class="modal fade" id="myModal" role="dialog">
+        <div class="modal-dialog modal-lg">
+          <div class="modal-content">
+            <div class="modal-header">
+              <button class="close" type="button" data-dismiss="modal">×</button>
+              <h3 class="modal-title">Plaza Pinjaman</h3>
+            </div>
+            <div class="modal-body">
+
+            </div>
+            <div class="modal-footer">
+              <button class="btn btn-default" data-dismiss="modal">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> <!--/ .row -->
+  </div> <!-- end sidetab container -->
+
+
+</div>
+</div>
+</div>
+<br><br><br>
+</section>
+
+
+<!-- Sliding Background Right -->
+
+
+<section class="how-it-works-section bg-light-grey">
+  <div class="container">
+   <div class="row" >
+     <div class="col-md-12">
+       <div class="fontsize-jumbo u-marginbottom-60">
+        <center>
+          Salurkan Dana Anda
+          <div class="fontweight-semibold">di Unit Usaha yang sudah bergabung dengan Plaza Pinjaman
+          </center>
+          <hr class="hrd">
+        </div>
+        <div class=" well well-sm  bg-white borderZero"  uib-dropdown >
+          <div class="btn-group date-block btn-group-justified font-small dropdown" data-toggle="buttons">
+            <label href="#home" data-toggle="tab" class="btn btn-warning  next font-small semiBold" title="Next Day" >
+             <h1>4</h1>
+             <h5>Mitra Usaha Tersedia</h5>
+           </label>
+           <label  href="#profile" data-toggle="tab" class="btn btn-danger previous text-right font-small semiBold" title="Previous Day" style="font-size:12px;">
+             <h1>0</h1>
+             <h5>Mitra Usaha Terdanai Sebulan Terakhir</h5>
+           </label>
+         </div>
+
+       </div>
+       <div id="myTabContent" class="tab-content">
+        <div class="tab-pane fade active in" id="home">
+
+          <div class="pricing-table">
+            <div class="col-md-12">
+              <div class="row">
+                <div class="col-md-3 col-xs-12">
+                  <div class="pricing-option">
+                    <center>
+                      <img src="https://plazapinjaman.id/media/images/ico/Shop-128.png" class="img-responsive" alt="" width="50%">
+                    </center>
+                    <h1>Perdagangan</h1>
+                    <h4>Pembiayaan untuk Warung Sembako</h4>
+                    <hr />
+                    <div class="body">
+                      <h3>Rp.10.000.000</h3>
+                    </div>
+                    <hr />
+                    <div class="price">
+                      <div class="front">
+                       <span class="price">Credit Score : 900 / 1000</span>
+                       <a href="#" class="btn btn-danger btn-block hidden-lg hidden-md hidden-sm"><h1 style="color: #fff;">90%-99%</h1> Proyeksi Pengembalian</a>
+                     </div>
+                     <div class="back">
+                      <a href="#" class="button"><h2>90%-99%</h2> Proyeksi Pengembalian dari dana pinjam </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-3 col-xs-12">
+                <div class="pricing-option">
+                  <center>
+                    <img src="https://plazapinjaman.id/media/images/ico/Shop-128.png" class="img-responsive" alt="" width="50%">
+                  </center>
+                  <h1>Perdagangan</h1>
+                  <h4>Pembiayaan untuk Warung Kopi</h4>
+                  <hr />
+                  <div class="body">
+                    <h3>Rp.10.000.000</h3>
+                  </div>
+                  <hr />
+                  <div class="price">
+                    <div class="front">
+                     <span class="price">Credit Score : 780 / 1000</span>
+                     <a href="#" class="btn btn-danger btn-block hidden-lg hidden-md hidden-sm"><h1 style="color: #fff;">90%-99%</h1> Proyeksi Pengembalian</a>
+                   </div>
+                   <div class="back">
+                    <a href="#" class="button"><h2>90%-99%</h2> Proyeksi Pengembalian dari dana pinjam </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 col-xs-12">
+              <div class="pricing-option">
+                <center>
+                  <img src="https://plazapinjaman.id/media/images/ico/Shop-128.png" class="img-responsive" alt="" width="50%">
+                </center>
+                <h1>Perdagangan</h1>
+                <h4>Pembiayaan untuk Konter Pulsa </h4>
+                <hr />
+                <div class="body">
+                  <h3>Rp.10.000.000</h3>
+                </div>
+                <hr />
+                <div class="price">
+                  <div class="front">
+                   <span class="price">Credit Score : 920 / 1000</span>
+                   <a href="#" class="btn btn-danger btn-block hidden-lg hidden-md hidden-sm"><h1 style="color: #fff;">90%-99%</h1> Proyeksi Pengembalian</a>
+                 </div>
+                 <div class="back">
+                  <a href="#" class="button"><h2>90%-99%</h2> Proyeksi Pengembalian dari dana pinjam </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 col-xs-12">
+            <div class="pricing-option">
+              <center>
+                <img src="https://plazapinjaman.id/media/images/ico/Shop-128.png" class="img-responsive" alt="" width="50%">
+              </center>
+              <h1>Perdagangan</h1>
+              <h4>Pembiayaan untuk Warung Bakso</h4>
+              <hr />
+              <div class="body">
+                <h3>Rp.10.000.000</h3>
+              </div>
+              <hr />
+              <div class="price">
+                <div class="front">
+                 <span class="price">Credit Score : 860 / 1000</span>
+                 <a href="#" class="btn btn-danger btn-block hidden-lg hidden-md hidden-sm"><h1 style="color: #fff;">90%-99%</h1> Proyeksi Pengembalian</a>
+               </div>
+               <div class="back">
+                <a href="#" class="button"><h2>90%-99%</h2> Proyeksi Pengembalian dari dana pinjam </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <br>
+
+
+
+  <div class="pricing-table">
+    <div class="col-md-12">
+      <div class="row">
+
+      </div>
+      <br>
+      <center>
+        <h4>Masih banyak lagi Mitra Plaza Pinjaman yang lainya, Apakah Anda memiliki pertanyaan?</h4>
+        <p>Jika Anda memiliki pertanyaan, Silahkan mengunjungi <b><a href="https://plazapinjaman.id/faq" style="color: black;">FAQs</a></b> atau bisa menghubungi Customer Service kami <b>+6221 7883 8282</b><br/><hr></p>
+      </center>
+    </div>
+  </div>
+
+  <div class="col-md-8 col-md-offset-2">  
+    <br>
+    <div class="col-md-3 col-sm-4 text-right m-text-center">
+      <img src="https://plazapinjaman.id//media/images/back/kgn.jpg" class="img-responsive" alt="MOU" width="100%">
+    </div>
+    <div class="col-md-3 col-sm-4 text-right m-text-center">
+      <img src="https://plazapinjaman.id//media/images/back/kopi.png" class="img-responsive" alt="MOU" width="90%">
+    </div>
+    <div class="col-md-3 col-sm-4 text-right m-text-center">
+      <img src="https://plazapinjaman.id//media/images/back/waserba.png" class="img-responsive" alt="MOU" width="80%">
+    </div>
+    <div class="col-md-3 col-sm-4 text-right m-text-center">
+      <img src="https://plazapinjaman.id//media/images/back/mazia.png" class="img-responsive" alt="MOU" width="80%">
+    </div>
+  </div>
+
+
+</div>
+<div class="tab-pane fade" id="profile">
+  <p class="text-center">Untuk saat ini mitra usaha yang kami danai sedang melalui proses....</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- <section class="call-to-action3">
+  
+</section>
+-->
+
+<section class="call-to-found">
+  <div class="container container-pad" id="property-listings">
+
+    <div class="container">
+     <div class="fontsize-jumbo u-marginbottom-60">
+      <center>
+       <h2 style="color: #262626"> Mengapa Menyalurkan Dana di Plaza Pinjaman</h2>
+     </center>
+     <hr class="hrd">
+   </div>
+
+   <div class="space">
+    <div class="row">
+
+      <div class="col-md-4">
+        <div class="widget widget-call-to-action well-default">
+          <h3 class="widget-title">Peminjaman yang aman</h3>
+          <p class="text-white">Kami mengelola risiko secara hati-hati dengan memanfaatkan teknologi dan data untuk membangun credit scoring demi keamanan dan kenyamanan beri pinjaman Anda.</p>
+        </div>
+
+      </div>
+      <div class="col-md-4">
+        <div class="widget widget-call-to-action well-primary">
+          <h3 class="widget-title">Flexible CASH-FLOW</h3>
+          <p class="text-white">Mitra usaha kami membayar angsuran sesuai kesepakatan yang sudah ditentukan diawal perjanjian antara peminjam dengan lender.</p>
+        </div>
+
+      </div>
+      <div class="col-md-4">
+        <div class="widget widget-call-to-action well-secondary">
+          <h3 class="widget-title">Dimulai Rp.500.000</h3>
+          <p class="text-white">Mulai Rp.500.000 Anda sudah bisa berberi pinjaman P2P Lending Plaza Pinjaman</p>
+        </div>
+
+      </div>
+    </div></div>
+  </div>
+
+</div>
+</section>
+
+<footer style="background-color: #262626; padding-bottom: 15px; padding-top: 15px;">
+ <div class="container-fluid footer-desc">
+  <div class="row">
+    <div class="col-lg-6">
+      <div class="alamat-footer">
+        <div class="icon">
+          <i class="typcn typcn-home"></i>
+        </div>
+        <div class="desc">
+          <p class="text-left p-address">Jl. RM. Harsono No.54, RT.2/RW.4,</p>
+          <p class="text-left p-address">Ragunan, Ps. Minggu, Kota Jakarta Selatan,</p>
+          <p class="text-left p-address">Daerah Khusus Ibukota Jakarta 12550</p>
+        </div>
+      </div>
+      <hr style="border-color: darkslategrey;">
+      <p class="footing">Informasi Hubungi: <span class="color-special">
+        <i class="typcn typcn-phone"></i> Hotline: +6221 7883 8282
+      </span> | <span class="color-special">
+        <i class="typcn typcn-messages"></i> Email: info@plazapinjaman.id
+      </span></p>
+      <p class="footing"><b>Peer-to-peer lending (P2PL)</b> adalah aktivitas pinjam meminjam yang dilakukan secara online di sebuah wadah bernama marketplace. Sebagai Lender (Pemberi Pinjaman), Anda dapat mendanai Borrower (Peminjam) dengan cara meminjamkan uang pada berbagai tawaran pinjaman yang diajukan oleh Borrower. Sebaliknya, Borrower yang memperoleh pembiayaan akan mengembalikan pinjaman beserta bunganya kepada Lender yang mendanainya.</p>
+      <p class="footing"><b>Plazapinjaman.id</b> memiliki peran dalam menjalankan marketplace: mempertemukan Lender dengan Borrower terpercaya. Setiap aplikasi pinjaman akan melalui proses verifikasi, analisis, dan persetujuan oleh Tim Plaza Pinjaman sebelum ditawarkan kepada para Lender di marketplace. Pada prosesnya, kami mengadministrasikan pergerakan dana antara Lender dan Borrower. Kami juga mewakili aktivitas Lender dalam mengawasi, menagih, dan mendistribusikan repayment Borrower kepada Lender.</p>
+      <br>
+      <!-- <h4 class="text-left text-primary">Informasi Penting:</h4> -->
+      <ul class="info-linking">
+        <li><a href="https://plazapinjaman.id/syarat-ketentuan" class="btn btn-link">Syarat dan Ketentuan</a></li>
+        <li><a href="https://plazapinjaman.id/kebijakan-privasi" class="btn btn-link">Kebijakan Privasi</a></li>
+        <li><a href="https://plazapinjaman.id/karir" class="btn btn-link">Bergabung Menjadi Agen</a></li>
+        <li><a href="https://plazapinjaman.id/faq" class="btn btn-link">Frequently Asked Question (FAQ)</a></li>
+      </ul>
+    </div>
+    <div class="col-lg-6">
+      <h4 class="title text-center color-special">DISCLAIMER RESIKO</h4>
+      <ol class="disclaim">
+        <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+        <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+        <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras <b>(hardware)</b> maupun lunak <b>(software)</b>, dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+        <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+        <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+        <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+        <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+        <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+        <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui <b>escrow account</b> dan <b>virtual account</b> sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+      </ol>
+    </div>
+  </div>
+ </div>
+ <br><br>
+</footer>
+
+</body>
+</html>

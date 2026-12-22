@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/swiper.min.css">
+  <link rel=" icon" type="image/x-icon" href="images/favicon.png">
+  <title>FinPlus</title>
+  <script src="https://cdn.jsdelivr.net/npm/vue@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<style>
+  .swiper-pagination-bullet {
+    width: 11px;
+    height: 11px;
+    background: #fff;
+    opacity: .3;
+  }
+
+  .swiper-pagination-bullet-active {
+    background-color: #fff;
+    opacity: .8;
+  }
+
+  .swal2-image {
+    margin: 0
+  }
+</style>
+
+<body>
+  <div class="m-finPlus" id="app">
+    <header class="hd">
+      <div class="wrap">
+        <div class="logo" style="padding-left: 8px;">
+          <img src="images/logo.png">
+        </div>
+
+          <div class="tkb" style="width: 200px;">
+            <span @click="changetkb()" class="tkb_span">
+              {{ tkbList[tkbList.length-1].day }} {{ tkbList[tkbList.length-1].percent }}
+              <!-- <img src="./images/righta.png" alt="" width="12px" /> -->
+            </span>
+
+            <div class="poup">
+              <div
+                v-if="showtkb"
+                class="poupItem"
+                id="poupItem"
+                v-for="(item, index) in tkbList"
+                :key="index"
+              >
+                {{ item.day }} {{ item.percent }}
+              </div>
+            </div>
+
+          <!-- <span class="tkbVal">TKB90=100%</span> -->
+        </div>
+        <nav class="nav" id="nav">
+          <a class="item active" href="./index.html">BERANDA</a>
+          <a class="item" href="./about.html">TENTANG KAMI</a>
+          <a class="item" href="./panduan_pengaduan.pdf">PANDUAN</a>
+          <a class="item" href="./blog.html">BLOG</a>
+          <a class="item" href="./governance.html">TATA KELOLA</a>
+        </nav>
+      </div>
+    </header>
+    <section class="bd">
+      <div class="banner" id="home">
+        <div class="swiper-container">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="images/banner.png" alt="">
+            </div>
+            <!-- <a href="download.html" class="swiper-slide">
+              <img src="images/banner5.png" alt="">
+            </a> -->
+            <div class="swiper-slide">
+              <img src="images/banner2.png" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/banner3.png" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/banner4.png" alt="">
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+      <article class="business" id="business">
+        <div class="wrap">
+          <h2>Kenapa FinPlus？</h2>
+          <ul class="list">
+            <li class="item">
+              <img src="images/safe.png">
+              <h4 class="title">Ringkas dan Aman</h4>
+              <p class="subtitle">Mudah dipahami dan data aman<br>dengan enkripsi 128bit</p>
+            </li>
+            <li class="item">
+              <img src="images/bigData.png">
+              <h4 class="title">Teknologi Terkini</h4>
+              <p class="subtitle">Didukung dengan teknologi<br>Machine Learning dan Big Data</p>
+            </li>
+            <li class="item">
+              <img src="images/umbrella.png">
+              <h4 class="title">Terpercaya</h4>
+              <p class="subtitle">Server dan dukungan lokal</p>
+            </li>
+          </ul>
+        </div>
+      </article>
+      <article class="tiga">
+        <div class="wrap">
+          <h2>Tiga Langkah Cepat Melakukan Pendanaan di FinPlus</h2>
+          <ul class="list">
+            <li class="item">
+              <h3 class="left">1</h3>
+              <div class="info">
+                <div class="label text left">
+                  <h4 class="title">Daftar</h4>
+                  <p class="subtitle">Download aplikasi FinPlus di Google Play Store dan daftarkan diri Anda.</p>
+                </div>
+                <div class="label right">
+                  <img src="images/register.png">
+                </div>
+              </div>
+            </li>
+            <li class="item">
+              <h3 class="left">2</h3>
+              <div class="info">
+                <div class="label left">
+                  <img src="images/choose.png">
+                </div>
+                <div class="label text left choose">
+                  <h4 class="title">Pilih</h4>
+                  <p class="subtitle">Pilih produk pendanaan finansial sesuai dengan kebutuhan Anda.</p>
+                </div>
+              </div>
+            </li>
+            <li class="item">
+              <h3 class="left">3</h3>
+              <div class="info">
+                <div class="label text left">
+                  <h4 class="title">Pencairan Dana</h4>
+                  <p class="subtitle">Aplikasi pendanaan yang disetujui akan ditransfer dalam waktu 1x24 jam.</p>
+                </div>
+                <div class="label right">
+                  <img src="images/money.png">
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </article>
+      <article id="about" class="about">
+        <div class="wrap">
+          <h2>Siapa Kami？</h2>
+          <div class="intro">
+            <ul class="article left">
+              <li>FinPlus merupakan layanan pendanaan berbasis teknologi dengan mengusung Ringkas, Bersahabat dan
+                Terpercaya. FinPlus didirikan pada tahun 2018 dibawah naungan PT. Rezeki Bersama Teknologi (PT. RBT).
+                Kami mengedepankan kepuasan konsumen dengan layanan Ringkas, Bersahabat dan Terpercaya sebagai motto
+                dalam menyediakan layanan kepada konsumen di Indonesia.</li>
+              <li>FinPlus memiliki visi menjadi perusahaan fintech yang bereputasi di Indonesia dengan memberikan
+                layanan terbaik kepada pelanggan dengan motto Ringkas, Bersahabat dan Terpercaya. Motto ini menjadi
+                budaya FinPlus dalam menjalankan bisnisnya dan melayani kebutuhan konsumen.</li>
+              <li>Layanan FinPlus dibangun dengan teknologi mutakhir dengan implementasi Artificial Intelligence,
+                Machine Learning, dan Big Data Analytics. Semua data nasabah FinPlus disimpan di lokal server Indonesia
+                dengan teknologi enkripsi untuk memastikan semua data konsumen FinPlus aman.</li>
+            </ul>
+            <div class="pic">
+              <img src="images/about.png">
+            </div>
+          </div>
+          <ul class="example">
+            <li class="item">
+              <img src="images/visi.png">
+              <p class="subtitle">Menjadi perusahaan teknologi finansial yang memiliki reputasi dengan memberikan
+                layanan terbaik kepada pelanggan dengan motto Ringkas, Bersahabat dan Terpercaya.</p>
+            </li>
+            <li class="item">
+              <img src="images/misi.png">
+              <p class="subtitle">Untuk memberikan layanan finansial kepada masyarakat Indonesia yang lebih baik,
+                setara, fleksibel serta terjangkau.</p>
+            </li>
+          </ul>
+        </div>
+      </article>
+      <article class="source">
+        <div class="wrap">
+          <h2>Sumber Daya</h2>
+          <ul class="list">
+            <li class="item">
+              <div class="label">
+                <img src="images/team.png">
+                <h4 class="title">Tim Professional</h4>
+                <p class="subtitle">FinPlus terbentuk dari tim professional yang berpengalaman di bidang layanan
+                  keuangan, teknologi dan jasa yang siap melayani kebutuhan masyarakat.</p>
+              </div>
+            </li>
+            <li class="item">
+              <div class="label">
+                <img src="images/product.png">
+                <h4 class="title">Produk Yang Ringkas</h4>
+                <p class="subtitle">FinPlus dirancang dengan konsep sederhana sehingga pengguna dapat mengunakan dengan
+                  aplikasi dan layanan FinPlus dengan nyaman.</p>
+              </div>
+            </li>
+            <li class="item">
+              <div class="label">
+                <img src="images/management.png">
+                <h4 class="title">Risk Control yang Handal</h4>
+                <p class="subtitle">FinPlus menggunakan teknologi terkini untuk dapat menghitung setiap resiko finansial
+                  baik dari sisi investor maupun peminjam.</p>
+              </div>
+            </li>
+          </ul>
+          <div id="contract"></div>
+        </div>
+      </article>
+      <article class="source">
+        <div class="wrap">
+          <h2>Rekanan Kami</h2>
+            <ul class="list">
+              <li class="item">
+                <div class="label">
+                <img src="images/cashcashpro.png">
+                <h4 class="title">PT. Digital Kuantum Teknologi</h4>
+                <p class="subtitle">Cashcash Pro adalah produk dari PT Digital Kuantum Teknologi yang merupakan mitra
+                 resmi kami. Kerjasama ini bertujuan untuk menyediakan layanan keuangan yang nyaman dan efisien bagi seluruh
+                 pengguna platform Finplus</p>
+                </div>
+              </li>
+              <li class="item">
+                <div class="label">
+                <img src="images/clik.png">
+                <h4 class="title">PT Crif Lembaga Informasi Keuangan</h4>
+                <p class="subtitle">PT CLIK sudah memiliki izin dari OJK sebagai salah satu lembaga untuk mengoperasikan biro kredit.</p>
+                </div>
+              </li>
+              <li class="item">
+                <div class="label">
+                <img src="images/privy.png">
+                <h4 class="title">Privy</h4>
+                <p class="subtitle"><br>Solusi identitas digital dan tanda tangan elektronik</p>
+                </div>
+              </li>
+              <li class="item">
+                <div class="label">
+                <img src="images/blank.png">
+                <h4 class="title"></h4>
+                <p class="subtitle"></p>
+                </div>
+              </li>
+              <li class="item">
+                <div class="label">
+                <img src="images/vida.png">
+                <h4 class="title">VIDA</h4>
+                <p class="subtitle">Penyelenggara Sertifikat Elektronik (PSrE) yang berlisensi dan tersertifikasi oleh Kominfo untuk menerbitkan Sertifikat Elektronik dan tanda tangan digital</p>
+                </div>
+              </li>
+            </ul>
+        </div>
+      </article>
+
+      <article class="extra" id="extra">
+        <!-- <div class="shuiyin"></div> -->
+        <div class="wrap">
+          <div class="left abbreve">
+            <div class="logo"><img src="images/RBT.png"></div>
+            <p class="subtitle">PT. Rezeki Bersama Teknologi</p>
+            <br/>
+            <br/>
+            <div class="logo"><img src="images/finplus-white.png"></div>
+            <p class="subtitle">&nbsp;&nbsp;&nbsp;&nbsp;Berizin dan diawasi OJK&nbsp;&nbsp;&nbsp;&nbsp;</p>
+          </div>
+          <div class="contract">
+            <div class="item">
+              <p style="font-weight: 800"><b>Alamat</b></p>
+              Menara Dea Tower I 8th floor Suite 803 Jalan Mega Kuningan Kav. E4.3 No. 1-2, RT.5/RW.2, Kuningan,
+              Kuningan Tim., Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12950
+            </div>
+            <div class="item">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.2672018290027!2d106.8219081647692!3d-6.228460295491355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e4a175a33f%3A0xc96c83f443f46e81!2sDea%20Tower%2C%20Jl.%20Mega%20Kuningan%20Barat%20No.1%2C%20RT.5%2FRW.2%2C%20Kuningan%2C%20East%20Kuningan%2C%20Setiabudi%2C%20South%20Jakarta%20City%2C%20Jakarta%2012950%2C%20Indonesia!5e0!3m2!1sen!2shk!4v1658471258711!5m2!1sen!2shk"
+                width="350" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="item">
+              <p style="font-weight: 800"><b>Informasi & Layanan</b></p>
+              <p><span>Telepon : 021-5761001</span></p>
+            </div>
+            <div class="item">
+              <p style="font-weight: 800"><b>Keluhan & Pengaduan</b></p>
+              <p><span>Whatsapp : 0813-3377-1109</span></p>
+              <p><span>Email：support@rbt.id</span></p>
+            </div>
+          </div>
+          <div class="link-box">
+            <ul class="sign left">
+              <li class="item">
+                <img src="images/sign-kominfo.png" />
+              </li>
+              <li class="item">
+                <img src="images/sign-afpi.png" />
+              </li>
+            </ul>
+            <ul class="link left">
+              <!-- <li class="item">
+                <img src="images/facebook-icon.png" />
+              </li>
+              <li class="item">
+                <img src="images/linkedin-icon.png" />
+              </li>
+              <li class="item">
+                <img src="images/twitter-icon.png" />
+              </li> -->
+              <li class="item">
+                <a href="https://www.instagram.com/finplusid"><img src="images/ins-icon.png" /></a>
+              </li>
+              <li class="item">
+                <a href="https://play.google.com/store/apps/details?id=com.finplus.android" target="_blank">
+                  <img src="images/gp-icon.png" alt="Download on Google Play" />
+                </a>
+              </li>
+              <li class="item">
+                <a href="https://apps.apple.com/id/app/finplus-pinjaman-daring-duit/id1661244105" target="_blank">
+                  <img src="images/applestore.svg" alt="Download on the App Store" style="height: 46px;" />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </section>
+    <footer class="ft">
+      <section class="notice">
+        <div class="wrap">
+          <h2>PERHATIAN</h2>
+          <ul class="list">
+            <li class="item">1. <p>Layanan Pendanaan Berbasis Teknologi Informasi merupakan kesepakatan perdata
+                antara Pemberi Pendanaan dengan Penerima Pendanaan, sehingga segala risiko yang timbul dari kesepakatan
+                tersebut ditanggung sepenuhnya oleh masing-masing pihak.</p>
+            </li>
+            <li class="item">2. <p>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pendanaan. Tidak ada
+                lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</p>
+            </li>
+            <li class="item">3. <p>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pendanaan
+                dan/atau Penerima Pendanaan) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data
+                pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk
+                smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen
+                elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan
+                memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan
+                sebelum memperoleh persetujuan yang dimaksud.</p>
+            </li>
+            <li class="item">4. <p>Pemberi Pendanaan yang belum memiliki pengetahuan dan pengalaman pendanaan,
+                disarankan untuk tidak menggunakan layanan FinPlus ini.</p>
+            </li>
+            <li class="item">5. <p>Penerima Pendanaan harus mempertimbangkan tingkat bunga pendanaan dan biaya lainnya
+                sesuai dengan kemampuan dalam melunasi pendanaan.</p>
+            </li>
+            <li class="item">6. <p>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui
+                masyarakat luas di media sosial.</p>
+            </li>
+            <li class="item">7. <p>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi
+                Pemberi Pendanaan atau Penerima Pendanaan.</p>
+            </li>
+            <li class="item">8. <p>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas
+                setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pendanaan maupun Penerima Pendanaan
+                (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun
+                kesepakatan atau perikatan antara Penyelenggara (dalam hal ini adalah “FinPlus”) dengan Pemberi Pendanaan
+                dan/atau Penerima Pendanaan.</p>
+            </li>
+            <li class="item">9. <p>Setiap transaksi dan kegiatan pendanaan atau pelaksanaan kesepakatan mengenai
+                pendanaan antara atau yang melibatkan FinPlus, Pemberi Pendanaan dan/atau Penerima Pendanaan wajib
+                dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan
+                Otoritas Jasa Keuangan Nomor 10/POJK.05/2022 tentang Layanan Pendanaan Uang Berbasis Teknologi
+                Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah
+                terjadinya pelanggaran hukum oleh FinPlus sehingga FinPlus wajib menanggung ganti rugi yang diderita
+                oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa
+                mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <div class="copy-right">
+        <div class="wrap">
+          <div class="left">
+            <img src="images/ft-logo.png">
+            @ {{ currentYear }} PT Rezeki Bersama Teknologi
+          </div>
+          <div class="right">
+            <a href="register.html">Syarat dan Ketentuan</a>
+            <a href="privacy.html">Kebijakan Privasi</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+<script src="js/jquery-3.6.3.js"></script>
+<script src="js/swiper.min.js"></script>
+<script>
+  $(function () {
+    var swiper = new Swiper('.swiper-container', {
+      pagination: {
+        el: '.swiper-pagination'
+      },
+      autoplay: {
+        delay: 3000
+      },
+      loop: true,
+      grabCursor: true
+    });
+  })
+  new Vue({
+        el: "#app",
+        data: {
+          currentYear: new Date().getFullYear(),
+          showtkb:false,
+          tkbList: [
+            {
+              day: "TKB90",
+              percent: "100%",
+            },
+            {
+              day: "TKB90",
+              percent: "100%",
+            },
+            {
+              day: "TKB90",
+              percent: "100%",
+            },
+          ],
+        },
+        created() {
+          this.getInfo();
+          this.showInfo();
+        },
+        methods: {
+          showInfo(){
+            Swal.fire({
+              imageUrl: "images/banner_antifraud.png",
+              backdrop: `
+                rgba(0,0,0,0.7)
+                left top
+                no-repeat
+              `,
+              padding: 0,
+              width: "60%",
+              showConfirmButton: false,
+            });
+          },
+          getInfo(){
+            var that = this;
+            axios
+              .post(
+                "https://api.finplus.id/api/thirdapi/homepageconf",
+                {}
+              )
+              .then(function (response) {
+                if (response.data.code == "0" || response.data.code == "200") {
+                  that.tkbList = response.data.data.tkb_conf;
+                } else {
+                  alert(response.data.message);
+                }
+              })
+              .catch(function (error) {
+                alert(error);
+              });
+          },
+          changetkb(){
+            if (this.showtkb) {
+              this.showtkb = false;
+            } else {
+              this.showtkb = true;
+            }
+          }
+        }
+  })
+</script>
+
+</html>

@@ -1,0 +1,14 @@
+Sumber: https://fintag-production.oss-ap-southeast-5.aliyuncs.com/laporan_keuangan/laporan_keuangan_2021_%262022.pdf
+Diakses langsung: 2026-12-22 (html (Chrome)); bahan mentah: mentah/S054/S054__p2_lk_2021_2022_2.html sha256 85c9aa9f1e33ff08406f1ac66905bc3c0506b5f5f751a1ea5da443559015c204
+
+This XML file does not appear to have any style information associated with it. The document tree is shown below.
+
+<Error>
+<Code>AccessDenied</Code>
+<Message>You are denied by bucket referer policy.</Message>
+<RequestId>6B29BCC23135E437302AD705</RequestId>
+<HostId>fintag-production.oss-ap-southeast-5.aliyuncs.com</HostId>
+<BucketName>fintag-production</BucketName>
+<EC>0003-00000501</EC>
+<RecommendDoc>https://api.alibabacloud.com/troubleshoot?q=0003-00000501</RecommendDoc>
+</Error>

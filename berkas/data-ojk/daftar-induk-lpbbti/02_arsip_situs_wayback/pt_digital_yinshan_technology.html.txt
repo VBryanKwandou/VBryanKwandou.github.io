@@ -1,0 +1,507 @@
+<!doctype html>
+<html>
+<head>
+
+    <title>LadangModal</title>
+
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" type="text/css" href="/css/assets/plugins/bootstrap-4.1.1/css/bootstrap.min.css"/>
+	<link rel="stylesheet" type="text/css" href="/css/assets/plugins/fontawesome-5.1.0/css/all.css">
+	<link rel="stylesheet" type="text/css" href="/css/assets/css/style.css" />
+	<link rel="stylesheet" type="text/css" href="/css/assets/css/newStyle.css" />
+	<link rel="stylesheet" type="text/css" href="/css/assets/plugins/slide/css/jquery.bxslider.css" />
+	<link rel="stylesheet" type="text/css" href="/css/assets/plugins/swiper/swiper.css" />
+	<script src="/css/assets/plugins/jquery-3.3.1.min.js"></script>
+	<script src="/css/assets/plugins/slide/js/jquery.bxslider.js"></script>
+	<script src="/css/assets/plugins/swiper/swiper.js"></script>
+</head>
+<body>
+
+<!-- header area -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top bg-white mainnavbar" id="mainnavbar">
+	
+	<div class="container head-container">
+	  <a class="navbar-brand show-hide-one" href="/"><img class="logo-img" src="css/assets/img/logo.png" title="Perdana"/></a>
+	  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+	    <span class="navbar-toggler-icon"></span>
+	  </button>
+	  
+	  <a class="navbar-brand show-hide-two navbar-mobile-logo" href="/"><img class="logo-img" src="css/assets/img/logo.png" title="Perdana"/></a>
+
+	  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+	  	
+<ul class="navbar-nav ml-auto">
+	<li class="nav-item">
+		<a class="nav-link menuFirst" href="/">Beranda</a>
+	</li>
+	<li class="nav-item">
+		<a class="nav-link menuSecond" href="/terms">Pinjaman</a>
+	</li>
+	<li class="nav-item">
+		<a class="nav-link menuSecond" href="/pinjamanProduktif">Pinjaman Produktif</a>
+	</li>
+	<li class="nav-item">
+		<a class="nav-link menuSecond" href="/pendanaan">Pendanaan</a>
+	</li>
+	<li class="nav-item dropdown">
+		<a class="nav-link menuThree dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+		    Pusat Bantuan
+		</a>
+		<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+		    <a class="dropdown-item" href="/helpcenter">FAQ</a>
+		    <a class="dropdown-item" href="/aboutus">Tentang Kami</a>
+		    <a class="dropdown-item" href="/contactus">Hubungi Kami</a>
+		</div>
+    </li>
+</ul>	   
+	  </div>
+	
+	</div>
+</nav>
+<!-- end of header area -->
+<div class="content homepage">
+    <div class="section1" id="section1">
+        <nav class="navbar navbar-expand-lg navbar-light mainnavbar" id="fakemainnavbar">
+            <div class="container head-container">
+                <a class="navbar-brand show-hide-one" href="/"><img class="logo-img"
+                                                                    src="/css/assets/img/logo.png"/></a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse"
+                        data-target="#fakenavbarSupportedContent" aria-controls="fakenavbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <a class="navbar-brand show-hide-two" href="/"><img class="logo-img"
+                                                                    src="/css/assets/img/logo.png"/></a>
+
+                <div class="collapse navbar-collapse" id="fakenavbarSupportedContent">
+
+
+<ul class="navbar-nav ml-auto">
+	<li class="nav-item">
+		<a class="nav-link menuFirst" href="/">Beranda</a>
+	</li>
+	<li class="nav-item">
+		<a class="nav-link menuSecond" href="/terms">Pinjaman</a>
+	</li>
+	<li class="nav-item">
+		<a class="nav-link menuSecond" href="/pinjamanProduktif">Pinjaman Produktif</a>
+	</li>
+	<li class="nav-item">
+		<a class="nav-link menuSecond" href="/pendanaan">Pendanaan</a>
+	</li>
+	<li class="nav-item dropdown">
+		<a class="nav-link menuThree dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+		    Pusat Bantuan
+		</a>
+		<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+		    <a class="dropdown-item" href="/helpcenter">FAQ</a>
+		    <a class="dropdown-item" href="/aboutus">Tentang Kami</a>
+		    <a class="dropdown-item" href="/contactus">Hubungi Kami</a>
+		</div>
+    </li>
+</ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container">
+            <div class="row  logoImgPanel">
+                <div class="row">
+                    <div class="col show-hide-one">
+                        <div class="home-title">JadiGampang</div>
+                        <div class="title-des">Mempertemukan Para Wiraswasta Mikro (UMKM) & Pemberi Modal Dengan Proses
+                            yang Aman, Cepat, dan Mudah di Akses di Seluruh Indonesia.
+                        </div>
+                        <div class="title-google"><img src="/css/assets/img/index/google.png"/></div>
+                    </div>
+                     <div class="col show-hide-one" style="text-align:right;">
+                        <img class="headphoto" src="/css/assets/img/index/header.png" controls="controls">
+                        <img class="play" src="/css/assets/img/index/play.png" controls="controls" style="width: 200px;height: 200px; position: absolute; top: 55%; left: 65%; transform: translate(-50%, -50%);"/>
+                        </img>
+                    </div>
+                </div>
+                <div class="col show-hide-two headphoto" style="text-align:center;">
+                    <div class="home-title">JadiGampang</div>
+                    <div class="title-des">Mempertemukan Para Wiraswasta Mikro (UMKM) & Pemberi Modal Dengan Proses yang
+                        Aman, Cepat, dan Mudah di Akses di Seluruh Indonesia.
+                    </div>
+                    <div class="title-google"><img src="/css/assets/img/index/google.png"/></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section2">
+        <div class="container">
+            <div class="row">
+                <div class="content-gif"><img src="/css/assets/img/index/section_bg.gif"/></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section3">
+        <div>
+            <div>
+                <div>
+                    <div class="swiper-container homepage-section3-slider show-hide-one">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide slliderContent swiper-no-swiping">
+                                <img src="/css/assets/img/index/Fitri.png">
+                                <div class="container">
+                                    <div style="display: flex;justify-content: flex-end;">
+                                        <div style="border:1px solid #fff;background-color:#fff;width:400px;height:150px;border-radius:10px;top:-25.3rem;position:relative;text-align:right;">
+                                            <div style="font-size:47px;color:#9187F6;font-weight:bold;margin-right:23px;">
+                                                Fitri
+                                            </div>
+                                            <div style="color:#9187F6;font-size:16px;margin-right:23px;">Fitiri memilih
+                                                untuk meminjam di Ladang Modal demi memenuhi kebutuhan Coffe Shop nya
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide slliderContent swiper-no-swiping"
+                                 style="width:400px;height:150px;">
+                                <img src="/css/assets/img/index/Andra.png">
+                                <div class="container">
+                                    <div style="display: flex;justify-content: flex-end;">
+                                        <div style="border:1px solid #fff;background-color:#fff;width:400px;height:150px;border-radius:10px;top:-25.3rem;position:relative;text-align:right;">
+                                            <div style="font-size:47px;color:#9187F6;font-weight:bold;margin-right:23px;">
+                                                Andra
+                                            </div>
+                                            <div style="color:#9187F6;font-size:16px;margin-right:23px;">Andra berhasil
+                                                mendapatkan tambahan modal untuk bisnisnya Cateringnya
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide slliderContent swiper-no-swiping"
+                                 style="width:400px;height:150px;">
+
+                                <img src="/css/assets/img/index/Robi.png">
+                                <div class="container">
+                                    <div style="display: flex;justify-content: flex-end;">
+                                        <div style="border:1px solid #fff;background-color:#fff;width:400px;height:150px;border-radius:10px;top:-25.3rem;position:relative;text-align:right;">
+                                            <div style="font-size:47px;color:#9187F6;font-weight:bold;margin-right:23px;">
+                                                Robi
+                                            </div>
+                                            <div style="color:#9187F6;font-size:16px;margin-right:23px;">Membuka warung
+                                                impian nya menjadi kenyataan setelah mendapatkan pinjaman untuk Modal
+                                                usahanya
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="container">
+                            <div style="width:92px;height:37px;margin-top: 125px;">
+                                <div class="swiper-button-prev left-slide">
+                                    <img style="width:45px;height:35px;" src="/css/assets/img/index/shape_left.png"/>
+                                </div>
+                                <div class="swiper-button-next right-slide">
+                                    <img style="width:45px;height:35px;" src="/css/assets/img/index/shape_right.png"/>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-container homepage-section3-slider show-hide-two">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide slliderContent swiper-no-swiping">
+                        <img style="height: 240px;" src="/css/assets/img/index/Fitri.png">
+                        <div style="border:1px solid #fff;width:200px;height:150px;border-radius:10px;top:-200px;position:relative;left:40%;text-align:center;">
+                            <div style="font-size:30px;color:#fff;font-weight:bold;">Fitri</div>
+                            <div style="color:#fff;font-size:14px;">Fitiri memilih untuk meminjam di Ladang Modal demi
+                                memenuhi kebutuhan Coffe Shop nya
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide slliderContent swiper-no-swiping" style="width:400px;height:150px;">
+                        <img style="height: 240px;" src="/css/assets/img/index/Andra.png">
+                        <div style="border:1px solid #fff;width:200px;height:150px;border-radius:10px;top:-200px;position:relative;left:40%;text-align:center;">
+                            <div style="font-size:30px;color:#fff;font-weight:bold;">Andra</div>
+                            <div style="color:#fff;font-size:14px;">Andra berhasil mendapatkan tambahan modal untuk
+                                bisnisnya Cateringnya
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide slliderContent swiper-no-swiping" style="width:400px;height:150px;">
+                        <img style="height: 240px;" src="/css/assets/img/index/Robi.png">
+                        <div style="border:1px solid #fff;width:200px;height:150px;border-radius:10px;top:-200px;position:relative;left:40%;text-align:center;">
+                            <div style="font-size:30px;color:#fff;font-weight:bold;">Robi</div>
+                            <div style="color:#fff;font-size:14px;">Membuka warung impian nya menjadi kenyataan setelah
+                                mendapatkan pinjaman untuk Modal usahanya
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="width:92px;height:37px;margin-top: 165px;">
+                    <div class="swiper-button-prev" style="width:45px;">
+                        <img style="width:45px;height:35px;" src="/css/assets/img/index/shape_left.png"/>
+                    </div>
+                    <div class="swiper-button-next" style="width:45px;">
+                        <img style="width:45px;height:35px;" src="/css/assets/img/index/shape_right.png"/>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section4">
+        <div class="container">
+            <div class="row">
+                <div class="def-col" style="display:flex;justify-content: center;">
+                    <div class="phone-img" style="margin-top: -210px">
+                        <img src="/css/assets/img/index/phone-bg.png">
+                            <video style="width:90%;height:90%;position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);" src="/css/assets/img/index/phone.mp4" autoplay loop muted>
+                                <track kind="captions">
+                                <source type="video/mp4">
+                            </video>
+                        </img>
+                    </div>
+                </div>
+                <div class="def-col">
+                    <div class="swiper-container homepage-section4-slider">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="title-panel">DOWNLOAD APLIKASINYA SEKARANG</div>
+                                <div class="personal-panel">
+                                    <img style="width:100px;" src="/css/assets/img/index/person1.png"/>
+                                </div>
+                                <div class="start-panel">
+                                    <img style="width:100px;" src="/css/assets/img/index/five-stars.png"/>
+                                </div>
+                                <div class="name-panel">Tito Bumindra</div>
+                                <div class="personal-des">Pertama coba langsung ngerti, bener-bener rekomen deh buat
+                                    yang butuh dana mendesak
+                                </div>
+                                <div style="height:50px;"></div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="title-panel">DOWNLOAD APLIKASINYA SEKARANG</div>
+                                <div class="personal-panel">
+                                    <img style="width:100px;" src="/css/assets/img/index/person2.png"/>
+                                </div>
+                                <div class="start-panel">
+                                    <img style="width:100px;" src="/css/assets/img/index/five-stars.png"/>
+                                </div>
+
+                                <div class="name-panel">Arinda</div>
+                                <div class="personal-des">LadangModal membantu banget, sangat mudah dan pencairannya
+                                    juga cepet banget
+                                </div>
+                                <div style="height:50px;"></div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="title-panel">DOWNLOAD APLIKASINYA SEKARANG</div>
+                                <div class="personal-panel">
+                                    <img style="width:100px;" src="/css/assets/img/index/person3.png"/>
+                                </div>
+                                <div class="start-panel">
+                                    <img style="width:100px;" src="/css/assets/img/index/five-stars.png"/>
+                                </div>
+                                <div class="name-panel">Tika Ananda</div>
+                                <div class="personal-des">Terimakasih LadangModal, proses pinjaman yang mudah, cepat dan
+                                    juga mudah di akses
+                                </div>
+                                <div style="height:50px;"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="swiper-pagination"></div>
+
+                    </div>
+                    <div class="google-panel"><img style="height:45px;" src="/css/assets/img/index/Google1.png"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="footer-style-1">
+
+		<div class="container show-hide-one">
+            <div class="row">
+                <div class="col-3">
+					<div style="font-size:15px;font-weight:bolder;">
+						LadangModal
+					</div>
+					<div style="margin-top:24px;">
+						<img style="width:121px;height:46px;" src="/css/assets/img/footer/ok.png" />
+					</div>
+					<div class="footerIcon">
+						<div style="display:inline-block;"><a href="https://www.facebook.com/ladang.modal" ><img style="width:27px;" src="/css/assets/img/footer/facebook.png" /></a></div>
+						<div style="display:inline-block;"><a href="https://twitter.com/ladangmodal" ><img style="width:27px;" src="/css/assets/img/footer/t.png" /></a></div>
+						<div style="display:inline-block;"><a href="https://www.instagram.com/ladangmodal/" ><img style="width:27px;" src="/css/assets/img/footer/3.png" /></a></div>
+					
+					</div>
+                </div>
+                
+				<div class="col-3">
+					<div class="footer-world">
+						<div class="footerworld1"><a href="/InfromasiProduk">Informasi Produk</a></div>
+						<div class="footerworld2"><a href="/privacy">Perjanjian Privasi</a></div>
+						<div class="footerworld2"><a href="/PeringatanResiko">Peringatan Resiko</a></div>
+						<div class="footerworld2"><a href="/helpcenter">FAQ</a></div>
+					</div>
+				</div>
+				<div class="col" style="text-align: right;font-size:16px;">
+					<div style="color:#cccccc;"><img style="border-radius: 50%;" src="/css/assets/img/footer/logo.png"></div>
+					<div class="footerRightWorld"><img style="width:22px;" src="/css/assets/img/footer/phone.png"><span style="margin-left:5px;">02139506666</span></div>
+					<div class="footerRightWorld"><img style="width:22px;" src="/css/assets/img/footer/email.png"><span style="margin-left:5px;">cs@ladangmodal.com</span></div>
+					
+				</div>
+            </div>
+			<div class="row footer-line" style="margin-right: 0px !important;margin-left: 0px !important;">
+				<div class="col" style="margin-top:40px;color: #FFFFFF;font-size:12px;font-family: 'Helvetica';padding-right: 0px;">
+					
+						<ol class="footer-content">
+							<div class="col" style="margin-right: 14px;">
+                                <li>
+                                    Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+                                </li>
+                                <li>
+                                    Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.
+                                </li>
+                                <li>
+                                    Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("<b>Pemanfaatan Data</b>") pada atau di dalam benda, perangkat elektronik (termasuk <i>smartphone</i> atau telepon seluler), perangkat keras (<i>hardware</i>) maupun lunak (<i>software</i>), dokumen elektronik, aplikasi atau system elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+                                </li>
+                                <li>
+                                    Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.
+                                </li>
+                                <li>
+                                    Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.
+                                </li>
+                                
+                                
+							</div>
+							<div class="col" style="padding-right:0px;">
+								<li>
+                                    Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+                                </li>
+                                <li>
+                                    Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.
+                                </li>
+                                <li>
+                                    Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+                                </li>
+                                <li>
+                                    Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masingmasing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+                                </li>
+							</div>
+						</ol>
+					
+					
+				</div>
+			</div>
+			
+			<div class="copyright-panel footer-copy-panel">
+				Copyright &copy; 2015-<span id="copyrightyear">2019</span> LadangModal All Rights Reserved by PT DIGITAL YINSHAN TECHNOLOGY
+			</div>
+		</div>
+		
+		<div class="footer-container-mobile show-hide-two">
+            <div class="row footer-row">
+                <div class="col" style="text-align: center;">
+					<div style="font-size:15px;font-weight:bolder;">
+						LadangModal
+					</div>
+					<div style="margin-top:10px;">
+						<img style="width:121px;height:46px;" src="/css/assets/img/footer/ok.png" />
+					</div>
+					<div class="footerIcon">
+						<div style="display:inline-block;"><a href="https://www.facebook.com/ladang.modal" ><img style="width:27px;" src="/css/assets/img/footer/facebook.png" /></a></div>
+						<div style="display:inline-block;"><a href="https://twitter.com/ladangmodal" ><img style="width:27px;" src="/css/assets/img/footer/t.png" /></a></div>
+						<div style="display:inline-block;"><a href="https://www.instagram.com/ladangmodal/" ><img style="width:27px;" src="/css/assets/img/footer/3.png" /></a></div>
+					
+					</div>
+                </div>
+            </div>
+			<div class="row footer-row">
+				<div class="col" style="text-align: center;">
+					<div class="footer-world footer-style-last-line">
+					<div class="footerworld1 footer-style-line"><a href="/InfromasiProduk">Informasi Produk</a></div>
+					<div class="footerworld2 footer-style-line"><a href="/privacy">Perjanjian Privasi</a></div>
+					<div class="footerworld2 footer-style-line"><a href="/PeringatanResiko">Peringatan Resiko</a></div>
+					<div class="footerworld2 footer-style-line "><a href="/helpcenter">FAQ</a></div>
+					</div>
+				</div>
+			</div>	
+			
+			<div class="row footer-row" style="margin-top:25px;">
+				<div class="col" style="text-align: center;">
+					<div style="color:#cccccc;"><img style="border-radius: 50%;" src="/css/assets/img/footer/logo.png"></div>
+					<div class="footerRightWorld"><img style="width:22px;" src="/css/assets/img/footer/phone.png"><span style="margin-left:5px;">02139506666</span></div>
+					<div class="footerRightWorld"><img style="width:22px;" src="/css/assets/img/footer/email.png"><span style="margin-left:5px;">cs@ladangmodal.com</span></div>
+					
+				</div>
+            </div>
+			
+			<div class="footer-border-line"></div>
+			<div class="row footer-line" style="margin-right: -15px;margin-left: 15px;">
+				<div class="col footer-col" style="margin-top:19px;color: #FFFFFF;font-size:12px;font-family: 'Helvetica';">
+					
+						<ol class="footer-content">
+							<div class="col footer-col">
+                                <li>
+                                    Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+                                </li>
+                                <li>
+                                    Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.
+                                </li>
+                                <li>
+                                    Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("<b>Pemanfaatan Data</b>") pada atau di dalam benda, perangkat elektronik (termasuk <i>smartphone</i> atau telepon seluler), perangkat keras (<i>hardware</i>) maupun lunak (<i>software</i>), dokumen elektronik, aplikasi atau system elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+                                </li>
+                                <li>
+                                    Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.
+                                </li>
+                                <li>
+                                    Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.
+                                </li>
+                                <li>
+                                    Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+                                </li>
+                                <li>
+                                    Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.
+                                </li>
+                                <li>
+                                    Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+                                </li>
+                                <li>
+                                    Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masingmasing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+                                </li>
+							</div>
+						</ol>
+				</div>
+			</div>
+			
+			<div class="copyright-panel footer-copy-panel">
+				Copyright &copy; 2015-<span id="copyrightyear">2019</span> LadangModal All Rights Reserved by PT DIGITAL YINSHAN TECHNOLOGY
+			</div>
+		</div>
+	</div>
+	
+	
+
+<script src="/css/assets/plugins/bootstrap-4.1.1/js/bootstrap.min.js"></script>
+<script src="/css/assets/js/common.js"></script>
+<script src="/css/assets/js/index.js"></script>
+
+
+</body>
+</html>

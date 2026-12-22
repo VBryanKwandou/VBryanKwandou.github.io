@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saya Modalin</title>
+    <!-- for-mobile-apps -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="keywords" content="Saya Modalin" />
+    <script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false);
+    function hideURLbar(){ window.scrollTo(0,1); } </script>
+    <!-- //for-mobile-apps -->
+    <link href="css/bootstrap.css" rel="stylesheet" type="text/css" media="all" />
+    <link href="css/main.css?20190412" rel="stylesheet" type="text/css" media="all" />
+    <!-- js -->
+    <script type="text/javascript" src="js/jquery-2.1.4.min.js"></script>
+    <script type="text/javascript" src="js/index-scoll.js?20190104"></script>
+    <script type="text/javascript" src="js/unslider.min.js"></script>
+    <!-- //js -->
+    <script>
+        $(function() {
+            $('.banner-index').unslider({
+                speed: 500,
+                delay: 3000,
+                dots:true
+            });
+        });
+    </script>
+</head>
+<body>
+<header class="header">
+    <div class="container header-wrap">
+        <div class="col-md-2 col-xs-12"><a href="index.html"><img src="images/logo.jpg" alt="Saya Modalin" width="250" height="80"></a></div>
+        <div class="col-md-10 hidden-xs hidden-sm">
+            <ul class="pull-right">
+                <li><a href="index.html" class="active-menu">Halaman Utama</a></li>
+                <li><a href="borrow.html">Pinjaman</a></li>
+                <li><a href="invest.html">Pendanaan Modal</a></li>
+                <li><a href="aboutus.html">Tentang Kami</a></li>
+                <li><a href="helpcenter.html">Pusat Bantuan</a></li>
+                <li><img src="images/top-phone.png" alt="0811-8757-889">0811-8757-889</li>
+            </ul>
+        </div>
+    </div>
+</header>
+<div class=" banner-index">
+    <ul>
+        <li style="background-image: url('images/banner-index.jpg?05');"></li>
+        <li style="background-image: url('images/banner-index2.jpg?05');"></li>
+    </ul>
+</div>
+<div class="container advantage index-process">
+    <div class="index-process-overdue">
+        TKB90: <span id="matching_rate"></span><br />
+    </div>
+    <div class="index-process-title">Rekening  Escrow </div>
+    <img src="images/process.png?20181225" alt="">
+</div>
+<div class="reason-wrap hidden-xs">
+    <div class="container">
+        <div class="how-loan-title">Mengapa  pilih  Saya Modalin?</div>
+        <div class="reason-content">
+            <div class="reason-item">
+                <div class="reason-item-icon">
+                    <img src="images/index-reason1.png" alt="">
+                </div>
+                <span>Tim teknis  Saya Modalin yang profesional dan sistem aplikasi yang stabil memberi layanan yang berkualitas kepada pelanggan.</span>
+            </div>
+            <div class="reason-item">
+                <div class="reason-item-icon">
+                    <img src="images/index-reason2.png" alt="">
+                </div>
+                <span>Platform pengelolaan data yang dengan aman melindungi data pribadi Anda.</span>
+            </div>
+            <div class="reason-item">
+                <div class="reason-item-icon">
+                    <img src="images/index-reason3.png" alt="">
+                </div>
+                <span>Menilai dan membagi pelanggan menjadi berbagai level untuk memastikan dan menjamin kualifikasi pelanggan.</span>
+            </div>
+            <div class="reason-item">
+                <div class="reason-item-icon">
+                    <img src="images/index-reason4.png" alt="">
+                </div>
+                <span>Penggunaan layanan RDL, Virtual Account (VA) dan rekening escrow demi keamanan sertanya kenyamanan anda</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="bottom">
+    <div class="container">
+        <div class="col-md-4 col-sm-4">
+            <div class="sitelink">
+                <ul>
+                    <li><a href="syarat-ketentuan.html">Syarat & Ketentuan</a></li>
+                    <li><a href="kebijakan-privasi.html">Kebijakan Privasi</a></li>
+                    <li><a href="ketentuan-layanan-pengaduan-pengguna.html">Ketentuan Layanan Pengaduan Pengguna</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-4 col-sm-4">
+            <div class="bottom-title">Download Saya Modalin</div>
+            <div class="bottom-googleplay">
+                <img src="images/Googleplay.png" alt="google paly" style="cursor:pointer;">
+            </div>
+            <div class="bottom-download">Anda dapat langsung menikmati produk kami <br />dengan mengunduh aplikasi kami.</div>
+        </div>
+        <div class="col-md-4 col-sm-4 bottom-right">
+            <div class="bottom-title">Hotline Layanan Pelanggan</div>
+            <div class="bottom-phone"><img src="images/bottom-phone.png" alt="0811-8757-889">0811-8757-889</div>
+            <div class="bottom-sevice">Senin-Jumat dari pukul 09.00-17.30 WIB</div>
+            <div class="bottom-links">
+                <a href="" target="_blank"><img src="images/Facebook.png" alt=""></a>
+                <a href="" target="_blank"><img src="images/t.png" alt=""></a>
+                <a href="" target="_blank"><img src="images/ins.png" alt=""></a>
+            </div>
+        </div>
+         <div class="col-md-4 col-sm-4 bottom-left" >
+           <div class="container aboutus" style="margin-top: -20px">
+             -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                <br />
+                PERHATIAN:
+               <br />1.	Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+
+               <br />2.	Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas Negara yang bertanggung jawab atas risiko gagal bayar ini.
+
+               <br />3.	Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+
+               <br />4.	Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam disarankan untuk tidak menggunakan layanan ini.
+
+               <br />5.	Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.
+
+               <br />6.	Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.
+
+               <br />7.	Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+
+               <br />8.	Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+
+           </div>
+        </div>
+        <div class="col-md-12 col-sm-12 bottom-copyright" style="margin-top: -200px">Copyright © 2019 Saya Modalin All rights reserved</div>
+    </div>
+</footer>
+<script>
+    $(function() {
+        $.ajax({
+            url:"http://api.sayamodalin.co.id/overdue/rate",
+            type:"GET",
+            data:{},
+            dataType:"jsonp",
+            success:function(data){
+                $('#matching_rate').html(data.matching_rate+'%');
+            }
+        });
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <!-- For IE -->
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <!-- For Resposive Device -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="google-site-verification" content="zS1wm01qZT2D3cVjz_R10DF9DK8FoOx7aKZ9zlYFDkw" />
+
+        <meta name="csrf-token" content="zicBbBFkY5zwv9l9aPIb7gsWan3BuCvuXqrmBbhg">
+
+        <title>Kaching!</title>
+
+        <!-- Favicon -->
+        <link rel="apple-touch-icon" sizes="180x180" href="https://www.kaching.id/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="https://www.kaching.id/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="https://www.kaching.id/favicon-16x16.png">
+        <link rel="manifest" href="https://www.kaching.id/site.webmanifest">
+        <link rel="mask-icon" href="https://www.kaching.id/safari-pinned-tab.svg" color="#5bbad5">
+        <meta name="msapplication-TileColor" content="#ffffff">
+        <meta name="theme-color" content="#ffffff">
+
+
+        <!-- Main style sheet -->
+        <link rel="stylesheet" type="text/css" href="https://www.kaching.id/fin-tech-theme/css/style.css?v=37">
+        <!-- responsive style sheet -->
+        <link rel="stylesheet" type="text/css" href="https://www.kaching.id/fin-tech-theme/css/responsive.css?v=3">
+
+
+        <!-- Fix Internet Explorer ______________________________________-->
+
+        <!--[if lt IE 9]>
+            <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js') }}"></script>
+            <script src="https://www.kaching.id/fin-tech-theme/vendor/html5shiv.js"></script>
+            <script src="https://www.kaching.id/fin-tech-theme/vendor/respond.js"></script>
+        <![endif]-->
+
+        
+    </head>
+
+    <body oncontextmenu="return false">
+        <div id="app">
+            <div class="main-page-wrapper">
+
+                <!-- ===================================================
+                    Loading Transition
+                ==================================================== -->
+                <div id="loader-wrapper">
+                    <div id="loader"></div>
+                </div>
+
+
+                <!--
+                =============================================
+                    Theme Main Menu
+                ==============================================
+                -->
+                <div class="theme-main-menu">
+                    <div class="container">
+                        <div class="logo-top-mobile"><a href="https://www.kaching.id"><img src="https://www.kaching.id/fin-tech-theme/images/logo/logo-kaching-v2@2x.png" alt="Logo"></a></div>
+                        <!-- ============== Menu Warpper ================ -->
+                        <nav id="mega-menu-holder" class="clearfix">
+                            <div class="logo float-left"><a href="https://www.kaching.id"><img src="https://www.kaching.id/fin-tech-theme/images/logo/logo-kaching-v2@2x.png" alt="Logo"></a></div>
+                            <ul class="clearfix pull-right">
+                                <li class="active"><a href="https://www.kaching.id">Home</a></li>
+                                <li class=""><a href="https://www.kaching.id/how-to-borrow">Meminjam</a></li>
+                                <li class=""><a href="https://www.kaching.id/how-to-invest">Mendanai</a></li>
+                                <li class=""><a href="https://www.kaching.id/faq">FAQ</a></li>
+                                <li class=""><a href="https://www.kaching.id/about-us">Tentang Kami</a></li>
+                                <li class=""><a href="https://www.kaching.id/contact-us">Hubungi Kami</a></li>
+                                <li><a class="button" href="https://member.kaching.id/login">Masuk</a></li>
+                                
+                            </ul>
+                        </nav> <!-- /#mega-menu-holder -->
+                    </div> <!-- /.container -->
+                </div> <!-- /.theme-main-menu -->
+
+                
+			<!--
+			=============================================
+				Theme Main Banner
+			==============================================
+			-->
+
+			<div class="new-simulasi-investasi">
+				<div class="container">
+					<div class="row title">
+						<div class="col-md-8 text-center">
+							<div class="header-block">
+								<div style="text-align: center; margin-bottom: 15px">
+									<img src="/images/ojk2.png" style="display: inline">
+									<img src="/images/afpi-verified.png" style="display: inline; height: 100px">
+								</div>
+								<div class="main">Pembiayaan Tagihan<br>(Invoice Financing)</div>
+								<div class="sub">
+									&#8227; Bunga mulai 12% sampai 20% per tahun<br>
+									&#8227; Pendanaan penuh dalam waktu 72 jam<br>
+									&#8227; Transparan
+								</div>
+								<div style="color: #76b51b; margin-top: 30px">
+									<small>*) Biaya terhitung berdasarkan interest rate dan setiap orang mungkin berbeda, tergantung pada hasil penilaian individu peminjam.</small>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-4">
+							<loan-simulation></loan-simulation>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!--
+			=============================================
+				Grid Service Section
+			==============================================
+			-->
+			<section class="service-grid">
+				<div class="container">
+					<div class="theme-title text-center">
+						<h2>3 Langkah Cepat jadi Peminjam</h2>
+						<p></p>
+					</div> <!-- /.theme-title -->
+					<div class="row">
+						<div class="col-md-4 col-sm-6 col-xs-12">
+							<div class="single-service text-center">
+								<div><img src="fin-tech-theme/images/inner-page/how-to-borrow-1-v1.png"></div><!-- /.icon-box -->
+								<div class="title">
+									<div class="num">1</div>
+									<h6>Registrasi dan Verifikasi</h6>
+								</div> <!-- /.title -->
+							</div> <!--/.single-service  -->
+						</div> <!-- /.col -->
+						<div class="col-md-4 col-sm-6 col-xs-12">
+							<div class="single-service text-center">
+								<div><img src="fin-tech-theme/images/inner-page/how-to-borrow-2-v1.png"></div><!-- /.icon-box -->
+								<div class="title">
+									<div class="num">2</div>
+									<h6>Ajukan Pinjaman</h6>
+								</div> <!-- /.title -->
+							</div> <!--/.single-service  -->
+						</div> <!-- /.col -->
+						<div class="col-md-4 col-sm-6 col-xs-12">
+							<div class="single-service text-center">
+								<div><img src="fin-tech-theme/images/inner-page/how-to-borrow-3-v1.png"></div><!-- /.icon-box -->
+								<div class="title">
+									<div class="num">3</div>
+									<h6>Dapatkan Dana</h6>
+								</div> <!-- /.title -->
+							</div> <!--/.single-service  -->
+						</div> <!-- /.col -->
+					</div> <!-- /.row -->
+					<div class="more-details">
+						<a href="https://www.kaching.id/how-to-borrow" class="tran3s hvr-rectangle-in hvr-rectangle-in-2">Pelajari Lebih Detil</a>
+					</div>
+				</div> <!-- /.container -->
+			</section> <!-- /.service-grid -->
+
+			<section class="service-grid">
+				<div class="container">
+					<div class="theme-title text-center">
+						<h2>4 Langkah Cepat jadi Pendana</h2>
+						<p></p>
+					</div> <!-- /.theme-title -->
+					<div class="row">
+						<div class="col-md-3 col-sm-6 col-xs-12">
+							<div class="single-service text-center">
+								<div><img src="fin-tech-theme/images/inner-page/how-to-invest-1-v1.png"></div><!-- /.icon-box -->
+								<div class="title">
+									<div class="num">1</div>
+									<h6>Registrasi dan Verifikasi</h6>
+								</div> <!-- /.title -->
+							</div> <!--/.single-service  -->
+						</div> <!-- /.col -->
+						<div class="col-md-3 col-sm-6 col-xs-12">
+							<div class="single-service text-center">
+								<div><img src="fin-tech-theme/images/inner-page/how-to-invest-2-v1.png"></div><!-- /.icon-box -->
+								<div class="title">
+									<div class="num">2</div>
+									<h6>Tambah Saldo Pendanaan</h6>
+								</div> <!-- /.title -->
+							</div> <!--/.single-service  -->
+						</div> <!-- /.col -->
+						<div class="col-md-3 col-sm-6 col-xs-12">
+							<div class="single-service text-center">
+								<div><img src="fin-tech-theme/images/inner-page/how-to-invest-3-v1.png"></div><!-- /.icon-box -->
+								<div class="title">
+									<div class="num">3</div>
+									<h6>Seleksi Calon Peminjam</h6>
+								</div> <!-- /.title -->
+							</div> <!--/.single-service  -->
+						</div> <!-- /.col -->
+						<div class="col-md-3 col-sm-6 col-xs-12">
+							<div class="single-service text-center">
+								<div><img src="fin-tech-theme/images/inner-page/how-to-invest-4-v1.png"></div><!-- /.icon-box -->
+								<div class="title">
+									<div class="num">4</div>
+									<h6>Mulai Pendanaan dan Dapatkan Return</h6>
+								</div> <!-- /.title -->
+							</div> <!--/.single-service  -->
+						</div> <!-- /.col -->
+					</div> <!-- /.row -->
+					<div class="more-details">
+						<a href="https://www.kaching.id/how-to-invest" class="tran3s hvr-rectangle-in hvr-rectangle-in-2">Pelajari Lebih Detil</a>
+					</div>
+				</div> <!-- /.container -->
+			</section> <!-- /.service-grid -->
+
+
+
+			<!--
+			=============================================
+				Partner Logo
+			==============================================
+			-->
+			<div id="daftar" style="position: relative; top: -130px"></div>
+			<div class="join-section">
+				<div class="container">
+					<div class="row">
+						<div class="col-md-6">
+							<a href="https://member.kaching.id/supplier-registration" class="p-color-bg tran3s rev">Ajukan Pinjaman</a>
+						</div>
+						<div class="col-md-6">
+							<a href="https://member.kaching.id/register-lender" class="s-color-bg tran3s">Daftar jadi Pendana</a>
+						</div>
+					</div>
+				</div> <!-- /.container -->
+			</div> <!-- /.partner-section -->
+
+
+			<!--
+			=============================================
+				We Are Creative
+			==============================================
+			-->
+			<div class="we-are-creative">
+				<div class="container">
+					<div class="theme-title text-center">
+						<h2>Komitmen Kaching!</h2>
+					</div> <!-- /.theme-title -->
+
+					<div class="row">
+						<div class="col-md-12 col-xs-12">
+							<div class="text-wrapper clearfix">
+								<div class="col-xs-6">
+									<div class="single-content-holder">
+										<img src="fin-tech-theme/images/icon/1.png" alt="Image" class="tran4s">
+										<h4>Tim yang Kompeten</h4>
+										<p>Kaching! memiliki tim yang kompeten dalam melakukan verifikasi data dan <i>credit scoring</i> setiap peminjam.</p>
+									</div> <!-- /.single-content-holder -->
+									<div class="single-content-holder">
+										<img src="fin-tech-theme/images/icon/2.png" alt="Image" class="tran4s">
+										<h4>Teknologi yang Aman dan <i>Up-to-Date</i></h4>
+										<p>Platform Kaching! menggunakan teknologi enkripsi yang aman dan <i>up-to-date</i>. Data yang Anda berikan melalui website Kaching! pasti aman dari pihak ketiga yang tidak berkepentingan.</p>
+									</div> <!-- /.single-content-holder -->
+								</div> <!-- /.col- -->
+								<div class="col-xs-6">
+									<div class="single-content-holder">
+										<img src="fin-tech-theme/images/icon/3.png" alt="Image" class="tran4s">
+										<h4>Berorientasi pada Anda</h4>
+										<p>Kami terus meningkatkan pelayanan kami agar peminjam dapat mendapatkan dana dengan lebih cepat dan lebih mudah, serta pendanaan dapat mendapatkan <i>return</i> yang lebih menarik dan minim risiko.</p>
+									</div> <!-- /.single-content-holder -->
+									<div class="single-content-holder">
+										<img src="fin-tech-theme/images/icon/4.png" alt="Image" class="tran4s">
+										<h4>Pusat Bantuan</h4>
+										<p>Kaching! memiliki pusat bantuan yang dapat dengan mudah dihubungi jika Anda membutuhkan informasi lebih lanjut.</p>
+									</div> <!-- /.single-content-holder -->
+								</div> <!-- /.col- -->
+							</div> <!-- /.text-wrapper -->
+						</div> <!-- /.col- -->
+					</div> <!-- /.row -->
+				</div> <!-- /.container -->
+			</div> <!-- /.we-are-creative -->
+
+
+			<div class="media-coverage">
+				<div class="container">
+					<div class="theme-title text-center">
+						<h2>Diliput Oleh</h2>
+					</div> <!-- /.theme-title -->
+
+					<div class="row box">
+						<div class="col-md-12 list">
+
+							<div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
+							    <!-- Indicators -->
+							    <ol class="carousel-indicators">
+							        <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
+							        <li data-target="#carousel-example-generic" data-slide-to="1"></li>
+							        <li data-target="#carousel-example-generic" data-slide-to="2"></li>
+							        <li data-target="#carousel-example-generic" data-slide-to="3"></li>
+							        <li data-target="#carousel-example-generic" data-slide-to="4"></li>
+							        <li data-target="#carousel-example-generic" data-slide-to="5"></li>
+							    </ol>
+
+							    <!-- Wrapper for slides -->
+							    <div class="carousel-inner" role="listbox">
+							        <div class="item active">
+							            <div class="carousel-caption">
+							            	<img src="https://www.kaching.id/fin-tech-theme/images/media/media_bloomberg.png" alt="CNN">
+											<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ultricies neque eros, eget fermentum magna consectetur id. Cras fringilla tincidunt lorem, ac convallis augue.</p>
+											<a href="https://www.kaching.id/media-coverage/1" class="tran3s hvr-rectangle-in">Klik untuk membaca lebih lanjut</a>
+							            </div>
+							        </div>
+							        <div class="item">
+							            <div class="carousel-caption">
+							            	<img src="https://www.kaching.id/fin-tech-theme/images/media/media_cnn-id.png" alt="Bisnis.com">
+											<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ultricies neque eros, eget fermentum magna consectetur id. Cras fringilla tincidunt lorem, ac convallis augue.</p>
+											<a href="https://www.kaching.id/media-coverage/1" class="tran3s hvr-rectangle-in">Klik untuk membaca lebih lanjut</a>
+							            </div>
+							        </div>
+							        <div class="item">
+							            <div class="carousel-caption">
+							            	<img src="https://www.kaching.id/fin-tech-theme/images/media/media_jakarta-globe.png" alt="Kompas">
+											<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ultricies neque eros, eget fermentum magna consectetur id. Cras fringilla tincidunt lorem, ac convallis augue.</p>
+				                            <a href="https://www.kaching.id/media-coverage/1" class="tran3s hvr-rectangle-in">Klik untuk membaca lebih lanjut</a>
+							            </div>
+							        </div>
+							        <div class="item">
+							            <div class="carousel-caption">
+							            	<img src="https://www.kaching.id/fin-tech-theme/images/media/media_nikei-asian.png" alt="Kompas">
+											<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ultricies neque eros, eget fermentum magna consectetur id. Cras fringilla tincidunt lorem, ac convallis augue.</p>
+											<a href="https://www.kaching.id/media-coverage/1" class="tran3s hvr-rectangle-in">Klik untuk membaca lebih lanjut</a>
+							            </div>
+							        </div>
+							        <div class="item">
+							            <div class="carousel-caption">
+							            	<img src="https://www.kaching.id/fin-tech-theme/images/media/media_swa.png" alt="Kompas">
+											<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ultricies neque eros, eget fermentum magna consectetur id. Cras fringilla tincidunt lorem, ac convallis augue.</p>
+											<a href="https://www.kaching.id/media-coverage/1" class="tran3s hvr-rectangle-in">Klik untuk membaca lebih lanjut</a>
+							            </div>
+							        </div>
+							        <div class="item">
+							            <div class="carousel-caption">
+							            	<img src="https://www.kaching.id/fin-tech-theme/images/media/media_the-jakarta-post.png" alt="Kompas">
+											<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce ultricies neque eros, eget fermentum magna consectetur id. Cras fringilla tincidunt lorem, ac convallis augue.</p>
+											<a href="https://www.kaching.id/media-coverage/1" class="tran3s hvr-rectangle-in">Klik untuk membaca lebih lanjut</a>
+							            </div>
+							        </div>
+							    </div>
+
+							    <!-- Controls -->
+							    <a class="left carousel-control" href="#carousel-example-generic" role="button" data-slide="prev">
+							        <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+							        <span class="sr-only">Previous</span>
+							    </a>
+							    <a class="right carousel-control" href="#carousel-example-generic" role="button" data-slide="next">
+							        <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+							        <span class="sr-only">Next</span>
+							    </a>
+							</div>
+						</div>
+					</div> <!-- /.row -->
+				</div> <!-- /.container -->
+			</div> <!-- /.we-are-creative -->
+
+
+
+			<!--
+			=============================================
+				Testimonial Section
+			==============================================
+			-->
+			<div class="testimonial-section s-color-bg">
+				<div class="container">
+					<div id="client-carousel" class="carousel slide" data-ride="carousel" data-interval="5000">
+						<!-- Wrapper for slides -->
+						<div class="carousel-inner" role="listbox">
+						    <div class="item active">
+						      	<p>Prosesnya mudah dan cepat. Hanya mengajukan pinjaman secara online di kantor bisa langsung cair. Tidak perlu repot-repot datang ke kantor peminjam dana jelas lebih menghemat waktu.</p>
+								<h6>Hadi Haryanto</h6>
+						    </div>
+ 						   	<div class="item">
+						      	<p>Berawal dari iseng-iseng coba buat pinjem dana lewat kaching!, sekarang saya jadi keterusan hehe. Syaratnya mudah, bunganya ringan, pelayanan pelanggannya sangat baik!!!</p>
+								<h6>Indra Usda</h6>
+							</div>
+							<div class="item">
+								<p>Alhamdulillah sekali ngajuin langsung acc. wajar aja sih waktu pengisian data peribadi dimintain data lengkap buat ngajuin pinjaman. kan sama kayak Bank, bank aja sampe harus survey ke rumah kan? kalo datanya lengkap dan benar sih prosesnya cepat.</p>
+								<h6>Anton Susilo</h6>
+							</div>
+							<div class="item">
+								<p>Terimakasih Kaching! Udah telat 3 hari, customer service sangat amat sabar, sangat memandu dan mengerti. Setelah pelunasan, mengajukan lagi dan tidak berharap diapprove karena sudah telat lama, ternyata dalam 1 jam cair lagi.</p>
+								<h6>Eka Darma</h6>
+							</div>
+							<div class="item">
+								<p>Saya beruntung mengetahui Kaching!, karena dengan adanya Kaching! saya bisa membantu kebutuhan sekolah anak saya. Terimakasih Kaching!</p>
+								<h6>Eko Gunawan</h6>
+							</div>
+							<div class="item">
+								<p>Di tengah situasi rumit ini, untung ada Kaching!, situs yg membantu saya meraih apa yg saya harapkan. Pelayanan ramah, proses cepat. Terimakasi Kaching!</p>
+								<h6>Adi Supriadi</h6>
+							</div>
+						</div> <!-- /.carousel-inner -->
+
+						  <!-- Indicators -->
+						<ol class="carousel-indicators">
+						    <li data-target="#client-carousel" data-slide-to="0" class="active"><img src="fin-tech-theme/images/home/testi-1.png" alt="Image"></li>
+							<li data-target="#client-carousel" data-slide-to="1"><img src="fin-tech-theme/images/home/testi-2.png" alt="Image"></li>
+							<li data-target="#client-carousel" data-slide-to="2"><img src="fin-tech-theme/images/home/testi-3.png" alt="Image"></li>
+							<li data-target="#client-carousel" data-slide-to="3"><img src="fin-tech-theme/images/home/testi-4.png" alt="Image"></li>
+							<li data-target="#client-carousel" data-slide-to="4"><img src="fin-tech-theme/images/home/testi-5.png" alt="Image"></li>
+							<li data-target="#client-carousel" data-slide-to="5"><img src="fin-tech-theme/images/home/testi-6.png" alt="Image"></li>
+						</ol>		
+					</div> <!-- /#client-carousel -->
+				</div> <!-- /.container -->
+			</div> <!-- /.testimonial-section -->
+
+			<div class="modal fade" id="loanModal" tabindex="-1" role="dialog" aria-labelledby="loanModalLabel">
+		        <div class="modal-dialog" role="document">
+		            <div class="modal-content">
+		                <div class="modal-header">
+		                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+		                    <h4 class="modal-title" id="title">Deskripsi Tujuan</h4>
+		                </div>
+		                <div class="modal-body">
+		                    <div id="modal_content"></div>
+		                </div>
+		                <div class="modal-footer">
+		                	<div class="pull-left">
+			                    <a href="https://www.kaching.id/join/register/borrower" class="p-color-bg tran3s rev">Ajukan Pinjaman</a>
+			                </div>
+							<div class="pull-right">
+								<a href="https://www.kaching.id/join/register/investor" class="s-color-bg tran3s">Ajukan Pendanaan</a>
+							</div>
+		                </div>
+		            </div>
+		        </div>
+			</div>
+			
+			<div class="modal fade" id="calcModal" tabindex="-1" role="dialog" aria-labelledby="calcModalLabel">
+				<div class="modal-dialog" role="document">
+					<div class="modal-content">
+						<div class="modal-header">
+							<button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+							<h4 class="modal-title" id="title">Jumlah yang akan ditransfer</h4>
+						</div>
+						<div class="modal-body" id="modal-A">
+							<div class="row">
+								<div class="col-xs-8">
+									Jumlah yang akan ditransfer
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 950.000
+								</div>
+								<div class="col-xs-12">
+									(Jumlah pinjaman - Biaya layanan)
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-xs-8">
+									Biaya manajemen akun
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 10.000
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-xs-8">
+									Biaya risiko hukum
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 5.000
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-xs-8">
+									Biaya assessmen risiko
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 10.000
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-xs-8">
+									Biaya penagihan
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 15.000
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-xs-8">
+									Biaya mitigasi risiko
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 10.000
+								</div>
+							</div>
+						</div>
+						<div class="modal-body" id="modal-B">
+							<div class="row">
+								<div class="col-xs-8">
+									Jumlah yang akan ditransfer
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 570.000
+								</div>
+								<div class="col-xs-12">
+									(Jumlah pinjaman - Biaya layanan)
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-xs-8">
+									Biaya manajemen akun
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 6.000
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-xs-8">
+									Biaya risiko hukum
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 3.000
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-xs-8">
+									Biaya assessmen risiko
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 6.000
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-xs-8">
+									Biaya penagihan
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 9.000
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-xs-8">
+									Biaya mitigasi risiko
+								</div>
+								<div class="col-xs-4 text-right">
+									Rp 6.000
+								</div>
+							</div>
+						</div>
+						<div class="modal-footer">
+							<div class="text-center">
+								<button type="button" class="btn" data-dismiss="modal" aria-label="Close">Baiklah</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			
+
+                <!--
+                =============================================
+                    Footer
+                ==============================================
+                -->
+
+                <footer>
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-3 contact">
+                                <a href="mailto:support@kaching.id?Subject=Halo" target="_top"><i class="fa fa-envelope" aria-hidden="true"></i> support@kaching.id</a>
+                                <div class="social-media-bar">
+                                    <ul>
+                                        <li><a target="_blank" href="https://www.facebook.com/KachingFinTech/" class="tran3s"><i class="fa fa-facebook-square" aria-hidden="true"></i></a></li>
+                                        <li><a target="_blank" href="" class="tran3s"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                                        <li><a target="_blank" href="https://www.instagram.com/kaching.id/" class="tran3s"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div> <!-- /.footer-logo -->
+                            <div class="col-md-2 links">
+                                <ul>
+                                    <li><a href="https://www.kaching.id">Home</a></li>
+                                    <li><a href="https://www.kaching.id/how-to-borrow">Meminjam</a></li>
+                                    <li><a href="https://www.kaching.id/how-to-invest">Mendanai</a></li>
+                                    <li><a href="https://www.kaching.id/faq">FAQ</a></li>
+                                    <li><a href="https://www.kaching.id/about-us">Tentang Kami</a></li>
+                                    <li><a href="https://www.kaching.id/contact-us">Hubungi Kami</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-md-3 links">
+                                <ul>
+                                    
+                                    <li><a href="https://www.kaching.id/terms-and-conditions">Syarat dan Ketentuan</a></li>
+                                    <li><a href="https://www.kaching.id/privacy-policy">Prosedur Data Pribadi</a></li>
+                                    <li><a href="https://www.kaching.id/aspek-hukum">FAQ Aspek Hukum</a></li>
+                                    <li><a href="https://www.kaching.id/perincian-informasi-pinjaman">Perincian Informasi Pinjaman</a></li>
+                                    <li><a href="https://www.kaching.id/standar-penagihan">Standar Penagihan</a></li>
+                                    <li><a href="https://www.kaching.id/tanggung-jawab-risiko">Pernyataan Tanggung Jawab Risiko</a></li>
+                                    
+                                </ul>
+                            </div>
+                            <div class="col-md-4 footer-subscribe">
+                                <h5>Dapatkan Newsletter Kami</h5>
+                                <form action="#">
+                                    <button type="button" class="tran3s" onclick="showMailchimpPopUp()">Bergabung Sekarang</button>
+                                </form>
+                                &copy;Kaching! 2020. All Rights Reserved.
+                            </div>
+                        </div> <!-- /.row -->
+                    </div> <!-- /.container -->
+
+                    <div class="disclaimer">
+                        <div class="container">
+                            <div>Terdaftar dan Diawasi oleh:</div>
+                            <div class="image">
+                                <img src="/images/ojk1.png">
+                            </div>
+                            <p class="title">PERHATIAN:</p>
+                            <div class="row">
+                                <div class="col-md-6 col-xs-12">
+                                    <ol>
+                                        <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li>
+                                        <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</li>
+                                        <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna (&quot;Pemanfaatan Data&quot;) pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                                        <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</li>
+                                        <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li>
+                                        <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</li>
+                                        <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</li>
+                                    </ol>
+                                </div>
+                                <div class="col-md-6 col-xs-12">
+                                    <ol start="8">
+                                        <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+                                        <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+                                    </ol>
+                                    <p class="company">PT Arthatech Internasional Manajemen (Kaching!), sebagai penyelenggara layanan pinjam-meminjam uang berbasis teknologi informasi, atau Peer to Peer (P2P) Fintech Lending, telah terdaftar secara resmi di Otoritas Jasa Keuangan (OJK) <!--dengan nomor registrasi S-1862/NB.111/2017,--> pada 30 April 2019.<br> Dengan demikian, pelaksanaan kegiatannya diawasi secara ketat berdasarkan Peraturan OJK Nomor 77/01-2016 mengenai Layanan Pinjam-Meminjam Uang Berbasis Teknologi Informasi yang diterbitkan pada Desember 2016.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+
+        <!-- Js File_________________________________ -->
+
+        <!-- j Query -->
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/jquery.2.2.3.min.js"></script>
+
+        <!-- Bootstrap JS -->
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/bootstrap/bootstrap.min.js"></script>
+        <!-- Bootstrap Select JS -->
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/bootstrap-select/dist/js/bootstrap-select.js"></script>
+
+        <!-- Vendor js _________ -->
+        <!-- revolution -->
+        <script src="https://www.kaching.id/fin-tech-theme/vendor/revolution/jquery.themepunch.tools.min.js"></script>
+        <script src="https://www.kaching.id/fin-tech-theme/vendor/revolution/jquery.themepunch.revolution.min.js"></script>
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/revolution/revolution.extension.slideanims.min.js"></script>
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/revolution/revolution.extension.layeranimation.min.js"></script>
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/revolution/revolution.extension.navigation.min.js"></script>
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/revolution/revolution.extension.kenburn.min.js"></script>
+        <!-- menu  -->
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/menu/src/js/jquery.slimmenu.js"></script>
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/jquery.easing.1.3.js"></script>
+        <!-- isotop -->
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/isotope.pkgd.min.js"></script>
+        <!-- fancy box -->
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/fancy-box/jquery.fancybox.pack.js"></script>
+        <!-- owl.carousel -->
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/owl-carousel/owl.carousel.min.js"></script>
+        <!-- js count to -->
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/jquery.appear.js"></script>
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/vendor/jquery.countTo.js"></script>
+
+
+        <!-- Theme js -->
+        <script type="text/javascript" src="https://www.kaching.id/fin-tech-theme/js/theme.js?v=1"></script>
+
+        <script src="https://www.kaching.id/js/app.js?id=5f61f9549b130d056b98"></script>
+
+        <script type="text/javascript">
+	$(document).ready(function(){
+	    $('input[name="jumlah"]').on('change', function (event) {
+			calculator();
+		});
+		$('input[name="durasi"]').on('change', function (event) {
+			calculator();
+		});
+	});
+
+	function calculator() {
+		var jumlah = $('input[name="jumlah"]:checked').val();
+		var durasi = $('input[name="durasi"]:checked').val();
+		
+		if (jumlah == 1 && durasi == 1) {
+			$('#calc_jumlah_diterima').html('950.000');
+			$('#calc_biaya_layanan').html('50.000');
+			$('#calc_durasi').html('14');
+			$('#calc_jumlah_pengembalian').html('1.014.000');
+		} else if (jumlah == 1 && durasi == 2) {
+			$('#calc_jumlah_diterima').html('950.000');
+			$('#calc_biaya_layanan').html('50.000');
+			$('#calc_durasi').html('7');
+			$('#calc_jumlah_pengembalian').html('1.007.000');
+		} else if (jumlah == 2 && durasi == 1) {
+			$('#calc_jumlah_diterima').html('570.000');
+			$('#calc_biaya_layanan').html('30.000');
+			$('#calc_durasi').html('14');
+			$('#calc_jumlah_pengembalian').html('608.400');
+		} else if (jumlah == 2 && durasi == 2) {
+			$('#calc_jumlah_diterima').html('570.000');
+			$('#calc_biaya_layanan').html('30.000');
+			$('#calc_durasi').html('7');
+			$('#calc_jumlah_pengembalian').html('604.200');
+		} 
+	}
+
+	function centerVideo() {
+		if ($('html').width() > 1199) {
+			// get height of container
+			$containerHeight = $('.header-video-simulasi').height();
+			$containerWidth = $('.video-container-outer').width();
+			$containerRatio = 0.5625;
+
+			// get height of video
+			$videoHeight = $containerWidth * $containerRatio;
+
+			// position video in center
+			$heightDiff = $containerHeight - $videoHeight;
+			$heightDiff = (Math.round($heightDiff/2) - 10) + "px";
+			$('.video-wrapper iframe').css('top', $heightDiff);
+		} else {
+			$('.video-wrapper iframe').css('top', 0);
+		}
+	}
+	// recalculate on browser resize
+	jQuery( window ).resize(function() {
+		centerVideo();
+	});
+
+	$('#jumlah-investasi').on('keyup', function (event) {
+		countReturnInvest();
+    });
+    
+    $('input[name="reinvest"]').on('change', function (event) {
+		countReturnInvest();
+    });
+
+    function countReturnInvest() {
+    	var jumlahInvestasi = parseInt($('#jumlah-investasi').val());
+		var resikoBiaya = parseInt($('input[name="resiko-biaya"]:checked').val());
+		var reinvest = parseInt($('input[name="reinvest"]:checked').val());
+		var returnInvest = 0;
+		if (! jumlahInvestasi) {
+			$('#result-num').html(0);
+		} else {
+			if (reinvest == 1) {
+				if (resikoBiaya == 1) {
+					returnInvest = jumlahInvestasi * 1.19;
+				} else if (resikoBiaya == 2) {
+					returnInvest = jumlahInvestasi * 1.24;
+				} else {
+					returnInvest = jumlahInvestasi * 1.31;
+				}
+			} else {
+				if (resikoBiaya == 1) {
+					returnInvest = jumlahInvestasi * 1.108;
+				} else if (resikoBiaya == 2) {
+					returnInvest = jumlahInvestasi * 1.1356;
+				} else {
+					returnInvest = jumlahInvestasi * 1.168;
+				}
+			}
+        	$('#result-num').html(addCommas(Math.round(returnInvest)));
+        }
+    }
+
+    function addCommas(nStr)
+	{
+		nStr += '';
+		x = nStr.split('.');
+		x1 = x[0];
+		x2 = x.length > 1 ? '.' + x[1] : '';
+		var rgx = /(\d+)(\d{3})/;
+		while (rgx.test(x1)) {
+			x1 = x1.replace(rgx, '$1' + ',' + '$2');
+		}
+		return x1 + x2;
+	}
+
+	$('#loanModal').on('show.bs.modal', function (event) {
+        var button = $(event.relatedTarget);
+        var title = button.data('title');
+        var modal = $(this);
+        modal.find('#title').html(title);
+        $.ajax({
+			url: "https://www.kaching.id/loan/pop-up/" + button.data('loan-id'),
+			cache: false
+		})
+			.done(function(html) {
+				$("#modal_content").html(html);
+			});
+	})
+	
+	$('#calcModal').on('show.bs.modal', function (event) {
+        $('#modal-A').addClass('hidden');
+		$('#modal-B').addClass('hidden');
+		
+		var jumlah = $('input[name="jumlah"]:checked').val();
+
+		if (jumlah == 1) {
+			$('#modal-A').removeClass('hidden');
+		} else {
+			$('#modal-B').removeClass('hidden');
+		}
+    })
+
+</script>
+
+        </div> <!-- /.main-page-wrapper -->
+
+        <!--Start of Tawk.to Script-->
+        <script type="text/javascript">
+            var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+            (function(){
+            var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+            s1.async=true;
+            s1.src='https://embed.tawk.to/5b0aebab10b99c7b36d45a7b/default';
+            s1.charset='UTF-8';
+            s1.setAttribute('crossorigin','*');
+            s0.parentNode.insertBefore(s1,s0);
+            })();
+        </script>
+        <!--End of Tawk.to Script-->
+
+        <script type="text/javascript" src="//downloads.mailchimp.com/js/signup-forms/popup/embed.js" data-dojo-config="usePlainJson: true, isDebug: false"></script>
+        
+        <script type="text/javascript">
+            function showMailchimpPopUp() {
+                require(["mojo/signup-forms/Loader"], function(L) { L.start({"baseUrl":"mc.us19.list-manage.com","uuid":"5dc0d83a8253132706389c179","lid":"94c9ccaf1f","uniqueMethods":false}) });
+                document.cookie = "MCPopupClosed=; expires=Thu, 01 Jan 1970 00:00:00 UTC";
+            }
+        </script>
+    </body>
+</html>

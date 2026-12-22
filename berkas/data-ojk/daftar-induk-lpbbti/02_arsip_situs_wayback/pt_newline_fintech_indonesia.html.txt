@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LES3Q08VE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LES3Q08VE5');
+</script>
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="img/1.png" type="image/x-icon" rel="shortcut icon">
+    <title>Prosperitree</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+    <script src="https://use.fontawesome.com/releases/v5.12.0/js/all.js"></script>
+    <link href="css/style.css" rel="stylesheet">
+    
+    <script>
+        $(function() {
+            $.ajax({
+                url:"http://api.prosperitree.co.id/overdue/rate",
+                type:"GET",
+                data:{},
+                dataType:"jsonp",
+                success:function(data){
+                    console.log(data);
+                    $('#overdue_rate').html(data.overdue_rate+'%');
+                    $('#matching_rate').html('TKB90: '+data.matching_rate+'%');
+                }
+            });
+        });
+    </script>
+</head>
+
+<body>
+
+  
+
+   <span id="matching_rate" class="act-btnn" style="width:150px;" ></span>
+
+    <!-- NAVIGATOR -->
+    
+    <nav class="navbar navbar-expand-md fixed-top navbar-light bg-light sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="img/logo2.png"></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Produk
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <a class="dropdown-item" href="pinjaman.html">Ajukan Pinjaman</a>
+                            <a class="dropdown-item" href="Investasi.html">Berikan Pinjaman</a>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Perusahaan
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <a class="dropdown-item" href="media.html">Kegiatan Kami</a>
+                            <a class="dropdown-item" href="tentang.html">Tentang Kami</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pusatbantuan.html">Pusat Bantuan</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <hr class="ny-4">
+
+    <!--- SLIDER -->
+
+    <div id="slides" class="carousel slide" data-ride="carousel" data-interval="5000" style="margin-top: 36px">
+        <ul class="carousel-indicators">
+            <li data-target="#slides" data-slide-to="0" class="active"></li>
+            <li data-target="#slides" data-slide-to="1"></li>
+            <li data-target="#slides" data-slide-to="2"></li>
+        </ul>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/sahabat.jpg" class="img-fluid">
+                <div class="carousel-caption">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/1111.jpeg" class="img-fluid">
+            </div>
+            <div class="carousel-item">
+                <img src="img/111.jpeg" class="img-fluid">
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#slides" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </a>
+        <a class="carousel-control-next" href="#slides" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </a>
+    </div><br>
+
+    <h1 class="text-center">TENTANG LAYANAN</h1>
+
+    <div class="container-fluid padding">
+        <div class="row text-center">
+            <div class="col-lg-6 col-md-4" style="text-align: justify;"><br><br>
+                <h5 style="padding: 0 10px" class="text-fluid">P2P (peer-to-peer) Lending adalah penyelenggaraan layanan jasa keuangan untuk mempertemukan Pemberi Pinjaman dengan Penerima Pinjaman dalam rangka melakukan perjanjian pinjam meminjam melalui sistem elektronik dengan menggunakan jaringan internet.</h5>
+            </div>
+            <div class="col-lg-6 col-md-4">
+                <img src="img/mitra/P2P.png">
+            </div>
+        </div>
+    </div>
+
+    <br>
+    <h5 style="padding: 0 10px" class="text-fluid">Prosperitree menyediakan layanan keuangan berbasis teknologi untuk memenuhi kebutuhan anda. Prosperitree siap memberikan layanan keuangan dengan mudah tanpa harus datang langsung ke tempat, cukup dengan mendownload aplikasinya di google play store, anda bisa memperoleh dana dengan mudah.<br><br>
+        Seperti :<br><br>
+        <ol>
+            <li>Suku bunga rendah hanya 0.8% per hari.</li>
+            <li>Tenor pinjaman 14 sampai dengan 28 hari.</li>
+            <li>Jumlah pinjaman dari Rp. 250.000 hingga Rp. 1.000.000.</li>
+        </ol>
+    </h5><br>
+    <hr class="light">
+    <br>
+
+    <!--- MITRA -->
+
+    <h1 class="text-center">MITRA</h1>
+    <div class="container-fluid padding">
+        <div class="row text-center">
+            <div class="col-lg-6 col-md-4">
+                <img src="img/mitra/LOGO-BNI.png">
+            </div>
+            <div class="col-lg-6 col-md-4">
+                <img src="img/mitra/LOGO-ALIBABA.png">
+            </div>
+            <!--- <div class="col-ms-6 col-md-3">
+                <img src="img/mitra/LOGO-KOMINFO.png">
+            </div> --->
+        </div>
+    </div>
+    <hr class="light">
+
+    <!--- REKENING ESCROW -->
+
+    <h1 class="text-center">ESCROW</h1> <br>
+
+    <p style="padding: 0 10px" class="text-fluid">Pihak ketiga yang netral yang ditunjuk dan bertindak sebagai pemelihara/wali untuk dokumen dan dana-dana sepanjang proses penyerahan hak milik dari penjual ke pembeli atau selama penggantian struktur kepemilikan. Rekening yang dipegang oleh seorang pemberi pinjaman yang berisi dana yang dikumpulkan bersama dengan pembayaran angsuran hipotik bulanan. Dana di dalam escrow account tersebut digunakan oleh pemberi pinjaman untuk membayar biaya tahunan seperti pajak dan asuransi atas nama peminjam</p>
+
+    <div class="container-fluid padding">
+        <div class="row welcome text-center">
+            <div class="col-12">
+                <img src="img/process.png" class="img-fluid">
+            </div>
+            <hr class="light">
+        </div>
+    </div>
+
+    <div class="container-fluid padding">
+        <div class="row text-center padding">
+            <div class="col-12">
+                <h1>Mengapa Harus Prosperitree ?</h1><br><br>
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <i class="fas fa-user-tie"></i>
+                <h3>PROFESIONAL</h3>
+                <p class="text-justify">Team teknis Prosperitree cukup profesional, sistem APP yang stabil akan memberi layanan yang berkualitas kepada pelanggan.</p>
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <img src="img/mitra/LOGO-SAI.png" class="img-fluid"><br><br>
+                <h3>AMAN</h3>
+                <p class="text-justify">Standar Sistem Manajemen Keamanan Informasi ISO 27001 memungkinkan kami untuk menyelaraskan dengan praktik terbaik global untuk manajemen keamanan informasi.</p>
+            </div>
+            <div class="col-sm-12 col-md-4">
+                <i class="fas fa-money-check"></i>
+                <h3>REKENING ESCROW</h3>
+                <p class="text-justify">Penggunaan rekening escrow, yang mana akan menjaga keamanan dana anda.</p>
+            </div>
+
+        </div>
+        <hr class="light">
+    </div>
+
+    <!--- PERHATIAN : -->
+
+    <div class="col-12">
+        <h1 class="text-center">PERHATIAN !</h1> <br>
+        <ol style="padding: 0 10px" class="text-justify">
+            <li>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</li> <br>
+            <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini. </li> <br>
+            <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau system elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud. </li> <br>
+            <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini. </li> <br>
+            <li>Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</li> <br>
+            <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial. </li> <br>
+            <li>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman. </li> <br>
+            <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman. </li> <br>
+            <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara,Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata</li>
+        </ol>
+    </div>
+    <br>
+
+    <hr class="light"><br><br>
+
+    <div class="container-fluid padding">
+        <div class="row text-center padding">
+
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div style="text-align: justify; padding-left: 50px" class="container">
+                    <h3 style="color: black;">Layanan Pelanggan</h3><br><br>
+                    <h6 style="color: black;">Senin - Jumat, 09.00 - 18.00 WIB <br><br>
+                        Email :<br>
+                        cs@prosperitree.co.id<br><br>
+                        Customer Service :<br>
+                        021-40000-797<br><br>
+                        Whatsapp :<br>
+                        <a style="font-size: 18px" href="https://api.whatsapp.com/send?phone=6285694499631&text=Hello%20..." target="_blank"><i class="fab fa-whatsapp"></i> 085694499631</a>
+                    </h6>
+                    <p style="color: red;">*Pengajuan yang dilakukan di luar jam layanan akan kami proses pada jam layanan berikutnya.</p>
+                </div>
+            </div>
+
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="container">
+                    <form action="">
+                        <h3 style="color: black;">Berlangganan Email</h3><br><br>
+                        <div class="email-box">
+                            <input class="tbox" type="email" name="" value="" placeholder="Masukan Email Anda">
+                            <button class="btn" type="button" name="button">Subscribe</button>
+                        </div>
+                    </form>
+                </div><br><br>
+            </div>
+
+            <div class="col-xs-12 col-sm-6 col-md-4">
+                <div class="container-fluid padding">
+                    <div class="">
+                        <div class="col-12">
+                            <h3 style="color: black;">Social Media</h3>
+                        </div>
+                        <br>
+                        <br>
+                        <div class="col-12 social padding">
+                            <a href="https://https://www.facebook.com/prosperitree.prosperitree" target="_blank"><i class="fab fa-facebook"></i></a>
+                            <a href="https://www.instagram.com/prosperitree_/?hl=id" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.youtube.com/channel/UCHJdAE-p_r8tusvG_uMsNwA" target="_blank"><i class="fab fa-youtube"></i></a>
+                        </div> <br>
+                        <h4 style="color: black;">UNDUH</h4>
+                        <h4 style="color: black;">Prosperitree Mobile App<br>Sekarang Juga !</h4> <br>
+                        <div class="col-12">
+                    <div class="container-fluid padding">
+                        <a href="https://play.google.com/store/apps/details?id=id.co.prosperitree.tree" target="_blank"><img src="img/download.png" class="img-fluid"></a>
+                    </div>
+                </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer style="background: #6e6e6e"><br>
+        <hr class="light">
+
+        <div class="container-fluid padding">
+            <div class="row text-justify padding">
+
+                <div class="col-xs-12 col-sm-6 col-md-4"><br>
+                    <div class="container-fluid padding">
+                        <h5 style="font-size: 18px">Prosperitree adalah produk dari PT Newline Fintech Indonesia yang Terdaftar dan Diawasi oleh :</h5>
+                        <div class="row welcome text-center">
+                            <div class="col-12">
+                                <img src="img/LOGO-OJK25.png" class="img-fluid">
+                            </div>
+                        </div><br><br>
+                        <h5 style="font-size: 18px" class="text-center">Anggota Dari :</h5>
+                        <div class="row welcome text-center">
+                            <div class="col-12">
+                                <img src="img/LOGO-AFPI25.png" class="img-fluid">
+                            </div> 
+                        </div><br>
+                        <div class="row welcome text-center">
+                            <div class="col-12">
+                                <img src="img/Kominfo.png" class="img-fluid">
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-xs-12 col-sm-6 col-md-4"><br>
+                    <h3 style="padding-left: 17px">Prosperitree</h3>
+                    <a style="color: black" class="nav-link" href="tentang.html">Tentang Kami</a>
+                    <a style="color: black" class="nav-link" href="media.html">Media</a>
+                    <a style="color: black" class="nav-link" href="pusatbantuan.html">Pusat Bantuan</a>
+                </div>
+
+                <div class="col-xs-12 col-sm-6 col-md-4"><br>
+                    <h3 style="padding-left: 17px">Produk</h3>
+                    <a style="color: black" class="nav-link" href="pinjaman.html">Ajukan Pinjaman</a>
+                    <a style="color: black" class="nav-link" href="investasi.html">Beri Pinjaman</a>
+                </div>
+
+            </div>
+        </div><br>
+
+
+        <div class="container-fluid padding">
+            <div class="row text-justify padding">
+
+                <div class="col-xs-12 col-sm-6 col-md-4">
+                    <div class="container-fluid padding">
+                        <h3>Alamat</h3>
+                        <p>Menara DEA Tower 2, lantai 8<br>
+                            Jl mega kuningan barat kav E4.3 No. 1-2<br>
+                            12950 Jakarta selatan</p>
+                    </div>
+                </div>
+
+                <div class="col-xs-12 col-sm-6 col-md-4">
+                    <div style="padding-left: 20%" class="container-fluid padding">
+                        <a href="https://goo.gl/maps/eNjBzZ5KM5xdg98B8" target="_blank"><img src="img/maps.jpg" width="200" height="200" class="img-fluid"></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <hr class="light">
+
+        <div style="background: #024a16;"><br>
+            <h6 style="text-align: center; color: white; margin:4px;">PT. Newline Fintech Indonesia, Terdaftar dan Diawasi oleh Otoritas Jasa Keuangan.</h6>
+            <h6 style="text-align: center; color: white;">Copyright © 2020 Prosperitree | All rights reserved.</h6><br>
+        </div>
+    </footer>
+
+</body>
+
+</html>

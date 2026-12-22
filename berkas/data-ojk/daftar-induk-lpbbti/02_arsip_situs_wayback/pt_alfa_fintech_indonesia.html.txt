@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+
+    <title>Pinjaman Tercepat & Paling Tepercaya di Indonesia </title>
+    <meta content="Pinjaman online dan kredit cepat gampang hingga 2 juta dengan beberapa kali klik! Kini, Anda bisa meminjam uang lebih cepat dan mudah. Pinjaman dana online dapat diandalkan di Indonesia." name="description">
+    <meta content="width=device-width,initial-scale=1" name="viewport">
+    <meta content="yes" name="mobile-web-app-capable">
+    <meta content="yes" name="apple-mobile-web-app-capable">
+    <meta content="7K1eutSLiE9Kyp_h0xUEGKh-OyXgeVjqXhCuCGeeeog" name="google-site-verification">
+    <meta content="9dd2iju9f4h4djmehq7w5k89n892m8" name="facebook-domain-verification">
+
+    <script src="/cdn-cgi/apps/head/02K0lEz4ZWzMOVRaeobMej11OKs.js"></script><link href="/favicon.ico" rel="shortcut icon">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Ubuntu:400,500,700" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <link as="image" href="logo-simple.png" rel="preload">
+
+    <script type="text/javascript">
+        function env() {
+            const domain = document.domain.toLowerCase();
+            if (domain.indexOf('stage') > -1) {
+                return 'stage';
+            } else if (domain.indexOf('kreditcepat.co.id') > -1) {
+                return 'prod';
+            } else {
+                return 'dev';
+            }
+        }
+    </script>
+</head>
+<body ng-cloak ng-strict-di>
+
+<base href="/">
+<div style="overflow-x:hidden" ui-view></div>
+
+<div id="loading-overlay">
+    <div class="center-vertical">
+        <div class="loading-overlay-content">
+            <div><span id="loading-overlay-text"></span></div>
+        </div>
+    </div>
+</div>
+
+<!-- Google Tag Manager -->
+<script>
+    window.dataLayer = window.dataLayer || [];
+</script>
+<script>
+    if (env() === 'prod') {
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+            const f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-5VLDFR6');
+    }
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+    <iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-5VLDFR6" style="display:none; visibility:hidden;" width="0"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.0/js/bootstrap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.7.8/angular.min.js"></script>
+
+<!--Start of Zendesk Chat Script-->
+<script type="text/javascript">
+    const isAndroidApp = typeof Android !== 'undefined';
+    if (!isAndroidApp) {
+        window.$zopim || (function (d, s) {
+            const z = $zopim = function (c) {
+                z._.push(c)
+            }, $ = z.s =
+                d.createElement(s), e = d.getElementsByTagName(s)[0];
+            z.set = function (o) {
+                z.set._.push(o)
+            };
+            z._ = [];
+            z.set._ = [];
+            $.async = !0;
+            $.setAttribute("charset", "utf-8");
+            $.src = "https://v2.zopim.com/?5lMPBL9Z6AXWnrvZdwlsQ5NimAI3yXyO";
+            z.t = +new Date;
+            $.type = "text/javascript";
+            e.parentNode.insertBefore($, e)
+        })(document, "script");
+    }
+</script>
+<!--End of Zendesk Chat Script-->
+
+<script>
+    const url = new URL(window.location.href);
+    const promo = url.searchParams.get('promo');
+    localStorage.setItem('promo', promo);
+</script>
+
+<script src="https://cdn.seon.io/js/v4/agent.js"></script>
+
+<script type="text/javascript">
+    seon.config({
+        session_id: "8dfbae1a-a8e0-11eb-bcbc-0242ac130002",
+        audio_fingerprint: true,
+        canvas_fingerprint: true,
+        webgl_fingerprint: true
+    });
+</script>
+<script src="/main.2105b0afd23beba7e747.js"></script></body>
+</html>

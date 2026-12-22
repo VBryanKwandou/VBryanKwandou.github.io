@@ -1,0 +1,315 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+		<meta http-equiv="X-UA-Compatible" content="ie=edge">
+		<title>Jayindo | Indonesia's Peer-to-Peer Lending Platform</title>
+		<link rel="shortcut icon" href="favicon.ico">
+		<link rel="stylesheet" href="common/css/base.css">
+		<link rel="stylesheet" href="common/css/animate.min.css">
+		<link rel="stylesheet" href="css/index.css">
+	</head>
+
+	<body>
+		<div class="balckBg">
+
+			<!-- <div class="indexPop animated bounceInDown delay-2s">
+				<ul>
+					<li class="ml1">
+						<img src="img/id_icon1.png" />
+						<span>Suku bunga 3%/bulan</span>
+					</li>
+					<li>
+						<img src="img/id_icon3.png" />
+						<span>Tenor 3-12 bulan</span>
+					</li>
+					<li class="ml1">
+						<img src="img/id_icon4.png" />
+						<span>Secara <i>online</i> 100%</span>
+					</li>
+					<li>
+						<img src="img/id_icon6.png" />
+						<span>Proses sangat cepat</span>
+					</li>
+				</ul>
+				<div class="indexPopClose"></div>
+			</div>
+		</div> -->
+
+			<!--视频弹框	-->
+			<div class="pop_bg" id="pop_box1">
+				<div class="pop_content">
+					<div class="pop_close"></div>
+					<iframe width="100%" height="638" id="videoBox" src=""></iframe>
+				</div>
+
+			</div>
+
+			<div class="bg">
+				<div class="headTop">
+					<div class="w">
+						<div class="blWord">
+							<!--<span class="blink">Kami dalam proses registrasi OJK</span>--></div>
+						<div class="tkb"><i>
+						<p>TKB90 adalah tingkat keberhasilan penyelenggara <em>fintech-peer-to-peer (P2P) lending</em> dalam memfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo.</p>
+					</i>
+							<p>TKB90=<span>99%</span></p>
+						</div>
+					</div>
+				</div>
+				<div class="w">
+					<div class="head">
+						<a href="index.html" alt="" title="">
+							<div class="logo fl">
+
+							</div>
+						</a>
+						<div class="dropDown fr">
+							<div class="dropDownTop">
+								<p>Bahasa</p>
+								<div class="arrDown">
+									<img src="img/arrDown.png" alt="">
+								</div>
+							</div>
+							<div class="dropDownBottom">
+								<ul>
+									<li>
+										<a href="index.html">
+											<img src="img/Indonesia.png" alt="">
+											<span>ID</span>
+										</a>
+										<a href="English/index.html">
+											<img src="img/England.png" alt="">
+											<span>EN</span>
+										</a>
+									</li>
+								</ul>
+							</div>
+						</div>
+						<ul class="navlist">
+							<li class="navitem">
+								<a class="navlink" href="borrow.html">Peminjam</a>
+							</li>
+							<li class="navitem">
+								<a class="navlink" href="manageMoney.html">Pemberi pinjaman</a>
+							</li>
+							<li class="navitem">
+								<a class="navlink" href="information.html">Informasi</a>
+							</li>
+							<li class="navitem">
+								<a class="navlink" href="problem.html">FAQ</a>
+							</li>
+							<li class="navitem contactus">
+								<a class="navlink" href="javascript:;">Tentang kami</a>
+
+								<ul class="contactlist">
+									<li class="contactitem">
+										<a class="contactlink" href="team.html">
+											Tim Jayindo
+										</a>
+									</li>
+									<li class="contactitem">
+										<a class="contactlink" href="contactUs.html">
+											Hubungi kami
+										</a>
+									</li>
+								</ul>
+							</li>
+							<li class="navitem">
+								<a class="navlink" href="event.html">Kegiatan</a>
+							</li>
+							<!--<li class="navitem">
+							<a class="navlink" href="login.html">Daftar</a>
+						</li>-->
+						</ul>
+					</div>
+					<div class="font animated zoomIn">
+						<!-- <span>Grap</span>&nbsp;&nbsp;&nbsp;&nbsp;
+                <span>Your Dream</span> -->
+						<img src="img/font14.png" alt="">
+					</div>
+					<div class="ulFather">
+						<ul>
+							<li>
+								<div class="font animated zoomIn">
+									<p>Teknologi terkemuka</p>
+									<p>Data dan teknologi penggerak kecerdasan buatan terdepan kami dapat memberikan kontribusi besar pada kalibrasi model risiko dan efisiensi operasional.</p>
+								</div>
+							</li>
+							<li class="animated animated zoomIn">
+								<div class="font">
+									<p>Tim Profesional</p>
+									<p>Tim manajemen dan pakar penelitian dan pengembangan kami merupakan konsolidasi yang kuat dari keuangan dan teknologi.
+									</p>
+								</div>
+							</li>
+							<li class="animated animated zoomIn">
+								<div class="font">
+									<p>Informasi keamanan</p>
+									<p>Sistem IT yang sangat stabil dan kuat dapat menjamin keamanan informasi setiap pribadi pelanggan.</p>
+								</div>
+							</li>
+							<li class="hoverImg">
+								<div class="imgFather">
+									<img src="img/bg2.png" alt="">
+								</div>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="disContent">
+				<div class="w">
+					<div class="disLeft animated zoomIn">
+						<h2>
+					  <b><i>DISCLAIMER</i></b>
+					  <span>RISIKO:</span>
+				    </h2>
+						<div class="disInfo">
+							<p>1. Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.</p>
+							<p>2. Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</p>
+							<p>3. Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk <i>smartphone</i> atau telepon seluler), perangkat keras (<i>hardware</i>) maupun lunak (<i>software</i>), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan, dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud. </p>
+							<p>4. Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.</p>
+							<p>5. Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</p>
+							<p>6. Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.</p>
+							<p>7. Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.</p>
+							<p>8. Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+							</p>
+						</div>
+					</div>
+					<div class="disRight animated zoomIn">
+						<div class="disInfo">
+							<p>9. Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman, dan/atau Penerima Pinjaman wajib dilakukan melalui <i>escrow</i> <i>account</i> dan <i>virtual</i> <i>account</i> sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+								<br />PT. JAYINDO FINTEK PRATAMA(Perusahaan) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia. Berdiri sebagai perusahaan yang telah diatur oleh dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia, Perusahaan menyediakan layanan <i>interfacing</i> sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman meliputi pendanaan dari individu, organisasi, maupun badan hukum kepada individu atau badan hukum tertentu. Perusahaan tidak menyediakan segala bentuk saran atau rekomendasi pendanaan terkait pilihan-pilihan dalam situs ini.
+								<br />Isi dan materi yang tersedia pada situs NAMA <i>PLATFORM/WEBSITE</i> dimaksudkan untuk memberikan informasi dan tidak dianggap sebagai sebuah penawaran, permohonan, undangan, saran, maupun rekomendasi untuk menginvestasikan sekuritas, produk pasar modal, atau jasa keuangan lainya. Perusahaan dalam memberikan jasanya hanya terbatas pada fungsi administratif.
+								<br />Pendanaan dan pinjaman yang ditempatkan di rekening <i>PLATFORM</i> tidak akan dianggap sebagai simpanan yang diselenggarakan oleh Perusahaan seperti diatur dalam Peraturan Perundang-Undangan tentang Perbankan di Indonesia. Perusahaan atau setiap Direktur, Pegawai, Karyawan, Wakil, Afiliasi, atau Agen-Agennya tidak memiliki tanggung jawab terkait dengan setiap gangguan atau masalah yang terjadi atau yang dianggap terjadi yang disebabkan oleh minimnya persiapan atau publikasi dari materi yang tercantum pada <i>PLATFORM</i>.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="content">
+				<div class="w">
+					<div class="contentLeft animated fadeInLeft">
+						<p>
+							<span>Tentang</span>
+							<span>kami</span>
+						</p>
+						<p>Didirikan pada tahun 2018, Jayindo merupakan sebuah <i>platform</i> keuangan berbasis <i>internet</i> yang menghubungkan para peminjam dan pemberi pinjaman.</p>
+						<p>Profesionalisme dan otonomi adalah ciri khas perusahaan kami. Dengan teknologi kami yang canggih dan prosedur manajemen risiko yang sangat efektif, kami berkomitmen untuk memberikan pengalaman pengguna yang optimal.</p>
+					</div>
+					<div class="contentMiddle">
+						<div class="img">
+							<img src="img/desert.png" alt="">
+						</div>
+					</div>
+					<div class="contentRight">
+						<p class="title">
+							<span>Hubungi</span>
+							<span>kami</span>
+						</p>
+						<div class="adress">
+							<div>
+								<img src="img/address.png" alt="">
+							</div>
+							<p class="martop">Mayapada Tower, Jl. Jend. Sudirman, RT.4/RW.2, Kuningan, Karet Kuningan, Setiabudi, South Jakarta City, Jakarta 12920</p>
+						</div>
+						<div class="phone">
+							<div>
+								<img src="img/phone.png" alt="">
+							</div>
+							<p>021-27899859 (<i>Senin-Jumat 08: 00-17: 00</i>)</p>
+						</div>
+						<div class="email">
+							<div>
+								<img src="img/email.png" alt="">
+							</div>
+							<p>customer-service@jayindo.id</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- 评论 -->
+			<div class="comment_content animated">
+				<div class="w">
+					<h1 class="animated zoomIn">Kata Mereka tentang SolusiKita</h1>
+					<ul>
+						<li class="animated fadeInLeft">
+							<img src="img/user1.png" />
+							<h2>Bejo</h2>
+							<p>Penjual Rujak Buah</p>
+							<div id="pop1">Lihat video</div>
+						</li>
+						<li class="animated fadeInDown">
+							<img src="img/user2.png" />
+							<h2>Nur</h2>
+							<p>Pedagang Bakmi Vegetarian</p>
+							<div id="pop2">Lihat video</div>
+						</li>
+						<li class="animated fadeInRight">
+							<img src="img/user3.png" />
+							<h2>Muklis</h2>
+							<p>Peternak Ayam Broiler</p>
+							<div id="pop3">Lihat video</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<!-- 二维码  -->
+			<div class="ewm_content">
+				<div class="ewm_box">
+					<div class="ewm_left">
+						<span>Download SolusiKita mobile </span>
+						<a href="https://play.google.com/store/apps/details?id=com.duitgoonline" target="_blank"><img src="img/gp_icon.png" /></a>
+						<p>Find us on social media</p>
+						<a href="https://www.facebook.com/SolusiKita2019" target="_blank"><img src="img/fb.png" /></a>
+						<a href="https://www.instagram.com/solusikita.co" target="_blank"><img src="img/ig.png" /></a>
+						<a href="https://www.youtube.com/channel/UCtockFi24q26z81Xzm6W_aQ/featured" target="_blank"><img src="img/yb.png" /></a>
+					</div>
+					<div class="ewm_right">
+						<img src="img/ewm.png">
+						<img src="img/appicon.png" />
+						<img src="img/ISO LOGO.jfif" style="width: 270px; margin-left: 0px;" />
+					</div>
+				</div>
+			</div>
+			<!-- 底部  -->
+			<div class="foot">
+				<span>Copyright © 2021 Jayindo</span>
+			</div>
+			<!-- Start of jayindosupport Zendesk Widget script -->
+			<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=2fe4a098-73dc-4b38-92a7-fbcab82ed9f8">
+			</script>
+			<!-- End of jayindosupport Zendesk Widget script -->
+			<script type="text/javascript">
+				zE('webWidget', 'setLocale', 'id');
+			</script>
+	</body>
+	<script src="js/jquery.min.js"></script>
+	<script src="js/index.js"></script>
+
+	<!-- 视频弹框 -->
+	<script type="text/javascript">
+		$(function() {
+			$(".pop_close").click(function() {
+				$("#pop_box1").removeClass('pop_block');
+				$("#videoBox").attr("src", "")
+			});
+			$("#pop1").click(function() {
+				$("#videoBox").attr("src", "https://www.youtube.com/embed/mdsy-beC84M")
+				$("#pop_box1").addClass('pop_block');
+			})
+			$("#pop2").click(function() {
+				console.log('$("#videoBox")', $("#videoBox"))
+				$("#videoBox").attr("src", "https://www.youtube.com/embed/FKPEcWA_eoY")
+				$("#pop_box1").addClass('pop_block');
+			})
+			$("#pop3").click(function() {
+				$("#videoBox").attr("src", "https://www.youtube.com/embed/S9VzEl03KUY")
+				$("#pop_box1").addClass('pop_block');
+			})
+		});
+	</script>
+
+</html>

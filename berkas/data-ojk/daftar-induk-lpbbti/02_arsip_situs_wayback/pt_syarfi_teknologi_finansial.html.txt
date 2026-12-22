@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="author" content="PitchMotions" />
+
+	<!-- Stylesheets
+============================================= -->
+<link href="https://fonts.googleapis.com/css?family=Lato:300,400,400italic,600,700|Raleway:300,400,500,600,700|Crete+Round:400italic" rel="stylesheet" type="text/css" />
+<!-- font custome -->
+<link href="https://fonts.googleapis.com/css?family=Sunflower:300" rel="stylesheet" />
+
+<style>
+@font-face {
+    font-family: 'Campton';
+    src: url('./css/fonts/campton-bold.otf'); /* IE9 Compat Modes */
+    font-weight: bold;
+}
+</style>
+<!-- <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous"> -->
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" />
+<link rel="stylesheet" href="css/bootstrap.css" type="text/css" />
+<link rel="stylesheet" href="css/style.css" type="text/css" />
+<!-- <link rel="stylesheet" href="css/bootstrap-rtl.css" type="text/css" /> -->
+<!-- <link rel="stylesheet" href="css/bootstrap-grid.min.css" type="text/css" /> -->
+<!-- <link rel="stylesheet" href="css/bootstrap-reboot.min.css" type="text/css" /> -->
+<link rel="stylesheet" href="css/dark.css" type="text/css" />
+<link rel="stylesheet" href="css/font-icons.css" type="text/css" />
+<link rel="stylesheet" href="css/animate.min.css" type="text/css" />
+<link rel="stylesheet" href="css/magnific-popup.css" type="text/css" />
+
+<link rel="stylesheet" href="css/responsive.css" type="text/css" />
+<link rel="stylesheet" href="css/fonts.css" type="text/css" />
+
+<!-- Material Design Bootstrap -->
+<link href="css/mdb.min.css" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/png" href="images/icon.png">
+
+<!-- Smart Wizard  -->
+<!-- Include SmartWizard CSS -->
+<link href="./css/smart_wizard.min.css" rel="stylesheet" type="text/css" />
+
+<!-- Optional SmartWizard theme -->
+<link href="./css/smart_wizard_theme_circles.min.css" rel="stylesheet" type="text/css" />
+<link href="./css/smart_wizard_theme_arrows.min.css" rel="stylesheet" type="text/css" />
+<link href="./css/smart_wizard_theme_dots.min.css" rel="stylesheet" type="text/css" />
+
+<link href="./css/simplePagination.css" rel="stylesheet" type="text/css" />
+	<!-- Document Title
+	============================================= -->
+	<title>Syarfi | Your Islamic Crowdfunding</title>
+
+</head>
+
+<body class="stretched sticky-responsive-menu">
+
+	<div class="modal fade" tabindex="-1" role="dialog" id="myModal" style="margin-top: 2.5rem;">
+		<div class="modal-dialog modal-lg" role="document">
+			<div class="modal-body">
+				<div class="modal-content" style="background-color: rgba(255,255,255,0.0); box-shadow: none;">
+					<div class="modal-body">
+						<img src="./images/home/bismillah.png" style-"max-width: 300px;" class="mx-auto d-block" alt="Bismillah">
+						<img src="./images/home/assalamualaikum-green.png" class="mx-auto d-block" alt="Assalamu'alaykum">
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<audio id="my_audio">
+		<source src="./res/sound/salam.mp3" />
+		Browser anda tidak mendukung pemutaran suara
+	</audio>
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper" class="clearfix">
+
+		<section id="slider" class="slider-parallax full-screen with-header force-full-screen clearfix">
+
+			<div class="slider-parallax-inner">
+
+				<div class="full-screen force-full-screen" style="background: url('./images/home/syarfi_book_4.jpg') center center no-repeat; background-size: cover;">
+					<div class="container clearfix">
+						<div class="emphasis-title vertical-middle center">
+							<h1 data-animate="fadeInUp">
+								Your <span> Islamic</span> Crowdfunding
+							</h1>
+						</div>
+					</div>
+
+				</div>
+			</div>
+
+		</section>
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="transparent-header">
+
+    <div id="header-wrap">
+
+        <div class="container clearfix">
+
+            <div id="primary-menu-trigger">
+                <i class="icon-reorder"></i>
+            </div>
+
+            <!-- Logo
+            ============================================= -->
+            <div id="logo">
+                <a href="indeks" class="standard-logo" data-dark-logo="images/syarfi_ojk.png">
+                    <img src="images/syarfi_ojk.png" alt="Syarfi Logo">
+                </a>
+                <a href="indeks" class="retina-logo" data-dark-logo="images/syarfi-wide.png">
+                    <img src="images/syarfi-wide.png" alt="Syarfi Logo">
+                </a>
+            </div>
+            
+            <!-- #logo end -->
+
+            <!-- Primary Navigation
+            ============================================= -->
+            <nav id="primary-menu">
+                <ul>
+                    <li>
+                        <a href="indeks">Beranda</a>
+                    </li>
+                    <li>
+                        <a href="investor">Pendanaan</a>
+                    </li>
+                    <li>
+                        <a href="pengguna">Pembiayaan</a>
+                    </li>                                        
+                    <li><a href="#">Tentang Kami</a>
+                        <ul>
+                            <li><a href="tentang">Profil</a></li>
+                            <!-- <li><a href="tim">Manajemen</a></li> -->
+                            <li><a href="blogs">Blog</a></li>
+                        </ul>
+                    </li>                
+                    <li>
+                        <a href="kontak">
+                            <div>FAQ</div>
+                        </a>
+                    </li>                    
+                    <!-- <li>
+                        <a href="admin/">
+                            <div>Login</div>
+                        </a>								
+                    </li> -->
+                    <li><a href="#">ID</a>
+                        <ul>
+                            <li><a href="#"><img style="width: 25px" src="images/others/flags/indonesian.png" alt="INDONESIAN"> ID</a></li>
+                            <li><a href="#"><img style="width: 25px" src="images/others/flags/usa.png" alt="USA"> EN</a></li>
+                            <li><a href="#"><img style="width: 25px" src="images/others/flags/saudi.png" alt="SAUDI"> AR</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <!-- #primary-menu end -->
+        </div>
+    </div>
+</header>		<!-- #header end -->
+
+		<div class="clear"></div>
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+
+			<div class="content-wrap nopadding">
+
+				<div class="section parallax full-screen dark nomargin noborder" style="background-image: url('./images/home/parallax/madinah.jpg');"
+					data-stellar-background-ratio="0.5">
+					<div class="vertical-middle">
+						<div class="container clearfix">
+							<div class="row">
+															<div class="col-md-4 bottommargin-sm center" data-animate="bounceIn">
+									<i class="i-plain i-xlarge divcenter nobottommargin icon-money"></i>
+									<div class="counter counter-large counter-lined">
+										<span data-from="0" data-to="2446" data-refresh-interval="50" data-speed="2000"></span>M</div>
+									<h5>Dana Tersalurkan</h5>
+								</div>
+															<div class="col-md-4 bottommargin-sm center" data-animate="bounceIn">
+									<i class="i-plain i-xlarge divcenter nobottommargin icon-tag"></i>
+									<div class="counter counter-large counter-lined">
+										<span data-from="0" data-to="1034" data-refresh-interval="50" data-speed="2000"></span></div>
+									<h5>Pembiayaan Terbantu</h5>
+								</div>
+															<div class="col-md-4 bottommargin-sm center" data-animate="bounceIn">
+									<i class="i-plain i-xlarge divcenter nobottommargin icon-user"></i>
+									<div class="counter counter-large counter-lined">
+										<span data-from="0" data-to="1412" data-refresh-interval="50" data-speed="2000"></span></div>
+									<h5>Pengguna Aktif</h5>
+								</div>
+														</div>
+						</div>
+						<div class="container clearfix">
+							<div class="row">
+								<div class="col-md-6">
+									<a href="./investor" class="button button-desc button-border button-rounded button-green center" style="width:100%"><span>memulai</span><div>PENDANAAN</div></a>
+								</div>
+								<div class="col-md-6">
+									<a href="./pengguna" class="button button-desc button-border button-rounded button-green center" style="width:100%"><span>ajukan</span><div>PEMBIAYAAN</div></a>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				</div>
+
+				<div class="section nomargin noborder" style="background-color: #d4d4d4;">
+					<div class="heading-block center nobottomborder nobottommargin">
+					<h2 style='text-transform:none;'>Sebaik-baik Manusia adalah yang Paling Berguna Bagi Sesamanya</h2>					</div>
+					<i class="icon-quote-right bgicon"></i>
+				</div>
+				<div class="clear"></div>
+
+				<div class="nomargin noborder" style="background-color: #222;">
+					<div class="center nobottomborder nobottommargin">
+					<h2 style='color:white'>HR. Ahmad</h2>					</div>
+				</div>
+
+				<div class="section parallax full-screen light nomargin noborder" style="background-image: url('./images/home/parallax/6.jpg');" data-stellar-background-ratio="0.4">
+					<div class="vertical-middle">
+						<div class="container clearfix">
+
+							<div class="col_three_fifth nobottommargin">
+
+								<iframe src="https://www.youtube.com/embed/7cBJ5jQckcA" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+
+							</div>
+
+							<div class="col_two_fifth col_last nobottommargin">
+
+								<div class="emphasis-title">
+									<h2>Opini Masyarakat</h2>
+									<p class="lead topmargin-sm">Berikut adalah opini masyarakat mengenai Syarfi yang berhasil dihimpun oleh tim Syarfi.</p>
+								</div>
+
+								<a href="https://www.youtube.com/watch?v=7cBJ5jQckcA" target="_blank" class="button button-border button-rounded button-light button-large">Lihat di Youtube</a>
+
+							</div>
+
+						</div>
+					</div>
+				</div>
+
+				<div class="section" style="background: rgba(67,216,161,0.85); z-index: 1">
+
+					<div class="heading-block center">
+						<h3>Media Coverage</h3>
+					</div>
+
+					<div class="fslider testimonial testimonial-full" data-animation="fade" data-arrows="false">
+						<div class="flexslider">
+							<div class="slider-wrap">
+								<div class="slide">
+									<div class="testi-image">
+										<a href="#"><img src="./images/mediacover/logo-jakarta-post.png" alt="Jakarta Post"></a>
+									</div>
+									<div class="testi-content">
+										<p>Liputan Syarfi di Media The Jakarta Post</p>
+										<div class="testi-meta">
+											Reporter
+											<span>Jakarta Post</span>
+										</div>
+									</div>
+								</div>
+								<div class="slide">
+									<div class="testi-image">
+										<a href="#"><img src="./images/mediacover/logo-kompas.png" alt="Customer Testimonails"></a>
+									</div>
+									<div class="testi-content">
+										<p>Liputan Syarfi di Media Kompas</p>
+										<div class="testi-meta">
+											Reporter
+											<span>Kompas</span>
+										</div>
+									</div>
+								</div>
+								<div class="slide">
+									<div class="testi-image">
+										<a href="#"><img src="./images/mediacover/logo-rol.jpg" alt="Customer Testimonails"></a>
+									</div>
+									<div class="testi-content">
+										<p>Liputan Syarfi di Media Republika Online</p>
+										<div class="testi-meta">
+											Reporter
+											<span>Republika</span>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div id="oc-clients-full" class="owl-carousel image-carousel carousel-widget" data-margin="30" data-loop="true" data-nav="false" data-autoplay="5000" data-pagi="false" data-items-xxs="2" data-items-xs="3" data-items-sm="4" data-items-md="5" data-items-lg="6">
+										<div class="oc-item">
+						<a href="javascript:void(0)">
+							<img src="images/clients/2_siskem.jpg" style="max-height: 120px; " alt="Siskem">
+						</a>
+					</div>
+										<div class="oc-item">
+						<a href="javascript:void(0)">
+							<img src="images/clients/3_simpatindo.jpg" style="max-height: 120px; " alt="Simpatindo">
+						</a>
+					</div>
+										<div class="oc-item">
+						<a href="javascript:void(0)">
+							<img src="images/clients/6_kopegtel.jpg" style="max-height: 120px; " alt="Kopegtel">
+						</a>
+					</div>
+										<div class="oc-item">
+						<a href="javascript:void(0)">
+							<img src="images/clients/10_global_tri_star.jpg" style="max-height: 120px; " alt="Global Tri Star">
+						</a>
+					</div>
+										<div class="oc-item">
+						<a href="javascript:void(0)">
+							<img src="images/clients/14_strivechem.jpg" style="max-height: 120px; " alt="Strivechem">
+						</a>
+					</div>
+										<div class="oc-item">
+						<a href="javascript:void(0)">
+							<img src="images/clients/annsi.jpg" style="max-height: 120px; " alt="An Najah Solution">
+						</a>
+					</div>
+										<div class="oc-item">
+						<a href="javascript:void(0)">
+							<img src="images/clients/awina_sinergi.png" style="max-height: 120px; " alt="Awina Sinergi">
+						</a>
+					</div>
+										<div class="oc-item">
+						<a href="javascript:void(0)">
+							<img src="images/clients/bprs-alsalaam.png" style="max-height: 120px; " alt="BPRS Al Salaam">
+						</a>
+					</div>
+										<div class="oc-item">
+						<a href="javascript:void(0)">
+							<img src="images/clients/bukalapak.png" style="max-height: 120px; " alt="Bukalapak">
+						</a>
+					</div>
+									</div>
+
+				<div class="section nomargin noborder" style="background-color: white;">
+					<div class="text-center font-weight-bold ">
+						<h2>Terdaftar dan Diawasi oleh</h2>
+						<div class="row">
+													<div class="col-md-3 col-padding">
+								<img src="./images/home/logo-ojk-indonesia.png" class="img-fluid" style="max-height: 190px; " alt="ojk">
+							</div>
+													<div class="col-md-3 col-padding">
+								<img src="./images/home/logofintechsyariah.png" class="img-fluid" style="max-height: 190px; " alt="asosiasi fintech syariah">
+							</div>
+													<div class="col-md-3 col-padding">
+								<img src="./images/home/logo-kominfo.png" class="img-fluid" style="max-height: 190px; " alt="kominfo">
+							</div>
+													<div class="col-md-3 col-padding">
+								<img src="./images/home/logo-mui-s.png" class="img-fluid" style="max-height: 190px; " alt="mui">
+							</div>
+												</div>
+					</div>
+				</div>
+
+				<div class="row nomargin noborder">
+    <div class="embed-responsive embed-responsive-16by9">
+        <!-- <iframe id="g2hFrame" class="embed-responsive-item" frameborder="0" scrolling="no" src="https://www.islamicfinder.org/islamic-calendar/widgetGregorian?type=Gregorian"> </iframe> -->
+        <iframe src="https://calendar.google.com/calendar/embed?title=Kalender%20Syarfi&amp;showPrint=0&amp;height=480&amp;wkst=2&amp;hl=id&amp;bgcolor=%23FFFFFF&amp;src=in.indonesian%23holiday%40group.v.calendar.google.com&amp;color=%23711616&amp;src=1rcu554uh9nmglvdojhsstp3do%40group.calendar.google.com&amp;color=%232952A3&amp;ctz=Asia%2FJakarta" style="border-width:0" width="512" height="480" frameborder="0" scrolling="no"></iframe>
+    </div>
+</div>				</div>
+
+		</section>
+		<!-- #content end -->
+
+		<!-- Footer
+		============================================= -->
+		<footer id="footer" class="light">
+
+    <div class="container">
+
+        <!-- Footer Widgets
+        ============================================= -->
+        <div class="footer-widgets-wrap">
+
+            <div class="col_two_third">
+
+                <div class="col_one_third">
+
+                    <div class="widget clearfix">
+
+                        <img src="images/syarfi.png" alt="" class="footer-logo">
+
+                        <p>
+                            Your <strong style="color:#1abc9c">Islamic </strong>Crowdfunding
+                        </p>
+                    </div>
+
+                </div>
+                <div class="col_one_third col_last">
+                                        <div style="background: url('images/world-map.png') no-repeat center center; background-size: 100%;">
+                        <address>
+                            <strong>PT. Syarfi Teknologi Finansial</strong>
+<br> Sinpasa Commercial Block C 07
+<br> Jl. Bulevar Selatan Kav 5
+<br> Summarecon Bekasi 17143
+<br>                        </address>
+                        <abbr title="Phone Number">
+                            <strong>Phone</strong>
+                        </abbr> (+62) 21 8378 2337                        <br>
+                        <abbr title="Fax">
+                            <strong>Fax</strong>
+                        </abbr> (+62) 21 8378 2338                        <br>
+                        <abbr title="Email Address">
+                            <strong>Email</strong>
+                        </abbr> <a href="mailto:salam@syarfi.id">salam@syarfi.id</a>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+            <div class="col_one_third col_last">
+
+                <div class="widget subscribe-widget clearfix">
+                    <h5>
+                        <strong>Berlangganan </strong> Newsletter kami untuk mendapatkan informasi terbaru langsung ke email Anda:</h5>
+                    <div class="widget-subscribe-form-result"></div>
+                    <form id="widget-subscribe-form" action="include/subscribe.php" role="form" method="post" class="nobottommargin">
+                        <div class="input-group divcenter">
+                            <input type="email" id="widget-subscribe-form-email" name="widget-subscribe-form-email" class="form-control required email"
+                                placeholder="Alamat Email Anda">
+                            <span class="input-group-btn">
+                                <button class="btn btn-success" type="submit">Berlanggan</button>
+                            </span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- .footer-widgets-wrap end -->
+    </div>
+    <br/><br/>
+    <div class="container">
+        <div class="row clearfix">
+            <div class="col-md-6 col-sm-6">
+            <strong>Sangkalan Resiko:</strong>
+            <p>1. Layanan P2P Financing Syariah (atau Pembiayaan melalui teknologi informasi atau daring (online)) ini merupakan persetujuan dan kesepakatan antara Pemilik Dana dengan Pengguna Dana, sehingga segala risiko akan ditanggung oleh masing-masing pihak.</p>
+            <p>2. Risiko Pembiayaan atau gagal bayar sepenuhnya tanggungjawab oleh Pemilik Dana. Tidak ada lembaga atau otoritas negara yang bertanggungjawab atas Risiko Pembiayaan atau gagal bayar ini atau mengkompensasi pihak manapun atas kerugian, kerusakan, biaya atau konsekuensi yang timbul dari sehubungan dengan hal tersebut.</p>
+            <p>3. Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemilik Dana dan/atau Pengguna Dana) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</p>
+            <p>4. Pemilik Dana yang belum memiliki pengetahuan dan pengalaman terhadap layanan Pembiayaan ini, disarankan agar tidak menggunakan layanan Pembiayaan ini.</p>
+            <p>5. Pengguna Dana wajib mempertimbangkan tingkat bagi hasil / margin / ujroh serta biaya - biaya lainnya sesuai dengan kemampuan dalam melunasi pembiayaan.</p>
+            </div>
+            <div class="col-md-6 col-sm-6">
+            <p>6. Setiap kecurangan yang terjadi akan tercatat secara elektronik di dunia maya dan dapat diketahui oleh masyarakat luas melalui media sosial.</p>
+            <p>7. Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemilik Dana atau Pengguna Dana.</p>
+            <p>8. Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemilik Dana maupun Pengguna Dana (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemilik Dana dan/atau Pengguna Dana.</p>
+            <p>9. Setiap transaksi dan kegiatan pemberian modal, pembiayaan, pinjam meminjam atau pelaksanaan kesepakatan mengenai pembiayaan antara atau yang melibatkan Penyelenggara, Pemilik Dana, Mitra Lapangan dan/atau Pengguna Dana wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing- masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</p>
+            </div>
+        </div>
+    </div>
+    <!-- Copyrights
+    ============================================= -->
+    <div id="copyrights">
+
+        <div class="container clearfix">
+
+            <div class="col_half">
+                Copyrights &copy; 2018 All Rights Reserved by Syarfi Inc.
+                <br>
+                <div class="copyright-links">
+                    <a href="#">Terms of Use</a> /
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <!--SSL Logo entry -->
+                <div class="clear"></div>
+                <script type="text/javascript"> //<![CDATA[
+                var tlJsHost = ((window.location.protocol == "https:") ? "https://secure.trust-provider.com/" : "http://www.trustlogo.com/");
+                document.write(unescape("%3Cscript src='" + tlJsHost + "trustlogo/javascript/trustlogo.js' type='text/javascript'%3E%3C/script%3E"));
+                //]]>
+                </script>
+                <script language="JavaScript" type="text/javascript">
+                TrustLogo("https://www.positivessl.com/images/seals/positivessl_trust_seal_sm_124x32.png", "POSDV", "none");
+                </script>
+
+
+            </div>
+            <div class="col_half col_last tright">
+                <div class="fright clearfix">
+                    <a href="https://www.facebook.com/Syarfi-472466949792782/" class="social-icon si-small si-borderless si-facebook">
+                        <i class="icon-facebook"></i>
+                        <i class="icon-facebook"></i>
+                    </a>
+
+                    <a href="https://twitter.com/Syarfi_ID" class="social-icon si-small si-borderless si-twitter">
+                        <i class="icon-twitter"></i>
+                        <i class="icon-twitter"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/syarfi.id/" class="social-icon si-small si-borderless si-instagram">
+                        <i class="icon-instagram"></i>
+                        <i class="icon-instagram"></i>
+                    </a>
+
+                    <!-- <a href="#" class="social-icon si-small si-borderless si-linkedin">
+                        <i class="icon-linkedin"></i>
+                        <i class="icon-linkedin"></i>
+                    </a> -->
+                </div>
+
+                <div class="clear"></div>
+
+                <i class="icon-envelope2"></i>&nbsp;<a href="mailto:salam@syarfi.id">salam@syarfi.id</a>
+                <span class="middot">&middot;</span>
+                <i class="icon-phone"></i> (+62) 21 8378 2337
+            </div>
+
+        </div>
+
+    </div>
+    <!-- #copyrights end -->
+
+</footer>
+		<!-- #footer end -->
+
+	</div>
+	<!-- #wrapper end -->
+
+	<!-- Go To Top
+	============================================= -->
+	<div id="gotoTop" class="icon-angle-up"></div>
+
+	<div id="WidgetEvaID"></div>
+
+<script language="javascript">
+    var set	= new Array();
+    set["eva_k"] = "mYynpZKiaKWajKOrkqN5pZuMr6aafJ%2Bo";
+    set["eva_i"] = "114889";
+    set["eva_d"] = 3; 
+    set["eva_t"] = "C"; 
+    set["eva_l"] = true; 
+    set["eva_ty"] = "guest"; 
+    (function(i,s,o,g,r,a,m){i["evaid"]=r;i[r]=i[r]||function(){ (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o), m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m) })(window,document,"script","https://api.eva.id/widget2/evaid.js", set);
+</script>
+	<!-- External JavaScripts
+============================================= -->
+<!-- <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script> -->
+<!-- <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script> -->
+<script src="https://code.jquery.com/jquery-2.2.4.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44=" crossorigin="anonymous"></script>
+
+<!-- <script type="text/javascript" src="./js/jquery.js"></script> -->
+<script type="text/javascript" src="./js/bootstrap.min.js"></script>
+<script type="text/javascript" src="./js/plugins.js"></script>
+
+<!-- Smart Wizard -->
+<script type="text/javascript" src="./js/jquery.smartWizard.min.js"></script>
+
+<!-- Footer Scripts
+============================================= -->
+<script type="text/javascript" src="./js/functions.js"></script>
+
+<!-- From Material Design Bootstrap -->
+<!-- Bootstrap tooltips -->
+<script type="text/javascript" src="./js/popper.min.js"></script>
+<!-- MDB core JavaScript -->
+<script type="text/javascript" src="./js/mdb.min.js"></script>
+
+<script type="text/javascript" src="./js/jquery.simplePagination.js"></script>
+<script src="./js/animatedModal.min.js"></script>
+	<script>
+		$(window).on('load',function(){
+			if (document.cookie.indexOf("ModalShown=true")<0) {
+					$("#myModal").modal("show");
+					$('#my_audio').get(0).play();
+					//Modal has been shown, now set a cookie so it never comes back
+					setTimeout(function() {
+						$('#myModal').modal('hide');
+					}, 4000);
+					$("#myModalClose").click(function () {
+							$("#myModal").modal("hide");
+					});
+					document.cookie = "ModalShown=true; expires=Fri, 31 Dec 2020 23:59:59 GMT; path=/";
+			}
+
+
+
+
+		// $(window).on('load',function(){
+		// 	$('#myModal').modal('show');
+		// 	$('#my_audio').get(0).play();
+		//
+
+ 			});
+
+	</script>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,1780 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="csrf-token" content="KjK6cuhZGF1Ld7IrbHMO3vSbIvQZWqy3BAJfLbey">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>FINTAG — Pendanaan UMKM P2P Lending Berizin OJK</title>
+    <meta name="description" content="Platform P2P lending (LPBBTI) berizin &amp; diawasi OJK. Mempertemukan Pelaku Usaha dengan Pemberi Dana untuk pendanaan UMKM yang aman, transparan, dan risiko terukur.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://fintag.id">
+    <link rel="icon" href="https://fintag.id/img-webp/favico.webp">
+
+    
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="FINTAG">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:url" content="https://fintag.id">
+    <meta property="og:title" content="FINTAG — Pendanaan UMKM P2P Lending Berizin OJK">
+    <meta property="og:description" content="Platform P2P lending (LPBBTI) berizin &amp; diawasi OJK. Mempertemukan Pelaku Usaha dengan Pemberi Dana untuk pendanaan UMKM yang aman, transparan, dan risiko terukur.">
+    <meta property="og:image" content="https://fintag.id/img/fintag_empower.png">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FINTAG — Pendanaan UMKM P2P Lending Berizin OJK">
+    <meta name="twitter:description" content="Platform P2P lending (LPBBTI) berizin &amp; diawasi OJK. Mempertemukan Pelaku Usaha dengan Pemberi Dana untuk pendanaan UMKM yang aman, transparan, dan risiko terukur.">
+    <meta name="twitter:image" content="https://fintag.id/img/fintag_empower.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://fintag.id/css/tailwind.css?v=1783678355">
+    <link rel="stylesheet" href="https://fintag.id/css/landing-v2.css?v=1784110745">
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FinancialService",
+        "name": "FINTAG",
+        "alternateName": "PT Fintegra Homido Indonesia",
+        "url": "https://fintag.id",
+        "logo": "https://fintag.id/img/fintag_empower.png",
+        "image": "https://fintag.id/img/fintag_empower.png",
+        "description": "Platform P2P lending (LPBBTI) berizin dan diawasi OJK yang mempertemukan Pelaku Usaha dengan Pemberi Dana untuk pendanaan UMKM yang aman, transparan, dan risiko terukur.",
+        "areaServed": "ID",
+        "email": "cs@fintag.id",
+        "telephone": "+62-21-2708-2000",
+        "sameAs": [
+            "https://www.instagram.com/fintagid/",
+            "https://twitter.com/fintagid",
+            "https://www.linkedin.com/company/fintag",
+            "https://www.youtube.com/channel/UCeSUDgNX6zkDrSUPfFM5pwg",
+            "https://blog.fintag.id"
+        ]
+    }
+    </script>
+    </head>
+<body>
+
+
+<div class="fv2-progress" id="fv2-progress"></div>
+
+
+<header class="fv2-nav" id="fv2-nav">
+    <div class="fx-container">
+        <div class="fv2-nav-inner">
+            <a href="https://fintag.id" class="fv2-nav-logo">
+                <img src="https://fintag.id/img-webp/fintag_empower.webp" alt="FINTAG" class="fv2-logo-full">
+                <img src="https://fintag.id/img/mobile_icon.png" alt="FINTAG" class="fv2-logo-mark">
+            </a>
+            <nav class="fv2-nav-links" id="fv2-nav-links">
+                <a href="https://fintag.id/ajukan-pinjaman" class="fv2-nav-link">Ajukan Pinjaman</a>
+                <a href="https://fintag.id/beri-pinjaman" class="fv2-nav-link">Beri Pinjaman</a>
+                <div class="fv2-nav-dropdown">
+                    <button class="fv2-nav-link" type="button">Tentang <i class="fa fa-angle-down"></i></button>
+                    <div class="fv2-nav-dropdown-menu">
+                        <a href="https://fintag.id/tentang-perusahaan">Tentang Perusahaan</a>
+                        <a href="https://fintag.id/laporan-tahunan">Laporan Tahunan</a>
+                        <a href="https://blog.fintag.id" target="_blank" rel="noopener">Blog</a>
+                        <a href="https://fintag.id/penanganan-pengaduan">Penanganan Pengaduan</a>
+                    </div>
+                </div>
+                <a href="https://fintag.id/faq" class="fv2-nav-link">FAQ</a>
+                <button class="fv2-nav-link" type="button" data-modal="calc-modal">Kalkulator</button>
+                <button class="fv2-nav-link fv2-nav-link-tkb" type="button" data-modal="tkb-modal">TKB</button>
+            </nav>
+            <div class="fv2-nav-actions">
+                <button class="fv2-btn-text" type="button" data-modal="login-modal">Masuk</button>
+                <button class="fv2-btn-primary" type="button" data-modal="register-modal">Daftar</button>
+                <button class="fv2-btn-ghost-sm" type="button" data-modal="tkb-modal">TKB</button>
+            </div>
+            <button class="fv2-burger" id="fv2-burger" type="button" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+
+
+<section class="fx-hero" id="beranda">
+    <div class="fx-hero-mesh"></div>
+    <div class="fx-orb fx-orb-1"></div>
+    <div class="fx-orb fx-orb-2"></div>
+    <div class="fx-orb fx-orb-3"></div>
+    <div class="fx-container fx-hero-grid">
+        <div class="fx-hero-left">
+            <div class="fx-hero-pills">
+                <span class="fx-pill fx-pill-green"><i class="fa fa-shield"></i> Berizin OJK</span>
+                <span class="fx-pill fx-pill-blue"><i class="fa fa-lock"></i> ISO 27001</span>
+                
+            </div>
+            <p class="fx-hero-company">PT Fintegra Homido Indonesia (FINTAG)</p>
+            <h1><span class="fx-grad fx-grad-anim">Solusi Pendanaan Digital</span><br>untuk <span class="fx-type" data-words="Anda|UMKM|Usaha Anda|Masa Depan"></span><span class="fx-caret" aria-hidden="true"></span></h1>
+            <p>Pendanaan secara digital untuk Anda hadir sebagai solusi pendanaan yang mudah diakses kapan pun dan dimana pun berada.</p>
+            <div class="fx-hero-cta">
+                <a href="https://fintag.id/ajukan-pinjaman" class="fx-magnetic fx-btn-primary fx-btn-lg" data-tilt>
+                    <i class="fa fa-handshake-o"></i> Ajukan Pinjaman
+                    <span class="fx-btn-shine"></span>
+                </a>
+                <a href="https://fintag.id/beri-pinjaman" class="fx-magnetic fx-btn-outline fx-btn-lg" data-tilt>
+                    <i class="fa fa-line-chart"></i> Beri Pinjaman
+                </a>
+            </div>
+        </div>
+        <div class="fx-hero-right">
+            <div class="fx-tilt-card" data-tilt-card>
+                <div class="fx-tilt-card-inner">
+                    <div class="fx-hc-glow"></div>
+                    <div class="fx-hc-head">
+                        <span class="fx-hc-badge">Total Pendanaan</span>
+                    </div>
+                    <h3>Rp 32.193.500.000</h3>
+                    <p>Sejak berdiri</p>
+                    <div class="fx-hc-div"></div>
+                    <div class="fx-hc-mini">
+                        <div><small>Penerima Dana</small><strong>6.134</strong></div>
+                        <div><small>Pemberi Dana</small><strong>49</strong></div>
+                    </div>
+                    <div class="fx-hc-spark">
+                        <div class="fx-spark-bar" style="--h:40%"></div>
+                        <div class="fx-spark-bar" style="--h:65%"></div>
+                        <div class="fx-spark-bar" style="--h:50%"></div>
+                        <div class="fx-spark-bar" style="--h:80%"></div>
+                        <div class="fx-spark-bar" style="--h:72%"></div>
+                        <div class="fx-spark-bar" style="--h:95%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="fx-partners">
+    <div class="fx-container">
+        <p class="fx-partners-label">Mitra FINTAG</p>
+        <div class="fx-partners-marquee">
+            <div class="fx-partners-track">
+                <div class="fx-partner-item"><img src="https://fintag.id/img-webp/bni-logo.webp" alt="BNI"></div>
+                <div class="fx-partner-item"><img src="https://fintag.id/img-webp/peruri-logo.webp" alt="Peruri"></div>
+                <div class="fx-partner-item"><img src="https://fintag.id/img-webp/pefindo-logo.webp" alt="Pefindo"></div>
+                <div class="fx-partner-item"><img src="https://fintag.id/img-webp/Logo_CIU_Insurance.webp" alt="CIU Insurance"></div>
+                <div class="fx-partner-item"><img src="https://fintag.id/img-webp/collectius.webp" alt="Collectius"></div>
+                <div class="fx-partner-item" aria-hidden="true"><img src="https://fintag.id/img-webp/bni-logo.webp" alt=""></div>
+                <div class="fx-partner-item" aria-hidden="true"><img src="https://fintag.id/img-webp/peruri-logo.webp" alt=""></div>
+                <div class="fx-partner-item" aria-hidden="true"><img src="https://fintag.id/img-webp/pefindo-logo.webp" alt=""></div>
+                <div class="fx-partner-item" aria-hidden="true"><img src="https://fintag.id/img-webp/Logo_CIU_Insurance.webp" alt=""></div>
+                <div class="fx-partner-item" aria-hidden="true"><img src="https://fintag.id/img-webp/collectius.webp" alt=""></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="fx-section" id="tentang">
+    <div class="fx-container">
+        <div class="fx-bento">
+            <div class="fx-bento-card fx-bento-lg fx-reveal" data-glow>
+                <span class="fx-eyebrow"><i class="fa fa-info-circle"></i> Tentang</span>
+                <h2 class="fx-h2">Apa itu FINTAG?</h2>
+                <p class="fx-lead">FINTAG adalah platform Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) yang mempertemukan Penerima Dana dan Pemberi Dana di seluruh wilayah Indonesia.</p>
+                <div class="fx-bento-feats">
+                    <div class="fx-bento-feat"><i class="fa fa-rocket"></i><div><h4>Akses Permodalan Mudah</h4><p>Memberikan kesempatan bagi Pelaku Usaha Mikro Kecil dan Menengah (UMKM) untuk mengakses layanan permodalan dengan mudah.</p></div></div>
+                    <div class="fx-bento-feat"><i class="fa fa-globe"></i><div><h4>Jangkauan Luas</h4><p>Kesempatan yang sama bagi setiap pelaku UMKM untuk mengakses permodalan usahanya dengan jangkauan yang luas.</p></div></div>
+                    <div class="fx-bento-feat"><i class="fa fa-handshake-o"></i><div><h4>Risiko Terukur</h4><p>Memudahkan Teman Pendanaan menemukan calon Penerima Dana yang membutuhkan permodalan dengan risiko yang terukur.</p></div></div>
+                </div>
+            </div>
+            <div class="fx-bento-card fx-bento-appfeat fx-reveal">
+                <div class="fx-appfeat-head">
+                    <span class="fx-eyebrow"><i class="fa fa-th-large"></i> Fitur Aplikasi</span>
+                    <h3>6 Keunggulan dalam Aplikasi FINTAG</h3>
+                </div>
+                <div class="fx-appfeat-grid">
+                    <div class="fx-appfeat-item">
+                        <div class="fx-appfeat-ico fx-appfeat-ico-blue"><i class="fa fa-tachometer"></i></div>
+                        <div class="fx-appfeat-body"><h4>Credit Scoring</h4><p>Mengukur tingkat risiko pendanaan yang melekat pada sistem.</p></div>
+                    </div>
+                    <div class="fx-appfeat-item">
+                        <div class="fx-appfeat-ico fx-appfeat-ico-green"><i class="fa fa-search"></i></div>
+                        <div class="fx-appfeat-body"><h4>Ringkasan</h4><p>Informasi singkat usaha Penerima Dana sebagai pertimbangan pendanaan.</p></div>
+                    </div>
+                    <div class="fx-appfeat-item">
+                        <div class="fx-appfeat-ico fx-appfeat-ico-purple"><i class="fa fa-user"></i></div>
+                        <div class="fx-appfeat-body"><h4>E-KYC</h4><p>Memvalidasi setiap pengguna dengan tepat sebagai mitigasi risiko.</p></div>
+                    </div>
+                    <div class="fx-appfeat-item">
+                        <div class="fx-appfeat-ico fx-appfeat-ico-amber"><i class="fa fa-pencil"></i></div>
+                        <div class="fx-appfeat-body"><h4>Digital Signature</h4><p>Menjamin keabsahan tanda tangan setiap pengguna.</p></div>
+                    </div>
+                    <div class="fx-appfeat-item">
+                        <div class="fx-appfeat-ico fx-appfeat-ico-blue"><i class="fa fa-file-text-o"></i></div>
+                        <div class="fx-appfeat-body"><h4>E-Contract</h4><p>Kepastian hukum dalam pinjaman maupun pendanaan.</p></div>
+                    </div>
+                    <div class="fx-appfeat-item">
+                        <div class="fx-appfeat-ico fx-appfeat-ico-green"><i class="fa fa-shield"></i></div>
+                        <div class="fx-appfeat-body"><h4>Asuransi</h4><p>Proteksi asuransi bagi Pemberi Dana.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="fx-section" id="produk">
+    <div class="fx-container">
+        <div class="fx-section-head fx-reveal">
+            <span class="fx-eyebrow"><i class="fa fa-cube"></i> Produk</span>
+            <h2 class="fx-h2">Produk FINTAG</h2>
+        </div>
+        <div class="fx-produk-grid">
+            <div class="fx-produk-card fx-reveal" data-glow>
+                <span class="fx-produk-num">01</span>
+                <div class="fx-produk-ico fx-produk-ico-blue"><i class="fa fa-industry"></i></div>
+                <h3>Pinjaman Produktif</h3>
+                <p>Pendanaan Produktif adalah fasilitas pendanaan yang diberikan kepada individu maupun badan usaha. Dana yang diperoleh digunakan sebagai modal kerja, investasi usaha, pembelian aset produktif, atau kebutuhan operasional sehingga dapat meningkatkan pendapatan penerima dana.</p>
+            </div>
+            <div class="fx-produk-card fx-reveal" data-glow>
+                <span class="fx-produk-num">02</span>
+                <div class="fx-produk-ico fx-produk-ico-green"><i class="fa fa-home"></i></div>
+                <h3>Pinjaman Multiguna</h3>
+                <p>Pendanaan Multiguna adalah fasilitas pendanaan yang diberikan kepada individu untuk memenuhi berbagai kebutuhan konsumtif maupun kebutuhan pribadi sesuai ketentuan yang berlaku. Dana dapat digunakan secara fleksibel oleh penerima dana seperti biaya pendidikan, biaya kesehatan, renovasi rumah, pembelian peralatan rumah tangga, dan lainnya.</p>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+
+<section class="fx-section fx-section-muted" id="cara-kerja">
+    <div class="fx-container">
+        <div class="fx-section-head fx-reveal">
+            <span class="fx-eyebrow"><i class="fa fa-exchange"></i> Mekanisme</span>
+            <h2 class="fx-h2">Peer to Peer Lending</h2>
+            <p class="fx-sub">Platform yang mempertemukan Pemberi Dana dengan Penerima Dana secara online.</p>
+        </div>
+        <div class="fx-timeline fx-timeline-h">
+            <div class="fx-timeline-line"></div>
+            <div class="fx-tl-item fx-reveal">
+                <div class="fx-tl-dot"><span>1</span></div>
+                <div class="fx-tl-card" data-glow data-tilt-card>
+                    <div class="fx-tl-ico fx-tl-ico-blue"><i class="fa fa-handshake-o"></i></div>
+                    <h3>Pemberi Dana</h3>
+                    <p>Melakukan pendanaan kepada calon penerima dana yang telah ditayangkan oleh platform. Mendapatkan imbal hasil yang menarik.</p>
+                </div>
+            </div>
+            <div class="fx-tl-item fx-reveal">
+                <div class="fx-tl-dot"><span>2</span></div>
+                <div class="fx-tl-card" data-glow data-tilt-card>
+                    <div class="fx-tl-ico fx-tl-ico-green"><i class="fa fa-connectdevelop"></i></div>
+                    <h3>FINTAG</h3>
+                    <p>Merupakan platform yang memberikan akses layanan pendanaan secara online dengan mempertemukan antara pemberi dana dan penerima dana.</p>
+                </div>
+            </div>
+            <div class="fx-tl-item fx-reveal">
+                <div class="fx-tl-dot"><span>3</span></div>
+                <div class="fx-tl-card" data-glow data-tilt-card>
+                    <div class="fx-tl-ico fx-tl-ico-amber"><i class="fa fa-user-plus"></i></div>
+                    <h3>Penerima Dana</h3>
+                    <p>Mengajukan dan mendapatkan pendanaan untuk melakukan pengembangan bisnis yang sudah dijalani dengan tingkat suku bunga bervariatif.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="fx-trust fx-section">
+    <div class="fx-trust-bg"></div>
+    <div class="fx-container fx-trust-inner">
+        <div class="fx-trust-text">
+            <h2>We Trust,We Collaborate,We Grow Together</h2>
+            <p>Lets doing business with prudent in creative ways.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="fx-section fx-section-muted" id="ekosistem">
+    <div class="fx-container">
+        <div class="fx-section-head fx-reveal">
+            <span class="fx-eyebrow"><i class="fa fa-cogs"></i> Alur</span>
+            <h2 class="fx-h2">Ekosistem FINTAG</h2>
+            <p class="fx-sub">Empat pilar yang mendukung ekosistem pendanaan.</p>
+        </div>
+        <div class="fx-eco-grid">
+            <div class="fx-eco-card fx-reveal" data-glow><span class="fx-eco-step">01</span><div class="fx-eco-ico fx-eco-ico-blue"><i class="material-icons">store</i></div><h3>Pelaku Usaha</h3><p>Pelaku Usaha menggunakan FINTAG untuk dapatkan modal usaha.</p></div>
+            <div class="fx-eco-card fx-reveal" data-glow><span class="fx-eco-step">02</span><div class="fx-eco-ico fx-eco-ico-purple"><i class="material-icons">portrait</i></div><h3>Agen FINTAG</h3><p>Rekan FINTAG yang memberikan referral dan membantu proses pengajuan pendanaan serta melakukan maintenance Penerima Dana.</p></div>
+            <div class="fx-eco-card fx-reveal" data-glow><span class="fx-eco-step">03</span><div class="fx-eco-ico fx-eco-ico-green"><i class="material-icons">public</i></div><h3>FINTAG</h3><p>FINTAG memilah Pelaku Usaha serta memfasilitasi transaksi permodalan.</p></div>
+            <div class="fx-eco-card fx-reveal" data-glow><span class="fx-eco-step">04</span><div class="fx-eco-ico fx-eco-ico-amber"><i class="material-icons">groups</i></div><h3>Pemberi Dana</h3><p>Mitra FINTAG baik individu maupun Badan Usaha yang memberikan pendanaan untuk pengembangan usaha Penerima Dana.</p></div>
+        </div>
+    </div>
+</section>
+
+
+<section class="fx-section" id="keunggulan">
+    <div class="fx-container">
+        <div class="fx-section-head fx-reveal">
+            <span class="fx-eyebrow"><i class="fa fa-shield"></i> Keunggulan</span>
+            <h2 class="fx-h2">Integrasi, Efisien, Transparan</h2>
+        </div>
+        <div class="fx-feat-bento">
+            <div class="fx-feat fx-reveal" data-glow>
+                <div class="fx-feat-ico fx-feat-ico-blue"><i class="fa fa-lock"></i></div>
+                <div class="fx-feat-body">
+                    <span class="fx-feat-kicker">Data Protection</span>
+                    <h3>Enkripsi</h3>
+                    <p>Semua data dan informasi pengguna terlindungi.</p>
+                </div>
+                <div class="fx-feat-shine"></div>
+            </div>
+            <div class="fx-feat fx-reveal" data-glow>
+                <div class="fx-feat-ico fx-feat-ico-green"><i class="fa fa-percent"></i></div>
+                <div class="fx-feat-body">
+                    <span class="fx-feat-kicker">Risk Profile</span>
+                    <h3>Suku Bunga</h3>
+                    <p>Suku bunga kredit yang ditawarkan bervariasi tergantung dari profil risiko calon Penerima Dana.</p>
+                </div>
+                <div class="fx-feat-shine"></div>
+            </div>
+            <div class="fx-feat fx-reveal" data-glow>
+                <div class="fx-feat-ico fx-feat-ico-amber"><i class="fa fa-globe"></i></div>
+                <div class="fx-feat-body">
+                    <span class="fx-feat-kicker">Access</span>
+                    <h3>Jangkauan Luas</h3>
+                    <p>Menjangkau semua lapisan pelaku usaha yang belum tersentuh akses permodalan.</p>
+                </div>
+                <div class="fx-feat-shine"></div>
+            </div>
+            <div class="fx-feat fx-reveal" data-glow>
+                <div class="fx-feat-ico fx-feat-ico-purple"><i class="fa fa-mobile"></i></div>
+                <div class="fx-feat-body">
+                    <span class="fx-feat-kicker">Transaction</span>
+                    <h3>Fleksibilitas Transaksi</h3>
+                    <p>Dapat melakukan transaksi dengan mudah melalui ATM, online banking, mobile banking maupun datang ke bank langsung.</p>
+                </div>
+                <div class="fx-feat-shine"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="fx-section fx-section-muted" id="video">
+    <div class="fx-container">
+        <div class="fx-section-head fx-reveal">
+            <span class="fx-eyebrow"><i class="fa fa-play-circle"></i> Video</span>
+            <h2 class="fx-h2">Kenali FINTAG Lebih Dekat</h2>
+        </div>
+        <div class="fx-video-grid">
+            <div class="fx-video fx-reveal" data-tilt-card><div class="fx-video-wrap"><iframe src="https://www.youtube.com/embed/EzbSoAUgGGk" title="FINTAG" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+            <div class="fx-video fx-reveal" data-tilt-card><div class="fx-video-wrap"><iframe src="https://www.youtube.com/embed/35Piao8rChM" title="FINTAG" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+            <div class="fx-video fx-reveal" data-tilt-card><div class="fx-video-wrap"><iframe src="https://www.youtube.com/embed/HKS85f0F_0c" title="FINTAG" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+        </div>
+    </div>
+</section>
+
+
+<section class="fx-section fx-section-stats" id="portofolio">
+    <div class="fx-container">
+        <div class="fx-section-head fx-reveal">
+            <span class="fx-eyebrow"><i class="fa fa-bar-chart"></i> Portofolio</span>
+            <h2 class="fx-h2">Dampak Nyata FINTAG</h2>
+            <p class="fx-sub">Angka yang merefleksikan kepercayaan dan pertumbuhan.</p>
+        </div>
+        <div class="fx-stats-grid">
+            <div class="fx-stat fx-reveal" data-glow>
+                <div class="fx-stat-ico fx-stat-ico-amber"><i class="fa fa-money"></i></div>
+                <p>Total Pendanaan Sejak Berdiri</p>
+                <h3 data-counter="32193500000" data-prefix="Rp ">Rp 0</h3>
+                <div class="fx-stat-bar"><div class="fx-stat-bar-fill" data-fill="95%"></div></div>
+            </div>
+            <div class="fx-stat fx-reveal" data-glow>
+                <div class="fx-stat-ico fx-stat-ico-green"><i class="fa fa-user-plus"></i></div>
+                <p>Penerima Dana Sejak Berdiri</p>
+                <h3 data-counter="6134">0</h3>
+                <div class="fx-stat-bar"><div class="fx-stat-bar-fill" data-fill="82%"></div></div>
+            </div>
+            <div class="fx-stat fx-reveal" data-glow>
+                <div class="fx-stat-ico fx-stat-ico-blue"><i class="fa fa-users"></i></div>
+                <p>Pemberi Dana Sejak Berdiri</p>
+                <h3 data-counter="49">0</h3>
+                <div class="fx-stat-bar"><div class="fx-stat-bar-fill" data-fill="68%"></div></div>
+            </div>
+            <div class="fx-stat fx-reveal" data-glow>
+                <div class="fx-stat-ico fx-stat-ico-amber"><i class="fa fa-money"></i></div>
+                <p>Total Pendanaan Tahun Berjalan</p>
+                <h3 data-counter="175500000" data-prefix="Rp ">Rp 0</h3>
+                <div class="fx-stat-bar"><div class="fx-stat-bar-fill" data-fill="75%"></div></div>
+            </div>
+            <div class="fx-stat fx-reveal" data-glow>
+                <div class="fx-stat-ico fx-stat-ico-green"><i class="fa fa-user-plus"></i></div>
+                <p>Penerima Dana Tahun Berjalan</p>
+                <h3 data-counter="45">0</h3>
+                <div class="fx-stat-bar"><div class="fx-stat-bar-fill" data-fill="60%"></div></div>
+            </div>
+            <div class="fx-stat fx-reveal" data-glow>
+                <div class="fx-stat-ico fx-stat-ico-blue"><i class="fa fa-users"></i></div>
+                <p>Pemberi Dana Tahun Berjalan</p>
+                <h3 data-counter="1">0</h3>
+                <div class="fx-stat-bar"><div class="fx-stat-bar-fill" data-fill="55%"></div></div>
+            </div>
+            <div class="fx-stat fx-reveal" data-glow>
+                <div class="fx-stat-ico fx-stat-ico-amber"><i class="fa fa-money"></i></div>
+                <p>Total Outstanding</p>
+                <h3 data-counter="165430572" data-prefix="Rp ">Rp 0</h3>
+                <div class="fx-stat-bar"><div class="fx-stat-bar-fill" data-fill="88%"></div></div>
+            </div>
+            <div class="fx-stat fx-reveal" data-glow>
+                <div class="fx-stat-ico fx-stat-ico-green"><i class="fa fa-user-plus"></i></div>
+                <p>Penerima Dana Aktif</p>
+                <h3 data-counter="56">0</h3>
+                <div class="fx-stat-bar"><div class="fx-stat-bar-fill" data-fill="70%"></div></div>
+            </div>
+            <div class="fx-stat fx-reveal" data-glow>
+                <div class="fx-stat-ico fx-stat-ico-blue"><i class="fa fa-users"></i></div>
+                <p>Pemberi Dana Aktif</p>
+                <h3 data-counter="1">0</h3>
+                <div class="fx-stat-bar"><div class="fx-stat-bar-fill" data-fill="65%"></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="fx-cta fx-reveal">
+    <div class="fx-cta-glow"></div>
+    <div class="fx-container fx-cta-inner">
+        <h2>Siap memulai?</h2>
+        <p>Ajakkan pertumbuhan usaha Anda bersama FINTAG hari ini.</p>
+        <div class="fx-cta-btns">
+            <a href="https://fintag.id/ajukan-pinjaman" class="fx-magnetic fx-btn-primary fx-btn-lg"><i class="fa fa-handshake-o"></i> Ajukan Pinjaman</a>
+            <a href="https://fintag.id/beri-pinjaman" class="fx-magnetic fx-btn-outline fx-btn-lg"><i class="fa fa-line-chart"></i> Beri Pinjaman</a>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="fx-section fx-section-muted" id="faq-section">
+    <div class="fx-container">
+        <div class="fx-section-head fx-reveal">
+            <span class="fx-eyebrow"><i class="fa fa-question-circle"></i> FAQ</span>
+            <h2 class="fx-h2">Pertanyaan Umum</h2>
+        </div>
+        <div class="fx-accordion">
+            <div class="fx-acc-item fx-reveal">
+                <button class="fx-acc-q" type="button">Apa itu FINTAG? <i class="fa fa-plus fx-acc-icon"></i></button>
+                <div class="fx-acc-a"><p>FINTAG adalah aplikasi layanan pendanaan bersama berbasis teknologi informasi yang mempertemukan antara penerima dana dengan pemberi dana.</p></div>
+            </div>
+            <div class="fx-acc-item fx-reveal">
+                <button class="fx-acc-q" type="button">Apakah FINTAG terdaftar di OJK? <i class="fa fa-plus fx-acc-icon"></i></button>
+                <div class="fx-acc-a"><p>FINTAG telah terdaftar di Otoritas Jasa Keuangan (OJK) dengan Nomor S-3460/NB. 111/2017 pada tanggal 03 Agustus 2017 dan telah berizin dengan nomor izin OJK: KEP-131/D.05/2019.</p></div>
+            </div>
+            <div class="fx-acc-item fx-reveal">
+                <button class="fx-acc-q" type="button">Berapa pinjaman yang dapat diajukan? <i class="fa fa-plus fx-acc-icon"></i></button>
+                <div class="fx-acc-a"><p><strong>Produktif:</strong> minimal Rp 500.000 dan maksimal Rp 50.000.000 untuk perorangan, serta Rp 75.000.000 s/d Rp 2.000.000.000 untuk Badan Usaha.</p><p><strong>Multiguna:</strong> limit didapat saat pengajuan disetujui, maksimal s/d Rp 100 juta.</p></div>
+            </div>
+            <div class="fx-acc-item fx-reveal">
+                <button class="fx-acc-q" type="button">Berapa bunga yang dibebankan ke penerima dana? <i class="fa fa-plus fx-acc-icon"></i></button>
+                <div class="fx-acc-a"><p>Pinjaman Produktif mulai dari 0,03% per hari sesuai profil risiko berdasarkan <em>credit scoring system</em>. Pinjaman Multiguna mulai dari 0,06% per bulan.</p></div>
+            </div>
+            <div class="fx-acc-item fx-reveal">
+                <button class="fx-acc-q" type="button">Berapa imbal hasil yang didapat oleh Pemberi Dana? <i class="fa fa-plus fx-acc-icon"></i></button>
+                <div class="fx-acc-a"><p>FINTAG menawarkan imbal hasil pendanaan Produktif hingga 12% per annum, dan pendanaan Multiguna hingga 18% per annum.</p></div>
+            </div>
+            <div class="fx-acc-item fx-reveal">
+                <button class="fx-acc-q" type="button">Apakah jika terjadi gagal bayar, semua akan tercover? <i class="fa fa-plus fx-acc-icon"></i></button>
+                <div class="fx-acc-a"><p>Pendanaan yang tercover adalah dari Outstanding (OS) yang ada, sebesar 75%. Klaim dapat diproses saat gagal bayar menyentuh hari ke-91.</p></div>
+            </div>
+        </div>
+        <div class="fx-faq-more fx-reveal">
+            <a href="https://fintag.id/faq" class="fx-btn-outline"><i class="fa fa-question-circle"></i> Lihat semua FAQ</a>
+        </div>
+    </div>
+</section>
+
+
+<section class="fx-contact" id="layanan">
+    <div class="fx-container">
+        <div class="fx-contact-wrap">
+            <div class="fx-contact-left">
+                <h2>Butuh bantuan?<br>Kami siap membantu.</h2>
+                <p>Kritik, saran, dan keluhan Anda sangat berarti. Tim customer support FINTAG siap melayani Anda pada jam operasional.</p>
+                <a href="https://fintag.id/ketentuan-layanan-pengaduan" class="fx-btn-primary fx-btn-lg"><i class="fa fa-file-text"></i> Ketentuan Layanan Pengaduan</a>
+            </div>
+            <div class="fx-contact-right">
+                <a href="tel:02127085000" class="fx-contact-card">
+                    <div class="fx-contact-icon"><i class="fa fa-phone"></i></div>
+                    <div><small>Telepon</small><strong>(021) 2708 5000</strong></div>
+                </a>
+                <a href="mailto:cs@fintag.id" class="fx-contact-card">
+                    <div class="fx-contact-icon"><i class="fa fa-envelope"></i></div>
+                    <div><small>Email</small><strong>cs@fintag.id</strong></div>
+                </a>
+                <div class="fx-contact-card">
+                    <div class="fx-contact-icon"><i class="fa fa-calendar"></i></div>
+                    <div><small>Hari Operasional</small><strong>Senin - Jumat</strong></div>
+                </div>
+                <div class="fx-contact-card">
+                    <div class="fx-contact-icon"><i class="fa fa-clock-o"></i></div>
+                    <div><small>Jam Operasional</small><strong>08:30 - 17:00 WIB</strong></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer class="fx-footer">
+    <div class="fx-container">
+        
+        <div class="fx-footer-main">
+            <div class="fx-footer-brand">
+                
+                <p class="fx-footer-desc">FINTAG mempertemukan Pemberi Dana dengan Penerima Dana secara online.</p>
+                <div class="fx-footer-social">
+                    <a href="https://web.facebook.com/fintagid" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+                    <a href="https://twitter.com/fintagid" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/fintagid/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/channel/UCeSUDgNX6zkDrSUPfFM5pwg" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa fa-youtube"></i></a>
+                    <a href="https://www.linkedin.com/company/fintag" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="fx-footer-links">
+                <div class="fx-footer-col">
+                    <h4>Layanan</h4>
+                    <a href="https://fintag.id/ajukan-pinjaman">Ajukan Pinjaman</a>
+                    <a href="https://fintag.id/beri-pinjaman">Beri Pinjaman</a>
+                    <a href="https://fintag.id/faq">FAQ</a>
+                </div>
+                <div class="fx-footer-col">
+                    <h4>Tentang</h4>
+                    <a href="https://fintag.id/tentang-perusahaan">Tentang Perusahaan</a>
+                    <a href="https://fintag.id/laporan-tahunan">Laporan Tahunan</a>
+                    <a href="https://blog.fintag.id" target="_blank" rel="noopener">Blog</a>
+                </div>
+                <div class="fx-footer-col">
+                    <h4>Legal</h4>
+                    <a href="https://fintag.id/syarat-ketentuan">Syarat & Ketentuan</a>
+                    <a href="https://fintag.id/kebijakan-privasi">Kebijakan Privasi</a>
+                    <a href="https://fintag.id/ketentuan-layanan-pengaduan">Layanan Pengaduan</a>
+                    <a href="https://fintag.id/penanganan-pengaduan">Penanganan Pengaduan</a>
+                </div>
+                <div class="fx-footer-col">
+                    <h4>Kontak</h4>
+                    <p class="fx-footer-addr">Tifa Arum Realty Lt.7<br>Jl. Kuningan Barat 1 No.26<br>Jakarta Selatan 12710</p>
+                    <a href="tel:02127082000"><i class="fa fa-phone"></i> (021) 2708 2000</a>
+                    <a href="mailto:cs@fintag.id"><i class="fa fa-envelope"></i> cs@fintag.id</a>
+                    <a href="https://maps.app.goo.gl/q74w2p6G4mqZUPbP6" target="_blank" rel="noopener"><i class="fa fa-map-marker"></i> Lihat di Google Maps</a>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="fx-footer-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.2177415298197!2d106.81785167577505!3d-6.235003593753193!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3d063b5e55d%3A0xe2f607f2f19106c9!2sFintag%20(PT.%20Fintegra%20Homido%20Indonesia)!5e0!3m2!1sid!2sid!4v1711342606882!5m2!1sid!2sid" width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Lokasi Kantor FINTAG"></iframe>
+            <a class="fx-footer-map-open" href="https://maps.app.goo.gl/q74w2p6G4mqZUPbP6" target="_blank" rel="noopener"><i class="fa fa-map-marker"></i> Petunjuk Arah</a>
+        </div>
+
+        
+        <div class="fx-footer-certs">
+            <span class="fx-footer-certs-label">Sertifikasi & Lisensi</span>
+            <div class="fx-footer-certs-grid">
+                <div class="fx-cert"><img src="https://fintag.id/img-webp/afpi_legal_2.webp" alt="AFPI" data-lightbox></div>
+                <div class="fx-cert"><img src="https://fintag.id/img-webp/logo_afpi_new.webp" alt="AFPI Member" data-lightbox></div>
+                <div class="fx-cert"><img src="https://fintag.id/img-webp/Fintag-indonesia.webp" alt="Fintag Indonesia" data-lightbox></div>
+                <div class="fx-cert"><img src="https://fintag.id/img-webp/Fintag_License_OJK_2025_New.webp" alt="OJK" data-lightbox></div>
+                <div class="fx-cert"><img src="https://fintag.id/img-webp/Fintag-ISO-27001-Certified.webp" alt="ISO 27001" data-lightbox></div>
+                <div class="fx-cert"><img src="https://fintag.id/img-webp/LAPS-SJK.webp" alt="LAPS SJK" data-lightbox></div>
+            </div>
+        </div>
+
+        
+        <details class="fx-footer-disclaimer">
+            <summary>Perhatian — Disclaimer LPBBTI</summary>
+            <ol>
+                <li>LPBBTI merupakan layanan jasa keuangan untuk mempertemukan Pemberi Dana dengan Penerima Dana secara langsung melalui Sistem Elektronik.</li>
+                <li>Penyelenggara adalah badan hukum Indonesia berizin dan diawasi oleh OJK.</li>
+                <li>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana.</li>
+                <li>Penyelenggara mengakses data pribadi Pengguna dengan persetujuan Pengguna.</li>
+                <li>Pengguna harus memahami transaksi dan isi perjanjian LPBBTI.</li>
+                <li>Seluruh risiko Pendanaan ditanggung oleh Pemberi Dana.</li>
+                <li>Pemberi Dana yang belum berpengalaman disarankan untuk tidak menggunakan layanan ini.</li>
+                <li>Penerima Dana harus mempertimbangkan bunga dan biaya sesuai kemampuan.</li>
+                <li>Pengguna menjamin keaslian dokumen yang disampaikan.</li>
+                <li>Penyelenggara tidak mengenakan biaya untuk pelayanan pengaduan.</li>
+                <li>Penyelenggara menyampaikan prosedur penyelesaian dan penagihan.</li>
+                <li>Pengguna harus membaca dan memahami informasi ini sebelum memutuskan.</li>
+                <li>OJK tidak bertanggung jawab atas pelanggaran oleh Pengguna.</li>
+                <li>Setiap transaksi wajib melalui escrow account dan virtual account (POJK 40/2024).</li>
+            </ol>
+        </details>
+
+        <div class="fx-footer-bottom">
+            <p>&copy; 2026 PT. Fintegra Homido Indonesia. All rights reserved. v2.60.01-6-gea55261</p>
+        </div>
+    </div>
+</footer>
+
+
+<div class="fv2-social-bar">
+    <a href="https://www.instagram.com/fintagid/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+    <a href="https://www.youtube.com/channel/UCeSUDgNX6zkDrSUPfFM5pwg" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa fa-youtube"></i></a>
+    <a href="https://www.linkedin.com/company/fintag" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+</div>
+<button class="fv2-back-top" id="fv2-back-top" type="button" aria-label="Back to top"><i class="fa fa-arrow-up"></i></button>
+
+
+<div class="fx-lightbox" id="fx-lightbox">
+    <div class="fx-lightbox-bg" data-close></div>
+    <button class="fx-lightbox-close" data-close type="button" aria-label="Close"><i class="fa fa-times"></i></button>
+    <img class="fx-lightbox-img" id="fx-lightbox-img" src="" alt="">
+</div>
+
+
+<div class="fv2-modal" id="login-modal">
+    <div class="fv2-modal-bg" data-close></div>
+    <div class="fv2-modal-card">
+        <div class="fv2-modal-head">
+            <h3>Masuk Member FINTAG</h3>
+            <button class="fv2-modal-x" data-close type="button" aria-label="Close"><i class="fa fa-times"></i></button>
+        </div>
+        <div class="fv2-modal-body">
+            <form id="login-form" method="post"><input type="hidden" name="_token" value="KjK6cuhZGF1Ld7IrbHMO3vSbIvQZWqy3BAJfLbey">                <div class="step step-login">
+                    <div class="fv2-field">
+                        <label class="fv2-label">Email</label>
+                        <input type="text" name="email" class="input is-medium email fv2-input" placeholder="Alamat email" autocomplete="email">
+                    </div>
+                    <div class="fv2-field">
+                        <label class="fv2-label">Kata Sandi</label>
+                        <div class="fv2-input-wrap">
+                            <input type="password" name="password" class="input is-medium password fv2-input" placeholder="Kata sandi" maxlength="20" autocomplete="current-password">
+                            <button type="button" class="fv2-input-icon toggle-password"><i class="fa fa-eye-slash"></i></button>
+                        </div>
+                    </div>
+                    <div class="fv2-field">
+                        <div id="login-recaptcha" data-sitekey="6LfGsa8eAAAAAAhuwY6iHSHjjwLjusPcpgXu6EV7"></div>
+                    </div>
+                    <button type="submit" class="fv2-btn-primary fv2-btn-block btn-login">MASUK</button>
+                    <div class="login-error mt-3"></div>
+                </div>
+                <div class="step step-otp" style="display:none;text-align:center;">
+                    <p class="fv2-otp-info">Kode dikirim ke email Anda.</p>
+                    <div class="otp-wrapper">
+                        <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" />
+                        <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" />
+                        <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" />
+                        <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" />
+                        <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" />
+                        <input type="text" maxlength="1" inputmode="numeric" class="otp-digit" />
+                    </div>
+                    <input type="hidden" name="otp" class="otp-hidden" />
+                    <input type="hidden" name="mfa_token" class="mfa_token" />
+                    <button type="button" class="fv2-btn-text resend-otp-btn">Kirim Ulang OTP</button>
+                    <button type="submit" class="fv2-btn-primary fv2-btn-block btn-verify-otp mt-3">Verifikasi OTP</button>
+                    <div class="otp-error mt-3"></div>
+                </div>
+            </form>
+            <div class="fv2-modal-foot-links">
+                <a href="https://fintag.id/reset-password" class="fv2-link">Lupa Kata Sandi?</a>
+                <p>Belum member? <a class="fv2-link reg">Daftar Sekarang</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fv2-modal" id="register-modal">
+    <div class="fv2-modal-bg" data-close></div>
+    <div class="fv2-modal-card">
+        <div class="fv2-modal-head">
+            <h3>Syarat & Ketentuan</h3>
+            <button class="fv2-modal-x" data-close type="button" aria-label="Close"><i class="fa fa-times"></i></button>
+        </div>
+        <div class="fv2-modal-body">
+            <div class="err-msg"></div>
+            <label class="fv2-checkbox">
+                <input type="checkbox" class="open-popup1" id="syarat-ketentuan">
+                <span>Saya setuju dengan <a href="https://fintag.id/syarat-ketentuan">Syarat & Ketentuan</a></span>
+            </label>
+            <label class="fv2-checkbox mt-4">
+                <input type="checkbox" class="open-popup2" id="kebijakan">
+                <span>Saya setuju dengan <a href="https://fintag.id/kebijakan-privasi">Kebijakan Privasi</a></span>
+            </label>
+            <div class="fv2-modal-actions">
+                <button class="fv2-btn-ghost" type="button" onclick="closeModal()">Kembali</button>
+                <button class="fv2-btn-primary" type="submit" id="daftar-button" onclick="buttonDaftar()" disabled>Setuju</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fv2-modal fv2-modal-lg" id="calc-modal">
+    <div class="fv2-modal-bg" data-close></div>
+    <div class="fv2-modal-card">
+        <div class="fv2-modal-head">
+            <h3>Simulasi Penerima Dana</h3>
+            <button class="fv2-modal-x" data-close type="button" aria-label="Close"><i class="fa fa-times"></i></button>
+        </div>
+        <div class="fv2-modal-body">
+            <div class="fv2-tabs">
+                <button class="fv2-tab is-active" data-tab="individu" type="button">Individu</button>
+                <button class="fv2-tab" data-tab="badanusaha" type="button">Badan Usaha</button>
+            </div>
+            <div id="tab-individu" class="tab-content is-active" data-tab="individu">
+                <div id="calc_wrapper">
+                    <div class="fv2-field">
+                        <label class="fv2-label">Nominal <span class="fv2-slider-val select_nominal_val">Geser untuk pilih</span></label>
+                        <input type="range" class="fv2-slider select_nominal_slider" min="0" max="0" step="1" value="0">
+                        <select class="select_nominal is-hidden" aria-hidden="true" tabindex="-1">
+                            <option selected disabled>Pilih Nominal</option>
+                                                                                                <option value="500000">Rp 500.000</option>
+                                                                                                                                <option value="1000000">Rp 1.000.000</option>
+                                                                                                                                <option value="1500000">Rp 1.500.000</option>
+                                                                                                                                <option value="2000000">Rp 2.000.000</option>
+                                                                                                                                <option value="2500000">Rp 2.500.000</option>
+                                                                                                                                <option value="3000000">Rp 3.000.000</option>
+                                                                                                                                <option value="3500000">Rp 3.500.000</option>
+                                                                                                                                <option value="4000000">Rp 4.000.000</option>
+                                                                                                                                <option value="4500000">Rp 4.500.000</option>
+                                                                                                                                <option value="5000000">Rp 5.000.000</option>
+                                                                                                                                <option value="7500000">Rp 7.500.000</option>
+                                                                                                                                <option value="10000000">Rp 10.000.000</option>
+                                                                                                                                <option value="12500000">Rp 12.500.000</option>
+                                                                                                                                <option value="15000000">Rp 15.000.000</option>
+                                                                                                                                <option value="20000000">Rp 20.000.000</option>
+                                                                                                                                <option value="25000000">Rp 25.000.000</option>
+                                                                                                                                <option value="30000000">Rp 30.000.000</option>
+                                                                                                                                <option value="35000000">Rp 35.000.000</option>
+                                                                                                                                <option value="40000000">Rp 40.000.000</option>
+                                                                                                                                <option value="45000000">Rp 45.000.000</option>
+                                                                                                                                <option value="50000000">Rp 50.000.000</option>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </select>
+                    </div>
+                    <div class="fv2-field">
+                        <label class="fv2-label">Metode Pembayaran</label>
+                        <div class="fv2-radio-list">
+                            <label class="fv2-radio"><input type="radio" class="b-radio cicilan" name="radio-group" value="cicilan"><span>Cicilan</span></label>
+                            <label class="fv2-radio"><input type="radio" class="b-radio akhir_periode" name="radio-group" value="akhir periode"><span>Akhir Periode</span></label>
+                        </div>
+                    </div>
+                    <div class="fv2-field">
+                        <label class="fv2-label">Jangka Waktu <span class="fv2-slider-val select_tenor_val">Pilih metode dulu</span></label>
+                        <input type="range" class="fv2-slider select_tenor_slider" min="0" max="0" step="1" value="0" disabled>
+                        <select class="select_tenor is-hidden" aria-hidden="true" tabindex="-1"><option selected disabled>Pilih Tenor</option></select>
+                    </div>
+                    <div class="fv2-field">
+                        <label class="fv2-label">Peringkat</label>
+                        <select class="select_grade fv2-input">
+                            <option selected disabled>Pilih Peringkat</option>
+                                                                                                <option value="12.00">B+ (RISIKO RENDAH)</option>
+                                                                                                                                <option value="15.00">B (RISIKO RENDAH)</option>
+                                                                                                                                <option value="18.00">C+ (RISIKO MENENGAH)</option>
+                                                                                                                                <option value="21.00">C (RISIKO MENENGAH)</option>
+                                                                                                                                <option value="24.00">C- (RISIKO TINGGI)</option>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    </select>
+                    </div>
+                    <button class="fv2-btn-danger fv2-btn-block btn-calc" type="button">Hitung</button>
+                </div>
+            </div>
+            <div id="tab-badanusaha" class="tab-content" data-tab="badanusaha">
+                <div id="calculate_wrapper">
+                    <div class="fv2-field">
+                        <label class="fv2-label">Nominal <span class="fv2-slider-val pilih_nominal_val">Geser untuk pilih</span></label>
+                        <input type="range" class="fv2-slider pilih_nominal_slider" min="0" max="0" step="1" value="0">
+                        <select class="pilih_nominal is-hidden" aria-hidden="true" tabindex="-1">
+                            <option selected disabled>Pilih Nominal</option>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <option value="75000000">Rp 75.000.000</option>
+                                                                                                                                <option value="100000000">Rp 100.000.000</option>
+                                                                                                                                <option value="150000000">Rp 150.000.000</option>
+                                                                                                                                <option value="200000000">Rp 200.000.000</option>
+                                                                                                                                <option value="250000000">Rp 250.000.000</option>
+                                                                                                                                <option value="300000000">Rp 300.000.000</option>
+                                                                                                                                <option value="350000000">Rp 350.000.000</option>
+                                                                                                                                <option value="400000000">Rp 400.000.000</option>
+                                                                                                                                <option value="450000000">Rp 450.000.000</option>
+                                                                                                                                <option value="500000000">Rp 500.000.000</option>
+                                                                                                                                <option value="550000000">Rp 550.000.000</option>
+                                                                                                                                <option value="600000000">Rp 600.000.000</option>
+                                                                                                                                <option value="650000000">Rp 650.000.000</option>
+                                                                                                                                <option value="700000000">Rp 700.000.000</option>
+                                                                                                                                <option value="750000000">Rp 750.000.000</option>
+                                                                                                                                <option value="800000000">Rp 800.000.000</option>
+                                                                                                                                <option value="850000000">Rp 850.000.000</option>
+                                                                                                                                <option value="900000000">Rp 900.000.000</option>
+                                                                                                                                <option value="950000000">Rp 950.000.000</option>
+                                                                                                                                <option value="1000000000">Rp 1.000.000.000</option>
+                                                                                                                                <option value="1250000000">Rp 1.250.000.000</option>
+                                                                                                                                <option value="1500000000">Rp 1.500.000.000</option>
+                                                                                                                                <option value="1750000000">Rp 1.750.000.000</option>
+                                                                                                                                <option value="2000000000">Rp 2.000.000.000</option>
+                                                                                    </select>
+                    </div>
+                    <div class="fv2-field">
+                        <label class="fv2-label">Metode Pembayaran</label>
+                        <div class="fv2-radio-list">
+                            <label class="fv2-radio"><input type="radio" class="b-radio cicilan" name="radio-group" value="cicilan"><span>Cicilan</span></label>
+                        </div>
+                    </div>
+                    <div class="fv2-field">
+                        <label class="fv2-label">Jangka Waktu <span class="fv2-slider-val pilih_tenor_val">Pilih metode dulu</span></label>
+                        <input type="range" class="fv2-slider pilih_tenor_slider" min="0" max="0" step="1" value="0" disabled>
+                        <select class="pilih_tenor is-hidden" aria-hidden="true" tabindex="-1"><option selected disabled>Pilih Tenor</option></select>
+                    </div>
+                    <div class="fv2-field">
+                        <label class="fv2-label">Peringkat</label>
+                        <select class="pilih_grade fv2-input">
+                            <option selected disabled>Pilih Peringkat</option>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <option value="12.00">B+ (RISIKO RENDAH)</option>
+                                                                                                                                <option value="15.00">B (RISIKO RENDAH)</option>
+                                                                                                                                <option value="18.00">C+ (RISIKO MENENGAH)</option>
+                                                                                                                                <option value="21.00">C (RISIKO MENENGAH)</option>
+                                                                                                                                <option value="24.00">C- (RISIKO TINGGI)</option>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            </select>
+                    </div>
+                    <button class="fv2-btn-danger fv2-btn-block calculate" type="button">Hitung</button>
+                </div>
+            </div>
+            <div id="calc_result" class="is-hidden" data-source-tab="">
+                <div class="fv2-calc-summary">
+                    <div class="fv2-calc-row"><span>Pinjaman</span><strong class="is-loan"></strong></div>
+                    <div class="fv2-calc-row"><span>Metode</span><strong class="is-method"></strong></div>
+                    <div class="fv2-calc-row"><span>Peringkat</span><strong class="is-grade"></strong></div>
+                </div>
+                <table class="fv2-table">
+                    <thead><tr><th>Biaya Potongan</th><th></th></tr></thead>
+                    <tbody>
+                        <tr><td>Total Bunga <small class="is-block">Bunga/bln <span class="bunga_percent"></span>%</small></td><td class="has-text-right">Rp <span class="int_bunga">0</span></td></tr>
+                        <tr><td>Biaya Admin</td><td class="has-text-right">Rp <span class="int_admin">0</span></td></tr>
+                        <tr><td>Biaya Layanan</td><td class="has-text-right">Rp <span class="int_layanan">0</span></td></tr>
+                    </tbody>
+                </table>
+                <table class="fv2-table pencairan">
+                    <thead><tr><th>Pencairan</th><th></th></tr></thead>
+                    <tbody>
+                        <tr><td>Jumlah Pencairan</td><td class="has-text-right">Rp <span class="int_pencairan">0</span></td></tr>
+                        <tr><td>Cicilan/Bulan</td><td class="has-text-right">Rp <span class="int_cicilan">0</span></td></tr>
+                    </tbody>
+                </table>
+                <button class="fv2-btn-primary fv2-btn-block btn-back" type="button"><i class="fa fa-arrow-left"></i> Kembali</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fv2-modal" id="tkb-modal">
+    <div class="fv2-modal-bg" data-close></div>
+    <div class="fv2-modal-card">
+        <div class="fv2-modal-head">
+            <h3>Informasi TKB</h3>
+            <button class="fv2-modal-x" data-close type="button" aria-label="Close"><i class="fa fa-times"></i></button>
+        </div>
+        <div class="fv2-modal-body">
+            <p class="fv2-tkb-desc"><strong>TKB</strong> adalah tingkat keberhasilan penyelenggara dalam memfasilitasi penyelesaian kewajiban pinjam meminjam: TKB0 (1-30 hari), TKB30 (31-60), TKB60 (61-90), TKB90 (>90).</p>
+                        <table class="fv2-table fv2-tkb-table">
+                <thead><tr><th>TKB</th><th>Hasil</th></tr></thead>
+                <tbody>
+                                            <tr><td>TKB0</td><td>100.00%</td></tr>
+                                            <tr><td>TKB30</td><td>100.00%</td></tr>
+                                            <tr><td>TKB60</td><td>89.44%</td></tr>
+                                            <tr><td>TKB90</td><td>100.00%</td></tr>
+                                    </tbody>
+            </table>
+            <p class="fv2-tkb-note">* Disajikan secara harian.</p>
+        </div>
+    </div>
+</div>
+
+<div class="fv2-modal is-active" id="banner">
+    <div class="fv2-modal-bg" data-close></div>
+    <div class="fv2-modal-card fv2-modal-banner">
+        <div class="fv2-modal-head">
+            <h3><i class="fa fa-bullhorn"></i> Pengumuman</h3>
+            <button class="fv2-modal-x" data-close type="button" aria-label="Close"><i class="fa fa-times"></i></button>
+        </div>
+        <div class="fv2-modal-body">
+            <div class="fv2-banner-text">
+                <p>Kami menghimbau kepada seluruh pengguna aplikasi FINTAG untuk selalu <strong>WASPADA</strong> terhadap segala bentuk informasi dan penawaran yang mengatasnamakan PT. Fintegra Homido Indonesia (FINTAG).</p>
+                <p>FINTAG saat ini hanya dapat diakses melalui halaman resmi <a href="https://fintag.id" target="_blank" rel="noopener">https://fintag.id</a> dan sampai saat ini dalam tahap pengembangan aplikasi berbasis Android dan iOS.</p>
+                <p>Pastikan hanya menghubungi dan berkomunikasi melalui kontak resmi di bawah ini:</p>
+                <ul class="fv2-banner-contacts">
+                    <li><i class="fa fa-envelope"></i> cs@fintag.id</li>
+                    <li><i class="fa fa-phone"></i> 021-2708-2000 (Kantor)</li>
+                    <li><i class="fa fa-comments"></i> Live chat pada Website</li>
+                    <li><i class="fa fa-instagram"></i> fintagid</li>
+                    <li><i class="fa fa-youtube-play"></i> Fintag Indonesia</li>
+                </ul>
+                <div class="fv2-banner-warn">
+                    <strong>PERINGATAN</strong>
+                    <p>"HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI."</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="fv2-modal" id="information">
+    <div class="fv2-modal-bg"></div>
+    <div class="fv2-modal-card fv2-modal-pengumuman">
+        <div class="fv2-modal-head">
+            <h3>Pengumuman</h3>
+        </div>
+        <div class="fv2-modal-body">
+            <div class="fv2-pengumuman-scroll" id="popup-scroll">
+                <h4 class="fv2-pengumuman-h4">Tentang FINTAG</h4>
+                <ol class="fv2-pengumuman-ol">
+                    <li>FINTAG adalah penyelenggara LPBBTI yang mempertemukan Pemberi & Penerima Dana secara langsung melalui Sistem Elektronik.</li>
+                    <li>Kegiatan usaha FINTAG tunduk kepada seluruh ketentuan peraturan perundang-undangan.</li>
+                    <li>FINTAG adalah badan hukum Indonesia berizin dan diawasi oleh OJK.</li>
+                    <li>FINTAG hanya dapat mengakses data pribadi Pengguna setelah mendapatkan persetujuan.</li>
+                    <li>FINTAG hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna.</li>
+                    <li>Pengguna harus memahami transaksi dan isi perjanjian FINTAG.</li>
+                    <li>Seluruh risiko Pendanaan ditanggung oleh Pemberi Dana.</li>
+                    <li>Pengguna menjamin keaslian seluruh dokumen.</li>
+                    <li>FINTAG tidak mengenakan biaya untuk pelayanan pengaduan.</li>
+                    <li>FINTAG menyampaikan prosedur penyelesaian dan penagihan.</li>
+                </ol>
+                <h4 class="fv2-pengumuman-h4">Informasi Tambahan</h4>
+                <ol class="fv2-pengumuman-ol">
+                    <li>WASPADA terhadap segala bentuk informasi yang mengatasnamakan PT. Fintegra Homido Indonesia.</li>
+                    <li>FINTAG hanya dapat diakses melalui <a href="https://fintag.id" target="_blank">https://fintag.id</a> dengan izin OJK nomor <strong>KEP-131/D.05/2019</strong></li>
+                </ol>
+                <div class="fv2-pengumuman-contact">
+                    <p>Kontak resmi:</p>
+                    <ul>
+                        <li>Email: <a href="mailto:cs@fintag.id">cs@fintag.id</a></li>
+                        <li>Call: 021-2708-2000</li>
+                        <li>Live Chat di website FINTAG</li>
+                    </ul>
+                    <p><strong>FINTAG tidak menyediakan layanan melalui Aplikasi Whatsapp.</strong></p>
+                </div>
+            </div>
+            <label class="fv2-checkbox fv2-pengumuman-ack">
+                <input type="checkbox" id="close-popup" disabled>
+                <span>Saya telah membaca dan memahami informasi di atas</span>
+            </label>
+        </div>
+    </div>
+</div>
+
+<div class="fv2-modal fv2-modal-lg" id="daftar-form-modal">
+    <div class="fv2-modal-bg" data-close></div>
+    <div class="fv2-modal-card">
+        <div class="fv2-modal-head">
+            <h3>Daftar Member FINTAG</h3>
+            <button class="fv2-modal-x" data-close type="button" onclick="closeModalDaftar()" aria-label="Close"><i class="fa fa-times"></i></button>
+        </div>
+        <div class="fv2-modal-body">
+            <div class="err-msg"></div>
+            <div id="register">
+                <div class="fv2-field">
+                    <label class="fv2-label">Jenis Pengguna</label>
+                    <div class="fv2-select" id="jenis-select">
+                        <button type="button" class="fv2-input fv2-select-trigger" id="jenis-trigger" aria-haspopup="listbox">
+                            <span class="fv2-select-label is-placeholder">Pilih Jenis</span>
+                            <i class="fa fa-angle-down"></i>
+                        </button>
+                        <ul class="fv2-select-menu" id="jenis-menu" role="listbox">
+                            <li data-value="1" role="option">Badan Usaha</li>
+                            <li data-value="0" role="option">Perorangan</li>
+                        </ul>
+                    </div>
+                    <select id="is_company" name="is_company" class="fv2-hidden-select" aria-hidden="true" tabindex="-1">
+                        <option value="">Pilih Jenis</option>
+                        <option value="1">Badan Usaha</option>
+                        <option value="0">Perorangan</option>
+                    </select>
+                    <p class="fx-pw-match" id="reg-jenis-msg"></p>
+                </div>
+                <div class="fv2-field">
+                    <label class="fv2-label">Nama Lengkap</label>
+                    <input type="text" id="name" name="name" class="fv2-input" placeholder="Nama sesuai KTP" onkeydown="return /[a-z ]/i.test(event.key)||event.key.length>1" required>
+                    <p class="fx-pw-match" id="reg-name-msg"></p>
+                </div>
+                <div class="fv2-field">
+                    <label class="fv2-label">No. KTP / NIK</label>
+                    <input type="text" id="nik" name="nik" class="fv2-input" placeholder="16 angka" minlength="16" maxlength="16" inputmode="numeric" pattern="\d{16}" title="16 angka" required>
+                    <p class="fx-pw-match" id="reg-nik-msg"></p>
+                </div>
+                <div class="fv2-field">
+                    <label class="fv2-label">Email</label>
+                    <input type="email" id="email" name="email" class="fv2-input" placeholder="Alamat email" maxlength="50" required>
+                    <p class="fx-pw-match" id="reg-email-msg"></p>
+                </div>
+                <div class="fv2-field">
+                    <label class="fv2-label">No. Handphone</label>
+                    <input placeholder="08xxxxxxxxxx" class="fv2-input" minlength="10" maxlength="13" required id="phone" inputmode="numeric" name="phone" type="text" value="08">
+                    <p class="fx-pw-match" id="reg-phone-msg"></p>
+                </div>
+                <div class="fv2-field">
+                    <label class="fv2-label">Kata Sandi</label>
+                    <div class="fv2-input-wrap">
+                        <i class="fa fa-lock fv2-input-prefix"></i>
+                        <input type="password" id="password" name="password" class="fv2-input" placeholder="Min 8 karakter" minlength="8" maxlength="20" autocomplete="off" required>
+                        <button type="button" class="fv2-input-icon toggle-password"><i class="fa fa-eye-slash"></i></button>
+                    </div>
+                    <div class="fx-strength" id="reg-pw-strength">
+                        <div class="fx-strength-bar"><span></span><span></span><span></span><span></span></div>
+                        <small id="reg-pw-strength-text">Masukkan kata sandi</small>
+                    </div>
+                    <ul class="fx-pw-live" id="reg-pw-rules">
+                        <li data-rule="length"><i class="fa fa-circle-o"></i> Min 8 karakter</li>
+                        <li data-rule="upper"><i class="fa fa-circle-o"></i> Huruf besar (A-Z)</li>
+                        <li data-rule="lower"><i class="fa fa-circle-o"></i> Huruf kecil (a-z)</li>
+                        <li data-rule="number"><i class="fa fa-circle-o"></i> Angka (0-9)</li>
+                    </ul>
+                </div>
+                <div class="fv2-field">
+                    <label class="fv2-label">Konfirmasi Sandi</label>
+                    <div class="fv2-input-wrap">
+                        <i class="fa fa-check-circle fv2-input-prefix"></i>
+                        <input type="password" name="confirm-password" id="confirm-password" class="fv2-input" placeholder="Ulangi kata sandi" minlength="8" maxlength="20" required>
+                        <button type="button" class="fv2-input-icon toggle-password"><i class="fa fa-eye-slash"></i></button>
+                    </div>
+                    <p class="fx-pw-match" id="reg-pw-match"></p>
+                </div>
+                <div class="has-text-centered mt-6">
+                    <input name="send_mode" type="hidden" value="1">
+                    <button type="submit" class="fv2-btn-primary fv2-btn-block register">Daftar</button>
+                </div>
+            </div>
+            <div id="activation_link" class="fv2-step-hidden"></div>
+            <div id="activation" class="fv2-step-hidden">
+                <p class="msg-act"></p>
+                <div class="err-msg-act"></div>
+                <div class="fv2-field">
+                    <input class="fv2-input phone_activation" disabled name="phone" type="text" value="">
+                    <input class="fv2-input email_activation" disabled name="email" type="email" value="">
+                    <input class="fv2-input password_activation" disabled name="password" type="hidden" value="">
+                </div>
+                <div class="fv2-field">
+                    <input type="text" name="pin_code" class="fv2-input pin_code" placeholder="PIN code" minlength="6" maxlength="6">
+                </div>
+                <div class="has-text-right">
+                    <button type="button" class="fv2-btn-danger submit-activation">Aktivasi</button>
+                </div>
+                <div class="has-text-centered mt-4">
+                    <p>Tidak menerima OTP?</p>
+                    <button type="button" class="fv2-btn-ghost resend mt-2">Kirim Ulang</button>
+                    <p class="mt-3">OTP berakhir:</p>
+                    <h4 class="title is-5 expired-code"></h4>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="fv2-modal fv2-modal-legal" id="modal-syarat-ketentuan">
+    <div class="fv2-modal-bg" data-close></div>
+    <div class="fv2-modal-card">
+        <div class="fv2-modal-head">
+            <h3>Syarat & Ketentuan</h3>
+            <button class="fv2-modal-x" type="button" onclick="cancelSyarat()" aria-label="Close"><i class="fa fa-times"></i></button>
+        </div>
+        <div class="fv2-modal-body fv2-legal-scroll" id="modal-content" onscroll="checkScroll()">
+            <div class="fv2-legal-content">
+                <h4 class="fv2-legal-title">Syarat dan Ketentuan</h4>
+                <p class="mb-4">Dengan mengakses aplikasi atau menggunakan jasa layanannya maka Anda setuju untuk mematuhi syarat dan ketentuan yang berlaku.</p>
+                <ol class="fv2-legal-ol">
+                    <li><strong>DEFINISI</strong><ol>
+                        <li>PT. Fintegra Homido Indonesia menyediakan layanan untuk mempertemukan pemberi pinjaman dengan penerima pinjaman melalui aplikasi FINTAG.</li>
+                        <li>FINTAG adalah aplikasi yang dimiliki PT. Fintegra Homido Indonesia.</li>
+                        <li>Anda adalah Pengguna yang meliputi Pemberi, Penerima Pinjaman, atau Agen.</li>
+                        <li>Layanan adalah sarana untuk mempertemukan Pemberi dengan Penerima Pinjaman.</li>
+                        <li>Pemberi Pinjaman adalah Anda yang menyediakan dana pinjaman.</li>
+                        <li>Penerima Pinjaman adalah Anda yang menerima pinjaman melalui FINTAG.</li>
+                        <li>Pinjaman adalah dana yang diberikan Pemberi kepada Penerima melalui FINTAG.</li>
+                        <li>Agen adalah orang yang diregistrasi dan dilatih oleh FINTAG.</li>
+                    </ol></li>
+                    <li><strong>KETENTUAN PENGGUNAAN</strong><ol>
+                        <li>Pengguna bertanggung jawab atas penggunaan situs dan tidak diperkenankan menggunakan FINTAG untuk kepentingan yang bertentangan dengan hukum.</li>
+                        <li>Untuk menggunakan layanan, Anda harus berusia minimal 21 tahun.</li>
+                        <li>Tidak diizinkan menggunakan merek, logo, atau hak kekayaan intelektual FINTAG tanpa persetujuan.</li>
+                    </ol></li>
+                    <li><strong>LAYANAN KAMI</strong><ol>
+                        <li>Menyediakan sarana untuk mempertemukan Pemberi dengan Penerima Pinjaman.</li>
+                        <li>Menganalisa, menyeleksi, dan menyetujui aplikasi pinjaman.</li>
+                        <li>FINTAG berizin dan diawasi oleh OJK sesuai POJK 77/2016.</li>
+                    </ol></li>
+                    <li><strong>KEBIJAKAN PRIVASI</strong><ol>
+                        <li>Harap membaca Kebijakan Privasi sebelum mengirimkan data pribadi.</li>
+                        <li>Semua data disimpan sesuai UU No. 11/2008 tentang ITE.</li>
+                    </ol></li>
+                    <li><strong>PERNYATAAN DAN JAMINAN</strong><ol>
+                        <li>Dengan menggunakan FINTAG, Anda menyatakan telah membaca dan menyetujui seluruh informasi.</li>
+                        <li>Anda adalah individu atau Badan Hukum yang didirikan berdasarkan Hukum Indonesia.</li>
+                        <li>Seluruh dokumen yang diberikan adalah lengkap dan akurat.</li>
+                    </ol></li>
+                    <li><strong>HUKUM YANG BERLAKU</strong><ol>
+                        <li>Syarat dan Ketentuan diatur sesuai Hukum Republik Indonesia.</li>
+                        <li>Sengketa diselesaikan melalui pengadilan di Indonesia.</li>
+                    </ol></li>
+                    <li><strong>HUBUNGI FINTAG</strong><ol>
+                        <li>Email: cs@fintag.id — Telepon: 021-27085000</li>
+                    </ol></li>
+                </ol>
+            </div>
+        </div>
+        <div class="fv2-modal-foot">
+            <button class="fv2-btn-ghost" type="button" onclick="cancelSyarat()">Batal</button>
+            <button class="fv2-btn-success" type="button" id="agree-button" onclick="checkSyaratKetentuan()" disabled>Setuju</button>
+        </div>
+    </div>
+</div>
+
+<div class="fv2-modal fv2-modal-legal" id="modal-kebijakan-privasi">
+    <div class="fv2-modal-bg" data-close></div>
+    <div class="fv2-modal-card">
+        <div class="fv2-modal-head">
+            <h3>Kebijakan Privasi</h3>
+            <button class="fv2-modal-x" type="button" onclick="cancelKebijakan()" aria-label="Close"><i class="fa fa-times"></i></button>
+        </div>
+        <div class="fv2-modal-body fv2-legal-scroll" id="modal-content2" onscroll="checkScroll2()">
+            <div class="fv2-legal-content">
+                <h4 class="fv2-legal-title">Kebijakan Privasi</h4>
+                <p class="mb-4">Kebijakan Privasi ini menjelaskan bagaimana Kami memperoleh, menggunakan, dan melindungi data Anda.</p>
+                <ol class="fv2-legal-ol">
+                    <li><strong>LATAR BELAKANG</strong><p>Kami menghormati privasi Anda dan berkomitmen melindungi Data Pribadi yang Anda berikan.</p></li>
+                    <li><strong>PEROLEHAN DATA</strong><ol>
+                        <li>Kami mengumpulkan Data Pribadi: nama, alamat, tanggal lahir, nomor ponsel, email, rekening bank, identifikasi, foto, informasi biometrik.</li>
+                        <li>Kami juga memperoleh informasi transaksi dan data teknis (lokasi, IP, perangkat).</li>
+                    </ol></li>
+                    <li><strong>PENGGUNAAN DATA</strong><ol>
+                        <li>Memproses pendaftaran dan verifikasi.</li>
+                        <li>Menyediakan dan mengelola Layanan.</li>
+                        <li>Memenuhi kewajiban hukum.</li>
+                    </ol></li>
+                    <li><strong>KEAMANAN DATA</strong><ol>
+                        <li>Kami menerapkan langkah teknis dan organisasi untuk melindungi Data Pribadi.</li>
+                    </ol></li>
+                </ol>
+            </div>
+        </div>
+        <div class="fv2-modal-foot">
+            <button class="fv2-btn-ghost" type="button" onclick="cancelKebijakan()">Batal</button>
+            <button class="fv2-btn-success" type="button" id="agree-button2" onclick="checkKebijakanPrivasi()" disabled>Setuju</button>
+        </div>
+    </div>
+</div>
+
+
+<script src="https://fintag.id/homepage/js/app.js"></script>
+<script src="https://fintag.id/homepage/js/functions.js"></script>
+<script src="https://fintag.id/homepage/js/main.js?v=1773127301"></script>
+<script src="https://fintag.id/homepage/js/calc.js?v=1.5"></script>
+<script>
+const fv2Nav=document.getElementById('fv2-nav');
+window.addEventListener('scroll',()=>{
+    fv2Nav.classList.toggle('fv2-nav-scrolled',window.scrollY>20);
+});
+// Burger
+const fv2Burger=document.getElementById('fv2-burger'),fv2NavLinks=document.getElementById('fv2-nav-links');
+fv2Burger.addEventListener('click',()=>{fv2Burger.classList.toggle('is-active');fv2NavLinks.classList.toggle('is-active')});
+// Modals
+document.querySelectorAll('[data-modal]').forEach(b=>b.addEventListener('click',()=>{
+    document.getElementById(b.dataset.modal)?.classList.add('is-active');
+    document.body.style.overflow='hidden';
+}));
+document.querySelectorAll('[data-close]').forEach(e=>e.addEventListener('click',()=>{
+    e.closest('.fv2-modal').classList.remove('is-active');
+    document.body.style.overflow='';
+}));
+// Back to top
+const fv2BT=document.getElementById('fv2-back-top');
+window.addEventListener('scroll',()=>fv2BT.classList.toggle('is-visible',window.scrollY>600));
+fv2BT.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+// Toggle password
+document.querySelectorAll('.toggle-password').forEach(b=>b.addEventListener('click',()=>{
+    const i=b.parentElement.querySelector('input');const ic=b.querySelector('i');
+    i.type=i.type==='password'?'text':'password';
+    ic.className=i.type==='password'?'fa fa-eye-slash':'fa fa-eye';
+}));
+// === Kata Sandi (form daftar): strength bar + rule live + match, seperti /new-password ===
+(function(){
+    const pwInput=document.getElementById('password'),pwConf=document.getElementById('confirm-password');
+    const pwRules=document.getElementById('reg-pw-rules'),matchEl=document.getElementById('reg-pw-match');
+    const strBar=document.querySelectorAll('#reg-pw-strength .fx-strength-bar span'),strText=document.getElementById('reg-pw-strength-text');
+    if(pwInput&&pwRules){
+        pwInput.addEventListener('input',function(){
+            const v=this.value;
+            const r={length:v.length>=8,upper:/[A-Z]/.test(v),lower:/[a-z]/.test(v),number:/[0-9]/.test(v)};
+            const score=Object.values(r).filter(Boolean).length;
+            pwRules.querySelectorAll('li').forEach(li=>{const ok=r[li.dataset.rule];li.classList.toggle('valid',ok);li.querySelector('i').className=ok?'fa fa-check-circle':'fa fa-circle-o';});
+            strBar.forEach((b,i)=>{b.className='';if(i<score){b.classList.add('active',score===1?'weak':score===2?'medium':score===3?'strong':'full');}});
+            const labels=['Terlalu lemah','Lemah','Sedang','Kuat','Sangat kuat'];
+            strText.textContent=v.length===0?'Masukkan kata sandi':labels[score];
+            strText.style.color=score>=4?'#10b981':score>=3?'#4f46e5':score>=2?'#f59e0b':'#ef4444';
+            if(pwConf&&pwConf.value)pwConf.dispatchEvent(new Event('input'));
+        });
+    }
+    if(pwConf&&matchEl){
+        pwConf.addEventListener('input',function(){
+            if(!this.value){matchEl.textContent='';matchEl.className='fx-pw-match';return;}
+            if(pwInput.value===this.value){matchEl.innerHTML='<i class="fa fa-check"></i> Password cocok';matchEl.className='fx-pw-match fx-pw-ok';}
+            else{matchEl.innerHTML='<i class="fa fa-times"></i> Password tidak cocok';matchEl.className='fx-pw-match fx-pw-no';}
+        });
+    }
+})();
+// === Validasi field daftar: NIK (16 digit), Email (blokir disposable), No. HP (prefix 08) ===
+(function(){
+    const errMsg=document.querySelector('#daftar-form-modal .err-msg');
+    const showErr=(msg,el)=>{if(errMsg){errMsg.innerHTML=msg;errMsg.classList.remove('text-success');errMsg.classList.add('text-danger');}if(el)el.focus();};
+    // indikator live per-field (hijau/merah, seperti indikator password)
+    const mark=(el,state,text)=>{if(!el)return;if(!state){el.textContent='';el.className='fx-pw-match';return;}el.className='fx-pw-match '+(state==='ok'?'fx-pw-ok':'fx-pw-no');el.innerHTML='<i class="fa '+(state==='ok'?'fa-check':'fa-times')+'"></i> '+text;};
+    const nikMsg=document.getElementById('reg-nik-msg'),emailMsg=document.getElementById('reg-email-msg'),phoneMsg=document.getElementById('reg-phone-msg');
+    // Jenis Pengguna: custom dropdown (hindari native <select> popup yang melenceng di mobile)
+    const jenis=document.getElementById('is_company'),jenisMsg=document.getElementById('reg-jenis-msg');
+    jenis?.addEventListener('change',function(){this.value===''?mark(jenisMsg,''):mark(jenisMsg,'ok',this.options[this.selectedIndex].text+' dipilih');});
+    const jWrap=document.getElementById('jenis-select'),jTrigger=document.getElementById('jenis-trigger'),jMenu=document.getElementById('jenis-menu');
+    if(jWrap&&jTrigger&&jMenu&&jenis){
+        const jLabel=jTrigger.querySelector('.fv2-select-label');
+        jTrigger.addEventListener('click',e=>{e.stopPropagation();jWrap.classList.toggle('is-open');});
+        jMenu.querySelectorAll('li').forEach(li=>li.addEventListener('click',()=>{
+            jenis.value=li.dataset.value;
+            jLabel.textContent=li.textContent;
+            jLabel.classList.remove('is-placeholder');
+            jMenu.querySelectorAll('li').forEach(x=>x.classList.remove('is-active'));
+            li.classList.add('is-active');
+            jWrap.classList.remove('is-open');
+            jenis.dispatchEvent(new Event('change',{bubbles:true}));
+        }));
+        document.addEventListener('click',e=>{if(!jWrap.contains(e.target))jWrap.classList.remove('is-open');});
+    }
+    // Nama Lengkap: huruf & spasi, minimal 3 huruf
+    const name=document.getElementById('name'),nameMsg=document.getElementById('reg-name-msg');
+    name?.addEventListener('input',function(){
+        const v=this.value.trim();
+        if(!v)mark(nameMsg,'');
+        else if(!/^[a-zA-Z\s]+$/.test(v))mark(nameMsg,'no','Nama hanya boleh huruf & spasi');
+        else if(v.length<3)mark(nameMsg,'no','Nama minimal 3 huruf');
+        else mark(nameMsg,'ok','Nama valid');
+    });
+    // NIK: angka saja, maks 16 + live
+    const nik=document.getElementById('nik');
+    nik?.addEventListener('input',function(){
+        this.value=this.value.replace(/\D/g,'').slice(0,16);
+        const n=this.value.length;
+        if(n===0)mark(nikMsg,'');
+        else if(n===16)mark(nikMsg,'ok','NIK valid');
+        else mark(nikMsg,'no','Kurang '+(16-n)+' angka lagi');
+    });
+    // No. HP: depan fix "08", angka saja, maks 13 + live
+    const phone=document.getElementById('phone');
+    if(phone){
+        const setEnd=()=>{const n=phone.value.length;try{phone.setSelectionRange(n,n);}catch(e){}};
+        const liveHp=()=>{const d=phone.value.replace(/\D/g,'');if(d.length<=2)mark(phoneMsg,'');else if(/^08\d{8,11}$/.test(d))mark(phoneMsg,'ok','Nomor valid');else mark(phoneMsg,'no','Minimal 10 angka'+(d.length<10?' (kurang '+(10-d.length)+')':''));};
+        const enforce=()=>{
+            let d=phone.value.replace(/\D/g,'');
+            if(d.length<2)d='08';
+            else if(d.slice(0,2)!=='08')d='08'+d.replace(/^0+/,'').replace(/^8/,'');
+            phone.value=d.slice(0,13);
+            setEnd();liveHp();
+        };
+        if(phone.value.replace(/\D/g,'').length<2)phone.value='08';
+        phone.addEventListener('input',enforce);
+        phone.addEventListener('focus',setEnd);
+        phone.addEventListener('click',setEnd);
+        phone.addEventListener('keydown',e=>{const p=phone.selectionStart,q=phone.selectionEnd;if(e.key==='Backspace'&&p<=2&&q<=2)e.preventDefault();if(e.key==='Delete'&&p<2)e.preventDefault();});
+    }
+    // Email: format valid + tolak disposable + live
+    const email=document.getElementById('email');
+    const emailFmt=v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v||'');
+    const disposable=['mailinator.com','guerrillamail.com','guerrillamailblock.com','10minutemail.com','10minutemail.net','tempmail.com','temp-mail.org','tempmail.net','yopmail.com','yopmail.net','trashmail.com','sharklasers.com','getnada.com','nada.email','dispostable.com','maildrop.cc','fakeinbox.com','throwawaymail.com','mailnesia.com','mailinator.net','mvrht.com','emailondeck.com','moakt.com','tempinbox.com','mohmal.com','spamgourmet.com','discard.email','grr.la','spam4.me','tempr.email','mytemp.email','fakemail.net','mailcatch.com','inboxbear.com','mintemail.com'];
+    const isDisposable=v=>{const p=(v||'').toLowerCase().trim().split('@');return p.length===2&&disposable.includes(p[1]);};
+    window.__fintagIsDisposableEmail=isDisposable;
+    const liveEmail=()=>{const v=email.value.trim();if(!v)mark(emailMsg,'');else if(!emailFmt(v))mark(emailMsg,'no','Format email tidak valid');else if(isDisposable(v))mark(emailMsg,'no','Email Tidak Valid');else mark(emailMsg,'ok','Email valid');};
+    email?.addEventListener('input',liveEmail);
+    email?.addEventListener('blur',liveEmail);
+    // blokir submit sebelum handler main.js kalau NIK/HP/email tak valid
+    const regBtn=document.querySelector('#daftar-form-modal .register');
+    regBtn?.addEventListener('click',function(e){
+        if(nik&&nik.value.length!==16){e.preventDefault();e.stopImmediatePropagation();showErr('NIK harus 16 angka',nik);return;}
+        if(phone&&(!/^08\d{7,11}$/.test(phone.value))){e.preventDefault();e.stopImmediatePropagation();showErr('No. Handphone harus diawali 08 dan 9-13 angka',phone);return;}
+        if(email&&isDisposable(email.value)){e.preventDefault();e.stopImmediatePropagation();showErr('Email dari layanan sekali pakai (disposable) tidak diterima',email);return;}
+    },true);
+})();
+// Calc tabs
+const fv2Tabs=document.querySelectorAll('.fv2-tab'),fv2TC=document.querySelectorAll('.tab-content'),fv2CR=document.getElementById('calc_result');
+fv2Tabs.forEach(t=>t.addEventListener('click',()=>{
+    fv2Tabs.forEach(x=>x.classList.remove('is-active'));
+    t.classList.add('is-active');
+    const tg=t.dataset.tab;
+    fv2TC.forEach(c=>c.classList.toggle('is-active',c.dataset.tab===tg));
+    fv2CR.classList.toggle('is-hidden',fv2CR.dataset.sourceTab!==tg);
+}));
+document.querySelector('.btn-calc')?.addEventListener('click',()=>{fv2CR.classList.remove('is-hidden');fv2CR.dataset.sourceTab='individu'});
+document.querySelector('.calculate')?.addEventListener('click',()=>{fv2CR.classList.remove('is-hidden');fv2CR.dataset.sourceTab='badanusaha'});
+document.querySelector('.btn-back')?.addEventListener('click',()=>fv2CR.classList.add('is-hidden'));
+// === Kalkulator: nominal & jangka waktu pakai slider (snap ke nilai valid, <select> tersembunyi tetap sumber data untuk calc.js) ===
+const rpFmt=n=>'Rp '+Number(n).toLocaleString('id-ID');
+const calcOpts=sel=>[...sel.querySelectorAll('option')].filter(o=>o.value&&!o.disabled);
+function makeCalcSlider(sliderSel,labelSel,selectSel,render,emptyTxt,onPick){
+    const slider=document.querySelector(sliderSel),label=document.querySelector(labelSel),select=document.querySelector(selectSel);
+    if(!slider||!select||!label)return null;
+    const apply=(idx,fire)=>{
+        const opts=calcOpts(select);
+        if(!opts.length)return;
+        idx=Math.max(0,Math.min(idx,opts.length-1));
+        slider.value=idx;
+        const o=opts[idx];
+        select.value=o.value;
+        label.textContent=render(o);
+        if(fire&&onPick)onPick(o,select);
+    };
+    const refresh=()=>{
+        const opts=calcOpts(select);
+        slider.max=Math.max(opts.length-1,0);
+        slider.disabled=opts.length===0;
+        if(!opts.length){label.textContent=emptyTxt;slider.value=0;return;}
+        let idx=opts.findIndex(o=>o.selected);
+        if(idx<0)idx=0;
+        apply(idx,false);
+    };
+    slider.addEventListener('input',()=>apply(parseInt(slider.value||'0',10),true));
+    refresh();
+    return{refresh,apply};
+}
+const tenorInd=makeCalcSlider('.select_tenor_slider','.select_tenor_val','#calc_wrapper .select_tenor',o=>o.textContent.trim(),'Pilih metode dulu');
+const nomInd=makeCalcSlider('.select_nominal_slider','.select_nominal_val','#calc_wrapper .select_nominal',o=>rpFmt(o.value),'Geser untuk pilih',(o,sel)=>{sel.dispatchEvent(new Event('change',{bubbles:true}));tenorInd&&tenorInd.refresh();});
+const tenorBiz=makeCalcSlider('.pilih_tenor_slider','.pilih_tenor_val','#calculate_wrapper .pilih_tenor',o=>o.textContent.trim(),'Pilih metode dulu');
+const nomBiz=makeCalcSlider('.pilih_nominal_slider','.pilih_nominal_val','#calculate_wrapper .pilih_nominal',o=>rpFmt(o.value),'Geser untuk pilih',(o,sel)=>{sel.dispatchEvent(new Event('change',{bubbles:true}));tenorBiz&&tenorBiz.refresh();});
+// sinkronkan calc.js dengan nominal default (thumb di posisi awal) agar aturan per-nominal langsung aktif
+nomInd&&nomInd.apply(0,true);nomBiz&&nomBiz.apply(0,true);
+// calc.js mengisi ulang <select> tenor saat metode dipilih; refresh slider setelahnya (handler ini terdaftar setelah calc.js → jalan belakangan)
+document.addEventListener('click',e=>{
+    if(e.target&&e.target.matches&&e.target.matches('input[name=radio-group]')){
+        tenorInd&&tenorInd.refresh();
+        tenorBiz&&tenorBiz.refresh();
+    }
+});
+// Pengumuman
+const fv2PS=document.getElementById('popup-scroll'),fv2CP=document.getElementById('close-popup');
+fv2PS?.addEventListener('scroll',()=>{if(fv2PS.scrollTop+fv2PS.clientHeight>=fv2PS.scrollHeight-5)fv2CP.disabled=false});
+// tutup banner (lewat background ATAU tombol X) -> munculkan modal Pengumuman (checklist)
+document.querySelectorAll('#banner [data-close]').forEach(el=>el.addEventListener('click',()=>{
+    document.getElementById('banner')?.classList.remove('is-active');
+    setTimeout(()=>{document.getElementById('information')?.classList.add('is-active');document.body.style.overflow='hidden';},300);
+}));
+fv2CP?.addEventListener('change',function(){if(this.checked){document.getElementById('information')?.classList.remove('is-active');document.body.style.overflow='';}});
+// Helpers
+function closeModal(){document.querySelectorAll('.fv2-modal.is-active').forEach(m=>m.classList.remove('is-active'));document.body.style.overflow=''}
+function closeModalDaftar(){closeModal()}
+function buttonDaftar(){document.getElementById('daftar-form-modal').classList.add('is-active');document.getElementById('register-modal').classList.remove('is-active')}
+const cbS=document.getElementById('syarat-ketentuan'),cbK=document.getElementById('kebijakan'),btnD=document.getElementById('daftar-button');
+const legalSK=document.getElementById('modal-syarat-ketentuan'),legalKP=document.getElementById('modal-kebijakan-privasi');
+function syncDaftar(){if(btnD)btnD.disabled=!(cbS?.checked&&cbK?.checked)}
+// aktifkan tombol "Setuju" begitu konten ter-scroll sampai bawah (atau kalau konten tak perlu di-scroll)
+function refreshAgree(contentId,btnId){const el=document.getElementById(contentId),b=document.getElementById(btnId);if(!el||!b)return;if(el.scrollHeight-el.clientHeight<=5||el.scrollTop+el.clientHeight>=el.scrollHeight-5)b.disabled=false;}
+function checkScroll(){refreshAgree('modal-content','agree-button');}
+function checkScroll2(){refreshAgree('modal-content2','agree-button2');}
+// centang checkbox -> buka modal legal; user wajib scroll sampai bawah lalu klik "Setuju"
+cbS?.addEventListener('change',function(){if(this.checked){legalSK.classList.add('is-active');document.body.style.overflow='hidden';requestAnimationFrame(checkScroll);}syncDaftar();});
+cbK?.addEventListener('change',function(){if(this.checked){legalKP.classList.add('is-active');document.body.style.overflow='hidden';requestAnimationFrame(checkScroll2);}syncDaftar();});
+// klik "Setuju" di modal legal -> tutup modal legal saja, checkbox tetap tercentang, register tetap terbuka
+function checkSyaratKetentuan(){legalSK.classList.remove('is-active');document.body.style.overflow='hidden';if(cbS)cbS.checked=true;syncDaftar();}
+function checkKebijakanPrivasi(){legalKP.classList.remove('is-active');document.body.style.overflow='hidden';if(cbK)cbK.checked=true;syncDaftar();}
+// tutup modal legal tanpa setuju (Batal / X / klik latar) -> batalkan centang, register tetap terbuka
+function cancelSyarat(){legalSK.classList.remove('is-active');document.body.style.overflow='hidden';if(cbS)cbS.checked=false;syncDaftar();}
+function cancelKebijakan(){legalKP.classList.remove('is-active');document.body.style.overflow='hidden';if(cbK)cbK.checked=false;syncDaftar();}
+legalSK?.querySelector('.fv2-modal-bg')?.addEventListener('click',cancelSyarat);
+legalKP?.querySelector('.fv2-modal-bg')?.addEventListener('click',cancelKebijakan);
+document.getElementById('is_company')?.addEventListener('change',function(){
+    document.getElementById('name').placeholder=this.value==='1'?'Nama Penanggung Jawab sesuai KTP':'Nama lengkap sesuai KTP';
+});
+document.querySelectorAll('.reg').forEach(e=>e.addEventListener('click',()=>document.getElementById('register-modal').classList.add('is-active')));
+// Recaptcha
+window.fintagRecaptchaWidgetId=null;
+window.fintagRenderRecaptcha=function(a){a=a||0;const c=document.getElementById('login-recaptcha');
+    if(c&&window.grecaptcha&&typeof window.grecaptcha.render==='function'){
+        if(window.fintagRecaptchaWidgetId===null)window.fintagRecaptchaWidgetId=window.grecaptcha.render(c,{sitekey:c.dataset.sitekey});
+        return}
+    if(a<30)setTimeout(()=>window.fintagRenderRecaptcha(a+1),200)};
+window.fintagRecaptchaOnload=()=>window.fintagRenderRecaptcha();
+// Reveal
+const fv2Obs=new IntersectionObserver(e=>e.forEach(en=>{
+    if(en.isIntersecting){en.target.classList.add('is-revealed');fv2Obs.unobserve(en.target)}
+}),{threshold:.12,rootMargin:'0px 0px -60px 0px'});
+document.querySelectorAll('.fx-reveal').forEach(el=>fv2Obs.observe(el));
+// Syarat tabs (sub-page)
+document.querySelectorAll('.fx-syarat-tab').forEach(t=>t.addEventListener('click',()=>{
+    if (!t.dataset.syarat) return;
+    document.querySelectorAll('.fx-syarat-tab[data-syarat]').forEach(x=>x.classList.remove('is-active'));
+    t.classList.add('is-active');
+    const tg=t.dataset.syarat;
+    document.querySelectorAll('.fx-syarat-panel[data-syarat]').forEach(p=>p.classList.toggle('is-active',p.dataset.syarat===tg));
+}));
+// FAQ search
+const faqSearch=document.getElementById('faq-search');
+faqSearch?.addEventListener('input',function(){
+    const q=this.value.toLowerCase();
+    document.querySelectorAll('.fx-acc-item').forEach(item=>{
+        const text=item.textContent.toLowerCase();
+        item.classList.toggle('is-hidden',q&&!text.includes(q));
+    });
+    document.querySelectorAll('.fx-faq-cat').forEach(cat=>{
+        let visible=false;
+        let next=cat.nextElementSibling;
+        while(next&&next.classList.contains('fx-accordion')){
+            const items=next.querySelectorAll('.fx-acc-item:not(.is-hidden)');
+            if(items.length>0)visible=true;
+            next=next.nextElementSibling;
+        }
+        cat.classList.toggle('is-hidden',q&&!visible);
+    });
+});
+// Scroll progress
+const fv2Prog=document.getElementById('fv2-progress');
+// Lightbox
+const fxLb=document.getElementById('fx-lightbox'),fxLbImg=document.getElementById('fx-lightbox-img');
+document.querySelectorAll('img[data-lightbox]').forEach(img=>{
+    img.addEventListener('click',()=>{
+        fxLbImg.src=img.src;
+        fxLb.classList.add('is-active');
+        document.body.style.overflow='hidden';
+    });
+});
+fxLb?.querySelectorAll('[data-close]').forEach(el=>el.addEventListener('click',()=>{
+    fxLb.classList.remove('is-active');
+    document.body.style.overflow='';
+}));
+document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&fxLb?.classList.contains('is-active')){
+        fxLb.classList.remove('is-active');
+        document.body.style.overflow='';
+    }
+});
+window.addEventListener('scroll',()=>{
+    const h=document.documentElement.scrollHeight-window.innerHeight;
+    fv2Prog.style.width=(window.scrollY/h*100)+'%';
+    // Scroll-spy
+    const sections=document.querySelectorAll('section[id]');
+    let cur='';
+    sections.forEach(s=>{if(window.scrollY>=s.offsetTop-120)cur=s.id});
+    document.querySelectorAll('.fv2-nav-link[href^="#"]').forEach(l=>{
+        l.classList.toggle('is-active',l.getAttribute('href')==='#'+cur);
+    });
+});
+// === Animated counters ===
+function animateCounter(el){
+    const target=parseFloat(el.dataset.counter||'0');
+    const prefix=el.dataset.prefix||'';
+    const suffix=el.dataset.suffix||'';
+    const div=parseFloat(el.dataset.divider||'1');
+    const dec=parseInt(el.dataset.decimals||'0');
+    const dur=1800;const start=performance.now();
+    function tick(now){
+        const p=Math.min((now-start)/dur,1);
+        const eased=1-Math.pow(1-p,3);
+        const val=target*eased/div;
+        if(dec>0){el.textContent=prefix+val.toFixed(dec)+suffix}
+        else{el.textContent=prefix+Math.round(val).toLocaleString('id-ID').replace(/,/g,'.')+suffix}
+        if(p<1)requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+}
+const counterObs=new IntersectionObserver(es=>es.forEach(e=>{
+    if(e.isIntersecting){animateCounter(e.target);counterObs.unobserve(e.target)}
+}),{threshold:.3});
+document.querySelectorAll('[data-counter]').forEach(el=>counterObs.observe(el));
+// === Stat bar fill ===
+const barObs=new IntersectionObserver(es=>es.forEach(e=>{
+    if(e.isIntersecting){e.target.style.width=e.target.dataset.fill;barObs.unobserve(e.target)}
+}),{threshold:.3});
+document.querySelectorAll('.fx-stat-bar-fill').forEach(el=>barObs.observe(el));
+// === 3D Tilt cards ===
+document.querySelectorAll('[data-tilt-card]').forEach(card=>{
+    card.addEventListener('mousemove',e=>{
+        const r=card.getBoundingClientRect();
+        const x=(e.clientX-r.left)/r.width-0.5;
+        const y=(e.clientY-r.top)/r.height-0.5;
+        card.style.transform=`perspective(800px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateZ(0)`;
+        const glow=card.querySelector('.fx-hc-glow');
+        if(glow){glow.style.setProperty('--gx',(e.clientX-r.left)+'px');glow.style.setProperty('--gy',(e.clientY-r.top)+'px')}
+    });
+    card.addEventListener('mouseleave',()=>{card.style.transform='perspective(800px) rotateY(0) rotateX(0)'});
+});
+// === Magnetic buttons ===
+document.querySelectorAll('.fx-magnetic').forEach(btn=>{
+    btn.addEventListener('mousemove',e=>{
+        const r=btn.getBoundingClientRect();
+        const x=(e.clientX-r.left-r.width/2)*0.25;
+        const y=(e.clientY-r.top-r.height/2)*0.25;
+        btn.style.transform=`translate(${x}px,${y}px)`;
+    });
+    btn.addEventListener('mouseleave',()=>{btn.style.transform=''});
+});
+// === Glow follow cursor ===
+document.querySelectorAll('[data-glow]').forEach(card=>{
+    const glow=document.createElement('div');
+    glow.className='fx-card-glow';
+    glow.style.cssText='position:absolute;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(59,111,237,.06),transparent 70%);pointer-events:none;left:50%;top:50%;transform:translate(-50%,-50%);opacity:0;transition:opacity .3s;z-index:0';
+    card.style.position='relative';
+    card.appendChild(glow);
+    card.addEventListener('mousemove',e=>{
+        const r=card.getBoundingClientRect();
+        glow.style.left=(e.clientX-r.left)+'px';
+        glow.style.top=(e.clientY-r.top)+'px';
+        glow.style.opacity='1';
+    });
+    card.addEventListener('mouseleave',()=>glow.style.opacity='0');
+ });
+// === FAQ Accordion ===
+document.querySelectorAll('.fx-acc-q').forEach(q=>{
+    q.addEventListener('click',()=>{
+        const item=q.closest('.fx-acc-item');
+        const ans=item.querySelector('.fx-acc-a');
+        const isOpen=item.classList.contains('is-open');
+        document.querySelectorAll('.fx-acc-item').forEach(i=>{
+            i.classList.remove('is-open');
+            i.querySelector('.fx-acc-a').style.maxHeight='0';
+        });
+        if(!isOpen){
+            item.classList.add('is-open');
+            ans.style.maxHeight=ans.scrollHeight+'px';
+        }
+    });
+});
+</script>
+<script>
+// === Interaksi tambahan landing v2 ===
+// Semua efek di bawah ini dimatikan kalau user minta reduced motion.
+(function(){
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // 0) Typewriter di headline hero — kata terakhir berganti-ganti
+    const typeEl = document.querySelector('.fx-type');
+    if(typeEl && !reduced){
+        const words = (typeEl.dataset.words || '').split('|').filter(Boolean);
+        if(words.length > 1){
+            let w = 0, c = words[0].length, deleting = false;
+            (function tick(){
+                const word = words[w];
+                typeEl.textContent = word.slice(0, c);
+                let wait = deleting ? 55 : 110;
+                if(!deleting && c === word.length){ wait = 1600; deleting = true; }
+                else if(deleting && c === 0){ deleting = false; w = (w + 1) % words.length; wait = 260; }
+                else { c += deleting ? -1 : 1; }
+                setTimeout(tick, wait);
+            })();
+        }
+    }
+
+    // 1) Stagger reveal — kartu dalam satu grid muncul berurutan, bukan serempak
+    if(!reduced){
+        ['.fx-appfeat-grid','.fx-produk-grid','.fx-eco-grid','.fx-feat-bento','.fx-stats-grid','.fx-video-grid','.fx-timeline','.fx-accordion'].forEach(sel=>{
+            document.querySelectorAll(sel).forEach(grid=>{
+                Array.from(grid.children).forEach((child,i)=>{
+                    child.style.transitionDelay = Math.min(i,8)*110 + 'ms';
+                });
+            });
+        });
+        // item grid yang belum punya .fx-reveal ikut dianimasikan juga.
+        // Kartu mitra sengaja dikecualikan: duplikatnya di luar viewport (marquee
+        // overflow:hidden) tidak akan pernah men-trigger observer -> logo tak muncul.
+        document.querySelectorAll('.fx-appfeat-item').forEach(el=>{
+            if(!el.classList.contains('fx-reveal')) el.classList.add('fx-reveal');
+        });
+        const stagObs = new IntersectionObserver(es=>es.forEach(e=>{
+            if(e.isIntersecting){ e.target.classList.add('is-revealed'); stagObs.unobserve(e.target); }
+        }),{threshold:.15});
+        document.querySelectorAll('.fx-reveal:not(.is-revealed)').forEach(el=>stagObs.observe(el));
+    }
+
+    // 2) Hero: parallax orb + spotlight yang mengikuti kursor
+    const orbs = document.querySelectorAll('.fx-orb');
+    const hero = document.querySelector('.fx-hero');
+    if(!reduced && hero){
+        const spot = document.createElement('div');
+        spot.className = 'fx-hero-spot';
+        hero.appendChild(spot);
+
+        let mx=0,my=0,px=0,py=0,sy=0,raf=null;
+        const depth=[0.12,-0.09,0.06];
+        function apply(){
+            orbs.forEach((o,i)=>{
+                const d=depth[i]||0.08;
+                o.style.transform = 'translate3d('+(mx*d*180)+'px,'+((my*d*180)+(sy*d*120))+'px,0)';
+            });
+            spot.style.setProperty('--sx', px+'px');
+            spot.style.setProperty('--sy', py+'px');
+            raf=null;
+        }
+        function queue(){ if(!raf) raf=requestAnimationFrame(apply); }
+        hero.addEventListener('mousemove',e=>{
+            const r=hero.getBoundingClientRect();
+            px=e.clientX-r.left; py=e.clientY-r.top;
+            mx=px/r.width-0.5; my=py/r.height-0.5;
+            spot.style.opacity='1';
+            queue();
+        });
+        hero.addEventListener('mouseleave',()=>{ mx=0; my=0; spot.style.opacity='0'; queue(); });
+        window.addEventListener('scroll',()=>{ sy=Math.min(window.scrollY/600,1); queue(); },{passive:true});
+    }
+
+    // 3) Timeline P2P — langkah aktif menyala + garis penghubung terisi saat scroll
+    const tlObs = new IntersectionObserver(es=>es.forEach(e=>{
+        e.target.classList.toggle('is-active', e.isIntersecting);
+    }),{threshold:.55});
+    document.querySelectorAll('.fx-tl-item').forEach(el=>tlObs.observe(el));
+
+    document.querySelectorAll('.fx-timeline').forEach(tl=>{
+        const line = tl.querySelector('.fx-timeline-line');
+        if(!line) return;
+        const fill = document.createElement('div');
+        fill.className = 'fx-timeline-fill';
+        line.appendChild(fill);
+        function update(){
+            const r = tl.getBoundingClientRect();
+            // 0 saat bagian atas timeline menyentuh 80% tinggi layar, 1 saat bawahnya lewat 40%
+            const start = window.innerHeight * 0.8;
+            const end   = window.innerHeight * 0.4;
+            const p = (start - r.top) / Math.max(r.height + (start - end), 1);
+            fill.style.setProperty('--p', Math.min(Math.max(p, 0), 1).toFixed(3));
+        }
+        window.addEventListener('scroll', update, {passive:true});
+        window.addEventListener('resize', update);
+        update();
+    });
+
+    // 4) Ripple saat tombol diklik
+    document.querySelectorAll('.fx-btn-primary, .fx-btn-outline, .fv2-btn').forEach(btn=>{
+        btn.addEventListener('click',e=>{
+            if(reduced) return;
+            const r=btn.getBoundingClientRect();
+            const s=Math.max(r.width,r.height);
+            const rip=document.createElement('span');
+            rip.className='fx-ripple';
+            rip.style.width=rip.style.height=s+'px';
+            rip.style.left=(e.clientX-r.left-s/2)+'px';
+            rip.style.top=(e.clientY-r.top-s/2)+'px';
+            if(getComputedStyle(btn).position==='static') btn.style.position='relative';
+            btn.style.overflow='hidden';
+            btn.appendChild(rip);
+            setTimeout(()=>rip.remove(),600);
+        });
+    });
+
+    // 5) Tombol kembali ke atas
+    const top=document.createElement('button');
+    top.className='fx-to-top';
+    top.type='button';
+    top.setAttribute('aria-label','Kembali ke atas');
+    top.innerHTML='<i class="fa fa-arrow-up"></i>';
+    top.addEventListener('click',()=>window.scrollTo({top:0,behavior:reduced?'auto':'smooth'}));
+    document.body.appendChild(top);
+    window.addEventListener('scroll',()=>{
+        top.classList.toggle('is-visible', window.scrollY>600);
+    },{passive:true});
+
+    // 6) Klik kartu kontak email/telepon -> salin ke clipboard
+    document.querySelectorAll('.fx-contact-card[href^="mailto:"], .fx-contact-card[href^="tel:"]').forEach(card=>{
+        card.addEventListener('click',e=>{
+            const val=card.getAttribute('href').replace(/^(mailto:|tel:)/,'');
+            if(!navigator.clipboard) return; // biarkan perilaku default (buka mail/dial)
+            e.preventDefault();
+            navigator.clipboard.writeText(val).then(()=>{
+                card.classList.add('is-copied');
+                setTimeout(()=>card.classList.remove('is-copied'),1600);
+            }).catch(()=>{ window.location.href=card.getAttribute('href'); });
+        });
+    });
+})();
+</script>
+<script>
+// === Login + OTP/MFA + reCAPTCHA (port dari halaman lama ke landing v2) ===
+document.addEventListener('DOMContentLoaded', function () {
+    const form = document.querySelector('#login-form');
+    if (!form) return;
+    const loginModal = document.getElementById('login-modal');
+    const stepLogin = form.querySelector('.step-login');
+    const stepOtp = form.querySelector('.step-otp');
+    const csrfToken = form.querySelector('input[name="_token"]').value;
+
+    if (window.fintagRenderRecaptcha) window.fintagRenderRecaptcha();
+
+    const showError = (sel, msg) => { const el = form.querySelector(sel); if (el) el.innerHTML = msg ? '<div class="fx-alert fx-alert-error">' + msg + '</div>' : ''; };
+    const showSuccess = (sel, msg) => { const el = form.querySelector(sel); if (el) el.innerHTML = msg ? '<div class="fx-alert fx-alert-success">' + msg + '</div>' : ''; };
+    const toLogin = () => { stepLogin.style.display = 'block'; stepOtp.style.display = 'none'; };
+    const toOtp = () => { stepLogin.style.display = 'none'; stepOtp.style.display = 'block'; };
+
+    // buka modal login + langsung ke OTP kalau ada mfa_token di URL
+    const urlMfa = new URLSearchParams(window.location.search).get('mfa_token');
+    if (urlMfa) { loginModal && loginModal.classList.add('is-active'); document.body.style.overflow = 'hidden'; form.querySelector('.mfa_token').value = urlMfa; toOtp(); }
+
+    // tiap kali modal login dibuka: reset ke step login + render ulang recaptcha
+    document.querySelectorAll('[data-modal="login-modal"]').forEach(b => b.addEventListener('click', () => {
+        setTimeout(() => { if (window.fintagRenderRecaptcha) window.fintagRenderRecaptcha(); }, 100);
+        if (!urlMfa) { toLogin(); form.querySelector('.mfa_token').value = ''; }
+    }));
+
+    // input OTP dipecah per digit
+    const digits = form.querySelectorAll('.otp-digit');
+    const hidden = form.querySelector('.otp-hidden');
+    digits.forEach((input, idx) => {
+        input.addEventListener('input', () => { input.value = input.value.replace(/\D/g, ''); if (input.value && idx < digits.length - 1) digits[idx + 1].focus(); hidden.value = Array.from(digits).map(d => d.value).join(''); });
+        input.addEventListener('keydown', e => { if (e.key === 'Backspace' && !input.value && idx > 0) digits[idx - 1].focus(); });
+        input.addEventListener('paste', e => { e.preventDefault(); const p = (e.clipboardData || window.clipboardData).getData('text').replace(/\D/g, ''); digits.forEach((d, i) => d.value = p[i] || ''); hidden.value = Array.from(digits).map(d => d.value).join(''); });
+    });
+
+    if (!form.dataset.listenerAttached) {
+        form.dataset.listenerAttached = 'true';
+        form.addEventListener('submit', async function (e) {
+            e.preventDefault(); e.stopPropagation();
+            const formData = new FormData(form);
+            if (stepLogin.style.display !== 'none') {
+                try {
+                    $('.btn-login').addClass('is-loading');
+                    const res = await fetch("https://fintag.id/login", { method: 'POST', body: formData, headers: { 'X-Requested-With': 'XMLHttpRequest', 'X-CSRF-TOKEN': csrfToken } });
+                    const data = await res.json();
+                    if (res.ok) { toOtp(); form.querySelector('.mfa_token').value = data.mfa_token; showError('.login-error', ''); }
+                    else { showError('.login-error', data.message || 'Login gagal'); if (typeof grecaptcha !== 'undefined') grecaptcha.reset(); }
+                } catch (err) { showError('.login-error', 'Terjadi kesalahan jaringan'); if (typeof grecaptcha !== 'undefined') grecaptcha.reset(); }
+                finally { $('.btn-login').removeClass('is-loading'); }
+            } else {
+                try {
+                    $('.btn-verify-otp').addClass('is-loading');
+                    const res = await fetch("https://fintag.id/verify-login", { method: 'POST', body: formData, headers: { 'X-Requested-With': 'XMLHttpRequest', 'X-CSRF-TOKEN': csrfToken }, redirect: 'follow' });
+                    if (res.redirected) { window.location.href = res.url; return; }
+                    const data = await res.json();
+                    if (res.ok) window.location.href = '/dashboard';
+                    else showError('.otp-error', data.message || 'OTP salah');
+                } catch (err) { showError('.otp-error', 'Terjadi kesalahan jaringan'); }
+                finally { $('.btn-verify-otp').removeClass('is-loading'); }
+            }
+        });
+    }
+
+    // kirim ulang OTP
+    $(document).on('click', '.btn-resend-otp, .resend-otp-btn', async function () {
+        const button = $(this); button.addClass('is-loading');
+        const mfaToken = form.querySelector('.mfa_token').value;
+        if (!mfaToken) { showError('.otp-error', 'Token MFA tidak ditemukan'); button.removeClass('is-loading'); return; }
+        try {
+            const fd = new FormData(); fd.append('mfa_token', mfaToken);
+            const res = await fetch("https://fintag.id/resend-login", { method: 'POST', body: fd, headers: { 'X-Requested-With': 'XMLHttpRequest', 'X-CSRF-TOKEN': csrfToken } });
+            const data = await res.json();
+            if (res.ok) { form.querySelector('.mfa_token').value = data.mfa_token; $('.otp-digit').val(''); form.querySelector('.otp-hidden').value = ''; showSuccess('.otp-error', 'OTP berhasil dikirim ulang ke email Anda.'); }
+            else { showError('.otp-error', data.message || 'Gagal mengirim ulang OTP'); if (data.message == 'Token tidak valid atau sudah kadaluarsa') toLogin(); }
+        } catch (err) { showError('.otp-error', 'Terjadi kesalahan jaringan'); }
+        finally { button.removeClass('is-loading'); }
+    });
+});
+</script>
+<script src="https://www.google.com/recaptcha/api.js?onload=fintagRecaptchaOnload&render=explicit" async defer></script>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+(function () {
+    var s1 = document.createElement("script"),
+        s0 = document.getElementsByTagName("script")[0];
+    s1.async = true;
+    s1.src = 'https://embed.tawk.to/5ffeb10ba9a34e36b96be454/1erte770a';
+    s1.charset = 'UTF-8';
+    s1.setAttribute('crossorigin', '*');
+    s0.parentNode.insertBefore(s1, s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body>
+</html>

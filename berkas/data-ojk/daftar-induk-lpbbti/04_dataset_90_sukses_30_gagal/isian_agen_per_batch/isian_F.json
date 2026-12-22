@@ -1,0 +1,722 @@
+{
+  "batch": "F",
+  "entitas": [
+    {
+      "kode": "G009",
+      "nama_pt": "PT Berkah Finteck Syariah",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Slogan halaman depan situs: membangun kesejahteraan ekonomi umat.",
+          "kutipan": "Bersama Membangun Kesejahteraan Ekonomi Ummat",
+          "berkas": "G009_pt_berkah_finteck_syariah.txt",
+          "url": "https://web.archive.org/web/20210925144100/https://finteksyariah.co.id/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Jenis usaha syariah.",
+          "kutipan": "Jenis usaha: syariah",
+          "berkas": "G009_pt_berkah_finteck_syariah.txt",
+          "url": "https://web.archive.org/web/20210925144100/https://finteksyariah.co.id/"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Sumber sangat tipis: hanya judul halaman depan (arsip 2019 dan 2021) dan satu tambahan. Halaman lain pada domain di arsip Wayback sudah berisi konten lain yang bukan milik penyelenggara, sehingga diabaikan."
+    },
+    {
+      "kode": "G010",
+      "nama_pt": "PT Dana Aguna Nusantara",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Danamart adalah platform P2P lending yang mempertemukan pendana dan peminjam dalam satu platform pembiayaan yang berfokus pada produk berdampak sosial tinggi.",
+          "kutipan": "Danamart adalah platform P2P yang mempertemukan pendana dan peminjam dalam satu platform pembiayaan yang berfokus untuk produk-produk dengan dampak sosial tinggi.",
+          "berkas": "G010_pt_dana_aguna_nusantara.txt",
+          "url": "https://web.archive.org/web/20210613173101/https://danamart.id/"
+        },
+        "segmen": {
+          "isi": "Pelajar Indonesia, dengan pembiayaan pendidikan melalui DanaStudi.",
+          "kutipan": "Danamart menyediakan solusi pembiayaan pendidikan bagi pelajar Indonesia melalui produk DanaStudi.",
+          "berkas": "G010_pt_dana_aguna_nusantara.txt",
+          "url": "https://web.archive.org/web/20210613173101/https://danamart.id/"
+        },
+        "produk": {
+          "isi": "Produk DanaInstan untuk pinjaman karyawan melalui kerjasama korporasi.",
+          "kutipan": "Melalui kerjasama korporasi, Danamart menyediakan solusi pinjaman bagi karyawan untuk pemenuhan kebutuhan mendesak melalui produk DanaInstan.",
+          "berkas": "G010_pt_dana_aguna_nusantara.txt",
+          "url": "https://web.archive.org/web/20210613173101/https://danamart.id/"
+        },
+        "layanan": {
+          "isi": "Proses pinjaman tanpa agunan; agunan tambahan dapat menurunkan bunga pinjaman.",
+          "kutipan": "The loan process does not require collateral, but if you want to add collateral, it can reduce loan interest rates.",
+          "berkas": "G010_pt_dana_aguna_nusantara.txt",
+          "url": "https://web.archive.org/web/20210613173101/https://danamart.id/"
+        },
+        "saluran": {
+          "isi": "Aplikasi DANAMART.",
+          "kutipan": "Aplikasi: DANAMART",
+          "berkas": "G010_pt_dana_aguna_nusantara.txt",
+          "url": "https://web.archive.org/web/20210613173101/https://danamart.id/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Pembiayaan produktif untuk usaha kecil dan menengah dengan jaminan invoice dan pengadaan barang.",
+          "kutipan": "Demi membantu perekonomian usaha kecil dan menengah, Danamart memberikan solusi pembiayaan dengan jaminan invoice dan pengadaan barang melalui DanaProduktif.",
+          "berkas": "G010_pt_dana_aguna_nusantara.txt",
+          "url": "https://web.archive.org/web/20210613173101/https://danamart.id/"
+        },
+        "pendapatan": {
+          "isi": "Peminjam membayar bunga bulanan yang diterima pemberi pinjaman.",
+          "kutipan": "The borrower pays monthly interest payments and lenders receive interest.",
+          "berkas": "G010_pt_dana_aguna_nusantara.txt",
+          "url": "https://web.archive.org/web/20210613173101/https://danamart.id/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Tenor pinjaman hingga 6 bulan; plafon tidak tercantum dalam kutipan.",
+          "kutipan": "Loan Tenor Up to 6 Months",
+          "berkas": "G010_pt_dana_aguna_nusantara.txt",
+          "url": "https://web.archive.org/web/20210613173101/https://danamart.id/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Penilaian kredit ketat (credit scoring) sebelum pinjaman ditawarkan kepada pemberi pinjaman.",
+          "kutipan": "Danamart will only post loans that have passed a rigorous credit scoring selection.",
+          "berkas": "G010_pt_dana_aguna_nusantara.txt",
+          "url": "https://web.archive.org/web/20210613173101/https://danamart.id/"
+        },
+        "rencana_data": {
+          "isi": "Pengumpulan, penyimpanan, dan penggunaan informasi pengguna didasarkan pada persetujuan pengguna saat data dikirim.",
+          "kutipan": "When the User submits User Information, it will be considered as the User's approval for the collection, storage, use and / or disclosure of information by the Operator.",
+          "berkas": "G010__app_kebijakan_privasi.txt",
+          "url": "https://web.archive.org/web/20200805192414/https://danamart.id/app/kebijakan_privasi"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "wilayah",
+        "biaya",
+        "rencana_sdm"
+      ],
+      "catatan": "Halaman blog pada arsip (saham dan securities crowdfunding) tidak menyebut perusahaan ini sehingga tidak dipakai. Tenor tercantum, plafon per pinjaman hanya tampak sebagai daftar nominal tanpa kutipan utuh. Biaya platform tidak tercantum dalam sumber."
+    },
+    {
+      "kode": "G011",
+      "nama_pt": "PT BBX Digital Teknologi",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "BBX Fintech adalah perusahaan peer to peer fintech lending yang menghubungkan pemberi dan penerima pinjaman dalam platform online.",
+          "kutipan": "BBX Fintech adalah perusahaan Peer to Peer Fintech Lending Indonesia, menghubungkan Pemberi Pinjaman dan Penerima Pinjaman dalam sebuah platform online untuk saling memenuhi kebutuhan finansial.",
+          "berkas": "G011__mobile_aboutus.txt",
+          "url": "https://web.archive.org/web/20211206092821/https://bbxfintech.co.id/mobile/aboutus"
+        },
+        "segmen": {
+          "isi": "Peminjam dengan berbagai kebutuhan; jenis pinjaman tidak dibatasi.",
+          "kutipan": "Jenis Pinjaman Tidak Dibatasi Untuk Segala Macam Kebutuhan Anda",
+          "berkas": "G011_pt_bbx_digital_teknologi.txt",
+          "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/"
+        },
+        "produk": {
+          "isi": "Produk pinjaman modal kerja (produktif) dari BBX Fintech.",
+          "kutipan": "Pinjaman Modal Kerja (Produktif)",
+          "berkas": "G011_pt_bbx_digital_teknologi.txt",
+          "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/"
+        },
+        "layanan": {
+          "isi": "Layanan tersedia melalui aplikasi BBX Fintech Mobile.",
+          "kutipan": "Dapatkan Aplikasi BBX Fintech Mobile",
+          "berkas": "G011_pt_bbx_digital_teknologi.txt",
+          "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/"
+        },
+        "saluran": {
+          "isi": "Kanal layanan pelanggan melalui WhatsApp.",
+          "kutipan": "Whatsapp: 081-806-762-762",
+          "berkas": "G011_pt_bbx_digital_teknologi.txt",
+          "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/"
+        },
+        "pendapatan": {
+          "isi": "Peminjam membayar bunga pinjaman dan provisi yang disebut rendah.",
+          "kutipan": "Bunga Pinjaman Dan Provisi Yang Rendah",
+          "berkas": "G011_pt_bbx_digital_teknologi.txt",
+          "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Dana pemberi pinjaman diasuransikan dan data peminjam diverifikasi.",
+          "kutipan": "Dana aman karena diasuransikan, serta ada verifikasi data peminjam yang akurat& tepat.",
+          "berkas": "G011_pt_bbx_digital_teknologi.txt",
+          "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/"
+        },
+        "rencana_data": {
+          "isi": "Informasi pribadi disimpan secara aman dengan fitur keamanan online.",
+          "kutipan": "Informasi pribadi Anda akan kami simpan secara aman, dilindungi oleh fitur keamanan online terbaik sesuai dengan yang ada di Privacy Policy kami.",
+          "berkas": "G011_pt_bbx_digital_teknologi.txt",
+          "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/"
+        },
+        "rencana_sdm": {
+          "isi": "Tim manajemen memuat Erick Gunawan, M.M. sebagai Presiden Direktur.",
+          "kutipan": "Erick Gunawan, M.M.\nPresiden Direktur",
+          "berkas": "G011_pt_bbx_digital_teknologi.txt",
+          "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "wilayah",
+        "jenis_pendanaan",
+        "biaya",
+        "tenor_dan_plafon"
+      ],
+      "catatan": "Sumber dari halaman depan arsip 2021 dan halaman about aplikasi seluler. Jenis pendanaan hanya tampak sebagai produk modal kerja, sehingga tidak dipastikan sebagai campuran. Tenor di simulasi (3 bulan) tidak diambil karena bukan kutipan utuh."
+    },
+    {
+      "kode": "G012",
+      "nama_pt": "PT Anantara Digital Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Layanan pinjam meminjam berbasis teknologi informasi yang menjembatani individu dan pelaku usaha dengan para pemodal.",
+          "kutipan": "Membantu menjembatani para individu dan pelaku usaha dalam memperoleh akses pinjaman dari para pemodal melalui layanan pinjam meminjam berbasis teknologi informasi yang dapat diakses dengan cepat, mudah dan terpercaya..",
+          "berkas": "G012__menu_page_about.txt",
+          "url": "https://web.archive.org/web/20190719130821/https://modalantara.id/menu/page/about"
+        },
+        "segmen": {
+          "isi": "Peminjam: individu dan pelaku usaha yang membutuhkan modal.",
+          "kutipan": "Membantu penyaluran modal dari para pemodal kepada para individu dan pelaku usaha yang membutuhkan modal melalui sistim berbasis teknologi informasi yang mudah, cepat dan terpercaya.",
+          "berkas": "G012__menu_page_about.txt",
+          "url": "https://web.archive.org/web/20190719130821/https://modalantara.id/menu/page/about"
+        },
+        "produk": {
+          "isi": "Tiga produk: Antara Gajian, Antara Talangan, dan Antara Panen.",
+          "kutipan": "Antara Gajian\nAntara Talangan\nAntara Panen",
+          "berkas": "G012__menu_page_general_terms_condition.txt",
+          "url": "https://web.archive.org/web/20200919065721/https://www.modalantara.id/menu/page/general_terms_condition"
+        },
+        "layanan": {
+          "isi": "Platform peer-to-peer lending sebagai marketplace yang mempertemukan peminjam dengan investor melalui website.",
+          "kutipan": "Modal Antara adalah platform peer-to- peer lending (P2PL) sebagai marketplace yang mempertemukan pihak yang membutuhkan pinjaman dengan para investor yang akan berinvestasi melalui website modalantara.id.",
+          "berkas": "G012__menu_page_faq.txt",
+          "url": "https://web.archive.org/web/20190719125827/https://modalantara.id/menu/page/faq"
+        },
+        "saluran": {
+          "isi": "Melalui website modalantara.id.",
+          "kutipan": "Modal Antara adalah platform peer-to- peer lending (P2PL) sebagai marketplace yang mempertemukan pihak yang membutuhkan pinjaman dengan para investor yang akan berinvestasi melalui website modalantara.id.",
+          "berkas": "G012__menu_page_faq.txt",
+          "url": "https://web.archive.org/web/20190719125827/https://modalantara.id/menu/page/faq"
+        },
+        "jenis_pendanaan": {
+          "isi": "Campuran: pinjaman untuk individu dan pelaku usaha.",
+          "kutipan": "Membantu penyaluran modal dari para pemodal kepada para individu dan pelaku usaha yang membutuhkan modal melalui sistim berbasis teknologi informasi yang mudah, cepat dan terpercaya.",
+          "berkas": "G012__menu_page_about.txt",
+          "url": "https://web.archive.org/web/20190719130821/https://modalantara.id/menu/page/about"
+        },
+        "pendapatan": {
+          "isi": "Peminjam membayar kembali pinjaman beserta margin keuntungan di akhir masa pinjaman.",
+          "kutipan": "Pembayaran kembali Pinjaman, dengan margin keuntungan, harus dilakukan secara langsung di akhir masa Pinjaman.",
+          "berkas": "G012__menu_page_general_terms_condition.txt",
+          "url": "https://web.archive.org/web/20200919065721/https://www.modalantara.id/menu/page/general_terms_condition"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Plafon pinjaman minimal Rp 500 ribu sampai Rp 50 juta per pemohon; tenor tidak tercantum.",
+          "kutipan": "Modal Antara akan memberikan pinjaman minimal Rp 500 ribu sampai dengan Rp 50 juta untuk setiap pemohon",
+          "berkas": "G012__menu_page_faq.txt",
+          "url": "https://web.archive.org/web/20190719125827/https://modalantara.id/menu/page/faq"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Saat peminjam gagal bayar, platform memberi peringatan dalam 7 hari kerja sejak tanggal gagal bayar.",
+          "kutipan": "Ketika Peminjam mengalami gagal bayar, PT. Anantara Digital Indonesia akan memberikan peringatan tidak dilakukan pembayaran kepada Peminjam dalam jangka waktu 7 (tujuh) Hari Kerja sejak tanggal gagal bayar.",
+          "berkas": "G012__menu_page_general_terms_condition.txt",
+          "url": "https://web.archive.org/web/20200919065721/https://www.modalantara.id/menu/page/general_terms_condition"
+        },
+        "rencana_data": {
+          "isi": "Komitmen menjaga dan melindungi informasi pribadi pengguna.",
+          "kutipan": "Kebijakan Privasi merupakan bentuk komitmen dari PT. Anantara Digital Indonesia untuk menjaga, menghargai dan melindungi setiap informasi pribadi dari pengguna Situs Web dan Layanan Kami.",
+          "berkas": "G012__menu_page_kebijakan_privasi.txt",
+          "url": "https://web.archive.org/web/20200812173510/https://www.modalantara.id/menu/page/kebijakan_privasi"
+        },
+        "rencana_sdm": {
+          "isi": "Direktur Krisna Sudiro berpengalaman di bidang teknologi informasi lebih dari 20 tahun.",
+          "kutipan": "Krisna Sudiro memiliki gelar Sarjana Ekonomi dari Universitas Trisakti dan Master Business of Art dalam bidang e-Commerce dari National University, San Diego, California, Amerika Serikat, dan berpengalaman dalam bidang teknologi informasi lebih dari 20 tahun.",
+          "berkas": "G012__menu_page_about.txt",
+          "url": "https://web.archive.org/web/20190719130821/https://modalantara.id/menu/page/about"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "wilayah",
+        "biaya"
+      ],
+      "catatan": "Daftar halaman pada arsip 2019 hingga 2020. Biaya yang dibebankan ke peminjam (denda, biaya penagihan) hanya tercantum sebagai kewajiban peminjam, dan biaya perusahaan tidak tercantum."
+    },
+    {
+      "kode": "G013",
+      "nama_pt": "PT Perlu Fintech Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "iTernak membantu peternak sapi rakyat yang memiliki kandang atau lahan untuk diberdayakan melalui pendanaan dari pemberi pinjaman.",
+          "kutipan": "iTernak adalah sebuah platform yang membantu peternak sapi rakyat yang memiliki kandang ternakatau lahan yang belum optimal",
+          "berkas": "G013__faq.txt",
+          "url": "https://web.archive.org/web/20210802194003/https://iternak.id/faq"
+        },
+        "segmen": {
+          "isi": "Mitra peternak sapi rakyat yang dipertemukan dengan pendana melalui teknologi finansial.",
+          "kutipan": "Peer-To-Peer Lending adalah sistem yang mempertemukan Mitra Peternak dengan Pendana (Pemberi Pinjaman) melalui sebuah teknologi finansial.",
+          "berkas": "G013__faq.txt",
+          "url": "https://web.archive.org/web/20210802194003/https://iternak.id/faq"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Peminjam saat ini adalah peternak sapi rakyat yang memiliki kandang.",
+          "kutipan": "Saat ini Peminjam adalah peternak sapi rakyat yang memiliki kandang untuk menghasilkan produk peternakan berkualitas tinggi",
+          "berkas": "G013__faq.txt",
+          "url": "https://web.archive.org/web/20210802194003/https://iternak.id/faq"
+        },
+        "produk": {
+          "isi": "Pembiayaan dua jenis sapi: sapi lokal dan sapi Australia.",
+          "kutipan": "Kami menyediakan 2 jenis sapi, yaitu Sapi Lokal dan Sapi Australia.",
+          "berkas": "G013_pt_perlu_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210801145103/https://iternak.id/"
+        },
+        "layanan": {
+          "isi": "Pendana membiayai sapi dan memperoleh keuntungan ketika ternak dijual.",
+          "kutipan": "Anda mendapat keuntungan ketika ternak dijual untuk diolah menjadi daging sapi.",
+          "berkas": "G013_pt_perlu_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210801145103/https://iternak.id/"
+        },
+        "saluran": {
+          "isi": "Pendanaan ditransfer melalui Virtual Account.",
+          "kutipan": "Transfer dana dengan menggunakan Virtual Account.",
+          "berkas": "G013_pt_perlu_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210801145103/https://iternak.id/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Pembiayaan produktif untuk peternak sapi rakyat.",
+          "kutipan": "Saat ini Peminjam adalah peternak sapi rakyat yang memiliki kandang untuk menghasilkan produk peternakan berkualitas tinggi",
+          "berkas": "G013__faq.txt",
+          "url": "https://web.archive.org/web/20210802194003/https://iternak.id/faq"
+        },
+        "pendapatan": {
+          "isi": "Biaya provisi 3% untuk setiap transaksi pinjaman.",
+          "kutipan": "Biaya Provisi : 3%",
+          "berkas": "G013__faq.txt",
+          "url": "https://web.archive.org/web/20210802194003/https://iternak.id/faq"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Masa beternak 115 hari.",
+          "kutipan": "Masa Beternak\n115 Hari",
+          "berkas": "G013__pembiayaan.txt",
+          "url": "https://web.archive.org/web/20210802174857/https://iternak.id/pembiayaan"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Setiap ekor sapi diasuransikan (AUTS dengan JASINDO) atas nama pemberi pinjaman untuk risiko finansial.",
+          "kutipan": "Kami memberikan asuransi berupa Asuransi Usaha Ternak Sapi (AUTS) dengan JASINDO : Setiap Ekor Ternak Sapi diasuransikan dengan Polis atas nama Pemberi Pinjaman",
+          "berkas": "G013__faq.txt",
+          "url": "https://web.archive.org/web/20210802194003/https://iternak.id/faq"
+        },
+        "rencana_data": {
+          "isi": "iTernak berkomitmen tidak memperjualbelikan data pribadi pengguna kepada pihak mana pun.",
+          "kutipan": "iTernak berkomitmen untuk tidak memperjual-belikan Data Pribadi Anda kepada pihak manapun",
+          "berkas": "G013__page_kebijakan_privacy.txt",
+          "url": "https://web.archive.org/web/20210802174753/https://iternak.id/page/kebijakan-privacy"
+        },
+        "rencana_sdm": {
+          "isi": "Gusfionil, DVM menjabat Chief Executive Officer dalam jajaran direksi.",
+          "kutipan": "Gusfionil, DVM\nChief Executive Officer",
+          "berkas": "G013__about_us.txt",
+          "url": "https://web.archive.org/web/20210802194810/https://iternak.id/about-us"
+        }
+      },
+      "masih_kosong": [
+        "wilayah",
+        "biaya"
+      ],
+      "catatan": "Halaman beranda arsip 2021 dan halaman FAQ. Biaya administrasi (Rp 50.000 per ekor) dan bunga 12% p.a. ada di FAQ tetapi tidak dipakai sebagai isian pendapatan karena kutipan tunggal hanya mencakup provisi. Plafon per penawaran tidak tercantum dalam kutipan."
+    },
+    {
+      "kode": "G014",
+      "nama_pt": "PT Satrio Jaya Persada",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Tree+ adalah aplikasi layanan pinjam meminjam uang berbasis finansial teknologi.",
+          "kutipan": "Tree+ merupakan aplikasi layanan pinjam meminjam uang di Indonesia yang berbasis finansial teknologi.",
+          "berkas": "G014__contact_html.txt",
+          "url": "https://web.archive.org/web/20190902183812/http://www.treeplus.id:80/contact.html"
+        },
+        "segmen": {
+          "isi": "Calon peminjam perseorangan cukup menyiapkan KTP untuk mengajukan pinjaman.",
+          "kutipan": "Hanya butuh KTP untuk mengajukan pinjaman.",
+          "berkas": "G014__contact_html.txt",
+          "url": "https://web.archive.org/web/20190902183812/http://www.treeplus.id:80/contact.html"
+        },
+        "layanan": {
+          "isi": "Pinjaman tanpa agunan yang cepat bagi peminjam.",
+          "kutipan": "Kami hadir menjadi solusi keuangan yang tepat bagi kamu yang membutuhkan pinjaman tanpa agunan yang cepat.",
+          "berkas": "G014__contact_html.txt",
+          "url": "https://web.archive.org/web/20190902183812/http://www.treeplus.id:80/contact.html"
+        },
+        "jenis_pendanaan": {
+          "isi": "Pinjaman untuk perseorangan dengan KTP.",
+          "kutipan": "Hanya butuh KTP untuk mengajukan pinjaman.",
+          "berkas": "G014__contact_html.txt",
+          "url": "https://web.archive.org/web/20190902183812/http://www.treeplus.id:80/contact.html"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko gagal bayar ditanggung pemberi pinjaman, bukan lembaga negara.",
+          "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+          "berkas": "G014__contact_html.txt",
+          "url": "https://web.archive.org/web/20190902183812/http://www.treeplus.id:80/contact.html"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "produk",
+        "saluran",
+        "wilayah",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Halaman 2021 pada domain adalah blog berita aplikasi dan game, bukan konten usaha, sehingga tidak dipakai. Isian diambil dari halaman contact arsip 2019. Halaman privacy yang ada adalah templat blog, juga tidak dipakai."
+    },
+    {
+      "kode": "G015",
+      "nama_pt": "PT PAM Finansial Teknologi",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Kontanku memberikan solusi pinjaman untuk pengembangan usaha dan kelancaran arus kas bisnis.",
+          "kutipan": "Kontanku memberikan solusi pinjaman untuk pengembangan usaha dan kelancaran arus kas bisnis Anda",
+          "berkas": "G015_pt_pam_finansial_teknologi.txt",
+          "url": "https://web.archive.org/web/20210729045049/https://kontanku.id/"
+        },
+        "segmen": {
+          "isi": "Pelaku UMKM.",
+          "kutipan": "Pinjaman UMKM",
+          "berkas": "G015_pt_pam_finansial_teknologi.txt",
+          "url": "https://web.archive.org/web/20210729045049/https://kontanku.id/"
+        },
+        "produk": {
+          "isi": "Produk Pinjaman UMKM.",
+          "kutipan": "Pinjaman UMKM",
+          "berkas": "G015_pt_pam_finansial_teknologi.txt",
+          "url": "https://web.archive.org/web/20210729045049/https://kontanku.id/"
+        },
+        "layanan": {
+          "isi": "Pengajuan dan proses dilakukan online melalui aplikasi Kontanku di smartphone.",
+          "kutipan": "Seluruh proses dapat dilakukan melalui aplikasi kontanku yang dapat diakses melalui smartphone anda.",
+          "berkas": "G015_pt_pam_finansial_teknologi.txt",
+          "url": "https://web.archive.org/web/20210729045049/https://kontanku.id/"
+        },
+        "saluran": {
+          "isi": "Aplikasi tersedia 24 jam sehari.",
+          "kutipan": "Aplikasi kami tersedia 24 jam sehari dan dapat diakses dimana saja.",
+          "berkas": "G015_pt_pam_finansial_teknologi.txt",
+          "url": "https://web.archive.org/web/20210729045049/https://kontanku.id/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Pembiayaan produktif untuk UMKM.",
+          "kutipan": "Pinjaman UMKM",
+          "berkas": "G015_pt_pam_finansial_teknologi.txt",
+          "url": "https://web.archive.org/web/20210729045049/https://kontanku.id/"
+        },
+        "pendapatan": {
+          "isi": "Bunga pinjaman disesuaikan dengan credit risk rating; penyelenggara memperoleh komisi 1%.",
+          "kutipan": "Tingkat suku bunga disesuaikan dengan hasil credit risk rating sheet dengan komisi sebesar 1% untuk penyelenggara",
+          "berkas": "G015_pt_pam_finansial_teknologi.txt",
+          "url": "https://web.archive.org/web/20210729045049/https://kontanku.id/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Rentang pendanaan sampai Rp 2.000.000.000 pada simulasi.",
+          "kutipan": "Rp. 2,000,000,000",
+          "berkas": "G015_pt_pam_finansial_teknologi.txt",
+          "url": "https://web.archive.org/web/20210729045049/https://kontanku.id/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Penilaian risiko kredit memakai credit risk rating sheet untuk tiap peminjam.",
+          "kutipan": "berdasarkan hasil dari credit risk rating sheet masing-masing Peminjam.",
+          "berkas": "G015_pt_pam_finansial_teknologi.txt",
+          "url": "https://web.archive.org/web/20210729045049/https://kontanku.id/"
+        },
+        "rencana_data": {
+          "isi": "Melindungi kerahasiaan dan keamanan seluruh data pribadi pengguna.",
+          "kutipan": "1. Melindungi Kerahasiaan dan keamanan Informasi seluruh data pribadi pengguna",
+          "berkas": "G015__about_us.txt",
+          "url": "https://web.archive.org/web/20210729054348/https://kontanku.id/about-us"
+        },
+        "rencana_sdm": {
+          "isi": "Christoper Sumasto menjabat Komisaris Utama di Kontanku.",
+          "kutipan": "Sebagai Komisaris Utama di Kontanku, Christoper Sumasto memiliki sebuah",
+          "berkas": "G015__about_us.txt",
+          "url": "https://web.archive.org/web/20210729054348/https://kontanku.id/about-us"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "wilayah",
+        "biaya"
+      ],
+      "catatan": "Halaman blog pada arsip berisi artikel umum (puasa, literasi investasi) yang tidak menjelaskan usaha ini, sehingga dilewati. Suku bunga per bulan 3,0% sampai 5,0% tercantum di simulasi dan tidak dimasukkan ke isian karena kutipan tunggal hanya mencakup komisi. Tenor tidak tercantum."
+    },
+    {
+      "kode": "G016",
+      "nama_pt": "PT Newline Fintech Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Prosperitree menyediakan layanan keuangan berbasis teknologi untuk memenuhi kebutuhan pengguna.",
+          "kutipan": "Prosperitree menyediakan layanan keuangan berbasis teknologi untuk memenuhi kebutuhan anda.",
+          "berkas": "G016_pt_newline_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/"
+        },
+        "segmen": {
+          "isi": "Konsumen yang membutuhkan pinjaman cepat untuk berbagai keperluan.",
+          "kutipan": "Kami selalu berkomitmen untuk memberikan pelayanan yang terbaik bagi para konsumen yang membutuhkan pinjaman cepat untuk berbagai keperluan.",
+          "berkas": "G016__tentang_html.txt",
+          "url": "https://web.archive.org/web/20210304022004/http://www.prosperitree.co.id/tentang.html"
+        },
+        "produk": {
+          "isi": "Produk Pinjaman Cepat: proses lima menit dan pencairan dua puluh menit.",
+          "kutipan": "Lima menit pengoperasian, Duapuluh menit pencairan pinjaman.",
+          "berkas": "G016__pinjaman_html.txt",
+          "url": "https://web.archive.org/web/20210304034659/http://www.prosperitree.co.id/pinjaman.html"
+        },
+        "layanan": {
+          "isi": "Pengajuan dilakukan lewat aplikasi di Google Play Store tanpa datang langsung ke tempat.",
+          "kutipan": "cukup dengan mendownload aplikasinya di google play store, anda bisa memperoleh dana dengan mudah.",
+          "berkas": "G016_pt_newline_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/"
+        },
+        "saluran": {
+          "isi": "Layanan pelanggan lewat telepon 021-40000-797 pada jam kerja.",
+          "kutipan": "Customer Service :\n021-40000-797",
+          "berkas": "G016_pt_newline_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/"
+        },
+        "jenis_pendanaan": {
+          "isi": "Konsumen yang membutuhkan pinjaman cepat.",
+          "kutipan": "Kami selalu berkomitmen untuk memberikan pelayanan yang terbaik bagi para konsumen yang membutuhkan pinjaman cepat untuk berbagai keperluan.",
+          "berkas": "G016__tentang_html.txt",
+          "url": "https://web.archive.org/web/20210304022004/http://www.prosperitree.co.id/tentang.html"
+        },
+        "pendapatan": {
+          "isi": "Bunga pinjaman 0,8% per hari.",
+          "kutipan": "Suku bunga rendah hanya 0.8% per hari.",
+          "berkas": "G016_pt_newline_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Tenor 14 sampai 28 hari dan jumlah pinjaman Rp 250.000 sampai Rp 1.000.000.",
+          "kutipan": "Tenor pinjaman 14 sampai dengan 28 hari.\nJumlah pinjaman dari Rp. 250.000 hingga Rp. 1.000.000.",
+          "berkas": "G016_pt_newline_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko gagal bayar ditanggung pemberi pinjaman.",
+          "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+          "berkas": "G016_pt_newline_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/"
+        },
+        "rencana_data": {
+          "isi": "Sistem manajemen keamanan informasi mengacu pada ISO 27001.",
+          "kutipan": "Standar Sistem Manajemen Keamanan Informasi ISO 27001 memungkinkan kami untuk menyelaraskan dengan praktik terbaik global untuk manajemen keamanan informasi.",
+          "berkas": "G016_pt_newline_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/"
+        },
+        "rencana_sdm": {
+          "isi": "Tim teknis disebut profesional oleh platform.",
+          "kutipan": "Team teknis Prosperitree cukup profesional, sistem APP yang stabil akan memberi layanan yang berkualitas kepada pelanggan.",
+          "berkas": "G016_pt_newline_fintech_indonesia.txt",
+          "url": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "wilayah",
+        "biaya"
+      ],
+      "catatan": "Sumber dari beranda dan halaman pinjaman, tentang, dan investasi arsip 2019 hingga 2021. Plafon dan tenor diambil dari beranda, halaman pinjaman menampilkan pilihan nominal yang sama."
+    },
+    {
+      "kode": "G017",
+      "nama_pt": "PT Gerakan Digital Akselerasi Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Perusahaan fintech peer-to-peer lending yang menyalurkan pinjaman berjaminan melalui agen dari mitra.",
+          "kutipan": "Perusahaan financial technology (fintech) peer-to-peer lending yang menyalurkan pinjaman berjaminan melalui agen-agen dari mitra kami.",
+          "berkas": "G017__faq.txt",
+          "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq"
+        },
+        "segmen": {
+          "isi": "Peminjam WNI minimal 17 tahun dengan KTP berlaku dan HP layak.",
+          "kutipan": "Warga Negara Indonesia, Berusia minimal 17 tahun, Memiliki KTP yang masih berlaku, Memiliki HP (Smartphone) yang masih layak",
+          "berkas": "G017__faq.txt",
+          "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq"
+        },
+        "produk": {
+          "isi": "Produk Pinjaman Multiguna dengan jaminan HP.",
+          "kutipan": "Pinjaman Multiguna\ndengan Jaminan HP",
+          "berkas": "G017__team_html.txt",
+          "url": "https://web.archive.org/web/20191208002648/http://pinjamkan.co.id/team.html"
+        },
+        "layanan": {
+          "isi": "Layanan keuangan berjaminan sertifikat tanah dengan bunga flat 2,5% per bulan tanpa biaya admin.",
+          "kutipan": "Akses layanan keuangan berjaminan sertifikat tanah dengan bunga flat 2,5% perbulan tanpa biaya admin*",
+          "berkas": "G017__tentang_kami.txt",
+          "url": "https://web.archive.org/web/20200814130838/https://pinjamkan.co.id/tentang-kami"
+        },
+        "saluran": {
+          "isi": "Pengajuan dilakukan dengan mengunjungi agen terdekat.",
+          "kutipan": "Anda cukup mengunjungi agen terdekat dengan membawa KTP dan HP (smartphone) yang akan dijaminkan.",
+          "berkas": "G017__faq.txt",
+          "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq"
+        },
+        "jenis_pendanaan": {
+          "isi": "Bantuan modal usaha dengan biaya ringan.",
+          "kutipan": "Dapatkan bantuan modal usaha dengan biaya ringan dan proses yang mudah di PinjamKAN.",
+          "berkas": "G017__tentang_kami.txt",
+          "url": "https://web.archive.org/web/20200814130838/https://pinjamkan.co.id/tentang-kami"
+        },
+        "pendapatan": {
+          "isi": "Bunga pinjaman bergantung pada tenor, maksimal 8%.",
+          "kutipan": "Besarnya bunga tergantung pada tenor/ waktu pinjaman (sampai dengan max 8%).",
+          "berkas": "G017__faq.txt",
+          "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Pinjaman berjaminan HP dengan tenor pendek.",
+          "kutipan": "Akses layanan keuangan berjaminan handphone dengan tenor pendek dan biaya terjangkau.",
+          "berkas": "G017__tentang_kami.txt",
+          "url": "https://web.archive.org/web/20200814130838/https://pinjamkan.co.id/tentang-kami"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Jika 1 minggu tanpa konfirmasi, transaksi dinyatakan gagal bayar dan jaminan dialihkan.",
+          "kutipan": "Apabila selama 1 minggu tidak ada konfirmasi, maka transaksi akan kami nyatakan",
+          "berkas": "G017__faq.txt",
+          "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara memakai data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.",
+          "kutipan": "3. Penyelenggara dengan persetujuan dari masing-masing Pengguna",
+          "berkas": "G017__team_html.txt",
+          "url": "https://web.archive.org/web/20191208002648/http://pinjamkan.co.id/team.html"
+        }
+      },
+      "masih_kosong": [
+        "calon_pelanggan_awal",
+        "wilayah",
+        "biaya",
+        "rencana_sdm"
+      ],
+      "catatan": "Halaman tim pada arsip hanya memuat label Tim dan Partner tanpa nama. Biaya admin Rp 35.000 dan penalti Rp 50.000 ada di FAQ tetapi tidak dimasukkan ke biaya perusahaan. Plafon tidak tercantum dalam kutipan."
+    },
+    {
+      "kode": "G018",
+      "nama_pt": "PT Semesta Gerakan Persada",
+      "fakta": {},
+      "masih_kosong": [
+        "deskripsi_singkat",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm"
+      ],
+      "catatan": "Satu-satunya arsip (2019) hanya halaman hosting pihak lain (DapurHosting) dan tidak memuat informasi usaha. Tidak ada halaman tambahan di arsip Wayback untuk domain ini. Semua isian kosong."
+    },
+    {
+      "kode": "G019",
+      "nama_pt": "PT Maslahat Indonesia Mandiri",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Portal peer to peer financing berbasis syariah untuk haji dan umroh.",
+          "kutipan": "Portal Peer to Peer Financing Haji dan Umroh Berbasis Syariah.",
+          "berkas": "G019_pt_maslahat_indonesia_mandiri.txt",
+          "url": "https://web.archive.org/web/20210226014110/https://www.bsalam.id/"
+        },
+        "segmen": {
+          "isi": "Sektor pariwisata halal, khususnya umroh dan haji.",
+          "kutipan": "kepada industri pariwisata halal khususnya umroh dan haji.",
+          "berkas": "G019_pt_maslahat_indonesia_mandiri.txt",
+          "url": "https://web.archive.org/web/20210226014110/https://www.bsalam.id/"
+        },
+        "calon_pelanggan_awal": {
+          "isi": "Penyelenggara ibadah haji khusus (PIHK) yang butuh modal kerja untuk pemberangkatan.",
+          "kutipan": "Ibadah Haji Khusus (PIHK) yang memerlukan pembiayaan untuk memenuhi kebutuhan modal kerja usaha pemberangkatan",
+          "berkas": "G019__faq.txt",
+          "url": "https://web.archive.org/web/20191112070024/https://www.bsalam.id/faq"
+        },
+        "produk": {
+          "isi": "Pembiayaan modal kerja umroh dan haji.",
+          "kutipan": "pembiayaan modal kerja umroh dan haji selama lebih dari 10 tahun.",
+          "berkas": "G019__faq.txt",
+          "url": "https://web.archive.org/web/20191112070024/https://www.bsalam.id/faq"
+        },
+        "layanan": {
+          "isi": "Proses pembiayaan cepat dan mudah secara online.",
+          "kutipan": "Proses cepat dan mudah secara online dengan skema pembiayaan dan persyaratan yang telah disesuaikan",
+          "berkas": "G019__faq.txt",
+          "url": "https://web.archive.org/web/20191112070024/https://www.bsalam.id/faq"
+        },
+        "saluran": {
+          "isi": "Pendaftaran online sebagai pemberi atau penerima pembiayaan.",
+          "kutipan": "Daftar sebagai Pemberi Pembiayaan",
+          "berkas": "G019__contact_us.txt",
+          "url": "https://web.archive.org/web/20191112065920/https://www.bsalam.id/contact-us"
+        },
+        "jenis_pendanaan": {
+          "isi": "Pembiayaan syariah dengan prinsip bagi hasil.",
+          "kutipan": "Sesuai dengan syariah menggunakan prinsip bagi hasil",
+          "berkas": "G019__faq.txt",
+          "url": "https://web.archive.org/web/20191112070024/https://www.bsalam.id/faq"
+        },
+        "pendapatan": {
+          "isi": "Bagi hasil disepakati di awal perjanjian pembiayaan.",
+          "kutipan": "telah disepakati diawal perjanjian pemberian pembiayaan.",
+          "berkas": "G019__faq.txt",
+          "url": "https://web.archive.org/web/20191112070024/https://www.bsalam.id/faq"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Skema pembiayaan jangka pendek 2 sampai 4 bulan.",
+          "kutipan": "serta skema pembiayaan jangka pendek 2 - 4 bulan.",
+          "berkas": "G019__faq.txt",
+          "url": "https://web.archive.org/web/20191112070024/https://www.bsalam.id/faq"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Risiko: penerima pembiayaan gagal berangkat sehingga tidak dapat mengembalikan pokok.",
+          "kutipan": "Penerima Pembiayaan mengalami kegagalan keberangkatan umroh jamaah yang dikelolanya",
+          "berkas": "G019__faq.txt",
+          "url": "https://web.archive.org/web/20191112070024/https://www.bsalam.id/faq"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara menggunakan data pribadi pengguna dengan persetujuan masing-masing pengguna.",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pembiayaan dan/atau Penerima Pembiayaan) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "G019__contact_us.txt",
+          "url": "https://web.archive.org/web/20191112065920/https://www.bsalam.id/contact-us"
+        },
+        "rencana_sdm": {
+          "isi": "Platform dikelola tim berpengalaman di perbankan syariah.",
+          "kutipan": "Platform Bsalam diselenggarakan dan dikelola oleh team dengan pengalaman di perbankan syariah khususnya",
+          "berkas": "G019__faq.txt",
+          "url": "https://web.archive.org/web/20191112070024/https://www.bsalam.id/faq"
+        }
+      },
+      "masih_kosong": [
+        "wilayah",
+        "biaya"
+      ],
+      "catatan": "Sumber dari daftar produk dan FAQ arsip 2020 hingga 2021. Pendana minimal Rp 3.000.000 dengan kelipatan Rp 500.000 tercantum di FAQ tetapi bukan isian plafon peminjam, sehingga tidak dimasukkan."
+    }
+  ]
+}

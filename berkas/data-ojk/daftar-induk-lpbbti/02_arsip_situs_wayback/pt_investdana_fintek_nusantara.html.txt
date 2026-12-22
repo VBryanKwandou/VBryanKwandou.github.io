@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=description content="iKredo memberikan solusi yang cepat dan mudah untuk UKM."><meta name=keywords content=fintech,financial,technology,p2p><meta name=robots content=index,follow><meta name=robots content=noodp><meta name=application-name content=iKredo><meta property=twitter:card content=summary><meta property=twitter:site content=@ikredofintek1><script src=https://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.4.1.min.js></script><script src=https://cdn.jsdelivr.net/npm/lodash@4.13.1/lodash.min.js></script><link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css><link rel="shortcut icon" sizes=196x196 href=static/favicon/favicon196.png><link rel=apple-touch-icon sizes=180x180 href=static/favicon/favicon180.png><link rel=apple-touch-icon sizes=144x144 href=static/favicon/favicon144.png><link rel=apple-touch-icon sizes=114x114 href=static/favicon/favicon114.png><link rel=icon type=image/png sizes=96x96 href=static/favicon/favicon96.png><link rel=apple-touch-icon sizes=72x72 href=static/favicon/favicon72.png><link rel=apple-touch-icon href=static/favicon/favicon64.png><link rel=icon type=image/png sizes=32x32 href=static/favicon/favicon32.png><link rel=icon type=image/png sizes=16x16 href=static/favicon/favicon16.png><meta property=og:title content=iKredo><meta property=og:description content="iKredo memberikan solusi yang cepat dan mudah untuk UKM."><meta property=og:type content=website><meta property=og:url content=https://ikredo.id/ ><meta property=og:image content=https://ikredo.id/static/img/ograph-icon.png><script>! function(f, b, e, v, n, t, s) {
+            if (f.fbq) return;
+            n = f.fbq = function() {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n;
+            n.push = n;
+            n.loaded = !0;
+            n.version = '2.0';
+            n.queue = [];
+            t = b.createElement(e);
+            t.async = !0;
+            t.src = v;
+            s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '972736536394559');
+        fbq('track', 'PageView');</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-WG768YGMEV"></script><noscript><img height=1 width=1 style=display:none src="https://www.facebook.com/tr?id=972736536394559&ev=PageView&noscript=1"></noscript><script>window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-WG768YGMEV');</script><link href=/static/css/app.fc6f6d3cea193e3fc1940ac1353dd9d2.css rel=stylesheet></head><body><div id=app></div><script type=text/javascript src=/static/js/manifest.78fcd4578c62fed7e5bc.js></script><script type=text/javascript src=/static/js/vendor.13630ce59a89b7b8a969.js></script><script type=text/javascript src=/static/js/app.b030f17398096d9779f5.js></script></body></html>

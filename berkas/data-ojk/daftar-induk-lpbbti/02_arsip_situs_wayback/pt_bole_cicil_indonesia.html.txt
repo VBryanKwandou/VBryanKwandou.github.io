@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="zxx">
+	<head>
+        <!-- Basic -->
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<title>Bocil</title>	
+
+<meta name="keywords" content="HTML5 Template" />
+<meta name="description" content="EZY - Responsive HTML5 Template">
+<meta name="author" content="okler.net">
+
+<!-- Mobile Metas -->
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, shrink-to-fit=no">
+
+<!-- Web Fonts  -->
+<link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,500,600,700,900%7COpen+Sans:300,400,600,700,800" rel="stylesheet" type="text/css">
+
+<!-- Vendor CSS -->
+<link rel="stylesheet" href="include/vendor/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="include/vendor/font-awesome/css/fontawesome-all.min.css">
+<!--<link rel="stylesheet" href="include/vendor/animate/animate.min.css">-->
+<link rel="stylesheet" href="include/vendor/linear-icons/css/linear-icons.min.css">
+<link rel="stylesheet" href="include/vendor/owl.carousel/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="include/vendor/owl.carousel/assets/owl.theme.default.min.css">
+<link rel="stylesheet" href="include/vendor/magnific-popup/magnific-popup.min.css">
+
+<!-- Theme CSS -->
+<link rel="stylesheet" href="include/css/theme.css">
+<link rel="stylesheet" href="include/css/theme-elements.css">
+
+<!-- Current Page CSS -->
+<link rel="stylesheet" href="include/vendor/rs-plugin/css/settings.css">
+<link rel="stylesheet" href="include/vendor/rs-plugin/css/layers.css">
+<link rel="stylesheet" href="include/vendor/rs-plugin/css/navigation.css">
+
+<!-- Skin CSS -->
+<link rel="stylesheet" href="include/css/skins/default.css">		
+<script src="include/master/style-switcher/style.switcher.localstorage.js"></script> 
+
+<!-- Theme Custom CSS -->
+<link rel="stylesheet" href="include/css/custom.css">
+
+<!-- Head Libs -->
+<script src="include/vendor/modernizr/modernizr.min.js"></script>
+<link rel="icon" href="include/control_img/favicon.png" type="image/png" sizes="16x16">
+<style>
+.boxtitle{
+    height:60px;
+    background:#053897;
+    padding-top:15px;
+    padding-bottom:15px;
+}
+.boxtitle h2{
+    color:white;
+}
+.box p{
+    height:95px;
+    background:white;
+    padding:15px;
+    font-size:11px;
+}
+html .text-color-primary:not(.no-skin), html .text-primary:not(.no-skin) {
+    color: white !important;
+}
+.lang_pick{
+    background:#053897!important;
+    color:white!important;
+}
+/* privacy */
+.p_subtitle{
+    background:#80808017;
+    height:auto;
+    padding:15px;
+	color:black;
+	font-weight:bold;
+	font-size:24px;
+	text-align:center!important;
+    line-height: 1.6;
+    padding-bottom:10px;
+    margin-bottom:10px;
+    margin-top:10px;
+}
+.yellowbar{
+    text-align:center;
+    color:black;
+    background:#f5dd96;
+    font-weight:bold;
+    font-size:24px;
+    height:auto;
+    padding:15px;
+}
+.redbtn{
+    color:white;
+    background:red;
+    width:300px;
+    font-weight:bold;
+    font-size:24px;
+    height:55px;
+    text-align:center;
+    padding:15px;
+}
+.greenbtn{
+    color:white;
+    background:green;
+    width:300px;
+    font-weight:bold;
+    font-size:24px;
+    height:55px;
+    text-align:center;
+    padding:15px;
+}
+.boldcenter{
+    font-weight:bold;
+    text-align:center!important;
+}
+#footer a,#footer p,#footer li{
+    color:#fff;
+}
+html .btn-outline.btn-primary, html.sticky-header-active .btn-outline.btn-sticky-primary {
+    background: transparent;
+    border-color: #38bc23;
+    color: #38bc23;
+}
+html #header .header-nav-main nav > ul > li > a.active {
+    color: #38bc23;
+}
+</style>	</head>
+	<body>
+		<div class="body">
+		    <!-- header -->
+		    <header id="header" class="header-effect-shrink" data-plugin-options="{'stickyEnabled': true, 'stickyEnableOnBoxed': true, 'stickyEnableOnMobile': true, 'stickyStartAt': 120, 'stickyChangeLogo': false}">
+	<div class="header-body">
+		<div class="header-container container">
+			<div class="header-row">
+				<div class="header-column justify-content-start">
+					<div class="header-logo">
+						<a href="index">
+							<img alt="EZ" width="150px" height="100%" src="https://bocil.id/Bocil_logo.png">
+							<img alt="EZ" width="100px" height="100%" src="https://bocil.id/OJK_Logo1.png">
+						</a>
+					</div>
+				</div>
+				<div class="header-column justify-content-end">
+					<div class="header-nav header-nav-sub-title-animated">
+						<div class="header-nav-main header-nav-main-uppercase header-nav-main-effect-1 header-nav-main-sub-effect-1">
+							<nav class="collapse">
+								<ul class="nav flex-column flex-lg-row" id="mainNav">
+									<li class="dropdown dropdown-mega">
+										<a class="dropdown-item dropdown-toggle" href="index#loanprocess">
+											PROSES PINJAMAN											<span>PROSES PINJAMAN</span>
+										</a>
+									</li>
+									<li class="dropdown">
+										<a class="dropdown-item dropdown-toggle" href="index#advantage">
+											KEUNTUNGAN											<span>KEUNTUNGAN</span>
+										</a>
+									</li>
+									<li class="dropdown dropdown-mega dropdown-mega-style-2">
+										<a class="dropdown-item dropdown-toggle" href="index#aboutus">
+											TENTANG KAMI											<span>TENTANG KAMI</span>
+										</a>
+									</li>
+									<li class="dropdown">
+										<a class="dropdown-item dropdown-toggle" href="index#shortterm">
+											PINJAMAN											<span>PINJAMAN</span>
+										</a>
+									</li>
+									
+									<li class="dropdown">
+										<a class="dropdown-item dropdown-toggle" href="index#contactus">
+											HUBUNGI KAMI											<span>HUBUNGI KAMI</span>
+										</a>
+									</li>
+									<li class="dropdown">
+										<a class="dropdown-item dropdown-toggle" href="https://play.google.com/store/apps/details?id=com.bolecicil&referrer=utm_source=bocil">
+											UNDUH APLIKASI											<span>UNDUH APLIKASI</span>
+										</a>
+									</li>
+									
+								</ul>
+							</nav>
+						</div>
+						<div class="header-button d-none d-sm-flex ml-3">
+							<a href="/?lang=en" class="btn btn-outline btn-rounded btn-primary ">
+								<span class="wrap">
+									<span>EN</span>
+								</span>
+							</a>
+							<!--<a href="/?lang=cn" class="btn btn-outline btn-rounded btn-primary ">-->
+							<!--	<span class="wrap">-->
+							<!--		<span>CN</span>-->
+							<!--	</span>-->
+							<!--</a>-->
+							<a href="/?lang=in" class="btn btn-outline btn-rounded btn-primary lang_pick">
+								<span class="wrap">
+									<span>IN</span>
+								</span>
+							</a>
+						</div>
+						<button class="header-btn-collapse-nav ml-3" data-toggle="collapse" data-target=".header-nav-main nav">
+							<span class="hamburguer">
+								<span></span>
+								<span></span>
+								<span></span>
+							</span>
+							<span class="close">
+								<span></span>
+								<span></span>
+							</span>
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</header>	
+			<div role="main" class="main">
+				<div class="slider-container slider-container-height-600 rev_slider_wrapper">
+					<div id="revolutionSlider" class="slider rev_slider" data-version="5.4.7" data-plugin-revolution-slider data-plugin-options="{'delay': 9000, 'gridwidth': [1140,960,720,540], 'gridheight': [600,600,600,600], 'disableProgressBar': 'on', 'responsiveLevels': [4096,1200,992,576], 'navigation' : {'arrows': { 'enable': false, 'hide_under': 767, 'style': 'slider-arrows-style-1' }, 'bullets': {'enable': false, 'style': 'bullets-style-1', 'h_align': 'center', 'v_align': 'bottom', 'space': 7, 'v_offset': 35, 'h_offset': 0}}}">
+						<ul>
+							<li data-transition="fade">
+								<img src="include/video/background.png"  
+									alt=""
+									data-bgposition="center center" 
+									data-bgfit="cover" 
+									data-bgrepeat="no-repeat" 
+									class="rev-slidebg">
+
+								<div class="rs-background-video-layer z-index-10" 
+									data-forcerewind="on" 
+									data-volume="mute" 
+									data-videowidth="100%" 
+									data-videoheight="100%" 
+									data-videomp4="video/office.mp4" 
+									data-videopreload="preload" 
+									data-videoloop="loop" 
+									data-forceCover="1" 
+									data-aspectratio="16:9" 
+									data-autoplay="true" 
+									data-autoplayonlyfirsttime="false" 
+									data-nextslideatend="false"></div>
+
+								<div class="tp-caption text-color-light font-primary font-weight-extra-bold z-index-10"
+									data-frames='[{"from":"y:[100%];opacity:0;","mask":"x:0px;y:0px;","speed":1500,"to":"opacity:1","delay":1000,"ease":"Power3.easeInOut"},{"delay":"wait","speed":1000,"to":"y:[100%];","mask":"x:inherit;y:inherit;","ease":"Power2.easeInOut"}]'
+									data-x="center" 
+									data-y="center" data-voffset="['-75','-65','-55','-45']"
+									data-start="1000"
+									data-fontsize="['40','40','45','40']"
+									data-lineheight="['38','38','33','28']">Berkomitmen kepada</div>
+
+								<div class="tp-caption text-color-light font-primary font-weight-bold z-index-10"
+									data-frames='[{"from":"y:[100%];opacity:0;","mask":"x:0px;y:0px;","speed":1500,"to":"opacity:1.0","delay":1600,"ease":"Power3.easeInOut"},{"delay":"wait","speed":1000,"to":"y:[100%];","mask":"x:inherit;y:inherit;","ease":"Power2.easeInOut"}]'
+									data-x="center"
+									data-y="center"
+									data-start="1300"
+									data-fontsize="['33','33','28','23']"
+									data-lineheight="['140','105','90','65']">Indonesia energisasi keuangan internet.</div>
+
+								
+								
+								<div class="overlay overlay-color-dark overlay-show overlay-op-8"></div>
+
+							</li>
+						</ul>
+					</div>
+				</div>
+				<section class="section" style="background:#f1f3f7 !important"; id="loanprocess">
+					<div class="container">
+					    <div class="row text-center">
+							<div class="col">
+								<h2 class="font-weight-bold appear-animation" data-appear-animation="fadeInUpShorter">PROSES PINJAMAN</h2>
+								<p class="lead appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="200">
+								    PROSES PINJAMAN								</p>
+							</div>
+						</div>
+						<div class="row mt-2">
+							<div class="col-md-6 col-lg-3 mb-4 mb-lg-0 appear-animation" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="300">
+								<div class="icon-box icon-box-style-5">
+									
+									<div class="icon-box-info">
+										<div class="icon-box-info-title">
+											<h2 class="font-weight-bold text-3">1. Mendaftarkan</h2>
+										</div>
+										<p>Anda hanya membutuhkan nomor telepon untuk registrasi.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 col-lg-3 mb-4 mb-lg-0 appear-animation" data-appear-animation="fadeInLeftShorter">
+								<div class="icon-box icon-box-style-5">
+									
+									<div class="icon-box-info">
+										<div class="icon-box-info-title">
+											<h2 class="font-weight-bold text-3">2. Kirimkan Aplikasi</h2>
+										</div>
+										<p>Hanya dengan 5 langkah, anda dapat memperoleh kredit eksklusif BOCIL.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 col-lg-3 mb-4 mb-md-0 appear-animation" data-appear-animation="fadeInRightShorter">
+								<div class="icon-box icon-box-style-5">
+									
+									<div class="icon-box-info">
+										<div class="icon-box-info-title">
+											<h2 class="font-weight-bold text-3">3. Persetujuan</h2>
+										</div>
+										<p>Dalam waktu 2 menit, pinjaman anda akan secara otomatis diterima oleh sistem kami.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 col-lg-3 mb-4 mb-lg-0 appear-animation" data-appear-animation="fadeInRightShorter" data-appear-animation-delay="300">
+								<div class="icon-box icon-box-style-5">
+									
+									<div class="icon-box-info">
+										<div class="icon-box-info-title">
+											<h2 class="font-weight-bold text-3">4. Dapatkan Pinjaman</h2>
+										</div>
+										<p>Uang akan masuk ke rekening anda dalam waktu 15 menit.</p>
+									</div>
+								</div>
+							</div>
+							
+						</div>
+					</div>
+				</section>
+				
+				
+				
+				<section class="section" style="background-image: url(include/video/wall1.jpg);" id="advantage">
+					<div class="container">
+					    <div class="row text-center">
+							<div class="col">
+								<h2 class="font-weight-bold appear-animation" data-appear-animation="fadeInUpShorter">KEUNTUNGAN</h2>
+								<p class="lead appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="200">
+								    Dibangun dengan teknologi keamanan kelas dunia<br/>
+								</p>
+							</div>
+						</div>
+						<div class="row mt-2">
+							<div class="col-md-6 col-lg-3 mb-4 mb-lg-0 appear-animation" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="300">
+								
+							</div>
+							<div class="col-md-6 col-lg-3 mb-4 mb-lg-0 appear-animation" data-appear-animation="fadeInLeftShorter">
+								<div class="icon-box icon-box-style-5">
+									<div class="icon-box-icon bg-light-5 pt-2">
+										<img width="75" height="75" src="include/vendor/linear-icons/icon_0.png"/>
+									</div>
+									<div class="icon-box-info">
+										<div class="icon-box-info-title">
+											<h2 class="font-weight-bold text-3">Operasi sederhana</h2>
+										</div>
+										<p>Aplikasi sederhana dan persetujuan yang cepat</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 col-lg-3 mb-4 mb-md-0 appear-animation" data-appear-animation="fadeInRightShorter">
+								<div class="icon-box icon-box-style-5">
+									<div class="icon-box-icon bg-light-5">
+										<img width="75" height="75" src="include/vendor/linear-icons/icon_1.png"/>
+									</div>
+									<div class="icon-box-info">
+										<div class="icon-box-info-title">
+											<h2 class="font-weight-bold text-3">Biaya yang wajar</h2>
+										</div>
+										<p>Harga menarik, biaya layanan rendah, perhitungan yang jelas</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 col-lg-3 appear-animation" data-appear-animation="fadeInRightShorter" data-appear-animation-delay="300">
+								
+							</div>
+						</div>
+						
+						<div class="row mt-2">
+							<div class="col-md-6 col-lg-3 mb-4 mb-lg-0 appear-animation" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="300">
+								
+							</div>
+							<div class="col-md-6 col-lg-3 mb-4 mb-lg-0 appear-animation" data-appear-animation="fadeInLeftShorter">
+								<div class="icon-box icon-box-style-5">
+									<div class="icon-box-icon bg-light-5 pt-2">
+										<img width="75" height="75" src="include/vendor/linear-icons/icon_2.png"/>
+									</div>
+									<div class="icon-box-info">
+										<div class="icon-box-info-title">
+											<h2 class="font-weight-bold text-3">Pembayaran mudah</h2>
+										</div>
+										<p>E-banking, Mobile banking, ATM, Minimarket Group</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 col-lg-3 mb-4 mb-md-0 appear-animation" data-appear-animation="fadeInRightShorter">
+								<div class="icon-box icon-box-style-5">
+									<div class="icon-box-icon bg-light-5">
+										<img width="75" height="75" src="include/vendor/linear-icons/icon_3.png"/>
+									</div>
+									<div class="icon-box-info">
+										<div class="icon-box-info-title">
+											<h2 class="font-weight-bold text-3">Keamanan privasi</h2>
+										</div>
+										<p>Keamanan privasi</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 col-lg-3 appear-animation" data-appear-animation="fadeInRightShorter" data-appear-animation-delay="300">
+								
+						</div>
+						
+						
+					</div>
+				</section>
+				<section class="section bg-light-5 section-text-overlay" id="aboutus">
+					<div class="container">
+					    <div class="row text-center">
+							<div class="col">
+								<h2 class="font-weight-bold appear-animation" data-appear-animation="fadeInUpShorter">Tentang Kami</h2><br/>
+								<p class="lead appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="200">
+								    BOCIL adalah platform keuangan internet yang didedikasikan untuk menyediakan layanan pinjaman keuangan inovatif di Indonesia. Kami akan memberikan layanan pinjaman yang paling masuk akal dan nyaman pada perangkat seluler melalui teknologi keuangan inovatif untuk mencapai tuntutan investor dan peminjam								    <br/><br/><br/>
+								    Misi kami adalah membantu peminjam yang memenuhi syarat di Indonesia untuk memenuhi kebutuhan mereka akan perputaran modal, bisnis, pendidikan, perawatan kesehatan, produksi, konsumsi, dan bidang lainnya, dan untuk mempromosikan pembangunan sosial dan ekonomi, serta untuk menyediakan kondisi kehidupan yang lebih baik.								    <br/><br/><br/>
+								    Dalam hal pengendalian risiko keuangan, kami secara ketat mengikuti hukum dan peraturan OJK yang relevan dan memanfaatkan keunggulan dari tim kami yang sangat berpengalaman untuk menetapkan metode pengendalian risiko yang ketat dan sempurna untuk memberikan layanan keuangan yang legal dan masuk akal kepada individu dan peminjam perusahaan, kami ingin menjadi perusahaan teknologi keuangan yang luar biasa dengan tanggung jawab sosial di Indonesia								    <br/><br/><br/>
+								</p>
+							</div>
+						</div>
+						<div class="row mt-2" style="width:75%;margin:0 auto;"> 
+							<div class="col-md-6 col-lg-4 mb-4 mb-lg-0 appear-animation box" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="300">
+								<div class="icon-box icon-box-style-5">
+									<div class="icon-box-info">
+										<div class="icon-box-info-title boxtitle"style="background:#38bc23;">
+											<h2 class="font-weight-bold text-3">Tidak Ada Profil yang Dibutuhkan</h2>
+										</div>
+										<p>Dengan sangat sedikit profil yang diperlukan untuk mendapatkan uang Anda dengan pinjaman kami.</p>
+									</div>
+								</div>
+							</div>
+                            <div class="col-md-6 col-lg-4 mb-4 mb-lg-0 appear-animation box" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="300">
+								<div class="icon-box icon-box-style-5">
+									<div class="icon-box-info">
+										<div class="icon-box-info-title boxtitle"style="background:#38bc23;">
+											<h2 class="font-weight-bold text-3">Proses Cepat</h2>
+										</div>
+										<p>Kami berjanji dalam 24 jam, uang akan masuk ke tangan Anda.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 col-lg-4 mb-4 mb-lg-0 appear-animation box" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="300">
+								<div class="icon-box icon-box-style-5">
+									<div class="icon-box-info">
+										<div class="icon-box-info-title boxtitle"style="background:#38bc23;">
+											<h2 class="font-weight-bold text-3">Sedikit Aplikasi Klik</h2>
+										</div>
+										<p>Kami mendukung aplikasi tanpa kertas, cukup instal Aplikasi Seluler kami untuk mendaftar.</p>
+									</div>
+								</div>
+							</div>
+                            <div class="col-md-6 col-lg-4 mb-4 mb-lg-0 appear-animation box" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="300">
+								<div class="icon-box icon-box-style-5">
+									<div class="icon-box-info">
+										<div class="icon-box-info-title boxtitle"style="background:#38bc23;">
+											<h2 class="font-weight-bold text-3">Tidak Ada Kekerasan</h2>
+										</div>
+										<p>Kami anti kekerasan, kami membantu Anda dan kami mendukung Anda.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 col-lg-4 mb-4 mb-lg-0 appear-animation box" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="300">
+								<div class="icon-box icon-box-style-5">
+									<div class="icon-box-info">
+										<div class="icon-box-info-title boxtitle"style="background:#38bc23;">
+											<h2 class="font-weight-bold text-3">Konsultasi Keuangan Gratis</h2>
+										</div>
+										<p>Bicara dengan kami, kami akan memberikan Anda solusi terbaik untuk membantu Anda.</p>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-6 col-lg-4 mb-4 mb-lg-0 appear-animation box" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="300">
+								<div class="icon-box icon-box-style-5">
+									<div class="icon-box-info">
+										<div class="icon-box-info-title boxtitle"style="background:#38bc23;">
+											<h2 class="font-weight-bold text-3">Layanan Online 24/7</h2>
+										</div>
+										<p>Kami terhubung 24 jam sehari, dapatkan dukungan keuangan Anda kapan saja di mana saja.</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="section parallax overlay overlay-color-dark overlay-show overlay-op-8 appear-animation" data-plugin-parallax data-plugin-options="{'speed': 1.5}" data-image-src="img/parallax/parallax-1.jpg" data-appear-animation="fadeIn">
+					<div class="container">
+						<div class="row appear-animation" data-appear-animation="fadeInRightShorter" data-appear-animation-delay="300">
+							<div class="col-md-4 col-lg-5 mr-auto mb-4 mb-md-0">
+								<div class="progress-bar-wrapper progress-bar-style-1 mb-3">
+									<div class="progress-bar-info">
+										<label class="text-color-light">Aplikasi</label>
+										<span class="progress-bar-percent text-color-light">25897</span>
+									</div>
+									<div class="progress bg-dark">
+										<div class="progress-bar bg-light" role="progressbar" data-to="80" data-delay="500" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+								</div>
+								<div class="progress-bar-wrapper progress-bar-style-1 mb-3">
+									<div class="progress-bar-info">
+										<label class="text-color-light">Tingkat Kesuksesan</label>
+										<span class="progress-bar-percent text-color-light">96</span>
+									</div>
+									<div class="progress bg-dark">
+										<div class="progress-bar bg-light" role="progressbar" data-to="94" data-delay="700" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+								</div>
+								<div class="progress-bar-wrapper progress-bar-style-1 mb-3">
+									<div class="progress-bar-info">
+										<label class="text-color-light">Pengguna</label>
+										<span class="progress-bar-percent text-color-light">19304</span>
+									</div>
+									<div class="progress bg-dark">
+										<div class="progress-bar bg-light" role="progressbar" data-to="65" data-delay="900" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+									</div>
+								</div>
+							</div>
+							<div class="col-md-8 col-lg-6 pl-md-8 pl-lg-0 mb-4 mb-md-0">
+								<h2 class="font-weight-bold text-color-light text-4 mb-3">Cepat. Mudah. Sederhana.</h2>
+								<p class="text-color-light">Anggota tim kami memiliki lebih dari 10 tahun pengalaman terkait di bidang Keuangan. </p>
+							</div>
+						</div>
+					</div>
+				</section>
+				
+				<section class="section bg-light-5 section-text-overlay" id="shortterm">
+					<div class="container">
+					    <div class="row text-center">
+							<div class="col">
+								<h2 class="font-weight-bold appear-animation" data-appear-animation="fadeInUpShorter">Pinjaman untuk kebutuhan dana Anda</h2><br/>
+								<p class="lead appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="200">
+								    Ajukan pinjaman dari 1 juta rupiah sampai dengan 5 juta rupiah selama 30 hari atau 60 hari, dengan bunga hanya 0.1% per harinya.<br/><br/>
+								</p>
+								<a href="https://play.google.com/store/apps/details?id=com.bolecicil&referrer=utm_source=bocil"><img style="max-width:-webkit-fill-available;" src="include/video/short_1_in.jpg"/><br/></a>
+								<!--<a href="https://bocil.id/mobile/bocil_v191003.apk"></a>-->
+								<!--<a href="https://bocil.id/mobile/bocil_v191003.apk"style="position: absolute;width: 480px; height: 83px; right: -0px; top: 430px;"></a>-->
+								
+							</div>
+							
+						</div>
+						<div class="row text-center">
+							
+							<div class="col">
+								
+								<img style="width:inherit;" src="include/video/contact_in.jpg"/>
+							</div>
+							
+						</div>
+						<div class="row text-center">
+							
+							<div class="col" style="text-align:left;">
+								<br />
+								<h4>Telah Terdaftar dan Diawasi Oleh:</h4>
+								<img alt="OJK" width="200px" src="https://bocil.id/OJK_Logo1.png">
+								<img alt="AFPI" width="440px" src="https://bocil.id/afpi.png">
+								<br /><br />
+								<h3>Perhatian</h3>
+								<p class="lead appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="200">
+								1) Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+								<br /><br />2) Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas resiko gagal bayar dan kerugian tersebut.
+								<br /><br />3) Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ('Pemanfaatan Data') pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+								<br /><br />4) Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.
+								<br /><br />5) Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.
+								<br /><br />6) Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial.
+								<br /><br />7) Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.
+								<br /><br />8) Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan,tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna,baik Pemberi Pinjaman maupun Penerima Pinjaman(baik karena kesengajaan atau kelalaian Pengguna)terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+								<br /><br />9) Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagai mana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut diatas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+								</p>
+							</div>
+						</div>
+						
+					</div>
+				</section>
+				
+				
+				<div class="bg-primary" style="" id="contactus"></div>
+				<section class="section">
+					<div class="container">
+						<div class="row text-center">
+							<div class="col">
+								<span class="top-sub-title text-color-primary appear-animation" data-appear-animation="fadeInUpShorter">Hubungi Kami</span>
+								<h2 class="font-weight-bold appear-animation" data-appear-animation="fadeInUpShorter">Hubungi Kami</h2>
+								<p class="lead appear-animation" data-appear-animation="fadeInUpShorter" data-appear-animation-delay="200">
+								    Kami sangat senang melayani Anda!<br/>Kirim pesan Anda kepada kami, kami akan merespon Anda sesegera mungkin.								</p>
+							</div>
+						</div>
+						<div class="row pt-5">
+							<div class="col-lg-4">
+								<div class="row">
+									<div class="col-12 col-md-4 col-lg-12 mb-lg-4 appear-animation" data-appear-animation="fadeInLeftShorter">
+										<div class="icon-box icon-box-style-1">
+											<div class="icon-box-icon">
+												<i class="lnr lnr-apartment text-color-primary"></i>
+											</div>
+											<div class="icon-box-info mt-1">
+												<div class="icon-box-info-title">
+													<h3 class="font-weight-bold text-4 mb-0">Website</h3>
+												</div>
+												<p><a href="https://bocil.id" >https://bocil.id</a></p>
+											</div>
+										</div>
+									</div>
+									<div class="col-12 col-md-4 col-lg-12 mb-lg-4 appear-animation" data-appear-animation="fadeInLeftShorter" data-appear-animation-delay="200">
+										<div class="icon-box icon-box-style-1">
+											<div class="icon-box-icon icon-box-icon-no-top">
+												<i class="lnr lnr-envelope text-color-primary"></i>
+											</div>
+											<div class="icon-box-info mt-1">
+												<div class="icon-box-info-title">
+													<h3 class="font-weight-bold text-4 mb-0">E-mail</h3>
+												</div>
+												<p><a href="cs@bocil.id">cs@bocil.id</a></p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-8 appear-animation" data-appear-animation="fadeInRightShorter">
+								<form class="contact-form form-style-2" action="#" method="POST">
+									<div class="contact-form-success alert alert-success d-none">
+										<strong>Pesan terkirim. Terima kasih.</strong>
+									</div>
+									<div class="contact-form-error alert alert-danger d-none">
+										<strong></strong>
+										<span class="mail-error-message d-block"></span>
+									</div>
+									<div class="form-row">
+										<div class="form-group col-md-6">
+											<input type="text" value="" data-msg-required="Nama mu" maxlength="100" class="form-control" name="name" id="name" placeholder="Nama mu" required>
+										</div>
+										<div class="form-group col-md-6">
+											<input type="email" value="" data-msg-required="Email mu" data-msg-email="Email mu" maxlength="100" class="form-control" name="email" id="email" placeholder="Email mu" required>
+										</div>
+									</div>
+									<div class="form-row">
+										<div class="form-group col">
+											<input type="text" value="" data-msg-required="Judul Informasi Anda" maxlength="100" class="form-control" name="subject" id="subject" placeholder="Judul Informasi Anda" required>
+										</div>
+									</div>
+									<div class="form-row">
+										<div class="form-group col">
+											<textarea maxlength="5000" data-msg-required="" rows="5" class="form-control" name="message" id="message" placeholder="Isi Informasi" required></textarea>
+										</div>
+									</div>
+									<div class="form-row mt-2">
+										<div class="col">
+											<input type="submit" value="Mengirim Pesan" class="btn btn-primary btn-rounded btn-4 font-weight-semibold text-0" data-loading-text="Loading..." style="background:#38bc23;">
+										</div>
+									</div>
+								</form>
+							</div>
+						</div>
+					</div>
+				</section>
+ 			</div>
+			<!-- footer -->
+			<footer id="footer" class="footer-hover-links-light mt-0" style="background: #4a4c4d;">
+	<div class="container">
+
+		<div class="row">
+			<div class="col-lg-4 mb-4 mb-lg-0">
+				<h2 class="font-weight-semibold text-1 mb-3">Tentang Kami</h2>
+				<p>Pinjaman Bocil, memfasilitasi transaksi, dan layanan pinjaman.</p>
+			</div>
+			<div class="col-lg-4 ml-auto mb-4 mb-lg-0">
+				<h2 class="font-weight-semibold text-1 mb-3"> Kontak Kami</h2>
+				<ul class="list list-unstyled">
+					<li class="mb-2"><i class="fas fa-angle-right mr-2 ml-1"></i> <strong class="text-color-light">Website : </strong> <a href="https://bocil.id" >https://bocil.id</a></li>
+					<!--<li class="mb-2"><i class="fas fa-angle-right mr-2 ml-1"></i> <strong class="text-color-light">Telepon : </strong> <a></a></li>-->
+					<li class="mb-2"><i class="fas fa-angle-right mr-2 ml-1"></i> <strong class="text-color-light">E-mail : </strong> <a href="mailto:cs@bocil.id" >cs@bocil.id</a></li>
+				</ul>
+			</div>
+			
+		</div>
+	</div>
+	<div class="footer-copyright">					
+    	<div class="container">						
+        	<div class="row text-center text-md-left align-items-center">							
+            	<div class="col-md-5 col-lg-4">								
+            	    <p class="text-md-right pb-0 mb-0">Copyrights © 2020. All Rights Reserved by Bocil</p>							
+            	</div>
+            	<div class="col-md-7 col-lg-8" a>								
+                	
+            		            		<a style="text-align:right;float:right;">Total Pengunjung : 563,600</a>
+            		<a href="privacy" style="text-decoration:underline;text-align:right;float:right;padding-right:25px;">Pribadi</a>
+            	</div>
+        	</div>					
+    	</div>				
+	</div>
+</footer>		</div>
+		<!-- js -->
+	    <!-- Vendor -->
+<script src="include/vendor/jquery/jquery.min.js"></script>
+<script src="include/vendor/jquery.appear/jquery.appear.min.js"></script>
+<script src="include/vendor/jquery.easing/jquery.easing.min.js"></script>
+<script src="include/vendor/jquery-cookie/jquery-cookie.min.js"></script>
+<script src="include/master/style-switcher/style.switcher.js" id="styleSwitcherScript" data-base-path="" data-skin-src=""></script>
+<script src="include/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="include/vendor/common/common.min.js"></script>
+<script src="include/vendor/jquery.validation/jquery.validation.min.js"></script>
+<script src="include/vendor/jquery.easy-pie-chart/jquery.easy-pie-chart.min.js"></script>
+<script src="include/vendor/jquery.gmap/jquery.gmap.min.js"></script>
+<script src="include/vendor/jquery.lazyload/jquery.lazyload.min.js"></script>
+<script src="include/vendor/isotope/jquery.isotope.min.js"></script>
+<script src="include/vendor/owl.carousel/owl.carousel.min.js"></script>
+<script src="include/vendor/magnific-popup/jquery.magnific-popup.min.js"></script>
+<script src="include/vendor/vide/vide.min.js"></script>
+<script src="include/vendor/vivus/vivus.min.js"></script>
+
+<!-- Theme Base, Components and Settings -->
+<script src="include/js/theme.js"></script>
+
+<!-- Current Page Vendor and Views -->
+<script src="include/vendor/rs-plugin/js/jquery.themepunch.tools.min.js"></script>		
+<script src="include/vendor/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+
+<!-- Theme Custom -->
+<script src="include/js/custom.js"></script>
+
+<!-- Theme Initialization Files -->
+<script src="include/js/theme.init.js"></script>
+
+<!-- Examples -->
+<script src="include/js/examples/examples.portfolio.js"></script>
+
+<script>
+// 	(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+// 	(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+// 	m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+// 	})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+// 	ga('create', 'UA-42715764-9', 'auto');
+// 	ga('send', 'pageview');
+</script>	</body>
+</html>

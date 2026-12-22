@@ -1,0 +1,823 @@
+{
+ "batch": "B",
+ "entitas": [
+  {
+   "kode": "S026",
+   "nama_pt": "PT Alami Fintek Sharia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Platform peer-to-peer financing syariah yang mempertemukan UKM dengan pemberi pembiayaan.",
+     "kutipan": "Platform peer-to-peer financing syariah ALAMI mempertemukan UKM dengan pemberi pembiayaan.",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/"
+    },
+    "segmen": {
+     "isi": "UKM (usaha kecil dan menengah) penerima pembiayaan produktif.",
+     "kutipan": "memberikan pembiayaan produktif yang memberdayakan sektor UKM Indonesia",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon penerima pembiayaan dengan total penjualan per tahun minimal Rp2,5 miliar.",
+     "kutipan": "Total penjualan per tahun minimal Rp2,5 miliar.",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/"
+    },
+    "produk": {
+     "isi": "Invoice Financing, salah satu produk pembiayaan ALAMI yang memakai dua jenis akad.",
+     "kutipan": "Terdapat 2 jenis akad yang dipakai pada produk Invoice Financing di ALAMI:",
+     "berkas": "S026__faq_alami_bagaimana_cara_membatalkan_pendanaan.txt",
+     "url": "https://web.archive.org/web/20260123052843/https://alamisharia.co.id/faq-alami/bagaimana-cara-membatalkan-pendanaan/"
+    },
+    "saluran": {
+     "isi": "Aplikasi ALAMI Mobile yang sudah hadir di App Store.",
+     "kutipan": "Alhamdulillah, ALAMI Mobile App Kini Sudah Hadir di App Store",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/"
+    },
+    "wilayah": {
+     "isi": "Calon penerima pembiayaan berlokasi di Jakarta dan sekitarnya.",
+     "kutipan": "Berlokasi di Jakarta dan sekitarnya.",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/"
+    },
+    "jenis_pendanaan": {
+     "isi": "syariah (pembiayaan produktif UKM)",
+     "kutipan": "Platform peer-to-peer financing syariah ALAMI mempertemukan UKM dengan pemberi pembiayaan.",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Jumlah minimum invoice financing mulai dari Rp50 juta.",
+     "kutipan": "dengan jumlah minimum invoice financing yang ditawarkan ALAMI mulai dari Rp50 juta",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Hanya calon penerima yang memenuhi standar risk rating internal ALAMI yang lolos menjadi project di platform.",
+     "kutipan": "Hanya calon penerima pembiayaan yang berhasil memenuhi standard risk rating yang ditentukan ALAMI yang kemudian dapat lolos menjadi salah satu daftar project penerima pembiayaan di platform ALAMI.",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/"
+    },
+    "rencana_sdm": {
+     "isi": "Head of Risk ALAMI, Margani Muhammad Iqbal, memimpin proses mitigasi risiko pembiayaan.",
+     "kutipan": "Margani Muhammad Iqbal, Head of Risk ALAMI, yang memimpin proses mitigasi risiko pembiayaan di ALAMI.",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/"
+    }
+   },
+   "masih_kosong": [
+    "layanan",
+    "pendapatan",
+    "biaya",
+    "rencana_data"
+   ],
+   "catatan": "Halaman depan situs di arsip berupa data biner rusak, jadi isian diambil dari artikel dan FAQ situs alamisharia.co.id. Tidak ditemukan rincian biaya platform, pendapatan platform, maupun kebijakan data pribadi. Angka TKB (97,32%) tidak dipakai sebagai isian."
+  },
+  {
+   "kode": "S027",
+   "nama_pt": "PT Ethis Fintek Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Platform permodalan P2P syariah dengan proyeksi imbal hasil bagi pemodal.",
+     "kutipan": "Raih proyeksi imbal hasil hingga 24% dengan menjadi Pemodal pada platform P2P Syariah dan wujudkan pertumbuhan finansial berkelanjutan bersama ETHIS.",
+     "berkas": "S027_pt_ethis_fintek_indonesia.txt",
+     "url": "https://web.archive.org/web/20260713100712/https://ethis.co.id/"
+    },
+    "segmen": {
+     "isi": "UKM di berbagai sektor industri.",
+     "kutipan": "Membuka akses pendanaan bagi UKM di berbagai sektor industri",
+     "berkas": "S027_pt_ethis_fintek_indonesia.txt",
+     "url": "https://web.archive.org/web/20260713100712/https://ethis.co.id/"
+    },
+    "produk": {
+     "isi": "Pembiayaan berbasis Purchase Order (PO).",
+     "kutipan": "Pembiayaan Berbasis Purchase Order (PO)",
+     "berkas": "S027_pt_ethis_fintek_indonesia.txt",
+     "url": "https://web.archive.org/web/20260713100712/https://ethis.co.id/"
+    },
+    "layanan": {
+     "isi": "Solusi permodalan kolektif oleh para pemodal untuk mendorong pertumbuhan bisnis.",
+     "kutipan": "Dorong pertumbuhan bisnis Anda dengan solusi permodalan kolektif oleh para Pemodal",
+     "berkas": "S027_pt_ethis_fintek_indonesia.txt",
+     "url": "https://web.archive.org/web/20260713100712/https://ethis.co.id/"
+    },
+    "saluran": {
+     "isi": "Aplikasi ETHIS Mobile.",
+     "kutipan": "Download aplikasi ETHIS Mobile dan rasakan kemudahan pendanaannya!",
+     "berkas": "S027_pt_ethis_fintek_indonesia.txt",
+     "url": "https://web.archive.org/web/20260713100712/https://ethis.co.id/"
+    },
+    "wilayah": {
+     "isi": "Seluruh wilayah Indonesia.",
+     "kutipan": "Melayani pembiayaan proyek yang mencakup seluruh wilayah di Indonesia",
+     "berkas": "S027_pt_ethis_fintek_indonesia.txt",
+     "url": "https://web.archive.org/web/20260713100712/https://ethis.co.id/"
+    },
+    "jenis_pendanaan": {
+     "isi": "syariah",
+     "kutipan": "Layanan Pendanaan Syariah Berbasis Teknologi Informasi (P2P Financing) merupakan kesepakatan perdata",
+     "berkas": "S027_pt_ethis_fintek_indonesia.txt",
+     "url": "https://web.archive.org/web/20260713100712/https://ethis.co.id/"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Akses pembiayaan hingga 2 miliar rupiah.",
+     "kutipan": "Akses Pembiayaan Hingga 2 Miliar Rupiah",
+     "berkas": "S027_pt_ethis_fintek_indonesia.txt",
+     "url": "https://web.archive.org/web/20260713100712/https://ethis.co.id/"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Risiko gagal bayar ditanggung pemberi pendanaan, di luar fraud atau mismanagement.",
+     "kutipan": "Risiko gagal bayar akan ditanggung oleh pemberi pendanaan, diluar fraud atau mismanagement.",
+     "berkas": "S027_pt_ethis_fintek_indonesia.txt",
+     "url": "https://web.archive.org/web/20260713100712/https://ethis.co.id/"
+    },
+    "rencana_data": {
+     "isi": "Tidak memperjualbelikan data pribadi pengguna kepada pihak mana pun.",
+     "kutipan": "ETHIS is committed not to trade your personal data and information to any party",
+     "berkas": "S027__en_kebijakan_privasi.txt",
+     "url": "https://web.archive.org/web/20241011123855/https://ethis.co.id/en/kebijakan-privasi"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm"
+   ],
+   "catatan": "Halaman blog S027 di arsip berupa data biner rusak sehingga tidak dipakai. Kebijakan privasi yang dipakai berbahasa Inggris (arsip 2024). Tidak ada rincian biaya platform dan pendapatan platform; angka imbal hasil adalah untuk pemodal."
+  },
+  {
+   "kode": "S028",
+   "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Platform pendanaan digital yang menghubungkan pemberi dana dan penerima dana UMKM di Indonesia.",
+     "kutipan": "klikUMKM adalah platform pendanaan digital yang menghubungkan pemberi dana dan penerima dana UMKM di Indonesia.",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    },
+    "segmen": {
+     "isi": "UMKM.",
+     "kutipan": "penerima dana UMKM di Indonesia",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Anggota kelompok terpilih yang bekerja sama dengan asosiasi.",
+     "kutipan": "Anggota kelompok terpilih",
+     "berkas": "S028__borrower.txt",
+     "url": "https://web.archive.org/web/20241009023653/https://klikumkm.co.id/borrower"
+    },
+    "produk": {
+     "isi": "Pendanaan dengan jumlah maksimum Rp80.000.000.",
+     "kutipan": "Maksimum Rp80.000.000",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    },
+    "layanan": {
+     "isi": "Layanan pendanaan dengan proses yang mudah, cepat, dan aman.",
+     "kutipan": "Kami memberikan layanan dan persyaratan yang mudah, cepat dan aman dalam setiap produk kami.",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    },
+    "saluran": {
+     "isi": "Aplikasi klikUMKM di Google Play.",
+     "kutipan": "Unduh aplikasi klikUMKM di Google Play",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    },
+    "jenis_pendanaan": {
+     "isi": "Produktif (UMKM).",
+     "kutipan": "penerima dana UMKM di Indonesia",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    },
+    "pendapatan": {
+     "isi": "Bunga pendanaan 0,3% per hari pada produk pendanaan.",
+     "kutipan": "Bunga pendanaan: 0.3%/hari",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Tenor pendanaan 3 sampai 6 bulan.",
+     "kutipan": "Tenor pendanaan: 3～6 bulan",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Risiko gagal bayar ditanggung sepenuhnya oleh pemberi dana.",
+     "kutipan": "Risiko kredit atau gagal bayar dari Penerima pendanaan sepenuhnya menjadi resiko yang ditanggung oleh Pemberi pendanaan.",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    },
+    "rencana_data": {
+     "isi": "Menjamin keamanan dan kerahasiaan data pelanggan.",
+     "kutipan": "Kami menjamin keamanan dan kerahasiaan data pelanggan tetap terjaga dengan baik bersama kami.",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    },
+    "rencana_sdm": {
+     "isi": "Direktur Utama Anas Latief disebut berpengalaman lebih dari 35 tahun di bidang keuangan.",
+     "kutipan": "Berpengalaman selama lebih dari 35 tahun di bidang keuangan pada perusahaan swasta",
+     "berkas": "S028_pt_pinjaman_kemakmuran_rakyat.txt",
+     "url": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "biaya"
+   ],
+   "catatan": "Bunga 0,3% per hari tercantum sebagai bunga pendanaan, tetapi pendapatan platform tidak dinyatakan. Tidak ada rincian wilayah layanan. Isian pendapatan dan rencana_sdm memakai halaman depan arsip 2026 dan profil direksi di halaman yang sama."
+  },
+  {
+   "kode": "S029",
+   "nama_pt": "PT Sahabat Mikro Fintek",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Fintech P2P lending bernama Sahabat Mikro.",
+     "kutipan": "Sahabat Mikro - Fintech P2P Lending Indonesia",
+     "berkas": "S029_pt_sahabat_mikro_fintek.txt",
+     "url": "https://web.archive.org/web/20260810021325/https://samir.co.id/"
+    },
+    "segmen": {
+     "isi": "Karyawan perusahaan mitra yang membutuhkan pinjaman dana.",
+     "kutipan": "para karyawan yang sedang membutuhkan pinjaman dana",
+     "berkas": "S029__tambahan_1.txt",
+     "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon peminjam adalah pegawai tetap perusahaan mitra dengan gaji tetap.",
+     "kutipan": "Calon peminjam Sahabat Mikro merupakan pegawai tetap perusahaan mitra yang memiliki nilai gaji yang tetap.",
+     "berkas": "S029__tambahan_1.txt",
+     "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq"
+    },
+    "layanan": {
+     "isi": "Pembayaran angsuran dengan pemotongan gaji karyawan atas persetujuan manajemen perusahaan mitra.",
+     "kutipan": "Pembayaran dilakukan dengan melakukan pemotongan gaji saat diterima oleh karyawan dengan dibantu oleh persetujuan dari manajemen perusahaan mitra.",
+     "berkas": "S029__tambahan_1.txt",
+     "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq"
+    },
+    "saluran": {
+     "isi": "Pendaftaran melalui situs samir.co.id.",
+     "kutipan": "Caranya dengan daftarkan diri Anda di samir.co.id.",
+     "berkas": "S029__tambahan_1.txt",
+     "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq"
+    },
+    "jenis_pendanaan": {
+     "isi": "Konsumen (pinjaman karyawan).",
+     "kutipan": "Calon peminjam Sahabat Mikro merupakan pegawai tetap perusahaan mitra yang memiliki nilai gaji yang tetap.",
+     "berkas": "S029__tambahan_1.txt",
+     "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq"
+    },
+    "pendapatan": {
+     "isi": "Biaya administrasi dan provisi serta biaya asuransi dikenakan saat pengajuan pinjaman.",
+     "kutipan": "Biaya yang dikenakan saat pengajuan pinjaman Sahabat Mikro adalah biaya penyelenggaraan yang termasuk biaya administrasi dan provisi, ditambah biaya asuransi.",
+     "berkas": "S029__tambahan_1.txt",
+     "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Setiap pengajuan pinjaman dinilai dengan credit scoring dan dikonfirmasi kepada calon peminjam.",
+     "kutipan": "Seluruh pengajuan pinjaman yang diterima Sahabat Mikro akan dilakukan credit scoring dan akan dikonfirmasi kepada para calon peminjam.",
+     "berkas": "S029__tambahan_1.txt",
+     "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq"
+    }
+   },
+   "masih_kosong": [
+    "produk",
+    "wilayah",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "catatan": "Halaman depan arsip berupa data biner rusak. Syarat dan ketentuan serta kebijakan privasi di samir.co.id menyebut PT Sejahtera Sama Kita (merek Samir), bukan PT Sahabat Mikro Fintek, sehingga tidak dipakai (ketentuan pengecekan nama PT). Isian hanya dari FAQ samir.co.id yang menyebut Sahabat Mikro."
+  },
+  {
+   "kode": "S030",
+   "nama_pt": "PT Akseleran Keuangan Inklusif Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Akseleran sebagai penyelenggara fintech P2P lending.",
+     "kutipan": "sebagai entitas yang menyelenggarakan fintech Peer to Peer (P2P) Lending harus mengetahui laporan keuangan calon peminjam",
+     "berkas": "S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+     "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/"
+    },
+    "segmen": {
+     "isi": "Pelaku usaha kecil dan menengah (UKM).",
+     "kutipan": "Bagi pelaku Usaha Kecil dan Menengah (UKM) yang ingin menjadi peminjam (borrower) melalui Akseleran akan banyak menerima keuntungan",
+     "berkas": "S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+     "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Usaha yang sudah berjalan lebih dari 1 tahun dan berlokasi di Jabodetabek, Banten, atau Bandung.",
+     "kutipan": "Usaha/bisnis sudah berjalan selama lebih dari 1 tahun, dan berlokasi di Jabodetabek, Banten, atau Bandung.",
+     "berkas": "S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+     "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/"
+    },
+    "wilayah": {
+     "isi": "Di luar wilayah itu hanya bisa menggunakan layanan untuk pinjaman di atas Rp200 juta.",
+     "kutipan": "Sementara untuk usaha yang berlokasi di luar wilayah tersebut di Indonesia, dapat menggunakan layanan Akseleran sepanjang jumlah pinjaman lebih dari Rp200 Juta.",
+     "berkas": "S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+     "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/"
+    },
+    "jenis_pendanaan": {
+     "isi": "Produktif (UMKM).",
+     "kutipan": "Bagi pelaku Usaha Kecil dan Menengah (UKM) yang ingin menjadi peminjam (borrower) melalui Akseleran",
+     "berkas": "S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+     "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/"
+    },
+    "layanan": {
+     "isi": "Penilaian laporan keuangan calon peminjam dengan cross check ke rekening koran.",
+     "kutipan": "Akseleran akan selalu melakukan cross check walaupun laporan keuangan calon borrower sudah diaudit.",
+     "berkas": "S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+     "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Menggunakan proteksi asuransi 99% dari pokok pinjaman.",
+     "kutipan": "dan menggunakan proteksi asuransi 99% dari pokok pinjaman",
+     "berkas": "S030__blog_bagaimana_cara_mengelola_risiko_investasi.txt",
+     "url": "https://web.archive.org/web/20240221104614/https://www.akseleran.co.id/blog/bagaimana-cara-mengelola-risiko-investasi/"
+    },
+    "rencana_sdm": {
+     "isi": "Ivan Tambunan adalah CEO sekaligus Co-Founder Akseleran.",
+     "kutipan": "Ivan Tambunan selaku Chief Executive Officer sekaligus Co-Founder Akseleran",
+     "berkas": "S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+     "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/"
+    }
+   },
+   "masih_kosong": [
+    "produk",
+    "saluran",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_data"
+   ],
+   "catatan": "Halaman depan arsip berupa data biner rusak, sehingga isian diambil dari blog akseleran.co.id (2020-2024). Angka bunga rata-rata 10,5% dan imbal hasil 21% adalah untuk pendana, bukan pendapatan platform, sehingga tidak dimasukkan."
+  },
+  {
+   "kode": "S031",
+   "nama_pt": "PT Plus Ultra Abadi",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Penyelenggara layanan pendanaan bersama berbasis teknologi informasi yang berizin dan diawasi OJK.",
+     "kutipan": "Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi yang telah",
+     "berkas": "S031__webofficial_privasi.txt",
+     "url": "https://web.archive.org/web/20251205123109/https://uatas.id/webOfficial/privasi/"
+    },
+    "produk": {
+     "isi": "Produk pendanaan berarti penyaluran dana dari Pemberi Dana kepada Penerima Dana.",
+     "kutipan": "“Pendanaan” atau “Produk” berarti penyaluran dana dari Pemberi Dana kepada Penerima",
+     "berkas": "S031__webofficial_syarat_ketentuan.txt",
+     "url": "https://web.archive.org/web/20260309033335/http://www.uatas.id/webOfficial/syarat&ketentuan/"
+    },
+    "saluran": {
+     "isi": "Kanal pengaduan melalui call center 1500 038.",
+     "kutipan": "Call Center: 1500 038",
+     "berkas": "S031__webofficial_layanan_pengaduan.txt",
+     "url": "https://web.archive.org/web/20251205113947/https://uatas.id/webOfficial/layanan_pengaduan/"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana.",
+     "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana.",
+     "berkas": "S031__webofficial_layanan_pengaduan.txt",
+     "url": "https://web.archive.org/web/20251205113947/https://uatas.id/webOfficial/layanan_pengaduan/"
+    },
+    "rencana_data": {
+     "isi": "Kebijakan privasi berlaku mengikat untuk seluruh pengunjung platform UATAS.",
+     "kutipan": "Kebijakan Privasi ini berlaku secara mengikat untuk seluruh pengunjung Platform",
+     "berkas": "S031__webofficial_privasi.txt",
+     "url": "https://web.archive.org/web/20251205123109/https://uatas.id/webOfficial/privasi/"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "layanan",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_sdm"
+   ],
+   "catatan": "Halaman depan arsip berupa data biner rusak. Halaman yang tersedia (pengaduan, privasi, syarat dan ketentuan) tidak merinci segmen, bunga, plafon, tenor, atau tim. Isian diambil dari halaman tersebut apa adanya."
+  },
+  {
+   "kode": "S032",
+   "nama_pt": "PT Mulia Inovasi Digital",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "PT Mulia Inovasi Digital (danaIN) terdaftar di OJK sebagai penyelenggara P2P lending.",
+     "kutipan": "sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (peer to peer lending)",
+     "berkas": "S032__carakerja.txt",
+     "url": "https://web.archive.org/web/20190123010439/https://www.danain.co.id/carakerja"
+    },
+    "layanan": {
+     "isi": "Verifikasi dan analisa pinjaman yang masuk dilakukan bersama mitra berpengalaman di bidang pergadaian.",
+     "kutipan": "Danain bekerja sama dengan mitra yang telah berpengalaman dan kompeten di bidang pergadaian untuk melakukan verifikasi dan analisa terhadap pinjaman yang masuk",
+     "berkas": "S032__faq.txt",
+     "url": "https://web.archive.org/web/20190123020221/https://www.danain.co.id/faq"
+    },
+    "saluran": {
+     "isi": "Pendaftaran pendana melalui menu Daftar di situs danaIN.",
+     "kutipan": "Pendana melakukan registrasi pada menu “Daftar”",
+     "berkas": "S032__faq.txt",
+     "url": "https://web.archive.org/web/20190123020221/https://www.danain.co.id/faq"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Verifikasi oleh mitra dimaksudkan untuk meminimalkan risiko pendanaan.",
+     "kutipan": "merupakan pilihan pendanaan yang berkualitas dan meminimalkan resiko pendanaan",
+     "berkas": "S032__faq.txt",
+     "url": "https://web.archive.org/web/20190123020221/https://www.danain.co.id/faq"
+    },
+    "rencana_sdm": {
+     "isi": "Tim danaIN memiliki posisi Head of Finance.",
+     "kutipan": "Head of Finance",
+     "berkas": "S032__team.txt",
+     "url": "https://web.archive.org/web/20190818154712/https://www.danain.co.id/team"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_data"
+   ],
+   "catatan": "Sumber berasal dari arsip 2019 (danain.co.id). Halaman pendanaan hanya berisi daftar nomor sertifikat dan nominal, tidak dipakai. Halaman depan arsip berupa data biner rusak."
+  },
+  {
+   "kode": "S033",
+   "nama_pt": "PT Satustop Finansial Solusi",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Jembatan yang menghubungkan peminjam dan pemberi dana (Sanders).",
+     "kutipan": "PT Satustop Finansial Solusi (Sanders) stands as a trusted bridge connecting Borrowers and Lenders.",
+     "berkas": "S033__en_produk_layanan.txt",
+     "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan"
+    },
+    "produk": {
+     "isi": "Payday loan untuk kebutuhan jangka pendek karyawan.",
+     "kutipan": "Payday Loan Quick Solution / Payday Loan for employees short-term needs.",
+     "berkas": "S033__en_produk_layanan.txt",
+     "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan"
+    },
+    "layanan": {
+     "isi": "Pinjaman personal (Solusi Cermat) dengan opsi cicilan bulanan.",
+     "kutipan": "With structured monthly installment options (tenors of 3, 4, or 6 months)",
+     "berkas": "S033__en_produk_pinjaman_bulanan.txt",
+     "url": "https://web.archive.org/web/20260810042908/https://sanders.co.id/en/produk/pinjaman-bulanan"
+    },
+    "jenis_pendanaan": {
+     "isi": "Produktif (invoice financing untuk pemasok).",
+     "kutipan": "Invoice-based productive funding for suppliers",
+     "berkas": "S033__en_produk_layanan.txt",
+     "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Tenor personal loan 3 sampai 12 bulan.",
+     "kutipan": "3-12 Months Tenor Personal Loan",
+     "berkas": "S033__en_produk_layanan.txt",
+     "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Risiko kredit atau gagal bayar sepenuhnya ditanggung pemberi dana (Lender).",
+     "kutipan": "Credit risk or default and all losses arising from or related to the borrowing and lending agreement shall be borne entirely by the Lender.",
+     "berkas": "S033__en_produk_layanan.txt",
+     "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan"
+    },
+    "rencana_data": {
+     "isi": "Catatan kredit peminjam dilaporkan berkala ke OJK dan/atau AFPI untuk Fintech Data Center.",
+     "kutipan": "Users agree that borrower credit records will be reported periodically to the Financial Services Authority and/or the Joint Funding Fintech Association (AFPI)",
+     "berkas": "S033__en_produk_layanan.txt",
+     "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "saluran",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm"
+   ],
+   "catatan": "Produk payday loan (konsumen) tidak dimasukkan ke jenis_pendanaan karena kutipan yang tersedia hanya untuk invoice financing; jenis_pendanaan dicatat produktif. Halaman depan entitas tidak ada arsipnya. Sumber berbahasa Inggris (arsip 2026)."
+  },
+  {
+   "kode": "S034",
+   "nama_pt": "PT Trust Teknologi Finansial",
+   "fakta": {},
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "catatan": "Halaman depan arsip berupa data biner rusak. Dua halaman tambahan dari Wayback (danaku.id/p/danasiswa.html dan /p/eksekutif.html, 2016) berisi produk asuransi jiwa BRINGIN, bukan layanan pinjam meminjam, dan tidak menyebut PT Trust Teknologi Finansial, sehingga tidak dipakai. Tidak ada sumber yang bisa dipakai untuk S034."
+  },
+  {
+   "kode": "S035",
+   "nama_pt": "PT Lampung Berkah Finansial Teknologi",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Badan hukum PT Lampung Berkah Finansial Teknologi, operator platform Lahan Sikam.",
+     "kutipan": "PT. Lampung Berkah Finansial Teknologi (Perusahaan) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia.",
+     "berkas": "S035__menu_pendana_kebijakan_privasi.txt",
+     "url": "https://web.archive.org/web/20200922195607/https://lahansikam.co.id/menu_pendana/kebijakan_privasi"
+    },
+    "segmen": {
+     "isi": "Badan usaha dan/atau perorangan di Indonesia yang mengajukan pinjaman modal kerja.",
+     "kutipan": "Yang dimaksud RELASI (Rekanan Lahan Sikam) termasuk namun tidak terbatas pada badan usaha dan/atau perorangan yang berdomisili di Indonesia yang mengajukan pinjaman modal kerja ke Lahan Sikam.",
+     "berkas": "S035__informasi_syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20250523214538/https://lahansikam.co.id/informasi/syarat-dan-ketentuan"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Pelaku usaha dan petani Indonesia (RELASI).",
+     "kutipan": "Pelaku Usaha dan Petani Indonesia khususnya wilayah",
+     "berkas": "S035__menu_pendana_syarat_ketentuan.txt",
+     "url": "https://web.archive.org/web/20191020063805/https://lahansikam.co.id/menu_pendana/syarat_ketentuan"
+    },
+    "produk": {
+     "isi": "Proyek pendanaan berupa kerja sama antara RELASI dengan Lahan Sikam.",
+     "kutipan": "Proyek Pendanaan adalah kerja sama antara RELASI",
+     "berkas": "S035__informasi_syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20250523214538/https://lahansikam.co.id/informasi/syarat-dan-ketentuan"
+    },
+    "layanan": {
+     "isi": "Penggalangan dana dengan jangka waktu yang ditetapkan di platform sebelum proyek pendanaan dimulai.",
+     "kutipan": "Lahan Sikam akan melakukan penggalangan dana dengan jangka waktu yang ditetapkan di platform Lahan Sikam, sebelum memulai suatu proyek Pendanaan.",
+     "berkas": "S035__informasi_syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20250523214538/https://lahansikam.co.id/informasi/syarat-dan-ketentuan"
+    },
+    "saluran": {
+     "isi": "Platform online Lahan Sikam.",
+     "kutipan": "melalui platform online Lahan Sikam",
+     "berkas": "S035__informasi_syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20250523214538/https://lahansikam.co.id/informasi/syarat-dan-ketentuan"
+    },
+    "wilayah": {
+     "isi": "Pelaku usaha yang berdomisili di Indonesia.",
+     "kutipan": "berdomisili di Indonesia",
+     "berkas": "S035__informasi_syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20250523214538/https://lahansikam.co.id/informasi/syarat-dan-ketentuan"
+    },
+    "jenis_pendanaan": {
+     "isi": "Produktif (pinjaman modal kerja).",
+     "kutipan": "mengajukan pinjaman modal kerja ke Lahan Sikam",
+     "berkas": "S035__informasi_syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20250523214538/https://lahansikam.co.id/informasi/syarat-dan-ketentuan"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Waktu proyek pendanaan adalah jangka waktu kerja sama yang disepakati para pihak.",
+     "kutipan": "Waktu Proyek Pendanaan adalah waktu kerja sama yang disepakati oleh Para Pihak",
+     "berkas": "S035__informasi_syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20250523214538/https://lahansikam.co.id/informasi/syarat-dan-ketentuan"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi dana.",
+     "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana. Tidak ada lembaga atau otoritas negara",
+     "berkas": "S035__informasi_syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20250523214538/https://lahansikam.co.id/informasi/syarat-dan-ketentuan"
+    },
+    "rencana_data": {
+     "isi": "Bertanggung jawab merahasiakan data pribadi pengguna dan tidak menyalahgunakannya.",
+     "kutipan": "LAHAN SIKAM bertanggung jawab untuk merahasiakan semua data pribadi user dan tidak akan menyalahgunakannya untuk kepentingan pihak tertentu.",
+     "berkas": "S035__menu_pendana_kebijakan_privasi.txt",
+     "url": "https://web.archive.org/web/20200922195607/https://lahansikam.co.id/menu_pendana/kebijakan_privasi"
+    },
+    "rencana_sdm": {
+     "isi": "Tim kerja terdiri dari direktur, pegawai, dan tenaga lapangan.",
+     "kutipan": "adalah setiap direktur, pegawai, dan Tenaga Lapangan",
+     "berkas": "S035__menu_pendana_syarat_ketentuan.txt",
+     "url": "https://web.archive.org/web/20191020063805/https://lahansikam.co.id/menu_pendana/syarat_ketentuan"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya"
+   ],
+   "catatan": "Dua versi syarat dan ketentuan (2019 dan arsip terbaru) dipakai bersama. Halaman depan arsip berupa data biner rusak. Tidak ditemukan rincian bagi hasil platform atau biaya layanan; bagi hasil dalam dokumen adalah untuk pendana."
+  },
+  {
+   "kode": "S036",
+   "nama_pt": "PT Modal Rakyat Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Layanan P2P lending yang sudah berizin dan diawasi OJK.",
+     "kutipan": "P2P lending ini juga sudah berizin OJK, sehingga keamanannya akan dijamin.",
+     "berkas": "S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+     "url": "https://web.archive.org/web/20260514002615/https://www.modalrakyat.id/blog/cara-membuat-laporan-keuangan-sederhana"
+    },
+    "segmen": {
+     "isi": "Pebisnis atau pelaku usaha yang membutuhkan modal tambahan.",
+     "kutipan": "Dapatkan Modal Tambahan untuk Bisnis Anda",
+     "berkas": "S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+     "url": "https://web.archive.org/web/20260514002615/https://www.modalrakyat.id/blog/cara-membuat-laporan-keuangan-sederhana"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Pebisnis yang mendaftar sebagai peminjam.",
+     "kutipan": "Anda dapat mendaftarkan diri sebagai peminjam layanan P2P lending Modal Rakyat",
+     "berkas": "S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+     "url": "https://web.archive.org/web/20260514002615/https://www.modalrakyat.id/blog/cara-membuat-laporan-keuangan-sederhana"
+    },
+    "layanan": {
+     "isi": "Pencairan modal dalam waktu lima hari kerja bagi peminjam.",
+     "kutipan": "Anda akan memperoleh modal dalam waktu lima hari kerja",
+     "berkas": "S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+     "url": "https://web.archive.org/web/20260514002615/https://www.modalrakyat.id/blog/cara-membuat-laporan-keuangan-sederhana"
+    },
+    "jenis_pendanaan": {
+     "isi": "Produktif (modal usaha).",
+     "kutipan": "Untuk melakukannya Anda tentu membutuhkan modal lebih.",
+     "berkas": "S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+     "url": "https://web.archive.org/web/20260514002615/https://www.modalrakyat.id/blog/cara-membuat-laporan-keuangan-sederhana"
+    }
+   },
+   "masih_kosong": [
+    "produk",
+    "saluran",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "catatan": "Halaman depan hanya memuat baris \"Modal Rakyat | Peer-To-Peer Lending | Berizin & Diawasi OJK\" dan arsip blog modalrakyat.id. Tiga halaman tambahan dari Wayback (tambahan_1 sampai tambahan_3) adalah artikel edukasi umum, tidak memuat fakta layanan, sehingga tidak dipakai. Isian sangat terbatas."
+  },
+  {
+   "kode": "S037",
+   "nama_pt": "PT Amartha Mikro Fintek",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Produk investasi AmarthaFin (Amartha Prosper) untuk menyalurkan dana ke pembiayaan UMKM produktif.",
+     "kutipan": "Amartha Prosper adalah produk investasi yang memungkinkan kamu menyalurkan dana ke pembiayaan UMKM produktif.",
+     "berkas": "S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan.txt",
+     "url": "https://web.archive.org/web/20260809220051/https://amartha.com/blog/keuangan-gaya-hidup/investasi-emas-risiko-dan-cara-diversifikasi"
+    },
+    "segmen": {
+     "isi": "Pembiayaan UMKM produktif.",
+     "kutipan": "menyalurkan dana ke pembiayaan UMKM produktif",
+     "berkas": "S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan.txt",
+     "url": "https://web.archive.org/web/20260809220051/https://amartha.com/blog/keuangan-gaya-hidup/investasi-emas-risiko-dan-cara-diversifikasi"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Pelaku usaha mikro.",
+     "kutipan": "membantu pelaku usaha mikro mengembangkan bisnis mereka",
+     "berkas": "S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan.txt",
+     "url": "https://web.archive.org/web/20260809220051/https://amartha.com/blog/keuangan-gaya-hidup/investasi-emas-risiko-dan-cara-diversifikasi"
+    },
+    "produk": {
+     "isi": "Amartha Prosper dengan potensi imbal hasil periodik.",
+     "kutipan": "Salah satu keunggulan utama Amartha Prosper adalah potensi imbal hasil periodik.",
+     "berkas": "S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan.txt",
+     "url": "https://web.archive.org/web/20260809220051/https://amartha.com/blog/keuangan-gaya-hidup/investasi-emas-risiko-dan-cara-diversifikasi"
+    },
+    "saluran": {
+     "isi": "Platform AmarthaFin.",
+     "kutipan": "Melalui platform AmarthaFin, investor dapat berpartisipasi dalam pendanaan",
+     "berkas": "S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan.txt",
+     "url": "https://web.archive.org/web/20260809220051/https://amartha.com/blog/keuangan-gaya-hidup/investasi-emas-risiko-dan-cara-diversifikasi"
+    },
+    "jenis_pendanaan": {
+     "isi": "Produktif (UMKM).",
+     "kutipan": "pembiayaan UMKM produktif",
+     "berkas": "S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan.txt",
+     "url": "https://web.archive.org/web/20260809220051/https://amartha.com/blog/keuangan-gaya-hidup/investasi-emas-risiko-dan-cara-diversifikasi"
+    }
+   },
+   "masih_kosong": [
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "catatan": "Halaman depan arsip berupa data biner rusak. Sumber dipakai dari blog amartha.com (investasi emas dan Amartha Prosper). Klaim bagi hasil 15% flat per tahun adalah untuk investor, tidak dimasukkan. Blog balik nama rumah tidak dipakai karena bukan fakta layanan."
+  },
+  {
+   "kode": "S038",
+   "nama_pt": "PT Inovasi Terdepan Nusantara",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Penyelenggara layanan pendanaan bersama berbasis teknologi informasi (LPBBTI).",
+     "kutipan": "adalah perusahaan penyelenggara Layanan Pendanaan Bersama Berbasi Teknologi Informasi (LPBBTI)",
+     "berkas": "S038__gateway_idn_app_server_agreement_privacy_ios.txt",
+     "url": "https://web.archive.org/web/20241102033520/https://www.360kredi.id/gateway/idn-app-server/agreement/privacy/ios"
+    },
+    "layanan": {
+     "isi": "Layanan untuk mempertemukan Pemberi Dana dengan Penerima Dana.",
+     "kutipan": "adalah layanan yang disediakan oleh 360Kredi untuk mempertemukan Pemberi Dana dengan Penerima Dana",
+     "berkas": "S038__gateway_idn_app_server_agreement_privacy_ios.txt",
+     "url": "https://web.archive.org/web/20241102033520/https://www.360kredi.id/gateway/idn-app-server/agreement/privacy/ios"
+    },
+    "saluran": {
+     "isi": "Platform 360Kredi.",
+     "kutipan": "Layanan ini disediakan dan diberikan 360Kredi melalui Platform 360Kredi",
+     "berkas": "S038__gateway_idn_app_server_agreement_privacy_ios.txt",
+     "url": "https://web.archive.org/web/20241102033520/https://www.360kredi.id/gateway/idn-app-server/agreement/privacy/ios"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "catatan": "Sumber utama adalah kebijakan privasi aplikasi iOS 360Kredi (arsip 2024). Halaman depan arsip hanya memuat slogan \"P2P Lending Cepat Cair Bunga Rendah dan Inklusif\" tanpa rincian. Upaya ambil halaman tambahan dari Wayback (360kredi.id) gagal atau tidak menghasilkan halaman yang bisa dipakai."
+  },
+  {
+   "kode": "S039",
+   "nama_pt": "PT Grha Dana Bersama",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Fintech P2P penyedia dana dan modal bernama Avantee.",
+     "kutipan": "Avantee | Fintech P2P Layanan Penyedia Dana dan Modal",
+     "berkas": "S039_pt_grha_dana_bersama.txt",
+     "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/"
+    },
+    "segmen": {
+     "isi": "UMKM.",
+     "kutipan": "Avantee siap menjadi sarana pendanaan UMKM dengan sistem peer-to-peer",
+     "berkas": "S039_pt_grha_dana_bersama.txt",
+     "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/"
+    },
+    "jenis_pendanaan": {
+     "isi": "Produktif (UMKM).",
+     "kutipan": "Avantee siap menjadi sarana pendanaan UMKM dengan sistem peer-to-peer",
+     "berkas": "S039_pt_grha_dana_bersama.txt",
+     "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/"
+    },
+    "saluran": {
+     "isi": "Situs avantee.co.id.",
+     "kutipan": "Situs: www.avantee.co.id",
+     "berkas": "S039_pt_grha_dana_bersama.txt",
+     "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "catatan": "Halaman blog di arsip (S039__blog_*) membahas edukasi umum dan acara Finplus/Avantee, tidak menyebut PT Grha Dana Bersama, sehingga tidak dipakai (ketentuan pengecekan kepemilikan). Isian hanya dari halaman depan di Direktori dan arsip."
+  },
+  {
+   "kode": "S040",
+   "nama_pt": "PT Artha Dana Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "catatan": "Arsip situs tidak ada (\"tidak ada arsip situs\" pada Direktori), dan pencarian Wayback untuk indodanafintech.id tidak mengembalikan halaman. Hanya nama aplikasi dan situs yang tercatat di Direktori OJK yang bisa diisi."
+  }
+ ]
+}

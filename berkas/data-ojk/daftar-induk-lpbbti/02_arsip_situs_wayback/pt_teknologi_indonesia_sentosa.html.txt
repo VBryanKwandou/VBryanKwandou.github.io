@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html>
+	<head>  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+  <title>One Hope</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
+
+  <!-- Favicone Icon -->
+  <link rel="shortcut icon" type="image/x-icon" href="https://www.onehope.co.id/assets/templates/onehope/images/onehope_icon.png">
+  <!-- CSS -->
+  <link href="https://fonts.googleapis.com/css?family=Raleway:300,400,700,800%7CLato:300,400,700" rel="stylesheet" type="text/css">
+  <link href="https://www.onehope.co.id/assets/templates/onehope/css/bootstrap.css" rel="stylesheet" type="text/css">
+  <link href="https://www.onehope.co.id/assets/templates/onehope/css/font-awesome.css" rel="stylesheet" type="text/css">
+  <link href="https://www.onehope.co.id/assets/templates/onehope/css/ionicons.css" rel="stylesheet" type="text/css">
+  <!-- carousel -->
+  <link href="https://www.onehope.co.id/assets/templates/onehope/css/owl.carousel.css" rel="stylesheet" type="text/css">
+  <!--Light box-->
+  <link href="https://www.onehope.co.id/assets/templates/onehope/css/jquery.fancybox.css" rel="stylesheet" type="text/css">
+  <!-- Revolution Style-sheet -->
+  <link rel="stylesheet" type="text/css" href="https://www.onehope.co.id/assets/templates/onehope/rs-slider/rs-plugin/css/settings.css">
+  <link rel="stylesheet" type="text/css" href="https://www.onehope.co.id/assets/templates/onehope/css/rev-style.css">
+  <!--Main Style-->
+  <link href="https://www.onehope.co.id/assets/templates/onehope/css/navigation.css" rel="stylesheet" type="text/css">
+  <link href="https://www.onehope.co.id/assets/templates/onehope/css/style.css" rel="stylesheet" type="text/css">
+  <link href="https://www.onehope.co.id/assets/templates/onehope/css/style.css" rel="stylesheet" type="text/css">
+    <link href="https://www.onehope.co.id/assets/templates/onehope/css/modal_box.css" rel="stylesheet" type="text/css">
+    <link href="https://www.onehope.co.id/assets/templates/onehope/css/breadcrumb/breadcrumb.css" rel="stylesheet" type="text/css">
+
+  <style type="text/css">
+    @media (max-width: 767px) {
+      .new_fiture_deveop{
+        margin-top: 220px;
+      }
+    }
+  </style>
+</head>	<style type="text/css">
+		.modal2 {
+		    position: fixed;
+		    top: 0;
+		    right: 0;
+		    bottom: 0;
+		    left: 0;
+		    z-index: 1050;
+		    display: none;
+		    overflow: hidden;
+		    -webkit-overflow-scrolling: touch;
+		    outline: 0;
+		}
+		.fade2 {
+		    opacity: 0;
+		    -webkit-transition: opacity .15s linear;
+		    -o-transition: opacity .15s linear;
+		    transition: opacity .15s linear;
+		}
+		.modal2.in .modal-dialog {
+		    -webkit-transform: translate(0, 0);
+		    -ms-transform: translate(0, 0);
+		    -o-transform: translate(0, 0);
+		    transform: translate(0, 0);
+		}
+		.modal2.fade2 .modal-dialog {
+		    -webkit-transition: -webkit-transform .3s ease-out;
+		    -o-transition: -o-transform .3s ease-out;
+		    transition: transform .3s ease-out;
+		    -webkit-transform: translate(0, -25%);
+		    -ms-transform: translate(0, -25%);
+		    -o-transform: translate(0, -25%);
+		    transform: translate(0, -25%);
+		}
+		.modal-open .modal2 {
+		    overflow-x: hidden;
+		    overflow-y: auto;
+		}
+		.fade2.in {
+		    opacity: 1;
+		}
+		.modal-dialog {
+			top: 20%;
+			z-index: 2000;
+		}
+	</style>
+	<body class="full-intro background--dark">
+		<!--loader-->
+		<!--loader-->
+<div id="preloader">
+	<div class="sk-circle">
+		<div class="sk-circle1 sk-child"></div>
+		<div class="sk-circle2 sk-child"></div>
+		<div class="sk-circle3 sk-child"></div>
+		<div class="sk-circle4 sk-child"></div>
+		<div class="sk-circle5 sk-child"></div>
+		<div class="sk-circle6 sk-child"></div>
+		<div class="sk-circle7 sk-child"></div>
+		<div class="sk-circle8 sk-child"></div>
+		<div class="sk-circle9 sk-child"></div>
+		<div class="sk-circle10 sk-child"></div>
+		<div class="sk-circle11 sk-child"></div>
+		<div class="sk-circle12 sk-child"></div>
+	</div>
+</div>
+<!--loader-->		<!--loader-->
+
+		<!-- Site Wraper -->
+		<div class="wrapper">
+			<!-- HEADER -->
+			<header class="header">
+	<div class="container">
+		<!-- logo -->
+		<div class="logo">
+			<a href="https://www.onehope.co.id/"> 
+				<!-- <img class="l-white" src="https://www.onehope.co.id/assets/templates/onehope/images/logo.png" alt=""/> 
+				<img class="l-black" src="https://www.onehope.co.id/assets/templates/onehope/images/logo-black.png" alt=""/>  -->
+				<img class="l-white" src="https://www.onehope.co.id/assets/templates/onehope/images/onehope_white_HD.png" alt=""/>
+				<img class="l-black" src="https://www.onehope.co.id/assets/templates/onehope/images/onehope_HD.png" alt=""/> 
+			</a>
+		</div>
+		<!--End logo-->
+
+		<!-- Navigation Menu -->
+		<nav class='navigation'>
+  <ul class="nav">
+    <!-- <li>
+      <a href="#!">index</a>
+      <ul class="nav-dropdown">
+        <li>
+          <a href="index.html">Index Startup</a>
+        </li>
+        <li>
+          <a href="index-agency.html">Index Agency</a>
+        </li>
+        <li>
+          <a href="index-corporate.html">Index Corporate</a>
+        </li>
+        <li>
+          <a href="index-creative.html">Index Creative</a>
+        </li>
+      </ul>
+    </li> -->
+    <li>
+                    <a href="https://www.onehope.co.id/">Beranda</a>
+          </li>
+    <li>
+      <a href="#">Pinjaman<i class="fa fa-sort-desc" aria-hidden="true" style="position:relative;top:-3px;padding-left:5px"></i></a>
+      <ul class="dropdown">
+      	<li>
+      		<a href="https://www.onehope.co.id/pinjaman.html">Pinjaman Multiguna</a>
+      	</li>
+      	<li>
+      		<a href="https://www.onehope.co.id/pinjaman-umkm.html">Pinjaman UMKM</a>
+      	</li>
+      </ul>
+    </li>
+    <li>
+      <a href="https://www.onehope.co.id/pendanaan.html">Pendanaan</a>
+    </li>
+
+    <li>
+      <a href="https://www.onehope.co.id/about_us/page.html">Tentang Kami</a>
+      <!-- End Nav Dropdown -->
+
+    </li>
+
+                <li>
+            <a href="https://www.onehope.co.id/login.html">Masuk / Daftar</a>
+          </li>
+      
+  </ul>
+</nav>		<!--End Navigation Menu -->
+	</div>
+</header>			<!-- END HEADER -->
+
+			<!--  Main Banner Start Here-->
+			<!-- Intro Section -->
+			<section class="hero">
+				<!--rev slider start-->
+				<div class="fullwidthbanner">
+	<div class="tp-fullscreen-banner">
+		<ul>
+			<!-- SLIDE -->
+			<li data-transition="fade" data-slotamount="5" data-masterspeed="1000" data-title="Slide 1">
+				<!-- MAIN IMAGE -->
+				<img src="https://www.onehope.co.id/assets/templates/onehope/images/banner_2.jpg"  alt="darkblurbg" data-bgrepeat="no-repeat" width="80%">
+				<!-- Transparent Background -->
+				<div class="tp-caption dark-translucent-bg"
+				data-x="center"
+				data-y="bottom"
+				data-speed="500"
+				data-easing="easeOutQuad"
+				data-start="0"></div>
+				<div class="caption sfb bold text-center"
+				data-x="center"
+				data-y="120"
+				data-speed="900"
+				data-start="800"
+				data-easing="Sine.easeOut">
+					<h2 class="font-s">Bergabung Bersama <span class="text-color"> One Hope </span> Sekarang</h2>
+					<!-- <h2 class="font-s">Mohon maaf, saat ini <span class="text-color"> One Hope </span> dalam perbaikan</h2> -->
+				</div>
+				<div class="caption sfb bold  text-center "
+				data-x="center"
+				data-y="200"
+				data-speed="900"
+				data-start="1500"
+				data-easing="Sine.easeOIn">
+					<div class="row">
+						<div class="col-md-12">
+							<p class="paragraph-s">
+								Nikmati kemudahan peminjaman yang diutamakan untuk <span style="color: #ffaf36;">karyawati / an</span>
+								<br>
+								dan nikmati juga penyaluran dana lewat One Hope.
+								<br>
+								Yuk tunggu apa lagi! Daftar sekarang!
+								<!-- Kami akan segera kembali, 
+								<br>
+								mohon maaf atas ketidaknyamanannya dan mohon akan kesabarannya. 
+								<br>
+								Terima kasih  -->
+							</p>
+						</div>
+					</div>
+				</div>
+				<div class="caption sfb lowercase-caption text-center"
+				data-x="center"
+				data-y="280"
+				data-speed="1000"
+				data-start="2000"
+				data-easing="Sine.easeOut">
+					<div class="row">
+						<div class="col-md-12 button_banner">
+							<a class="btn btn-text-banner" id="btn_pminjam" style="cursor: pointer;">Peminjam Multiguna</a>
+							<a class="btn btn-text-banner-umkm" style="cursor: pointer;" href="https://www.onehope.co.id/register-umkm.html">Peminjam UMKM</a>
+							<a class="btn btn-text-banner secondary_bg" href="https://www.onehope.co.id/register/lender.html">Pendana</a>
+						</div>	
+					</div>
+				</div>
+			</li>
+			<!-- SLIDE -->
+			<!-- SLIDE -->
+			<!-- <li data-transition="fade" data-slotamount="5" data-masterspeed="1000" data-title="Slide 1"> -->
+				<!-- MAIN IMAGE -->
+				<!-- <img src="https://www.onehope.co.id/assets/templates/onehope/images/banner_2.jpg"  alt="darkblurbg" data-bgrepeat="no-repeat" width="80%"> -->
+				<!-- Transparent Background -->
+				<!-- <div class="tp-caption dark-translucent-bg"
+				data-x="center"
+				data-y="bottom"
+				data-speed="500"
+				data-easing="easeOutQuad"
+				data-start="0"></div>
+				<div class="caption sfb bold text-center"
+				data-x="center"
+				data-y="120"
+				data-speed="900"
+				data-start="800"
+				data-easing="Sine.easeOut">
+					<h2 class="font-s">Bergabung Bersama <span class="text-color"> One Hope </span> Sekarang</h2>
+				</div>
+				<div class="caption sfb bold  text-center "
+				data-x="center"
+				data-y="200"
+				data-speed="900"
+				data-start="1500"
+				data-easing="Sine.easeOIn">
+					<p class="paragraph-s">
+						Nikmati kemudahan peminjaman dan penyaluran dana lewat One Hope.
+						<br>
+						Yuk tunggu apa lagi! Daftar sekarang!
+					</p>
+				</div>
+				<div class="caption sfb lowercase-caption text-center"
+				data-x="center"
+				data-y="280"
+				data-speed="1000"
+				data-start="2000"
+				data-easing="Sine.easeOut">
+					<a class="btn-text" href="https://www.onehope.co.id/register/borrower.html">Peminjam</a>
+					<a class="btn-text secondary_bg" href="https://www.onehope.co.id/register/lender.html">Pendana</a>
+				</div>
+			</li> -->
+			<!-- SLIDE -->
+			<!-- SLIDE -->
+			<!-- <li data-transition="fade" data-slotamount="5" data-masterspeed="1000" data-title="Slide 1"> -->
+				<!-- MAIN IMAGE -->
+				<!-- <img src="https://www.onehope.co.id/assets/templates/onehope/images/banner_2.jpg"  alt="darkblurbg" data-bgrepeat="no-repeat" width="80%"> -->
+				<!-- <img src="http://placehold.it/1920x750"  alt="darkblurbg"  data-bgfit="cover" data-bgposition="left top" data-bgrepeat="no-repeat"> -->
+				<!-- Transparent Background -->
+				<!-- <div class="tp-caption dark-translucent-bg"
+				data-x="center"
+				data-y="bottom"
+				data-speed="500"
+				data-easing="easeOutQuad"
+				data-start="0"></div>
+				<div class="caption sfb bold text-center"
+				data-x="center"
+				data-y="120"
+				data-speed="900"
+				data-start="800"
+				data-easing="Sine.easeOut">
+					<h2 class="font-s">Bergabung Bersama <span class="text-color"> One Hope </span> Sekarang</h2>
+				</div>
+				<div class="caption sfb bold  text-center "
+				data-x="center"
+				data-y="200"
+				data-speed="900"
+				data-start="1500"
+				data-easing="Sine.easeOIn">
+					<p class="paragraph-s">
+						Nikmati kemudahan peminjaman dan penyaluran dana lewat One Hope.
+						<br>
+						Yuk tunggu apa lagi! Daftar sekarang!
+					</p>
+				</div>
+				<div class="caption sfb lowercase-caption text-center"
+				data-x="center"
+				data-y="280"
+				data-speed="1000"
+				data-start="2000"
+				data-easing="Sine.easeOut">
+					<a class="btn-text" href="https://www.onehope.co.id/register/borrower.html">Peminjam</a>
+					<a class="btn-text secondary_bg" href="https://www.onehope.co.id/register/lender.html">Pendana</a>
+				</div>
+			</li> -->
+			<!-- SLIDE -->
+
+		</ul>
+	</div>
+</div>
+				<!--full width banner-->
+
+				<!--revolution end-->
+			</section>
+			<div class="clearfix"></div>
+			<!-- End Intro Section -->
+
+			<div id="story-section" class="padding ptb-xs-60 gray-bg">
+				<div class="container">
+					<div class="row pb-60">
+						<div class="col-sm-12 mb-20">
+							<div class="heading-box pb-30 text-center">
+								<h2>Keunggulan Kami</h2>
+								<span class="b-line"></span>
+							</div>
+
+						</div>
+					</div>
+
+					<div class="row text-center">
+						<div class="col-md-3 col-sm-6 col-xs-12">
+							<div class="featured-item feature-bg-box mb-100">
+								<div class="icon">
+									<i class="ion-pricetags"></i>
+								</div>
+								<div class="title text-uppercase">
+									<h4>Bunga Rendah</h4>
+								</div>
+								<div class="desc">
+									Bunga pinjaman yang disetujui sangat rendah dan terjangkau untuk peminjam
+								</div>
+							</div>
+						</div>
+						<div class="col-md-3 col-sm-6 col-xs-12">
+							<div class="featured-item feature-bg-box mb-100 sub-color_hover">
+								<div class="icon">
+									<i class="ion-social-buffer sub-color"></i>
+								</div>
+								<div class="title text-uppercase">
+									<h4>Tanpa Jaminan</h4>
+								</div>
+								<div class="desc">
+									Pinjam dana di One Hope tidak membutuhkan agunan atau jaminan apapun
+								</div>
+							</div>
+						</div>
+						<div class="col-md-3 col-sm-6 col-xs-12">
+							<div class="featured-item feature-bg-box mb-100">
+								<div class="icon">
+									<i class="ion-android-checkmark-circle"></i>
+								</div>
+								<div class="title text-uppercase">
+									<h4>Proses Mudah</h4>
+								</div>
+								<div class="desc">
+									Pengajuan pinjaman atau penyaluran dana semua dilakukan secara online 24/7 di platform One Hope
+								</div>
+							</div>
+						</div>
+						<div class="col-md-3 col-sm-6 col-xs-12">
+							<div class="featured-item feature-bg-box mb-100 sub-color_hover">
+								<div class="icon">
+									<i class="ion-locked sub-color"></i>
+								</div>
+								<div class="title text-uppercase">
+									<h4>Keamanan Data</h4>
+								</div>
+								<div class="desc">
+									Kami akan selalu melakukan usaha terbaik untuk melindungi data Anda
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="row text-center">
+						<div class="col-md-3"></div>
+						<div class="col-md-6 col-sm-12 col-xs-12">
+							<div class="featured-item feature-bg-box mb-100">
+								<div class="icon">
+									<i class="ion-stats-bars"></i>
+								</div>
+								<div class="title text-uppercase">
+									<h4>TKB90</h4>
+								</div>
+								<div class="desc">
+									<h3>98%</h3>
+								</div>
+							</div>
+						</div>
+						<div class="col-md-3"></div>
+					</div>
+
+				</div>
+			</div>
+
+			<!-- FOOTER -->
+			<!-- FOOTER -->
+<footer class="footer pt-80 pt-xs-60">
+	<div class="container">
+		<!--Footer Info -->
+		<div class="row footer-info mb-60">
+			<div class="col-md-3 col-sm-4 col-xs-12 mb-sm-30">
+				<h4 class="mb-30">Hubungi Kami</h4>
+				<address>
+					<i class="ion-ios-location fa-icons"></i> 
+                        Wisma Nugra Santana<br>
+                        Jl. Jenderal Sudirman Kav 7-8 <br>
+                        Jakarta 11470, Indonesia
+				</address>
+				<ul class="link-small">
+					<li>
+						<!-- <a href="mailto:cs@onehope.co.id"><i class="ion-ios-email fa-icons"></i>cs@onehope.co.id</a> -->
+						<a href="mailto:customer.service@onehope.co.id"><i class="ion-ios-email fa-icons"></i>customer.service@onehope.co.id</a>
+					</li>
+					<li>
+						<!-- <a href="https://api.whatsapp.com/send?phone=6285958054753" target="_blank"><i 
+							class="ion-social-whatsapp fa-icons"></i>+62 859 5805 4753</a> -->
+						<a href="https://api.whatsapp.com/send?phone=6283862768066" target="_blank"><i class="ion-social-whatsapp fa-icons"></i>+62 838 6276 8066</a>
+					</li>
+					<li>
+						<a href="tel:622150718820" target="_blank"><i class="fa fa-icons fa-phone"></i>+62 21 5071 8820</a>
+					</li>
+				</ul>
+				<!-- <div class="icons-hover-black">
+					<a href="javascript:avoid(0);"> <i class="fa fa-facebook"></i> </a><a href="javascript:avoid(0);"> <i class="fa fa-twitter"></i> </a><a href="javascript:avoid(0);"> <i class="fa fa-youtube"></i> </a><a href="javascript:avoid(0);"> <i class="fa fa-dribbble"></i> </a><a href="javascript:avoid(0);"> <i class="fa fa-linkedin"></i> </a>
+				</div> -->
+				<br>
+				<h5 style="font-weight: bold;">Telah terdaftar di :</h5>
+				<img style="width: 75% !important;" src="https://www.onehope.co.id/assets/templates/onehope/images/OJK.png" alt=""/>
+			</div>
+
+			<div class="col-md-5 col-sm-8 col-xs-12 mb-sm-30">
+				<h4 class="mb-30">Informasi</h4>
+				<ul class="link blog-link">
+
+					<!--Disclaimer Modal-->
+					<!-- <li>
+						<a href="#" class="trigger"><i class="fa fa-angle-double-right"></i> Disclaimer</a> -->
+
+						<!-- Modal -->
+						<!-- <div class="modal-wrapper">
+						  	<div class="modal">
+						    	<div class="head">
+						    		<h1>Perhatian</h1> -->
+						      		<!-- <a class="btn-close trigger" href="#">
+						        		<i class="fa fa-times" style="color: #fff" aria-hidden="true"></i>
+						      		</a> -->
+						    	<!-- </div>
+						    	<div class="content">
+						        	<div class="good-job">
+						          		<ol style="color: black;">
+				                            <li><b>1.</b> Pengguna Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (“Fintech Lending”) merupakan wujud kesepakatan dan hubungan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko dan akibat hukum daripadanya ditanggung sepenuhnya oleh masing-masing pihak yang berkontrak.</li>
+				                            <li><b>2.</b> Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar dan kerugian tersebut.</li>
+				                            <li><b>3.</b> Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+				                            <li><b>4.</b> Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman Pinjam-Meminjam atau Fintech lending, disarankan tidak menggunakan layanan ini.</li>
+				                            <li><b>5.</b> Sebelum memanfaatkan Fintech Lending, Penerima Pinjaman wajib mempertimbangkan tingkat bunga pinjaman dan biaya-biaya lainnya sesuai dengan kemampuannya dalam melunasi pinjaman.</li>
+				                            <li><b>6.</b> Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial serta dapat menjadi alat bukti hukum yang sah menurut peraturan mengenai informasi dan transaksi elektronik dalam proses penyelesaian sengketa dan penegakan hukum.</li>
+				                            <li><b>7.</b> Masyarakat Pengguna wajib membaca dan memahami informasi ini sebelum keputusan sebagai Pemberi Pinjaman maupun Penerima Pinjaman. Keputusan Pengguna untuk memanfaatkan Fintech Lending merupakan suatu wujud dan bukti pemahaman Pengguna atas Informasi ini.</li>
+				                            <li><b>8.</b> Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggungjawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+				                            <li><b>9.</b> Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+				                        </ol>
+
+				                        <div class="card-action no-border text-center">
+										<a href="#/" class="color-primary trigger"><i class="fa fa-check" style="color: #fff" aria-hidden="true"></i><b>Saya telah membaca</b></a>
+									</div>
+						        	</div>
+						    	</div>
+						  	</div>
+						</div>
+					</li> -->
+
+					<!--Terms & Condition Modal-->
+					<li>
+						<a href="#" class="trigger_syarat"><i class="fa fa-angle-double-right"></i> Syarat & Ketentuan</a>
+
+						<!-- Modal -->
+						<div class="modal-wrapper2">
+						  	<div class="modal">
+						    	<div class="head">
+						    		<h1>Syarat dan Ketentuan
+						    			<a class="btn-close trigger_syarat" href="#">
+						    				<i class="fa fa-times" style="color: #19b5fe; float: right; padding-right: 10px;" aria-hidden="true"></i>
+						    			</a>
+						    		</h1>
+						    	</div>
+						    	<div class="content">
+						        	<div class="good-job">
+						          		<ol type="1" style="color: black;">
+						          			<li>
+						          				<b>1. Definisi</b>
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>1.1 </b>“S&K”, berarti Syarat dan Ketentuan ini, untuk penggunaan platform One Hope yang dapat direvisi, diamandemen, atau ditambah dari waktu ke waktu.
+						          					</li>
+						          					<li>
+						          						<b>1.2 </b>“Kami”, berarti PT Teknologi Indonesia Sejahtera selaku pemilik dan pengelola platform One Hope beserta seluruh anak perusahaan dan perusahaan terkait.
+						          					</li>
+						          					<li>
+						          						<b>1.3 </b>“Peminjam”, berarti orang perseorangan warga negara Indonesia yang mengajukan pinjaman pada platform One Hope.
+						          					</li>
+						          					<li>
+						          						<b>1.4 </b>“Pendana”, berarti orang perseorangan, badan hukum, badan usaha atau lembaga Indonesia sesuai dengan ketentuan Peraturan Otoritas Jasa Keuangan No. 77/POJK. 01/2016 yang menempatkan dana pada Rekening One Hope untuk disalurkan kepada Peminjam One Hope.
+						          					</li>
+						          					<li>
+						          						<b>1.5 </b>“Platform”, berarti platform One Hope yang merupakan bagian dari Layanan Kami.
+						          					</li>
+						          					<li>
+						          						<b>1.6 </b>“Jasa”, berarti kegiatan operasional One Hope pada Platform yang akan memfasilitasi proses pinjam meminjam berbasis teknologi informasi.
+						          					</li>
+						          					<li>
+						          						<b>1.7 </b>“Hukum”, berarti setiap undang-undang dan peraturan, surat keputusan atau kebijakan yang memiliki kekuatan hukum termasuk peraturan, peraturan daerah, dan perundangan bawahan lainnya, persyaratan dan pedoman dari pemerintah pusat, provinsi, wilayah, kotamadya, kabupaten, atau pemerintahan regional atau otoritas gabungan pemerintahan dan swasta, termasuk yang dari Republik Indonesia dan yuridiksi terkait lainnya, dan termasuk kementerian, departemen, komisi, biro, dewan, administratif dan atau lembaga atau badan pengatur atau instrumen lain darinya yang secara hukum disyaratkan untuk dipatuhi oleh suatu pihak, termasuk hukum dan keadilan bersama;
+						          					</li>
+						          				</ul>
+						          			</li>
+
+						          			<li>
+						          				<b>2. Umum</b>
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>2.1 </b>Apabila terdapat perbedaan dan pertentangan antara S&K dan perjanjian yang mengikat oleh dan dengan Kami, maka peraturan dalam perjanjian yang berlaku.
+						          					</li>
+						          					<li>
+						          						<b>2.2 </b>Dalam S&K ini, semua rujukan kepada badan usaha atau individu, adalah juga sebagai merujuk kepada agen yang sah, penerima hak pengalihan, penerus, ataupun kuasa/wakil dari badan hukum atau individu tersebut selama dianggap wajar. Ungkapan bermakna tunggal diartikan sebagai ungkapan bermakna jamak dan sebaliknya.
+						          					</li>
+						          					<li>
+						          						<b>2.3 </b>Tidak ada Hukum (atau interpretasinya) yang menyatakan ambiguitas dalam suatu dokumen diartikan untuk melawan pihak yang mempersiapkan dokumen terkait S&K ini.
+						          					</li>
+						          					<li>
+						          						<b>2.4 </b>Setiap rujukan Hukum, peraturan, undang-undang atau penetapan adalah merujuk pada amandemen dan perubahan peraturan terkait, atau peraturan yang berada dibawah Hukum, peraturan, atau penetapan tersebut.
+						          					</li>
+						          					<li>
+						          						<b>2.5 </b>Judul yang digunakan untuk S&K ini hanya untuk penjelasan dan referensi saja, dan tidak mempengaruhi penafsiran, atau menjadi bahan pertimbangan, dalam interpretasi S&K ini.
+						          					</li>
+						          				</ul>
+						          			</li>
+
+						          			<li>
+						          				<b>3. Persetujuan</b>
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>3.1 </b>S&K ini merupakan syarat-syarat dan ketentuan-ketentuan dimana Kami akan memberikan jasa dengan pengoperasian Platform yang akan memfasilitasi Jasa.
+						          					</li>
+						          					<li>
+						          						<b>3.2 </b>Anda menyetujui bahwa Kami mempunyai pertimbangan tunggal dan absolut untuk menentukan apakah Anda dapat masuk dalam daftar calon Pendana atau Peminjam. Dalam hal Anda tidak masuk dapat masuk dalam daftar calon Pendana atau Peminjam, Kami tidak berhak untuk menyediakan Jasa ataupun memunculkan kewajiban tambahan apapun kepada Anda sebagai Peminjam atau Pendana.
+						          					</li>
+						          					<li>
+						          						<b>3.3 </b>Ketentuan penyediaan Jasa dari Kami akan tunduk pada Hukum dan S&K ini, dan Kami tidak bertanggung jawab atas tindakan yang diambil oleh pihak manapun dalam rangka mematuhi Hukum dan S&K ini kecuali memperoleh persetujuan terlebih dahulu dari Kami.
+						          					</li>
+						          					<li>
+						          						<b>3.4 </b>Kecuali diatur lain, Jasa yang disediakan oleh Kami dapat termasuk memfasilitasi Pinjaman, atau jenis jasa lain yang Kami akan perkenalkan dari waktu ke waktu.
+						          					</li>
+						          				</ul>
+						          			</li>
+
+						          			<li>
+						          				<b>4. Verifikasi Informasi</b>
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>4.1 </b>Ketika menerima pengajuan Jasa, analis kredit Kami akan mengadakan evaluasi Peminjam. Selama proses berlangsung, Kami akan menghubungi lembaga, perusahaan, atau individu terkait untuk mencari informasi, melakukan verifikasi, dan konfirmasi informasi terkait Peminjam, termasuk (namun tidak terbatas pada) catatan historis hukum dan kredit. Peminjam wajib memberikan izin dan kuasa kepada Kami untuk melakukan hal-hal tersebut.
+						          					</li>
+						          					<li>
+						          						<b>4.2 </b>Kecuali Kami diwajibkan oleh hukum, atau telah menerima izin tertulis sebelumnya dari Peminjam, Kami tidak akan memberikan informasi atau membuka dokumen yang diberikan oleh Peminjam kepada pihak ketiga.
+						          					</li>
+						          					<li>
+						          						<b>4.3</b>Setelah hasil yang memadai dari evaluasi Kami, Kami akan menginfokan Peminjam mengenai syarat dan ketentuan Jasa melalui email dan apakah Peminjam dapat masuk dalam daftar calon Peminjam di Platform.
+						          					</li>
+						          				</ul>
+						          			</li>
+
+						          			<li>
+						          				<b>5. Pelunasan Pinjaman</b>
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>5.1 </b>Pelunasan Pinjaman beserta biaya - biayanya, harus dilakukan secara berkala. Ketika Peminjam mengalami gagal bayar, Kami akan memberikan peringatan tidak dilakukan pembayaran kepada Peminjam dalam jangka waktu 7 (tujuh) Hari Kerja. Apabila Peminjam gagal membayar membayar kembali, Peminjam dinyatakan wanprestasi. Apabila terjadi wanprestasi, Kami akan melakukan restrukturisasi skema pembayaran kembali Pembiayaan Peminjam dan dapat melakukan tindakan hukum dalam proses penyelesaian.
+						          					</li>
+						          					<li>
+						          						<b>5.2 </b>Peminjam memahami, dan setuju untuk mematuhi untuk membayar setiap pengaturan fasilitas Pembiayaan, biaya lain-lain kepada Kami dan/ atau pihak terkait lainnya dalam melakukan pengaturan dan administratif fasilitas Pembiayaan dan Perjanjian terkait. Sebagai tambahan, Peminjam sepakat untuk membayar semua denda, biaya keterlambatan pembayaran, biaya penagihan, dan biaya lain kepada Kami sebagai hasil dari kegiatan yang dilakukan oleh Kami atas bagian dari Jasa.
+						          					</li>
+						          				</ul>
+						          			</li>
+
+						          			<li>
+						          				<b>6. Representasi & Jaminan</b>
+						          				<br>
+						          				Peminjam mewakili dan menjamin kepada Kami bahwa Peminjam:
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>- </b>Mampu membayar hutang dan tidak ada alasan yang menyatakan bahwa Peminjam tidak mampu membayar hutangnya ketika jatuh tempo dan harus dibayar;
+						          					</li>
+						          					<li>
+						          						<b>- </b>Kewajiban yang diasumsikan mengikat kepada Peminjam dalam S&K dan perjanjian lainnya terkait juga dianggap legal, sah, mengikat, dan dapat ditegakkan kepada Peminjam;
+						          					</li>
+						          					<li>
+						          						<b>- </b>Semua informasi yang diberikan Peminjam kepada Kami adalah benar dan akurat secara materi dan sesuai dengan tanggal dokumen diberikan atau tanggal yang tertera pada dokumen; dan
+						          					</li>
+						          					<li>
+						          						<b>- </b>Tidak ada tindakan hukum, gugatan, atau proses hukum, atau didepan pengadilan, sidang, badan pemerintahan, agensi atau badan resmi atau arbitrator (baik dalam proses atau akan diajukan) yang dapat berdampak pada legalitas, keabsahan, atau penegakan S&K ini atau perjanjian lainnya yang terkait, atau mempengaruhi kemampuan Peminjam untuk menjalankan kewajiban.
+						          					</li>
+						          				</ul>
+						          			</li>
+
+						          			<li>
+						          				<b>7. Kuasa</b>
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>7.1 </b>Peminjam memberikan kuasa kepada Kami untuk:
+						          						<ul style="color: black; padding-left: 20px;">
+						          							<li>
+						          								<b>- </b>Melaksanakan pengecekan pembiayaan kepada Peminjam;
+						          							</li>
+						          							<li>
+						          								<b>- </b>Mendapatkan dan melakukan verifikasi informasi mengenai Peminjam, sesuai dengan pertimbangan dari Kami jika dianggap perlu;
+						          							</li>
+						          							<li>
+						          								<b>- </b>Menggunakan semua sumber relevan, yang dapat digunakan oleh Kami, untuk menyediakan informasi yang dibutuhkan oleh Kami terkait dengan fasilitas Jasa yang diberikan; dan
+						          							</li>
+						          							<li>
+						          								<b>- </b>Mengungkapkan informasi dan/ atau data terkait Peminjam dan rekening-rekeningnya kepada Kami, atau informasi lainnya yang dipandang penting oleh Kami.
+						          							</li>
+						          						</ul>
+						          					</li>
+
+						          					<li>
+						          						<b>7.2 </b>Pendana memberikan kuasa kepada Kami untuk:
+						          						<ul style="color: black; padding-left: 20px;">
+						          							<li>
+						          								<b>- </b>Meneruskan kembali dana yang ditempatkan ke rekening Kami kepada Peminjam yang membutuhkan pembiayaan; dan
+						          							</li>
+						          							<li>
+						          								<b>- </b>Mendapatkan dan melakukan verifikasi informasi mengenai Pendana, sesuai dengan pertimbangan dari Kami jika dianggap perlu.
+						          							</li>
+						          						</ul>
+						          					</li>
+						          				</ul>
+						          			</li>
+
+						          			<li>
+						          				<b>8. Ganti Rugi</b>
+						          				<br>
+						          				Peminjam setuju untuk mengganti rugi kepada Kami terhadap atas semua kerugian, pajak, biaya, biaya hukum, dan kewajiban (saat ini, di masa yang akan datang, kontingensi, atau apapun yang berbasis ganti rugi), yang diderita oleh Kami sebagai hasil atau hubungan dari pelanggaran S&K atau perjanjian lainnya terkait yang dilakukan oleh Peminjam dan/atau tindakan yang dilakukan oleh Kami ketika terjadinya pelanggaran S&K oleh Peminjam atau perjanjian lainnya yang terkait. 
+						          			</li>
+
+						          			<li>
+						          				<b>9. Pengecualian dan Batasan Kewajiban</b>
+						          				<br>
+						          				Kami tidak bertanggung jawab secara kontraktual dan ketika terjadi pelanggaran Perjanjian, (termasuk kelalaian atau pelanggaran kewajiban), untuk (i) terjadinya kehilangan keuntungan, bisnis atau pendapatan, (ii) setiap biaya atau beban, atau secara tidak langsung, atau langsung, diderita atau disebabkan oleh Peminjam sebagai hasil atau dalam hubungan dengan kententuan penyediaan Jasa.
+						          			</li>
+
+						          			<li>
+						          				<b>10. Hukum dan Peraturan Yang Berlaku</b>
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>10.1 </b>S&K ini akan diatur dan ditafsirkan sesuai dengan ketentuan hukum Republik Indonesia;
+						          					</li>
+						          					<li>
+						          						<b>10.2 </b>Dalam rangka mematuhi gugatan atau tindakan hukum atau prosedur (tiap-tiapnya akan disebut sebagai "Prosedur") yang terkait perselisihan yang timbul akibat atau dalam kaitannya dengan S&K ini, setiap pihak akan tunduk pada jurisdiksi Badan Arbitrase Nasional Indonesia (BANI).
+						          					</li>
+						          				</ul>
+						          			</li>
+				                        </ol>
+						        	</div>
+						    	</div>
+						  	</div>
+						</div>
+					</li>
+
+					<!--Privacy Modal-->
+					<li>
+						<a href="#" class="trigger_privasi"><i class="fa fa-angle-double-right"></i> Kebijakan Privasi</a>
+
+						<!-- Modal -->
+						<div class="modal-wrapper3">
+						  	<div class="modal">
+						    	<div class="head">
+						    		<h1>Kebijakan Privasi
+						    			<a class="btn-close trigger_privasi" href="#">
+						    				<i class="fa fa-times" style="color: #19b5fe; float: right; padding-right: 10px;" aria-hidden="true"></i>
+						    			</a>
+						    		</h1>
+						    	</div>
+						    	<div class="content">
+						        	<div class="good-job">
+						          		<ol type="1" style="color: black;">
+						          			<li>
+						          				<b>1. Definisi</b>
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>1.1 </b>“Kebijakan”, berarti kebijakan privasi yang mengatur segala prosedur informasi pada platform One Hope.
+						          					</li>
+						          					<li>
+						          						<b>1.2 </b>“Kami”, berarti PT Teknologi Indonesia Sejahtera selaku pemilik dan pengelola platform One Hope beserta seluruh anak perusahaan dan perusahaan terkait.
+						          					</li>
+						          					<li>
+						          						<b>1.3 </b>“Anda”, berarti tiap orang yang mengakses dan menggunakan Layanan yang disediakan oleh Kami.
+						          					</li>
+						          					<li>
+						          						<b>1.4 </b>“Layanan”, berarti setiap dan keseluruhan Layanan yang disediakan oleh DevelopmentPT Teknologi Indonesia Sejahtera; tidak terbatas pada informasi yang disediakan, halaman website, dan fitur dukungan oleh Kami.
+						          					</li>
+						          					<li>
+						          						<b>1.5 </b>“Platform”, berarti platform One Hope yang merupakan bagian dari Layanan Kami.
+						          					</li>
+						          					<li>
+						          						<b>1.6 </b>“Pihak Ketiga”, berarti pihak ketiga manapun, termasuk namun tidak terbatas juga untuk menghindari keraguan, baik individu maupun entitas, pihak lain dalam kontrak, pemerintah, atau swasta.
+						          					</li>
+						          					<li>
+						          						<b>1.7 </b>“Informasi”, berarti setiap dan seluruh data baik pribadi maupun tidak yang diberikan oleh Anda kepada Kami, yang diperoleh lewat penggunaan ataupun dari Pihak Ketiga dengan izin Anda.
+						          					</li>
+						          				</ul>
+						          			</li>
+
+						          			<li>
+						          				<b>2. Pengumpulan Informasi</b>
+						          				<br>
+						          				Kami mengumpulkan Informasi mengenai Anda baik secara langsung maupun secara tidak langsung dengan seizin Anda saat Anda mengakses atau menggunakan AplikasiPlatform dengan tujuan melakukan evaluasi dan konfirmasi data konsumen, serta memberikan Layanan yang lebih baik kepada Anda. Berikut adalah lingkup Informasi Anda yang akan kami kumpulkan:
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>2.1</b>A2.1	Informasi yang kami dapatkan langsung dari Anda.
+						          						<ol type="a" style="color: black; padding-left: 20px;">
+						          							<li>
+						          								<b>a. </b>Informasi pribadi Anda termasuk namun tidak terbatas pada data diri, data KTP, data pekerjaan, rekening bank, lokasi, serta dokumen dan data lainnya sebagaimana diminta pada saat pendaftaran akun, pengajuan atau penyaluran pinjaman.
+						          							</li>
+						          							<li>
+						          								<b>b. </b>Rekap interaksi langsung dengan Kami, , termasuk namun tidak terbatas pada percakapan telepon email, dan media sosial dengan analis kredit atau layanan konsumen yang termonitor dan terekam dalam sistem Kami, dan jawaban kuesioner dan survei dari Kami.
+						          							</li>
+						          						</ol>
+						          					</li>
+						          					<li>
+						          						<b>2.2 </b>Informasi yang kami dapatkan dari Pihak Ketiga.
+						          						Seluruh informasi dari anggota keluarga, teman, agen referensi kredit, penyedia layanan terkait kelayakan dan riwayat kredit, sebagai upaya mengkonfirmasi kebenaran Informasi Anda serta mengevaluasi status kredit Anda. Termasuk namun tidak terbatas pada percakapan telepon dengan analis kredit dan referensi lainnya. 
+						          					</li>
+						          					<li>
+						          						<b>2.3 </b>Informasi yang kami dapatkan dari Anda melalui penggunaan Platform. Saat Anda mengakses Platform, Kami akan memunculkan pertanyaan izin akses untuk Informasi yang tergolong pribadi. Anda dapat menolak izin akses yang kami ajukan, namun ini akan berpengaruh pada keterbatasan penggunaan fitur Platform. Berikut merupakan informasi yang kami dapatkan melalui penggunaan Platform:
+						          						<ol type="a" style="color: black; padding-left: 20px;">
+						          							<li>
+						          								<b>a. </b>sistem operasi dan tipe perangkat yang Anda gunakan;
+						          							</li>
+						          							<li>
+						          								<b>b. </b>lokasi Anda melalui teknologi <i>Global Positioning System </i>;
+						          							</li>
+						          							<li>
+						          								<b>c. </b>informasi tidak langsung yang tidak dapat diidentifikasi secara pribadi yang mungkin terkait dengan Anda selaku pengguna, termasuk data keanggotaan, <i>cookies</i>, alamat IP, serta hal lain termasuk preferensi pencapaian dan demografi;
+						          							</li>
+
+						          						</ol>
+						          					</li>
+						          				</ul>
+						          			</li>
+
+						          			<li>
+						          				<b>3. Penyimpanan dan Perlindungan Informasi </b>
+						          				<br>
+						          				DevelopmentPT Teknologi Indonesia Sejahtera selalu mengambil langkah terbaik baik dari aspek elektronik maupun manajemen demi melindungi Informasi Anda, namun tidak terbatas pada SSL, penyimpanan informasi terenkripsi, dan akses kontrol pada pusat data. Kami selalu memberlakukan prosedur yang ketat dan fitur keamanan terbaik agar tidak terjadi kebocoran, kerusakan, pemusnahan atau kehilangan pada Informasi Anda. Kami juga tunduk kepada hukum perlindungan data di Indonesia.
+						          				<br>
+						          				Informasi Anda disimpan di dalam server kami yang berlokasi di Indonesia, sebagai upaya menjamin keamanan dan backup Informasi tersebut. Kami mungkin akan menyimpan Informasi Anda di dalam server Pihak Ketiga. 
+						          				<br>
+						          				Kami membatasi akses ke Infomasi hanya kepada karyawan PT Teknologi Indonesia Sejahtera dan Pihak Ketiga yang perlu mengetahui informasi tersebut untuk memprosesnya bagi kami, dan tunduk pada kewajiban perjanjian kerahasiaan yang tegas, serta dapat dikenakan sanksi atau dihentikan jika gagal memenuhi kewajiban ini. Sistem keamanan kami telah memenuhi standar industri dan Kami senantiasa mengamati perkembangan internet guna memastikan sistem Kami berkembang seperti yang disyaratkan.
+						          				<br>
+						          				Kami akan berusaha sebisa mungkin dalam batas yang wajar meminta Pihak Ketiga untuk melindungi Informasi Anda. Namun tidak menjamin bahwa Pihak Ketiga akan berusaha melindungi Informasi Anda sesuai dengan permintaan kami. Kami juga tidak bertanggung jawab atas segala perbuatan yang dilakukan oleh Pihak Ketiga. Apabila Anda menemukan risiko pada saat mengakses halaman web atau platform milik Pihak Ketiga, Kami sarankan untuk menghentikannya demi melindungi hak Anda.
+						          			</li>
+
+						          			<li>
+						          				<b>4. Penggunaan dan Pembagian Informasi </b>
+						          				<br>
+						          				Kami akan menggunakan Informasi Anda atau menyampaikannya kepada Pihak Ketiga demi menjalankan kapasitas Kami dalam memberikan Layanan terbaik kepada Anda dan demi meningkatkan mutu Layanan Kami, termasuk namun tidak terbatas untuk memenuhi beberapa tujuan berikut:
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>4.1 </b>Kami dibantu Pihak Ketiga dengan pengelolaan yang resmi yang akan melakukan pengecekkan dan verifikasi Informasi yang Kami dapatkan dari Anda baik secara langsung maupun tidak.
+						          					</li>
+						          					<li>
+						          						<b>4.2 </b>Kelancaran proses penyaluran dana dan pelunasan pinjaman. Mengenai transaksi keuangan yang terjadi antara Anda dengan Kami melalui Pihak Ketiga yang menyediakan layanan pembayaran untuk Kami, di saat Anda melakukan transaksi maka Pihak Ketiga tersebut dapat melihat sebagian Informasi Anda.
+						          					</li>
+						          					<li>
+						          						<b>4.3 </b>Peningkatan pemahaman Anda terhadap Layanan Kami lewat pengiriman informasi elektronik terkait status Layanan dalam bentuk notifikasi, iklan, bonus serta informasi komersial lainnya.
+						          					</li>
+						          					<li>
+						          						<b>4.4 </b>Pelaksanaan statistik serta pengolahan terhadap Informasi Anda sebagai data tren, analisa, sampel penelitian, riset pasar dan data demografi.
+						          					</li>
+						          					<li>
+						          						<b>4.5 </b>Pencegahan aktivitas illegal.
+						          					</li>
+						          					<li>
+						          						<b>4.6 </b>Apabila Anda selaku peminjam tidak menjalankan kewajiban pelunasan pinjaman tepat pada waktunya, maka Informasi mengenai keterlambatan pelunasan pinjaman dapat dibagikan ke Pihak Ketiga, yang termasuk namun tidak terbatas kepada kontak darurat yang Anda berikan kepada Kami. Pembagian informasi dalam tujuan pelunasan pinjaman tepat waktu ini Kami lakukan dengan cara menghubungi lewat telepon, menghubungi lewat pesan singkat atau media sosial, dan menggunakan alat telekomunikasi lainnya.
+						          					</li>
+						          					<li>
+						          						<b>4.7 </b>Apabila Anda tidak menjalankan kewajiban mengembalikan pinjaman tepat pada waktunya, maka Informasi mengenai keterlambatan pelunasan pinjaman dapat dibagikan kepada Pihak Ketiga yang menjalin kerja sama dengan Kami untuk membantu penagihan pengembalian pinjaman, kepada instansi pemerintah yang memiliki kewenangan dalam bidang keuangan atau kredit masyarakat, organisasi penilaian kredit, dan pihak yang berwajib seperti polisi, kepaniteraan pengadilan, kejaksaan dalam rangka pembuatan pelaporan atau gugatan. 
+						          					</li>
+						          					<li>
+						          						<b>4.8 </b>Transaksi antara Anda dan Pihak Ketiga dengan dasar Pihak Ketiga membutuhkan informasi pribadi sebagai data pendukung keputusan. Apabila Anda memberi kuasa kepada Pihak Ketiga untuk mendapatkan Informasi Anda dari Kami, maka berdasarkan peraturan perundangan-undangan serta kuasa yang Anda berikan, Kami berhak membagikan Informasi Anda kepada Pihak Ketiga tersebut.
+						          					</li>
+						          					<li>
+						          						<b>4.9 </b>Sesuai dengan komitmen kami untuk mematuhi hukum yang berlaku di Indonesia, Kami diwajibkan untuk membuka akses Informasi Anda kepada Pihak Ketiga yang memiliki kewenangan seperti pemerintah, pengadilan, kepolisian, kejaksaan, hanya jika terdapat perintah yang sah.
+						          					</li>
+						          					<li>
+						          						<b>4.10 </b>Apabila Kami berencana untuk merger dengan Pihak Ketiga, diakuisisi oleh Pihak Ketiga, melakukan kegiatan pasar modal lainnya, termasuk namun tidak terbatas pada IPO dan penerbitan obligasi, atau dikarenakan situasi lain seperti due diligence dari Pihak Ketiga yang wajib kami jalankan; maka Kami akan memberikan Informasi Anda kepada Pihak Ketiga.
+						          					</li>
+						          				</ul>
+						          				Saat Kami membagikan Informasi Anda dengan Pihak Ketiga, Kami berkomitmen untuk menjaga kerahasiaan Informasi Anda melalui cara seperti menandatangani perjanjian kerahasiaan dengan Pihak Ketiga.
+						          				<br>
+						          				Komitmen kami untuk memberikan layanan yang mudah bagi Anda terus kami tingkatkan, dan kerja sama dari Anda sangat diperlukan. Hal tersebut untuk menghindari situasi-situasi yang tidak perlu dilakukan, contohnya kondisi saat Kami memberikan informasi mengenai pinjaman Anda kepada Pihak Ketiga, selain diri Anda sendiri. Kami akan berupaya untuk melakukan penagihan hanya dengan Anda dan kontak darurat yang Anda berikan. Seluruh biaya atau kerugian yang muncul akibat keterlambatan pembayaran pinjaman, biaya investigasi, biaya pengacara, biaya penuntutan/ gugatan, seluruhnya ditanggung oleh Anda.  
+						          			</li>
+
+						          			<li>
+						          				<b>5. Batas Usia</b>
+						          				<br>
+						          				Untuk dapat menggunakan Layanan kami, Anda harus berusia 18 tahun atau lebih. Jika tidak memenuhi syarat usia, maka Anda tidak diizinkan atau diperkenankan untuk menggunakan Layanan apapun yang disediakan oleh PT Teknologi Indonesia Sejahtera.
+						          			</li>
+
+						          			<li>
+						          				<b>6. Lingkup Pemakaian</b>
+						          				<br>
+						          				Bagi Anda pengguna platform One Hope, Kebijakan ini merupakan bagian yang tak terpisahkan dari perjanjian pinjaman serta syarat dan ketentuan pada Platform One Hope. Selain itu, Kebijakan ini juga berlaku bagi semua Layanan dari PT Teknologi Indonesia Sejahtera kecuali layanan yang memiliki kebijakan privasi sendiri. 
+						          				<br>
+						          				Mohon diperhatikan bahwa baik Pihak Ketiga yang bertransaksi dengan Anda, situs Pihak Ketiga yang Anda akses, Layanan Pihak Ketiga yang Anda gunakan ataupun Pihak Ketiga yang menerima Informasi Anda dari PT Teknologi Indonesia Sejahtera mungkin memiliki kebijakan privasi tersendiri. Oleh karena itu, saat Anda mengecek halaman web atau platform milik Pihak Ketiga, Anda kemungkinan dapat menemukan cookie atau logo Kami pada halaman web atau platform tersebut. Begitupun sebaliknya, mereka mungkin menempatkan cookie atau logo mereka pada Platform Kami, harap diingat bahwa cookie atau logo tersebut tidak ada di bawah kendali Kami dan pemakaiannya juga tidak terikat dengan Kebijakan ini.
+						          			</li>
+
+						          			<li>
+						          				<b>7. Perubahan </b>
+						          				<br>
+						          				Kebijakan ini dapat berubah dari waktu ke waktu. Kami akan memberikan notifikasi perubahan Kebijakan pada halaman ini.
+						          				<br>
+						          				Pasca perubahan, untuk Pengguna Baru, apabila Anda tetap terus mengakses platform One Hope dan Layanan lainnya yang disediakan PT Teknologi Indonesia Sejahtera, hal tersebut menandakan Anda telah dengan seksama membaca, mengerti dan menerima revisi dari Kebijakan ini.
+						          				<br>
+						          				Setiap Kebijakan Privasi dan perubahannya berlaku kepada setiap orang, baik pengguna baru maupun orang yang telah dan/atau pernah mengakses platform One Hope sebelumnya, termasuk namun tidak terbatas kepada orang yang tidak lagi mengakses Platform namun masih memiliki ikatan utang-piutang atau pembayaran yang belum selesai dengan PT Teknologi Indonesia Sejahtera.
+						          			</li>
+
+						          			<li>
+						          				<b>8. Kejelasan, Kepastian Hhukum dan Transparansi</b>
+						          				<br>
+						          				Peminjam setuju untuk mengganti rugi kepada Kami terhadap atas semua kerugian, pajak, biaya, biaya hukum, dan kewajiban (saat ini, di masa yang akan datang, kontingensi, atau apapun yang berbasis ganti rugi), yang diderita oleh Kami sebagai hasil atau hubungan dari pelanggaran S&K atau perjanjian lainnya terkait yang dilakukan oleh Peminjam dan/atau tindakan yang dilakukan oleh Kami ketika terjadinya pelanggaran S&K oleh Peminjam atau perjanjian lainnya yang terkait. 
+						          				<ul style="color: black; padding-left: 20px;">
+						          					<li>
+						          						<b>8.1 </b>One Hope tidak akan memberi ganti rugi, merespon i dan tidak dapat dilibatkan, berikut karyawan, anak perusahaan, perusahaan terkait atau perwakilannya, atas setiap klaim, tuntutan, permintaan atau pernyataan apapun yang timbul dari atau terkait Kerugian dan Masalah Hukum yang diajukan tanpa menyertakan perhitungan pasti yang telah dikuantifisir, akurat dan dapat dipertanggungjawabkan atas kerugian riil dan langsung (<i>factual and direct damage</i>) yang Anda alami, berikut yang dapat diterima oleh pengadilan atau institusi yudisial terkait mengenai kesalahan atau kelalaian One Hope berdasarkan Pasal 1865 dan 1866 Kitab Undang-Undang Hukum Perdata, Pasal 164 Het Herziene Indonesisch Reglement (H.I.R) dan Pasal 5 ayat (1) Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik.
+						          					</li>
+						          					<li>
+						          						<b>8.2 </b>PlusOne Hope tidak bertanggung jawab atas akurasi (kecuali Informasi Pribadi yang telah diverifikasi oleh One Hope sesuai kebijakannya), keabsahan, legalitas dan kelengkapan Informasi Pribadi Anda serta tidak diwajibkan untuk memberitahu Anda atau pihak manapun perihal tersebut kecuali diwajibkan secara hukum; dan/atau
+						          					</li>
+						          					<li>
+						          						<b>8.3 </b>One Hope tidak bertanggung jawab atas pelanggaran hukum Anda atau hak pihak ketiga manapun akibat atau terkait perolehan atau pemberian Informasi pribadi. Dalam hal terdapat penunjukkan pihak ketiga untuk penyimpanan Informasi pribadi, maka Anda tidak dapat menuntut, meminta ganti rugi atau manfaat apapun dari One Hope, termasuk karyawan, kuasa, perwakilan, perusahaan terkait atau pihak yang terkait dengan One Hope dalam hal terjadi pelanggaran kerahasiaan atau kegagalan perlindungan rahasia Informasi pribadi atau kerugian dan masalah hukum yang melibatkan, disebabkan atau dilakukan oleh pihak ketiga penyimpan Informasi pribadi yang bersangkutan. Namun, One Hope akan tetap berupaya sewajarnya untuk memberitahu Anda mengenai pelanggaran kerahasiaan tersebut ketika One Hope mengetahuinya dari pihak ketiga tersebut. 
+						          					</li>
+						          				</ul>
+						          			</li>
+
+						          			<li>
+						          				<b>9.Pengecualian dan Batasan Kewajiban</b>
+						          				<br>
+						          				Kami tidak bertanggung jawab secara kontraktual dan ketika terjadi pelanggaran Perjanjian, (termasuk kelalaian atau pelanggaran kewajiban), untuk (i) terjadinya kehilangan keuntungan, bisnis atau pendapatan, (ii) setiap biaya atau beban, atau secara tidak langsung, atau langsung, diderita atau disebabkan oleh Peminjam sebagai hasil atau dalam hubungan dengan kententuan penyediaan Jasa.
+						          			</li>
+
+						          			<li>
+						          				<b>10. Hubungi Kami</b>
+						          				<br>
+						          				Apabila Anda memiliki pertanyaan mengenai Kebijakan Privasi ini, jangan ragu untuk menanyakannya kepada Kami via email cs@onehope.co.id .
+						          			</li>
+				                        </ol>
+						        	</div>
+						    	</div>
+						  	</div>
+						</div>
+					</li>
+
+					<li>
+						<a href="https://www.onehope.co.id/sop_cs.html"><i class="fa fa-angle-double-right"></i> Standar Operasional Prosedur</a>
+					</li>
+
+					<!--FAQ Modal-->
+					<li>
+						<a href="#" class="trigger_faq"><i class="fa fa-angle-double-right"></i> FAQ</a>
+
+						<!-- Modal -->
+						<div class="modal-wrapper4">
+						  	<div class="modal">
+						    	<div class="head">
+						    		<h1>FAQ 
+						    			<a class="btn-close trigger_faq" href="#">
+						    				<i class="fa fa-times" style="color: #19b5fe; float: right; padding-right: 10px;" aria-hidden="true"></i>
+						    			</a>
+						    		</h1>
+						      		
+						    	</div>
+						    	<div class="content">
+						        	<div class="good-job">
+						        		<div class="row">
+						        			<div class="col-md-12 col-sm-12">
+						        				<div class="col-md-6 col-sm-12">
+						        					<h3 style="color: #19b5fe;">Pinjaman</h3>
+						        					<div class="panel-group service-faq faq" id="accordion">
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapse-1" aria-expanded="true"> 1. Apa saja persyaratan pengajuan pinjaman? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-1" class="panel-collapse collapse in">
+																<div class="panel-body">
+																	<ul type="a" style="color: #1e1e1e;">
+																		<li>a. Warga Negara Indonesia (WNI) minimum berusia 18 tahun.</li>
+																		<li>b. Memiliki KTP.</li>
+																		<li>c. Memiliki rekening bank lokal dan pendapatan stabil.</li>
+																		<li>d. Memiliki nomor handphone tetap.</li>
+																	</ul>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapse-2" aria-expanded="false"> 2. Data apa saja yang harus disediakan untuk mengajukan pinjaman? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-2" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Anda hanya perlu menyediakan KTP, foto diri dan rekening bank milik pribadi.
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapse-3" aria-expanded="false"> 3. Apakah data pengajuan saya dapat diperbaharui? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-3" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Data pengajuan yang telah diterima oleh pihak kami tidak dapat diperbaharui. Silahkan pastikan Anda mengisikan semua data dengan tepat dan akurat untuk mempermudah evaluasi.
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapse-4" aria-expanded="false"> 4. Bagaimana jika pengajuan saya ditolak? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-4" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Apabila pengajuan Anda ditolak maka silahkan menunggu 30 hari untuk melakukan pengajuan kembali.
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapse-5" aria-expanded="false"> 5. Berapa lama proses evaluasi pengajuan saya? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-5" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Proses evaluasi pengajuan akan memakan waktu selambat-lambatnya 1 x 24 jam.
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapse-6" aria-expanded="false"> 6. Berapa lama proses pencairan dana? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-6" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Proses pencairan dana akan memakan waktu selambat-lambatnya 1 x 24 jam.
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapse-7" aria-expanded="false"> 7. Bagaimana cara melakukan pelunasan pinjaman? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-7" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Pelunasan pinjaman dapat dilakukan melalui aplikasi dengan beberapa metode pelunasan pinjaman:
+																	</p>
+																	<ul type="a" style="color: #1e1e1e;">
+																		<li>a. ATM</li>
+																		<li>b. Mobile Banking</li>
+																		<li>c. Internet Banking</li>
+																		<li>d. Minimarket</li>
+																	</ul>
+																	<p style="color: #1e1e1e;">Untuk detail prosesnya dapat dicek pada halaman Kode Pembayaran</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapse-8" aria-expanded="false"> 8. Apa yang akan terjadi jika saya telat melakukan pelunasan pinjaman? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-8" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Apabila Anda melewati batas waktu pelunasan pinjaman maka Anda akan dikenakan denda dan akan berpengaruh ke penilaian kredit Anda.
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion" href="#collapse-9" aria-expanded="false"> 9. Bagaimana jika saya mengalami kesulitan pada saat pelunasan? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-9" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Apabila Anda mengalami kendala dalam pelunasan pinjaman, silahkan hubungi customer service.
+																	</p>
+																</div>
+															</div>
+														</div>
+													</div>
+						        				</div>
+
+						        				<div class="col-md-6 col-sm-12">
+						        					<h3 style="color: #19b5fe;">Pendanaan</h3>
+						        					<div class="panel-group service-faq faq" id="accordion2">
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion2" href="#collapse-1a" aria-expanded="true"> 1. Mengapa memilih kami? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-1a" class="panel-collapse collapse in">
+																<div class="panel-body">
+																	<ul type="a" style="color: #1e1e1e;">
+																		<li>a. Keuntungan stabil dengan bunga tahunan mencapai 12.775%</li>
+																		<li>b. Keunggulan teknologi manajemen risiko dan kecanggihan analisa data.</li>
+																		<li>c. Membantu mendorong perkembangan perekonomian lokal.</li>
+																	</ul>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion2" href="#collapse-2a" aria-expanded="false"> 2. Siapa yang dapat melakukan pendanaan? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-2a" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Warga Negara Indonesia (WNI) berusia minimal 18 tahun atau Badan Hukum yang berdasarkan hukum Indonesia. Dapat membuktikan keabsahan identitas diri melalui KTP, SK dan Rekening Bank di Indonesia yang akan dievaluasi oleh tim analisa kredit One Hope.
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion2" href="#collapse-3a" aria-expanded="false"> 3. Apa saja syarat untuk mendanai? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-3a" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Syarat pendanaan cukup mudah yaitu dengan melakukan deposit dana minimal Rp 50.000.000 serta menjamin legalitas sumber dana.
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion2" href="#collapse-4a" aria-expanded="false"> 4. Bagaimana proses pendanaan? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-4a" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<ul type="a" style="color: #1e1e1e;">
+																		<li>a. Isi ulang saldo pendanaan.</li>
+																		<li>b. Cari peminjam yang sesuai.</li>
+																		<li>c. Lakukan pendanaan kepada kandidat yang dikehendaki.</li>
+																		<li>d. Terima pelunasan.</li>
+																		<li>e. Tarik dana dari akun.</li>
+																	</ul>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion2" href="#collapse-5a" aria-expanded="false"> 5. Berapa lama periode pendanaan? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-5a" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Periode pendanaan yang tersedia saat ini adalah 30 hari.
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion2" href="#collapse-6a" aria-expanded="false"> 6. Berapakah jumlah minimum dan maksimum pendanaan? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-6a" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Setoran minimal untuk memulai pendanaan di One Hope adalah Rp 50.000.000, tanpa maksimal.
+																	</p>
+																</div>
+															</div>
+														</div>
+														<div class="panel panel-default">
+															<div class="panel-heading">
+																<h4 class="panel-title"><a class="collapsed" data-toggle="collapse" data-parent="#accordion2" href="#collapse-7a" aria-expanded="false"> 7. Kapan dana dapat dicairkan dan melihat keuntungannya? <i class="fa fa-plus collape-plus"></i></a></h4>
+															</div>
+															<div id="collapse-7a" class="panel-collapse collapse">
+																<div class="panel-body">
+																	<p style="color: #1e1e1e;">
+																		Anda dapat melakukan penarikan dana yang disalurkan setelah periode pendanaan berakhir.
+																	</p>
+																</div>
+															</div>
+														</div>
+
+													</div>
+						        				</div>
+						        			</div>
+							          		
+										</div>
+
+				                        <!-- <div class="card-action no-border text-center">
+											<a href="#/" class="color-primary trigger_faq"><i class="fa fa-check" style="color: #fff" aria-hidden="true"></i><b>Saya telah membaca</b></a>
+										</div> -->
+						        	</div>
+						    	</div>
+						  	</div>
+						</div>
+					</li>
+				</ul>
+
+				<br><br>
+				<h5 style="font-weight: bold;">Anggota dari : </h5>
+				<img style="width: 75% !important;" src="https://www.onehope.co.id/assets/templates/onehope/images/Logo-AFPI.png" alt=""/>
+			</div>
+
+			<div class="col-md-4 col-sm-12 col-xs-12 mt-sm-30 mt-xs-30">
+				<div class="newsletter text-left">
+					<!-- <h4 class="mb-30"></h4> -->
+					<img style="padding: 20px; width: 70% !important;" src="https://www.onehope.co.id/assets/templates/onehope/images/onehope_white_HD.png" alt=""/>
+					<p>Informasi di situs ini bukan merupakan penawaran untuk menjual sekuritas atau permintaan untuk membeli sekuritas. Selanjutnya, tidak ada informasi yang terkandung di situs ini adalah rekomendasi untuk berinvestasi dalam sekuritas apapun.</p>
+				</div>
+			</div>
+			
+			<!-- <div class="col-md-4 col-sm-12 col-xs-12 mt-sm-30 mt-xs-30">
+				<div class="newsletter">
+					<h4 class="mb-30">NEWSLETTER SIGNUP</h4>
+					<p>
+						Subscribe to Our Newsletter to get Important News, Amazing Offers & Inside Scoops:
+					</p>
+					<form>
+						<input type="email" class="newsletter-input input-md newsletter-input mb-0" placeholder="Enter Your Email">
+						<button class="newsletter-btn btn btn-xs btn-color" type="submit" value="">
+							<i class="ion-ios-paperplane mr-0"></i>
+						</button>
+					</form>
+				</div>
+			</div> -->
+		</div>
+		<!-- End Footer Info -->
+
+		<div class="row">
+			<div class="col-md-12 col-sm-12 col-xs-12 mb-sm-30 good-job" style="border-top: 2px solid #ffff; padding: 20px;">
+				<h4 class="mb-30">Perhatian: </h4>
+          		<ol>
+                    <li>Pengguna Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi (“Fintech Lending”) merupakan wujud kesepakatan dan hubungan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko dan akibat hukum daripadanya ditanggung sepenuhnya oleh masing-masing pihak yang berkontrak.</li>
+                    <li>Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar dan kerugian tersebut.</li>
+                    <li>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.</li>
+                    <li>Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman Pinjam-Meminjam atau Fintech lending, disarankan tidak menggunakan layanan ini.</li>
+                    <li>Sebelum memanfaatkan Fintech Lending, Penerima Pinjaman wajib mempertimbangkan tingkat bunga pinjaman dan biaya-biaya lainnya sesuai dengan kemampuannya dalam melunasi pinjaman.</li>
+                    <li>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial serta dapat menjadi alat bukti hukum yang sah menurut peraturan mengenai informasi dan transaksi elektronik dalam proses penyelesaian sengketa dan penegakan hukum.</li>
+                    <li>Masyarakat Pengguna wajib membaca dan memahami informasi ini sebelum keputusan sebagai Pemberi Pinjaman maupun Penerima Pinjaman. Keputusan Pengguna untuk memanfaatkan Fintech Lending merupakan suatu wujud dan bukti pemahaman Pengguna atas Informasi ini.</li>
+                    <li>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggungjawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.</li>
+                    <li>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</li>
+                </ol>
+        	</div>
+		</div>
+
+	</div>
+	<!-- Copyright Bar -->
+	<div class="copyright">
+		<div class="container">
+			<p>
+				© 2019 <a>One Hope - PT Teknologi Indonesia Sentosa</a>. All Rights Reserved.
+			</p>
+		</div>
+	</div>
+	<!-- End Copyright Bar -->
+</footer>
+<!-- END FOOTER			<!-- END FOOTER -->
+		</div>
+		<!-- Site Wraper End -->
+
+		<script src="https://www.onehope.co.id/assets/templates/onehope/js/jquery-1.12.4.min.js" type="text/javascript"></script>
+
+<!-- masonry,isotope Effect Js -->
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/imagesloaded.pkgd.min.js" type="text/javascript"></script>
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/isotope.pkgd.min.js" type="text/javascript"></script>
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/masonry.pkgd.min.js" type="text/javascript"></script>
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/jquery.appear.js" type="text/javascript"></script>
+<!-- bootstrap Js -->
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/bootstrap.min.js" type="text/javascript"></script>
+<!-- carousel Js -->
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/plugin/owl.carousel.js" type="text/javascript"></script>
+<!-- fancybox Js -->
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/jquery.mousewheel-3.0.6.pack.js" type="text/javascript"></script>
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/jquery.fancybox.pack.js" type="text/javascript"></script>
+<!-- carousel Js -->
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/jquery.parallax-1.1.3.js" type="text/javascript"></script>
+<!-- Navigation Js -->
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/navigation.js" type="text/javascript"></script>
+<!-- revolution Js -->
+<script type="text/javascript" src="https://www.onehope.co.id/assets/templates/onehope//rs-slider/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+<script type="text/javascript" src="https://www.onehope.co.id/assets/templates/onehope//rs-slider/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+<script type="text/javascript" src="https://www.onehope.co.id/assets/templates/onehope/js/revolution-custom.js"></script>
+<!-- custom Js -->
+<script src="https://www.onehope.co.id/assets/templates/onehope/js/custom.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+	var idleTime = 0;
+
+	$( document ).ready(function() {
+	  	$(document).on('click', '.trigger', function() {
+	     	$('.modal-wrapper').toggleClass('open');
+	    	$('.page-wrapper').toggleClass('blur-it');
+	     	return false;
+	  	});
+
+	  	$(document).on('click', '.trigger_syarat', function() {
+	     	$('.modal-wrapper2').toggleClass('open');
+	    	$('.page-wrapper').toggleClass('blur-it');
+	     	return false;
+	  	});
+
+	  	$(document).on('click', '.trigger_privasi', function() {
+	     	$('.modal-wrapper3').toggleClass('open');
+	    	$('.page-wrapper').toggleClass('blur-it');
+	     	return false;
+	  	});
+
+	  	$(document).on('click', '.trigger_faq', function() {
+	     	$('.modal-wrapper4').toggleClass('open');
+	    	$('.page-wrapper').toggleClass('blur-it');
+	     	return false;
+	  	});
+
+	  		});
+
+	function timerIncrement() {
+	    idleTime = idleTime + 1;
+	    if (idleTime > 15) { // 15 minutes
+	        window.location.href='https://www.onehope.co.id/logout.html';
+	    }
+	}
+</script>
+		<script type="text/javascript">
+			$(document).on('click', '#btn_pminjam', function(){
+				$('#modal_dwnload_gp').modal('show');
+			});
+		</script>
+	</body>
+</html>
+
+<!-- Modal Download Google Play-->
+<div id="modal_dwnload_gp" class="modal2 fade2">
+    <div class="modal-dialog modal-sm">
+        <div class="modal-content">
+        	<div class="modal-header" style="text-align: center;">
+        		<!-- <h1>Pendaftaran Berhasil</h1> -->
+        		<button type="button" class="close" style="cursor: pointer;" data-dismiss="modal" aria-label="Close">
+	              	<span aria-hidden="true">X</span>
+	            </button>
+        	</div>
+            <div class="modal-body" style="text-align: center;">
+            	<h5 style="font-weight: 400;">Silahkan melanjutkan proses pendaftaran One Hope dalam aplikasi terbaru kami</h5>
+                <!-- <p>Klik tombol Google Play untuk mendownload aplikasi.</p> -->
+                <p>Klik Tombol berikut untuk mengunduh aplikasi kami</p>
+
+                <!-- <a href="#"><img src="https://www.onehope.co.id/assets/templates/onehope/images/google-play.png" width="60%" alt="google_play"/></a> -->
+                <!-- <button class="btn-text" style="margin: 10px;" type="button" name="button" onclick="window.open('http://download.onehope.top/ohapk/onehopeaa_web_site.apk', '_blank');">Unduh</button> -->
+                <!-- <button class="btn-text" style="margin: 10px;" type="button" name="button" onclick="window.location.href='http://download.onehope.top/ohapk/onehopeaa_web_site.apk';">Unduh</button> -->
+                <!-- <button class="btn-text" style="margin: 10px;" type="button" name="button" onclick="window.location.href='https://play.google.com/store/apps/details?id=com.hope.onehope';">Unduh</button> -->
+                <button class="btn-text" style="margin: 10px;" type="button" name="button" onclick="window.location.href='http://appdownload.onehope.top/';">Unduh</button>
+            </div>
+            <!-- <div class="modal-footer">
+                <button type="button" class="btn-text pull-right" onclick="window.location.href='https://www.onehope.co.id/login.html'" data-target-form="">Masuk Ke One Hope</button>
+            </div> -->
+        </div>
+    </div>
+</div>

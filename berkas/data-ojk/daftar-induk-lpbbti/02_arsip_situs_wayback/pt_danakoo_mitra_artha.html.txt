@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+    <!-- CSS SAYA -->
+    <link rel="stylesheet" href="https://danakoo.id/cssLandingPage.css">
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,600,700&display=swap" rel="stylesheet">
+    <title>Danakoo</title>
+    <link rel="shortcut icon" href="https://danakoo.id/assets/images/danakoo.png" />
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="logo-danakoo">
+                        <img src="https://danakoo.id/assets/images/logo-syariah@2x.png">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="logo-danakoo">
+                        <img src="https://danakoo.id/assets/images/ojk-logo-small.png">
+                    </div>
+                </div>
+            </div>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ml-auto">
+                    <a class="nav-item nav-link" href="https://danakoo.id/HomePage">Home <span class="sr-only">(current)</span></a>
+                    <a class="nav-item nav-link" href="https://danakoo.id/TentangKami">Tentang Kami</a>
+                    <a class="nav-item nav-link" href="https://danakoo.id/HubungiKamiPage">Hubungi Kami</a>
+                    
+
+            <a class="nav-item btn btn-danakoPrimary disabled" href="https://danakoo.id/login" aria-disabled="true">Masuk</a>
+            <a class="nav-item btn btn-danakoSecondary disabled" href="https://danakoo.id/register" aria-disabled="true">Daftar</a>
+        </div>
+        </div>
+        </div>
+    </nav>
+    <!-- Akhir Navbar -->
+
+    <!-- CONTAINER -->
+
+    <!-- Jumbotron 1 -->
+    
+
+<div class="jumbotron cover-1 bg-92 op">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg">
+                <div class="card warna-3">
+                    <div class="card-body">
+                        <h2 class="card-title">Pembiayaan</h2>
+                        <hr style="border: 1px solid #000000;">
+                        <p>Membantu menyediakan peluang pendanaan atas kebutuhan pembiayaan Anda dengan proses yang cepat dan mudah dengan imbal hasil yang terjangkau.</p>
+                        <a class="btn btn-danakoPrimary" href="https://danakoo.id/login" role="button">Ajukan Pembiayaan</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg text-right">
+                <div class="card warna-4">
+                    <div class="card-body">
+                        <h2 class="card-title">Pendanaan</h2>
+                        <hr style="border: 1px solid #ffffff;">
+                        <p>Membantu menyediakan peluang pembiayaan yang sudah teranalisa dengan proses yang terjamin kerahasiaannya dengan tingkat pengembalian yang menarik.</p>
+                        <a class="btn btn-danakoSecondary" href="https://danakoo.id/login" role="button">Ajukan Pendanaan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    <div class="container">
+<div class="jumbotron">
+    <div class="row">
+        <div class="col-lg bg-1 mr-2">
+        </div>
+        <div class="col-lg ml-2">
+            <div class="row text-right">
+                <div class="bg-1-1">
+                    <h1 class="display-4">Keuntungan Pembiayaan
+                    Melalui Danakoo</h1>
+
+                    <div class="kotak-hijau">
+                        <h4>Imbal hasil yang terjangkau</h4>
+                        <hr>
+                        <p>Pembagian imbal hasil dan biaya transaksi yang terjangkau.</p>
+                    </div>
+                    <div class="kotak-hijau">
+                        <h4>Proses mudah dan cepat</h4>
+                        <hr>
+                        <p>Permohonan pembiayaan dapat diajukan setiap saat.</p>
+                    </div>
+                    <div class="kotak-hijau">
+                        <h4>Plafon pembiayaan tinggi</h4>
+                        <hr>
+                        <p>Nilai permohonan pembiayaan yang relatif tinggi.</p>
+                    </div>
+                    <div class="kotak-hijau">
+                        <h4>Jangka waktu pembiayaan fleksibel</h4>
+                        <hr>
+                        <p>Jangka waktu pembiayaan dapat diatur sesuai kebutuhan.</p>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="row justufy-content-center">
+                <div class="col-lg text-center">
+                <a href="https://danakoo.id/SimulasiPembiayaan">
+                    <button type="button" class="btn btn-secondary btn-lg" role="button">Simulasi Pembiayaan</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+    <div class="jumbotron bg-94">
+    <div class="row">
+        <div class="col-lg mr-2">
+                <div class="row text-left">
+                    <div class="bg-1-1">
+                        <h1 class="display-4">Keuntungan Mendanai Melalui Danakoo</h1>
+                        <div class="kotak-hijau">
+                            <h4>Kerahasiaan Transaksi</h4>
+                            <hr size="24px">
+                            <p>Seluruh data diri dan informasi akan terjamin kerahasiaannya.</p>
+                        </div>
+                        <div class="kotak-hijau">
+                            <h4>Kekuatan Hukum</h4>
+                            <hr>
+                            <p>Semua transaksi akan diikat dalam akad perjanjian yang sesuai dengan hukum negara Republik Indonesia dan sesuai prinsip syariah.</p>
+                        </div>
+                        <div class="kotak-hijau">
+                            <h4>TKB 90</h4>
+                            <hr>
+                            <p>Pengembalian lancar 100%</p>
+                        </div>
+                        <div class="kotak-hijau">
+                            <h4>Review Ketat</h4>
+                            <hr>
+                            <p>Semua permohonan pembiayaan akan dianalisa kelayakannya dan resiko yang terkait.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg bg-90 ml-2">
+            </div>
+            
+        </div>
+        <div class="col-lg-8">
+        </div>
+
+    </div>
+    <div class="jumbotron">
+    <div class="row justify-content-center">
+        <div class="col-lg">
+            <!--<iframe width="100%" height="380" src="https://www.youtube.com/embed/3elBHFPZ7TI?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen=""></iframe>-->
+            <iframe width="100%" height="380" src="https://www.youtube.com/embed/5q4MbTpZVxA" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen=""></iframe>
+        <p class="text-center you">Profile Danakoo Syariah</p>
+        </div>
+        <div class="col-lg">
+            <!--<iframe width="100%" height="380" src="https://www.youtube.com/embed/avL6bOJFWn0?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen=""></iframe>-->
+            <iframe width="100%" height="380" src="https://www.youtube.com/embed/i3tfocr2J4s" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen=""></iframe>
+        <p class="text-center you">Pengajuan Permohonan Dana</p>
+        </div>
+        <div class="col-lg">
+            <!--<iframe width="100%" height="380" src="https://www.youtube.com/embed/vjAYDJeieyo?rel=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen=""></iframe>-->
+            <iframe width="100%" height="380" src="https://www.youtube.com/embed/zidvtgpSMQ0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen=""></iframe>
+        <p class="text-center you">Cara Menjadi Pendana</p>
+        </div>
+    </div>
+</div>
+    <!-- Akhir Jumbotron 1 -->
+
+    
+    
+    <div class="jumbotron bg-12">
+        <div class="row justify-content-center">
+            <img class="danakoo-logo-home" src="https://danakoo.id/landingPageAsset/logo_syariah.png">
+        </div>
+        <div class="row">
+            <div class="col-lg bg-nobb">
+                <div class="rectangle-text text-left">
+                    Member of:
+                </div>
+                <div class="row text-center">
+                    <div class="col-lg mt-2">
+                            <!-- <img src="https://danakoo.id/assets/landing_page/fintech.png" width="40%" height="40%"> -->
+                            <img src="https://danakoo.id/assets/landing_page/AFPI.png" width="40%" height="40%">
+                            <img src="https://danakoo.id/assets/landing_page/logofintech.png" width="90%" height="40%" class="my-3">
+                    </div> 
+                </div>
+            </div>
+            <div class="col-lg bg-nobb">
+                <div class="rectangle-text text-left">
+                Supervised & registered by :
+                </div>
+                <div class="row text-center">
+                    <div class="col-lg p-4">
+                        <img src="https://danakoo.id/assets/landing_page/OJK_Logo_small.png" width="40%" height="40%">
+                        <img src="https://danakoo.id/assets/landing_page/1130px-Logo-kemkominfo-id.svg@2x.png" width="25%" height="60%">
+                        <img src="https://danakoo.id/assets/landing_page/Logo_MUI.png" width="25%" height="60%" class="my-3">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- Akhir Jumbotron 3 -->
+
+    <!-- AKHIR CONTAINER -->
+
+    <!-- FOOTER -->
+    <a href="https://wa.me/6281288463978" class="float" target="_blank">
+        <img src="https://danakoo.id/assets/landing_page/whatsapp.png" alt="WhatsApp" class="img-whatsup">
+    </a>
+
+    <!-- <div class="elfsight-app-ac5cd5ac-9941-4115-ac30-992ae79db894"></div> -->
+
+    <footer class="page-footer font-small pt-2">
+
+        <!-- Footer Links -->
+        <div class="container text-center text-md-left">
+
+            <!-- Grid row -->
+            <div class="row">
+
+                <!-- Grid column -->
+                <div class="col-md-6 mt-md-0 mt-3 logo-footer">
+                    <img src="https://danakoo.id/landingPageAsset/logo_syariah_white.png">
+                    <!-- Content -->
+                    <div class="row mt-3">
+                        <div class="col-lg-5 logo-barcode">
+                            <img src="https://danakoo.id/assets/landing_page/qr-code.png">
+                        </div>
+                        <div class="col-lg mt-3">
+                            <p>Sovereign Plaza Lt. MF<br>
+                                Jl. TB Simatupang No. Kav. 36<br>
+                                Cilandak Barat<br>
+                                Kota Jakarta Selatan<br>
+                                DKI Jakarta, 12430</p>
+                            <p>
+                                Telp (021) 2782 9838
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- Grid column -->
+
+                <hr class="clearfix w-100 d-md-none pb-3">
+
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">PRODUK DANAKOO</h5>
+                    <a href="https://danakoo.id/LandingPage/multi#multigunakoo">
+                        <h6>Multigunakoo</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/multi#multijasakoo">
+                        <h6>Multijasakoo</h6>
+                    </a>
+
+                </div>
+                <!-- Grid column -->
+
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">TENTANG DANAKOO</h5>
+                    <a href="https://danakoo.id/TentangKami">
+                        <h6>Tentang Kami</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/syaratketentuan">
+                        <h6>Syarat & Ketentuan</h6>
+                    </a>
+                    <a href="https://danakoo.id/DisclaimerPage">
+                        <h6>Disclaimer</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/kebijakanprivasi">
+                        <h6>Kebijakan Privasi</h6>
+                    </a>
+
+
+                </div>
+                <!-- Grid column -->
+                <div class="col-md-2 mb-md-0 mb-3 mt-3">
+
+                    <!-- Links -->
+                    <h5 class="text-uppercase">BANTUAN</h5>
+                    <a href="https://danakoo.id/HubungiKamiPage">
+                        <h6>Hubungi Kami</h6>
+                    </a>
+                    <a href="https://danakoo.id/LandingPage/carakerja">
+                        <h6>Cara Kerja</h6>
+                    </a>
+                    <a href="https://danakoo.id/FAQPage">
+                        <h6>FAQ</h6>
+                    </a>
+
+
+                </div>
+                <!-- Grid column -->
+
+            </div>
+            <!-- Grid row -->
+
+        </div>
+        <!-- Footer Links -->
+
+        <!-- Copyright -->
+        <div class="footer-copyright text-center py-3"><span style="font-style:italic;">Powered by</span> Deva Teknologi Indonesia © 2019 <span style="font-style:italic;">Copyright </span>:
+            <a href="#">Danakoo</a>
+        </div>
+        <!-- Copyright -->
+
+    </footer>
+    <!-- Footer -->
+    <!-- AKHIR FOOTER -->
+
+
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous">
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous">
+    </script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous">
+    </script>
+    <!-- <script src="https://apps.elfsight.com/p/platform.js" defer></script> -->
+    </body>
+
+</html>
