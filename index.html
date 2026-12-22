@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Arsip data penelitian LPBBTI (cadangan statis)</title>
+<style>
+:root { --tinta:#1c2230; --redup:#5d6675; --garis:#d8dce2; --latar:#f5f6f8; --aksen:#1d5bb8; --ok:#1c7a3b; --galat:#b3261e; }
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--tinta); background: #fff; display: flex; flex-direction: column; }
+header { padding: 16px 22px 12px; border-bottom: 1px solid var(--garis); }
+h1 { font-size: 19px; margin: 0 0 4px; font-weight: 650; }
+.sub { color: var(--redup); margin: 0; font-size: 13.5px; }
+nav { display: flex; gap: 18px; margin-top: 10px; font-size: 14px; }
+nav a { color: var(--redup); text-decoration: none; padding-bottom: 3px; border-bottom: 2px solid transparent; }
+nav a.aktif { color: var(--tinta); border-bottom-color: var(--aksen); }
+main { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(360px, 44%) 1fr; }
+#kiri { border-right: 1px solid var(--garis); display: flex; flex-direction: column; min-height: 0; }
+#alat { padding: 10px 14px; display: flex; gap: 8px; flex-wrap: wrap; border-bottom: 1px solid var(--garis); background: var(--latar); }
+#alat input, #alat select { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid var(--garis); border-radius: 4px; background: #fff; }
+#cari { flex: 1 1 220px; }
+#ringkas { padding: 6px 14px; color: var(--redup); font-size: 12.5px; border-bottom: 1px solid #eef0f3; }
+#daftar { overflow: auto; flex: 1; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+td, th { padding: 6px 10px; border-bottom: 1px solid #eef0f3; text-align: left; vertical-align: top; }
+th { position: sticky; top: 0; background: #fff; font-weight: 600; z-index: 1; }
+td.angka, th.angka { text-align: right; white-space: nowrap; }
+tr.baris { cursor: pointer; } tr.baris:hover { background: #f0f5ff; } tr.pilih { background: #e2ecff; }
+.jalur { word-break: break-all; }
+.kecil { color: var(--redup); font-size: 12px; }
+#halaman { padding: 8px 14px; display: flex; gap: 10px; align-items: center; border-top: 1px solid var(--garis); }
+#kanan { display: flex; flex-direction: column; min-height: 0; }
+#info { padding: 10px 16px; border-bottom: 1px solid var(--garis); font-size: 13px; line-height: 1.6; }
+#info .jalur { font-weight: 600; }
+#tampil { flex: 1; min-height: 0; overflow: auto; }
+#tampil iframe { width: 100%; height: 100%; border: 0; display: block; }
+#tampil pre { margin: 0; padding: 12px 16px; white-space: pre-wrap; word-break: break-word; font: 12.5px/1.45 ui-monospace, Consolas, monospace; }
+#tampil img { max-width: 100%; display: block; margin: 8px auto; }
+.ok { color: var(--ok); font-weight: 600; } .galat { color: var(--galat); font-weight: 600; }
+a { color: var(--aksen); }
+button { font: inherit; font-size: 13px; padding: 4px 10px; border: 1px solid var(--garis); background: #fff; border-radius: 4px; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+.fakta { padding: 12px 18px 30px; }
+.fakta h2 { font-size: 17px; margin: 4px 0 2px; }
+.fakta h3 { margin: 16px 0 3px; font-size: 14px; }
+.fakta p { margin: 3px 0; }
+.kutip { border-left: 3px solid var(--garis); padding: 2px 10px; color: #333; margin: 6px 0; white-space: pre-wrap; font-size: 13.5px; }
+.bukti a { margin-right: 10px; font-size: 13px; cursor: pointer; }
+#bantuan { padding: 14px 18px; font-size: 14px; max-width: 900px; }
+#bantuan code { background: var(--latar); padding: 1px 5px; border-radius: 3px; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } #daftar { max-height: 45vh; } #tampil { min-height: 70vh; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Arsip data penelitian LPBBTI, cadangan statis</h1>
+  <p class="sub" id="judulSub">Memuat indeks berkas…</p>
+  <nav><a href="#" id="tabBerkas" class="aktif">Semua berkas</a><a href="#" id="tabEntitas">Profil per entitas</a><a href="#" id="tabManual">Permintaan unduh manual</a><a href="#" id="tabBantuan">Cara memakai dan memverifikasi</a></nav>
+</header>
+<main>
+  <section id="kiri">
+    <div id="alat">
+      <input id="cari" type="search" placeholder="Cari nama berkas, jalur, atau kode entitas (mis. S012)">
+      <select id="kat"><option value="">Semua kategori</option></select>
+      <select id="jenis"><option value="">Semua jenis</option></select>
+    </div>
+    <div id="ringkas"></div>
+    <div id="daftar"><table><thead id="kepala"></thead><tbody id="isi"></tbody></table></div>
+    <div id="halaman"><button id="sebelum">Sebelumnya</button><span id="posisi" class="kecil"></span><button id="berikut">Berikutnya</button></div>
+  </section>
+  <section id="kanan">
+    <div id="info">Pilih berkas di kiri untuk membacanya di sini. Berkas diambil dari GitHub Pages; bila gagal, otomatis dari raw.githubusercontent.com, GitHub REST API, lalu jsDelivr. SHA-256 berkas yang diterima dicocokkan dengan manifest.</div>
+    <div id="tampil"></div>
+  </section>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+let IDX = null, SEMUA = [], SARING = [], ENT = [], HAL = 0, MODE = 'berkas', URL_BLOB = null;
+const PER = 200;
+const MIME = { pdf: 'application/pdf', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', gif: 'image/gif', webp: 'image/webp',
+  txt: 'text/plain;charset=utf-8', md: 'text/plain;charset=utf-8', csv: 'text/plain;charset=utf-8', tsv: 'text/plain;charset=utf-8',
+  json: 'text/plain;charset=utf-8', py: 'text/plain;charset=utf-8', ps1: 'text/plain;charset=utf-8', bib: 'text/plain;charset=utf-8',
+  html: 'text/plain;charset=utf-8', htm: 'text/plain;charset=utf-8', xml: 'text/plain;charset=utf-8',
+  xlsx: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' };
+const TEKS = new Set(['txt', 'md', 'csv', 'tsv', 'json', 'py', 'ps1', 'bib', 'html', 'htm', 'xml', 'sh']);
+const GAMBAR = new Set(['png', 'jpg', 'jpeg', 'gif', 'webp']);
+
+function ukuran(b) { if (b < 1024) return b + ' B'; if (b < 1048576) return (b / 1024).toFixed(1) + ' KB'; if (b < 1073741824) return (b / 1048576).toFixed(1) + ' MB'; return (b / 1073741824).toFixed(2) + ' GB'; }
+function ext(j) { const m = j.toLowerCase().match(/\.([a-z0-9]+)$/); return m ? m[1] : ''; }
+function enc(p) { return p.split('/').map(encodeURIComponent).join('/'); }
+function el(tag, attrs, ...anak) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) { if (k === 'onclick') e.onclick = v; else if (k === 'class') e.className = v; else e.setAttribute(k, v); }
+  for (const a of anak) e.append(a instanceof Node ? a : document.createTextNode(String(a)));
+  return e;
+}
+
+async function muat() {
+  try {
+    IDX = await (await fetch('api/index.json', { cache: 'no-cache' })).json();
+    const b = await (await fetch('api/berkas.json', { cache: 'no-cache' })).json();
+    SEMUA = b.baris.map(x => ({ j: x[0], s: x[1], t: x[2], b: x[3], h: x[4], k: x[5], e: x[6] }));
+    try { ENT = await (await fetch('api/entitas.json', { cache: 'no-cache' })).json(); } catch (e) { ENT = []; }
+  } catch (e) {
+    $('judulSub').textContent = 'Indeks gagal dimuat: ' + e.message;
+    return;
+  }
+  $('judulSub').textContent = IDX.jumlah_berkas.toLocaleString('id-ID') + ' berkas (' + IDX.jumlah_pdf.toLocaleString('id-ID') + ' PDF), '
+    + ukuran(IDX.jumlah_bita) + ', salinan byte demi byte dari commit ' + IDX.commit_sumber.slice(0, 12) + ' repo privat; dibangun ' + IDX.dibangun + '.';
+  for (const k of IDX.kategori) $('kat').append(el('option', { value: k.id }, k.id + ' (' + k.berkas + ')'));
+  const jenis = {}; for (const f of SEMUA) { const x = ext(f.j); jenis[x] = (jenis[x] || 0) + 1; }
+  for (const x of Object.keys(jenis).sort((a, b) => jenis[b] - jenis[a])) $('jenis').append(el('option', { value: x }, x + ' (' + jenis[x] + ')'));
+  for (const id of ['cari', 'kat', 'jenis']) $(id).addEventListener('input', () => { HAL = 0; saring(); });
+  $('sebelum').onclick = () => { HAL--; gambar(); };
+  $('berikut').onclick = () => { HAL++; gambar(); };
+  $('tabBerkas').onclick = e => { e.preventDefault(); ubahMode('berkas'); };
+  $('tabEntitas').onclick = e => { e.preventDefault(); ubahMode('entitas'); };
+  $('tabBantuan').onclick = e => { e.preventDefault(); bantuan(); };
+  $('tabManual').onclick = e => { e.preventDefault(); permintaan(); };
+  bacaHash();
+}
+
+async function permintaan() {
+  for (const id of ['tabBerkas', 'tabEntitas', 'tabBantuan']) $(id).className = '';
+  $('tabManual').className = 'aktif';
+  const t = $('tampil'); t.textContent = '';
+  let pm = [];
+  try { pm = await (await fetch('api/permintaan_manual.json', { cache: 'no-cache' })).json(); } catch (e) { pm = []; }
+  const nunggu = pm.filter(r => r.status === 'menunggu').length;
+  $('info').textContent = 'Halaman yang tidak bisa diambil alat agen (captcha, akses ditolak, butuh JavaScript) diminta untuk diunduh manual dengan browser fisik. '
+    + pm.length + ' permintaan: ' + nunggu + ' menunggu, ' + (pm.length - nunggu) + ' selesai. Fakta hanya boleh dikutip dari berkas hasil serapan.';
+  const tab = el('table', {}, el('thead', {}, el('tr', {}, el('th', {}, 'No'), el('th', {}, 'Entitas'), el('th', {}, 'Yang dicari'), el('th', {}, 'Status dan berkas'))));
+  const tb = el('tbody', {});
+  for (const r of pm.slice().sort((a, b) => (a.status === 'menunggu' ? 0 : 1) - (b.status === 'menunggu' ? 0 : 1) || a.id - b.id)) {
+    const hasil = el('div', {});
+    for (const j of r.berkas_terbit || []) { const f = SEMUA.find(x => x.j === j); if (f) hasil.append(el('div', {}, el('a', { onclick: () => bukaBerkas(f), style: 'cursor:pointer' }, j.split('/').pop()))); }
+    tb.append(el('tr', {}, el('td', {}, r.id), el('td', {}, r.kode, el('div', { class: 'kecil' }, 'diminta ' + r.agen + ' · ' + r.waktu)),
+      el('td', {}, r.dicari, el('div', { class: 'kecil' }, 'alasan: ' + r.alasan), el('div', { class: 'kecil jalur' }, el('a', { href: r.url, target: '_blank', rel: 'noopener noreferrer' }, r.url))),
+      el('td', {}, r.status, hasil)));
+  }
+  tab.append(tb);
+  t.append(pm.length ? tab : el('p', { style: 'padding:14px 16px' }, 'Belum ada permintaan unduh manual.'));
+}
+
+function ubahMode(m) {
+  MODE = m;
+  $('tabBerkas').className = m === 'berkas' ? 'aktif' : ''; $('tabEntitas').className = m === 'entitas' ? 'aktif' : ''; $('tabBantuan').className = ''; $('tabManual').className = '';
+  $('kat').style.display = $('jenis').style.display = m === 'berkas' ? '' : 'none';
+  $('cari').placeholder = m === 'berkas' ? 'Cari nama berkas, jalur, atau kode entitas (mis. S012)' : 'Cari kode, nama PT, atau aplikasi';
+  HAL = 0; saring();
+}
+
+function saring() {
+  const q = $('cari').value.trim().toLowerCase();
+  if (MODE === 'berkas') {
+    const k = $('kat').value, t = $('jenis').value;
+    SARING = SEMUA.filter(f => (!k || f.k === k) && (!t || ext(f.j) === t) && (!q || f.j.toLowerCase().includes(q) || f.e.toLowerCase() === q));
+  } else {
+    SARING = ENT.filter(x => !q || (x.kode + ' ' + x.nama_pt + ' ' + x.aplikasi).toLowerCase().includes(q));
+  }
+  gambar();
+}
+
+function gambar() {
+  const n = SARING.length, maks = Math.max(0, Math.ceil(n / PER) - 1);
+  HAL = Math.min(Math.max(0, HAL), maks);
+  const isi = $('isi'); isi.textContent = '';
+  const kepala = $('kepala'); kepala.textContent = '';
+  if (MODE === 'berkas') {
+    kepala.append(el('tr', {}, el('th', {}, 'Berkas'), el('th', { class: 'angka' }, 'Ukuran')));
+    for (const f of SARING.slice(HAL * PER, HAL * PER + PER)) {
+      const tr = el('tr', { class: 'baris' }, el('td', { class: 'jalur' }, f.j, el('div', { class: 'kecil' }, f.k + (f.e ? ' · ' + f.e : ''))), el('td', { class: 'angka' }, ukuran(f.b)));
+      tr.onclick = () => { for (const x of isi.querySelectorAll('tr.pilih')) x.classList.remove('pilih'); tr.classList.add('pilih'); bukaBerkas(f); };
+      isi.append(tr);
+    }
+    $('ringkas').textContent = n.toLocaleString('id-ID') + ' berkas cocok, ' + ukuran(SARING.reduce((a, f) => a + f.b, 0));
+  } else {
+    kepala.append(el('tr', {}, el('th', {}, 'Entitas'), el('th', { class: 'angka' }, 'Fakta'), el('th', { class: 'angka' }, 'Berkas')));
+    for (const x of SARING.slice(HAL * PER, HAL * PER + PER)) {
+      const tr = el('tr', { class: 'baris' }, el('td', {}, x.kode + ' ' + x.nama_pt, el('div', { class: 'kecil' }, (x.aplikasi || '') + ' · kelompok ' + x.kelompok + (x.label ? ' · ' + x.label : ''))),
+        el('td', { class: 'angka' }, x.fakta), el('td', { class: 'angka' }, x.berkas));
+      tr.onclick = () => { for (const y of isi.querySelectorAll('tr.pilih')) y.classList.remove('pilih'); tr.classList.add('pilih'); bukaEntitas(x.kode); };
+      isi.append(tr);
+    }
+    $('ringkas').textContent = n + ' entitas cocok';
+  }
+  $('posisi').textContent = n ? 'halaman ' + (HAL + 1) + ' dari ' + (maks + 1) : 'tidak ada hasil';
+  $('sebelum').disabled = HAL <= 0; $('berikut').disabled = HAL >= maks;
+}
+
+function sumber(f) {
+  const s = IDX.situs.find(x => x.id === f.s), p = enc(f.t);
+  return [
+    ['GitHub Pages', s.pages + p, {}],
+    ['raw.githubusercontent.com', 'https://raw.githubusercontent.com/' + s.repo + '/main/' + p, {}],
+    ['GitHub REST API', 'https://api.github.com/repos/' + s.repo + '/contents/' + p + '?ref=main', { headers: { Accept: 'application/vnd.github.raw' } }],
+    ['jsDelivr', 'https://cdn.jsdelivr.net/gh/' + s.repo + '@main/' + p, {}],
+  ];
+}
+
+async function ambil(f) {
+  const gagal = [];
+  for (const [nama, url, opsi] of sumber(f)) {
+    try {
+      const r = await fetch(url, opsi);
+      if (!r.ok) { gagal.push(nama + ' HTTP ' + r.status); continue; }
+      const buf = await r.arrayBuffer();
+      return { buf, nama, url, gagal };
+    } catch (e) { gagal.push(nama + ': ' + e.message); }
+  }
+  throw new Error('semua sumber gagal (' + gagal.join('; ') + ')');
+}
+
+async function sha256(buf) {
+  const d = await crypto.subtle.digest('SHA-256', buf);
+  return Array.from(new Uint8Array(d)).map(x => x.toString(16).padStart(2, '0')).join('');
+}
+
+async function bukaBerkas(f) {
+  history.replaceState(null, '', '#berkas=' + encodeURIComponent(f.j));
+  const info = $('info'), tampil = $('tampil');
+  info.textContent = ''; tampil.textContent = '';
+  info.append(el('div', { class: 'jalur' }, f.j), el('div', {}, 'Memuat ' + ukuran(f.b) + '…'));
+  let hasil;
+  try { hasil = await ambil(f); }
+  catch (e) { info.lastChild.replaceWith(el('div', { class: 'galat' }, 'Gagal: ' + e.message)); return; }
+  const h = await sha256(hasil.buf), cocok = h === f.h, x = ext(f.j);
+  if (URL_BLOB) URL.revokeObjectURL(URL_BLOB);
+  URL_BLOB = URL.createObjectURL(new Blob([hasil.buf], { type: MIME[x] || 'application/octet-stream' }));
+  const nama = f.j.split('/').pop();
+  info.textContent = '';
+  info.append(
+    el('div', { class: 'jalur' }, f.j),
+    el('div', {}, ukuran(f.b) + ' · kategori ' + f.k + (f.e ? ' · entitas ' + f.e : '') + ' · diambil dari ', el('a', { href: hasil.url, target: '_blank', rel: 'noopener' }, hasil.nama),
+      hasil.gagal.length ? el('span', { class: 'kecil' }, ' (sebelumnya gagal: ' + hasil.gagal.join('; ') + ')') : ''),
+    el('div', {}, 'SHA-256 ', el('code', {}, h), ' ', cocok ? el('span', { class: 'ok' }, 'cocok dengan manifest') : el('span', { class: 'galat' }, 'TIDAK cocok dengan manifest ' + f.h)),
+    el('div', {}, el('a', { href: URL_BLOB, download: nama }, 'Unduh berkas ini (offline)'), '  ·  ', el('a', { href: sumber(f)[0][1], target: '_blank', rel: 'noopener' }, 'buka di tab baru')));
+  if (x === 'pdf') tampil.append(el('iframe', { src: URL_BLOB, title: nama }));
+  else if (GAMBAR.has(x)) tampil.append(el('img', { src: URL_BLOB, alt: nama }));
+  else if (TEKS.has(x)) {
+    const teks = new TextDecoder('utf-8').decode(hasil.buf.slice(0, 3 * 1048576));
+    tampil.append(el('pre', {}, teks + (f.b > 3 * 1048576 ? '\n\n[… dipotong; unduh berkas untuk isi lengkap]' : '')));
+  } else tampil.append(el('p', { style: 'padding:14px 16px' }, 'Jenis berkas ini (' + x + ') tidak bisa ditampilkan di peramban. Pakai tautan "Unduh berkas ini".'));
+}
+
+async function bukaEntitas(kode) {
+  history.replaceState(null, '', '#entitas=' + encodeURIComponent(kode));
+  const info = $('info'), tampil = $('tampil');
+  info.textContent = 'Memuat profil ' + kode + '…'; tampil.textContent = '';
+  let d;
+  try { d = await (await fetch('api/entitas/' + encodeURIComponent(kode) + '.json', { cache: 'no-cache' })).json(); }
+  catch (e) { info.textContent = 'Profil gagal dimuat: ' + e.message; return; }
+  info.textContent = 'Profil ' + d.kode + ': setiap fakta disertai kutipan persis dan tautan ke berkas sumber (txt) serta PDF bukti. Klik tautan bukti untuk membacanya.';
+  const box = el('div', { class: 'fakta' }, el('h2', {}, d.kode + ' · ' + d.nama_pt),
+    el('p', { class: 'kecil' }, [d.aplikasi, d.situs, 'kelompok ' + d.kelompok, d.label].filter(Boolean).join(' · ')));
+  const kunci = Object.keys(d.fakta || {}).sort();
+  if (!kunci.length) box.append(el('p', {}, 'Belum ada fakta yang lolos audit.'));
+  for (const k of kunci) {
+    const v = d.fakta[k];
+    const bukti = el('p', { class: 'bukti' }, 'Bukti: ');
+    for (const j of v.bukti) {
+      const f = SEMUA.find(x => x.j === j);
+      if (f) bukti.append(el('a', { onclick: () => bukaBerkas(f) }, j.split('/').pop()));
+    }
+    if (!v.bukti.length) bukti.append('tidak ada berkas bukti yang diterbitkan');
+    box.append(el('h3', {}, k.replace(/_/g, ' ')), el('p', {}, v.isi), v.kutipan ? el('div', { class: 'kutip' }, '“' + v.kutipan + '”') : '',
+      el('p', { class: 'kecil' }, (v.jenis_sumber ? v.jenis_sumber + ' · ' : ''), v.url ? el('a', { href: v.url, target: '_blank', rel: 'noopener noreferrer' }, v.url) : ''), bukti);
+  }
+  if ((d.masih_kosong || []).length) box.append(el('h3', {}, 'Isian yang masih kosong'), el('p', {}, d.masih_kosong.join(', ')));
+  box.append(el('h3', {}, 'Semua berkas terkait ' + d.kode + ' (' + d.berkas_terkait.length + ')'));
+  const ul = el('div', { class: 'bukti' });
+  for (const j of d.berkas_terkait) { const f = SEMUA.find(x => x.j === j); if (f) ul.append(el('div', {}, el('a', { onclick: () => bukaBerkas(f) }, j))); }
+  box.append(ul);
+  tampil.append(box);
+}
+
+function bantuan() {
+  $('tabBerkas').className = ''; $('tabEntitas').className = ''; $('tabManual').className = ''; $('tabBantuan').className = 'aktif';
+  const t = $('tampil'); t.textContent = '';
+  $('info').textContent = 'Cara memakai dan memverifikasi cadangan ini';
+  const s = el('div', { id: 'bantuan' });
+  s.append(
+    el('p', {}, 'Situs ini statis (tanpa server). Semua berkas adalah salinan byte demi byte dari commit ', el('code', {}, IDX.commit_sumber), ' repo privat ', el('code', {}, IDX.repo_sumber), '.'),
+    el('p', {}, 'Urutan sumber saat membaca berkas: ' + IDX.urutan_sumber_baca.join(' → ') + '. Bila GitHub Pages tidak bisa diakses atau dibatasi, penampil otomatis mencoba sumber berikutnya.'),
+    el('p', {}, 'API JSON statis: ', el('a', { href: 'api/index.json' }, 'api/index.json'), ', ', el('a', { href: 'api/berkas.json' }, 'api/berkas.json'), ' (jalur, situs, ukuran, SHA-256, kategori, entitas), ',
+      el('a', { href: 'api/entitas.json' }, 'api/entitas.json'), ', api/entitas/<KODE>.json, ', el('a', { href: 'api/sha256sums.txt' }, 'api/sha256sums.txt'), ', dan ', el('a', { href: 'api/daftar_url.txt' }, 'api/daftar_url.txt'), '.'),
+    el('p', {}, 'Unduh semua untuk dibaca offline: ', el('code', {}, 'wget -x -i https://vbryankwandou.github.io/api/daftar_url.txt'), ' atau clone tiap repo bagian:'));
+  const ul = el('ul', {});
+  for (const x of IDX.situs) ul.append(el('li', {}, el('code', {}, 'git clone https://github.com/' + x.repo + '.git'), ' — ' + x.berkas + ' berkas, ' + ukuran(x.bita)));
+  s.append(ul, el('p', {}, 'Verifikasi setelah mengunduh: ', el('code', {}, 'sha256sum -c sha256sums.txt'), ' di folder berkas/ (jalur di sha256sums.txt adalah jalur asli di repo privat).'));
+  s.append(el('h3', {}, 'Tidak diterbitkan di situs publik (' + IDX.dikecualikan.length + ' berkas)'));
+  const alasan = {}; for (const x of IDX.dikecualikan) alasan[x.alasan] = (alasan[x.alasan] || 0) + 1;
+  const ul2 = el('ul', {}); for (const [a, n] of Object.entries(alasan)) ul2.append(el('li', {}, n + ' berkas: ' + a)); s.append(ul2);
+  s.append(el('p', { class: 'kecil' }, IDX.catatan));
+  t.append(s);
+}
+
+function bacaHash() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h.startsWith('entitas=')) { ubahMode('entitas'); bukaEntitas(h.slice(8)); }
+  else if (h.startsWith('berkas=')) { ubahMode('berkas'); const f = SEMUA.find(x => x.j === h.slice(7)); if (f) bukaBerkas(f); }
+  else ubahMode('berkas');
+}
+muat();
+</script>
+</body>
+</html>

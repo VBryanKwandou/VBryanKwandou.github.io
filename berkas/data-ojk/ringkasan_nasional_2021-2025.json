@@ -1,0 +1,35 @@
+{
+ "2021": {
+  "penyaluran_nasional_miliar_rp": 155970.7,
+  "bulan": 12,
+  "berkas": "Statistik_LPBBTI_Desember_2021.xlsx",
+  "catatan_bertanda": []
+ },
+ "2022": {
+  "penyaluran_nasional_miliar_rp": 225549.5,
+  "bulan": 12,
+  "berkas": "Statistik_LPBBTI_Desember_2022.xlsx",
+  "catatan_bertanda": [
+   "*Jan-22",
+   "*Feb-22"
+  ]
+ },
+ "2023": {
+  "penyaluran_nasional_miliar_rp": 241561.4,
+  "bulan": 12,
+  "berkas": "Statistik_LPBBTI_Desember_2023.xlsx",
+  "catatan_bertanda": []
+ },
+ "2024": {
+  "penyaluran_nasional_miliar_rp": 300655.8,
+  "bulan": 12,
+  "berkas": "Statistik_LPBBTI_Desember_2024.xlsx",
+  "catatan_bertanda": []
+ },
+ "2025": {
+  "penyaluran_nasional_miliar_rp": 340821.7,
+  "bulan": 12,
+  "berkas": "Statistik_LPBBTI_Desember_2025.xlsx",
+  "catatan_bertanda": []
+ }
+}
