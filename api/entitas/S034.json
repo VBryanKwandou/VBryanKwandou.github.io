@@ -1,0 +1,394 @@
+{
+ "kode": "S034",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Trust Teknologi Finansial",
+ "aplikasi": "Danaku",
+ "situs": "http://danaku.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman danaku.id/tentang (diakses 2026-12-19): Robert (Komisaris), Irwan (Direktur Utama), dan Andre (Direktur Teknologi), ditampilkan dengan nama depan saja.",
+   "kutipan": "Robert Komisaris ... Irwan Direktur Utama ... Andre Direktur Teknologi",
+   "url": "https://danaku.id/tentang",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan tahun buku 2024 (Rupiah; kolom pertama 2024, kedua 2023): jumlah aset Rp14.899.667.710 (2024) dan Rp10.701.567.638 (2023); jumlah ekuitas 2024 Rp14.220.227.379.",
+   "kutipan": "JUMLAH ASET 14.899.667.710 10.701.567.638 ... JUMLAH EKUITAS 14.220.227.379",
+   "url": "https://danaku.id/uploads/laporan/2025-1778472518426-bvkujba5z2o.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_02__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pinjaman tanpa jaminan yang diproses 100 persen online, cocok untuk kebutuhan harian, modal usaha kecil, atau biaya tak terduga.",
+   "kutipan": "Tanpa jaminan, proses 100% online. Cocok untuk kebutuhan harian, modal usaha kecil, atau biaya tak terduga",
+   "url": "https://danaku.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Halaman diakses 19 Des 2026: total akumulasi pinjaman sejak berdiri Rp 2.331.877.596.801; tahun berjalan Rp 1.782.017.300.000; total outstanding pinjaman Rp 259.698.883.499.",
+   "kutipan": "Total Akumulasi Pinjaman Sejak Berdiri Rp 2.331.877.596.801 ... Total Akumulasi Pinjaman Tahun Berjalan Rp 1.782.017.300.000 ... Total Outstanding Pinjaman Rp 259.698.883.499",
+   "url": "https://danaku.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB 90 sebesar 98,75 persen keberhasilan bayar, per 18 Desember 2026 pada beranda Danaku.",
+   "kutipan": "TKB 90 98.75% keberhasilan bayar",
+   "url": "https://danaku.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Berizin dan diawasi OJK dengan nomor KEP-30/D.05/2021 (bagian Regulator, Keanggotaan, dan Sertifikasi).",
+   "kutipan": "Berizin & diawasi Otoritas Jasa Keuangan (OJK) · KEP-30/D.05/2021",
+   "url": "https://danaku.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Danaku adalah layanan pinjaman online berizin OJK.",
+   "kutipan": "Danaku — Pinjaman Online Terpercaya Berizin OJK",
+   "url": "https://web.archive.org/web/20261120213711/https://danaku.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk pinjaman untuk kebutuhan harian, modal usaha kecil, atau biaya tak terduga.",
+   "kutipan": "Cocok untuk kebutuhan harian, modal usaha kecil, atau biaya tak terduga.",
+   "url": "https://web.archive.org/web/20261120213711/https://danaku.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pengajuan 5 langkah dengan dana cair kurang dari 1 hari.",
+   "kutipan": "Ajukan dalam 5 langkah, dana cair kurang dari 1 hari.",
+   "url": "https://web.archive.org/web/20261120213711/https://danaku.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pengajuan dapat dilakukan di smartphone dengan KTP dan selfie e-KYC.",
+   "kutipan": "Cukup KTP + selfie e-KYC. 5 langkah selesai di smartphone Anda.",
+   "url": "https://web.archive.org/web/20261120213711/https://danaku.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Biaya 0,3 persen per hari sebagai contoh simulasi.",
+   "kutipan": "Biaya 0,3% per hari berlaku sebagai contoh",
+   "url": "https://web.archive.org/web/20261120213711/https://danaku.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Limit hingga Rp 51 juta.",
+   "kutipan": "Limit hingga Rp 51 juta",
+   "url": "https://web.archive.org/web/20261120213711/https://danaku.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Danaku memiliki layanan tim penagih lapangan.",
+   "kutipan": "Danaku kini memiliki layanan tim penagih lapangan",
+   "url": "https://web.archive.org/web/20261120213711/https://danaku.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pribadi yang diisi hanya data yang diperlukan.",
+   "kutipan": "Hanya data yang diperlukan.",
+   "url": "https://web.archive.org/web/20261120213711/https://danaku.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Campuran: kebutuhan harian, modal usaha kecil, dan biaya tak terduga.",
+   "kutipan": "Cocok untuk kebutuhan harian, modal usaha kecil, atau biaya tak terduga.",
+   "url": "https://web.archive.org/web/20261120213711/https://danaku.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Beban usaha 2024 berupa beban umum dan administrasi Rp2.364.388.859 (2023: Rp2.093.271.296), dengan beban pokok pendapatan Rp264.620.189; pendapatan 2024 Rp500.605.708; rugi bersih 2024 Rp2.436.131.921.",
+   "kutipan": "BEBAN USAHA... Beban umum dan administrasi... (2.364.388.859)",
+   "url": "https://danaku.id/uploads/laporan/2025-1778472518426-bvkujba5z2o.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_02__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Tim pengurus di situs: Robert (Komisaris), Irwan (Direktur Utama), Andre (Direktur Teknologi).",
+   "kutipan": "Tim Pengurus... Robert... Komisaris... Irwan... Direktur Utama... Andre... Direktur Teknologi",
+   "url": "https://danaku.id/tentang",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh Rp28.600.000.000 (28.600 saham @ Rp1.000.000) per 31 Desember 2024 (modal dasar 80.000 saham).",
+   "kutipan": "Modal saham - nilai nominal Rp1.000.000 per saham... Modal dasar 80.000 saham dan modal ditempatkan... dan disetor penuh 28.600, 28.600 dan 24.100 saham... 28.600.000.000",
+   "url": "https://danaku.id/uploads/laporan/2025-1778472518426-bvkujba5z2o.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_02__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Situs menyebut izin OJK KEP-30/D.05/2021 dan terdaftar sejak 2018 (tahun akta pendirian tidak dinyatakan).",
+   "kutipan": "Nomor Izin OJK: KEP-30/D.05/2021... Terdaftar sejak: 2018",
+   "url": "https://danaku.id/tentang",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Ruko Casa de Parco No.3, Jl. BSD Raya Utama, Kel. Sampora, Kec. Cisauk, Kabupaten Tangerang, Banten 15345.",
+   "kutipan": "Ruko Casa de Parco No.3, Jl. BSD Raya Utama,... Kel. Sampora, Kec. Cisauk, Kabupaten Tangerang, Banten 15345 - Indonesia",
+   "url": "https://danaku.id/kontak",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_03__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "PT Arthatama Nusa Sejahtera 99,3% dan PT Artha Nusa Sembada 0,7% (Group ANS).",
+   "kutipan": "PT Arthatama Nusa Sejahtera merupakan pemilik dari 99.3% saham TTF... PT Artha Nusa Sembada merupakan pemilik dari 0.7% saham TTF.",
+   "url": "https://danaku.id/tentang",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota aktif AFPI.",
+   "kutipan": "terdaftar sebagai anggota aktif Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+   "url": "https://danaku.id/tentang",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "VIDA sebagai PSrE tanda tangan elektronik/verifikasi identitas; bank dan penyedia gerbang pembayaran untuk escrow dan virtual account; penyedia asuransi kredit.",
+   "kutipan": "Danaku bekerja sama dengan VIDA sebagai PSrE terdaftar di Kemenkominfo... Danaku bekerjasama dengan bank dan pihak ketiga penyedia jasa gerbang pembayaran berizin untuk penyediaan escrow account dan virtual account",
+   "url": "https://danaku.id/syarat-ketentuan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_04__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "CS (021) 5011 2180, WhatsApp +62 823 5370 7093, service@danaku.id; eskalasi ke Portal Konsumen OJK dan LAPS SJK.",
+   "kutipan": "(021) 5011 2180... +62 823 5370 7093... service@danaku.id... Portal Konsumen OJK... LAPS SJK",
+   "url": "https://danaku.id/kontak",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_03__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Misi perusahaan memperluas akses keuangan bagi populasi yang belum terlayani perbankan.",
+   "kutipan": "Misi kami adalah memperluas akses keuangan bagi populasi yang belum terlayani perbankan.",
+   "url": "https://web.archive.org/web/20261120213711/https://danaku.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Trust Teknologi Finansial, izin usaha KEP-30/D.05/2021 tanggal 2021-04-21",
+   "kutipan": "PT Trust Teknologi Finansial\n  \n  Danaku\n  \n  KEP-30/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-04-21",
+   "kutipan": "PT Trust Teknologi Finansial\n  \n  Danaku\n  \n  KEP-30/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Danaku (danaku.id), status Terdaftar, terdaftar 28 Aug 2025; TRUSTIQ (trustiq.id), status Terdaftar, terdaftar 07 May 2021",
+   "kutipan": "Danaku | danaku.id | TRUST TEKNOLOGI FINANSIAL | Domestik | Terdaftar | 28 Aug 2025 | TRUSTIQ | trustiq.id | TRUST TEKNOLOGI FINANSIAL | Domestik | Terdaftar | 07 May 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Trust Teknologi Finansial)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S034_pt_trust_teknologi_finansial.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S034__tambahan_1.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S034__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S034_pt_trust_teknologi_finansial.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_01_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_03_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_04_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_05_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_pdf_06_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__p2_wb_20251113_riplay_pdf.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_01_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_01_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_02_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_03_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_03_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_04_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_04_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_05_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_05_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_06_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_pdf_06_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__tambahan_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__tambahan_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034_pt_trust_teknologi_finansial__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S034/live_01_2025-1778472554929-95uiekltlhk.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S034/live_02_2025-1778472518426-bvkujba5z2o.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S034/live_03_2025-1778472488821-cxting9yjx9.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S034/live_04_2025-1778472353024-u1xhdh4k29k.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S034/live_05_2025-1778472325522-mn34znufebf.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S034/live_06_2025-1778472270822-p6gxl62bjpb.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S034_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S034_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S034_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S034_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S034_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S034_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S034_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S034_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S034_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S034_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S034_pt_trust_teknologi_finansial.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S034__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S034__tambahan_2.txt"
+ ]
+}

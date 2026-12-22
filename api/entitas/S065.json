@@ -1,0 +1,320 @@
+{
+ "kode": "S065",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Solusi Teknologi Finansial",
+ "aplikasi": "Modal Nasional",
+ "situs": "www.modalnasional.co.id",
+ "fakta": {
+  "calon_pelanggan_awal": {
+   "isi": "Syarat pengajuan pada arsip RIPLAY Juni 2025: WNI dan memiliki KTP, berusia minimal 18 tahun atau sudah menikah dan maksimal 60 tahun, serta penghasilan minimal Rp3.000.000. Syarat ini dari arsip 2025 dan belum dikonfirmasi di halaman situs yang diunduh 19 Des 2026.",
+   "kutipan": "Berusia min 18 tahun atau sudah menikah dan maks 60 tahun ... Memiliki Penghasilan minimal Rp. 3.000.000",
+   "url": "https://web.archive.org/web/20250618043846/https://modalnasional.co.id/riplay",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Menurut RIPLAY di situs (diakses 19 Des 2026): bunga mulai 0,1%-0,3% per hari; biaya tanda tangan elektronik Rp10.000; denda keterlambatan 0,3% dari total tagihan.",
+   "kutipan": "Bunga : Mulai dari 0.1% - 0.3% per hari ... Biaya TTD Eletronik : Rp. 10.000 ... Denda Keterlambatan : Denda Keterlambatan 0.3% dari total tagihan",
+   "url": "https://www.modalnasional.co.id/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_02__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Alamat di halaman Hubungi Kami (arsip Wayback 7 Agustus 2026): Jl. Kresek Raya Greenlake City Boulevard, Komplek Ruko Crown blok F19C, Cipondoh, Kota Tangerang, 15147.",
+   "kutipan": "Jl. Kresek Raya Greenlake City Boulevard, Komplek Ruko Crown blok F19C, Cipondoh, Kota Tangerang, 15147",
+   "url": "https://web.archive.org/web/20260807210312/https://modalnasional.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email cs@modalnasional.co.id dan telepon 021-31196770 (arsip Wayback 7 Agustus 2026, halaman Hubungi Kami).",
+   "kutipan": "cs@modalnasional.co.id",
+   "url": "https://web.archive.org/web/20260807210312/https://modalnasional.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 98,01% dan TKB60 78,55% pada halaman situs (arsip Wayback 7 Agustus 2026, periode tidak disebut).",
+   "kutipan": "TKB90 : 98.01% TKB60 : 78.55%",
+   "url": "https://web.archive.org/web/20260807210312/https://modalnasional.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Modal Nasional (PT Solusi Teknologi Finansial) adalah platform P2P lending yang membantu kebutuhan finansial dan usaha pengguna.",
+   "kutipan": "Platform P2P Lending membantu finansial dan usaha Anda",
+   "url": "https://web.archive.org/web/20260807210312/https://modalnasional.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Peminjam dana tunai harus memiliki penghasilan minimal Rp. 3.000.000.",
+   "kutipan": "Memiliki Penghasilan minimal Rp. 3.000.000",
+   "url": "https://web.archive.org/web/20250618043846/https://modalnasional.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk RIPLAY berupa pinjaman dana tunai.",
+   "kutipan": "Apabila pengguna ingin mengajukan pinjaman dana tunai, berikut adalah persyaratan yang perlu dipenuhi:",
+   "url": "https://web.archive.org/web/20250618043846/https://modalnasional.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Peminjam menentukan jangka waktu dan nominal pinjaman.",
+   "kutipan": "Anda dapat menentukan jangka waktu pinjaman dan nominal pinjaman",
+   "url": "https://web.archive.org/web/20250618043846/https://modalnasional.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Layanan diakses online melalui Play Store.",
+   "kutipan": "Layanan Modal Nasional dapat diakses secara online, mudah, cepat dan tanpa anggunan melalui playstore",
+   "url": "https://web.archive.org/web/20250618043846/https://modalnasional.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Area cakupan seluruh Indonesia.",
+   "kutipan": "Area cakupan luas, seluruh Indonesia!",
+   "url": "https://web.archive.org/web/20260807210312/https://modalnasional.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen: pinjaman tanpa jaminan dalam bentuk apapun.",
+   "kutipan": "Jaminan/ Agunan : Platfom Modal Nasional tidak meminta jaminan dalam bentuk apapun",
+   "url": "https://web.archive.org/web/20250618043846/https://modalnasional.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga 0,3% per hari bagi peminjam.",
+   "kutipan": "Bunga : 0.3% per hari",
+   "url": "https://web.archive.org/web/20250618043846/https://modalnasional.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Limit pinjaman Rp400.000 sampai Rp8.000.000.",
+   "kutipan": "Limit Pinjaman : Limit Pinjaman Rp. 400.000 - 8.000.000.-",
+   "url": "https://web.archive.org/web/20250618043846/https://modalnasional.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Jika kewajiban tidak terpenuhi, pengguna tercatat di SLIK OJK dengan kualitas kurang baik.",
+   "kutipan": "Ketika kewajiban tidak terpenuhi, maka Pengguna akan tercatat pada SLIK OJK dengan kualitas kurang baik",
+   "url": "https://web.archive.org/web/20250618043846/https://modalnasional.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Informasi pribadi pengguna tidak akan diungkapkan ke pihak ketiga tanpa izin pengguna.",
+   "kutipan": "Kami tidak akan pernah mengungkapkan informasi pribadi Anda kepada pihak ketiga tanpa izin Anda.",
+   "url": "https://web.archive.org/web/20260807210312/https://modalnasional.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_lengkap": {
+   "isi": "Limit pinjaman hingga Rp. 100.000.000 (RIPLAY situs) dan tanpa jaminan; peminjam dapat menentukan jangka waktu dan nominal.",
+   "kutipan": "Limit Pinjaman : Hingga Rp. 100.000.000",
+   "url": "https://www.modalnasional.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_02__teks.pdf"
+   ]
+  },
+  "pendapatan_lengkap": {
+   "isi": "Bunga mulai 0.1% - 0.3% per hari, denda keterlambatan 0.3% dari total tagihan, biaya tanda tangan elektronik Rp. 10.000 (RIPLAY).",
+   "kutipan": "Denda Keterlambatan : Denda Keterlambatan 0.3% dari total tagihan...Biaya TTD Eletronik : Rp. 10.000...Bunga : Mulai dari 0.1% - 0.3% per hari",
+   "url": "https://www.modalnasional.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_02__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pengumuman Direksi: berdasarkan keputusan pemegang saham 23 Oktober 2023, Tuan EVEN dan Tuan PUTRA YURIS DWIKARYA mengambil alih 25% saham dari Nyonya Janda FREKARTI; perseroan berkedudukan di Kota Tangerang.",
+   "kutipan": "Tuan EVEN dan Tuan PUTRA YURIS DWIKARYA telah melakukan pengambilalihan 25% saham dalam Perseroan dari Nyonya Janda FREKARTI",
+   "url": "https://www.modalnasional.co.id/about-us",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_04__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Situs menampilkan indikator \"Macet : 2%\" (bukan TKB90); Google Play mencatat 10M+ unduhan.",
+   "kutipan": "Macet : 2%...PLATFORM P2P LENDING MEMBANTU FINANSIAL DAN USAHA ANDA",
+   "url": "https://www.modalnasional.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Bekerja sama dengan PT Advance Intelligence Indonesia yang terhubung dengan PT Privy Identitas Digital (tanda tangan elektronik tersertifikasi); pembayaran lewat Virtual Account.",
+   "kutipan": "PT Solusi Teknologi Finansial bekerja sama dengan PT Advance Intelligence Indonesia yang terhubung dengan PT Privy Identitas Digital",
+   "url": "https://www.modalnasional.co.id/career",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_06__teks.pdf"
+   ]
+  },
+  "sertifikasi_izin": {
+   "isi": "Terdaftar di Kominfo sebagai PSE dengan nomor surat 01184/DJAI.PSE/10/2018 dan berizin OJK KEP-50/D.05/2021 (bukan sertifikasi ISO).",
+   "kutipan": "telah secara resmi ber Izin di Otoritas Jasa Keuangan (OJK) sesuai dengan nomor KEP-50/D.05/2021",
+   "url": "https://www.modalnasional.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Solusi Teknologi Finansial, izin usaha KEP-50/D.05/2021 tanggal 2021-06-02",
+   "kutipan": "PT Solusi Teknologi Finansial\n  \n  Modal Nasional\n  \n  KEP-50/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-06-02",
+   "kutipan": "PT Solusi Teknologi Finansial\n  \n  Modal Nasional\n  \n  KEP-50/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "MODAL NASIONAL (modalnasional.co.id), status Terdaftar, terdaftar 14 Apr 2021",
+   "kutipan": "MODAL NASIONAL | modalnasional.co.id | SOLUSI TEKNOLOGI FINANSIAL | Domestik | Terdaftar | 14 Apr 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Solusi Teknologi Finansial)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S065_pt_solusi_teknologi_finansial.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S065__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S065_pt_solusi_teknologi_finansial.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__p2_wb_20190301_tentang_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__p2_wb_20230127_about_us_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__p2_wb_20230127_faq_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065_pt_solusi_teknologi_finansial__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S065_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S065_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S065_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S065_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S065_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S065_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S065_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S065_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S065_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S065_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S065_pt_solusi_teknologi_finansial.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S065__riplay.txt"
+ ]
+}

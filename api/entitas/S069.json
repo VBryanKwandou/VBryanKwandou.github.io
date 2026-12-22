@@ -1,0 +1,322 @@
+{
+ "kode": "S069",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Mekar InvestamaTeknologi",
+ "aplikasi": "Mekar",
+ "situs": "https://mekar.id",
+ "fakta": {
+  "kinerja_penyaluran": {
+   "isi": "Situs resmi mekar.id (diperbarui 13 Nov 2026) mencantumkan jumlah penyaluran pendanaan sejak berdiri sebesar Rp 1,9 triliun. Sisa tagihan tercatat Rp 153,4 miliar dan penyaluran bulan berjalan Rp 42,6 miliar (pasangan nilai dan label dibaca dari urutan halaman).",
+   "kutipan": "Rp 1.9 Triliun Jumlah Penyaluran Pendanaan Sejak Berdiri",
+   "url": "https://mekar.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_01__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Halaman lender situs mekar.id mencantumkan TKB90 sebesar 96% (tanggal data tidak tercantum di teks tersimpan).",
+   "kutipan": "TKB90: 96% Mitigasi Risiko yang Komprehensif",
+   "url": "https://mekar.id/microlending/lender/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_02__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Platform pendanaan untuk usaha kecil Indonesia dengan imbal hasil s.d 10% per tahun dan proteksi pokok pendanaan.",
+   "kutipan": "Mekar - Danai usaha kecil Indonesia, hasilkan s.d 10% per tahun, dapatkan proteksi pokok pendanaan",
+   "url": "https://web.archive.org/web/20231229235632/https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pendanaan untuk UMKM Indonesia.",
+   "kutipan": "Bantu UMKM Indonesia untuk tumbuh dan maju",
+   "url": "https://web.archive.org/web/20231229235632/https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Pendana diajak memberi pinjaman kepada perempuan pelaku UMKM di seluruh Indonesia.",
+   "kutipan": "Beri pinjaman pada perempuan pelaku UMKM di seluruh Indonesia.",
+   "url": "https://web.archive.org/web/20231229235632/https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk pendanaan (plan) dengan pengembalian penuh di bulan ke-12.",
+   "kutipan": "Basic Compound Plan - Pengembalian penuh di bulan ke-12",
+   "url": "https://web.archive.org/web/20231229235632/https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pendanaan dengan sistem pemilihan pinjaman otomatis.",
+   "kutipan": "Nikmati kemudahan mendanai pinjaman dengan sistem pemilihan pinjaman otomatis",
+   "url": "https://web.archive.org/web/20231229235632/https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pinjaman disalurkan lewat mitra penyalur (lembaga keuangan terpilih) yang menyeleksi, menyalurkan, dan menagihkan.",
+   "kutipan": "Mitra Penyalur Pinjaman di Mekar menyeleksi peminjam, menyalurkan pinjaman, dan menagihkan pembayaran kembali.",
+   "url": "https://web.archive.org/web/20231229235632/https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "77% peminjam berlokasi di luar Jabodetabek.",
+   "kutipan": "77% Berlokasi Di Luar Jabodetabek",
+   "url": "https://web.archive.org/web/20231229235632/https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif-UMKM: pinjaman untuk UMKM Indonesia.",
+   "kutipan": "Danai pinjaman untuk UMKM Indonesia",
+   "url": "https://web.archive.org/web/20231229235632/https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Biaya layanan 0,5% sampai 2% flat per tahun; pihak yang membayar tidak tercantum jelas di kutipan.",
+   "kutipan": "0.5% - 2% flat p.a Biaya Layanan",
+   "url": "https://web.archive.org/web/20231229235632/https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Jangka waktu pinjaman mulai 3 sampai 60 bulan.",
+   "kutipan": "Jangka waktu variatif mulai dari 3 s.d 60 bulan",
+   "url": "https://web.archive.org/web/20231229235632/https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Mitra penyalur bertanggung jawab menagih dan melayani pinjaman.",
+   "kutipan": "The Lending Partner is responsible for collecting and servicing your loan.",
+   "url": "https://web.archive.org/web/20190820012429/https://mekar.id/en/microlending/help-center/ABOUT-LOANS-LENDING-PARTNERS/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__en_microlending_help_center_about_loans_lending_pa.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__en_microlending_help_center_about_loans_lending_pa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__en_microlending_help_center_about_loans_lending_pa__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Mekar menerapkan langkah teknis dan organisatoris untuk melindungi data pribadi (pengendalian akses, autentikasi, enkripsi, pencatatan aktivitas, monitoring); pemrosesan identitas/tanda tangan elektronik melibatkan Privy; berita Maret 2026 menyebut pembaruan sertifikasi ISO 27001.",
+   "kutipan": "Mekar menerapkan langkah teknis dan organisatoris yang diperlukan untuk melindungi Data Pribadi dari akses, penggunaan, perubahan, pengungkapan, kehilangan, kerusakan, atau pemrosesan yang tidak sah. ... Langkah tersebut dapat mencakup pengendalian akses, autentikasi, enkripsi, pencatatan aktivitas, monitoring, pengamanan infrastruktur, pengelolaan hak akses, pengelolaan risiko, serta pengendalian keamanan lainnya sesuai dengan kebutuhan dan tingkat risiko.",
+   "url": "https://mekar.id/microlending/privacy-policy/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_11.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_11.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_11__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Komisaris: Ahmad Fuad; CEO: Pandu Aditya K.; COO: Mahwi Winarto (struktur direksi lengkap dan jumlah karyawan tidak tersedia di halaman).",
+   "kutipan": "Ahmad Fuad ... Komisaris ... Pandu Aditya K. ... Mahwi Winarto",
+   "url": "https://mekar.id/microlending/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_04__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Berdiri pada tahun 2010 (berawal dari inisiatif filantropi); izin OJK KEP-127/D.05/2019 tanggal 13 Desember 2019.",
+   "kutipan": "Sejak berdiri pada tahun 2010, kami percaya bahwa akses terhadap pembiayaan yang bertanggung jawab dapat membuka peluang, mendorong pertumbuhan, dan membawa perubahan nyata bagi kehidupan banyak orang.",
+   "url": "https://mekar.id/microlending/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_04__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Sampoerna Strategic Square, South Tower, lantai 21, Jl. Jenderal Sudirman Kav. 45-46, Karet Semanggi, Setiabudi, Jakarta Selatan 12930.",
+   "kutipan": "Sampoerna Strategic Square, ... South Tower, 21st floor, ... Jalan Jendral Sudirman Kav. 45-46, ... Jakarta Selatan",
+   "url": "https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_01__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: Linkki Singapore, Pte. Ltd (Singapura) dan PT Sejahtera Mekar Investama (holding Indonesia); porsi tidak disebut.",
+   "kutipan": "Linkki Singapore, Pte. Ltd ... PT Sejahtera Mekar Investama",
+   "url": "https://mekar.id/microlending/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_04__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Berita di situs: \"Perkuat Standar Keamanan Data dan Informasi, Fintech Ini Perbarui Sertifikasi ISO 27001\" (9 Mar 2026).",
+   "kutipan": "Perkuat Standar Keamanan Data dan Informasi, Fintech Ini Perbarui Sertifikasi ISO 27001",
+   "url": "https://mekar.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Pendanaan disalurkan lewat koperasi/mitra penyalur pinjaman; transaksi lewat escrow account dan virtual account; Privy untuk tanda tangan/identitas elektronik.",
+   "kutipan": "Pemrosesan Data Pribadi oleh Privy dilakukan sesuai dengan kebijakan yang berlaku pada Privy. Kami menyarankan Anda untuk membaca (i) Kebijakan Layanan Privy pada terms of use dan (ii) Pemberitahuan Pelindungan Data Pribadi Privy pada pemberitahuan pdp.",
+   "url": "https://mekar.id/microlending/privacy-policy/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_11.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_11.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_11__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon +6221 395 24531, WhatsApp +62877 8831 8885, email support@mekar.id; ada Ketentuan Pengaduan Pengguna dan pedoman penanganan pengaduan.",
+   "kutipan": "+6221 395 24531 (Telepon) ... +62877 8831 8885 (Whatsapp) ... support@mekar.id",
+   "url": "https://mekar.id/microlending/contact-us/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_07__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Mekar InvestamaTeknologi, izin usaha KEP-127/D.05/2019 tanggal 2019-12-13",
+   "kutipan": "PT Mekar InvestamaTeknologi\nMekar\nKEP-127/D.05/2019\n13 Desember 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-12-13",
+   "kutipan": "PT Mekar InvestamaTeknologi\nMekar\nKEP-127/D.05/2019\n13 Desember 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Mekar InvestamaTeknologi).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mekar InvestamaTeknologi)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "biaya"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S069_pt_mekar_investamateknologi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S069__en_microlending_help_center_about_loans_lending_pa.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S069__en_microlending_service_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S069_pt_mekar_investamateknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__en_microlending_help_center_about_loans_lending_pa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__en_microlending_service_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__en_microlending_help_center_about_loans_lending_pa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__en_microlending_help_center_about_loans_lending_pa__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__en_microlending_service_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__en_microlending_service_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S069_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S069_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S069_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S069_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S069_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S069_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S069_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S069_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S069_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S069_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S069_pt_mekar_investamateknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S069__en_microlending_help_center_about_loans_lending_pa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S069__en_microlending_service_3.txt"
+ ]
+}

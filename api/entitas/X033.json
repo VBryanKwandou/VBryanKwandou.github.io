@@ -1,0 +1,110 @@
+{
+ "kode": "X033",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Prima Fintech Indonesia",
+ "aplikasi": "TEMAN PRIMA",
+ "situs": "https://www.temanprima.co.id",
+ "fakta": {
+  "riwayat_perusahaan_lengkap": {
+   "isi": "Siaran Direktori OJK per 8 September 2021 mencatat pembatalan tanda bukti terdaftar fintech lending PT Prima Fintech Indonesia (Teman Prima) karena penyelenggara tidak dapat meneruskan kegiatan operasional.",
+   "kutipan": "pembatalan tanda bukti terdaftar fintech lending dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional. ... PT Prima Fintech Indonesia;",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-8-September-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_ojk_8sep2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_ojk_8sep2021.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_ojk_8sep2021__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi TEMAN PRIMA berjalan pada sistem operasi Android (daftar OJK 10 Januari 2021).",
+   "kutipan": "S-615/NB.213/2019 30 Oktober 2019 Konvensional Android",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2010%20JANUARI%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_daftar_ojk_10jan2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_daftar_ojk_10jan2021__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Jenis usaha konvensional menurut daftar OJK 10 Januari 2021; jenis konsumtif atau produktif tidak tercantum.",
+   "kutipan": "S-615/NB.213/2019 30 Oktober 2019 Konvensional Android",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2010%20JANUARI%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_daftar_ojk_10jan2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_daftar_ojk_10jan2021__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Tercantum dalam daftar OJK per 10 Januari 2021 sebagai nomor 117 TEMAN PRIMA, PT Prima Fintech Indonesia, surat S-615/NB.213/2019 tanggal 30 Oktober 2019. Menurut ringkasan pihak ketiga newall.network, tidak lagi tercantum sejak edisi 8 September 2021 (terakhir tercantum edisi 2 September 2021); pembaca daftar tidak menemukan pengumuman OJK tentang alasannya.",
+   "kutipan": "117. TEMAN PRIMA https://www.temanprima.co.id PT Prima Fintech Indonesia S-615/NB.213/2019 30 Oktober 2019",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2010%20JANUARI%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_daftar_ojk_10jan2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_daftar_ojk_10jan2021__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Prima Fintech Indonesia, tanda terdaftar S-615/NB.213/2019 tanggal 2019-10-30",
+   "kutipan": "PT Prima Fintech Indonesia \nS-615/NB.213/2019 \n30 Oktober 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PENYELENGGARA%20FINTECH%20LENDING%20TERDAFTAR%20DAN%20BERIZIN%20DI%20OJK%20PER%202%20SEPTEMBER%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Prima Fintech Indonesia).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Prima Fintech Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak mampu meneruskan kegiatan operasional (halaman OJK per 8 September 2021)",
+   "kutipan": "Selain itu, terdapat 7 (tujuh) pembatalan tanda bukti terdaftar fintech lending dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional. Adapun penyelenggara dimaksud yaitu: ... PT Prima Fintech Indonesia;",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-8-September-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "deskripsi_singkat",
+  "segmen",
+  "calon_pelanggan_awal",
+  "produk",
+  "layanan",
+  "wilayah",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X033_pt_prima_fintech_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_daftar_ojk_10jan2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_ojk_8sep2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_riwayat_newall.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_wb_20221203_privacy_policy_2022.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_daftar_ojk_10jan2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_ojk_8sep2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_ojk_8sep2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_riwayat_newall.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_riwayat_newall__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_wb_20221203_privacy_policy_2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_wb_20221203_privacy_policy_2022__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X033_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X033_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X033_pse.png"
+ ]
+}

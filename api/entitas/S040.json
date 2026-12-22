@@ -1,0 +1,99 @@
+{
+ "kode": "S040",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Artha Dana Teknologi",
+ "aplikasi": "Indodana",
+ "situs": "https://www.indodanafintech.id",
+ "fakta": {
+  "badan_hukum": {
+   "isi": "PT Artha Dana Teknologi, izin usaha KEP-15/D.05/2020 tanggal 2020-05-19",
+   "kutipan": "PT Artha Dana Teknologi\nIndodana\nKEP-15/D.05/2020\n19 Mei 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2020-05-19",
+   "kutipan": "PT Artha Dana Teknologi\nIndodana\nKEP-15/D.05/2020\n19 Mei 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Indodana\" dan situs https://www.indodanafintech.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Artha Dana Teknologi\nIndodana\nKEP-15/D.05/2020\n19 Mei 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Artha Dana Teknologi\nIndodana\nKEP-15/D.05/2020\n19 Mei 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "INDODANA (), status Dicabut Mandiri, terdaftar 02 Jun 2021; INDODANA MERCHANT (merchant.indodana.id), status Dicabut Mandiri, terdaftar 09 Nov 2022; INDODANA MITRA (), status Dicabut Mandiri, terdaftar 09 Nov 2022; PT ARTHA DANA TEKNOLOGI (APLIKASI INDODANA FINTECH) (), status Terdaftar, terdaftar 19 Feb 2024; WEBSITE PT ARTHA DANA TEKNOLOGI (INDODANAFINTECH.CO.ID) (indodanafintech.co.id), status Terdaftar, terdaftar 03 Jan 2024",
+   "kutipan": "INDODANA |  | ARTHA DANA TEKNOLOGI | Domestik | Dicabut Mandiri | 02 Jun 2021 | INDODANA MERCHANT | merchant.indodana.id | ARTHA DANA TEKNOLOGI | Domestik | Dicabut Mandiri | 09 Nov 2022 | INDODANA MITRA |  | ARTHA DANA TEKNOLOGI | Domestik | Dicabut Mandiri | 09 Nov 2022 | PT ARTHA DANA TEKNOLOGI (APLIKASI INDODANA FINTECH) |  | ARTHA DANA TEKNOLOGI | Domestik | Terdaftar | 19 Feb 2024 | WEBSITE PT ARTHA DANA TEKNOLOGI (INDODANAFINTECH.CO.ID) | indodanafintech.co.id | ARTHA DANA TEKNOLOGI | Domestik | Terdaftar | 03 Jan 2024",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Artha Dana Teknologi)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "deskripsi_singkat",
+  "segmen",
+  "calon_pelanggan_awal",
+  "produk",
+  "layanan",
+  "wilayah",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S040_pt_artha_dana_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S040_pt_artha_dana_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_laporan_keuangan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_live_beranda.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_lk_audited_2025.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_rakb.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_riplay_umum.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_syarat.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_faq.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_faq__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_laporan_keuangan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_laporan_keuangan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_live_beranda.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_live_beranda__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_lk_audited_2025__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_privasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_rakb.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_rakb__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_riplay_umum__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_syarat.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_syarat__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_tentang_kami.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S040_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S040_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S040_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S040_pt_artha_dana_teknologi.txt"
+ ]
+}

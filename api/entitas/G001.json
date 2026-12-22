@@ -1,0 +1,430 @@
+{
+ "kode": "G001",
+ "kelompok": "120",
+ "label": "gagal",
+ "nama_pt": "PT Digital Alpha Indonesia",
+ "aplikasi": "UANGTEMAN",
+ "situs": "https://uangteman.com",
+ "fakta": {
+  "pendapatan": {
+   "isi": "Suku bunga atau biaya layanan pinjaman multiguna 0,5% sampai 0,8% per hari, disesuaikan dengan risiko pinjaman; pinjaman minimal Rp1 juta",
+   "kutipan": "suku bunga atau biaya layanannya berkisar antara 0,5%-0,8% per hari",
+   "url": "https://keuangan.kontan.co.id/news/uangteman-patok-suku-bunga-pinjaman-sebesar-05-hingga-08-per-hari",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_27f6ce35.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_27f6ce35.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_27f6ce35__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Susunan direksi berdasarkan Akta No.06/2018: Muhammad Aidil bin Zulkifli sebagai Presiden Direktur dan Jefrey Joey sebagai Direktur; dewan komisaris dipimpin Chandra Tjan sebagai Komisaris Utama",
+   "kutipan": "Muhammad Aidil bin Zulkifli - Presiden Direktur",
+   "url": "https://web.archive.org/web/20190722210344/https://uangteman.com/about",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_91508621.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Seluruh Indonesia bagi WNI (kota dan provinsi tidak disebut di arsip beranda)",
+   "kutipan": "Warga Negara Indonesia",
+   "url": "https://web.archive.org/web/20191213054830/https://uangteman.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_e9edfe0f.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumtif (pinjaman online tunai untuk perorangan)",
+   "kutipan": "Mau Uang Tunai Hingga Rp 3 Juta?",
+   "url": "https://web.archive.org/web/20191213054830/https://uangteman.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_e9edfe0f.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit dan gagal bayar ditanggung Pemberi Pinjaman; tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko tersebut (tanpa rincian penilaian kredit di arsip)",
+   "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.",
+   "url": "https://web.archive.org/web/20191213054830/https://uangteman.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_e9edfe0f.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses, menyimpan, dan menggunakan data pribadi pengguna hanya dengan persetujuan pengguna, setelah tujuan dan batasannya diberitahukan",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+   "url": "https://web.archive.org/web/20191213054830/https://uangteman.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_e9edfe0f.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Plafon hingga Rp 3 juta; tenor tidak tercantum di arsip beranda",
+   "kutipan": "Mau Uang Tunai Hingga Rp 3 Juta?",
+   "url": "https://web.archive.org/web/20191213054830/https://uangteman.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_e9edfe0f.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman online tunai, ajukan lewat aplikasi (plafon tertulis hingga Rp 3 juta)",
+   "kutipan": "Mau Uang Tunai Hingga Rp 3 Juta?",
+   "url": "https://web.archive.org/web/20191213054830/https://uangteman.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_e9edfe0f.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "WNI, usia 21 hingga 55 tahun, punya pekerjaan atau penghasilan",
+   "kutipan": "Usia 21 hingga 55 Tahun",
+   "url": "https://web.archive.org/web/20191213054830/https://uangteman.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_e9edfe0f.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi mobile UangTeman",
+   "kutipan": "Klik tombol ajukan pinjaman pada aplikasi mobile UangTeman",
+   "url": "https://web.archive.org/web/20191213054830/https://uangteman.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_e9edfe0f.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Susunan direksi menurut halaman Profil arsip 22 Juli 2019: Muhammad Aidil bin Zulkifli (Presiden Direktur) dan Jefrey Joey (Direktur), berdasarkan Akta No.06/2018; Denis Ergana Gaos dan Steve Ting Tuang Toon menjabat komisaris sejak RUPS 19 Oktober 2016.",
+   "kutipan": "Berdasarkan Akta No.06/2018, susunan anggota Direksi UangTeman adalah sebagaimana berikut ... Muhammad Aidil bin Zulkifli - Presiden Direktur",
+   "url": "https://web.archive.org/web/20190722210344/https://uangteman.com/about",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_91508621.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Sepanjang 2018, UangTeman menyalurkan 193.000 pinjaman senilai Rp430 miliar, rata-rata Rp2,4 juta per pinjaman (Kontan, 6 Februari 2019).",
+   "kutipan": "sepanjang 2018, UangTeman telah menyalurkan sebanyak 193.000 pinjaman dengan nilai Rp 430 miliar",
+   "url": "https://keuangan.kontan.co.id/news/uangteman-patok-suku-bunga-pinjaman-sebesar-05-hingga-08-per-hari",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_27f6ce35.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_27f6ce35.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_27f6ce35__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Halaman arsip UangTeman (2019): bagian dari PT Digital Alpha Indonesia dan Digital Alpha Grup Pte Ltd, menyediakan pinjaman jangka pendek untuk keperluan konsumsi atau bisnis.",
+   "kutipan": "UangTeman adalah bagian dari PT Digital Alpha Indonesia dan Digital Alpha Grup Pte Ltd, salah satu perusahaan digital keuangan di wilayah Asia Tenggara yang menyediakan pinjaman jangka pendek baik untuk keperluan konsumsi atau bisnis.",
+   "url": "https://web.archive.org/web/20190722210344/https://uangteman.com/about",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_91508621.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan pinjaman jangka pendek untuk keperluan konsumsi atau bisnis (halaman arsip 2019).",
+   "kutipan": "menyediakan pinjaman jangka pendek baik untuk keperluan konsumsi atau bisnis",
+   "url": "https://web.archive.org/web/20190722210344/https://uangteman.com/about",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_91508621.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya layanan UangTeman (FAQ arsip 2019): 0.5% sampai 0.8% per hari, dihitung setiap akhir hari sejak pencairan; batas maksimum 0.8% per hari.",
+   "kutipan": "Besaran biaya layanan yang diberlakukan oleh UangTeman adalah 0.5% sampai dengan 0.8% per hari ... Penetapan besaran biaya layanan sebesar maksimum 0.8% per hari",
+   "url": "https://web.archive.org/web/20190723054226/https://uangteman.com/faq/berapa-biaya-layanan-yang-diberlakukan-uang-teman",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Akta Perusahaan No.01 tanggal 19 Oktober 2016 (dikutip halaman arsip UangTeman 2019): tahun berdiri 2016.",
+   "kutipan": "Berdasarkan Akta Perusahaan No.01, tanggal 19 Oktober 2016",
+   "url": "https://web.archive.org/web/20190722210344/https://uangteman.com/about",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_91508621.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Menurut CNN Indonesia (2022), OJK mencabut izin usaha PT Digital Alpha Indonesia (Uangteman) melalui Keputusan DK OJK KEP-14/D.05/2022 tertanggal 2 Maret 2022; OJK menyebut satu pencabutan izin fintech lending hingga tanggal itu.",
+   "kutipan": "Pencabutan izin itu tertuang dalam Keputusan DK OJK Nomor KEP-14/D.05/2022 tertanggal 2 Maret 2022 ... Terdapat 1 (satu) pencabutan izin usaha fintech lending, yaitu PT Digital Alpha Indonesia (Uangteman)",
+   "url": "https://www.cnnindonesia.com/ekonomi/20220517105806-78-797473/uangteman-gugat-ojk-usai-izin-usaha-pinjol-dicabut",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_media_cnn.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_media_cnn.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_media_cnn__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "EightyEight Kasablanka Tower 3rd Floor, Jl Raya Casablanca Kav 88, Menteng Dalam, Tebet, Jakarta Selatan 12870.",
+   "kutipan": "EightyEight Kasablanka Tower 3rd Floor, Jl Raya Casablanca Kav 88, Menteng Dalam, Tebet, Jakarta Selatan, DKI Jakarta 12870",
+   "url": "https://uangteman.com/kontak/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_04__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon +622180623000; email cs@uangteman.com.",
+   "kutipan": "+622180623000 ... cs@uangteman.com",
+   "url": "https://uangteman.com/kontak/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_04__teks.pdf"
+   ]
+  },
+  "rencana_sdm_lengkap": {
+   "isi": "Tim 9 anggota: Muhammad Aidil bin Zulkifli (President Director and Founder), Chandra Tjan (President Commissioner), Denis Ergana Gaos dan Steve Ting Tuang Toon (Commissioner), Jefrey Joey (Director), Yeno Pratiwi (CFO).",
+   "kutipan": "Total 9 anggota tim ... Muhammad Aidil bin Zulkifli ... Chandra Tjan ... Jefrey Joey ... Yeno Pratiwi",
+   "url": "https://uangteman.com/tim/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_03__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Mitra tercantum: PT Bank JTrust Indonesia Tbk (fasilitas pendanaan), BPJS Ketenagakerjaan (data mirroring dan manajemen risiko), Kemendagri (data kependudukan), Peruri dan PT PEFINDO Biro Kredit (credit scoring).",
+   "kutipan": "Provided a funding facility for microloans distributed through UangTeman ... Credit scoring technology partner ... Credit scoring partner",
+   "url": "https://uangteman.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor_2": {
+   "isi": "EightyEight Kasablanka Tower 3rd Floor, Jl Raya Casablanca Kav 88, Menteng Dalam, Tebet, Jakarta Selatan 12870.",
+   "kutipan": "EightyEight Kasablanka Tower 3rd Floor, Jl Raya Casablanca Kav 88, Menteng Dalam, Tebet, Jakarta Selatan, DKI Jakarta 12870",
+   "url": "https://uangteman.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan_2": {
+   "isi": "Email cs@uangteman.com; telepon +622180623000.",
+   "kutipan": "cs@uangteman.com",
+   "url": "https://uangteman.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01__teks.pdf"
+   ]
+  },
+  "rencana_sdm_lengkap_2": {
+   "isi": "Halaman Tim menyebut total 9 anggota tim: Presiden Direktur dan Founder Muhammad Aidil bin Zulkifli; Presiden Komisaris Chandra Tjan; Komisaris Denis Ergana Gaos dan Steve Ting Tuang Toon; Direktur Jefrey Joey; CFO Yeno Pratiwi; plus Business Development Manager, Team Leader Phone Verification, Branch Manager (nama dan jabatan pada baris-baris berdekatan).",
+   "kutipan": "Total 9 anggota tim",
+   "url": "https://uangteman.com/tim/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_03__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Digital Alpha Group Pte Ltd disebut sebagai bekas induk perusahaan (former parent company).",
+   "kutipan": "Former parent company of PT Digital Alpha Indonesia",
+   "url": "https://uangteman.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama_2": {
+   "isi": "PT Bank JTrust Indonesia Tbk menyediakan fasilitas pendanaan untuk pinjaman mikro yang disalurkan lewat UangTeman.",
+   "kutipan": "Provided a funding facility for microloans distributed through UangTeman",
+   "url": "https://uangteman.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama_lengkap": {
+   "isi": "Peruri sebagai mitra teknologi credit scoring; PEFINDO Biro Kredit mitra credit scoring; BPJS Ketenagakerjaan mitra data mirroring dan manajemen risiko; Kemendagri/Ditjen Dukcapil mitra pemanfaatan data kependudukan.",
+   "kutipan": "Credit scoring technology partner",
+   "url": "https://uangteman.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01__teks.pdf"
+   ]
+  },
+  "wilayah_lengkap": {
+   "isi": "Halaman daftar jaringan cabang: Cabang Aceh, Bali, Banten, Bengkulu, DKI Jakarta, DI Yogyakarta, dst. (38 cabang menurut penghitung halaman).",
+   "kutipan": "PT Digital Alpha Indonesia Cabang Aceh",
+   "url": "https://uangteman.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Digital Alpha Indonesia, izin usaha KEP-50/D.05/2019 tanggal 2019-05-24",
+   "kutipan": "PT Digital Alpha Indonesia \nKEP -50/D.05/2019 \n24 Mei 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20lending%20berizin%20per%203%20Januari%202022.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-05-24",
+   "kutipan": "PT Digital Alpha Indonesia \nKEP -50/D.05/2019 \n24 Mei 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20lending%20berizin%20per%203%20Januari%202022.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "UANGTEMAN (uangteman.com), status Dihentikan Sementara, terdaftar 02 Jun 2021",
+   "kutipan": "UANGTEMAN | uangteman.com | DIGITAL ALPHA INDONESIA | Domestik | Dihentikan Sementara | 02 Jun 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Alpha Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak disebut di kalimat yang memuat nama (halaman OJK per 2 Maret 2022)",
+   "kutipan": "Sampai dengan 2 Maret 2022, total jumlah penyelenggara fintech peer-to-peer lending atau fintech lending yang berizin di OJK adalah sebanyak 102 perusahaan. Terdapat 1 (satu) pencabutan izin usaha fintech lending, yaitu PT Digital Alpha Indonesia (Uang Teman).",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-2-Maret-2022.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "calon_pelanggan_awal"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G001_pt_digital_alpha_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_apa_itu_biaya_layanan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_bagaimana_cara_membayar_pinjaman_uang_teman.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_bagaimana_cara_pinjam_dengan_cara_metode_cicil.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_berapakah_biaya_layanan_yang_diberlakukan_untu.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_komponen_biaya_layanan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G001_pt_digital_alpha_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__faq_apa_itu_biaya_layanan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__faq_bagaimana_cara_membayar_pinjaman_uang_teman.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__faq_bagaimana_cara_pinjam_dengan_cara_metode_cicil.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__faq_berapakah_biaya_layanan_yang_diberlakukan_untu.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__faq_komponen_biaya_layanan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_hukumonline_gugatan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_media_cnn.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_media_detik.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_media_rcti.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_27f6ce35.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_91508621.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_e9edfe0f.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_apa_itu_biaya_layanan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_apa_itu_biaya_layanan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_bagaimana_cara_membayar_pinjaman_uang_teman.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_bagaimana_cara_membayar_pinjaman_uang_teman__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_bagaimana_cara_pinjam_dengan_cara_metode_cicil.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_bagaimana_cara_pinjam_dengan_cara_metode_cicil__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_berapakah_biaya_layanan_yang_diberlakukan_untu.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_berapakah_biaya_layanan_yang_diberlakukan_untu__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_komponen_biaya_layanan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_komponen_biaya_layanan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_media_cnn.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_media_cnn__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_media_detik.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_media_detik__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_media_rcti.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_media_rcti__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_27f6ce35.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_27f6ce35__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G001_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G001_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G001_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G001_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G001_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G001_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G001_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G001_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G001_pt_digital_alpha_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_apa_itu_biaya_layanan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_bagaimana_cara_membayar_pinjaman_uang_teman.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_bagaimana_cara_pinjam_dengan_cara_metode_cicil.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_berapakah_biaya_layanan_yang_diberlakukan_untu.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_komponen_biaya_layanan.txt"
+ ]
+}

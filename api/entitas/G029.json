@@ -1,0 +1,162 @@
+{
+ "kode": "G029",
+ "kelompok": "120",
+ "label": "gagal",
+ "nama_pt": "PT Investdana Fintek Nusantara",
+ "aplikasi": "iKredo",
+ "situs": "www.ikredo.id",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "Menurut berita OJK (Nov 2020), iKredo memberikan layanan pinjam meminjam berbasis teknologi informasi yang menjembatani pendana dan peminjam pengusaha UMKM.",
+   "kutipan": "iKredo memberikan layanan pinjam meminjam berbasis teknologi informasi yang menjembatani pendana dan peminjam yang merupakan pengusaha usaha mikro kecil dan menengah",
+   "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_bareksa_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Sasaran peminjam: pengusaha usaha mikro kecil dan menengah (UMKM), menurut berita OJK 2020.",
+   "kutipan": "yang menjembatani pendana dan peminjam yang merupakan pengusaha usaha mikro kecil dan menengah",
+   "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_bareksa_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Peminjam awal: pengusaha UMKM (profil peminjam menurut berita OJK 2020; syarat kredit tidak tercantum).",
+   "kutipan": "dan peminjam yang merupakan pengusaha usaha mikro kecil dan menengah",
+   "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_bareksa_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan pinjam meminjam berbasis teknologi informasi (fintech lending P2P), menurut berita OJK 2020.",
+   "kutipan": "iKredo memberikan layanan pinjam meminjam berbasis teknologi informasi",
+   "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_bareksa_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Didirikan pada 28 Juni 2018 (menurut berita Bareksa, 25 Nov 2020).",
+   "kutipan": "yang didirikan pada 28 Juni 2018 dan merupakan salah satu anggota Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+   "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_bareksa_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI), menurut berita Bareksa 2020.",
+   "kutipan": "merupakan salah satu anggota Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+   "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_bareksa_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Per 5 November 2020 OJK mencatat 154 fintech lending terdaftar dan berizin. OJK membatalkan Surat Tanda Bukti Terdaftar PT Investdana Fintek Nusantara (iKredo) sebagai satu-satunya pembatalan, diumumkan lewat keterangan OJK (berita 25 Nov 2020). Alasan tidak disebut. Direktori OJK mencatat tahun 2019-02-28 s.d. 2020-10-14 dan tidak tercantum lagi per 2020-11-05.",
+   "kutipan": "Adapun terdapat 1 penyelenggara fintech lending yang dibatalkan Surat Tanda Bukti Terdaftarnya, yaitu PT Investdana Fintek Nusantara",
+   "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_bareksa_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Investdana Fintek Nusantara, tanda terdaftar S-1117/NB.213/2018 tanggal 2018-12-21",
+   "kutipan": "PT Investdana Fintek Nusantara \nS-1117/NB.213/2018 \n21 Desember 2018 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PENYELENGGARA%20FINTECH%20LENDING%20TERDAFTAR%20DAN%20BERIZIN%20DI%20OJK%20PER%2014%20OKTOBER%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"iKredo\" dan situs www.ikredo.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Investdana Fintek Nusantara \nS-1117/NB.213/2018 \n21 Desember 2018 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PENYELENGGARA%20FINTECH%20LENDING%20TERDAFTAR%20DAN%20BERIZIN%20DI%20OJK%20PER%2014%20OKTOBER%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Investdana Fintek Nusantara \nS-1117/NB.213/2018 \n21 Desember 2018 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PENYELENGGARA%20FINTECH%20LENDING%20TERDAFTAR%20DAN%20BERIZIN%20DI%20OJK%20PER%2014%20OKTOBER%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "IKREDO (ikredo.id), status Terdaftar, terdaftar 11 May 2021",
+   "kutipan": "IKREDO | ikredo.id | INVESTDANA FINTEK NUSANTARA | Domestik | Terdaftar | 11 May 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Investdana Fintek Nusantara)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak disebut di kalimat yang memuat nama (halaman OJK per 5 November 2020)",
+   "kutipan": "Adapun terdapat 1 (satu) penyelenggara fintech lending yang dibatalkan Surat Tanda Bukti Terdaftarnya, yaitu PT Investdana Fintek Nusantara.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-5-November-2020.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "produk",
+  "wilayah",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G029_pt_investdana_fintek_nusantara.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G029__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G029_pt_investdana_fintek_nusantara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_alamat_perusahaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_bareksa_ojk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_detik_ojk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_jobindo.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_kontan_154.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_newall_investdana.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_detik_ojk.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_detik_ojk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G029_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G029_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G029_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G029_pt_investdana_fintek_nusantara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G029__tambahan_1.txt"
+ ]
+}

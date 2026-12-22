@@ -1,0 +1,265 @@
+{
+ "kode": "X006",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Assetku Mitra Bangsa",
+ "aplikasi": "assetkita",
+ "situs": "www.assetkita.com",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman about arsip 2019-10-17 AssetKita: Anthony Yapeter (pendiri sekaligus Direktur Utama), Andre Prasetyo Gunawan (komisaris sekaligus pendiri), Robert William Tirtasentana (CTO sekaligus pendiri dan jajaran direksi). Label jabatan di kartu tidak sejalan dengan bio, jadi bunyi bio yang dikutip.",
+   "kutipan": "Anthony Yapeter ... Sebagai pendiri sekaligus Direktur Utama di PT. Assetku Mitra Bangsa ... Andre Prasetyo Gunawan ... Komisaris sekaligus pendiri PT. Assetku Mita Bangsa ... Robert William Tirtasentana ... Memegang peran sebagai CTO ( Chief Technology Officer ) sekaligus menjadi salah satu jajaran pendiri di PT. Assetku Mitra Bangsa",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "AssetKita adalah platform peer-to-peer lending dengan jaminan barang (agunan) yang aman di Indonesia, terdaftar dan diawasi OJK.",
+   "kutipan": "Sebagai Platform peer – to – peer (P2P) lending dengan JAMINAN yang AMAN di Indonesia",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman dengan jaminan barang: kategori aset emas, smartphone dan tablet, laptop, dan barang lain.",
+   "kutipan": "Emas & Perhiasan Smartphone & Tablets Laptop, Computer, Gaming & Cameras",
+   "url": "https://web.archive.org/web/20191017154359/https://assetkita.com/how-it-works",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__how_it_works.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pendanaan melalui escrow account AssetKita: dana pendana disalurkan ke peminjam setelah aset jaminan diterima dan diverifikasi.",
+   "kutipan": "Dana pinjaman Pendana hanya melewati Escrow Account AssetKita",
+   "url": "https://web.archive.org/web/20191017154359/https://assetkita.com/how-it-works",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__how_it_works.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi AssetKita yang dapat diunduh gratis.",
+   "kutipan": "Download gratis aplikasi AssetKita sekarang!",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Peminjam yang memiliki barang untuk dijaminkan; pendana yang mendanai pinjaman tersebut.",
+   "kutipan": "Masukkan detail pinjaman yang dikehendaki mulai dari taksiran nilai asset",
+   "url": "https://web.archive.org/web/20191017154359/https://assetkita.com/how-it-works",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__how_it_works.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon peminjam mengunggah detail pinjaman dan penjelasan aset jaminan (taksiran nilai, bunga, jangka waktu) untuk dipilih pendana.",
+   "kutipan": "Masukkan detail pinjaman yang dikehendaki mulai dari taksiran nilai asset, bunga & jangka pinjaman beserta penjelasan detail asset yang dimaksud",
+   "url": "https://web.archive.org/web/20191017154359/https://assetkita.com/how-it-works",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__how_it_works.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Kantor pusat di Surabaya, Jawa Timur. Cakupan wilayah layanan tidak disebut pada kutipan.",
+   "kutipan": "Bertempat di Jalan raya kelurahan lontar no.10 Surabaya, AssetKita berkembang",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional berbasis jaminan barang (agunan); halaman menyebut dirinya solusi untuk sistem perkreditan dan pinjam meminjam konvensional.",
+   "kutipan": "solusi dari permasalahan system perkreditan dan pinjam meminjam konvensional",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Pelunasan melewati jatuh tempo dikenakan denda. Besaran bunga dan biaya lain tidak ditampilkan pada halaman yang diarsipkan.",
+   "kutipan": "Pelunasan setelah batas jatuh tempo akan dikenakan denda.",
+   "url": "https://web.archive.org/web/20191017154359/https://assetkita.com/how-it-works",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__how_it_works.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Jangka waktu pinjaman 30 hari (1 bulan) sampai 360 hari (1 tahun). Plafon tidak ditampilkan pada halaman.",
+   "kutipan": "Jangka Waktu Pinjaman 30 (1 bulan) 90 (3 bulan) 180 (6 bulan) 270 (9 bulan) 360 (1 tahun)",
+   "url": "https://web.archive.org/web/20191017154359/https://assetkita.com/how-it-works",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__how_it_works.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko pinjaman atau gagal bayar ditanggung sepenuhnya oleh pendana; tidak ada lembaga negara yang bertanggung jawab atas risiko itu.",
+   "kutipan": "Resiko Pinjaman atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pendana",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses, memperoleh, menyimpan, dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna.",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pendana dan/atau Peminjam) mengakses, memperoleh, menyimpan, mengelola",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direksi dan komisaris pada halaman Tentang Kita: Anthony Yapeter (CEO dan co-founder), Andre Prasetyo Gunawan (komisaris dan co-founder), Robert William Tirtasentana (CTO dan co-founder). Jumlah karyawan tidak disebut.",
+   "kutipan": "Anthony Yapeter CEO (Chief Executive Officer) / Co-founder ... Andre Prasetyo Gunawan Komisaris / Co-founder ... Robert William Tirtasentana CTO (Chief Technology Officer) / Co-founder",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Berdiri sejak tahun 2018 di bawah naungan PT Assetku Mitra Bangsa (arsip Wayback 17 Okt 2019).",
+   "kutipan": "Berdiri sejak tahun 2018 dibawah naungan PT Assetku Mitra Bangsa",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Jl. Raya Kelurahan Lontar No. 10, Surabaya, Jawa Timur 60217.",
+   "kutipan": "Jl. Raya Kelurahan Lontar No. 10 Surabaya - Jawa Timur 60217",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB 90 tertulis 100% pada halaman arsip (17 Okt 2019).",
+   "kutipan": "TKB 90 : 100% Tentang Kita Apa itu Assetkita?",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email info@assetkita.com dan telepon 031-99427966 (halaman Tentang Kita, arsip 17 Okt 2019).",
+   "kutipan": "info@assetkita.com | 031-99427966",
+   "url": "https://web.archive.org/web/20191017151941/https://assetkita.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "AssetKita berdiri 2018 dan mengaku terdaftar dan diawasi OJK (arsip situs 2019). Menurut Newall (agregator daftar OJK), PT Assetku Mitra Bangsa tidak lagi tercantum di daftar OJK sejak edisi 14 Agustus 2020; terakhir tercantum di edisi 5 Agustus 2020, dan Newall tidak menemukan pengumuman OJK tentang alasannya. Tanda terdaftar S-450/NB.213/2019 (7 Agu 2019) menurut data pemberi tugas.",
+   "kutipan": "Tidak lagi tercantum di daftar OJK sejak edisi 14 Agustus 2020 ... Kami tidak menemukan pengumuman OJK tentang alasannya",
+   "url": "https://newall.network/cek-pinjol-legal/assetkumitrabangsa/",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__p2_newall_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__p2_newall_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__p2_newall_ojk__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Assetku Mitra Bangsa, tanda terdaftar S-450/NB.213/2019 tanggal 2019-08-07",
+   "kutipan": "PT Assetku Mitra Bangsa \nS-450/NB.213/2019 \n7 Agustus 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/FINTECH%20TERDAFTAR%20DAN%20BERIZIN%20PER%205%20AGUSTUS%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Assetku Mitra Bangsa).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Assetku Mitra Bangsa)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak disebut di kalimat yang memuat nama (halaman OJK per 14 Agustus 2020)",
+   "kutipan": "Adapun terdapat 1 (satu) penyelenggara fintech lending yang dibatalkan Surat Tanda Bukti Terdaftarnya, yaitu: PT Assetku Mitra Bangsa.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-14-Agustus-2020.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "pendapatan"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X006_pt_assetku_mitra_bangsa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__about_us.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__how_it_works.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__p2_newall_ojk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__about_us__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__how_it_works__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__p2_newall_ojk.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X006/X006__p2_newall_ojk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X006_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X006_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X006_pse.png"
+ ]
+}

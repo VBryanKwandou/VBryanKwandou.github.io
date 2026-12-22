@@ -1,0 +1,78 @@
+{
+ "kode": "X035",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Qreditt Indonesia Satu",
+ "aplikasi": "",
+ "situs": "",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "Penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi (fintech lending) PT Qreditt Indonesia Satu, platform Qreditt; pengumuman OJK tahun 2017 menyebut pemberian surat tanda bukti terdaftar.",
+   "kutipan": "Otoritas Jasa Keuangan telah memberikan surat tanda bukti terdaftar bagi PT Qreditt Indonesia Satu sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi",
+   "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/Pemberian-Surat-Tanda-Bukti-Terdaftar-PT-Qreditt-Indonesia-Satu-sebagai-Penyelenggara-Layanan-Pinjam-Meminjam-Uang-.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X035__p2_ojk_pengumuman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X035/X035__p2_ojk_pengumuman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X035/X035__p2_ojk_pengumuman__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Direktori OJK Penyelenggara Terdaftar per Oktober 2018 mencantumkan PT Qreditt Indonesia Satu, platform Qreditt, situs https://qreditt.com, dengan surat S-5039/NB.111/2017 tanggal 16 Oktober 2017.",
+   "kutipan": "PT Qreditt Indonesia Satu https://qreditt.com S-5039/NB.111/2017 16 Oktober 2017 Qreditt",
+   "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/publikasi/Documents/Pages/Penyelenggara-Fintech-Terdaftar-di-OJK-per-Oktober-2018/Penyelenggara%20Terdaftar%20per%20Oktober%20%202018.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X035__p2_direktori_okt2018.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X035/X035__p2_direktori_okt2018__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Qreditt Indonesia Satu, tanda terdaftar  tanggal",
+   "kutipan": "PT Qreditt Indonesia Satu\nhttps://qreditt.com\nS-5039/NB.111/2017\n16 Oktober 2017\nQreditt",
+   "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/publikasi/Documents/Pages/Penyelenggara-Fintech-Terdaftar-di-OJK-per-Oktober-2018/Penyelenggara%20Terdaftar%20per%20Oktober%20%202018.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Qreditt Indonesia Satu).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Qreditt Indonesia Satu)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "segmen",
+  "calon_pelanggan_awal",
+  "produk",
+  "layanan",
+  "saluran",
+  "wilayah",
+  "jenis_pendanaan",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X035_pt_qreditt_indonesia_satu.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X035__p2_direktori_okt2018.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X035__p2_ojk_pengumuman.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X035/X035__p2_direktori_okt2018__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X035/X035__p2_ojk_pengumuman.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X035/X035__p2_ojk_pengumuman__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X035_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X035_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X035_pse.png"
+ ]
+}

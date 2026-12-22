@@ -1,0 +1,366 @@
+{
+ "kode": "S060",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Adiwisista Finansial Teknologi",
+ "aplikasi": "Danai",
+ "situs": "Danai.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Kami danai.id (diakses 19 Des 2026) mencantumkan Adimukyo Mardjikoen sebagai Komisaris, Irianto Gunawan sebagai Direktur Utama, dan Edwin Tanu Teintang sebagai Direktur.",
+   "kutipan": "Adimukyo Mardjikoen Komisaris ... Irianto Gunawan Direktur Utama ... Edwin Tanu Teintang Direktur",
+   "url": "https://www.danai.id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Laporan laba rugi komprehensif tahun 2025 yang dimuat di halaman Tentang Kami danai.id mencatat pendapatan 12.236.508.201 (angka tercantum tanpa satuan di halaman).",
+   "kutipan": "Laporan Laba Rugi Komprehensif Tahun 2025 ... Pendapatan 12.236.508.201",
+   "url": "https://www.danai.id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan tahun 2025 yang dimuat di halaman Tentang Kami danai.id (diakses 19 Desember 2026): total aset Rp 17.480.044.062; ekuitas Rp 16.182.045.426; pendapatan Rp 12.236.508.201; laba komprehensif Rp (4.588.995.530); opini audit 2025 wajar tanpa pengecualian.",
+   "kutipan": "Total Aset 17.480.044.062 ... Ekuitas 16.182.045.426 ... Pendapatan 12.236.508.201 ... Laba Komprehensif (4.588.995.530) ... Opini Audit 2025 Wajar tanpa pengecualian",
+   "url": "https://www.danai.id/tentang-kami",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Halaman Tentang Kami danai.id (arsip Wayback 4 Agustus 2020) mencantumkan TKB90 sebesar 98,78 persen. Arsip 2019 menulis TKB90 = 100 persen; nilai terkini tidak ditemukan di sumber yang tersimpan.",
+   "kutipan": "TKB90=98.78% TKB90=98.78%",
+   "url": "https://web.archive.org/web/20200804075447/https://danai.id/tentang-kami.xhtml",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_3.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_3__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Danai adalah platform pinjaman dan investasi bagi perorangan dan badan usaha.",
+   "kutipan": "DANAI adalah platform pinjaman dan investasi pilihan bagi perorangan dan badan usaha.",
+   "url": "https://web.archive.org/web/20190717102036/https://danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Segmen karyawan yang membutuhkan pinjaman dana untuk berbagai kebutuhan.",
+   "kutipan": "Danai.id menjembatani para Karyawan untuk mendapatkan pinjaman dana yang dapat dipergunakan",
+   "url": "https://web.archive.org/web/20200804075447/https://danai.id/tentang-kami.xhtml",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_3.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_3__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon pemberi pinjaman berupa individu atau badan usaha/perusahaan.",
+   "kutipan": "Pemberi Pinjaman dapat sebagai individu atau badan usaha/perusahaan.",
+   "url": "https://web.archive.org/web/20190717102036/https://danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk kredit tanpa agunan untuk karyawan.",
+   "kutipan": "Kredit Tanpa Agunan Karyawan",
+   "url": "https://web.archive.org/web/20190717102036/https://danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Perusahaan dapat memanfaatkan Danai sebagai benefit berupa fasilitas pinjaman untuk karyawannya.",
+   "kutipan": "Platform P2P lending danai.id dapat dipergunakan atau dimanfaatkan oleh perusahaan sebagai salah satu benefit yang dimiliki oleh perusahaan dalam pemberian fasilitas pinjaman kepada karyawan",
+   "url": "https://web.archive.org/web/20190717102036/https://danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pendaftaran pengguna dilakukan melalui platform Danai.",
+   "kutipan": "Pengguna melakukan pendaftaran melalui Platform Danai .",
+   "url": "https://web.archive.org/web/20190717102036/https://danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen: pinjaman karyawan untuk berbagai kebutuhan.",
+   "kutipan": "Danai.id menjembatani para Karyawan untuk mendapatkan pinjaman dana yang dapat dipergunakan",
+   "url": "https://web.archive.org/web/20200804075447/https://danai.id/tentang-kami.xhtml",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_3.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_3__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Contoh tenor pinjaman 3 bulan pada daftar pinjaman.",
+   "kutipan": "3 bulan Sisa Waktu Pendanaan (hari)",
+   "url": "https://web.archive.org/web/20190717102036/https://danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Angsuran peminjam karyawan dibayar lewat pemotongan gaji (payroll deduction) oleh perusahaan tempat karyawan bekerja.",
+   "kutipan": "dikarenakan pembayaran angsuran dari peminjam (karyawan) dilakukan dengan cara melakukan pemotongan gaji (payroll deduction) oleh perusahaan tempat karyawan bekerja",
+   "url": "https://web.archive.org/web/20190717102036/https://danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Situs mencantumkan jabatan direksi dan komisaris, termasuk Direktur Operasi & Hubungan Pendana; jumlah karyawan tidak tercantum.",
+   "kutipan": "Direktur Operasi & Hubungan Pendana",
+   "url": "https://web.archive.org/web/20200804075447/https://danai.id/tentang-kami.xhtml",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_3.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_3__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Kantor pusat di Jakarta Selatan.",
+   "kutipan": "Kota Jakarta Selatan, DKI Jakarta.",
+   "url": "https://web.archive.org/web/20190717102036/https://danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Laporan keuangan audited 2025 (opini wajar tanpa pengecualian): Beban Operasional Rp16.825.503.731 terhadap pendapatan Rp12.236.508.201 sehingga laba komprehensif rugi Rp4.588.995.530. Rincian per pos tidak ada.",
+   "kutipan": "Beban Operasional\t16.825.503.731",
+   "url": "https://www.danai.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara hanya mengakses, menyimpan, memproses data pribadi setelah persetujuan pengguna dan hanya mengakses kamera, lokasi, mikrofon; bersertifikat ISO 27001:2013 (sejak September 2019).",
+   "kutipan": "Penyelenggara hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna;",
+   "url": "https://www.danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "PT Adiwisista Finansial Teknologi berdiri di Jakarta April 2018; terdaftar OJK 16 Oktober 2018; izin usaha OJK KEP-76/D.05/2021 tanggal 19 Agustus 2021.",
+   "kutipan": "PT Adiwisista Finansial Teknologi resmi berdiri di Jakarta",
+   "url": "https://www.danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Head Office Prosperity Tower Lantai 20 Unit G District 8, SCBD Lot 28, Jl. Jend Sudirman kav 52-53, Jakarta 12190; Office di Treasury Tower Lantai 9 Unit I District 8.",
+   "kutipan": "Prosperity Tower Lantai 20 Unit G District 8, SCBD Lot 28",
+   "url": "https://www.danai.id/hubungi-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_03__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "PT Adiwisista Daya Pratama 90% dan PT Anugrah Aditama Wisista 10%.",
+   "kutipan": "PT. Adiwisista Daya Pratama ... PT. Anugrah Aditama Wisista",
+   "url": "https://www.danai.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "ISO 27001:2013 (manajemen keamanan informasi, September 2019) dan ISO 37001:2016 (manajemen anti penyuapan, Oktober 2025).",
+   "kutipan": "Memperoleh Sertifikasi ISO 27001:2013 atas sistem Manajemen Keamanan Informasi",
+   "url": "https://www.danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Mitra channeling: PT Bank Jtrust Indonesia Tbk, PT Pegadaian, PT Bank Raya Indonesia, PT Bank SMBC Indonesia Tbk, PT Bank Saqu Indonesia, PT Bank Hibank Indonesia, PT BPR Daya Perdana Nusantara, PT BPR Kota Pasuruan, PT BPR Jombang Perseroda, PT Bank Neo Commerce Tbk.",
+   "kutipan": "Bekerja sama dengan PT Pegadaian dengan skema channeling ... Bekerja sama dengan PT Bank Raya Indonesia (Bank Raya) dengan skema channeling ... Bekerja sama dengan PT Bank SMBC Indonesia Tbk dengan skema channeling",
+   "url": "https://www.danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Hotline 021-5010 3363, WhatsApp (+62) 851 1130 4341, email customer.care@danai.id; Senin-Jumat 09.00-17.00 WIB; pelaporan pelanggaran tersedia.",
+   "kutipan": "hubungi kami di 021 - 5010 3363 atau customer.care@danai.id",
+   "url": "https://www.danai.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01__teks.pdf"
+   ]
+  },
+  "rencana_sdm_lengkap": {
+   "isi": "Komisaris Adimukyo Mardjikoen; Direktur Utama Irianto Gunawan; Direktur Edwin Tanu Teintang (semua berlatar perbankan 25+ tahun).",
+   "kutipan": "Adimukyo Mardjikoen ... Irianto Gunawan ... Edwin Tanu Teintang",
+   "url": "https://www.danai.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Adiwisista Finansial Teknologi, izin usaha KEP-76/D.05/2021 tanggal 2021-08-19",
+   "kutipan": "PT Adiwisista Finansial Teknologi\n  \n  Danai.id\n  \n  KEP-76/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-08-19",
+   "kutipan": "PT Adiwisista Finansial Teknologi\n  \n  Danai.id\n  \n  KEP-76/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "DANAI.ID (danai.id), status Terdaftar, terdaftar 08 Jul 2022",
+   "kutipan": "DANAI.ID | danai.id | ADIWISISTA FINANSIAL TEKNOLOGI | Domestik | Terdaftar | 08 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Adiwisista Finansial Teknologi)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S060_pt_adiwisista_finansial_teknologi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S060__tambahan_1.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S060__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S060_pt_adiwisista_finansial_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__p2_r2_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__p2_r2_lapkeu.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S060__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S060/S060__tambahan_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S060/live_01_DANAI.ID_RIPLAY_UMUM_-_Pendanaan.5ceb4f3ae45c06389533.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S060_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S060_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S060_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S060_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S060_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S060_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S060_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S060_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S060_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S060_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S060_pt_adiwisista_finansial_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S060__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S060__tambahan_3.txt"
+ ]
+}

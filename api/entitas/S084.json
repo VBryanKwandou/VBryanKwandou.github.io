@@ -1,0 +1,285 @@
+{
+ "kode": "S084",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Kawan Cicil Teknologi Utama",
+ "aplikasi": "KawanCicil",
+ "situs": "kawancicil.co.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Kami kawancicil.co.id (diakses 19 Des 2026) mencantumkan Yoel Setiawan Iskandar sebagai Komisaris, serta Wenny Marlina Siahaan dan Nehru Sanjaya sebagai Direktur.",
+   "kutipan": "Yoel Setiawan Iskandar Komisaris ... Wenny Marlina Siahaan Direktur ... Nehru Sanjaya Direktur",
+   "url": "https://kawancicil.co.id/about-us/kancil",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_05__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Situs KawanCicil: perusahaan tidak membebankan biaya apa pun kepada pengguna untuk layanan pengaduan. Tarif pinjaman tidak tercantum dalam teks yang tersimpan.",
+   "kutipan": "KawanCicil tidak membebankan biaya apapun kepada Pengguna atas pelayanan pengaduan",
+   "url": "https://kawancicil.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Perusahaan bukan perusahaan pembiayaan; konsepnya peer-to-peer lending dengan pinjaman diberikan langsung oleh pemberi pinjaman.",
+   "kutipan": "Perusahaan bukan merupakan perusahaan pembiayaan, karena konsep Peer to Peer Lending berupa Pinjaman langsung diberikan oleh Pemberi Pinjaman",
+   "url": "https://web.archive.org/web/20190819232622/https://kawancicil.co.id/syarat-dan-ketentuan-pengguna/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__syarat_dan_ketentuan_pengguna.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__syarat_dan_ketentuan_pengguna.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__syarat_dan_ketentuan_pengguna__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk KawanCicil yang tercantum antara lain Invoice Financing.",
+   "kutipan": "KawanCicil – Invoice Financing",
+   "url": "https://web.archive.org/web/20210123045722/https://kawancicil.co.id/testimonial-item/invoice-financing/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__testimonial_item_invoice_financing.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__testimonial_item_invoice_financing.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__testimonial_item_invoice_financing__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor pengembalian pinjaman beserta bunga ditentukan di deskripsi masing-masing target pinjaman; angka tidak tercantum.",
+   "kutipan": "Tenor pengembalian Pinjaman beserta bunga ditentukan dalam deskripsi masing-masing Target Pinjaman.",
+   "url": "https://web.archive.org/web/20190819232622/https://kawancicil.co.id/syarat-dan-ketentuan-pengguna/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__syarat_dan_ketentuan_pengguna.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__syarat_dan_ketentuan_pengguna.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__syarat_dan_ketentuan_pengguna__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Data dapat diberikan kepada lembaga keuangan, biro penilai kredit, dan agen penagihan yang terikat kerahasiaan.",
+   "kutipan": "Lembaga keuangan bank dan non-bank , biro penilai kredit, agen penagihan",
+   "url": "https://web.archive.org/web/20190819225149/https://kawancicil.co.id/kebijakan-privasi/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Segmen: pendanaan rantai pasok (supply chain financing) kepada supplier/vendor dan jaringan distributor/retail/outlet dengan model kemitraan.",
+   "kutipan": "Pendanaan rantai pasok kepada supplier/vendor dan kepada jaringan distributor/retail/outlet dengan model bisnis kemitraan",
+   "url": "https://kawancicil.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_01__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon peminjam: supplier/vendor serta jaringan distributor/retail/outlet dalam komunitas rantai pasok.",
+   "kutipan": "Pendanaan rantai pasok kepada supplier/vendor dan kepada jaringan distributor/retail/outlet dengan model bisnis kemitraan",
+   "url": "https://kawancicil.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_01__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan: P2P lending berfokus pada supply chain financing; menghubungkan peminjam individu/institusi dengan pemberi dana, bunga kompetitif dan tenor fleksibel.",
+   "kutipan": "KawanCicil menghubungkan individu maupun institusi yang memiliki kebutuhan pendanaan dengan yang bersedia meminjamkan dananya",
+   "url": "https://kawancicil.co.id/about-us/kancil",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_05__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Komisaris Yoel Setiawan Iskandar; Direktur Wenny Marlina Siahaan (perbankan, fintech, manajemen risiko, ALM); Direktur Nehru Sanjaya (collection, manajemen risiko, operasional, >15 tahun).",
+   "kutipan": "Yoel Setiawan Iskandar...Komisaris...Wenny Marlina Siahaan...Direktur...Nehru Sanjaya...Direktur",
+   "url": "https://kawancicil.co.id/about-us/kancil",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_05__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: PT Akselerasi Teknologi Indonesia 97,98% dan PT Mitra Dinamika Kapital 2,02%.",
+   "kutipan": "PT Akselerasi Teknologi Indonesia...97.98%...PT Mitra Dinamika Kapital...2.02%",
+   "url": "https://kawancicil.co.id/about-us/kancil",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_05__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Footer situs mencantumkan ISO/IEC 27001:2022.",
+   "kutipan": "ISO/IEC 27001:2022",
+   "url": "https://kawancicil.co.id/product",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_04__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Situs live 7 Des 2026: nilai pendanaan tersalurkan Rp1.866.447.353.520; nilai pinjaman berjalan Rp64.508.510.342.",
+   "kutipan": "Nilai Pendanaan Tersalurkan...Rp1.866.447.353.520...Nilai Pinjaman Berjalan...Rp64.508.510.342",
+   "url": "https://kawancicil.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Alamat: Roxy Square Lantai 5, Blok B No. 02, Jl. Kyai Tapa No. 1, Tomang, Grogol Petamburan, Jakarta Barat 11440.",
+   "kutipan": "Roxy Square Lantai 5, Blok B No. 02, Jalan Kyai Tapa No. 1, Kelurahan Tomang, Kecamatan Grogol Petamburan, Jakarta Barat 11440",
+   "url": "https://kawancicil.co.id/product",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_04__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email info@kawancicil.co.id; telepon +62 881 805 0500.",
+   "kutipan": "info@kawancicil.co.id",
+   "url": "https://kawancicil.co.id/product",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_04__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Kawan Cicil mengupayakan sewajarnya agar setiap karyawannya tidak terlibat dalam kegiatan jual beli Data Pribadi pengguna kepada pihak mana pun.",
+   "kutipan": "Kawan Cicil berkomitmen  penuh  untuk tidak memperjualbelikan Data Pribadi  Pengguna  kepada pihak manapun, termasuk mengupayakan sewajarnya bahwa setiap karyawannya tidak terlibat dalam kegiatan jual beli Data Pribadi  Pengguna  kepada  pihak manapun .",
+   "url": "https://web.archive.org/web/20190819225149/https://kawancicil.co.id/kebijakan-privasi/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Kawan Cicil Teknologi Utama, izin usaha KEP-101/D.05/2021 tanggal 2021-09-17",
+   "kutipan": "PT Kawan Cicil Teknologi Utama\n  \n  KawanCicil\n  \n  KEP-101/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-09-17",
+   "kutipan": "PT Kawan Cicil Teknologi Utama\n  \n  KawanCicil\n  \n  KEP-101/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"KawanCicil\" dan situs kawancicil.co.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Kawan Cicil Teknologi Utama\n  \n  KawanCicil\n  \n  KEP-101/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Kawan Cicil Teknologi Utama\n  \n  KawanCicil\n  \n  KEP-101/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Kawan Cicil Teknologi Utama).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kawan Cicil Teknologi Utama)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah",
+  "pendapatan"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S084_pt_kawan_cicil_teknologi_utama.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S084__kebijakan_privasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S084__laporan_keuangan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S084__syarat_dan_ketentuan_pengguna.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S084__testimonial_item_invoice_financing.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S084_pt_kawan_cicil_teknologi_utama.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__laporan_keuangan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__p2_r2_about.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__syarat_dan_ketentuan_pengguna.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__testimonial_item_invoice_financing.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__kebijakan_privasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__kebijakan_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__laporan_keuangan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__laporan_keuangan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__syarat_dan_ketentuan_pengguna.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__syarat_dan_ketentuan_pengguna__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__testimonial_item_invoice_financing.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__testimonial_item_invoice_financing__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S084/lk_20210623_Laporan-Keuangan-2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S084_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S084_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S084_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S084_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S084_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S084_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S084_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S084_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S084_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S084_pt_kawan_cicil_teknologi_utama.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S084__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S084__laporan_keuangan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S084__syarat_dan_ketentuan_pengguna.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S084__testimonial_item_invoice_financing.txt"
+ ]
+}

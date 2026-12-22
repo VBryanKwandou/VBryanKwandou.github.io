@@ -1,0 +1,386 @@
+{
+ "kode": "S042",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Solid Fintek Indonesia",
+ "aplikasi": "AdaModal",
+ "situs": "www.adamodal.co.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tim Kami AdaModal mencantumkan Safety Welya Niti sebagai Direktur (tanggal data halaman tidak tercantum).",
+   "kutipan": "Safety Welya Niti",
+   "url": "https://www.adamodal.co.id/teamus",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_03__teks.pdf"
+   ]
+  },
+  "direksi_komisaris_2": {
+   "isi": "Halaman Tim Kami AdaModal (arsip 8 Desember 2019) mencantumkan Allan Benner Lumbantiobing dan Liem Meiliana Susanti sebagai Direktur, serta Drs Darwin Marpaung, AK sebagai Komisaris.",
+   "kutipan": "ALLAN BENNER LUMBANTIOBING ... DRS DARWIN MARPAUNG, AK",
+   "url": "https://web.archive.org/web/20191208165917/http://adamodal.co.id:80/teamus",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__p2_wb_20191208_r3_teamus_2019.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__p2_wb_20191208_r3_teamus_2019.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__p2_wb_20191208_r3_teamus_2019__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Syarat usia pengguna (arsip Kebijakan Privasi 2020): pengguna harus berusia 21 tahun ke atas.",
+   "kutipan": "pengguna harus berusia 21 tahun ke atas",
+   "url": "https://web.archive.org/web/20200207111116/http://adamodal.co.id:80/kebijakanprivasi",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__kebijakanprivasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__kebijakanprivasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__kebijakanprivasi__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Suku bunga pinjaman menurut halaman RIPLAY situs (diakses 2026-12-19): 0,3% per hari untuk konsumtif dan 2% per bulan untuk produktif.",
+   "kutipan": "Suku Bunga : 0.3% Per Hari ... Suku Bunga : 2% Per Bulan",
+   "url": "https://www.adamodal.co.id/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_05__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Situs AdaModal, data per 13 Desember 2026: total akumulasi pinjaman sejak berdiri Rp929.664.498.500.",
+   "kutipan": "Rp929.664.498.500 Total Akumulasi Pinjaman Sejak Berdiri",
+   "url": "https://www.adamodal.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_01__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Footer situs AdaModal (arsip 7 Feb 2020) mencantumkan TKB90 = 100%; periode data tidak tercantum.",
+   "kutipan": "cs@solidfintek.co.id TKB90 = 100%",
+   "url": "https://web.archive.org/web/20200207111116/http://adamodal.co.id:80/kebijakanprivasi",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__kebijakanprivasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__kebijakanprivasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__kebijakanprivasi__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Platform yang menghubungkan pemberi pinjaman dan peminjam, terdaftar dan diawasi OJK.",
+   "kutipan": "Pemberi Pinjaman dan Peminjam. platform kami telah terdaftar dan diawasi oleh OJK.",
+   "url": "https://web.archive.org/web/20260814093420/https://adamodal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pemberi pinjaman dan peminjam. Pemberi pinjaman yang belum berpengalaman disarankan tidak memakai layanan ini.",
+   "kutipan": "4. Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.",
+   "url": "https://web.archive.org/web/20240302235847/https://adamodal.co.id/privacy-web",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__privacy_web.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__privacy_web.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__privacy_web__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman konsumtif dan pinjaman produktif.",
+   "kutipan": "Konsumtif : 0.3% /Hari\nProduktif : 0.1% /Hari",
+   "url": "https://web.archive.org/web/20260814093420/https://adamodal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Seleksi, analisa, dan persetujuan pengajuan pinjaman, serta penyediaan escrow account untuk dana pinjaman.",
+   "kutipan": "Menyeleksi, menganalisa dan menyetujui aplikasi pinjaman yang diajukan oleh calon Peminjam agar pemberi peminjam dapat memperoleh loan yang berkualitas;",
+   "url": "https://web.archive.org/web/20191208084914/http://adamodal.co.id:80/borrower/borrower_first_time",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__borrower_borrower_first_time.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__borrower_borrower_first_time.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__borrower_borrower_first_time__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi AdaModal yang diunduh dari Playstore dan App Store.",
+   "kutipan": "Waspada Aplikasi AdaModal Palsu, Download Aplikasi AdaModal sekarang hanya di",
+   "url": "https://web.archive.org/web/20260814093420/https://adamodal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Layanan ditujukan untuk orang yang berdomisili di Indonesia.",
+   "kutipan": "Situs Web dan Layanan Kami ditujukan untuk orang-orang yang berdomisili di Indonesia.",
+   "url": "https://web.archive.org/web/20191208084914/http://adamodal.co.id:80/borrower/borrower_first_time",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__borrower_borrower_first_time.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__borrower_borrower_first_time.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__borrower_borrower_first_time__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Campuran: pinjaman konsumtif dan produktif.",
+   "kutipan": "Konsumtif : 0.3% /Hari\nProduktif : 0.1% /Hari",
+   "url": "https://web.archive.org/web/20260814093420/https://adamodal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Total bunga pinjaman: konsumtif 0,3% per hari dan produktif 0,1% per hari; bagian platform tidak disebut.",
+   "kutipan": "Konsumtif : 0.3% /Hari\nProduktif : 0.1% /Hari",
+   "url": "https://web.archive.org/web/20260814093420/https://adamodal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor pinjaman konsumtif 14 sampai 21 hari dan produktif 90 sampai 180 hari; plafon tidak disebut.",
+   "kutipan": "Konsumtif : 14 Hari - 21 Hari\nProduktif : 90 Hari - 180 Hari",
+   "url": "https://web.archive.org/web/20260814093420/https://adamodal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman; tidak ada lembaga yang menanggung.",
+   "kutipan": "2. Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga",
+   "url": "https://web.archive.org/web/20260814093420/https://adamodal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data dilindungi dengan firewall, encrypted data, dan TLS (Transport Layer Security).",
+   "kutipan": "Kami menggunakan perlindungan seperti firewall, encrypted data, dan TLS (Transport Layer Security)",
+   "url": "https://web.archive.org/web/20240302235847/https://adamodal.co.id/privacy-web",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__privacy_web.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__privacy_web.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__privacy_web__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Didukung tim yang berpengalaman, berkompeten, dan berkomitmen; jumlah karyawan dan direksi tidak disebut.",
+   "kutipan": "AdaModal didukung oleh tim yang memiliki pengalaman, kompetensi, dan komitmen dalam memberikan layanan pendanaan.",
+   "url": "https://web.archive.org/web/20260814093420/https://adamodal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor pusat: Perwata Tower Lt.2, CBD Pluit, Jl. Pluit Selatan Raya Kav 1, Penjaringan, Jakarta Utara 14440. Pusat pelayanan dan pengaduan: Komplek Green Lake City, Rukan Great Wall Blok B no.27, Cipondoh, Kota Tangerang, Banten 15147.",
+   "kutipan": "PERWATA TOWER Lt.2 - CBD Pluit Jl. Pluit Selatan Raya Kav 1 RT. 21/RW. 08 Penjaringan, RT.23/RW.8, Pluit, Kec. Penjaringan, Jkt Utara, Daerah Khusus Ibukota Jakarta 14440",
+   "url": "https://www.adamodal.co.id/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_06__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: PT Alfa Software Technology 90% dan Mutiara 10%.",
+   "kutipan": "PT.Alfa Software Technology merupakan pemegang saham di AdaModal sebesar 90%.",
+   "url": "https://www.adamodal.co.id/teamus",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_03__teks.pdf"
+   ]
+  },
+  "pemegang_saham_2": {
+   "isi": "Mutiara 10%.",
+   "kutipan": "Mutiara merupakan pemegang saham di AdaModal sebesar 10%.",
+   "url": "https://www.adamodal.co.id/teamus",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_03__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Tersertifikasi ISO27001:2022 (RIPLAY: ISO/IEC 27001:2022).",
+   "kutipan": "Tersertifikasi ISO27001:2022",
+   "url": "https://www.adamodal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_01__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Terdaftar di AFPI.",
+   "kutipan": "Terdaftar AFPI.",
+   "url": "https://www.adamodal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Layanan pengaduan tersedia 24 jam; telepon 021-31196780 (Senin-Jumat 08.00-18.00, Sabtu 08.00-17.00); email help@adamodal.co.id.",
+   "kutipan": "help@adamodal.co.id",
+   "url": "https://www.adamodal.co.id/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_06__teks.pdf"
+   ]
+  },
+  "rencana_sdm_lengkap": {
+   "isi": "Direktur Safety Welya Niti; Direktur IT Jacky Lim; Komisaris Utama David Huang; Komisaris Kammala Afni.",
+   "kutipan": "Safety Welya Niti...Direktur...Jacky Lim...Direktur IT...David Huang...Komisaris Utama...Kammala Afni...Komisaris",
+   "url": "https://www.adamodal.co.id/teamus",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_03__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_lengkap": {
+   "isi": "Konsumtif: Rp200.000-Rp25.000.000, 0,3%/hari, tenor 14-21 hari atau 2-6 bulan. UMKM: Rp5.000.000-Rp1.000.000.000, 2%/bulan, 90-180 hari.",
+   "kutipan": "Jumlah Pinjaman : Rp. 5.000.000 - Rp.1.000.000.000",
+   "url": "https://www.adamodal.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_05__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Solid Fintek Indonesia, izin usaha KEP-94/D.05/2021 tanggal 2021-09-08",
+   "kutipan": "PT Solid Fintek Indonesia\n  \n  AdaModal\n  \n  KEP-94/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-09-08",
+   "kutipan": "PT Solid Fintek Indonesia\n  \n  AdaModal\n  \n  KEP-94/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "ADAMODAL (adamodal.co.id), status Terdaftar, terdaftar 20 Apr 2021",
+   "kutipan": "ADAMODAL | adamodal.co.id | SOLID FINTEK INDONESIA | Domestik | Terdaftar | 20 Apr 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Solid Fintek Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S042_pt_solid_fintek_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__borrower_borrower_first_time.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__kebijakanprivasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__privacy_web.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__privasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__report.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S042_pt_solid_fintek_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__borrower_borrower_first_time.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__kebijakanprivasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__p2_wb_20191208_r3_aboutus_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__p2_wb_20191208_r3_teamus_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__privacy_web.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__report.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__borrower_borrower_first_time.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__borrower_borrower_first_time__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__kebijakanprivasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__kebijakanprivasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__p2_wb_20191208_r3_teamus_2019.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__p2_wb_20191208_r3_teamus_2019__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__privacy_web.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__privacy_web__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__privasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__report.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__report__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__riplay.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__riplay__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042_pt_solid_fintek_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S042_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S042_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S042_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S042_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S042_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S042_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S042_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S042_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S042_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S042_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S042_pt_solid_fintek_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__borrower_borrower_first_time.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__kebijakanprivasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__privacy_web.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__report.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__riplay.txt"
+ ]
+}

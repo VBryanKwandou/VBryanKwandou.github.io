@@ -1,0 +1,257 @@
+{
+ "kode": "S011",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Gradana Teknoruci Indonesia",
+ "aplikasi": "Gradana",
+ "situs": "gradana.co.id",
+ "fakta": {
+  "tkb90": {
+   "isi": "TKB90 Gradana tercantum 95,87% pada halaman beranda.",
+   "kutipan": "TKB90 95.87% TKB90: 95.87%",
+   "url": "https://gradana.co.id/beranda",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Sudah ada peminjam yang membutuhkan pembiayaan dan sudah diakurasi oleh Gradana (beranda).",
+   "kutipan": "Sudah ada peminjam yang membutuhkan pembiayaan, dan sudah di akurasi oleh Gradana.",
+   "url": "https://gradana.co.id/beranda",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Layanan pembiayaan sewa GraSewa ditujukan untuk kebutuhan sewa rumah atau kantor di wilayah Jabodetabek.",
+   "kutipan": "untuk kebutuhan sewa rumah atau kantor Anda di Jabodetabek",
+   "url": "https://gradana.co.id/grasewa-grarenov?scrollTo=faq#faqPinjam",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_03__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Provisi 3% dipotong dari pencairan (GraSewa dan GraRenov).",
+   "kutipan": "Provisi senilai 3% dipotong dari pencairan.",
+   "url": "https://gradana.co.id/grasewa-grarenov?scrollTo=faq#faqPinjam",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_03__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya layanan 1x sudah termasuk dalam paket pembiayaan, ditambah biaya Rp10.000 untuk pencairan ke rekening.",
+   "kutipan": "Hanya 1x biaya layanan yang sudah termasuk dalam paket pembiayaan dan biaya Rp. 10.000 untuk pencairan ke rekening Anda.",
+   "url": "https://gradana.co.id/beri-pinjaman?scrollTo=faq#faqBeriPinjaman",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Simulasi pendanaan Gradana menyediakan pilihan tenor 1 sampai 6 bulan.",
+   "kutipan": "Pilih Tenor 1 bulan 2 bulan 3 bulan 4 bulan 5 bulan 6 bulan",
+   "url": "https://gradana.co.id/beri-pinjaman?scrollTo=faq#faqBeriPinjaman",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Gradana memposisikan diri sebagai pionir fintech property dan invoice financing.",
+   "kutipan": "Gradana | Pionir Fintech Property & Invoice Financing",
+   "url": "https://web.archive.org/web/20260820233500/https://gradana.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011_pt_gradana_teknoruci_indonesia__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk yang tercantum di judul situs: property financing dan invoice financing.",
+   "kutipan": "Pionir Fintech Property & Invoice Financing",
+   "url": "https://web.archive.org/web/20260820233500/https://gradana.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011_pt_gradana_teknoruci_indonesia__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pembiayaan properti dan real estat (proptech/fintech): kebutuhan properti seperti DP, sewa, renovasi, serta pembiayaan produktif/proyek berbentuk PT/CV.",
+   "kutipan": "Layanan pembiayaan Gradana dapat digunakan untuk berbagai kebutuhan properti atau pembiayaan produktif.",
+   "url": "https://gradana.co.id/beranda",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Gradana memverifikasi dan menilai kelayakan peminjam, menawarkan kepada Pendana, dan mencairkan dana ke pemilik properti atau vendor yang berhak.",
+   "kutipan": "Memverifikasi dan menilai kelayakan peminjam, menawarkan kepada para Pendana dan mencairkan dana",
+   "url": "https://gradana.co.id/beri-pinjaman?scrollTo=faq#faqBeriPinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Peminjam dan penerima dana diverifikasi dan lulus kredit skor, ada penjamin dan uang jaminan; pendana dapat mendiversifikasi risiko.",
+   "kutipan": "Peminjam dan penerima dana telah diverifikasi dan lulus kredit skor, adanya penjamin dan uang jaminan.",
+   "url": "https://gradana.co.id/beri-pinjaman?scrollTo=faq#faqBeriPinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Pengkinian data pengguna untuk kepatuhan anti pencucian uang dan pencegahan pendanaan terorisme serta keamanan transaksi (artikel 20 Jan 2025).",
+   "kutipan": "Sebagai bagian dari kewajiban kami dalam menerapkan program anti pencucian uang dan pencegahan pendanaan terorisme",
+   "url": "https://gradana.co.id/artikel/pentingnya-pengkinian-data-pengguna-gradana-kepatuhan-terhadap-peraturan-dan-keamanan-pengguna-2025-1-20",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_02__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor Pusat: Menara Sun Life Lt 17 Unit J, Jl. DR. Ide Anak Agung Gde Agung Blok 6.3, Kawasan Mega Kuningan, Kuningan Timur, Setiabudi, Jakarta Selatan 12950.",
+   "kutipan": "Menara Sun Life Lt 17 Unit J, Jl. DR. Ide Anak Agung Gde Agung Blok 6.3",
+   "url": "https://gradana.co.id/grasewa-grarenov?scrollTo=faq#faqPinjam",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_03__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Terdaftar dan berizin OJK, Kominfo; anggota AFPI dan Aftech.",
+   "kutipan": "merupakan anggota AFPI dan Aftech selaku asosiasi yang membawahi P2P Lending dan Teknologi Finansial",
+   "url": "https://gradana.co.id/beri-pinjaman?scrollTo=faq#faqBeriPinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email admin@gradana.com; telepon 0811-165-3369 / 0811-1899-188; Senin-Jumat 09:00-18:00.",
+   "kutipan": "Telepon: 0811-165-3369 / 0811-1899-188",
+   "url": "https://gradana.co.id/artikel/pentingnya-pengkinian-data-pengguna-gradana-kepatuhan-terhadap-peraturan-dan-keamanan-pengguna-2025-1-20",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_02__teks.pdf"
+   ]
+  },
+  "produk_lengkap": {
+   "isi": "Empat produk: GraDP/GraStrata (pembelian properti), GraSewa (talangan sewa), GraRenov (renovasi), GraKarya (anjak piutang vendor properti); imbal hasil pendana hingga 24% per tahun.",
+   "kutipan": "Gradana saat ini menawarkan 4 produk yaitu: GraDP / GraStrata (untuk pembiayaan pembelian properti)",
+   "url": "https://gradana.co.id/beri-pinjaman?scrollTo=faq#faqBeriPinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Gradana Teknoruci Indonesia, izin usaha KEP-67/D.05/2021 tanggal 2021-08-02",
+   "kutipan": "PT Gradana Teknoruci Indonesia\n  \n  Gradana\n  \n  KEP-67/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-08-02",
+   "kutipan": "PT Gradana Teknoruci Indonesia\n  \n  Gradana\n  \n  KEP-67/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Gradana\" dan situs gradana.co.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Gradana Teknoruci Indonesia\n  \n  Gradana\n  \n  KEP-67/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Gradana Teknoruci Indonesia\n  \n  Gradana\n  \n  KEP-67/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "GRADANA (gradana.co.id), status Terdaftar, terdaftar 02 Jun 2021",
+   "kutipan": "GRADANA | gradana.co.id | GRADANA TEKNORUCI INDONESIA | Domestik | Terdaftar | 02 Jun 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Gradana Teknoruci Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S011_pt_gradana_teknoruci_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S011_pt_gradana_teknoruci_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_syarat.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011_pt_gradana_teknoruci_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011_pt_gradana_teknoruci_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S011_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S011_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S011_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S011_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S011_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S011_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S011_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S011_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S011_pt_gradana_teknoruci_indonesia.txt"
+ ]
+}

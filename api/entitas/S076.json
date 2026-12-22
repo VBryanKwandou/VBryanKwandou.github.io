@@ -1,0 +1,394 @@
+{
+ "kode": "S076",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Aktivaku Investama Teknologi",
+ "aplikasi": "Aktivaku",
+ "situs": "aktivaku.com",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Surat pernyataan direksi laporan keuangan 31 Desember 2020 PT Aktivaku Investama Teknologi memuat Tuan Ricky Gandawijaya (Direktur Utama) dan Tuan Tofan Saban (Direktur).",
+   "kutipan": "Tuan Ricky Gandawijaya ... Tuan Tofan Saban",
+   "url": "https://web.archive.org/web/20211104141932/https://aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__r3_dok_lk_2_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2_ocr__asli.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2_ocr__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan audited tahun buku 2020 (PT Aktivaku Investama Teknologi, Rupiah, arsip Wayback 4 November 2021): jumlah aset 983.728.914 per 31 Desember 2020; jumlah ekuitas 273.161.818; rugi tahun berjalan (5.163.893.170). Data terbaru dari Laporan 2021 atau 2024 tidak tersedia di berkas.",
+   "kutipan": "JUMLAH ASET 983.728.914 ... JUMLAH EKUITAS 273.161.818 ... RUGI TAHUN BERJALAN (5.163.893.170)",
+   "url": "https://web.archive.org/web/20211104141932/https://aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__r3_dok_lk_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Catatan modal dalam laporan keuangan FY2020: nilai nominal Rp1.000.000 per saham, modal dasar 35.000 saham, dan modal ditempatkan dan disetor penuh 10.051 saham pada 2020 (8.850 saham pada 2019), dengan nilai 10.051.000.000 pada 2020.",
+   "kutipan": "Rp1.000.000 per Saham Modal Dasar - 35.000 Saham Modal Ditempatkan dan Disetor Penuh - 2020: 10.051 Saham",
+   "url": "https://web.archive.org/web/20211104141932/https://aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__r3_dok_lk_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Beranda aktivaku.com menampilkan contoh bunga proyek 1,167% per bulan (pinjaman Rp1.000.000.000) dan menyatakan penyelenggara tidak mengenakan biaya apa pun kepada pengguna atas pelayanan pengaduan.",
+   "kutipan": "Bunga 1.167% Per Bulan ... Penyelenggara tidak mengenakan biaya apa pun kepada Pengguna atas pelayanan pengaduan",
+   "url": "https://aktivaku.com/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_01__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Beranda aktivaku.com menampilkan total akumulasi pinjaman sejak berdiri Rp 931.79 Miliar dan total akumulasi pinjaman sepanjang tahun berjalan Rp 61.31 Miliar (tanggal pembaruan tidak tertulis pada berkas).",
+   "kutipan": "Rp 931.79 Miliar Total Akumulasi Pinjaman Sejak Berdiri ... Rp 61.31 Miliar Total Akumulasi Pinjaman Sepanjang Tahun Berjalan",
+   "url": "https://aktivaku.com/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_01__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Halaman AktivaFlow (arsip Wayback 14 Mei 2026) menampilkan TKB90 81,02% dan Tkb 60 96,45%. Halaman arsip yang sama juga memuat TKB90 83,59%, sehingga angka ini kemungkinan per produk, bukan tingkat perusahaan.",
+   "kutipan": "TKB90 81.02% Tkb 60 96.45%",
+   "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "AktivaFlow adalah fasilitas pendanaan dari Aktivaku yang dirancang khusus untuk memfasilitasi kegiatan usaha.",
+   "kutipan": "AktivaFlow adalah fasilitas pendanaan dari Aktivaku yang dirancang khusus untuk memfasilitasi kegiatan usaha Aktivers.",
+   "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk AktivaSwitch berupa dana talangan (bridging loan) atau pendanaan jangka pendek.",
+   "kutipan": "AktivaSwitch hadir sebagai solusi Dana Talangan (Bridging Loan) atau pendanaan jangka pendek",
+   "url": "https://web.archive.org/web/20260119061917/https://aktivaku.com/aktivaswitch/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_3.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_3__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "AktivaFlow menawarkan plafon mulai Rp 300 juta hingga Rp 2 miliar, dengan pencairan hingga 80% dari nilai invoice; tenor disesuaikan dengan jangka waktu invoice.",
+   "kutipan": "Mulai dari Rp 300 Juta hingga 2 Miliar. Pencairan hingga 80% dari nilai Invoice yang dibiayai.",
+   "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon penerima dana AktivaFlow harus memiliki omzet minimal Rp 300 juta per bulan.",
+   "kutipan": "Memiliki omzet minimal Rp 300 juta perbulan atau Rp 3,6 miliar per tahun",
+   "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif: pendanaan modal kerja berbasis invoice.",
+   "kutipan": "Solusi cerdas pendanaan modal kerja berbasis invoice hingga Rp 2 Miliar.",
+   "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Sasaran: Aktivers (pelaku usaha).",
+   "kutipan": "AktivaFlow adalah fasilitas pendanaan dari Aktivaku yang dirancang khusus untuk memfasilitasi kegiatan usaha Aktivers.",
+   "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Produk AktivaSwitch: fasilitas perpindahan pinjaman antar lembaga keuangan dengan agunan sama.",
+   "kutipan": "Fasilitas perpindahan pinjaman antar lembaga keuangan dengan agunan sama.",
+   "url": "https://web.archive.org/web/20260119061917/https://aktivaku.com/aktivaswitch/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_3.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_3__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga pinjaman tercantum 1,167% per bulan pada salah satu fasilitas (AktivaFlow).",
+   "kutipan": "1.167% Per Bulan",
+   "url": "https://web.archive.org/web/20260808153619/https://aktivaku.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076_pt_aktivaku_investama_teknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076_pt_aktivaku_investama_teknologi__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Jaminan berupa pengikatan fidusia atas invoice dan personal guarantee.",
+   "kutipan": "Pengikatan Fidusia atas invoice yang dibiayai & Personal Guarantee.",
+   "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses data pribadi pengguna hanya dengan persetujuan, dengan memberitahukan tujuan, batasan, dan mekanisme; akses perangkat dibatasi pada kamera, lokasi, dan mikrofon.",
+   "kutipan": "Penyelenggara hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna.",
+   "url": "https://aktivaku.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_01__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Komisaris Freddy Hendradjaja; CEO/Co-Founder Ricky Gandawijaya; COO/Co-Founder Tofan Saban (juga Head of Productive Cluster AFPI); Head of Marketing and Business Strategy Mesayu Ferraniexa (tertulis MESAYU FERRANIEZA). Jumlah karyawan tidak disebut.",
+   "kutipan": "Freddy Hendradjaja ... Commissioner ... RICKY GANDAWIJAYA ... CEO / Co-Founder ... TOFAN SABAN ... COO / Co-Founder & Head of Productive Cluster - AFPI ... MESAYU FERRANIEZA ... Head of Marketing and Business Strategy",
+   "url": "https://aktivaku.com/tentang-kami/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_03__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Terdaftar di OJK dengan nomor registrasi S-8/NB.11/2018 pada 8 Januari 2018 (tahun pendirian perseroan tidak disebut eksplisit).",
+   "kutipan": "dengan nomor registrasi S-8/NB.11/2018 pada 8 Januari 2018",
+   "url": "https://aktivaku.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kertanegara Office, Lantai 1, Jl. Kertanegara No.16, Jakarta Selatan 12110.",
+   "kutipan": "Kertanegara Office, Lantai 1, Jl. Kertanegara No.16, Jakarta Selatan 12110 Indonesia",
+   "url": "https://aktivaku.com/riplay/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_04__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI; izin usaha KEP-83/D.05/2021 tanggal 24 Agustus 2021.",
+   "kutipan": "KEP-83/D.05/2021 tertanggal 24 Agustus 2021, serta merupakan anggota AFPI.",
+   "url": "https://aktivaku.com/riplay/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_04__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Pengaduan produk/layanan via WhatsApp +62 8211 2007 321, telepon +62 21 739 8364, email care@aktivaku.com; CS menjawab paling lambat 2x24 jam bila data belum lengkap.",
+   "kutipan": "Pengaduan Terkait Produk dan Layanan ... +62 8211 2007 321 ... care@aktivaku.com",
+   "url": "https://aktivaku.com/riplay/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_04__teks.pdf"
+   ]
+  },
+  "pendapatan_lengkap": {
+   "isi": "Contoh simulasi RIPLAY: bunga 18% per tahun, administrasi 2,5% per transaksi, provisi, PPN 11%; FAQ: biaya penerima dana meliputi admin, provisi, notaris, appraisal.",
+   "kutipan": "Bunga Pendanaan (18% / Tahun) ... Administrasi (2,5% / Transaksi)",
+   "url": "https://aktivaku.com/riplay/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_04__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_lengkap": {
+   "isi": "FAQ: AktivaFlow 1-12 bulan; AktivaSwitch/Take Over 1-2 bulan; (halaman produk: plafon Rp 300 juta - Rp 2 miliar).",
+   "kutipan": "AktivaFlow : minimal 1 bulan dan maksimal 12 bulan ... AktivaSwich/Take Over : minimal 1 bulan dan maksimal 2 bulan",
+   "url": "https://aktivaku.com/faq/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_14.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_14.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_14__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Syarat menjadi penerima dana AktivaFlow: berdomisili di JABODETABEK, Surabaya dan Bali.",
+   "kutipan": "Berdomisili di JABODETABEK, Surabaya dan Bali",
+   "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Aktivaku Investama Teknologi, izin usaha KEP-83/D.05/2021 tanggal 2021-08-24",
+   "kutipan": "PT Aktivaku Investama Teknologi\n  \n  Aktivaku\n  \n  KEP-83/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-08-24",
+   "kutipan": "PT Aktivaku Investama Teknologi\n  \n  Aktivaku\n  \n  KEP-83/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Aktivaku\" dan situs aktivaku.com (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Aktivaku Investama Teknologi\n  \n  Aktivaku\n  \n  KEP-83/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "AKTIVAKU (aktivaku.id), status Terdaftar, terdaftar 25 Feb 2021; AKTIVAKU (aktivaku.com), status Terdaftar, terdaftar 25 Feb 2021",
+   "kutipan": "AKTIVAKU | aktivaku.id | AKTIVAKU INVESTAMA TEKNOLOGI | Domestik | Terdaftar | 25 Feb 2021 | AKTIVAKU | aktivaku.com | AKTIVAKU INVESTAMA TEKNOLOGI | Domestik | Terdaftar | 25 Feb 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Aktivaku Investama Teknologi)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S076_pt_aktivaku_investama_teknologi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S076__tambahan_1.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S076__tambahan_2.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S076__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S076_pt_aktivaku_investama_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_12.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_13.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_14.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__live_15.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__p2_wb_20220626_r3_laporan_keuangan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__r3_dok_lk_2_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_12.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_12__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_13.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_13__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_14.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_14__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_15.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__live_15__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__tambahan_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076_pt_aktivaku_investama_teknologi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076_pt_aktivaku_investama_teknologi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S076/lk_20211104_Audited_FS_Aktivaku_FY2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S076/lk_20220809_Audited_FS_Aktivaku_FY2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S076_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S076_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S076_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S076_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S076_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S076_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S076_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S076_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S076_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S076_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S076_pt_aktivaku_investama_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S076__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S076__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S076__tambahan_3.txt"
+ ]
+}

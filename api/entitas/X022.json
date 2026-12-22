@@ -1,0 +1,217 @@
+{
+ "kode": "X022",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Indo Fintek Digital",
+ "aplikasi": "ModalUsaha",
+ "situs": "MODALUSAHA.ID",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "PT Indo Fintek Digital (Modal Usaha) tercatat sebagai penyelenggara LPMUBTI yang diawasi OJK menurut kebijakan privasi (snapshot Wayback 29 Nov 2020).",
+   "kutipan": "adalah perusahaan yang telah terdaftar pada dan diawasi oleh Otoritas Jasa Keuangan sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi",
+   "url": "https://web.archive.org/web/20201129083302/http://modalusaha.id/privasi",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__privasi__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Konsumen pinjaman individu: warga negara Indonesia berusia 21-55 tahun (FAQ snapshot 18 Agu 2019).",
+   "kutipan": "Semua Warga Negara Indonesia yang berusia 21-55 tahun",
+   "url": "https://web.archive.org/web/20190818012837/http://modalusaha.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman individu (ModalUsaha APP) dan pendanaan oleh pendana; jumlah minimum pendana 10 juta rupiah (FAQ snapshot 18 Agu 2019).",
+   "kutipan": "Jumlah minimum menjadi pendana di ModalUsaha adalah 10 juta rupiah.",
+   "url": "https://web.archive.org/web/20190818012837/http://modalusaha.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Peminjam individu: warga negara Indonesia berusia 21-55 tahun, dengan KTP, rekening bank, dan slip gaji (FAQ snapshot 18 Agu 2019).",
+   "kutipan": "Semua Warga Negara Indonesia yang berusia 21-55 tahun ... KTP, rekening Bank, slip gaji untuk pinjaman individu",
+   "url": "https://web.archive.org/web/20190818012837/http://modalusaha.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pengajuan pinjaman dan pendanaan dilakukan dengan mengunduh aplikasi ModalUsaha (FAQ snapshot 18 Agu 2019); nama toko aplikasi tidak disebut.",
+   "kutipan": "Melakukan pengunduhan aplikasi ModalUsaha melalui",
+   "url": "https://web.archive.org/web/20190818012837/http://modalusaha.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Jumlah pinjaman individu Rp 500.000 sampai Rp 1.500.000 (FAQ snapshot 18 Agu 2019). Tenor tidak disebut di FAQ.",
+   "kutipan": "Individu: Rp 500.000,- s/d Rp 1.500.000,-",
+   "url": "https://web.archive.org/web/20190818012837/http://modalusaha.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya administrasi pinjaman individu Rp 62.500 sampai Rp 100.000 (FAQ snapshot 18 Agu 2019).",
+   "kutipan": "Biaya Administrasi untuk pinjaman individu adalah sebesar Rp. 62.500,- s/d Rp. 100.000,-",
+   "url": "https://web.archive.org/web/20190818012837/http://modalusaha.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga individu 0,7% per hari dibagi: 25% suku bunga untuk pemberi pinjaman, 15% komisi Modal Usaha, 30% biaya proses analisa risiko, dan 30% biaya operasional (FAQ snapshot 18 Agu 2019).",
+   "kutipan": "Suku bunga dari pemberi pinjaman: 25% ... Komisi Modal Usaha: 15% ... Biaya proses analisa risiko: 30%",
+   "url": "https://web.archive.org/web/20190818012837/http://modalusaha.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Kebijakan privasi (snapshot 29 Nov 2020): Modal Usaha berhak meminta, memperoleh, mengumpulkan, mengolah, menyimpan, dan menggunakan data pribadi pengguna untuk tujuan tertentu. Tim Layanan Konsumen mengelola data pribadi pengguna.",
+   "kutipan": "Modal Usaha berhak meminta, memperoleh, mengumpulkan, mengolah, menyimpan, dan menggunakan Data Pribadi Anda dalam rangka atau terkait dengan upaya atau tujuan",
+   "url": "https://web.archive.org/web/20201129083302/http://modalusaha.id/privasi",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__privasi__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Alamat kantor ModalUsaha: Jl. Pintu Besar Selatan No.82D, Pinangsia, Kecamatan Taman Sari, Jakarta Barat, DKI Jakarta 11110 (halaman Kontak snapshot 30 Sep 2020).",
+   "kutipan": "Jl, Pintu Besar Selatan No.82D, Pinangsia, Kec. Taman Sari, Kota Jakarta Barat, DKI Jakarta, 11110",
+   "url": "https://web.archive.org/web/20200930061612/http://modalusaha.id/kontak",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__kontak.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__kontak.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__kontak__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Kontak halaman Kontak (snapshot 30 Sep 2020): telepon 0857-5596-8477 dan surel support@modalusaha.id.",
+   "kutipan": "NOMBOR TELEFON 0857-5596-8477 SUREL support@modalusaha.id",
+   "url": "https://web.archive.org/web/20200930061612/http://modalusaha.id/kontak",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__kontak.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__kontak.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__kontak__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Situs menampilkan TKB90 = 100,00% (FAQ snapshot 18 Agu 2019; rumus TKB90 = 100% - TWP90 ada di halaman Kontak 2020).",
+   "kutipan": "TKB90 = 100.00%",
+   "url": "https://web.archive.org/web/20190818012837/http://modalusaha.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Menurut OJK (halaman Penyelenggara Fintech Lending Berizin, 10 Jun 2021), tanda terdaftar PT Indo Fintek Digital dibatalkan karena penyelenggara tidak mampu meneruskan kegiatan operasional. Terakhir tercatat 24 Mei 2021; tidak ada lagi per 10 Jun 2021 (menurut penelusuran OJK yang sama).",
+   "kutipan": "serta pembatalan tanda terdaftar PT Empat Kali Indonesia dan PT Indo Fintek Digital dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-10-Juni-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__p2_ojk_10jun2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_ojk_10jun2021.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_ojk_10jun2021__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Indo Fintek Digital, tanda terdaftar S-1109/NB.213/2018 tanggal 2018-12-21",
+   "kutipan": "PT Indo Fintek Digital \nS-1109/NB.213/2018 \n21 Desember 2018 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PERUSAHAAN%20FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2024%20MEI%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Indo Fintek Digital \nS-1109/NB.213/2018 \n21 Desember 2018 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PERUSAHAAN%20FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2024%20MEI%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "KOIN-MASTER (koin-master.id), status Dihentikan Sementara, terdaftar 08 Jul 2021; MODAL USAHA (modalusaha.id), status Terdaftar, terdaftar 26 Apr 2021",
+   "kutipan": "KOIN-MASTER | koin-master.id | INDO FINTEK DIGITAL | Domestik | Dihentikan Sementara | 08 Jul 2021 | MODAL USAHA | modalusaha.id | INDO FINTEK DIGITAL | Domestik | Terdaftar | 26 Apr 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Indo Fintek Digital)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak mampu meneruskan kegiatan operasional (halaman OJK per 10 Juni 2021)",
+   "kutipan": "Selain itu, terdapat 6 (enam) pembatalan tanda bukti terdaftar fintech lending yaitu, PT Mikro Kapital Indonesia, PT Pasar Dana Teknologi, PT Teknologi Finansial Asia, dan PT Artha Simo Indonesia dikarenakan belum menyampaikan pemenuhan persyaratan perizinan sehingga penyelenggara tidak memenuhi ketentuan Pasal 10 POJK nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi, serta pembatalan tanda terdaftar PT Empat Kali Indonesia dan PT Indo Fintek Digital dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-10-Juni-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "layanan",
+  "wilayah",
+  "rencana_gagal_bayar",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X022_pt_indo_fintek_digital.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__kontak.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__p2_companyhouse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__p2_ojk_10jun2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__p2_r2_home.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__p2_r2_tentang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__kontak.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__kontak__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_companyhouse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_companyhouse__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_ojk_10jun2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_ojk_10jun2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__privasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X022_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X022_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X022_pse.png"
+ ]
+}

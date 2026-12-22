@@ -1,0 +1,409 @@
+{
+ "kode": "S088",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Komunal Finansial Indonesia",
+ "aplikasi": "Komunal",
+ "situs": "www.komunal.co.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman profil situs Komunal (diambil 2026): Direktur Utama Stefanus Randy Gunadi, Direktur R. P Yudi Puspito G, Komisaris Peter Jacobs. Tanggal data tidak tertulis.",
+   "kutipan": "Stefanus Randy Gunadi Direktur Utama ... Peter Jacobs Komisaris",
+   "url": "https://komunal.co.id/profil",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan 2025: pendapatan Rp27.574.966.616; jumlah beban usaha Rp33.218.049.798; rugi usaha (Rp5.643.083.182); tabel pembanding 2024 tidak dikutip.",
+   "kutipan": "PENDAPATAN 2b, 2m, 17 27.574.966.616 ... Jumlah beban usaha 33.218.049.798 ... RUGI USAHA (5.643.083.182)",
+   "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Beranda menyatakan bekerja sama dengan lembaga keuangan, penyedia pembayaran, dan mitra pendanaan terpercaya (tanpa nama mitra).",
+   "kutipan": "Bekerja sama dengan lembaga keuangan, penyedia pembayaran, dan mitra pendanaan terpercaya",
+   "url": "https://komunal.co.id/beranda",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_01__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Simulasi pinjaman Komunal menyebut perkiraan pembayaran per bulan belum termasuk biaya admin 2%.",
+   "kutipan": "*belum termasuk biaya admin 2%",
+   "url": "https://web.archive.org/web/20181007025211/http://komunal.co.id:80/pinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pinjaman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman.",
+   "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+   "url": "https://web.archive.org/web/20190817132810/https://komunal.co.id/daftar/borrower",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__daftar_borrower.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__daftar_borrower.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__daftar_borrower__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Platform P2P untuk pendanaan dan pinjaman usaha UMKM.",
+   "kutipan": "Komunal P2P | Solusi Pendanaan & Pinjaman Usaha untuk UMKM",
+   "url": "https://web.archive.org/web/20260805154756/https://komunal.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088_pt_komunal_finansial_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088_pt_komunal_finansial_indonesia__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pinjaman UKM khusus di wilayah Jawa Timur.",
+   "kutipan": "Khusus UKM di wilayah Jawa Timur",
+   "url": "https://web.archive.org/web/20181007025211/http://komunal.co.id:80/pinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pinjaman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman individu khusus karyawan perusahaan terafiliasi.",
+   "kutipan": "Khusus karyawan perusahaan terafiliasi dengan Komunal",
+   "url": "https://web.archive.org/web/20181007025211/http://komunal.co.id:80/pinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pinjaman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pinjaman didanai oleh pendana Komunal.",
+   "kutipan": "Pinjaman didanai Pendana Komunal",
+   "url": "https://web.archive.org/web/20181007025211/http://komunal.co.id:80/pinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pinjaman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi Komunal tersedia di Google Play Store.",
+   "kutipan": "Unduh aplikasi Komunal segera di Google Play Store",
+   "url": "https://web.archive.org/web/20181007025211/http://komunal.co.id:80/pinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pinjaman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Kantor di Surabaya, Jawa Timur.",
+   "kutipan": "Kec. Sawahan, Surabaya",
+   "url": "https://web.archive.org/web/20181006000557/http://komunal.co.id:80/syarat-ketentuan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen: pinjaman individu karyawan.",
+   "kutipan": "Pinjaman Individu\nKhusus karyawan perusahaan terafiliasi dengan Komunal",
+   "url": "https://web.archive.org/web/20181007025211/http://komunal.co.id:80/pinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pinjaman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Minimal pinjaman individu Rp 5.000.000.",
+   "kutipan": "Minimal Pinjaman Rp 5.000.000,-",
+   "url": "https://web.archive.org/web/20181007025211/http://komunal.co.id:80/pinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pinjaman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses dan memakai data pribadi pengguna hanya dengan persetujuan pengguna.",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+   "url": "https://web.archive.org/web/20181006000557/http://komunal.co.id:80/syarat-ketentuan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon penerima dana: pelaku UMKM berpotensi (perorangan dan badan usaha, sektor produktif, pinjaman Rp100 juta-Rp5 miliar); contoh proyek di situs berupa invoice/project financing perusahaan.",
+   "kutipan": "Menghubungkan pelaku UMKM berpotensi dengan pemberi dana untuk menggerakkan pertumbuhan usaha di Indonesia.",
+   "url": "https://komunal.co.id/beranda",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_01__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Beban usaha 2025: penjualan dan pemasaran Rp25.000.000; umum dan administrasi Rp33.217.426.186; total beban usaha Rp33.218.049.798 (2024: Rp52.436.244.216, terdiri dari penjualan dan pemasaran Rp356.368.433 dan umum administrasi Rp52.055.499.395). Pendapatan 2025 Rp27.574.966.616; rugi tahun berjalan Rp5.782.845.518.",
+   "kutipan": "Penjualan dan pemasaran...25.000.000...Umum dan administrasi...33.217.426.186...Jumlah beban usaha...33.218.049.798",
+   "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2025.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_01__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh Rp11.932.001.000 (11.932.001 saham, nominal Rp1.000) per 31 Desember 2025, naik dari Rp3.932.000.000 pada 31 Desember 2024; ditambah dana setoran modal Rp1.500.000.000; modal dasar 15.728.000 saham.",
+   "kutipan": "Modal ditempatkan dan disetor penuh -...11.932.001.000",
+   "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2025.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_01__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direktur Utama Stefanus Randy Gunadi; Direktur R. P Yudi Puspito G; Komisaris Peter Jacobs.",
+   "kutipan": "Stefanus Randy Gunadi...Direktur Utama...R. P Yudi Puspito G...Direktur...Peter Jacobs...Komisaris",
+   "url": "https://komunal.co.id/profil",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: Komunal Asia Pte. Ltd. (Singapura) dan PT Kairos Bersama Indonesia (Surabaya).",
+   "kutipan": "Komunal Asia Pte. Ltd....Singapura...PT Kairos Bersama Indonesia...Surabaya",
+   "url": "https://komunal.co.id/profil",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Head Office: Ciputra World Office Tower Lantai 30 Unit 3010, Jl. Mayjen Sungkono No. 87-89, Surabaya 60224. Representative Office Jakarta: GoWork Sampoerna Strategic Square North Tower Lantai 12, Jl. Jend. Sudirman Kav.45, Setiabudi, Jakarta Selatan 12930.",
+   "kutipan": "Ciputra World Office Tower Lantai 30 Unit 3010...Jalan Mayjen Sungkono No. 87-89...Surabaya, Jawa Timur, 60224",
+   "url": "https://komunal.co.id/profil",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Situs mencantumkan 'TELAH TERSERTIFIKASI' dengan nomor sertifikat ISMS1001275 (standar tidak disebut eksplisit pada teks).",
+   "kutipan": "Cert. Number: ISMS1001275",
+   "url": "https://komunal.co.id/profil",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email hello@komunal.co.id, WhatsApp 0811-352-5677, Senin-Jumat 09.00-17.00 WIB; sengketa dapat dilanjutkan ke LAPS SJK atau OJK.",
+   "kutipan": "hello@komunal.co.id...0811-352-5677",
+   "url": "https://komunal.co.id/hubungikami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_07__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_lengkap": {
+   "isi": "Plafon Rp100 juta-Rp5 miliar; Invoice Financing tenor 1-12 bulan.",
+   "kutipan": "Rp100 Jt – Rp5 M",
+   "url": "https://komunal.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_02__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Komunal Finansial Indonesia, izin usaha KEP-51/D.05/2021 tanggal 2021-06-02",
+   "kutipan": "PT Komunal Finansial Indonesia\n  \n  Komunal\n  \n  KEP-51/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-06-02",
+   "kutipan": "PT Komunal Finansial Indonesia\n  \n  Komunal\n  \n  KEP-51/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "KOMUNAL CORE SYSTEM (komunal.co.id), status Terdaftar, terdaftar 18 May 2022; KOMUNAL P2P (-), status Terdaftar, terdaftar 14 Jul 2022",
+   "kutipan": "KOMUNAL CORE SYSTEM | komunal.co.id | KOMUNAL FINANSIAL INDONESIA | Domestik | Terdaftar | 18 May 2022 | KOMUNAL P2P | - | KOMUNAL FINANSIAL INDONESIA | Domestik | Terdaftar | 14 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Komunal Finansial Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S088_pt_komunal_finansial_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__daftar_borrower.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__daftar_lender.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__pendanaan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__pinjaman.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__syarat_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S088_pt_komunal_finansial_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__daftar_borrower.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__daftar_lender.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_12.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_01_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_03_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_04_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_05_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_06_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__live_pdf_07_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__p2_wb_20181005_profil_2018.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pinjaman.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__syarat_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__daftar_borrower.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__daftar_borrower__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__daftar_lender.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__daftar_lender__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_12.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_12__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_01_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_01_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_02_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_03_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_03_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_04_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_04_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_05_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_05_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_06_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_06_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_07_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__live_pdf_07_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pendanaan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pendanaan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__syarat_ketentuan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__syarat_ketentuan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088_pt_komunal_finansial_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088_pt_komunal_finansial_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S088/live_01_laporan-keuangan-2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S088/live_02_laporan-keuangan-2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S088/live_03_laporan-keuangan-2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S088/live_04_laporan-keuangan-2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S088/live_05_laporan-keuangan-2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S088/live_06_laporan-keuangan-2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S088/live_07_laporan-keuangan-2019.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S088_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S088_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S088_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S088_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S088_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S088_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S088_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S088_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S088_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S088_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S088_pt_komunal_finansial_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__daftar_borrower.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__daftar_lender.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__pinjaman.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__syarat_ketentuan.txt"
+ ]
+}

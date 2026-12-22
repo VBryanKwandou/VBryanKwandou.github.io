@@ -1,0 +1,359 @@
+{
+ "kode": "S075",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Kredit Pintar Indonesia",
+ "aplikasi": "Kredit Pintar",
+ "situs": "https://www.kreditpintar.com/",
+ "fakta": {
+  "tkb90": {
+   "isi": "Halaman About Us Kredit Pintar mencantumkan TKB90 100%, TKB0 97,11%, TKB30 97,98%, TKB60 98,92% (periode angka tidak tertulis di halaman).",
+   "kutipan": "TKB90: 100% TKB0: 97.11% TKB30: 97.98% TKB60: 98.92%",
+   "url": "https://www.kreditpintar.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_03__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh 10.000.000 saham senilai Rp10.000.000.000 (laporan keuangan audited 2025; nilai yang sama pada 2024).",
+   "kutipan": "disetor penuh 10.000.000 16 10,000,000,000",
+   "url": "https://www.kreditpintar.com/Publikasi%20Laporan%20Keuangan%20Audited%20Tahun%202025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_pdf_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_03__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Syarat peminjam: WNI, usia 18-60 tahun, memiliki KTP yang masih berlaku, memiliki akun bank sesuai KTP, dan berdomisili di Indonesia (halaman produk, diakses 19 Des 2026).",
+   "kutipan": "Usia diantara 18-60 tahun ... Memiliki KTP yang masih berlaku ... Berdomisili di Indonesia",
+   "url": "https://www.kreditpintar.com/product",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_02__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan pinjaman tunai tanpa agunan melalui aplikasi; pengajuan dengan KTP dan dapat diajukan 24 jam.",
+   "kutipan": "penyedia layanan pinjaman tanpa agunan ... Pengajuan pinjaman dana online tersedia selama 24 jam",
+   "url": "https://www.kreditpintar.com/product",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_02__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Menurut RIPLAY umum: suku bunga 1-5% per bulan; biaya administrasi maksimum 0,3% per hari; denda keterlambatan maksimum 0,3% per hari; biaya pelunasan dipercepat tidak ada.",
+   "kutipan": "Suku Bunga* : 1-5% Per Bulan ... Biaya Administrasi : Maksimum 0.3% per hari ... Denda Keterlambatan : Maksimum 0.3% per hari",
+   "url": "https://www.kreditpintar.com/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_11.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_11.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_11__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Jika pinjaman wanprestasi, penyelenggara dapat menginformasikan prosedur penyelesaian dan penagihan sesuai perjanjian pinjaman (syarat dan ketentuan).",
+   "kutipan": "dan kami dapat menginformasikan prosedur penyelesaian dan penagihan",
+   "url": "https://www.kreditpintar.com/terms-of-service",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_09__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Perusahaan (nama badan usaha PT Kredit Pintar Indonesia) menyatakan telah berdiri sejak tahun 2018.",
+   "kutipan": "telah berdiri sejak tahun 2018",
+   "url": "https://www.kreditpintar.com/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor pusat di Pasaraya Blok M, Jakarta Selatan.",
+   "kutipan": "Pasaraya Blok M, Building B, 1st Floor, Unit B1 Jl. Iskandarsyah Raya No. 2",
+   "url": "https://www.kreditpintar.com/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_01__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham yang tercantum di halaman Tentang Kami: Neuroncredit Pte. Ltd. (Singapura) dan PT Karya Widura Utama.",
+   "kutipan": "Neuroncredit Pte. Ltd. ... PT Karya Widura Utama",
+   "url": "https://www.kreditpintar.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_03__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Halaman Tentang Kami (terakhir diperbarui 10/12/2026): total pinjaman sejak didirikan Rp70T; total pinjaman tahun ini Rp9,8T; total pinjaman belum dibayar Rp3,3T; total peminjam 9,7 juta; peminjam aktif 657 ribu; jumlah peminjam tahun ini 1,25 juta.",
+   "kutipan": "Total pinjaman sejak didirikan Rp 70T ... Total pinjaman tahun Ini Rp 9,8T",
+   "url": "https://www.kreditpintar.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_03__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Pengaduan produk dan layanan: email cs@kreditpintar.com dan hotline (021) 50598882.",
+   "kutipan": "Email ke cs@kreditpintar.com ... Hotline di (021) 50598882",
+   "url": "https://www.kreditpintar.com/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_11.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_11.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_11__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan audit tahun buku 2025 (per 31 Des 2025, Rupiah): pendapatan Rp1.314.218.691.403; beban operasional Rp892.312.761.831; rugi bersih tahun berjalan Rp(88.957.154.120); total aset Rp765.519.886.220.",
+   "kutipan": "PENDAPATAN 17 1,314,218,691,403 ... Beban operasional 18,21 (892,312,761,831) ... (RUGI)/LABA BERSIH TAHUN BERJALAN (88,957,154,120) ... TOTAL ASET 765,519,886,220",
+   "url": "https://www.kreditpintar.com/Publikasi%20Laporan%20Keuangan%20Audited%20Tahun%202025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_pdf_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_03__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Pinjaman online dengan pencairan cepat, dinyatakan cukup 5 menit.",
+   "kutipan": "Dapatkan Pinjaman Online Cepat Cair Cukup 5 Menit di Kredit Pintar",
+   "url": "https://web.archive.org/web/20260905184026/https://www.kreditpintar.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pengguna termasuk pelaku usaha kecil menurut testimoni pemilik usaha.",
+   "kutipan": "Pinjaman Kredit Pintar bisa bantu mewujudkan usaha saya.",
+   "url": "https://web.archive.org/web/20260905184026/https://www.kreditpintar.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman uang tunai cicilan hingga 50 juta rupiah tanpa jaminan.",
+   "kutipan": "Pinjam uang hingga 50 Juta Rupiah tanpa jaminan",
+   "url": "https://web.archive.org/web/20260905184026/https://www.kreditpintar.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Layanan melalui aplikasi pinjaman online tunai.",
+   "kutipan": "Aplikasi Instan Pinjaman Online Tunai",
+   "url": "https://web.archive.org/web/20260905184026/https://www.kreditpintar.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Area layanan di Papua, antara lain Jayapura, Sorong, dan Merauke.",
+   "kutipan": "Jayapura, Sorong, Merauke, Manokwari, Timika, dan berbagai kota lainnya di wilayah Papua",
+   "url": "https://web.archive.org/web/20260905184026/https://www.kreditpintar.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen: pinjaman tunai cicilan tanpa jaminan.",
+   "kutipan": "Pinjam uang hingga 50 Juta Rupiah tanpa jaminan",
+   "url": "https://web.archive.org/web/20260905184026/https://www.kreditpintar.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Cicilan bulanan sudah termasuk bunga.",
+   "kutipan": "*sudah termasuk bunga",
+   "url": "https://web.archive.org/web/20260905184026/https://www.kreditpintar.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Jumlah pinjaman tercantum mulai 600 ribu hingga 50 juta rupiah.",
+   "kutipan": "600 Ratus Ribu 50 Juta",
+   "url": "https://web.archive.org/web/20260905184026/https://www.kreditpintar.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data dan informasi pelanggan disebut terlindungi.",
+   "kutipan": "Data dan informasi pelanggan terlindungi. Terdaftar dan diawasi oleh OJK",
+   "url": "https://web.archive.org/web/20260905184026/https://www.kreditpintar.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Kredit Pintar Indonesia, izin usaha KEP-83/D.05/2019 tanggal 2019-09-30",
+   "kutipan": "PT Kredit Pintar Indonesia\nKredit Pintar\nKEP-83/D.05/2019\n30 September 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-09-30",
+   "kutipan": "PT Kredit Pintar Indonesia\nKredit Pintar\nKEP-83/D.05/2019\n30 September 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "KREDIT PINTAR (kreditpintar.com), status Terdaftar, terdaftar 06 Jul 2022; PT KREDIT PINTAR INDONESIA (kreditpintar.com), status Terdaftar, terdaftar 05 Jul 2022",
+   "kutipan": "KREDIT PINTAR | kreditpintar.com | KREDIT PINTAR INDONESIA | Domestik | Terdaftar | 06 Jul 2022 | PT KREDIT PINTAR INDONESIA | kreditpintar.com | KREDIT PINTAR INDONESIA | Domestik | Terdaftar | 05 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kredit Pintar Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S075_pt_kredit_pintar_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S075__education_10_hal_yang_wajib_diketahui_tentang_inve.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S075__education_4_cara_membangun_brand_produk_paling_efe.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S075__education_5_cara_memilih_produk_skincare_untuk_kul.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S075_pt_kredit_pintar_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__education_10_hal_yang_wajib_diketahui_tentang_inve.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__education_4_cara_membangun_brand_produk_paling_efe.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__education_5_cara_memilih_produk_skincare_untuk_kul.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_12.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_pdf_01_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_pdf_03_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__r3_dok_lk_1_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__r3_dok_lk_2_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__education_10_hal_yang_wajib_diketahui_tentang_inve.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__education_10_hal_yang_wajib_diketahui_tentang_inve__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__education_4_cara_membangun_brand_produk_paling_efe.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__education_4_cara_membangun_brand_produk_paling_efe__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__education_5_cara_memilih_produk_skincare_untuk_kul.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__education_5_cara_memilih_produk_skincare_untuk_kul__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_12.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_12__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_01_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_01_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_02_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_03_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_pdf_03_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__r3_dok_lk_1_ocr.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__r3_dok_lk_1_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__r3_dok_lk_2_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__r3_dok_lk_2_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075_pt_kredit_pintar_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S075/live_01_Publikasi_Laporan_Keuangan_Audited_Tahun_2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S075/live_02_Publikasi_Laporan_Keuangan_Audited_Tahun_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S075/live_03_Publikasi_Laporan_Keuangan_Audited_Tahun_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S075/lk_20250105_Publikasi_Laporan_Keuangan_Audited_Tahun_2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S075/lk_20250722_Publikasi_Laporan_Keuangan_Audited_Tahun_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S075_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S075_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S075_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S075_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S075_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S075_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S075_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S075_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S075_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S075_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S075_pt_kredit_pintar_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S075__education_10_hal_yang_wajib_diketahui_tentang_inve.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S075__education_4_cara_membangun_brand_produk_paling_efe.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S075__education_5_cara_memilih_produk_skincare_untuk_kul.txt"
+ ]
+}

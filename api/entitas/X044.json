@@ -1,0 +1,230 @@
+{
+ "kode": "X044",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Teknologi Indonesia Sentosa",
+ "aplikasi": "One Hope",
+ "situs": "www.onehope.co.id",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "Fintech P2P lending PT Teknologi Indonesia Sentosa (One Hope) yang disebut ilegal oleh OJK pada 2021 dan diminta hanya melakukan penagihan; kumparan, 18 Oktober 2021.",
+   "kutipan": "Fintech peer to peer (P2P) lending PT Teknologi Indonesia Sentosa atau One Hope",
+   "url": "https://kumparan.com/kumparanbisnis/disebut-ilegal-oleh-ojk-pinjol-one-hope-tetap-tagih-utang-nasabahnya-1wkG8GRQdR6",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__p2_kumparan_ilegal.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__p2_kumparan_ilegal.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__p2_kumparan_ilegal__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk pinjaman One Hope pada 2021: Pinjaman Multiguna dan Pinjaman UMKM, di samping menu Pendanaan (laman Pinjaman UMKM, arsip 10 Mei 2021).",
+   "kutipan": "Pinjaman Multiguna Pinjaman UMKM Pendanaan",
+   "url": "https://web.archive.org/web/20210510003802/https://www.onehope.co.id/pinjaman-umkm.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__pinjaman_umkm_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_umkm_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_umkm_html__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Peminjam UMKM: usaha aktif minimal 3 bulan dengan melampirkan rekening koran; pinjaman tanpa jaminan (laman arsip 10 Mei 2021).",
+   "kutipan": "Ayo nikmati kemudahan mengajukan pinjaman tanpa menggunakan jaminan apapun ... Aktif beroperasional >=3 bulan dengan melampirkan rekening koran",
+   "url": "https://web.archive.org/web/20210510003802/https://www.onehope.co.id/pinjaman-umkm.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__pinjaman_umkm_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_umkm_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_umkm_html__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan pendanaan (penempatan dana oleh pendana) di platform One Hope; setoran minimal Rp 50.000.000 dan periode pendanaan 30 hari (laman arsip 10 Mei 2021).",
+   "kutipan": "Setoran minimal untuk memulai pendanaan di One Hope adalah Rp 50.000.000, tanpa maksimal ... Periode pendanaan yang tersedia saat ini adalah 30 hari",
+   "url": "https://web.archive.org/web/20210510003802/https://www.onehope.co.id/pinjaman-umkm.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__pinjaman_umkm_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_umkm_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_umkm_html__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Pendapatan tahun 2020 Rp53.700.419.800 pada laporan keuangan yang belum diaudit (kolom 2020 dari laporan laba-rugi).",
+   "kutipan": "Untuk Tahun yang Berakhir 31 Desember 2020 ... Pendapatan 53,700,419,800",
+   "url": "https://web.archive.org/web/20210804231744/https://www.onehope.co.id/assets/templates/onehope/documents/laporan-audit-sheet2.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal saham ditempatkan dan disetor penuh Rp6.250.000.000 pada 31 Desember 2020 (2019: Rp2.500.000.000), dari LK yang tertulis Unaudited.",
+   "kutipan": "Modal saham: Capital stock: - - - - 6,250,000,000",
+   "url": "https://web.archive.org/web/20210804233705/https://www.onehope.co.id/assets/templates/onehope/documents/laporan-audit-sheet1.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__r3_dok_lk_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__r3_dok_lk_2__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Alamat di laman Hubungi Kami: Wisma Nugra Santana, Jl. Jenderal Sudirman Kav 7-8, Jakarta 11470 (arsip 14 Agustus 2020).",
+   "kutipan": "Wisma Nugra Santana Jl. Jenderal Sudirman Kav 7-8 Jakarta 11470, Indonesia",
+   "url": "https://web.archive.org/web/20200814120004/https://www.onehope.co.id/pinjaman.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__pinjaman_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Kontak customer service One Hope: customer.service@onehope.co.id dan +62 838 6276 8066 (arsip 14 Agustus 2020).",
+   "kutipan": "customer.service@onehope.co.id +62 838 6276 8066",
+   "url": "https://web.archive.org/web/20200814120004/https://www.onehope.co.id/pinjaman.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__pinjaman_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html__teks.pdf"
+   ]
+  },
+  "laporan_keuangan_lengkap": {
+   "isi": "LK 31 Desember 2020 (tertulis Unaudited): pendapatan Rp53.700.419.800 dan laba bersih tahun berjalan Rp2.206.824.006 (2020); laba bersih 2019 rugi Rp1.021.112.113.",
+   "kutipan": "Untuk Tahun yang Berakhir 31 Desember 2020 ... Pendapatan 53,700,419,800",
+   "url": "https://web.archive.org/web/20210804231744/https://www.onehope.co.id/assets/templates/onehope/documents/laporan-audit-sheet2.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Syarat pinjaman One Hope: Warga Negara Indonesia minimal berusia 18 tahun, memiliki rekening bank lokal, dan pendapatan stabil (halaman pinjaman, arsip 2020).",
+   "kutipan": "Warga Negara Indonesia (WNI) minimum berusia 18 tahun",
+   "url": "https://web.archive.org/web/20200814120004/https://www.onehope.co.id/pinjaman.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__pinjaman_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor pinjaman 30, 61, dan 90 hari; pilihan jumlah pinjaman Rp1.000.000 sampai Rp2.800.000 (halaman pinjaman, arsip 2020).",
+   "kutipan": "30 Hari,61 Hari dan 90 Hari",
+   "url": "https://web.archive.org/web/20200814120004/https://www.onehope.co.id/pinjaman.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__pinjaman_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Bunga 0,035 persen sampai 0,060 persen per hari; biaya admin sekali di awal 0,11 persen sampai 0,76 persen; biaya admin per cicilan 0,59 persen sampai 0,62 persen per hari (halaman pinjaman, arsip 2020).",
+   "kutipan": "Bunga 0.035% - 0.060% per hari",
+   "url": "https://web.archive.org/web/20200814120004/https://www.onehope.co.id/pinjaman.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__pinjaman_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan yang tertulis 'Unaudited' untuk tahun 2019 dan 2020: pendapatan 2019 sebesar 53.700.419.800, laba kotor 2019 sebesar 8.232.250.800, dan laba operasional 2019 sebesar 2.918.011.335 (kolom 2020 untuk pendapatan dan laba kotor tertulis '-'; rugi operasional 2020 sebesar 1.020.836.027). Angka tanpa keterangan satuan.",
+   "kutipan": "Pendapatan 53,700,419,800 ... Laba kotor 8,232,250,800 ... Laba (rugi) operasional 2,918,011,335",
+   "url": "https://web.archive.org/web/20210804231744/https://www.onehope.co.id/assets/templates/onehope/documents/laporan-audit-sheet2.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "One Hope pernah terdaftar di OJK sejak 2019, tetapi mengembalikan tanda daftar terhitung per Agustus 2021. OJK menyebut One Hope termasuk pinjol ilegal, dan One Hope hanya boleh menagih dan tidak memberi pinjaman baru (kumparan, 18 Oktober 2021). Tanggal pendirian tidak ditemukan di sumber ini.",
+   "kutipan": "pernah terdaftar di OJK sejak 2019 lalu ... mengembalikan tanda daftar tersebut terhitung per Agustus 2021",
+   "url": "https://kumparan.com/kumparanbisnis/disebut-ilegal-oleh-ojk-pinjol-one-hope-tetap-tagih-utang-nasabahnya-1wkG8GRQdR6",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__p2_kumparan_ilegal.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__p2_kumparan_ilegal.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__p2_kumparan_ilegal__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Teknologi Indonesia Sentosa, tanda terdaftar S-442/NB.213/2019 tanggal 2019-08-07",
+   "kutipan": "PT Teknologi Indonesia Sentosa \nS-442/NB.213/2019 \n7 Agustus 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/Penyelenggara%20Fintech%20Lending%20Terdaftar%20dan%20Berizin%20di%20OJK%20per%2027%20Juli%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"One Hope\" dan situs www.onehope.co.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Teknologi Indonesia Sentosa \nS-442/NB.213/2019 \n7 Agustus 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/Penyelenggara%20Fintech%20Lending%20Terdaftar%20dan%20Berizin%20di%20OJK%20per%2027%20Juli%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Teknologi Indonesia Sentosa \nS-442/NB.213/2019 \n7 Agustus 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/Penyelenggara%20Fintech%20Lending%20Terdaftar%20dan%20Berizin%20di%20OJK%20per%2027%20Juli%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "ONE HOPE (onehope.co.id), status Terdaftar, terdaftar 25 Jun 2021",
+   "kutipan": "ONE HOPE | onehope.co.id | TEKNOLOGI INDONESIA SENTOSA | Domestik | Terdaftar | 25 Jun 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Teknologi Indonesia Sentosa)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak mampu meneruskan kegiatan operasional (halaman OJK per 25 Agustus 2021)",
+   "kutipan": "Selain itu, terdapat 5 (lima) pembatalan tanda bukti terdaftar fintech lending yaitu, (i) PT Satrio Jaya Persada; (ii) PT Teknologi Indonesia Sentosa; (iii) PT PAM Finansial Teknologi; (iv) PT Coco Digital Technology; dan (v) PT Evian Teknologi Indonesia dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-25-Agustus-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X044_pt_teknologi_indonesia_sentosa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__p2_cnn_onehope.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__p2_kumparan_ilegal.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__pinjaman_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__pinjaman_umkm_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__p2_kumparan_ilegal.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__p2_kumparan_ilegal__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_umkm_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__pinjaman_umkm_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X044/X044__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/X044/lk_20210804_laporan-audit-sheet1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/X044/lk_20210804_laporan-audit-sheet2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X044_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X044_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X044_pse.png"
+ ]
+}

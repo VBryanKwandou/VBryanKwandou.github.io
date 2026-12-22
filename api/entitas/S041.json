@@ -1,0 +1,261 @@
+{
+ "kode": "S041",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Uangme Fintek Indonesia",
+ "aplikasi": "Uangme",
+ "situs": "https://www.uangme.id/",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tim Eksekutif UangMe (arsip 13 Jan 2026) memuat Go Gunawan Wijaya sebagai Komisaris sejak 20 September 2020 (biodata pada halaman yang sama).",
+   "kutipan": "Keahliannya yang luar biasa telah mengantarkannya pada penunjukan sebagai Komisaris PT UangMe Fintek Indonesia, sebuah peran yang dijalankannya dengan dedikasi yang teguh sejak 20 September 2020",
+   "url": "https://web.archive.org/web/20260113123557/https://uangme.id/explore/about/executive-team",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_wb_20260113_exec.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_wb_20260113_exec.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_wb_20260113_exec__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Halaman blog uangme.id (arsip Wayback 7 Agustus 2026) menyatakan 'Perlindungan data bersertifikat ISO 27001'.",
+   "kutipan": "Perlindungan data bersertifikat ISO 27001",
+   "url": "https://web.archive.org/web/20260807154505/https://www.uangme.id/explore/blog/detail/cara-cek-data-mahasiswa-pddikti",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Simulasi pinjaman UangMe mencantumkan biaya layanan 0,266% per hari dan biaya keterlambatan 0,199% per hari pada hari ke 1-3.",
+   "kutipan": "Biaya Layanan 0,266% / hari ... Biaya Keterlambatan Hari ke 1-3: 0,199% / hari",
+   "url": "https://www.uangme.id/borrower",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_02__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Platform peer-to-peer lending yang sudah berizin dan diawasi OJK.",
+   "kutipan": "UangMe adalah platform peer-to-peer lending yang sudah berizin dan diawasi OJK",
+   "url": "https://web.archive.org/web/20260807154505/https://www.uangme.id/explore/blog/detail/cara-cek-data-mahasiswa-pddikti",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Peminjam dan pemberi dana yang bertransaksi lewat aplikasi tanpa dokumen fisik.",
+   "kutipan": "Ajukan pinjaman atau mulai pendanaan cukup dari aplikasi, tanpa dokumen fisik.",
+   "url": "https://web.archive.org/web/20260814003639/https://uangme.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman tunai daring tanpa agunan.",
+   "kutipan": "Dapatkan pinjaman tunai daring tanpa agunan langsung kapanpun dan di manapun.",
+   "url": "https://web.archive.org/web/20260814003639/https://uangme.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pengajuan pinjaman hingga pencairan dana langsung ke rekening peminjam.",
+   "kutipan": "UangMe memberikan solusi keuangan cepat, aman, dan terpercaya mulai dari pengajuan hingga pencairan dana langsung ke rekeningmu.",
+   "url": "https://web.archive.org/web/20260814003639/https://uangme.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi UangMe yang diunduh dari Google Play Store atau App Store.",
+   "kutipan": "Gunakan pinjaman secara bijak sesuai kemampuan bayar download aplikasi UangMe di Google Play Store atau App Store sekarang.",
+   "url": "https://web.archive.org/web/20260807154505/https://www.uangme.id/explore/blog/detail/cara-cek-data-mahasiswa-pddikti",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Seluruh wilayah Indonesia.",
+   "kutipan": "Menjangkau seluruh wilayah Indonesia sejak tahun 2018.",
+   "url": "https://web.archive.org/web/20260814003639/https://uangme.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga pinjaman mulai 0,2% per hari; bagian pendapatan untuk platform tidak disebutkan.",
+   "kutipan": "Tenor hingga 12 bulan dengan Bunga mulai dari 0.2%/hari",
+   "url": "https://web.archive.org/web/20260814003639/https://uangme.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor hingga 12 bulan; nominal pinjaman tidak disebutkan secara angka.",
+   "kutipan": "Tenor hingga 12 bulan dengan Bunga mulai dari 0.2%/hari",
+   "url": "https://web.archive.org/web/20260814003639/https://uangme.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penagihan dilakukan lewat prosedur penyelesaian yang disampaikan penyelenggara jika terjadi wanprestasi.",
+   "kutipan": "Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan yang dilakukan oleh Penerima Dana",
+   "url": "https://web.archive.org/web/20260814003639/https://uangme.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pribadi pengguna hanya diakses dan diproses setelah mendapat persetujuan pengguna.",
+   "kutipan": "Penyelenggara hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna;",
+   "url": "https://web.archive.org/web/20260814003639/https://uangme.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor Pusat: AIA Central Lantai 32, Jl. Jend. Sudirman Kav 48A, Setiabudi, Jakarta Selatan 12930; layanan pelanggan Depok; operasional Yogyakarta.",
+   "kutipan": "Alamat Kantor Pusat AIA Central Lantai 32",
+   "url": "https://web.archive.org/web/20260113124503/https://uangme.id/explore/about/financial-report",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_about_financial_report.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_financial_report.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_financial_report__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Layanan pelanggan 021-5097 5085 / 021-5082 0086; cs@uangme.com; Senin-Jumat 08.00-16.00, Sabtu-Minggu 08.00-17.00.",
+   "kutipan": "Layanan Pelanggan 021- 5097 5085",
+   "url": "https://web.archive.org/web/20260113124503/https://uangme.id/explore/about/financial-report",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_about_financial_report.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_financial_report.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_financial_report__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Uangme Fintek Indonesia, izin usaha KEP-4/D.05/2021 tanggal 2021-01-06",
+   "kutipan": "PT Uangme Fintek Indonesia\nUangme\nKEP-4/D.05/2021\n06 Januari 2021\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-01-06",
+   "kutipan": "PT Uangme Fintek Indonesia\nUangme\nKEP-4/D.05/2021\n06 Januari 2021\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Uangme Fintek Indonesia\nUangme\nKEP-4/D.05/2021\n06 Januari 2021\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "APLIKASI \"UANGME\" (ANDROID) (), status Dicabut Mandiri, terdaftar 02 Jun 2021; APLIKASI \"UANGME\" (IOS) (), status Dicabut Mandiri, terdaftar 02 Jun 2021; UANGME (uangme.id), status Terdaftar, terdaftar 22 Dec 2023; UANGME (ANDROID) (), status Terdaftar, terdaftar 22 Dec 2023; UANGME (IOS) (), status Terdaftar, terdaftar 22 Dec 2023; UANGME.ID (uangme.id), status Dicabut Mandiri, terdaftar 02 Jun 2021",
+   "kutipan": "APLIKASI \"UANGME\" (ANDROID) |  | UANGME FINTEK INDONESIA | Domestik | Dicabut Mandiri | 02 Jun 2021 | APLIKASI \"UANGME\" (IOS) |  | UANGME FINTEK INDONESIA | Domestik | Dicabut Mandiri | 02 Jun 2021 | UANGME | uangme.id | UANGME FINTEK INDONESIA | Domestik | Terdaftar | 22 Dec 2023 | UANGME (ANDROID) |  | UANGME FINTEK INDONESIA | Domestik | Terdaftar | 22 Dec 2023 | UANGME (IOS) |  | UANGME FINTEK INDONESIA | Domestik | Terdaftar | 22 Dec 2023 | UANGME.ID | uangme.id | UANGME FINTEK INDONESIA | Domestik | Dicabut Mandiri | 02 Jun 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Uangme Fintek Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "calon_pelanggan_awal",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S041_pt_uangme_fintek_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_about_financial_report.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_about_publication_report.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_blog_detail_pertamax_naik_cara_atur_keuang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S041_pt_uangme_fintek_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_about_financial_report.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_about_publication_report.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_blog_detail_pertamax_naik_cara_atur_keuang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_wb_20200814_about.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_wb_20260113_exec.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_financial_report.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_financial_report__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_publication_report.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_publication_report__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_blog_detail_pertamax_naik_cara_atur_keuang.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_blog_detail_pertamax_naik_cara_atur_keuang__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_wb_20260113_exec.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_wb_20260113_exec__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S041_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S041_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S041_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S041_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S041_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S041_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S041_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S041_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S041_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S041_pt_uangme_fintek_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_about_financial_report.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_about_publication_report.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_blog_detail_pertamax_naik_cara_atur_keuang.txt"
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "kode": "S082",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Kuaikuai Tech Indonesia",
+ "aplikasi": "Pinjamyuk",
+ "situs": "https://www.pinjamyuk.co.id/",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Pinjam Yuk (arsip/ snapshot, bagian Pengurus): Komisaris Agung Hari Pamuji; Direktur Utama Leonard Timothy; Direktur Ao Liu. Tanggal data tidak tertulis.",
+   "kutipan": "Agung Hari Pamuji Komisaris ... Leonard Timothy Direktur Utama",
+   "url": "https://www.pinjamyuk.co.id/explore",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_03__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Halaman laporan publikasi Pinjam Yuk (arsip Wayback 9 Agustus 2025) mencantumkan TKB 90 sebesar 100%, TKB 60 81%, TKB 30 70%, dan TKB 0 57%, dengan keterangan update 02 Desember 2024.",
+   "kutipan": "TKB 90: 100% TKB 60: 81% TKB 30: 70% TKB 0: 57% Update: 02 Desember 2024",
+   "url": "https://web.archive.org/web/20250809050854/https://www.pinjamyuk.co.id/laporanpublikasi/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__laporanpublikasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__laporanpublikasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__laporanpublikasi__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Pinjam Yuk (PT. Kuaikuai Tech Indonesia) didirikan pada 23 Januari 2018 (halaman syarat dan ketentuan).",
+   "kutipan": "didirikan pada 23 Januari 2018",
+   "url": "https://web.archive.org/web/20240227173831/https://www.pinjamyuk.co.id/index/privacypolicy",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__index_privacypolicy.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__index_privacypolicy.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__index_privacypolicy__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Alamat kantor: APL Tower Lantai 22 Unit T9, Jl. Letjen S. Parman Kav.28, Jakarta Barat (situs resmi).",
+   "kutipan": "APL Tower, Lantai 22 Unit T9, Jl. Letjen S. Parman Kav.28",
+   "url": "https://www.pinjamyuk.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Testimoni di situs menggambarkan pengguna berpendapatan terbatas yang membutuhkan pinjaman cepat.",
+   "kutipan": "Dengan pendapatan saya yang terbatas",
+   "url": "https://www.pinjamyuk.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon penerima pinjaman: pengguna yang mendaftar untuk pinjaman multiguna dan pinjaman produktif.",
+   "kutipan": "menawarkan layanan pinjaman multiguna dan pinjaman produktif bagi Penerima Pinjaman",
+   "url": "https://web.archive.org/web/20240227173831/https://www.pinjamyuk.co.id/index/privacypolicy",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__index_privacypolicy.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__index_privacypolicy.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__index_privacypolicy__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk: pinjaman multiguna dan pinjaman produktif (kebijakan privasi dan S&K).",
+   "kutipan": "menawarkan layanan pinjaman multiguna dan pinjaman produktif bagi Penerima Pinjaman",
+   "url": "https://web.archive.org/web/20240227173831/https://www.pinjamyuk.co.id/index/privacypolicy",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__index_privacypolicy.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__index_privacypolicy.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__index_privacypolicy__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan pinjaman cepat dan aman (tagline situs), diakses melalui aplikasi dan portal web.",
+   "kutipan": "Pinjaman Cepat dan Aman",
+   "url": "",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082_pt_kuaikuai_tech_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082_pt_kuaikuai_tech_indonesia__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Situs menampilkan bunga mulai dari 0,3% per hari sebagai solusi keuangan yang lebih ringan.",
+   "kutipan": "Bunga mulai dari 0,3% per hari",
+   "url": "https://www.pinjamyuk.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Simulasi pinjaman di situs memakai lama pinjaman 120 hari; limit tertulis 'tinggi' tanpa angka plafon.",
+   "kutipan": "Lama Pinjaman (Hari)",
+   "url": "https://www.pinjamyuk.co.id/product",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_02__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Halaman Tentang Kami mencantumkan pengurus, antara lain Agung Hari Pamuji (Komisaris).",
+   "kutipan": "Agung Hari Pamuji",
+   "url": "https://www.pinjamyuk.co.id/explore",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_03__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: Kuaikuai Belt and Road Holdings Pte. Ltd. (KBRH), Singapura, didirikan 11 Maret 2017; dan PT Lawyerindo Integrasi Jasapro.",
+   "kutipan": "Kuaikuai Belt and Road Holdings Pte. Ltd. (KBRH) adalah perusahaan asal Singapura yang didirikan pada 11 Maret 2017",
+   "url": "https://www.pinjamyuk.co.id/explore",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_03__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Situs mencantumkan sertifikasi ISO 9001:2015 dan ISO/IEC 27001:2022.",
+   "kutipan": "ISO/IEC 27001:2022",
+   "url": "https://www.pinjamyuk.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Situs menyatakan anggota AFPI.",
+   "kutipan": "Anggota AFPI, berkomitmen penuh menjaga data pribadi Anda.",
+   "url": "https://www.pinjamyuk.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Laporan pengaduan dapat disampaikan melalui email wbs@pinjamyuk.co.id.",
+   "kutipan": "Laporan dapat disampaikan melalui email wbs@pinjamyuk.co.id",
+   "url": "https://www.pinjamyuk.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Pinjam Yuk adalah aplikasi peminjaman tunai dengan layanan online dan tanpa jaminan.",
+   "kutipan": "Pinjam yuk adalah aplikasi peminjaman tunai dengan service online dan tanpa jaminan.",
+   "url": "https://web.archive.org/web/20220626074829/https://www.pinjamyuk.co.id/tentang-kami/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__tentang_kami__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif: pinjaman untuk UMKM.",
+   "kutipan": "Aplikasi Pinjaman UMKM Kebutuhan Untuk Anda",
+   "url": "https://web.archive.org/web/20191030081202/http://www.pinjamyuk.co.id:80/productive-loan/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__productive_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__productive_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__productive_loan__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman; tidak ada lembaga negara yang menanggung.",
+   "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+   "url": "https://web.archive.org/web/20191030081202/http://www.pinjamyuk.co.id:80/productive-loan/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__productive_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__productive_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__productive_loan__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Perusahaan menjamin kerahasiaan data pengguna aplikasi.",
+   "kutipan": "Kami menjamin kerahasiaan data pengguna aplikasi kami",
+   "url": "https://web.archive.org/web/20220626074829/https://www.pinjamyuk.co.id/tentang-kami/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__tentang_kami__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Melayani lebih dari 50 kota di Indonesia.",
+   "kutipan": "Melayani lebih dari 50 Kota di Indonesia",
+   "url": "https://web.archive.org/web/20260904001626/https://www.pinjamyuk.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082_pt_kuaikuai_tech_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082_pt_kuaikuai_tech_indonesia__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Layanan melalui aplikasi Pinjamyuk.",
+   "kutipan": "Unduh Aplikasi Pinjamyuk",
+   "url": "https://web.archive.org/web/20260904001626/https://www.pinjamyuk.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082_pt_kuaikuai_tech_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082_pt_kuaikuai_tech_indonesia__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Kuaikuai Tech Indonesia, izin usaha KEP-2/D.05/2021 tanggal 2021-01-06",
+   "kutipan": "PT Kuaikuai Tech Indonesia\nPinjamyuk\nKEP-2/D.05/2021\n06 Januari 2021\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-01-06",
+   "kutipan": "PT Kuaikuai Tech Indonesia\nPinjamyuk\nKEP-2/D.05/2021\n06 Januari 2021\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "PINJAM YUK (pinjamyuk.co.id), status Terdaftar, terdaftar 26 Apr 2021; PINJAMYUK (pinjamyuk.co.id), status Terdaftar, terdaftar 18 Jul 2022",
+   "kutipan": "PINJAM YUK | pinjamyuk.co.id | KUAIKUAI TECH INDONESIA | Domestik | Terdaftar | 26 Apr 2021 | PINJAMYUK | pinjamyuk.co.id | KUAIKUAI TECH INDONESIA | Domestik | Terdaftar | 18 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kuaikuai Tech Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "pendapatan"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S082_pt_kuaikuai_tech_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__index_privacypolicy.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__laporanpublikasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__pinjamringan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__productive_loan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S082_pt_kuaikuai_tech_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__index_privacypolicy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__laporanpublikasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__p2_wb_20220626_laporankeuangan_2022.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__pinjamringan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__productive_loan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__index_privacypolicy.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__index_privacypolicy__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__laporanpublikasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__laporanpublikasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__pinjamringan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__pinjamringan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__productive_loan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__productive_loan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__tentang_kami.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082_pt_kuaikuai_tech_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082_pt_kuaikuai_tech_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S082_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S082_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S082_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S082_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S082_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S082_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S082_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S082_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S082_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S082_pt_kuaikuai_tech_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__index_privacypolicy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__laporanpublikasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__pinjamringan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__productive_loan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__tentang_kami.txt"
+ ]
+}

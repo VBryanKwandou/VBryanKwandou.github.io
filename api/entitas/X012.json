@@ -1,0 +1,101 @@
+{
+ "kode": "X012",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Danon Digital Nusantara",
+ "aplikasi": "Danon",
+ "situs": "www.danon.id",
+ "fakta": {
+  "alamat_kantor": {
+   "isi": "Alamat PT Danon Digital Nusantara menurut direktori pihak ketiga (companyhouse.id, diakses 22 Des 2026): Alam Sutera Town Centre 10 I Nomor 01, Alam Sutera Boulevard. Bukan dari situs danon.id.",
+   "kutipan": "based at Alam Sutera Town Centre 10 I Nomor 01, Alam Sutera Boulevard",
+   "url": "https://companyhouse.id/danon-digital-nusantara",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X012__p2_companyhouse.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X012/X012__p2_companyhouse.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X012/X012__p2_companyhouse__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Menurut OJK (halaman Penyelenggara Fintech Lending Berizin, 4 Mei 2021), PT Danon Digital Nusantara termasuk delapan penyelenggara yang mengembalikan tanda terdaftar sehingga pembatalannya dicatat. Terakhir tercatat 21 Apr 2021; tidak ada lagi per 4 Mei 2021 (penelusuran OJK).",
+   "kutipan": "PT Berkah Kelola Dana, PT Danon Digital Nusantara, PT Mitra Pendanaan Mandiri",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-4-Mei-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X012__p2_ojk_4mei2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X012/X012__p2_ojk_4mei2021.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X012/X012__p2_ojk_4mei2021__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Danon Digital Nusantara, tanda terdaftar S -717/NB.213/2019 tanggal 2019-12-20",
+   "kutipan": "PT Danon Digital Nusantara \nS -717/NB.213/2019 \n20 Desember 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Danon\" dan situs www.danon.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Danon Digital Nusantara \nS -717/NB.213/2019 \n20 Desember 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Danon Digital Nusantara \nS -717/NB.213/2019 \n20 Desember 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Danon Digital Nusantara).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Danon Digital Nusantara)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "mengembalikan tanda terdaftar (halaman OJK per 4 Mei 2021)",
+   "kutipan": "Selain itu, terdapat 8 (delapan) pembatalan tanda bukti terdaftar fintech lending karena penyelenggara tersebut mengembalikan tanda terdaftar, yaitu PT Arga Berkah Sejahtera, PT Berkah Kelola Dana, PT Danon Digital Nusantara, PT Mitra Pendanaan Mandiri, PT Amanah Karyananta Nusantara, PT Digilend Mobile Nusantara, PT Digital Yinshan Technology, dan PT Finlink Technology Indonesia.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-4-Mei-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "deskripsi_singkat",
+  "segmen",
+  "calon_pelanggan_awal",
+  "produk",
+  "layanan",
+  "wilayah",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X012_pt_danon_digital_nusantara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X012__p2_companyhouse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X012__p2_ojk_4mei2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X012__p2_putusan_ma.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X012/X012__p2_companyhouse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X012/X012__p2_companyhouse__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X012/X012__p2_ojk_4mei2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X012/X012__p2_ojk_4mei2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X012_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X012_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X012_pse.png"
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "kode": "S049",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Mapan Global Reksa",
+ "aplikasi": "Findaya",
+ "situs": "https://www.findaya.co.id",
+ "fakta": {
+  "pendapatan": {
+   "isi": "Pendapatan tahun 2025 menurut laporan keuangan audited 31 Desember 2025 (dalam ribuan rupiah): Rp2.239.857.739 ribu (sekitar Rp2,24 triliun).",
+   "kutipan": "Pendapatan 2.239.857.739",
+   "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direktur Utama: Marcella Chandra Wijayanti (surat pernyataan laporan keuangan 2025, tertanggal 19 April 2026). Direksi dan komisaris lain, serta jumlah karyawan, tidak ditemukan di berkas.",
+   "kutipan": "Marcella Chandra Wijayanti ... Jabatan Direktur Utama",
+   "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_03_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03_ocr__asli.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03_ocr__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 Findaya 94,63% pada tampilan situs arsip 20 September 2021 (angka lain 94,44% pada arsip kebijakan privasi lain). Tidak ada angka TKB90 pada situs yang diunduh terbaru.",
+   "kutipan": "Findaya TKB90: 94.63%",
+   "url": "https://web.archive.org/web/20210920180659/https://www.findaya.co.id/syarat-ketentuan/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan tahunan 2025 audited (31 Desember 2025, dalam ribuan rupiah): jumlah aset Rp1.602.660.216 ribu (sekitar Rp1,6 triliun).",
+   "kutipan": "Laporan keuangan tanggal 31 Desember 2025 ... JUMLAH ASET 1.602.660.216",
+   "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Perusahaan LPBBTI yang berizin dan diawasi OJK.",
+   "kutipan": "Teknologi Informasi (LPBBTI) yang berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK).",
+   "url": "https://web.archive.org/web/20260614191533/https://www.findaya.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Kelompok unbanked dan underbanked.",
+   "kutipan": "termasuk kelompok unbanked dan underbanked",
+   "url": "https://web.archive.org/web/20260614191533/https://www.findaya.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman tunai multiguna tanpa agunan (GoPay Pinjam).",
+   "kutipan": "GoPay Pinjam adalah layanan pinjaman tunai multiguna tanpa agunan oleh Findaya",
+   "url": "https://web.archive.org/web/20260614191533/https://www.findaya.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Menyediakan rekening penampungan berisi dana pinjaman dari pemberi pinjaman kepada peminjam.",
+   "kutipan": "Menyediakan rekening penampungan yang berisi dana pinjaman dari Pemberi Pinjaman kepada Peminjam",
+   "url": "https://web.archive.org/web/20210920180659/https://www.findaya.co.id/syarat-ketentuan/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Tersedia di aplikasi Gojek, GoPay, dan Tokopedia.",
+   "kutipan": "GoPay Pinjam tersedia di aplikasi Gojek, GoPay, dan Tokopedia.",
+   "url": "https://web.archive.org/web/20260614191533/https://www.findaya.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Layanan ditujukan untuk orang yang berdomisili di Indonesia.",
+   "kutipan": "Situs Web dan Layanan Kami ditujukan untuk orang-orang yang berdomisili di Indonesia.",
+   "url": "https://web.archive.org/web/20210920180659/https://www.findaya.co.id/syarat-ketentuan/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif: pinjaman produktif tanpa agunan untuk mitra GoFood dan GoPay.",
+   "kutipan": "layanan pinjaman produktif tanpa agunan oleh Findaya yang diberikan kepada mitra GoFood dan mitra GoPay",
+   "url": "https://web.archive.org/web/20260614191533/https://www.findaya.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Limit pinjaman GoPay Pinjam hingga Rp35.000.000 dan tenor cicilan sampai 12 bulan.",
+   "kutipan": "limit pinjaman hingga Rp 35.000.000,-, dan pilihan tenor pembayaran cicilan sampai 12 bulan",
+   "url": "https://web.archive.org/web/20260614191533/https://www.findaya.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penagihan dilakukan terhadap kewajiban pengguna kepada Findaya atau afiliasinya.",
+   "kutipan": "(c) Melakukan penagihan terhadap setiap kewajiban yang Anda miliki kepada Kami",
+   "url": "https://web.archive.org/web/20210920165225/https://www.findaya.co.id/kebijakan-privasi/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data dan informasi pribadi dilindungi dan diamankan dengan upaya terbaik.",
+   "kutipan": "Kami akan memberlakukan upaya dan langkah terbaik untuk melindungi dan mengamankan Informasi Pribadi Anda.",
+   "url": "https://web.archive.org/web/20210920165225/https://www.findaya.co.id/kebijakan-privasi/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Perusahaan didirikan pada tahun 2017; izin OJK KEP-124/D.05/2021 tanggal 23 Desember 2021; berkantor pusat di Jakarta.",
+   "kutipan": "KEP-124/D.05/2021 pada tanggal 23 Desember 2021",
+   "url": "https://www.findaya.co.id/tentang/index.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_02__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor: Pasaraya Blok M, Gedung B Lantai 5, Jl. Iskandarsyah II No. 2, Jakarta Selatan; kantor operasional Gojek di Jl. Kemang Timur No.21, Bangka, Mampang Prapatan, Jakarta Selatan 12730.",
+   "kutipan": "Pasaraya Blok M, Gedung B Lantai 5",
+   "url": "https://www.findaya.co.id/kontak/index.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_04__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Findaya menjadi bagian dari PT GoTo Gojek Tokopedia, Tbk (komposisi pemegang saham rinci tidak ada di sumber).",
+   "kutipan": "menjadi bagian dari PT GoTo Gojek Tokopedia, Tbk",
+   "url": "https://www.findaya.co.id/tentang/index.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_02__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Memiliki sertifikasi ISO 27001.",
+   "kutipan": "Findaya merupakan anggota dari Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) dan memiliki sertifikasi ISO 27001.",
+   "url": "https://www.findaya.co.id/tentang/index.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_02__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI).",
+   "kutipan": "Findaya merupakan anggota dari Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+   "url": "https://www.findaya.co.id/tentang/index.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_02__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "GoPay Pinjam tersedia di aplikasi Gojek, GoPay, dan Tokopedia; GoPay Pinjam Modal di GoFood Merchant, GoPay Merchant, dan Tokopedia (Toko Kapital).",
+   "kutipan": "GoPay Pinjam tersedia di aplikasi Gojek, GoPay, dan Tokopedia.",
+   "url": "https://www.findaya.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "GoPay Pinjam: support@findaya.co.id, telepon 1500729 (24 jam); GoPay Pinjam Modal: cs@findaya.co.id, telepon 1500171. Penyelesaian pengaduan tertulis tanpa eskalasi 24 jam, dengan eskalasi 3-10 hari kerja.",
+   "kutipan": "Telepon : 1500729...Telepon : 1500171",
+   "url": "https://www.findaya.co.id/kontak/index.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_04__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "GoPay Pinjam untuk pengguna aplikasi Gojek, GoPay, Tokopedia yang memenuhi syarat; GoPay Pinjam Modal untuk mitra GoFood dan mitra GoPay, serta Tokopedia seller terpilih (Toko Kapital).",
+   "kutipan": "GoPay Pinjam Modal adalah layanan pinjaman produktif tanpa agunan yang diberikan kepada mitra GoFood dan mitra GoPay untuk memenuhi kebutuhan usaha.",
+   "url": "https://www.findaya.co.id/keterbukaan/index.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_03__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_lengkap": {
+   "isi": "GoPay Pinjam: Rp 200.000 - Rp 35.000.000, bunga 0,1% - 0,3% per hari, tenor 2, 3, 6, dan 12 bulan. GoPay Pinjam Modal: Rp 800.000 - Rp 500.000.000, bunga 0,03% - 0.1% per hari, tenor 1 - 24 bulan.",
+   "kutipan": "Rp 200.000 - Rp 35.000.000...Rp 800.000 - Rp 500.000.000",
+   "url": "https://www.findaya.co.id/keterbukaan/index.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_03__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Laporan keuangan 2025 (ribuan Rupiah): pendapatan 2.239.857.739 (2024: 1.224.538.517); beban pokok pendapatan (811.746.104) (2024: (260.621.468)); beban umum dan administrasi (357.844.319) (2024: (96.954.942)); beban penjualan dan pemasaran (24.717.447) (2024: (30.169.564)); laba tahun berjalan 808.809.126.",
+   "kutipan": "Beban pokok pendapatan...Beban umum dan administrasi...Beban penjualan dan pemasaran",
+   "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Per 31 Desember 2025 (dan 2024): modal dasar, ditempatkan dan disetor penuh 300.000 lembar saham, nilai nominal Rp1.000 per saham, dicatat 300.000.000 (laporan dalam ribuan Rupiah).",
+   "kutipan": "ditempatkan dan disetor...penuh 300.000 lembar",
+   "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Mapan Global Reksa, izin usaha KEP-124/D.05/2021 tanggal 2021-12-23",
+   "kutipan": "PT Mapan Global Reksa\n  \n  Findaya\n  \n  KEP-124/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-12-23",
+   "kutipan": "PT Mapan Global Reksa\n  \n  Findaya\n  \n  KEP-124/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "FINDAYA (PLATFORM PINJAMAN) (findaya.co.id), status Terdaftar, terdaftar 26 Apr 2021; FINDAYA (PLATFORM PINJAMAN) (findaya.com), status Terdaftar, terdaftar 26 Apr 2021",
+   "kutipan": "FINDAYA (PLATFORM PINJAMAN) | findaya.co.id | MAPAN GLOBAL REKSA | Domestik | Terdaftar | 26 Apr 2021 | FINDAYA (PLATFORM PINJAMAN) | findaya.com | MAPAN GLOBAL REKSA | Domestik | Terdaftar | 26 Apr 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mapan Global Reksa)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S049_pt_mapan_global_reksa.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__financial_reports_index_html.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__kebijakan_privasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__kebijakan_privasi_index_html.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__paylater_faq_index_html.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__syarat_ketentuan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__syarat_ketentuan_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S049_pt_mapan_global_reksa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__financial_reports_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__kebijakan_privasi_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_01_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_03_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_05_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_06_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_07_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__paylater_faq_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_lk_2_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_lk_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_lk_3_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_riplay_4.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_riplay_4_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_riplay_5.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_riplay_5_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__syarat_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__syarat_ketentuan_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__financial_reports_index_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__financial_reports_index_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__kebijakan_privasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__kebijakan_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__kebijakan_privasi_index_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__kebijakan_privasi_index_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_01_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_01_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_02_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_05_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_05_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_06_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_06_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_07_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_07_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__paylater_faq_index_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__paylater_faq_index_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_lk_2_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_lk_2_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_lk_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_lk_3_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_lk_3_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_riplay_4__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_riplay_4_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_riplay_4_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_riplay_5__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_riplay_5_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__r3_dok_riplay_5_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__syarat_ketentuan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__syarat_ketentuan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__syarat_ketentuan_index_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__syarat_ketentuan_index_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049_pt_mapan_global_reksa__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/live_01_RIPLAY_GoPay_Pinjam_2026.PDF",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/live_02_RIPLAY_-_Gopay_Pinjam_Modal.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/live_03_Laporan_Keuangan_Tahunan_2025_Audited_PT_Mapan_Global_Reksa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/live_04_Laporan_Keuangan_Tahunan_2024_Audited_PT_Mapan_Global_Reksa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/live_05_Laporan_Keuangan_Tahunan_2023_Audited_PT_Mapan_Global_Reksa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/live_06_Laporan_Keuangan_Tahunan_2022_Audited_PT_Mapan_Global_Reksa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/live_07_Laporan_Keuangan_Tahunan_2021_Audited_PT_Mapan_Global_Reksa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/live_08_Laporan_Keuangan_Tahunan_2020_Audited_PT_Mapan_Global_Reksa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/lk_20240831_Laporan_Keuangan_Tahunan_2023_Audited_PT_Mapan_Global_Reksa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/lk_20241223_Laporan_Keuangan_Tahunan_2023_Audited_PT_Mapan_Global_Reksa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/lk_20250808_Summary_Laporan_Keuangan_Audited_2024_PT_Mapan_Global_Reksa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/riplay_20241223_RIPLAY_-_Gopay_Pinjam_Modal.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S049/riplay_20250808_RIPLAY_-_GoModal.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S049_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S049_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S049_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S049_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S049_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S049_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S049_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S049_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S049_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S049_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S049_pt_mapan_global_reksa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__financial_reports_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__kebijakan_privasi_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__paylater_faq_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__syarat_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__syarat_ketentuan_index_html.txt"
+ ]
+}

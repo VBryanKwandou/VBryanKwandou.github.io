@@ -1,0 +1,280 @@
+{
+ "kode": "A004",
+ "kelompok": "50",
+ "label": "aktif_tambahan",
+ "nama_pt": "PT Simplefi Teknologi Indonesia",
+ "aplikasi": "AwanTunai",
+ "situs": "https://awantunai.co.id/",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "AwanTunai (PT Simplefi Teknologi Indonesia) menyelenggarakan pendanaan bersama berbasis teknologi informasi yang berfokus pada ekosistem rantai pasok FMCG-Sembako (halaman Tentang Kami, arsip 25 Mei 2024).",
+   "kutipan": "AwanTunai bergerak dalam kegiatan penyelenggaraan pendanaan bersama berbasis teknologi informasi yang berfokus pada pengembangan ekosistem rantai pasok industri FMCG-Sembako.",
+   "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_tentang_kami_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Sasaran distributor dan grosir (Supplier Financing) serta warung dan toko kelontong (AwanTempo) yang membutuhkan modal kerja, dalam rangka UMKM sembako dan barang konsumsi (arsip situs 21 Sep 2026).",
+   "kutipan": "Distributor dan grosir membutuhkan modal kerja yang mudah didapat, fleksibel, dan biaya rendah untuk berkembang. ... Warung dan toko kelontong memerlukan modal kerja untuk mendapatkan berbagai stok produk guna menarik lebih banyak pelanggan.",
+   "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Warung yang berbelanja di toko grosir yang sudah bekerja sama dengan AwanTunai, sebagai pinjaman modal untuk belanja stok (halaman AwanTempo, arsip 25 Mei 2024).",
+   "kutipan": "AwanTempo adalah pinjaman modal untuk warung yang melakukan pembelanjaan di Toko Grosir yang sudah bekerja sama dengan AwanTunai",
+   "url": "https://web.archive.org/web/20240525233911/https://awantunai.co.id/en/awantempo/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_awantempo_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk AwanTempo berupa permodalan warung untuk menambah modal stok, dengan limit hingga Rp 200 juta (halaman AwanTempo, arsip 25 Mei 2024).",
+   "kutipan": "Permodalan warung sampai Rp 200 juta! ... Pakai AwanTempo untuk nambahin modal nyetok warung",
+   "url": "https://web.archive.org/web/20240525233911/https://awantunai.co.id/en/awantempo/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_awantempo_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan modal kerja berupa pembiayaan pembelian persediaan yang terintegrasi ke produk ERP AwanToko Pro dan aplikasi seluler AwanToko.",
+   "kutipan": "Kami menyediakan modal kerja dengan bermitra bersama AwanToko, pembiayaan untuk pembelian persediaan yang terintegrasi ke dalam produk ERP dan aplikasi seluler AwanToko.",
+   "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Saluran: ERP AwanToko Pro untuk pemasok atau grosir tradisional, dan aplikasi seluler AwanToko untuk toko kelontong dan warung.",
+   "kutipan": "ERP AwanToko Pro membantu mendigitalisasi operasi pemasok tradisional, sedangkan aplikasi seluler AwanToko mendukung digitalisasi toko kelontong dan warung.",
+   "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Jangkauan wilayah dinyatakan secara umum sebagai Indonesia; halaman tidak merinci provinsi atau kota.",
+   "kutipan": "AwanTunai Terus Memperluas Jangkauan Wilayah untuk Mensejahterakan UKM di Indonesia",
+   "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Pendanaan produktif: modal kerja berupa pembiayaan untuk pembelian persediaan usaha.",
+   "kutipan": "pembiayaan untuk pembelian persediaan yang terintegrasi ke dalam produk ERP",
+   "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya admin pinjaman AwanTempo sebesar 2,0% sampai 2,5% per 30 hari (halaman AwanTempo, arsip 25 Mei 2024).",
+   "kutipan": "Perhitungan biaya admin mudah dan transparan, dengan besaran 2.0% hingga 2.5% per 30 hari",
+   "url": "https://web.archive.org/web/20240525233911/https://awantunai.co.id/en/awantempo/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_awantempo_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Limit pinjaman hingga 200 juta dengan tenor 7 hari, 14 hari, dan 30 hari (AwanTempo, arsip 25 Mei 2024).",
+   "kutipan": "Kamu bisa mendapatkan limit pinjaman hingga 200 juta loh! ... Kamu bisa menggunakan tenor 7 hari, 14 hari, dan 30 hari",
+   "url": "https://web.archive.org/web/20240525233911/https://awantunai.co.id/en/awantempo/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_awantempo_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Disclaimer situs menyatakan risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana. Penagihan atau mitigasi oleh penyelenggara tidak dirinci dalam kutipan ini.",
+   "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana",
+   "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses, memperoleh, menyimpan, dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna (disclaimer situs).",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Dana dan/atau Penerima Dana) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna",
+   "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Halaman Tentang Kami memuat jajaran Direksi dan Komisaris beserta latar belakangnya; contoh: Rico memiliki pengalaman selama satu dekade di bisnis perbankan dengan paparan pada Corporate dan Consumer Banking.",
+   "kutipan": "Rico memiliki pengalaman selama satu dekade di bisnis perbankan dengan paparan pada Corporate dan Consumer Banking",
+   "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_tentang_kami_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Didirikan di Indonesia pada 2017 (PT Simplefi Teknologi Indonesia atau AwanTunai), menurut halaman Tentang Kami arsip 25 Mei 2024.",
+   "kutipan": "PT Simplefi Teknologi Indonesia atau lebih dikenal sebagai AwanTunai didirikan di Indonesia pada 2017.",
+   "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_tentang_kami_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Tokopedia Tower Ciputra World 2 Lt.37, Jl. Prof. Dr. Satrio No. Kav. 11 RT.3/RW.3, Karet Semanggi (alamat pada halaman Tentang Kami).",
+   "kutipan": "Tokopedia Tower Ciputra World 2 Lt.37 Jl. Prof. Dr. Satrio No. Kav. 11 RT.3/ RW.3, Karet Semanggi",
+   "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_tentang_kami_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: Windy Hil Pte. Ltd. dan Rama Notowidigdo (halaman Tentang Kami, arsip 25 Mei 2024).",
+   "kutipan": "Windy Hil Pte.Ltd. dan Rama Notowidigdo adalah pemegang saham perusahaan.",
+   "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_tentang_kami_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Halaman Laporan Kinerja Permodalan (arsip 21 Sep 2026) menampilkan label TOTAL AKUMULASI PENDANAAN dengan angka 3,61 T. Angka lain (1543, 569,90 M, 1,51 T, 35589, 1120) tidak terpetakan pasti dari teks arsip.",
+   "kutipan": "TOTAL AKUMULASI PENDANAAN 3,61 T",
+   "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 sebesar 99,99%, dengan TKB0 96,33%, TKB30 99,56%, dan TKB60 99,97% (arsip situs 19 Jun 2024).",
+   "kutipan": "TKB0 96.33% TKB30 99.56% TKB60 99.97% TKB90 99.99%",
+   "url": "https://web.archive.org/web/20240619083045/https://awantunai.co.id/en/supplier-financing/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240619_supplier_financing_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240619_supplier_financing_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240619_supplier_financing_en__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Situs menyediakan unduhan daftar lengkap Mitra Grosir; daftar itu sendiri tidak tersimpan di berkas ini.",
+   "kutipan": "Unduh untuk lihat daftar lengkap Mitra Grosir",
+   "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Pengaduan: layanan@awantunai.com; WhatsApp 0811-8120-0122 (halaman Tentang Kami).",
+   "kutipan": "Pengaduan: layanan@awantunai.com ... WhatsApp: 0811-8120-0122",
+   "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_tentang_kami_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Situs mencantumkan laporan keuangan per Desember 2023 dengan opini audit 2023 Wajar Tanpa Pengecualian. Angka pokok (pendapatan, laba, aset, ekuitas) tidak tercantum di halaman ini.",
+   "kutipan": "Per Desember 2023 Opini Audit 2023: Wajar Tanpa Pengecualian",
+   "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_tentang_kami_en.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Simplefi Teknologi Indonesia, izin usaha KEP-22/D.05/2020 tanggal 2020-05-27",
+   "kutipan": "PT Simplefi Teknologi Indonesia\nAwanTunai\nKEP-22/D.05/2020\n27 Mei 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2020-05-27",
+   "kutipan": "PT Simplefi Teknologi Indonesia\nAwanTunai\nKEP-22/D.05/2020\n27 Mei 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "AWANTUNAI (awantunai.co.id), status Terdaftar, terdaftar 25 Feb 2022",
+   "kutipan": "AWANTUNAI | awantunai.co.id | SIMPLEFI TEKNOLOGI INDONESIA | Domestik | Terdaftar | 25 Feb 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Simplefi Teknologi Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "pendapatan"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A004_pt_simplefi_teknologi_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_awantempo_en.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_tentang_kami_en.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240619_supplier_financing_en.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240619_supplier_financing_en.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240619_supplier_financing_en__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004_pt_simplefi_teknologi_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A004_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A004_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/A004_pse.png"
+ ]
+}

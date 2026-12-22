@@ -1,0 +1,368 @@
+{
+ "kode": "S033",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Satustop Finansial Solusi",
+ "aplikasi": "Sanders One Stop Solution",
+ "situs": "http://sanders.co.id",
+ "fakta": {
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan tahun buku 31 Desember 2022 (dengan 2021, Rupiah): modal Rp7.000.000.000; pendapatan operasional 2022 Rp16.301.338.943; laba berjalan 2022 Rp5.672.728.754 (2021: Rp242.379.297); jumlah kewajiban dan ekuitas 2022 Rp11.513.070.126.",
+   "kutipan": "Modal 17 7.000.000.000 ... Pendapatan Operasional 2i, 18 16.301.338.943 ... Laba berjalan 5.672.728.754 242.379.297 ... JUMLAH KEWAJIBAN DAN EKUITAS 11.513.070.126",
+   "url": "https://web.archive.org/web/20240714143209/https://sanders.co.id/uploads/laporan-keuangan-2021-2022.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Jembatan yang menghubungkan peminjam dan pemberi dana (Sanders).",
+   "kutipan": "PT Satustop Finansial Solusi (Sanders) stands as a trusted bridge connecting Borrowers and Lenders.",
+   "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_layanan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Payday loan untuk kebutuhan jangka pendek karyawan.",
+   "kutipan": "Payday Loan Quick Solution / Payday Loan for employees short-term needs.",
+   "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_layanan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pinjaman personal (Solusi Cermat) dengan opsi cicilan bulanan.",
+   "kutipan": "With structured monthly installment options (tenors of 3, 4, or 6 months)",
+   "url": "https://web.archive.org/web/20260810042908/https://sanders.co.id/en/produk/pinjaman-bulanan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_pinjaman_bulanan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_pinjaman_bulanan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_pinjaman_bulanan__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif (invoice financing untuk pemasok).",
+   "kutipan": "Invoice-based productive funding for suppliers",
+   "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_layanan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor personal loan 3 sampai 12 bulan.",
+   "kutipan": "3-12 Months Tenor Personal Loan",
+   "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_layanan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit atau gagal bayar sepenuhnya ditanggung pemberi dana (Lender).",
+   "kutipan": "Credit risk or default and all losses arising from or related to the borrowing and lending agreement shall be borne entirely by the Lender.",
+   "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_layanan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Catatan kredit peminjam dilaporkan berkala ke OJK dan/atau AFPI untuk Fintech Data Center.",
+   "kutipan": "Users agree that borrower credit records will be reported periodically to the Financial Services Authority and/or the Joint Funding Fintech Association (AFPI)",
+   "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_layanan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Resmi didirikan tahun 2017 sebagai PT Satustop Finansial Solusi (Sanders); terdaftar OJK 2018; izin penuh OJK KEP-40/D.05/2021 (11 Mei 2021).",
+   "kutipan": "Resmi didirikan sebagai PT Satustop Finansial Solusi (Sanders)",
+   "url": "https://sanders.co.id/id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_12.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_12.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_12__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor Pusat: Graha Pos Indonesia lantai 5 Blok C, Jl. Banda No.30, Bandung, Jawa Barat 40115.",
+   "kutipan": "Graha Pos Indonesia lantai 5 Blok C, Jl. Banda No.30, Bandung, Jawa Barat 40115",
+   "url": "https://sanders.co.id/id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_12.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_12.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_12__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 97,96% (Tingkat Keberhasilan Bayar 90 Hari) pada beranda resmi diakses 7 Des 2026; imbal hasil rata-rata 19,34% per tahun; TKP macet 2,04%.",
+   "kutipan": "TKB90 97,96%...TINGKAT KEBERHASILAN BAYAR 90 HARI",
+   "url": "https://sanders.co.id/id",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_01__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Tersertifikasi ISO 27001; terdaftar PSE Komdigi No. 00728/DJAI.PSE/04/2018.",
+   "kutipan": "Tersertifikasi ISO 27001",
+   "url": "https://sanders.co.id/id",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_01__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI, No. Anggota ID 0056/REG/AFPI/2018.",
+   "kutipan": "ID 0056/REG/AFPI/2018",
+   "url": "https://sanders.co.id/id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_12.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_12.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_12__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email cs@sanders.co.id; Office (022) 30039900; Call Center 081113601194; WA/SMS 082118071816.",
+   "kutipan": "Email cs@sanders.co.id Office (022) 30039900 Call Center 081113601194 WA / SMS 082118071816",
+   "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_layanan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Payday Loan: masa kerja khusus >4 bulan untuk pemilik KTP Bandung, Cimahi, Garut, Sumedang; kantor pusat di Bandung.",
+   "kutipan": "(KTP Bandung, Cimahi, Garut, Sumedang)",
+   "url": "https://sanders.co.id/id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_10.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_10.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_10__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_lengkap": {
+   "isi": "RIPLAY: Invoice Financing limit maksimum Rp 5.000.000.000, jangka waktu maksimum 180 hari; Payday Loan tenor 14 hari, 30 hari, maksimal 60 hari, pengajuan Rp 1.000.000 - Rp 3.000.000; Personal Loan tenor 3, 4, 6, 9, 12, 15, 24, 36 bulan (Nabati PMA RKI).",
+   "kutipan": "maksimum Rp 5.000.000.000...maksimum 180 hari...14 hari, 30 hari, maksimal 60 hari",
+   "url": "https://sanders.co.id/id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_10.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_10.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_10__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Komisaris: Syahrial Aziz, SH, M.M. (mantan pengawas Bank Indonesia dan Direktur/Pemeriksa Eksekutif Senior OJK).",
+   "kutipan": "Syahrial Aziz, SH, M.M. menjabat sebagai Komisaris PT Satustop Finansial Solusi (Sanders).",
+   "url": "https://sanders.co.id/id/tentang-kami/manajemen",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_14.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_14.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_14__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Neraca 31 Desember 2022 (dan 2021): Modal (Catatan 17) Rp 7.000.000.000.",
+   "kutipan": "KEWAJIBAN DAN EKUITAS...Modal...Laba di tahan",
+   "url": "https://web.archive.org/web/20240714143209/https://sanders.co.id/uploads/laporan-keuangan-2021-2022.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Laporan keuangan 2020 (jutaan Rupiah): Pendapatan Operasional 1.850; Beban Operasional (3.913); rugi operasional (2.063); rugi komprehensif (2.050). Laporan 2021-2022 hanya tersedia sampai neraca (rincian beban tidak terbaca).",
+   "kutipan": "Beban Operasional...Pendapatan Operasional",
+   "url": "https://web.archive.org/web/20211127090626/https://sanders.co.id/uploads/laporan-keuangan-2019-2020.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__r3_dok_lk_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_3__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Produk payday loan untuk kebutuhan jangka pendek karyawan dan invoice financing untuk pemasok.",
+   "kutipan": "Payday Loan Quick Solution / Payday Loan for employees short-term needs. Personal Loan Smart Solution / Personal Loan with flexible tenor. Invoice Financing Invoice-based productive funding for suppliers",
+   "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_layanan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Ekosistem pendanaan yang menghubungkan perusahaan, mitra bisnis, karyawan, dan pemberi dana.",
+   "kutipan": "Building a funding ecosystem that connects companies, business partners, employees, and lenders.",
+   "url": "https://web.archive.org/web/20260810040107/https://sanders.co.id/en/produk-layanan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_layanan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Satustop Finansial Solusi, izin usaha KEP-40/D.05/2021 tanggal 2021-05-11",
+   "kutipan": "PT Satustop Finansial Solusi\nSanders One Stop \nSolution\nKEP-40/D.05/2021\n11 Mei 2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-05-11",
+   "kutipan": "PT Satustop Finansial Solusi\nSanders One Stop \nSolution\nKEP-40/D.05/2021\n11 Mei 2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Sanders One Stop Solution\" dan situs http://sanders.co.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Satustop Finansial Solusi\nSanders One Stop \nSolution\nKEP-40/D.05/2021\n11 Mei 2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "SANDERS ONE STOP SOLUTION (sanders.co.id), status Dicabut Mandiri, terdaftar 07 May 2021; sanders (sanders.co.id), status Terdaftar, terdaftar 08 Dec 2025",
+   "kutipan": "SANDERS ONE STOP SOLUTION | sanders.co.id | SATUSTOP FINANSIAL SOLUSI | Domestik | Dicabut Mandiri | 07 May 2021 | sanders | sanders.co.id | SATUSTOP FINANSIAL SOLUSI | Domestik | Terdaftar | 08 Dec 2025",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Satustop Finansial Solusi)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "pendapatan"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S033_pt_satustop_finansial_solusi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__en_produk_layanan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__en_produk_pinjaman_bulanan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__en_produk_pinjaman_harian.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__id_edukasi_cara_memilih_pendanaan_sesuai_profil_ri.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S033_pt_satustop_finansial_solusi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_layanan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_pinjaman_bulanan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__en_produk_pinjaman_harian.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__id_edukasi_cara_memilih_pendanaan_sesuai_profil_ri.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_12.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_13.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_14.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_15.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__r3_dok_lk_1_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__r3_dok_lk_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_layanan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_pinjaman_bulanan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_pinjaman_bulanan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_pinjaman_harian.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__en_produk_pinjaman_harian__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__id_edukasi_cara_memilih_pendanaan_sesuai_profil_ri.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__id_edukasi_cara_memilih_pendanaan_sesuai_profil_ri__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_12.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_12__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_13.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_13__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_14.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_14__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_15.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_15__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_1_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_1_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S033/lk_20211127_laporan-keuangan-2019-2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S033/lk_20220706_laporan-keuangan-2020-2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S033/lk_20240714_laporan-keuangan-2021-2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S033_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S033_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S033_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S033_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S033_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S033_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S033_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S033_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S033_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S033_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S033_pt_satustop_finansial_solusi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__en_produk_layanan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__en_produk_pinjaman_bulanan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__en_produk_pinjaman_harian.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__id_edukasi_cara_memilih_pendanaan_sesuai_profil_ri.txt"
+ ]
+}

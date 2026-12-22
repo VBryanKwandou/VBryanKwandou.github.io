@@ -1,0 +1,422 @@
+{
+ "kode": "S059",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Qazwa Mitra Hasanah",
+ "aplikasi": "qazwa",
+ "situs": "qazwa.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Catatan laporan keuangan 31 Desember 2021 mencantumkan Direktur Utama Dikry Paren dan Komisaris Utama Fardhi Taqin.",
+   "kutipan": "Direktur Utama : Dikry Paren ... Komisaris Utama : Fardhi Taqin",
+   "url": "https://web.archive.org/web/20240605214913/https://qazwa.id/documents/FS_PT_Qazwa_2021_Audited_Final.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "akta_pendirian": {
+   "isi": "PT Qazwa Mitra Hasanah didirikan berdasarkan Akta No. 12 tanggal 16 Maret 2018 di hadapan Notaris Syofilawati, S.H. di Bekasi; disahkan dengan AHU 0014671.AH.01.01 Tahun 2018 (catatan laporan keuangan 31 Desember 2021).",
+   "kutipan": "didirikan berdasarkan Akta No. 12 Tanggal 16 Maret 2018 yang dibuat dihadapan Syofilawati S.H., notaris di Bekasi",
+   "url": "https://web.archive.org/web/20240605214913/https://qazwa.id/documents/FS_PT_Qazwa_2021_Audited_Final.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan tahun buku 2021 (31 Desember 2021), angka kolom pertama: jumlah aset Rp1.312.531.072.",
+   "kutipan": "JUMLAH ASET 1.312.531.072",
+   "url": "https://web.archive.org/web/20240605214913/https://qazwa.id/documents/FS_PT_Qazwa_2021_Audited_Final.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "PT Qazwa Mitra Hasanah didirikan berdasarkan Akta No. 12 tanggal 16 Maret 2018 (catatan atas laporan keuangan audited, arsip Wayback 2024).",
+   "kutipan": "didirikan berdasarkan Akta No. 12 Tanggal 16 Maret 2018",
+   "url": "https://web.archive.org/web/20240605214913/https://qazwa.id/documents/FS_PT_Qazwa_2021_Audited_Final.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Qazwa adalah perusahaan P2P lending berlisensi OJK yang berorientasi pada prinsip syariah.",
+   "kutipan": "Qazwa adalah perusahaan P2P Lending yang mendapatkan lisensi dari OJK dan berorientasi pada prinsip-prinsip syariah.",
+   "url": "https://web.archive.org/web/20230324190706/https://qazwa.id/apa-itu-p2p-lending/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__tambahan_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_2.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_2__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pendanaan diberikan ke proyek properti atau UMKM yang sedang penggalangan dana.",
+   "kutipan": "Pendanaan (Memberikan pendanaan ke proyek properti atau UMKM yang sedang dilakukan penggalangan dana",
+   "url": "https://web.archive.org/web/20230324195906/https://qazwa.id/faq/apa-saja-produk-qazwa/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__faq_apa_saja_produk_qazwa.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_apa_saja_produk_qazwa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_apa_saja_produk_qazwa__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon pengguna berupa individu atau badan usaha, baik sebagai peminjam maupun pemberi pinjaman.",
+   "kutipan": "memungkinkan individu atau badan usaha untuk meminjam atau memberikan pinjaman uang secara langsung satu sama lain tanpa perlu perantara seperti bank.",
+   "url": "https://web.archive.org/web/20230324190706/https://qazwa.id/apa-itu-p2p-lending/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__tambahan_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_2.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_2__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pembiayaan usaha produktif, seperti UMKM atau properti, dengan jaminan collateral asset.",
+   "kutipan": "Pembiayaan Usaha Produktif, seperti UMKM atau Properti dengan jaminan atau collateral asset",
+   "url": "https://web.archive.org/web/20230324195906/https://qazwa.id/faq/apa-saja-produk-qazwa/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__faq_apa_saja_produk_qazwa.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_apa_saja_produk_qazwa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_apa_saja_produk_qazwa__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Layanan diakses melalui web.",
+   "kutipan": "Akses Melalui Web",
+   "url": "https://web.archive.org/web/20230324195906/https://qazwa.id/faq/apa-saja-produk-qazwa/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__faq_apa_saja_produk_qazwa.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_apa_saja_produk_qazwa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_apa_saja_produk_qazwa__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Terdaftar sebagai jenis usaha syariah.",
+   "kutipan": "Jenis usaha: syariah",
+   "url": "https://web.archive.org/web/20251203060318/https://www.qazwa.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059_pt_qazwa_mitra_hasanah.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059_pt_qazwa_mitra_hasanah__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Pendanaan hanya diberikan kepada borrower yang lolos mitigasi risiko yang sangat ketat oleh ahli.",
+   "kutipan": "pendanaan akan diberikan kepada borrower yang sudah melewati mitigasi resiko kami yang sangat ketat oleh ahli yang berkomitmen pada prinsip-prinsip syariah dan bebas dari riba.",
+   "url": "https://web.archive.org/web/20230324192402/https://qazwa.id/bagaimana-presentase-bagi-hasil-qazwa/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_1__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pembiayaan usaha produktif (UMKM atau properti) dengan jaminan.",
+   "kutipan": "Pembiayaan Usaha Produktif, seperti UMKM atau Properti dengan jaminan atau collateral asset",
+   "url": "https://web.archive.org/web/20230324195906/https://qazwa.id/faq/apa-saja-produk-qazwa/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__faq_apa_saja_produk_qazwa.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_apa_saja_produk_qazwa.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_apa_saja_produk_qazwa__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Kantor operasional dan pengaduan berada di Jakarta Selatan.",
+   "kutipan": "South Quarter Tower A, Jl. R.A. Kartini No.Kav. 8, RT.10/RW.4, Cilandak Bar., Kec. Cilandak, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12430",
+   "url": "https://web.archive.org/web/20251203060318/https://www.qazwa.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059_pt_qazwa_mitra_hasanah.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059_pt_qazwa_mitra_hasanah__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Contoh ilustrasi pendanaan Rp 100 juta dengan tenor 6 bulan.",
+   "kutipan": "Misalnya, jika kamu menginvestasikan Rp 100 juta dengan tenor 6 bulan, kamu bisa memperoleh imbal hasil sebesar Rp 9 juta.",
+   "url": "https://web.archive.org/web/20230324192402/https://qazwa.id/bagaimana-presentase-bagi-hasil-qazwa/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_1__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Perusahaan menyatakan data pengguna aman, sudah berizin dan diawasi OJK serta bersertifikasi internasional.",
+   "kutipan": "Lebih tenang karena data Anda aman, sudah berizin dan diawasi OJK dan bersertifikasi internasional.",
+   "url": "https://web.archive.org/web/20251203060318/https://www.qazwa.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059_pt_qazwa_mitra_hasanah.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059_pt_qazwa_mitra_hasanah__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Pendapatan platform dari penerima pendanaan: biaya platform (ujrah) 1,2% (tenor 1 bulan) sampai 5,6% (tenor 5 bulan atau lebih) dari nominal pendanaan, dibayar di muka per pencairan, ditambah biaya notaris estimasi Rp 1.000.000 untuk pendanaan pertama; pemberi dana memperoleh estimasi imbal hasil 18% p.a.",
+   "kutipan": "1,2% untuk tenor 1 bulan setelah pajak ... 5,6% untuk tenor 5 bulan atau lebih setelah pajak ... Biaya Platform = nominal pendanaan x persentase platform fee",
+   "url": "https://qazwa.id/documents/Ringkasan%20Informasi%20Produk%20dan%20Layanan%20Umum%20(RIPLAY)%20ver1%20-%20PT%20QMH.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_01__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Laporan audit tahun buku 2025 (2024): pendapatan usaha Rp4.520.409.013 (Rp14.857.011.020); beban pengembangan produk dan teknologi Rp388.514.775 (Rp270.299.465); beban administrasi dan umum Rp5.414.718.714 (Rp6.037.993.721); beban pemasaran Rp58.949.188 (Rp554.506.126); laba usaha Rp(1.341.773.664) (Rp7.994.211.708).",
+   "kutipan": "Beban pengembangan produk dan teknologi ... (388.514.775) ... (5.414.718.714) ... (58.949.188)",
+   "url": "https://qazwa.id/documents/LAI_PT_Qazwa_Mitra_Hasanah_GA_2025.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_07__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direktur Utama Dikry Paren; Komisaris Utama Fardhi Taqin; Komisaris Zulhanief Matsani; Dewan Pengawas Syariah Hendro Wibowo dan Miftahul Huda.",
+   "kutipan": "Fardhi Taqin ... Komisaris Utama ... Zulhanief Matsani ... Dikry Paren ... Direktur Utama ... Hendro Wibowo ... Dewan Pengawas Syariah ... Miftahul Huda",
+   "url": "https://qazwa.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_02__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal saham Rp9.834.200.000 per 31 Desember 2025 (sama dengan 2024; modal belum diaktakan nihil), dari laporan audit tahun buku 2025.",
+   "kutipan": "Saldo 31 Desember 2025 ... 9.834.200.000 ... JUMLAH EKUITAS",
+   "url": "https://qazwa.id/documents/LAI_PT_Qazwa_Mitra_Hasanah_GA_2025.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_07__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor operasional dan pengaduan: South Quarter Tower A, Jl. R.A. Kartini No.Kav. 8, Cilandak Barat, Cilandak, Jakarta Selatan 12430.",
+   "kutipan": "South Quarter Tower A, Jl. R.A. Kartini No.Kav. 8, RT.10/RW.4, Cilandak Bar., Kec. Cilandak, Kota Jakarta Selatan",
+   "url": "https://qazwa.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_01__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "PT Indo Mitra Hasanah 95,93%, PT Tekno Mitra Hasanah 2,54%, PT Karya Tumbuh Berkah 1,53%.",
+   "kutipan": "PT Indo Mitra Hasanah 95,93% ... PT Tekno Mitra Hasanah 2,54% ... PT Karya Tumbuh Berkah 1,53%",
+   "url": "https://qazwa.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_02__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Situs 7 Des 2026: 1.776 pemberi dana memproduktifkan dana (704 tahun berjalan), 257 bisnis menerima pendanaan (46 tahun berjalan), Rp 545.3M disalurkan sebagai disbursement (Rp 107M tahun berjalan), outstanding Rp 15.6M.",
+   "kutipan": "Telah Disalurkan Sebagai Disbursement ... Rp 545.3M ... Bisnis Telah Menerima Pendanaan",
+   "url": "https://qazwa.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_01__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 95.44% (situs, 7 Des 2026); tingkat 'Lancar' 87.46%.",
+   "kutipan": "Dengan TKB90 95.44%",
+   "url": "https://qazwa.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Customer Support 0821-4000-5200, email cs@qazwa.id; kantor operasional dan pengaduan di South Quarter Tower A Jakarta Selatan.",
+   "kutipan": "Suarakan kritik, saran dan keluhan Anda melalui Customer Support kami :",
+   "url": "https://qazwa.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_02__teks.pdf"
+   ]
+  },
+  "wilayah_sosialisasi": {
+   "isi": "Sosialisasi di Jakarta, Depok, Surabaya, Jogjakarta, Aceh, Sumatra Barat, Sumatra Utara, Riau, Palembang, Kalimantan Selatan, Sulawesi Selatan.",
+   "kutipan": "Luar Pulau Jawa: Aceh, Sumatra Barat, Sumatra Utara, Riau, Palembang, Kalimantan Selatan, Sulawesi Selatan",
+   "url": "https://qazwa.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_02__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Qazwa Mitra Hasanah, izin usaha KEP-80/D.05/2021 tanggal 2021-08-24",
+   "kutipan": "PT Qazwa Mitra Hasanah\n  \n  qazwa.id\n  \n  KEP-80/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-08-24",
+   "kutipan": "PT Qazwa Mitra Hasanah\n  \n  qazwa.id\n  \n  KEP-80/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "QAZWA FINTECH P2P LENDING SYARIAH (qazwa.co.id), status Terdaftar, terdaftar 20 Jul 2022; QAZWA.ID (qazwa.id), status Terdaftar, terdaftar 18 Jul 2022",
+   "kutipan": "QAZWA FINTECH P2P LENDING SYARIAH | qazwa.co.id | QAZWA MITRA HASANAH | Domestik | Terdaftar | 20 Jul 2022 | QAZWA.ID | qazwa.id | QAZWA MITRA HASANAH | Domestik | Terdaftar | 18 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Qazwa Mitra Hasanah)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S059_pt_qazwa_mitra_hasanah.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__faq_apa_saja_produk_qazwa.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__faq_bagaimana_cara_saya_menghapus_akun.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__faq_cara_topup_saldo_dari_bank_lain.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__faq_category_pendanaan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__tambahan_1.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__tambahan_2.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S059_pt_qazwa_mitra_hasanah.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__faq_apa_saja_produk_qazwa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__faq_bagaimana_cara_saya_menghapus_akun.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__faq_cara_topup_saldo_dari_bank_lain.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__faq_category_pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_03_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_05_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__live_pdf_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__r3_dok_lk_1_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__r3_dok_lk_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__r3_dok_lk_3_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S059__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_apa_saja_produk_qazwa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_apa_saja_produk_qazwa__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_bagaimana_cara_saya_menghapus_akun.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_bagaimana_cara_saya_menghapus_akun__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_cara_topup_saldo_dari_bank_lain.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_cara_topup_saldo_dari_bank_lain__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_category_pendanaan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__faq_category_pendanaan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_02_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_03_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_03_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_05_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_05_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__live_pdf_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_1_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_1_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_3_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__r3_dok_lk_3_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059__tambahan_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059_pt_qazwa_mitra_hasanah.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S059/S059_pt_qazwa_mitra_hasanah__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S059/live_01_Ringkasan_Informasi_Produk_dan_Layanan_Umum_RIPLAY_ver1_-_PT_QMH.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S059/live_02_Laporan_Audit_Final_PT_Qazwa_Tahun_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S059/live_03_FS_PT_Qazwa_2021_Audited_Final.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S059/live_04_LAI_PT_Qazwa_Mitra_Hasanah_2022_230429_165744.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S059/live_05_LAI_PT_Qazwa_Mitra_Hasanah_GA_2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S059/live_06_LAI_PT_Qazwa_Mitra_Hasanah_GA_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S059/live_07_LAI_PT_Qazwa_Mitra_Hasanah_GA_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S059/lk_20220702_Laporan_Audit_PT_Qazwa_Tahun_2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S059/lk_20240605_FS_PT_Qazwa_2021_Audited_Final.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S059/lk_20240606_Laporan_Audit_Final_PT_Qazwa_Tahun_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S059_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S059_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S059_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S059_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S059_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S059_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S059_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S059_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S059_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S059_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S059_pt_qazwa_mitra_hasanah.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__faq_apa_saja_produk_qazwa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__faq_bagaimana_cara_saya_menghapus_akun.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__faq_cara_topup_saldo_dari_bank_lain.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__faq_category_pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S059__tambahan_3.txt"
+ ]
+}

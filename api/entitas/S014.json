@@ -1,0 +1,362 @@
+{
+ "kode": "S014",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Mitrausaha Indonesia Grup",
+ "aplikasi": "Modalku",
+ "situs": "https://modalku.co.id/",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Kami (diakses 19 Desember 2026) mencantumkan Arthur Adisusanto sebagai Direktur Utama, Yuddi Yustian sebagai Direktur, dan Steven Gunawan sebagai Komisaris.",
+   "kutipan": "Arthur Adisusanto Direktur Utama ... Steven Gunawan Komisaris",
+   "url": "https://modalku.co.id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_10.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Ketentuan Modalku (diakses 19 Des 2026): penerima dana wajib membayar setiap biaya terkait fasilitas pendanaan, termasuk biaya awal dan biaya fasilitas, sesuai perjanjian. Besaran biaya tidak tercantum di sumber.",
+   "kutipan": "untuk membayar setiap biaya terkait dengan fasilitas Pendanaan, termasuk biaya awal, biaya fasilitas",
+   "url": "https://modalku.co.id/terms-of-service",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_13.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_13.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_13__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Beranda Modalku (diakses 19 Des 2026): TKB90 97,09%, dengan TKB60 93,02% dan TKB30 91,45%.",
+   "kutipan": "TKB60 93,02% TKB90 97,09%",
+   "url": "https://modalku.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Modalku (PT Mitrausaha Indonesia Grup) menjalankan layanan pinjam meminjam uang berbasis teknologi informasi.",
+   "kutipan": "Modalku adalah PT Mitrausaha Indonesia Grup yang menjalankan kegiatan usaha layanan pinjam meminjam uang berbasis teknologi informasi",
+   "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pelaku usaha online yang berjualan barang dagangan (bukan jasa) dan terdaftar sebagai penjual pada platform e-commerce.",
+   "kutipan": "yang terdaftar sebagai penjual pada platform e-commerce online",
+   "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon peminjam di wilayah Jabodetabek, Bandung, dan Surabaya.",
+   "kutipan": "Calon peminjam berada di wilayah Jabodetabek, Bandung, Surabaya.",
+   "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Fasilitas Modal Kawan Mikro: dana tunai sebagai modal tambahan kebutuhan usaha peminjam.",
+   "kutipan": "Fasilitas Modal Kawan Mikro adalah penyediaan pinjaman berbentuk sejumlah dana tunai yang dicairkan oleh Pemberi Pinjaman yang dapat dimanfaatkan sebagai modal tambahan dalam kebutuhan usaha Peminjam.",
+   "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pembiayaan multiguna dengan angsuran tetap untuk mendukung permodalan usaha.",
+   "kutipan": "Mendukung kebutuhan permodalan usaha dengan pembiayaan multiguna dengan angsuran tetap.",
+   "url": "https://web.archive.org/web/20260808154400/https://modalku.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014_pt_mitrausaha_indonesia_grup.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014_pt_mitrausaha_indonesia_grup__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Situs www.modalku.co.id dan formulir pinjaman di landing page.",
+   "kutipan": "melalui situs www.modalku.co.id berikut setiap bentuk aplikasi daripadanya",
+   "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Jabodetabek, Bandung, dan Surabaya.",
+   "kutipan": "Calon peminjam berada di wilayah Jabodetabek, Bandung, Surabaya.",
+   "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif (UMKM): pinjaman sebagai modal tambahan kebutuhan usaha.",
+   "kutipan": "dapat dimanfaatkan sebagai modal tambahan dalam kebutuhan usaha Peminjam.",
+   "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga pinjaman dengan suku bunga kompetitif dan terjangkau.",
+   "kutipan": "Suku bunga kompetitif dan terjangkau",
+   "url": "https://web.archive.org/web/20230328213320/https://modalku.co.id/borrow/sme-loan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_sme_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_sme_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_sme_loan__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Pendanaan hingga Rp 2 miliar dengan tenor fleksibel sampai 90 hari sesuai tenor invoice.",
+   "kutipan": "Nominal pendanaan hingga Rp 2 miliar\nTenor fleksibel hingga 90 hari sesuai tenor invoice",
+   "url": "https://web.archive.org/web/20230328213320/https://modalku.co.id/borrow/sme-loan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_sme_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_sme_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_sme_loan__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Asesmen, penilaian, dan verifikasi permohonan dilakukan maksimal 3x24 jam hari kerja setelah dokumen lengkap diterima.",
+   "kutipan": "Proses asesmen, penilaian dan verifikasi permohonan Modal Kawan Mikro Peminjam, akan dilakukan dalam jangka waktu maksimal 3x24 jam hari kerja setelah dokumen lengkap diterima oleh Modalku.",
+   "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Calon peminjam menyetujui pemanfaatan, penyimpanan, pengelolaan, dan penerusan data mereka oleh Modalku.",
+   "kutipan": "Calon Peminjam dan/atau Peminjam menyetujui setiap pemanfaatan, penyimpanan, pengelolaan dan penerusan data dan informasi Calon Peminjam",
+   "url": "https://web.archive.org/web/20210413152855/https://modalku.co.id/borrow/e-commerce-loan/ketentuan-produk",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direktur Utama Arthur Adisusanto, Direktur Yuddi Yustian, Komisaris Steven Gunawan (situs resmi 7 Des 2026). Kantor di Jakarta dan Surabaya.",
+   "kutipan": "Arthur Adisusanto ... Direktur Utama ... Yuddi Yustian ... Steven Gunawan",
+   "url": "https://modalku.co.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_10.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Modalku hadir di Indonesia sejak 2016 (Singapura sejak 2015, Malaysia 2017, Thailand 2020, Vietnam 2022).",
+   "kutipan": "Lebih dari 9 tahun beroperasi di Indonesia",
+   "url": "https://modalku.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Jakarta: Unifam Tower Lt. 6, Perkantoran Sunrise Garden, Jl. Panjang Blok A3 No 1-7, Jakarta Barat 11520; Surabaya: VieLoft Ciputra World Surabaya Lt.23 Unit 2310, Jl. Mayjend Sungkono 89.",
+   "kutipan": "Unifam Tower Lt. 6, Perkantoran Sunrise Garden, Jl. Panjang Blok A3 No 1-7, Kota Adm. Jakarta Barat",
+   "url": "https://modalku.co.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_10.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Funding Asia Group, Pte. Ltd (Singapura, holding) dan PT Modalku Indonesia Makmur.",
+   "kutipan": "PT Modalku Indonesia Makmur diatur berdasarkan hukum Negara Republik Indonesia",
+   "url": "https://modalku.co.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_10.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Situs 7 Des 2026: nilai pendanaan tersalurkan sejak berdiri Rp9,59 triliun; tahun berjalan Rp393,22 miliar; penerima dana sejak berdiri 74.796 (tahun berjalan 446, aktif 176); pemberi dana sejak berdiri 7.266 (tahun berjalan 369, aktif 49).",
+   "kutipan": "Nilai Pendanaan Tersalurkan ... Rp9,59 triliun ... Jumlah Penerima Dana ... 74.796",
+   "url": "https://modalku.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Bank mitra penyedia rekening virtual dan RDL (nama bank tidak disebut); perusahaan asuransi yang bekerja sama untuk pendanaan yang ditanggung asuransi.",
+   "kutipan": "klaim dengan asuransi yang bekerja sama dengan Modalku sehubungan dengan pendanaan yang ditanggung oleh asuransi",
+   "url": "https://modalku.co.id/terms-of-service",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_13.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_13.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_13__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Live chat di website/aplikasi; email layanan@modalku.co.id atau info@modalku.co.id; respon aduan paling lambat 3 hari; penagihan: collection-id@modalku.co.id.",
+   "kutipan": "Live Chat via Website atau Aplikasi modalku ... layanan@modalku.co.id ... info@modalku.co.id",
+   "url": "https://modalku.co.id/complaint-handling",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_15.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_15.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_15__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Mitrausaha Indonesia Grup, izin usaha KEP-81/D.05/2019 tanggal 2019-09-30",
+   "kutipan": "PT Mitrausaha Indonesia Grup\nModalku\nKEP-81/D.05/2019\n30 September 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-09-30",
+   "kutipan": "PT Mitrausaha Indonesia Grup\nModalku\nKEP-81/D.05/2019\n30 September 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "MODALKU (modalku.co.id), status Terdaftar, terdaftar 24 Feb 2022; MODALKU FOR LENDERS APPS (-), status Dicabut Mandiri, terdaftar 14 Jul 2022",
+   "kutipan": "MODALKU | modalku.co.id | MITRAUSAHA INDONESIA GRUP | Domestik | Terdaftar | 24 Feb 2022 | MODALKU FOR LENDERS APPS | - | MITRAUSAHA INDONESIA GRUP | Domestik | Dicabut Mandiri | 14 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mitrausaha Indonesia Grup)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S014_pt_mitrausaha_indonesia_grup.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__borrow_sme_loan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__e_commerce_loan_ketentuan_produk.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S014_pt_mitrausaha_indonesia_grup.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__borrow_sme_loan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__e_commerce_loan_ketentuan_produk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_12.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_13.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_14.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_15.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_sme_loan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_sme_loan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__e_commerce_loan_ketentuan_produk.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__e_commerce_loan_ketentuan_produk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_12.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_12__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_13.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_13__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_14.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_14__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_15.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_15__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014_pt_mitrausaha_indonesia_grup.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014_pt_mitrausaha_indonesia_grup__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S014_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S014_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S014_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S014_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S014_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S014_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S014_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S014_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S014_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S014_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S014_pt_mitrausaha_indonesia_grup.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__borrow_sme_loan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__e_commerce_loan_ketentuan_produk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.txt"
+ ]
+}

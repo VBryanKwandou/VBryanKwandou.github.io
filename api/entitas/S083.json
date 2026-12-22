@@ -1,0 +1,311 @@
+{
+ "kode": "S083",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Doeku Peduli Indonesia",
+ "aplikasi": "KreditOK",
+ "situs": "kreditok.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Direksi: Xie Jiarui (Presient Director, tertulis demikian di situs) dan Martwita Hardi (Director). Dewan Komisaris: Imelda Sari Dewi (Presient Commissioner) dan Edwin Hosan (Commissioner). Halaman About tanpa tanggal data; diakses 2026.",
+   "kutipan": "Direksi\nXie Jiarui\nPresient Director\nDireksi\nMartwita Hardi\nDirector\nDewan Komisaris\nImelda Sari Dewi\nPresient Commissioner\nDewan Komisaris\nEdwin Hosan\nCommissioner",
+   "url": "https://kreditok.id/about/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_03__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Manfaat ekonomi yang dibebankan maksimal 0,3% flat per hari meliputi bunga dan biaya lain selain denda keterlambatan.",
+   "kutipan": "Manfaat ekonomi yang dibebankan maksimal 0.3% flat per hari meliputi bunga dan biaya lain selain denda keterlambatan",
+   "url": "https://vidno.kreditok.id/pub/protocol?name=productAndServiceInformation",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "KreditOK mengusung filosofi melindungi kesehatan kredit nasabah.",
+   "kutipan": "Melindungi kesehatan kredit nasabah adalah filosofi KreditOK",
+   "url": "https://web.archive.org/web/20260906203550/https://kreditok.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083_pt_doeku_peduli_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083_pt_doeku_peduli_indonesia__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penilaian kredit memakai analisis data besar dan rekomendasi berbasis perilaku risiko untuk mempercepat persetujuan pengajuan.",
+   "kutipan": "Setelah analisa data, rekomendasi akurat dibuat berdasarkan perilaku risiko, mempercepat proses persetujuan pengajuan berdasarkan risk-taking behavior nasabah.",
+   "url": "https://web.archive.org/web/20260906203550/https://kreditok.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083_pt_doeku_peduli_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083_pt_doeku_peduli_indonesia__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Rules engine KreditOK menyatakan tidak ada informasi nasabah yang diperoleh pihak ketiga.",
+   "kutipan": "Tingkat keamanan tinggi, di mana tidak ada informasi nasabah yang akan diperoleh oleh pihak ketiga.",
+   "url": "https://web.archive.org/web/20260906203550/https://kreditok.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083_pt_doeku_peduli_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083_pt_doeku_peduli_indonesia__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Individu (konsumen) untuk kebutuhan produktif maupun konsumtif; Google Play menyebut dana darurat, modal usaha UMKM, pendidikan, medis, renovasi.",
+   "kutipan": "KreditOK dapat dimanfaatkan oleh pengguna untuk pemenuhan berbagai kebutuhan, baik kebutuhan produktif maupun konsumtif",
+   "url": "https://vidno.kreditok.id/pub/protocol?name=productAndServiceInformation",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "WNI usia 18-60 tahun (60 pada saat jatuh tempo), memiliki KTP berlaku, akun bank sesuai KTP, berdomisili di Indonesia.",
+   "kutipan": "2. Usia diantara 18-60 tahun (*60 tahun pada saat jatuh tempo pinjaman).",
+   "url": "https://vidno.kreditok.id/pub/protocol?name=productAndServiceInformation",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "KreditOK: pinjaman dana tunai tanpa agunan dalam Rupiah.",
+   "kutipan": "Tipe Produk: Pinjaman dana tunai tanpa agunan",
+   "url": "https://vidno.kreditok.id/pub/protocol?name=productAndServiceInformation",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Aplikasi layanan pendanaan berbasis teknologi informasi tanpa agunan melalui aplikasi seluler; pengajuan, persetujuan, tanda tangan perjanjian, pencairan ke rekening.",
+   "kutipan": "KreditOK adalah aplikasi penyedia layanan pendanaan berbasis teknologi informasi tanpa agunan melalui aplikasi perangkat selular",
+   "url": "https://vidno.kreditok.id/pub/protocol?name=productAndServiceInformation",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Pengguna berdomisili di Indonesia.",
+   "kutipan": "5. Berdomisili di Indonesia.",
+   "url": "https://vidno.kreditok.id/pub/protocol?name=productAndServiceInformation",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Biaya dalam pinjaman: biaya jasa pemberi dana, jasa layanan, jasa pembayaran (masuk ke bunga dan manfaat ekonomi) dan denda keterlambatan; manfaat ekonomi maksimal 0.3% flat per hari; denda maksimal 0.3% per hari dan tidak melebihi 100% pokok.",
+   "kutipan": "Manfaat ekonomi yang dibebankan maksimal 0.3% flat per hari meliputi bunga dan biaya lain selain denda keterlambatan, tanda tangan elektronik, bea meterai, dan pajak.",
+   "url": "https://vidno.kreditok.id/pub/protocol?name=productAndServiceInformation",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Plafon Rp 300.000 hingga Rp 5.000.000; tenor 2, 3, 6 hingga 12 bulan (RIPLAY). Google Play (arsip Agu 2026): Rp 300.000 - Rp 80.000.000, tenor 91-360 hari, maks APR 36% per tahun.",
+   "kutipan": "Nominal batas pinjaman tersedia mulai dari Rp 300.000,- hingga Rp 5.000.000,-",
+   "url": "https://vidno.kreditok.id/pub/protocol?name=productAndServiceInformation",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direksi: Xie Jiarui (Presiden Direktur), Martwita Hardi (Direktur); Dewan Komisaris: Imelda Sari Dewi (Presiden Komisaris), Edwin Hosan (Komisaris).",
+   "kutipan": "Xie Jiarui ... Martwita Hardi ... Imelda Sari Dewi ... Edwin Hosan",
+   "url": "https://kreditok.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_03__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Noble House, Lantai 22, Zone 3, Jl. Dr. Ide Anak Agung Gde Agung Kav E.4.2 No. 2, Kuningan Timur, Setiabudi, Jakarta Selatan 12950.",
+   "kutipan": "Noble House, Lantai 22, Zone 3, Jalan Dr. Ide Anak Agung Gde Agung Kav E.4.2 Nomor 2",
+   "url": "https://kreditok.id/product/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_02__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Double Kingdom International Limited dan PT Gio Jupiter Investment.",
+   "kutipan": "Double Kingdom International Limited ... PT Gio Jupiter Investment",
+   "url": "https://kreditok.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_03__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Situs 7 Des 2026: dana tersalurkan sejak kegiatan usaha Rp183,398,600,000 (tahun berjalan Rp68,884,609,000; posisi akhir Rp16,366,107,000); penerima dana 60,567 (tahun berjalan 50,393; posisi akhir 10,651); pemberi dana 4 (posisi akhir 1).",
+   "kutipan": "Rp183,398,600,000 ... Rp68,884,609,000 ... 60,567",
+   "url": "https://kreditok.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_01__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 100% (situs 7 Des 2026).",
+   "kutipan": "Produk dan Layanan ... TKB90 ... 100%",
+   "url": "https://kreditok.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email cs@kreditok.id, hotline 08211511241 (Senin-Jumat 09:00-18:00); WhatsApp 082-1151-1241.",
+   "kutipan": "Email ke cs@kreditok.id ... Hotline di 08211511241",
+   "url": "https://vidno.kreditok.id/pub/protocol?name=productAndServiceInformation",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar_info": {
+   "isi": "Sistem pengendalian risiko 'Hummingbird' memakai big data, cloud, AI; ada smart big data, rules engine, decision engine.",
+   "kutipan": "Sistem pengendalian risiko \"Hummingbird\" KreditOK memanfaatkan big data, komputasi awan, dan artificial intelligence",
+   "url": "https://kreditok.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Doeku Peduli Indonesia, izin usaha KEP-82/D.05/2021 tanggal 2021-08-24",
+   "kutipan": "PT Doeku Peduli Indonesia\n  \nKreditOK\n  KEP-82/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-08-24",
+   "kutipan": "PT Doeku Peduli Indonesia\n  \nKreditOK\n  KEP-82/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"KreditOK\" dan situs kreditok.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Doeku Peduli Indonesia\n  \nKreditOK\n  KEP-82/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Doeku Peduli Indonesia\n  \nKreditOK\n  KEP-82/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "DOEKU (doeku.id), status Terdaftar, terdaftar 11 May 2021; KreditOK (kreditok.id), status Terdaftar, terdaftar 15 Jul 2022",
+   "kutipan": "DOEKU | doeku.id | DOEKU PEDULI INDONESIA | Domestik | Terdaftar | 11 May 2021 | KreditOK | kreditok.id | DOEKU PEDULI INDONESIA | Domestik | Terdaftar | 15 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Doeku Peduli Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S083_pt_doeku_peduli_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S083__faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S083_pt_doeku_peduli_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__p2_laporan_keuangan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__p2_laporan_keuangan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__faq.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__faq__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__p2_laporan_keuangan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__p2_laporan_keuangan_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__p2_laporan_keuangan_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__p2_laporan_keuangan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083_pt_doeku_peduli_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083_pt_doeku_peduli_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S083_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S083_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S083_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S083_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S083_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S083_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S083_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S083_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S083_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S083_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S083_pt_doeku_peduli_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S083__faq.txt"
+ ]
+}

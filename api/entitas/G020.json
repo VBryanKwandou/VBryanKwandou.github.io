@@ -1,0 +1,233 @@
+{
+ "kode": "G020",
+ "kelompok": "120",
+ "label": "gagal",
+ "nama_pt": "PT Digital Tunai Kita",
+ "aplikasi": "TunaiKita",
+ "situs": "https://www.tunaikita.com",
+ "fakta": {
+  "alamat_kantor": {
+   "isi": "Alamat pada halaman About TunaiKita (arsip Oktober 2018): Setiabudi Atrium Building lantai 8 Suite 810, Jl. HR. Rasuna Said Kav. 62, Kuningan, Jakarta Selatan 12920.",
+   "kutipan": "Setiabudi Atrium Building, 8th Floor Suite 810 Jl. HR. Rasuna Said Kav. 62 Kuningan, Jakarta Selatan DKI Jakarta 12920",
+   "url": "https://web.archive.org/web/20181006085940/https://www.tunaikita.com/en/about/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__en_about.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Menurut berita Bisnis.com (4 November 2021), tanda bukti terdaftar PT Digital Tunai Kita (TunaiKita) dibatalkan. OJK menyebut penyebabnya adalah ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+   "kutipan": "Tanda bukti terdaftar dua platform, yaitu PT Digital Tunai Kita (TunaiKita - tunaikita.com) dan PT Kapital Boost Indonesia (KAPITALBOOST - kapitalboost.co.id) dibatalkan",
+   "url": "https://finansial.bisnis.com/read/20211104/563/1462226/dua-pinjol-dicabut-daftar-fintech-p2p-lending-resmi-jadi-104-platform",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_media_bisnis_2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_media_bisnis_2021.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_media_bisnis_2021__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Didirikan Januari 2017 (halaman About, arsip Wayback 2018).",
+   "kutipan": "Founded in Jan 2017, PT. TunaiKita combines",
+   "url": "https://web.archive.org/web/20181006085940/https://www.tunaikita.com/en/about/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__en_about.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "TunaiKita bertindak sebagai arranger (penyelenggara) di bawah kerangka lisensi peer-to-peer POJK/77 untuk mengatur pinjaman tanpa agunan antara peer lender dan peminjam konsumen.",
+   "kutipan": "TunaiKita acts as an arranger under OJK’s POJK/77 peer-to-peer licensing framework to arrange unsecured loans between peer lenders and consumer borrowers.",
+   "url": "https://web.archive.org/web/20181006085940/https://www.tunaikita.com/en/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__en_about.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pelanggan berusia 20 tahun ke atas untuk pinjaman dengan pembayaran sekaligus.",
+   "kutipan": "Produk pinjaman dengan pembayaran sekaligus ditujukan kepada pelanggan berusia 20 Tahun keatas dengan batas nilai pinjaman sebesar 400.000 - 4.000.000 .",
+   "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Dua produk: pinjaman dengan pembayaran sekaligus dan pinjaman produktif dengan cicilan.",
+   "kutipan": "TunaiKita menyediakan dua produk pinjaman, yaitu pinjaman dengan pembayaran sekaligus dan pinjaman produktif dengan sistem pembayaran cicilan.",
+   "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan pelanggan 7 hari seminggu lewat email, media sosial, dan live chat.",
+   "kutipan": "Kami ada 7 hari seminggu untuk menjawab pertanyaan pelanggan di email, media sosial dan Live chat.",
+   "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pengajuan pinjaman melalui aplikasi TunaiKita yang terdaftar di PlayStore.",
+   "kutipan": "Pelanggan dapat mengajukan pinjaman dimaksud melalui aplikasi TunaiKita yang terdaftar di PlayStore.",
+   "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Layanan hadir di seluruh Indonesia.",
+   "kutipan": "TunaiKita sekarang hadir di seluruh Indonesia",
+   "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen: pinjaman tanpa agunan antara peer lender dan peminjam konsumen.",
+   "kutipan": "TunaiKita acts as an arranger under OJK’s POJK/77 peer-to-peer licensing framework to arrange unsecured loans between peer lenders and consumer borrowers.",
+   "url": "https://web.archive.org/web/20181006085940/https://www.tunaikita.com/en/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__en_about.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga 5%-8% per bulan untuk pinjaman produktif dengan sistem cicilan.",
+   "kutipan": "Untuk pinjaman produktif dengan sistem pembayaran cicilan, bunga yang diberikan sebesar 5% - 8% per bulan, dengan simulasi sebagai berikut:",
+   "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Plafon mulai Rp500 ribu sampai Rp20 juta, tenor 61 hari sampai 6 bulan.",
+   "kutipan": "Ajukan pinjamanmu mulai dari 500rb sampai dengan 20 juta, dengan tenor 61 hari sampai dengan 6 bulan.",
+   "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penilaian kredit memakai big data dan machine learning, menggabungkan prinsip keuangan dan teknologi mobile, untuk evaluasi kredit dan underwriting pengajuan pinjaman.",
+   "kutipan": "Founded in Jan 2017, PT. TunaiKita combines first principles of finance, mobile technology, big data and machine learning for faster and better credit evaluation and loan application underwriting.",
+   "url": "https://web.archive.org/web/20181006085940/https://www.tunaikita.com/en/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__en_about.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses dan menggunakan data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+   "url": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "TunaiKita berperan sebagai penyelenggara yang mempertemukan pemberi pinjaman dengan peminjam konsumen untuk pinjaman tanpa agunan.",
+   "kutipan": "TunaiKita acts as an arranger under OJK’s POJK/77 peer-to-peer licensing framework to arrange unsecured loans between peer lenders and consumer borrowers.",
+   "url": "https://web.archive.org/web/20181006085940/https://www.tunaikita.com/en/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__en_about.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Digital Tunai Kita, tanda terdaftar S-3973/NB.111/2017 tanggal 2017-08-24",
+   "kutipan": "PT Digital Tunai Kita \nS-3973/NB.111/2017 \n24 Agustus 2017 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PENYELENGGARA%20FINTECH%20TERDAFTAR%20DAN%20BERIZIN%20DI%20OJK%20PER%206%20OKTOBER%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Digital Tunai Kita).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Tunai Kita)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak mampu meneruskan kegiatan operasional (halaman OJK per 25 Oktober 2021)",
+   "kutipan": "Sampai dengan 25 Oktober 2021, terdapat 2 (dua) pembatalan tanda bukti terdaftar fintech lending, yaitu PT Digital Tunai Kita dan PT Kapital Boost Indonesia dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional. Dengan demikian jumlah penyelenggara fintech lending berizin dan terdaftar berjumlah 104 (seratus empat) penyelenggara.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-25-Oktober-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "biaya",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G020_pt_digital_tunai_kita.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G020__en_about.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G020__kontak_backup.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G020_pt_digital_tunai_kita.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__en_about.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__kontak_backup.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_media_bisnis_2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_newall_dir.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_ojk_batal5.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__kontak_backup.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__kontak_backup__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_media_bisnis_2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_media_bisnis_2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_newall_dir.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_newall_dir__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_ojk_batal5.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_ojk_batal5__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G020_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G020_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G020_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G020_pt_digital_tunai_kita.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G020__en_about.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G020__kontak_backup.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt"
+ ]
+}

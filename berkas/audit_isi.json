@@ -1,0 +1,396 @@
+[
+ [
+  "Anita2024",
+  11,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "business model canvas": true
+  }
+ ],
+ [
+  "Bae2026",
+  17,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "dialectic": true
+  }
+ ],
+ [
+  "Cemri2025",
+  47,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "14": true
+  }
+ ],
+ [
+  "Dasril2023",
+  11,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "98.094": true
+  }
+ ],
+ [
+  "Deshmukh2024",
+  14,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "68": true,
+   "16": true
+  }
+ ],
+ [
+  "Hajari2024",
+  8,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "primer": true,
+   "sekunder": true
+  }
+ ],
+ [
+  "Hong2024",
+  29,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "sop": true,
+   "metagpt": true
+  }
+ ],
+ [
+  "Hutagalung2024",
+  11,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "1.000.000.000": true,
+   "2.500.000.000": true,
+   "25.000.000.000": true
+  }
+ ],
+ [
+  "Junianto2024",
+  6,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "simple additive weighting": true
+  }
+ ],
+ [
+  "Kupczyk2024",
+  20,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "470": true,
+   "45 countries": true,
+   "regulatory bodies": true,
+   "time-consuming": true
+  }
+ ],
+ [
+  "MachaHuaman2023",
+  9,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "four factors": true,
+   "interrelated": true
+  }
+ ],
+ [
+  "Yuliani2025",
+  7,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "penetrasi internet": true,
+   "biaya akuisisi pelanggan": true
+  }
+ ],
+ [
+  "Li2023",
+  5,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "kappa": true
+  }
+ ],
+ [
+  "Maarouf2026",
+  30,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "in-context learning": true
+  }
+ ],
+ [
+  "Marewski2025",
+  52,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "regression": true
+  }
+ ],
+ [
+  "Opitz2024",
+  16,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "macro f1": true
+  }
+ ],
+ [
+  "Palavesh2023",
+  7,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "minimum viable product": true
+  }
+ ],
+ [
+  "Pramana2023",
+  4,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "feasibility": true
+  }
+ ],
+ [
+  "Pratama2026",
+  6,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "twp90": true,
+   "lpbbti": true
+  }
+ ],
+ [
+  "Pratama2023",
+  10,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "black box": true
+  }
+ ],
+ [
+  "Sapkota2026",
+  30,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "agentic ai": true
+  }
+ ],
+ [
+  "Sener2024",
+  30,
+  false,
+  {
+   "penulis": false,
+   "tahun": true,
+   "mcnemar": true
+  }
+ ],
+ [
+  "Shinn2023",
+  19,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "91%": true,
+   "humaneval": true
+  }
+ ],
+ [
+  "Szymanski2024",
+  22,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "expert": true
+  }
+ ],
+ [
+  "WangSahid2024",
+  7,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "i-cvi": true
+  }
+ ],
+ [
+  "Wang2024",
+  42,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "planning": true,
+   "memory": true
+  }
+ ],
+ [
+  "Watanabe2024",
+  6,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "business model": true
+  }
+ ],
+ [
+  "Wu2024",
+  43,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "autogen": true
+  }
+ ],
+ [
+  "Yao2023",
+  33,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "react": true
+  }
+ ],
+ [
+  "OJK2024_POJK40",
+  217,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "25.000.000.000": true,
+   "12.500.000.000": true,
+   "pasal 237": true,
+   "pemaparan model bisnis": true,
+   "24 desember 2024": true,
+   "27 desember 2024": true
+  }
+ ],
+ [
+  "RepublikIndonesia2023_UU4",
+  819,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "pendanaan bersama": true,
+   "pasal 106": true
+  }
+ ],
+ [
+  "CBInsights2026",
+  7,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "431": true,
+   "70%": true,
+   "43%": true,
+   "29%": true,
+   "19%": true
+  }
+ ],
+ [
+  "Bisnis2025",
+  5,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "izin": true
+  }
+ ],
+ [
+  "Ferdina2025",
+  6,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "tanifund": true,
+   "investree": true
+  }
+ ],
+ [
+  "OJK2026a_StatistikLPBBTI",
+  3,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "statistik": true
+  }
+ ],
+ [
+  "OJK2026b_DirektoriLPBBTI",
+  2,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "31 maret 2026": true
+  }
+ ],
+ [
+  "WorldBank2026",
+  17,
+  true,
+  {
+   "penulis": true,
+   "tahun": true,
+   "account ownership": true
+  }
+ ]
+]

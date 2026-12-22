@@ -1,0 +1,107 @@
+{
+ "kode": "G022",
+ "kelompok": "120",
+ "label": "gagal",
+ "nama_pt": "PT Finlink Technology Indonesia",
+ "aplikasi": "Rupiah One",
+ "situs": "http://rupiahone.co.id",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "Penyelenggara fintech lending konvensional dengan aplikasi Rupiah One, terdaftar di OJK dengan surat S-627/NB.213/2018 tanggal 31 Agustus 2018 (tercantum dalam daftar OJK edisi 6 April 2021).",
+   "kutipan": "PT Finlink Technology Indonesia ... S-627/NB.213/2018",
+   "url": "https://ojk.go.id/id/kanal/iknb/financial-technology/Documents/PERUSAHAAN%20FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%206%20APRIL%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G022__p2_ojk_daftar_6apr2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G022/G022__p2_ojk_daftar_6apr2021__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Tercantum di daftar OJK dengan surat S-627/NB.213/2018 (31 Agustus 2018). Terakhir tercantum di edisi 21 April 2021 dan tidak lagi tercantum sejak edisi 4 Mei 2021. Menurut penelusuran pihak ketiga, pengumuman OJK tentang alasannya tidak ditemukan.",
+   "kutipan": "Terakhir tercantum di edisi 21 April 2021 ... Kami tidak menemukan pengumuman OJK tentang alasannya",
+   "url": "https://newall.network/cek-pinjol-legal/finlinktechnologyindonesia/",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G022__p2_newall_status.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G022/G022__p2_newall_status.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G022/G022__p2_newall_status__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Finlink Technology Indonesia, tanda terdaftar S-627/NB.213/2018 tanggal 2018-08-31",
+   "kutipan": "PT Finlink Technology Indonesia \nS-627/NB.213/2018 \n31 Agustus 2018 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Rupiah One\" dan situs http://rupiahone.co.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Finlink Technology Indonesia \nS-627/NB.213/2018 \n31 Agustus 2018 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Finlink Technology Indonesia \nS-627/NB.213/2018 \n31 Agustus 2018 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Finlink Technology Indonesia).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Finlink Technology Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "mengembalikan tanda terdaftar (halaman OJK per 4 Mei 2021)",
+   "kutipan": "Selain itu, terdapat 8 (delapan) pembatalan tanda bukti terdaftar fintech lending karena penyelenggara tersebut mengembalikan tanda terdaftar, yaitu PT Arga Berkah Sejahtera, PT Berkah Kelola Dana, PT Danon Digital Nusantara, PT Mitra Pendanaan Mandiri, PT Amanah Karyananta Nusantara, PT Digilend Mobile Nusantara, PT Digital Yinshan Technology, dan PT Finlink Technology Indonesia.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-4-Mei-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "segmen",
+  "calon_pelanggan_awal",
+  "produk",
+  "layanan",
+  "wilayah",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G022_pt_finlink_technology_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G022__privacy_policy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G022_pt_finlink_technology_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G022__p2_cnbc_dicabut_2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G022__p2_newall_status.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G022__p2_ojk_daftar_6apr2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G022__privacy_policy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G022/G022__p2_cnbc_dicabut_2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G022/G022__p2_cnbc_dicabut_2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G022/G022__p2_newall_status.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G022/G022__p2_newall_status__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G022/G022__p2_ojk_daftar_6apr2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G022/G022__privacy_policy.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G022/G022__privacy_policy__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G022_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G022_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G022_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G022_pt_finlink_technology_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G022__privacy_policy.txt"
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "kode": "X026",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Mikro Kapital Indonesia",
+ "aplikasi": "Mikro Kapital Indonesia",
+ "situs": "www.mikrokapital.id",
+ "fakta": {
+  "riwayat_perusahaan": {
+   "isi": "Menurut Newall (agregator daftar OJK), PT Mikro Kapital Indonesia (nama lama MIKROKAPITAL pada edisi lama) tidak lagi tercantum di daftar OJK sejak edisi 10 Juni 2021; terakhir tercantum di edisi 24 Mei 2021. Newall tidak menemukan pengumuman OJK tentang alasannya. Tanda terdaftar S-718/NB.213/2019 (20 Des 2019) dan tercatat di Direktori OJK 20 Des 2019 s.d. 24 Mei 2021 menurut data pemberi tugas.",
+   "kutipan": "Tidak lagi tercantum di daftar OJK sejak edisi 10 Juni 2021 ... Terakhir tercantum di edisi 24 Mei 2021 ... Kami tidak menemukan pengumuman OJK tentang alasannya",
+   "url": "https://newall.network/cek-pinjol-legal/mikrokapitalindonesia/",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X026__p2_newall_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X026/X026__p2_newall_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X026/X026__p2_newall_ojk__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Mikro Kapital Indonesia, tanda terdaftar S -718/NB.213/2019 tanggal 2019-12-20",
+   "kutipan": "120. Mikro Kapital Indonesia \nwww.mikrokapital.id \nPT Mikro Kapital Indonesia \nS -718/NB.213/2019",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PERUSAHAAN%20FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2024%20MEI%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Mikro Kapital Indonesia\" dan situs www.mikrokapital.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "120. Mikro Kapital Indonesia \nwww.mikrokapital.id \nPT Mikro Kapital Indonesia \nS -718/NB.213/2019",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PERUSAHAAN%20FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2024%20MEI%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "120. Mikro Kapital Indonesia \nwww.mikrokapital.id \nPT Mikro Kapital Indonesia \nS -718/NB.213/2019",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PERUSAHAAN%20FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2024%20MEI%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "BEESFUNDING (beesfunding.id), status Terdaftar, terdaftar 04 Mar 2021",
+   "kutipan": "BEESFUNDING | beesfunding.id | MIKRO KAPITAL INDONESIA | Domestik | Terdaftar | 04 Mar 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mikro Kapital Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak mampu meneruskan kegiatan operasional (halaman OJK per 10 Juni 2021)",
+   "kutipan": "Selain itu, terdapat 6 (enam) pembatalan tanda bukti terdaftar fintech lending yaitu, PT Mikro Kapital Indonesia, PT Pasar Dana Teknologi, PT Teknologi Finansial Asia, dan PT Artha Simo Indonesia dikarenakan belum menyampaikan pemenuhan persyaratan perizinan sehingga penyelenggara tidak memenuhi ketentuan Pasal 10 POJK nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi, serta pembatalan tanda terdaftar PT Empat Kali Indonesia dan PT Indo Fintek Digital dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-10-Juni-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "deskripsi_singkat",
+  "segmen",
+  "calon_pelanggan_awal",
+  "produk",
+  "layanan",
+  "wilayah",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X026_pt_mikro_kapital_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X026__p2_newall_ojk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X026__p2_wb_20210928_wb_home.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X026/X026__p2_newall_ojk.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X026/X026__p2_newall_ojk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X026/X026__p2_wb_20210928_wb_home.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X026/X026__p2_wb_20210928_wb_home__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X026_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X026_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X026_pse.png"
+ ]
+}

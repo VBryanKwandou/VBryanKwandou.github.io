@@ -1,0 +1,327 @@
+{
+ "kode": "S030",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Akseleran Keuangan Inklusif Indonesia",
+ "aplikasi": "Akseleran",
+ "situs": "https://www.akseleran.co.id/",
+ "fakta": {
+  "tkb90": {
+   "isi": "Beranda akseleran.co.id saat diakses (19 Desember 2026) menampilkan label 'TKB 90' dengan nilai 0%. Periode dan definisi nilai tidak tercantum pada kutipan.",
+   "kutipan": "Daftar TKB 90 0% Peluang Pendanaan yang Sedang Berlangsung",
+   "url": "https://www.akseleran.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_01__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Halaman ajukan pinjaman menyebut bunga dan biaya administrasi yang kompetitif dan fleksibel, tanpa angka.",
+   "kutipan": "Bunga dan biaya administrasi yang kompetitif dan fleksibel",
+   "url": "https://www.akseleran.co.id/ajukan-pinjaman",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_03__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Contoh kampanye pinjaman usaha: jumlah pinjaman Rp1.800.000 dengan tenor 12 bulan dan bunga efektif 12.00 persen. Halaman tidak menyebut plafon minimal atau maksimal.",
+   "kutipan": "Jumlah pinjaman Rp1.800.000 Tenor 12 Bulan Bunga efektif 12.00%",
+   "url": "https://www.akseleran.co.id/beri-pinjaman",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_02__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Halaman diakses 19 Des 2026: total pendanaan tersalurkan Rp12.557.488.969.373; pendanaan tersalurkan tahun 2026 Rp0; total outstanding pendanaan Rp187.675.893.566.",
+   "kutipan": "Total Pendanaan Tersalurkan Rp12.557.488.969.373 ... Total Outstanding Pendanaan ... Rp187.675.893.566",
+   "url": "https://www.akseleran.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantorkuu Coworking & Office Space, Gedung Citywalk Sudirman Lantai 5, Jl. KH Mas Mansyur No. 121, RT 10 RW 11, Kel. Karet Tengsin, Kec. Tanah Abang, Jakarta Pusat 10220.",
+   "kutipan": "Gedung Citywalk Sudirman Lantai 5 ... Jl. KH Mas Mansyur No. 121 ... Kel. Karet Tengsin, Kec. Tanah Abang, Jakarta Pusat 10220",
+   "url": "https://www.akseleran.co.id/hubungi-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_07__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email cs@akseleran.co.id dan telepon (021) 5091-6006; waktu operasional Senin sampai Jumat pukul 09.00 sampai 18.00, tidak termasuk hari libur nasional.",
+   "kutipan": "cs@akseleran.co.id ... (021) 5091-6006",
+   "url": "https://www.akseleran.co.id/hubungi-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_07__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Akseleran sebagai penyelenggara fintech P2P lending.",
+   "kutipan": "sebagai entitas yang menyelenggarakan fintech Peer to Peer (P2P) Lending harus mengetahui laporan keuangan calon peminjam",
+   "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pelaku usaha kecil dan menengah (UKM).",
+   "kutipan": "Bagi pelaku Usaha Kecil dan Menengah (UKM) yang ingin menjadi peminjam (borrower) melalui Akseleran akan banyak menerima keuntungan",
+   "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Usaha yang sudah berjalan lebih dari 1 tahun dan berlokasi di Jabodetabek, Banten, atau Bandung.",
+   "kutipan": "Usaha/bisnis sudah berjalan selama lebih dari 1 tahun, dan berlokasi di Jabodetabek, Banten, atau Bandung.",
+   "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Di luar wilayah itu hanya bisa menggunakan layanan untuk pinjaman di atas Rp200 juta.",
+   "kutipan": "Sementara untuk usaha yang berlokasi di luar wilayah tersebut di Indonesia, dapat menggunakan layanan Akseleran sepanjang jumlah pinjaman lebih dari Rp200 Juta.",
+   "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif (UMKM).",
+   "kutipan": "Bagi pelaku Usaha Kecil dan Menengah (UKM) yang ingin menjadi peminjam (borrower) melalui Akseleran",
+   "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Penilaian laporan keuangan calon peminjam dengan cross check ke rekening koran.",
+   "kutipan": "Akseleran akan selalu melakukan cross check walaupun laporan keuangan calon borrower sudah diaudit.",
+   "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Menggunakan proteksi asuransi 99% dari pokok pinjaman.",
+   "kutipan": "dan menggunakan proteksi asuransi 99% dari pokok pinjaman",
+   "url": "https://web.archive.org/web/20240221104614/https://www.akseleran.co.id/blog/bagaimana-cara-mengelola-risiko-investasi/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_bagaimana_cara_mengelola_risiko_investasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_bagaimana_cara_mengelola_risiko_investasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_bagaimana_cara_mengelola_risiko_investasi__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Ivan Tambunan adalah CEO sekaligus Co-Founder Akseleran.",
+   "kutipan": "Ivan Tambunan selaku Chief Executive Officer sekaligus Co-Founder Akseleran",
+   "url": "https://web.archive.org/web/20210417121653/https://www.akseleran.co.id/blog/cara-menilai-laporan-keuangan-borrower/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman Karyawan; Pinjaman Multiguna dan Konsumtif; Online Merchant Financing (modal kerja seller online); Pinjaman Bisnis (Invoice, Receivable/PO/SPK/Kontrak, Inventory, CapEx Financing); Supply Chain Financing; Distributor/Buyer Financing; PayLater Bisnis.",
+   "kutipan": "Pinjaman terpopuler kami yang terdiri dari Invoice Financing, Receivable (PO/SPK/Kontrak) Financing, Inventory Financing, dan CapEx Financing.",
+   "url": "https://www.akseleran.co.id/ajukan-pinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_03__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Penerima dana membayar bunga dan biaya administrasi (kompetitif dan fleksibel); pemberi dana tanpa biaya tambahan memberi pendanaan tetapi pengembalian dana lender ke rekening dikenakan biaya administrasi.",
+   "kutipan": "Bunga dan biaya administrasi yang kompetitif dan fleksibel",
+   "url": "https://www.akseleran.co.id/ajukan-pinjaman",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_03__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pribadi disimpan dengan enkripsi sesuai standar ISO 27001, di pusat data dan pusat pemulihan bencana di Indonesia, minimal 5 tahun setelah pengguna berakhir; hanya diakses setelah persetujuan.",
+   "kutipan": "Data Pribadi Anda kami simpan pada pusat data kami serta pusat pemulihan bencana kami yang berlokasi di Indonesia.",
+   "url": "https://www.akseleran.co.id/kebijakan-privasi",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_13.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_13.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_13__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Asuransi kredit melindungi hingga 75% pokok pinjaman tertunggak (insurer tidak disebut); kerja sama lembaga pengelola informasi perkreditan; produk Reksa Dana Akseleran dan Tanamduit.",
+   "kutipan": "Akseleran menggunakan asuransi kredit yang melindungi hingga 75% dari pokok pinjaman tertunggak",
+   "url": "https://www.akseleran.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Akseleran Keuangan Inklusif Indonesia, izin usaha KEP-122/D.05/2019 tanggal 2019-12-13",
+   "kutipan": "PT Akseleran Keuangan Inklusif Indonesia\nAkseleran\nKEP-122/D.05/2019\n13 Desember 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-12-13",
+   "kutipan": "PT Akseleran Keuangan Inklusif Indonesia\nAkseleran\nKEP-122/D.05/2019\n13 Desember 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Akseleran\" dan situs https://www.akseleran.co.id/ (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Akseleran Keuangan Inklusif Indonesia\nAkseleran\nKEP-122/D.05/2019\n13 Desember 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "AKSELERAN (akseleran.co.id), status Terdaftar, terdaftar 21 Jan 2022; AKSELERAN APPS (ANDROID & IOS) (-), status Terdaftar, terdaftar 15 Jul 2022",
+   "kutipan": "AKSELERAN | akseleran.co.id | AKSELERAN KEUANGAN INKLUSIF INDONESIA | Domestik | Terdaftar | 21 Jan 2022 | AKSELERAN APPS (ANDROID & IOS) | - | AKSELERAN KEUANGAN INKLUSIF INDONESIA | Domestik | Terdaftar | 15 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Akseleran Keuangan Inklusif Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S030_pt_akseleran_keuangan_inklusif_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S030__blog_bagaimana_cara_mengelola_risiko_investasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S030__blog_cara_mengatur_risiko_investasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S030__blog_cara_mengoptimalkan_return_investasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S030_pt_akseleran_keuangan_inklusif_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_bagaimana_cara_mengelola_risiko_investasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_cara_mengatur_risiko_investasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_cara_mengoptimalkan_return_investasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__blog_cara_menilai_laporan_keuangan_borrower.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_12.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_13.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_14.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__live_15.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__p2_tentang_kami_r3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_bagaimana_cara_mengelola_risiko_investasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_bagaimana_cara_mengelola_risiko_investasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_mengatur_risiko_investasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_mengatur_risiko_investasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_mengoptimalkan_return_investasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_mengoptimalkan_return_investasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__blog_cara_menilai_laporan_keuangan_borrower__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_12.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_12__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_13.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_13__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_14.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_14__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_15.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030__live_15__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030_pt_akseleran_keuangan_inklusif_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S030/S030_pt_akseleran_keuangan_inklusif_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S030_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S030_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S030_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S030_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S030_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S030_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S030_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S030_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S030_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S030_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S030_pt_akseleran_keuangan_inklusif_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S030__blog_bagaimana_cara_mengelola_risiko_investasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S030__blog_cara_mengatur_risiko_investasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S030__blog_cara_mengoptimalkan_return_investasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S030__blog_cara_menilai_laporan_keuangan_borrower.txt"
+ ]
+}

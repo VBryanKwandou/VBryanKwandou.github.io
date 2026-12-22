@@ -1,0 +1,356 @@
+{
+ "kode": "S086",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Dana Bagus Indonesia",
+ "aplikasi": "DanaBagus",
+ "situs": "www.danabagus.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman tentang kami DanaBagus (diakses 19 Desember 2026) mencantumkan Mario Iwan sebagai Direktur Utama PT. Dana Bagus Indonesia dan Peterson Joe H. sebagai Komisaris PT. Dana Bagus Indonesia.",
+   "kutipan": "Mario Iwan Direktur Utama PT. Dana Bagus Indonesia ... Peterson Joe H. Komisaris PT. Dana Bagus Indonesia",
+   "url": "https://danabagus.id/about/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_03__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Kegiatan sosialisasi DanaBagus tercatat di banyak kota (antara lain Medan, Yogyakarta, Surabaya, Bandung, Jakarta, Bali); cakupan wilayah layanan tidak dirinci di halaman.",
+   "kutipan": "Fintech Lending Days Medan ... Fintech Days Mall Pakuwon - Surabaya",
+   "url": "https://danabagus.id/about/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_03__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Laporan keuangan tahun buku 2024 (rupiah, 2024 vs 2023): beban penjualan dan pemasaran (774.555.849) vs (794.016.245); beban umum dan administrasi (4.230.808.767) vs (5.419.613.510); rugi operasi (4.243.193.723) vs (6.060.369.713).",
+   "kutipan": "(4.230.808.767) ... (4.243.193.723) ... RUGI OPERASI (4.243.193.723)",
+   "url": "https://danabagus.id/media/annual_finance_report/DBI_report_2023_2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_05__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Pendanaan mulai dari Rp300 ribu sampai Rp15 juta, dengan tenor mulai dari 71 hari sampai 181 hari (sesuai halaman produk situs; istilah Pinjaman Siaga dan Dana Khusus UKT tidak dibahas di halaman ini).",
+   "kutipan": "Pendanaan mulai dari Rp 300 ribu sampai dengan Rp. 15 juta, dengan tenor mulai dari 71 hari sampai dengan 181 hari.",
+   "url": "https://danabagus.id/faq/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_04__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Laporan keuangan 2024 (laporan tahunan DBI 2023-2024): Komisaris Peterson Joe Handjaja; Direktur Utama Mario Iwan; Direktur Asep Supriatna; jumlah karyawan tetap 8 orang per 31 Desember 2024 dan 11 orang per 31 Desember 2023 (tidak diaudit).",
+   "kutipan": "Peterson Joe Handjaja ... Direktur Utama : Mario Iwan ... Asep Supriatna ... Perusahaan mempunyai masing-masing 8 dan 11 karyawan tetap (tidak diaudit).",
+   "url": "https://danabagus.id/media/annual_finance_report/DBI_report_2023_2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_05__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Situs menyatakan PT Dana Bagus Indonesia berdiri sejak November 2017.",
+   "kutipan": "yang berdiri sejak November 2017",
+   "url": "https://danabagus.id/about/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_03__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Per 31 Desember 2024: PT Bagus Bersama Indonesia 18.637 saham (62,50%) dan PT Cipta Kawan Bersama 11.183 saham (37,50%).",
+   "kutipan": "PT Bagus Bersama Indonesia 18.637 62,50 ... PT Cipta Kawan Bersama 11.183 37,50",
+   "url": "https://danabagus.id/media/annual_finance_report/DBI_report_2023_2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_05__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh 29.820 lembar saham (nilai nominal Rp1.000.000 per saham), total Rp29.820.000.000 pada 31 Desember 2024 (modal dasar 29.820 saham).",
+   "kutipan": "Issued and fully paid - penuh - 29.820 lembar saham",
+   "url": "https://danabagus.id/media/annual_finance_report/DBI_report_2023_2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_05__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Akumulasi sejak perusahaan berdiri: pinjaman tersalurkan Rp27.989.581.425, pinjaman lunas Rp25.938.707.999; tahun berjalan tersalurkan Rp2.967.385.000; posisi akhir outstanding Rp1.417.841.808 (halaman situs diakses 19 Des 2026).",
+   "kutipan": "Rp27.989.581.425 ... Akumulasi Jumlah pinjaman tersalurkan ... Rp25.938.707.999 ... Rp2.967.385.000 ... Rp1.417.841.808",
+   "url": "https://danabagus.id/about/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_03__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon (021) 2958 5858 dan email hallo@danabagus.id untuk pertanyaan atau keluhan terkait platform.",
+   "kutipan": "silahkan menghubungi kami ke hallo@danabagus.id atau ke (021) 2958 5858.",
+   "url": "https://danabagus.id/terms/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_07__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Syarat peminjam: terdaftar di lembaga (kampus) yang telah bekerja sama dengan DanaBagus.",
+   "kutipan": "Terdaftar di Lembaga yang telah bekerjasama dengan DanaBagus",
+   "url": "https://danabagus.id/borrower/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_02__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan laba rugi 2024 vs 2023 (rupiah): pendapatan 272.159.000 vs 193.485.387; rugi operasi (4.243.193.723) vs (6.060.369.713).",
+   "kutipan": "RUGI OPERASI (4.243.193.723)",
+   "url": "https://danabagus.id/media/annual_finance_report/DBI_report_2023_2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_05__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "DanaBagus mengoperasikan website www.danabagus.id yang memfasilitasi proses pemberian pinjaman.",
+   "kutipan": "yang akan memfasilitasi proses pemberian Pinjaman",
+   "url": "https://web.archive.org/web/20190818180945/https://danabagus.id/terms/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__terms.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Peminjam wajib membayar biaya lain-lain kepada DanaBagus dalam pengaturan fasilitas pinjaman, serta pembayaran pinjaman disertai bunga.",
+   "kutipan": "Peminjam memahami, dan setuju untuk mematuhi untuk membayar setiap pengaturan fasilitas Pinjaman, biaya lain-lain kepada DanaBagus",
+   "url": "https://web.archive.org/web/20190818180945/https://danabagus.id/terms/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__terms.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Jika peminjam gagal bayar, DanaBagus memberikan peringatan tertulis dengan jangka waktu tertentu sebelum tindakan lanjut.",
+   "kutipan": "Ketika Peminjam mengalami gagal bayar, DanaBagus akan memberikan peringatan",
+   "url": "https://web.archive.org/web/20190818180945/https://danabagus.id/terms/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__terms.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "DanaBagus dapat mengumpulkan, menyimpan, memproses, dan menggunakan data pribadi peminjam.",
+   "kutipan": "DanaBagus dapat mengumpulkan, menyimpan, memproses, membuka informasi, mengakses, mengkaji, dan/ atau menggunakan data pribadi",
+   "url": "https://web.archive.org/web/20190818180945/https://danabagus.id/terms/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__terms.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Sasaran: mahasiswa aktif.",
+   "kutipan": "Terdaftar Sebagai Mahasiswa Aktif",
+   "url": "https://web.archive.org/web/20261003122305/https://danabagus.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk Dana Khusus UKT.",
+   "kutipan": "Dana Khusus UKT",
+   "url": "https://web.archive.org/web/20261003122305/https://danabagus.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Penggunaan dana untuk uang kuliah atau pendidikan.",
+   "kutipan": "Uang Kuliah / Pendidikan",
+   "url": "https://web.archive.org/web/20261003122305/https://danabagus.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pengajuan melalui aplikasi DanaBagus.",
+   "kutipan": "Ajukan pendanaanmu sekarang melalui aplikasi DanaBagus!",
+   "url": "https://web.archive.org/web/20261003122305/https://danabagus.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen: pendanaan kebutuhan pendidikan mahasiswa.",
+   "kutipan": "Memenuhi Kebutuhan Pendidikan",
+   "url": "https://web.archive.org/web/20261003122305/https://danabagus.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Mahasiswa aktif (dibuktikan KTP dan KTM, foto diri) yang butuh pendanaan kuliah, notebook, ponsel, tempat tinggal, kendaraan, atau buku.",
+   "kutipan": "Terdaftar Sebagai Mahasiswa Aktif...KTP & KTM Calon Peminjam",
+   "url": "https://web.archive.org/web/20261003122305/https://danabagus.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor pusat: The Koppel Building Suite 4B, Jl. Pluit Selatan Raya No. 10, Jakarta Utara; telepon 021 29585858.",
+   "kutipan": "The Koppel Building Suite 4B, Jl. Pluit Selatan Raya No. 10, Jakarta Utara",
+   "url": "https://web.archive.org/web/20261003122305/https://danabagus.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Dana Bagus Indonesia, izin usaha KEP-41/D.05/2021 tanggal 2021-05-11",
+   "kutipan": "PT Dana Bagus Indonesia  \nDanaBagus  \nKEP-41/D.05/2021  \n  11 Mei 2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-05-11",
+   "kutipan": "PT Dana Bagus Indonesia  \nDanaBagus  \nKEP-41/D.05/2021  \n  11 Mei 2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "DANABAGUS (danabagus.id), status Terdaftar, terdaftar 24 Aug 2022",
+   "kutipan": "DANABAGUS | danabagus.id | DANA BAGUS INDONESIA | Domestik | Terdaftar | 24 Aug 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Bagus Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S086_pt_dana_bagus_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S086__terms.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S086_pt_dana_bagus_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_01_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_03_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_04_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_05_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__terms.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_01_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_01_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_02_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_03_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_03_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_04_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_04_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_05_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_05_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S086/live_01_DBI_report_2019_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S086/live_02_DBI_report_2020-2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S086/live_03_DBI_report_2021_2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S086/live_04_DBI_report_2022_2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S086/live_05_DBI_report_2023_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S086_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S086_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S086_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S086_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S086_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S086_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S086_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S086_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S086_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S086_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S086_pt_dana_bagus_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S086__terms.txt"
+ ]
+}

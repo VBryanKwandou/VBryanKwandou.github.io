@@ -1,0 +1,331 @@
+{
+ "kode": "S001",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Artha Permata Makmur",
+ "aplikasi": "Cashcepat",
+ "situs": "http://cashcepat.id",
+ "fakta": {
+  "produk": {
+   "isi": "Layanan pinjam meminjam uang berbasis teknologi informasi (pinjaman daring peer to peer) melalui aplikasi Cashcepat",
+   "kutipan": "Cashcepat adalah aplikasi Layanan Pendanaan Bersama Berbasis Teknologi Informasi (pinjam-meminjam berbasis IT)",
+   "url": "https://play.google.com/store/apps/details?id=com.ecreditpal.cashloan.indo&hl=id",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_03d1c4e8.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_03d1c4e8.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_03d1c4e8__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Biaya platform (platform fee) yang dibebankan per pinjaman, terpisah dari biaya pendanaan untuk pemberi dana (lender fee). Contoh pada deskripsi aplikasi versi lama: pinjaman Rp1.000.000 tenor 61 hari, biaya platform Rp60.000, lender fee Rp184.000. Besaran pendapatan dari laporan keuangan tidak ditemukan. Sumber pihak ketiga menyebut biaya administrasi maksimal 5% dari total pinjaman sebelum PPN 11%.",
+   "kutipan": "Total Platform Fee: IDR 60,000",
+   "url": "https://cashcepat-pinjaman-tunai.updatestar.com/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_b710ca9c.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_b710ca9c.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_b710ca9c__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi seluler (iOS dan Android): masuk dengan nomor ponsel, isi data dan unggah foto, verifikasi, lalu pencairan ke rekening bank",
+   "kutipan": "Login menggunakan nomor ponsel anda.",
+   "url": "https://apps.apple.com/id/app/cashcepat-pinjaman-daring/id6673896257",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_d1636664.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Daring melalui aplikasi; pembayaran lewat ATM dan m-banking ke Virtual Account atau di gerai Alfamart; kontak cs@cashcepat.id dan telepon 021 83782891/92",
+   "kutipan": "Anda juga dapat melakukan pembayaran melalui convenient stores seperti Alfamart terdekat.",
+   "url": "https://apps.apple.com/id/app/cashcepat-pinjaman-daring/id6673896257",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_d1636664.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Warga negara Indonesia berusia di atas 18 tahun yang memiliki penghasilan, KTP, smartphone, dan pekerjaan tetap dan/atau kemampuan membayar.",
+   "kutipan": "Warga Negara Indonesia yang berusia diatas 18 tahun",
+   "url": "https://apps.apple.com/id/app/cashcepat-pinjaman-daring/id6673896257",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_d1636664.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Indonesia (tunduk pada hukum Indonesia, peminjam WNI)",
+   "kutipan": "mematuhi hukum dan peraturan perundang-undangan yang berlaku di Indonesia",
+   "url": "https://web.archive.org/web/20230128094529/https://www.cashcepat.id/PrivacyPolicy",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_906d2f8c.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_906d2f8c.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_906d2f8c__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses dan menyimpan data pribadi pengguna dengan persetujuan pengguna",
+   "kutipan": "mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna",
+   "url": "https://web.archive.org/web/20231210131434/https://www.cashcepat.id/index",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_9ab2a88d.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_9ab2a88d.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_9ab2a88d__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Warga negara Indonesia berusia di atas 18 tahun",
+   "kutipan": "Warga Negara Indonesia yang berusia diatas 18 tahun",
+   "url": "https://apps.apple.com/id/app/cashcepat-pinjaman-daring/id6673896257",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_d1636664.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "PT Artha Permata Makmur (CASHCEPAT) adalah badan hukum yang didirikan berdasarkan hukum Republik Indonesia dan diawasi OJK.",
+   "kutipan": "PT Artha Permata Makmur (CASHCEPAT) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Rentang tenor pinjaman 91 sampai 180 hari menurut halaman aplikasi Cashcepat.",
+   "kutipan": "Range Tenor : 91-180 hari",
+   "url": "https://play.google.com/store/apps/details?id=com.ecreditpal.cashloan.indo&hl=id",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_03d1c4e8.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_03d1c4e8.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_03d1c4e8__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Contoh pada halaman aplikasi: pinjaman Rp2.000.000 tenor 120 hari dengan total bunga Rp192.000 (29,2% dibagi 365 dikali 120).",
+   "kutipan": "Total bunga yang harus dibayar: Rp2.000.000*(29.2%/365)*120 = Rp192.000",
+   "url": "https://play.google.com/store/apps/details?id=com.ecreditpal.cashloan.indo&hl=id",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_03d1c4e8.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_03d1c4e8.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_03d1c4e8__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Data penerima dana dialihkan ke PT Mitra Koleksi Mandiri, PT Luar Biasa Teknologi, dan PT Xing Hao Technology untuk penagihan tagihan pinjaman. Risiko gagal bayar ditanggung pemberi dana.",
+   "kutipan": "PT Mitra Koleksi Mandiri, PT Luar Biasa Teknologi, dan PT Xing Hao Technology untuk kepentingan penagihan tagihan pinjaman",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Situs menampilkan \"TKB90 = 14.35 %\" (TKB0 50.36%, TKB30 17.07%, TKB60 16.44%, TWP 1.77%); nilai disalin apa adanya dan tampak tidak lazim, perlu dicek terhadap sumber OJK.",
+   "kutipan": "TKB0 = 50.36 % ... TKB90 = 14.35 %",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Menampilkan lencana \"TERSERTIFIKASI ISO 27001\".",
+   "kutipan": "TERSERTIFIKASI ISO 27001:",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia).",
+   "kutipan": "Anggota dari AFPI ... (Asosiasi Fintech Pendanaan Bersama Indonesia)",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Blue Bird Office Park lantai 6, Jalan Mampang Prapatan No. 15 (Jakarta Selatan).",
+   "kutipan": "Blue Bird Office Park 6th Floor, Jalan Mampang Prapatan No. 15,",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon (021) 83782891/92; email cs@cashcepat.co.id.",
+   "kutipan": "(021) 83782891/92 ... cs@cashcepat.co.id",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor_2": {
+   "isi": "Kantor pusat: Blue Bird Office Park 6th Floor, Jl. Mampang Prapatan No. 15, Tegal Parang, Mampang Prapatan, Jakarta Selatan 12790.",
+   "kutipan": "Blue Bird Office Park 6th Floor, Jalan Mampang Prapatan No. 15,",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "tkb90_2": {
+   "isi": "TKB90 = 14.35% (juga TKB0 50.36%, TKB30 17.07%, TKB60 16.44%, TWP 1.77%); halaman diakses 7 Des 2026, tanggal data tidak tertera.",
+   "kutipan": "TKB90 = 14.35 %",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Data penerima dana ditransfer untuk penagihan ke PT Mitra Koleksi Mandiri, PT Luar Biasa Teknologi, dan PT Xing Hao Technology.",
+   "kutipan": "PT Mitra Koleksi Mandiri, PT Luar Biasa Teknologi, dan PT Xing Hao Technology untuk kepentingan penagihan tagihan pinjaman.;",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama_lengkap": {
+   "isi": "Tanda tangan digital dan E-KYC: PT Privy Identitas Digital dan PT Digital Tandatangan Asli.",
+   "kutipan": "PT Privy Identitas Digital dan PT Digital Tandatangan Asli untuk kepentingan Layanan tanda tangan digital dan E-KYC.",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan_2": {
+   "isi": "Email konsumen cs@cashcepat.co.id; telepon (021) 83782891/92 (Senin-Jumat 08:00-17:00, Sabtu 09:00-13:00).",
+   "kutipan": "cs@cashcepat.co.id",
+   "url": "https://cashcepat.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Artha Permata Makmur, izin usaha KEP-12/D.05/2021 tanggal 2021-02-23",
+   "kutipan": "PT Artha Permata Makmur\n  \n  Cashcepat\n  \n  KEP-12/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-02-23",
+   "kutipan": "PT Artha Permata Makmur\n  \n  Cashcepat\n  \n  KEP-12/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Artha Permata Makmur\n  \n  Cashcepat\n  \n  KEP-12/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "CASHCEPAT (cashcepat.id), status Terdaftar, terdaftar 24 Aug 2022",
+   "kutipan": "CASHCEPAT | cashcepat.id | ARTHA PERMATA MAKMUR | Domestik | Terdaftar | 24 Aug 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Artha Permata Makmur)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S001_pt_artha_permata_makmur.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__page_privacypolicy_html.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__privacypolicy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S001_pt_artha_permata_makmur.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_03d1c4e8.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_127c3e72.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_906d2f8c.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_9ab2a88d.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_b710ca9c.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_d1636664.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__page_privacypolicy_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__privacypolicy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_03d1c4e8.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_03d1c4e8__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_127c3e72.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_127c3e72__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_906d2f8c.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_906d2f8c__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_9ab2a88d.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_9ab2a88d__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_b710ca9c.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_b710ca9c__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__page_privacypolicy_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__page_privacypolicy_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__privacypolicy.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__privacypolicy__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S001_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S001_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S001_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S001_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S001_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S001_pt_artha_permata_makmur.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__page_privacypolicy_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__privacypolicy.txt"
+ ]
+}

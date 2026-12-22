@@ -1,0 +1,390 @@
+{
+ "kode": "S044",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Pohon Dana Indonesia",
+ "aplikasi": "Pohondana",
+ "situs": "https://pohondana.id/",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman About pohondana.id (diakses 19 Des 2026) mencantumkan Victoria Tahir sebagai Presiden Komisaris, Suwito sebagai Komisaris, dan Fina Valentin sebagai Presiden Direktur.",
+   "kutipan": "Victoria Tahir Presiden Komisaris ... Suwito Komisaris ... Fina Valentin Presiden Direktur",
+   "url": "https://www.pohondana.id/about",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan per 31 Desember 2025 (dalam jutaan Rupiah): total aset 22.856; ekuitas 19.524; pendapatan 24.251; jumlah laba komprehensif tahun berjalan 9.893. Halaman juga memuat opini audit 2025.",
+   "kutipan": "Total Aset 22.856 ... Total Liabilitas & Ekuitas 22.856 ... Pendapatan 24.251 ... JUMLAH LABA KOMPREHENSIF TAHUN BERJALAN 9.893",
+   "url": "https://www.pohondana.id/about",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Beranda Pohondana (diakses 19 Des 2026): total akumulasi pinjaman sejak berdiri Rp 3.961,63 M; total akumulasi pinjaman sepanjang tahun berjalan Rp 1.052,63 M; total outstanding Rp 400,6 M.",
+   "kutipan": "Rp 3.961,63 M Total Akumulasi Pinjaman Sejak Berdiri ... Rp 1.052,63 M Total Akumulasi Pinjaman Sepanjang Tahun Berjalan ... Rp 400,6 M Total Outstanding",
+   "url": "https://www.pohondana.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_01__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Persentase keberhasilan bayar dalam 90 hari sebesar 98,62 persen pada beranda (diakses 19 Des 2026).",
+   "kutipan": "98,62% Presentase Keberhasilan Bayar dalam 90 hari",
+   "url": "https://www.pohondana.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Program pinjaman karyawan untuk karyawan perusahaan yang telah bermitra dengan Pohondana (halaman arsip 2024); nama perusahaan mitra tidak disebut.",
+   "kutipan": "untuk membantu karyawan perusahaan yang telah bermitra dengan POHONDANA untuk memenuhi kebutuhan keuangan mendesak",
+   "url": "https://web.archive.org/web/20241111101050/https://www.pohondana.id/employee_loan",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__employee_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__employee_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__employee_loan__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Penyedia pinjaman karyawan yang bermitra dengan perusahaan rekanan untuk kebutuhan keuangan mendesak.",
+   "kutipan": "untuk membantu karyawan perusahaan yang telah bermitra dengan POHONDANA untuk memenuhi kebutuhan keuangan mendesak atau tujuan tertentu.",
+   "url": "https://web.archive.org/web/20241111101050/https://www.pohondana.id/employee_loan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__employee_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__employee_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__employee_loan__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pemberi pinjaman berupa orang perseorangan, badan hukum, badan usaha, atau lembaga internasional.",
+   "kutipan": "Pemberi Pinjaman adalah orang perseorangan, badan hukum, badan usaha atau lembaga International",
+   "url": "https://web.archive.org/web/20221129081943/https://pohondana.id/register/borrower/employee",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__register_borrower_employee.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__register_borrower_employee.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__register_borrower_employee__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Karyawan dari perusahaan yang bermitra dengan Pohon Dana.",
+   "kutipan": "untuk membantu karyawan perusahaan yang telah bermitra dengan POHONDANA untuk memenuhi kebutuhan keuangan mendesak atau tujuan tertentu.",
+   "url": "https://web.archive.org/web/20241111101050/https://www.pohondana.id/employee_loan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__employee_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__employee_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__employee_loan__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman karyawan dan pembiayaan invoice.",
+   "kutipan": "Employee Loans\nInvoice Financing",
+   "url": "https://web.archive.org/web/20241111101050/https://www.pohondana.id/employee_loan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__employee_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__employee_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__employee_loan__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pemberi dana mengisi formulir preferensi, lalu platform mendanai pinjaman secara otomatis.",
+   "kutipan": "You simply fill in the forms to let us know your preference, and our platform lets you lend automatically.",
+   "url": "https://web.archive.org/web/20190824025807/https://pohondana.id/pendanaan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__pendanaan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__pendanaan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__pendanaan__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif: portofolio pinjaman difokuskan membantu pengusaha berpenghasilan rendah.",
+   "kutipan": "Our loan portfolio focuses on helping low-income entrepreneurs rebuild their lives.",
+   "url": "https://web.archive.org/web/20190824025807/https://pohondana.id/pendanaan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__pendanaan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__pendanaan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__pendanaan__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Peminjam membayar biaya layanan fasilitas pinjaman dan biaya lain kepada Pohon Dana.",
+   "kutipan": "Peminjam memahami dan setuju mematuhi untuk membayar setiap layanan fasilitas Pinjaman, biaya lain-lain kepada POHON DANA",
+   "url": "https://web.archive.org/web/20190824022109/https://pohondana.id/syarat-dan-ketentuan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__syarat_dan_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__syarat_dan_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__syarat_dan_ketentuan__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Saat peminjam gagal bayar, Pohon Dana memberi peringatan berupa surat teguran.",
+   "kutipan": "Ketika Peminjam mengalami gagal bayar, POHON DANA akan memberikan peringatan dalam bentuk surat teguran",
+   "url": "https://web.archive.org/web/20190824022109/https://pohondana.id/syarat-dan-ketentuan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__syarat_dan_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__syarat_dan_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__syarat_dan_ketentuan__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pribadi dirahasiakan dan hanya dipakai untuk pemberian fasilitas pinjaman.",
+   "kutipan": "POHON DANA menyetujui untuk merahasiakan semua Data Pribadi dan tidak menggunakan Data Pribadi tersebut untuk tujuan apapun selain untuk pemberian fasilitas Pinjaman",
+   "url": "https://web.archive.org/web/20190824022133/https://pohondana.id/privacy-policy",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__privacy_policy.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__privacy_policy.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__privacy_policy__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Istilah Tenaga Profesional mengacu pada pejabat dan/atau pegawai yang resmi terdaftar; jumlahnya tidak tercantum.",
+   "kutipan": "Tenaga Profesional POHON DANA adalah setiap pejabat dan/atau pegawai dari POHON DANA yang telah resmi terdaftar",
+   "url": "https://web.archive.org/web/20190824022109/https://pohondana.id/syarat-dan-ketentuan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__syarat_dan_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__syarat_dan_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__syarat_dan_ketentuan__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Persyaratan peminjam: WNI usia 18-65 tahun yang menetap di Indonesia (cakupan provinsi tidak dirinci); kantor pusat di Jakarta Selatan.",
+   "kutipan": "Berusia 18 Tahun hingga 65 Tahun ... Menetap di Indonesia",
+   "url": "https://www.pohondana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_04__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Laporan laba rugi komprehensif tahun buku 2025 (jutaan rupiah): pendapatan 24.251; beban (11.176); lain-lain (3.226); jumlah laba komprehensif tahun berjalan 9.893; opini audit wajar tanpa pengecualian. Rincian beban per pos tidak tersedia.",
+   "kutipan": "Pendapatan\t24.251 ... Beban\t(11.176) ... Lain-lain\t(3.226) ... JUMLAH LABA KOMPREHENSIF TAHUN BERJALAN\t9.893",
+   "url": "https://www.pohondana.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Jangka waktu pembayaran 1-36 bulan (RIPLAY); beranda: tenor hingga 12 bulan dan limit pinjaman hingga Rp5 miliar; simulasi tenor 1, 3, 12 bulan.",
+   "kutipan": "Jangka Waktu Pembayaran\t1 – 36 bulan",
+   "url": "https://www.pohondana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_04__teks.pdf"
+   ]
+  },
+  "pendapatan_lengkap": {
+   "isi": "Bunga pinjaman antara 1.25% sampai 9% per bulan, biaya lain dijelaskan saat pengajuan, denda keterlambatan 2% per bulan dari jumlah tertunggak; simulasi: provisi Rp0, admin Rp50.000.",
+   "kutipan": "Biaya Bunga pinjaman yang diberikan antara 1.25% sd 9% perbulan. Dengan biaya lainnya yang akan di jelaskan pada saat pengajuan pinjaman. Biaya bunga dan biaya lainnya tidak termasuk denda keterlambatan. ... Denda keterlambatan 2 % perbulan dari jumlah tertunggak",
+   "url": "https://www.pohondana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_04__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Halaman beranda menampilkan \"8th Membangun Kepercayaan\" (usia 8 tahun; tahun pendirian tidak disebut); izin OJK KEP-126/D.05/2019.",
+   "kutipan": "8th Membangun Kepercayaan",
+   "url": "https://www.pohondana.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Mayapada Tower 1, Lt. 8, Jl. Jenderal Sudirman Kav. 28, Kuningan, Jakarta Selatan 12920.",
+   "kutipan": "MAYAPADA TOWER 1, Lt. 8 Jl. Jendral Sudirman No.Kav. 28, Kuningan, Kota Jakarta Selatan, DKI Jakarta 12920, Indonesia",
+   "url": "https://www.pohondana.id/contact",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_03__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "PT Mentos Ekspress memegang 2.800 lembar saham (70%); PT Cahayabaru Duta Pratama memegang 1.200 lembar saham (30%) dari seluruh saham ditempatkan dan disetor penuh.",
+   "kutipan": "PT Mentos Ekspress merupakan Badan Hukum Perseroan Terbatas yang didirikan berdasarkan hukum negara Republik Indonesia, yang berlamat kantor di Sona Topas Tower Lt. 8, Jl. Jend. Sudirman Kav. 26, Kelurahan Karet, Kecamatan Setiabudi, Kota Adm. Jakarta Selatan, DKI Jakarta, 12920. PT Mentos Ekspress ... PT Cahayabaru Duta Pratama merupakan Badan hukum Perseroan Terbatas yang didirikan berdasarkan hukum Republik Indonesia, yang beralamat di Ruko Grand Boulevard Blok E01 No.138, Kec. Panongan, Kab. Tangerang, Prov. Banten. PT Cahayabaru Duta Pratama adalah pemegang saham dengan kepemilikan saham",
+   "url": "https://www.pohondana.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota aktif Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI); izin OJK KEP-126/D.05/2019.",
+   "kutipan": "PT Pohon Dana Indonesia adalah Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBT) yang telah berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK) berdasarkan surat Keputusan Nomor KEP-126/D.05/2019 serta merupakan anggota aktif dari Asosiasi Fintech Pendanaan Bersama",
+   "url": "https://www.pohondana.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon 021-5229660; email customerservice@pohondana.id; WhatsApp peminjam 0818-189-660 dan pemberi dana 0819-01139-660; Senin-Jumat 08.30-17.30 WIB; ada halaman Mekanisme Pengaduan.",
+   "kutipan": "Layanan Telepon: 021-5229660 ... Layanan Email: customerservice@pohondana.id",
+   "url": "https://www.pohondana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_04__teks.pdf"
+   ]
+  },
+  "rencana_sdm_lengkap": {
+   "isi": "Presiden Komisaris Victoria Tahir; Komisaris Suwito; Presiden Direktur Fina Valentin.",
+   "kutipan": "Victoria Tahir ... Presiden Komisaris ... Suwito ... Komisaris ... Fina Valentin ... Presiden Direktur",
+   "url": "https://www.pohondana.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Pohon Dana Indonesia, izin usaha KEP-126/D.05/2019 tanggal 2019-12-13",
+   "kutipan": "PT Pohon Dana Indonesia\nPohondana\nKEP-126/D.05/2019\n13 Desember\n  2019",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-12-13",
+   "kutipan": "PT Pohon Dana Indonesia\nPohondana\nKEP-126/D.05/2019\n13 Desember\n  2019",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Pohondana\" dan situs https://pohondana.id/ (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Pohon Dana Indonesia\nPohondana\nKEP-126/D.05/2019\n13 Desember\n  2019",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "POHON DANA (pohondana.id), status Terdaftar, terdaftar 02 Jun 2021",
+   "kutipan": "POHON DANA | pohondana.id | POHON DANA INDONESIA | Domestik | Terdaftar | 02 Jun 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pohon Dana Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S044_pt_pohon_dana_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S044__employee_loan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S044__pendanaan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S044__privacy_policy.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S044__register_borrower_employee.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S044__syarat_dan_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S044_pt_pohon_dana_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__employee_loan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__p2_r2_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__p2_r2_lapkeu.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__privacy_policy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__register_borrower_employee.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__syarat_dan_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__employee_loan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__employee_loan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__pendanaan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__pendanaan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__privacy_policy.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__privacy_policy__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__register_borrower_employee.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__register_borrower_employee__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__syarat_dan_ketentuan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S044/S044__syarat_dan_ketentuan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S044_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S044_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S044_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S044_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S044_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S044_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S044_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S044_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S044_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S044_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S044_pt_pohon_dana_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S044__employee_loan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S044__pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S044__privacy_policy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S044__register_borrower_employee.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S044__syarat_dan_ketentuan.txt"
+ ]
+}

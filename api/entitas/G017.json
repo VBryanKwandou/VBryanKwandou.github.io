@@ -1,0 +1,281 @@
+{
+ "kode": "G017",
+ "kelompok": "120",
+ "label": "gagal",
+ "nama_pt": "PT Gerakan Digital Akselerasi Indonesia",
+ "aplikasi": "Pinjam KAN",
+ "situs": "http://pinjamkan.co.id",
+ "fakta": {
+  "alamat_kantor": {
+   "isi": "Kantor PT Gerakan Digital Akselerasi Indonesia (Pinjam KAN) menurut halaman kontak arsip 2019: Menara Mandiri 2, Lantai 16, Jl. Jend. Sudirman kav.54-55.",
+   "kutipan": "Menara Mandiri 2, Lantai 16 Jl. Jend. Sudirman kav.54-55",
+   "url": "https://web.archive.org/web/20191208011100/http://pinjamkan.co.id/contact.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__contact_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__contact_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__contact_html__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email info@pinjamkan.co.id; pengaduan lewat telepon dan email, layanan Senin sampai Jumat 09.00 sampai 17.00 WIB (halaman kontak arsip 2019).",
+   "kutipan": "Email: info@pinjamkan.co.id",
+   "url": "https://web.archive.org/web/20191208011100/http://pinjamkan.co.id/contact.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__contact_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__contact_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__contact_html__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Tampilan situs arsip 14 Agustus 2020: total akumulasi pinjaman sejak berdiri Rp1.697.970.000; total outstanding pinjaman Rp387.400.000 (tanpa tanggal rujukan).",
+   "kutipan": "Rp 1.697.970.000 Total Akumulasi Pinjaman Sejak Berdiri",
+   "url": "https://web.archive.org/web/20200814130838/https://pinjamkan.co.id/tentang-kami",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Tampilan situs arsip 14 Agustus 2020 mencantumkan TKB 90 : 100%. Angka ini klaim situs pada arsip, belum diverifikasi dengan data OJK.",
+   "kutipan": "Log In Lender Borrower TKB 90 : 100%",
+   "url": "https://web.archive.org/web/20200814130838/https://pinjamkan.co.id/tentang-kami",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Pinjaman disalurkan melalui agen-agen dari mitra (nama mitra tidak disebut), menurut FAQ arsip 14 Agustus 2020.",
+   "kutipan": "melalui agen-agen dari mitra kami",
+   "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Syarat pengajuan pinjaman (FAQ arsip Agustus 2020): berusia minimal 17 tahun dan memiliki KTP yang masih berlaku.",
+   "kutipan": "Berusia minimal 17 tahun, Memiliki KTP yang masih berlaku",
+   "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Bunga tergantung tenor/waktu pinjaman (sampai dengan maks 8%); biaya admin Rp35.000 untuk sekali transaksi; penalti Rp50.000 bila transaksi jatuh tempo (FAQ arsip 2020).",
+   "kutipan": "Besarnya bunga tergantung pada tenor/ waktu pinjaman (sampai dengan max 8%). ... Hanya ada biaya admin Rp. 35.000 ... Kami hanya mengenakan penalti sebesar Rp 50.000",
+   "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Per 30 Maret 2021, OJK mencatat satu penyelenggara fintech lending yang Surat Tanda Bukti Terdaftarnya dibatalkan, yaitu PT Gerakan Digital Akselerasi Indonesia; halaman ini tidak menyebut alasannya.",
+   "kutipan": "Adapun terdapat 1 (satu) penyelenggara fintech lending yang dibatalkan Surat Tanda Bukti Terdaftarnya, yaitu PT Gerakan Digital Akselerasi Indonesia",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-30-Maret-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__p2_ojk_30mar2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__p2_ojk_30mar2021.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__p2_ojk_30mar2021__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Perusahaan fintech peer-to-peer lending yang menyalurkan pinjaman berjaminan melalui agen dari mitra.",
+   "kutipan": "Perusahaan financial technology (fintech) peer-to-peer lending yang menyalurkan pinjaman berjaminan melalui agen-agen dari mitra kami.",
+   "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Peminjam WNI minimal 17 tahun dengan KTP berlaku dan HP layak.",
+   "kutipan": "Warga Negara Indonesia, Berusia minimal 17 tahun, Memiliki KTP yang masih berlaku, Memiliki HP (Smartphone) yang masih layak",
+   "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk Pinjaman Multiguna dengan jaminan HP.",
+   "kutipan": "Pinjaman Multiguna\ndengan Jaminan HP",
+   "url": "https://web.archive.org/web/20191208002648/http://pinjamkan.co.id/team.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__team_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__team_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__team_html__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan keuangan berjaminan sertifikat tanah dengan bunga flat 2,5% per bulan tanpa biaya admin.",
+   "kutipan": "Akses layanan keuangan berjaminan sertifikat tanah dengan bunga flat 2,5% perbulan tanpa biaya admin*",
+   "url": "https://web.archive.org/web/20200814130838/https://pinjamkan.co.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pengajuan dilakukan dengan mengunjungi agen terdekat.",
+   "kutipan": "Anda cukup mengunjungi agen terdekat dengan membawa KTP dan HP (smartphone) yang akan dijaminkan.",
+   "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Bantuan modal usaha dengan biaya ringan.",
+   "kutipan": "Dapatkan bantuan modal usaha dengan biaya ringan dan proses yang mudah di PinjamKAN.",
+   "url": "https://web.archive.org/web/20200814130838/https://pinjamkan.co.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga pinjaman bergantung pada tenor, maksimal 8%.",
+   "kutipan": "Besarnya bunga tergantung pada tenor/ waktu pinjaman (sampai dengan max 8%).",
+   "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Pinjaman berjaminan HP dengan tenor pendek.",
+   "kutipan": "Akses layanan keuangan berjaminan handphone dengan tenor pendek dan biaya terjangkau.",
+   "url": "https://web.archive.org/web/20200814130838/https://pinjamkan.co.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Jika 1 minggu tanpa konfirmasi, transaksi dinyatakan gagal bayar dan jaminan dialihkan.",
+   "kutipan": "Apabila selama 1 minggu tidak ada konfirmasi, maka transaksi akan kami nyatakan",
+   "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara memakai data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.",
+   "kutipan": "3. Penyelenggara dengan persetujuan dari masing-masing Pengguna",
+   "url": "https://web.archive.org/web/20191208002648/http://pinjamkan.co.id/team.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__team_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__team_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__team_html__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Gerakan Digital Akselerasi Indonesia, tanda terdaftar S -726/NB.213/2019 tanggal 2019-12-20",
+   "kutipan": "PT Gerakan Digital Akselerasi Indonesia \nS -726/NB.213/2019 \n20 Desember 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/Penyelenggara%20Fintech%20Lending%20Terdaftar%20dan%20Berizin%20di%20OJK%20per%2016%20Maret%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Gerakan Digital Akselerasi Indonesia).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Gerakan Digital Akselerasi Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak disebut di kalimat yang memuat nama (halaman OJK per 30 Maret 2021)",
+   "kutipan": "Adapun terdapat 1 (satu) penyelenggara fintech lending yang dibatalkan Surat Tanda Bukti Terdaftarnya, yaitu PT Gerakan Digital Akselerasi Indonesia.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-30-Maret-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G017_pt_gerakan_digital_akselerasi_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__contact_html.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__faq.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__lender.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__pendanaan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__team_html.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G017_pt_gerakan_digital_akselerasi_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__contact_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__lender.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__p2_ojk_30mar2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__team_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__contact_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__contact_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__lender.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__lender__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__p2_ojk_30mar2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__p2_ojk_30mar2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__pendanaan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__pendanaan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__team_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__team_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G017_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G017_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G017_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G017_pt_gerakan_digital_akselerasi_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__contact_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__lender.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__team_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G017__tentang_kami.txt"
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "kode": "S073",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Dana Pinjaman Inklusif",
+ "aplikasi": "PinjamanGo",
+ "situs": "https://pinjamango.co.id",
+ "fakta": {
+  "mitra_kerja_sama": {
+   "isi": "Laporan keuangan 2022 (PinjamanGo): perusahaan memiliki program perlindungan risiko untuk memastikan pengembalian pokok pendanaan dan bekerja sama dengan salah satu provider asuransi (nama provider tidak disebut).",
+   "kutipan": "bekerja sama dengan salah satu provider asuransi",
+   "url": "https://www.pinjamango.co.id/laporan/FinacialReport_DPI_2022.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_03__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Angka laporan keuangan (tabel 31 Desember 2025 dan 2024): jumlah aset Rp23.745.201.997; rugi tahun berjalan (Rp1.311.722.117).",
+   "kutipan": "JUMLAH ASET 23.745.201.997 ... RUGI TAHUN BERJALAN (1.311.722.117)",
+   "url": "https://www.pinjamango.co.id/laporan/FinacialReport_DPI_2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_06__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Beranda menampilkan TKB 90 = 96.15%.",
+   "kutipan": "TKB 90 = 96.15%",
+   "url": "https://www.pinjamango.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "PinjamanGo menawarkan pinjaman yang disebut profesional dan terpercaya, berizin resmi, dengan persetujuan cepat dan bunga rendah.",
+   "kutipan": "Pinjaman profesional dan terpercaya, berizin resmi, taat peraturan dengan persetujuan cepat dan bunga rendah.",
+   "url": "https://web.archive.org/web/20260117222014/https://www.pinjamango.co.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_1__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Simulasi di halaman produk menampilkan rentang jumlah pinjaman dari Rp400.000 sampai Rp10.000.000.",
+   "kutipan": "Rp400.000Rp10.000.000",
+   "url": "https://web.archive.org/web/20260117231425/https://www.pinjamango.co.id/product/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_3.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_3__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Pendapatan platform berupa bunga dan komisi partisipasi yang dibebankan ketika peminjam memperoleh pinjaman.",
+   "kutipan": "Pendapatan bunga dan komisi partisipasi dibebankan ketika peminjam memperoleh pinjaman.",
+   "url": "https://web.archive.org/web/20260117231425/https://www.pinjamango.co.id/product/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_3.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_3__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Platform PinjamanGo memiliki sertifikasi ISO/IEC 27001:2022 untuk sistem manajemen keamanan informasi.",
+   "kutipan": "Platform PinjamanGo telah memperoleh sertifikasi Sistem Manajemen Keamanan Informasi ISO/IEC 27001:2022.",
+   "url": "https://web.archive.org/web/20260117222014/https://www.pinjamango.co.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_1__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Tonny Lesmana ditunjuk sebagai Direktur Utama melalui RUPS pada 25 Januari 2021; Ary Handoko ditunjuk sebagai Direktur melalui RUPS yang sama.",
+   "kutipan": "Tonny Lesmana menjabat sebagai Direktur Utama PinjamanGo, setelah ditunjuk langsung melalui Rapat Umum Pemegang Saham (RUPS) pada tanggal 25 Januari 2021",
+   "url": "https://web.archive.org/web/20260117222014/https://www.pinjamango.co.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_1__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh 15.200 saham (nilai nominal Rp1.000.000) = Rp15.200.000.000 pada laporan keuangan 31 Desember 2025 (modal dasar 60.000 saham); tambahan uang muka setoran modal Rp12.733.911.079.",
+   "kutipan": "Modal ditempatkan dan disetor ... penuh -15.200 saham ... 15.200.000.000 ... Uang muka setoran modal ... 12.733.911.079",
+   "url": "https://www.pinjamango.co.id/laporan/FinacialReport_DPI_2025.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_06__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Beban usaha tahun buku 2025 (vs 2024, rupiah): gaji dan tunjangan 3.556.690.826 (3.913.289.531); umum dan administrasi 9.034.858.165 (4.668.808.652); pemasaran 99.741.593 (3.211.605); jumlah beban usaha 12.691.290.584 (8.585.309.788); pendapatan jasa pinjam-meminjam 7.027.567.815 (1.390.289.650); rugi usaha (5.663.722.769).",
+   "kutipan": "Gaji dan tunjangan ... 3.556.690.826 ... 3.913.289.531 ... Umum dan administrasi ... 9.034.858.165 ... 4.668.808.652 ... Pemasaran ... 99.741.593 ... 3.211.605 ... Jumlah Beban Usaha ... 12.691.290.584 ... 8.585.309.788",
+   "url": "https://www.pinjamango.co.id/laporan/FinacialReport_DPI_2025.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_06__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Peminjam individu berpenghasilan tetap yang memiliki KTP dan telepon; ada juga sisi pemberi dana (investor) dengan imbal hasil hingga 14% per tahun.",
+   "kutipan": "Persyaratan pengajuannya mudah, hanya perlu menyiapkan Kartu Tanda Penduduk (KTP), nomor telepon rumah, dan penghasilan tetap.",
+   "url": "https://www.pinjamango.co.id/product/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_04__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Pemohon wajib memiliki E-KTP, rekening bank atas nama pribadi, dan nomor handphone aktif; limit mulai Rp400.000.",
+   "kutipan": "Ada wajib memiliki E-KTP , nomor rekening bank atas nama pribadi, dan pastikan nomor handphone anda aktif.",
+   "url": "https://www.pinjamango.co.id/help/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_06__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pinjaman tunai lewat aplikasi (cair dalam 1 menit, tanpa agunan) dengan alur registrasi, penilaian kredit, persetujuan, pembayaran kembali; layanan pelanggan 24/7 dan layanan pengaduan.",
+   "kutipan": "Cair dalam 1 menit. Tanpa agunan & pemeriksaan cepat, disesuaikan dengan kebutuhan Anda ... Pembayaran lebih awal dapat memperbaiki skor kredit, sehingga lebih mudah untuk meminjam lagi.",
+   "url": "https://www.pinjamango.co.id/product/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_04__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "PinjamanGo disebut produk fintech di Indonesia; kantor pusat, operasional, dan pelayanan pelanggan semuanya di DKI Jakarta (pembatasan wilayah layanan tidak dirinci).",
+   "kutipan": "PinjamanGo adalah produk layanan pinjaman berbasis teknologi finansial (Fintech) di Indonesia.",
+   "url": "https://www.pinjamango.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_01__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penilaian kredit (periksa dan verifikasi informasi) sebelum persetujuan, hasil simulasi bergantung analisis kredit dan kebijakan platform; pembayaran tepat waktu memperbaiki catatan/skor kredit; ada kegiatan penagihan (berita \"PinjamanGo Perketat Penagihan Saat Pandemi\"). Asuransi tidak disebut.",
+   "kutipan": "02 Penilaian Kredit ... Periksa dan verifikasi informasi Anda ... Bayar tagihan tepat waktu, ikuti petunjuk di aplikasi, dan pertahankan catatan kredit yang baik ... PinjamanGo Perketat Penagihan Saat Pandemi.",
+   "url": "https://www.pinjamango.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_01__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Pendirian PT Dana Pinjaman Inklusif (platform PinjamanGo) pada 13 November 2017.",
+   "kutipan": "13 November 2017 ... Pendirian PT Dana Pinjaman Inklusif dengan nama platform PinjamanGo.",
+   "url": "https://www.pinjamango.co.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_05__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor Pusat: Menara Tekno Lt.7, Jl. Fachrudin No.19, Tanah Abang, Jakarta Pusat; Kantor Operasional: Jl. Timah, Kemayoran, Jakarta Pusat; Kantor Non-Operasional & Pelayanan Pelanggan: Roxy Square Lt. 2, Jl. Kyai Tapa No.1, Jakarta Barat.",
+   "kutipan": "Menara Tekno Lt.7, Jl. Fachrudin No.19, Kel. Kp. Bola, Kec. Tanah Abang, Jakarta Pusat, DKI Jakarta 10250 - Indonesia ... Jl. Timah, RT.1/RW.1, Harapan Mulya, Kec. Kemayoran, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10620 - Indonesia ... Roxy Square Lt. 2, Jl. Kyai Tapa No.1, RT.10/RW.10, Tomang, Kec. Grogol Petamburan, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11440 - Indonesia",
+   "url": "https://www.pinjamango.co.id/call-center/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_03__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: Sino Ronhui New Material Co., Limited (Hong Kong, didirikan 2018) dan PT Lucky Eight Success; porsi kepemilikan tidak disebut.",
+   "kutipan": "Profil Pemegang Saham ... Sino Ronhui New Material Co., Limited ... PT Lucky Eight Success",
+   "url": "https://www.pinjamango.co.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_05__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Sejak pendirian: pinjaman total 3,20 triliun, 297,07 ribu peminjam total, pinjaman kumulatif tahunan 33,97 miliar (halaman diakses 7 Des 2026; satuan mata uang rupiah tidak tertulis eksplisit).",
+   "kutipan": "3,20 triliun ... Jumlah pinjaman total sejak pendirian ... 297,07 ribu ... Jumlah total peminjam sejak didirikan ... 33,97 miliar",
+   "url": "https://www.pinjamango.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_01__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Memperoleh sertifikasi ISO/IEC 27001:2022 pada 15 Agustus 2025; izin usaha OJK KEP-124/D.05/2019.",
+   "kutipan": "15 Agustus 2025 ... Platform PinjamanGo telah memperoleh sertifikasi Sistem Manajemen Keamanan Informasi ISO/IEC 27001:2022.",
+   "url": "https://www.pinjamango.co.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_05__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Dewan Komisaris: Ronald Haeg S. Halomoan; Direktur Utama: Bonar Gema Soaloon; Direktur: Ary Handoko (catatan situs: dalam proses perubahan pengurus di OJK). Jumlah karyawan tidak disebut.",
+   "kutipan": "Ronald Haeg S. Halomoan ... Bonar Gema Soaloon ... Ary Handoko",
+   "url": "https://www.pinjamango.co.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_05__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon (088) 1234-2290 | (021) 3003-3039 | (021) 3007-7235 | (021) 3020-8280; email CS cs@pinjamango.co.id; jam Senin-Jumat 08.30-17.30, Sabtu-Minggu 09.00-12.00; ada halaman Layanan Pengaduan.",
+   "kutipan": "(088) 1234-2290   |   (021) 3003-3039   |   (021) 3007-7235 |   (021) 3020-8280 ... Email CS: cs@pinjamango.co.id",
+   "url": "https://www.pinjamango.co.id/call-center/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_03__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman daring dengan persetujuan cepat dan bunga rendah, berizin resmi.",
+   "kutipan": "Pinjaman profesional dan terpercaya, berizin resmi, taat peraturan dengan persetujuan cepat dan bunga rendah.",
+   "url": "https://web.archive.org/web/20260117222014/https://www.pinjamango.co.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_1__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Layanan diakses melalui aplikasi resmi PinjamanGo; pengguna diminta tidak percaya penawaran di luar aplikasi resmi.",
+   "kutipan": "Jangan percaya penawaran di luar aplikasi resmi PinjamanGo",
+   "url": "https://web.archive.org/web/20260117231425/https://www.pinjamango.co.id/product/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_3.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_3__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Dana Pinjaman Inklusif, izin usaha KEP-124/D.05/2019 tanggal 2019-12-13",
+   "kutipan": "PT Dana Pinjaman Inklusif\nPinjamanGo\nKEP-124/D.05/2019\n13 Desember\n  2019",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-12-13",
+   "kutipan": "PT Dana Pinjaman Inklusif\nPinjamanGo\nKEP-124/D.05/2019\n13 Desember\n  2019",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Dana Pinjaman Inklusif\nPinjamanGo\nKEP-124/D.05/2019\n13 Desember\n  2019",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "PINJAMANGO (pinjamango.co.id), status Terdaftar, terdaftar 11 May 2021",
+   "kutipan": "PINJAMANGO | pinjamango.co.id | DANA PINJAMAN INKLUSIF | Domestik | Terdaftar | 11 May 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Pinjaman Inklusif)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S073_pt_dana_pinjaman_inklusif.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S073__tambahan_1.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S073__tambahan_2.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S073__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S073_pt_dana_pinjaman_inklusif.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_01_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_03_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_04_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_05_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_06_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__p2_direktori_lpbbti_agustus_2026.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__p2_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__p2_syarat_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_01_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_01_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_02_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_03_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_03_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_04_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_04_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_05_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_05_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_06_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_06_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__tambahan_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S073/live_01_FinacialReport_DPI_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S073/live_02_FinacialReport_DPI_2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S073/live_03_FinacialReport_DPI_2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S073/live_04_FinacialReport_DPI_2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S073/live_05_FinacialReport_DPI_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S073/live_06_FinacialReport_DPI_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S073_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S073_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S073_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S073_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S073_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S073_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S073_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S073_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S073_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S073_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S073_pt_dana_pinjaman_inklusif.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S073__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S073__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S073__tambahan_3.txt"
+ ]
+}

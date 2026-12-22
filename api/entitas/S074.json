@@ -1,0 +1,352 @@
+{
+ "kode": "S074",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Lumbung Dana Indonesia",
+ "aplikasi": "RpDana",
+ "situs": "http://rpdana.co.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Kami RpDana: Rico Rustombi (Pendiri, Komisaris Utama & Pemegang Saham); Yoga Mahesa (Presiden Direktur); Victor Laoh (Direktur).",
+   "kutipan": "Rico Rustombi Pendiri, Komisaris Utama & Pemegang Saham ... Yoga Mahesa Presiden Direktur",
+   "url": "https://rpdana.co.id/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "RpDana adalah platform peer to peer (P2P) lending yang menyediakan pinjaman tanpa agunan dengan pembayaran angsuran; dapat diakses seluruh pengguna aplikasi di Android dan iOS (halaman RIPLAY).",
+   "kutipan": "RpDana adalah platform peer to peer (P2P) Lending yang menyediakan pinjaman tanpa agunan dengan pembayaran angsuran",
+   "url": "https://rpdana.co.id/riplay/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Perorangan berusia di atas 18 tahun dan/atau memiliki KTP, WNI, berdomisili di Indonesia.",
+   "kutipan": "Perorangan dengan usia di atas 18 tahun dan/atau memiliki KTP. ... Berdomisili wilayah Indonesia",
+   "url": "https://rpdana.co.id/riplay/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Syarat peminjam: WNI, perorangan di atas 18 tahun dan/atau memiliki KTP, berdomisili di wilayah Indonesia, memiliki e-KTP asli, email pribadi, dan penghasilan minimal Rp4.000.000.",
+   "kutipan": "Warga Negara Indonesia (WNI) ... Perorangan dengan usia di atas 18 tahun dan/atau memiliki KTP. ... Berdomisili wilayah Indonesia ... Memiliki bukti identitas asli berupa e-KTP ... Memiliki penghasilan minimal Rp. 4.000.000,-",
+   "url": "https://rpdana.co.id/riplay/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman tanpa agunan atau jaminan fisik dengan limit hingga Rp45.000.000, proses cepat dan mudah.",
+   "kutipan": "Dapatkan pinjaman hingga Rp45.000.000 dengan proses yang cepat dan mudah, tanpa perlu memberikan jaminan fisik.",
+   "url": "https://rpdana.co.id/produk/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_03__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pengajuan diproses dengan cepat; setelah disetujui dana dapat dicairkan sekitar 5 menit. Layanan pelanggan: telepon 021-31161588 dan email cs@rpdana.co.id.",
+   "kutipan": "Pengajuan diproses dengan cepat. Setelah pengajuan disetujui, dana dapat dicairkan dalam waktu sekitar 5 menit.",
+   "url": "https://rpdana.co.id/produk/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_03__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Peminjam harus berdomisili di wilayah Indonesia; cakupan provinsi tidak dirinci di halaman.",
+   "kutipan": "Berdomisili wilayah Indonesia",
+   "url": "https://rpdana.co.id/riplay/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Sumber pendapatan utama dari bunga pinjaman maksimal 0,3% per hari; bunga keterlambatan maksimal 0,2% per hari; biaya eSign dan pihak ketiga diinformasikan di aplikasi.",
+   "kutipan": "Bunga pinjaman maksimal 0,3% per hari. ... Bunga keterlambatan maksimal 0,2% per hari, tidak melebihi 100% pokok pinjaman.",
+   "url": "https://rpdana.co.id/riplay/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Laporan laba rugi tahun buku 2025 (rupiah): beban pokok pendapatan (49.116.321.508) pada 2025 dan (21.213.483.380) pada 2024; beban administrasi dan umum (28.504.533.004) pada 2025 dan (8.694.773.218) pada 2024.",
+   "kutipan": "(49.116.321.508) ... (21.213.483.380) ... Beban administrasi dan umum ... (28.504.533.004) ... (8.694.773.218)",
+   "url": "https://rpdana.co.id/audit/audit2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_06__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor 30, 60, 90, 120, 150, dan 180 hari; tenor 30 dan 60 hari dengan cicilan rata setiap 15 hari; limit hingga Rp45.000.000.",
+   "kutipan": "RpDana menyediakan pilihan tenor 30, 60, 90, 120, 150, dan 180 hari. Tenor 30 dan 60 hari memiliki cicilan rata setiap 15 hari.",
+   "url": "https://rpdana.co.id/riplay/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penolakan pengajuan jika syarat atau hasil verifikasi tidak sesuai; keterlambatan pelunasan dicatat di SLIK OJK dengan kualitas kredit yang kurang baik. Asuransi dan mekanisme penagihan tidak dirinci.",
+   "kutipan": "RpDana berhak menolak pengajuan pinjaman apabila Pengguna tidak memenuhi persyaratan ... pengguna akan tercatat pada SLIK OJK dengan kualitas kredit yang kurang baik",
+   "url": "https://rpdana.co.id/riplay/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses, memperoleh, menyimpan, dan memanfaatkan data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan",
+   "url": "https://rpdana.co.id/riplay/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Dewan Komisaris: Rico Rustombi (Pendiri, Komisaris Utama & Pemegang Saham), Soeko Teguh Jektiadji (Co-Founder & Komisaris). Dewan Direksi: Yoga Mahesa (Presiden Direktur), Victor Laoh (Direktur). Jumlah karyawan tidak disebut.",
+   "kutipan": "Pendiri, Komisaris Utama & Pemegang Saham ... Co-Founder & Komisaris ... Presiden Direktur ... Yoga Mahesa adalah seorang profesional ... Victor Laoh adalah eksekutif visioner",
+   "url": "https://rpdana.co.id/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Pemegang saham Rico Rustombi mendirikan RpDana pada tahun 2017.",
+   "kutipan": "Sebagai pemegang saham, Rico mendirikan RpDana di tahun 2017",
+   "url": "https://rpdana.co.id/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: Rico Rustombi (pendiri), Shelby Januar Reoli, dan Aloysius Nathan, M.Sc.; porsi kepemilikan tidak disebut.",
+   "kutipan": "Sebagai pemegang saham, Rico mendirikan RpDana ... Shelby Januar Reoli ... Aloysius Nathan merupakan pemegang saham PT Lumbung Dana Indonesia",
+   "url": "https://rpdana.co.id/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor Rp19.200.000.000 per 1 Januari 2024 (modal dasar 20.200 lembar saham nominal Rp1.000.000); pada 2025 terdapat arus kas pendanaan dari modal ditempatkan dan disetor Rp1.000.000.000.",
+   "kutipan": "Saldo per 1 Januari 2024 19.200.000.000 ... Modal dasar 20.200 lembar saham nilai ... Modal ditempatkan dan disetor 1.000.000.000",
+   "url": "https://rpdana.co.id/audit/audit2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_06__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Halaman situs (diakses 19 Des 2026): 595.0K penerima dana sejak memulai usaha dengan total pendanaan 5.8T; tahun berjalan 303.7K penerima dana dan penyaluran 2.9T; 29 pemberi dana aktif sejak memulai usaha; posisi akhir 68.8K penerima dana, 8 pemberi dana aktif pada tahun berjalan, dan pendanaan outstanding 233.9B. Satuan tersirat rupiah.",
+   "kutipan": "595.0K Penerima dana sejak kami memulai usaha ... 303.7K Penerima dana pada tahun berjalan ... 2.9T Nilai pendanaan disalurkan di tahun berjalan ... 233.9B Nilai pendanaan outstanding",
+   "url": "https://rpdana.co.id/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Situs menampilkan lencana \"BERSERTIFIKASI ISO\" (jenis dan nomor standar tidak disebut) dan terdaftar sebagai Penyelenggara Sistem Elektronik.",
+   "kutipan": "BERSERTIFIKASI ISO ... TERDAFTAR SEBAGAI PENYELENGGARA SISTEM ELEKTRONIK",
+   "url": "https://rpdana.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_01__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota resmi AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia), anggota Fintech Indonesia, dan terdaftar sebagai anggota LAPS.",
+   "kutipan": "RpDana merupakan anggota resmi Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) ... TERDAFTAR SEBAGAI ANGGOTA LAPS",
+   "url": "https://rpdana.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor RpDana: Ruko Victoria Lane No.15, Jl. Lingkar Barat, Kota Tangerang, Banten 15143 (halaman hubungi kami).",
+   "kutipan": "Ruko Victoria Lane No.15 Jl. Lingkar Barat, RT.003/RW.004 ... Kota Tangerang, Banten 15143",
+   "url": "https://rpdana.co.id/hubungi-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_06__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon 021-31161588; email cs@rpdana.co.id; layanan pelanggan melalui Live Chat, email, atau telepon.",
+   "kutipan": "Hubungi tim Layanan Pelanggan kami melalui Live Chat, email, atau telepon. ... cs@rpdana.co.id",
+   "url": "https://rpdana.co.id/hubungi-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_06__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan laba rugi tahun buku 2025 vs 2024 (rupiah): pendapatan 83.709.353.062 vs 30.281.239.191; laba usaha 6.088.498.550 vs 372.982.593; laba bersih tahun berjalan 5.492.200.712 pada 2025.",
+   "kutipan": "PENDAPATAN ... 83.709.353.062 ... 30.281.239.191 ... LABA USAHA ... 6.088.498.550 ... LABA BERSIH TAHUN BERJALAN ... 5.492.200.712",
+   "url": "https://rpdana.co.id/audit/audit2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_06__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Lumbung Dana Indonesia, izin usaha KEP-21/D.05/2021 tanggal 2021-04-14",
+   "kutipan": "PT Lumbung Dana Indonesia\n  \n  RpDana\n  \n  KEP-21/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-04-14",
+   "kutipan": "PT Lumbung Dana Indonesia\n  \n  RpDana\n  \n  KEP-21/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"RpDana\" dan situs http://rpdana.co.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Lumbung Dana Indonesia\n  \n  RpDana\n  \n  KEP-21/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Lumbung Dana Indonesia\n  \n  RpDana\n  \n  KEP-21/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "LUMBUNG DANA (lumbungdana.co.id), status Dicabut Mandiri, terdaftar 18 Jul 2022; Lumbung Dana (lumbungdana.co.id), status Terdaftar, terdaftar 24 Jul 2025; RpDana (rpdana.co.id), status Terdaftar, terdaftar 02 Sep 2026",
+   "kutipan": "LUMBUNG DANA | lumbungdana.co.id | LUMBUNG DANA INDONESIA | Domestik | Dicabut Mandiri | 18 Jul 2022 | Lumbung Dana | lumbungdana.co.id | LUMBUNG DANA INDONESIA | Domestik | Terdaftar | 24 Jul 2025 | RpDana | rpdana.co.id | LUMBUNG DANA INDONESIA | Domestik | Terdaftar | 02 Sep 2026",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Lumbung Dana Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S074_pt_lumbung_dana_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S074_pt_lumbung_dana_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_01_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S074__live_pdf_06_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_01_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_01_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_02_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_06_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S074/S074__live_pdf_06_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S074/live_01_audit2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S074/live_02_audit2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S074/live_03_audit2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S074/live_04_audit2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S074/live_05_audit2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S074/live_06_audit2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S074_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S074_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S074_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S074_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S074_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S074_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S074_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S074_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S074_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S074_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S074_pt_lumbung_dana_indonesia.txt"
+ ]
+}

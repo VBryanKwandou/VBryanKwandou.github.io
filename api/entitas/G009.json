@@ -1,0 +1,229 @@
+{
+ "kode": "G009",
+ "kelompok": "120",
+ "label": "gagal",
+ "nama_pt": "PT Berkah Finteck Syariah",
+ "aplikasi": "Finteck Syariah",
+ "situs": "www.finteksyariah.co.id",
+ "fakta": {
+  "riwayat_perusahaan_lengkap": {
+   "isi": "Direktori OJK per 8 September 2021 mencatat 7 pembatalan tanda bukti terdaftar fintech lending karena ketidakmampuan penyelenggara meneruskan kegiatan operasional, termasuk PT Berkah Finteck Syariah. Dataset mencatat tanda terdaftar 2019-10-30 s.d. 2021-09-02.",
+   "kutipan": "pembatalan tanda bukti terdaftar fintech lending dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional ... PT Berkah Finteck Syariah;",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-8-September-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_ojk_direktori_8sep2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_ojk_direktori_8sep2021.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_ojk_direktori_8sep2021__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Fokus pembiayaan pada IKM dan UKM khusus di bidang perikanan, peternakan dan properti syariah (artikel media 28 Agustus 2020).",
+   "kutipan": "fokus melakukan pembiayaan pada industri kecil menengah (IKM) dan usaha kecil menengah (UKM) khusus di bidang perikanan, peternakan dan properti syariah",
+   "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_media_trenasia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk berbasis syariah menurut artikel media 28 Agustus 2020: pendanaan musyarakah dan mudharabah, serta pembiayaan IMBT (sewa berakhir hibah), ijarah multijasa, dan murabahah.",
+   "kutipan": "Ijarah Muntahiya Bi Tamlik (IMBT) ... Pembiayaan Ijarah Muntahiya Bi Tamlik (IMBT) adalah pembiayaan yang memberikan akses pembiayaan kepada masyarakat",
+   "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_media_trenasia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Peran sebagai wakil yang mempertemukan penerima pendanaan atau pembiayaan (LKS atau masyarakat) dengan pemberi pendanaan melalui akad wakalah bi al ujrah (artikel media 28 Agustus 2020).",
+   "kutipan": "Selanjutnya, BFS mempertemukan pihak penerima pendanaan (LKS) kepada pemberi pendanaan",
+   "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_media_trenasia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Penerima pendanaan dapat berupa koperasi syariah, Lembaga Keuangan Mikro Syariah (LKMS), dan Bank Pembiayaan Rakyat Syariah (BPRS) yang mengajukan permohonan modal usaha (artikel media 28 Agustus 2020).",
+   "kutipan": "koperasi syariah, Lembaga Keuangan Mikro Syariah (LKMS) dan Bank Pembiayaan Rakyat Syariah (BPRS) dapat mengajukan permohonan modal usaha",
+   "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_media_trenasia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Perusahaan didirikan pada tahun 2019 awal di Surabaya, Jawa Timur (artikel media 28 Agustus 2020).",
+   "kutipan": "Perusahaan ini didirikan pada tahun 2019 awal di Surabaya, Jawa Timur.",
+   "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_media_trenasia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Menurut artikel media 28 Agustus 2020, BFS tergabung dalam AFPI dan juga menjadi bagian dari Asosiasi Fintech Syariah Indonesia (AFSI).",
+   "kutipan": "BFS tergabung dalam Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) dan juga menjadi bagian dari Asosiasi Fintech Syariah Indonesia (AFSI)",
+   "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_media_trenasia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Menurut artikel media 28 Agustus 2020, nilai TKB90 BFS mencapai level 100%. Ini nilai tahun 2020, bukan data terkini.",
+   "kutipan": "nilai TKB90 atau Tingkat Keberhasilan Bayar pada hari ke-90 nasabah BFS mencapai level 100%",
+   "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_media_trenasia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Tercatat di Direktori OJK 30 Okt 2019 sampai 2 Sep 2021. Pada direktori OJK 8 September 2021, nama perusahaan masuk daftar 7 penyelenggara yang tanda bukti terdaftarnya dibatalkan karena tidak mampu meneruskan kegiatan operasional.",
+   "kutipan": "terdapat 7 (tujuh) pembatalan tanda bukti terdaftar fintech lending dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional ... PT Berkah Finteck Syariah",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-8-September-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_ojk_direktori_8sep2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_ojk_direktori_8sep2021.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_ojk_direktori_8sep2021__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Slogan halaman depan situs: membangun kesejahteraan ekonomi umat.",
+   "kutipan": "Bersama Membangun Kesejahteraan Ekonomi Ummat",
+   "url": "https://web.archive.org/web/20210925144100/https://finteksyariah.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009_pt_berkah_finteck_syariah.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009_pt_berkah_finteck_syariah__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Jenis usaha syariah.",
+   "kutipan": "Jenis usaha: syariah",
+   "url": "https://web.archive.org/web/20210925144100/https://finteksyariah.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009_pt_berkah_finteck_syariah.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009_pt_berkah_finteck_syariah__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Berkah Finteck Syariah, tanda terdaftar S-600/NB.213/2019 tanggal 2019-10-30",
+   "kutipan": "PT Berkah Finteck Syariah \nS-600/NB.213/2019 \n30 Oktober 2019 \nSyariah",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PENYELENGGARA%20FINTECH%20LENDING%20TERDAFTAR%20DAN%20BERIZIN%20DI%20OJK%20PER%202%20SEPTEMBER%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Finteck Syariah\" dan situs www.finteksyariah.co.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Berkah Finteck Syariah \nS-600/NB.213/2019 \n30 Oktober 2019 \nSyariah",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PENYELENGGARA%20FINTECH%20LENDING%20TERDAFTAR%20DAN%20BERIZIN%20DI%20OJK%20PER%202%20SEPTEMBER%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "BERKAH FINTEK SYARIAH (finteksyariah.co.id), status Terdaftar, terdaftar 03 Aug 2021",
+   "kutipan": "BERKAH FINTEK SYARIAH | finteksyariah.co.id | BERKAH FINTECK SYARIAH | Domestik | Terdaftar | 03 Aug 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Berkah Finteck Syariah)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak mampu meneruskan kegiatan operasional (halaman OJK per 8 September 2021)",
+   "kutipan": "Selain itu, terdapat 7 (tujuh) pembatalan tanda bukti terdaftar fintech lending dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional. Adapun penyelenggara dimaksud yaitu: ... PT Berkah Finteck Syariah;",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-8-September-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G009_pt_berkah_finteck_syariah.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G009__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G009_pt_berkah_finteck_syariah.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_media_trenasia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_ojk_direktori_8sep2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_ojk_direktori_8sep2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_ojk_direktori_8sep2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009_pt_berkah_finteck_syariah.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009_pt_berkah_finteck_syariah__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G009_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G009_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G009_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G009_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G009_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G009_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G009_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G009_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G009_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G009_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G009_pt_berkah_finteck_syariah.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G009__tambahan_1.txt"
+ ]
+}

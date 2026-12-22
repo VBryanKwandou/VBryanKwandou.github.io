@@ -1,0 +1,290 @@
+{
+ "kode": "S025",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Ammana Fintek Syariah",
+ "aplikasi": "Ammana",
+ "situs": "https://ammana.id/",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman FAQ ammana.id (diambil 2026): Direktur Utama Lutfi Adhiansyah, Direktur Widji Tri Kusuma Adhi, Komisaris Utama Supriyono. Tanggal data tidak tertulis.",
+   "kutipan": "Direktur Utama: Lutfi Adhiansyah, Direktur: Widji Tri Kusuma Adhi, Komisaris Utama: Supriyono",
+   "url": "https://ammana.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Menurut RIPLAY Ammana: biaya layanan atau bunga pinjaman mengikuti ketentuan OJK dan AFPI, tidak melebihi 0,3% per hari; bunga keterlambatan harian maksimal 0,3% per hari dan tidak melebihi 100% dari pokok.",
+   "kutipan": "Biaya layanan atau bunga pinjaman Ammana mengikuti ketentuan yang diatur oleh OJK dan AFPI, dimana tidak melebihi 0,3% per hari",
+   "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Ammana adalah platform LPBBTI yang berizin dan diawasi OJK.",
+   "kutipan": "adalah platform Layanan Pendanaan Berbasis Teknologi Informasi (LPBBTI) yang berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK)",
+   "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Masyarakat Indonesia, terutama yang tidak memiliki rekening bank.",
+   "kutipan": "terutama bagi mereka yang tidak memiliki rekening bank",
+   "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Masyarakat yang tidak memiliki rekening bank dan kurang memiliki akses produk keuangan.",
+   "kutipan": "terutama bagi mereka yang tidak memiliki rekening bank dan kurang memiliki akses produk",
+   "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman dana tunai tanpa agunan dengan pembayaran harian 21 atau 28 hari.",
+   "kutipan": "Produk pinjaman dana tunai tanpa agunan, dengan pilihan metode pembayaran harian, 21 atau 28 hari",
+   "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Produk untuk kebutuhan produktif maupun konsumtif dengan pengajuan cepat dan mudah.",
+   "kutipan": "baik untuk kebutuhan produktif maupun konsumtif dengan proses pengajuan cepat dan mudah",
+   "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Situs web dan aplikasi mobile Ammana.",
+   "kutipan": "pengguna aplikasi mobile",
+   "url": "https://web.archive.org/web/20240129101301/https://ammana.id/privacy-policy",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__privacy_policy.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__privacy_policy.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__privacy_policy__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Seluruh masyarakat yang berada di wilayah Indonesia.",
+   "kutipan": "bagi seluruh masyarakat yang berada di wilayah Indonesia",
+   "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Campuran: kebutuhan produktif maupun konsumtif.",
+   "kutipan": "baik untuk kebutuhan produktif maupun konsumtif",
+   "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Biaya layanan atau bunga pinjaman maksimal 0,3% per hari, mengikuti ketentuan OJK dan AFPI.",
+   "kutipan": "Biaya layanan atau bunga pinjaman Ammana mengikuti ketentuan yang diatur oleh OJK dan AFPI, dimana tidak melebihi 0,3% per hari",
+   "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Pembayaran harian dengan pilihan 21 atau 28 hari; plafon tidak tercantum pada sumber.",
+   "kutipan": "Produk pinjaman dana tunai tanpa agunan, dengan pilihan metode pembayaran harian, 21 atau 28 hari",
+   "url": "https://web.archive.org/web/20250325043722/https://ammana.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko gagal bayar ditanggung sepenuhnya oleh pemberi pembiayaan, bukan penyelenggara.",
+   "kutipan": "Risiko pembiayaan atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pembiayaan.",
+   "url": "https://web.archive.org/web/20220124012439/https://ammana.id/blog/post/gambaran-berapa-estimasi-biaya-berangkat-haji",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengumpulkan informasi finansial dan pribadi pengguna saat memakai aplikasi.",
+   "kutipan": "Kami mengumpulkan informasi finansial dan pribadi dari anda sewaktu Anda menggunakan aplikasi kami",
+   "url": "https://web.archive.org/web/20240129101301/https://ammana.id/privacy-policy",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__privacy_policy.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__privacy_policy.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__privacy_policy__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direktur Utama Lutfi Adhiansyah, Direktur Widji Tri Kusuma Adhi, Komisaris Utama Supriyono.",
+   "kutipan": "Direktur Utama: Lutfi Adhiansyah, Direktur: Widji Tri Kusuma Adhi, Komisaris Utama: Supriyono",
+   "url": "https://web.archive.org/web/20260921022110/https://ammana.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025_pt_ammana_fintek_syariah.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025_pt_ammana_fintek_syariah__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI; izin OJK KEP-123/0.55/2019.",
+   "kutipan": "Berizin dan Diawasi oleh OTORITAS JASA KEUANGAN KEP-123/0.55/2019. Anggota dari ASOSIASI FINTECH PENDANAAN BERSAMA INDONESIA.",
+   "url": "https://ammana.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Mampang Square Blok B6, Jl. Mampang Prapatan Raya Nomor 88, Tegal Parang, Jakarta Selatan.",
+   "kutipan": "Mampang Square Blok B6 - Jl. Mampang Prapatan Raya Nomor 88, Tegal Parang, Jakarta Selatan",
+   "url": "https://ammana.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email pengaduan support@ammana.id.",
+   "kutipan": "Email Pengaduan: support@ammana.id",
+   "url": "https://ammana.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01__teks.pdf"
+   ]
+  },
+  "rencana_sdm_lengkap": {
+   "isi": "Direktur Utama Lutfi Adhiansyah, Direktur Widji Tri Kusuma Adhi, Komisaris Utama Supriyono.",
+   "kutipan": "Direktur Utama: Lutfi Adhiansyah, Direktur: Widji Tri Kusuma Adhi, Komisaris Utama: Supriyono",
+   "url": "https://ammana.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_lengkap": {
+   "isi": "Pendanaan online hingga Rp5 Juta; syarat WNI usia 21-65 tahun, bekerja atau punya usaha, punya rekening bank.",
+   "kutipan": "Anda Warga Negara Indonesia, Berdomisili di Indonesia, Berusia 21-65 tahun",
+   "url": "https://ammana.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Ammana Fintek Syariah, izin usaha KEP-123/D.05/2019 tanggal 2019-12-13",
+   "kutipan": "PT Ammana Fintek Syariah\nAmmana\nKEP-123/D.05/2019\n13 Desember 2019\nSyariah",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-12-13",
+   "kutipan": "PT Ammana Fintek Syariah\nAmmana\nKEP-123/D.05/2019\n13 Desember 2019\nSyariah",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "AMMANA (ammana.id), status Terdaftar, terdaftar 19 Jul 2022; AMMANA LENDER (), status Terdaftar, terdaftar 26 Sep 2022; AMMANA MOBILE APPLICATION (), status Terdaftar, terdaftar 26 Sep 2022; AMMANA MOBILE IOS APPLICATION (), status Terdaftar, terdaftar 26 Sep 2022",
+   "kutipan": "AMMANA | ammana.id | AMMANA FINTEK SYARIAH | Domestik | Terdaftar | 19 Jul 2022 | AMMANA LENDER |  | AMMANA FINTEK SYARIAH | Domestik | Terdaftar | 26 Sep 2022 | AMMANA MOBILE APPLICATION |  | AMMANA FINTEK SYARIAH | Domestik | Terdaftar | 26 Sep 2022 | AMMANA MOBILE IOS APPLICATION |  | AMMANA FINTEK SYARIAH | Domestik | Terdaftar | 26 Sep 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Ammana Fintek Syariah)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S025_pt_ammana_fintek_syariah.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__privacy_policy.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S025_pt_ammana_fintek_syariah.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__p2_wb_20210918_laporan_keuangan_2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__p2_wb_20231117_profil_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__privacy_policy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__privacy_policy.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__privacy_policy__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025_pt_ammana_fintek_syariah.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025_pt_ammana_fintek_syariah__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S025_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S025_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S025_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S025_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S025_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S025_pt_ammana_fintek_syariah.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__privacy_policy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__riplay.txt"
+ ]
+}

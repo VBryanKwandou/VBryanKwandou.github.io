@@ -1,0 +1,243 @@
+{
+ "kode": "A002",
+ "kelompok": "50",
+ "label": "aktif_tambahan",
+ "nama_pt": "PT Pendanaan Teknologi Nusa",
+ "aplikasi": "KTA Kilat",
+ "situs": "https://www.pendanaan.com/",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "Penyelenggara yang menjalankan aplikasi KTA Kilat; menurut halaman Tentang Kami, usaha dimulai sejak 2017 dan menawarkan layanan pinjaman melalui aplikasi ponsel KTA Kilat.",
+   "kutipan": "kami menawarkan layanan pinjaman yang terjangkau, cepat, dan aman melalui aplikasi ponsel KTA Kilat kami",
+   "url": "https://www.pendanaan.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Sasaran pasar: masyarakat yang sebelumnya kurang terlayani layanan finansial di Indonesia, dan masyarakat yang belum terjangkau layanan perbankan (RIPLAY).",
+   "kutipan": "dedikasikan untuk memberikan kemudahan akses layanan finansial bagi masyarakat yang sebelumnya kurang terlayani di Indonesia",
+   "url": "https://www.pendanaan.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Syarat pengajuan awal: WNI, berusia 18 sampai 60 tahun, tinggal di Indonesia, mengunggah KTP dan verifikasi wajah, serta memiliki rekening bank atas nama peminjam.",
+   "kutipan": "Berusia antara 18 sampai 60 tahun. ... Mengunggah Kartu Identitas (KTP) dan melakukan Verifikasi Wajah.",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman Dana Tunai atau Pinjaman Personal KTA Kilat: layanan pengajuan pinjaman dana tunai tanpa agunan atau jaminan dengan pembayaran angsuran (RIPLAY September 2024).",
+   "kutipan": "layanan pengajuan pinjaman dana tunai tanpa agunan/jaminan dengan pembayaran secara angsuran",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan pinjaman dana tunai secara daring melalui aplikasi KTA Kilat, dengan layanan pelanggan melalui email, hotline, dan WhatsApp.",
+   "kutipan": "Layanan Online melalui Aplikasi KTA Kilat",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Saluran utama aplikasi KTA Kilat yang diunduh dari Google Play Store (Android) dan App Store (iOS).",
+   "kutipan": "dapat diakses secara online dengan cara mengunduh aplikasi KTA Kilat di Google Play Store",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Wilayah layanan: pengguna yang tinggal di Indonesia (syarat RIPLAY).",
+   "kutipan": "Tinggal di Indonesia.",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Pinjaman konsumtif (untuk pemenuhan kebutuhan konsumtif) dengan bunga flat per hari; jenis usaha konvensional menurut Direktori OJK.",
+   "kutipan": "digunakan oleh pengguna untuk pemenuhan kebutuhan konsumtif",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Sumber pendapatan: bunga atau manfaat ekonomi maksimal 0,3% flat per hari, serta biaya jasa pemberi dana, jasa layanan, dan jasa pembayaran yang masuk ke dalam bunga dan manfaat ekonomi.",
+   "kutipan": "Untuk Biaya Jasa Pemberi Dana, Jasa Layanan, dan Jasa Pembayaran, akan masuk ke dalam bunga dan manfaat ekonomi.",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya bagi pengguna: bunga maksimal 0,3% flat per hari, PPN, dan denda keterlambatan maksimal 0,3% flat per hari yang tidak melebihi 100% dari pokok pinjaman.",
+   "kutipan": "Biaya denda keterlambatan maksimal 0,3% flat per hari dan tidak akan melebihi 100% dari pokok pinjaman.",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Maksimum limit pinjaman Rp 9.000.000 dengan jangka waktu mulai dari 30 hari (RIPLAY September 2024).",
+   "kutipan": "Maksimum limit Rp 9.000.000 ... Mulai dari 30 hari",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Konsekuensi gagal bayar yang diterangkan RIPLAY: denda akibat keterlambatan angsuran dan catatan kredit buruk di laporan regulator. RIPLAY tidak menguraikan rencana penagihan atau asuransi secara rinci.",
+   "kutipan": "Adanya biaya denda yang harus dibayarkan oleh Peminjam Dana akibat keterlambatan pembayaran ... Menjadi catatan kredit buruk di laporan regulator.",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Akses data: dengan persetujuan pengguna, penyelenggara hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai pengguna.",
+   "kutipan": "Penyelenggara, dengan persetujuan Pengguna, hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna.",
+   "url": "https://www.pendanaan.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Usaha dimulai sejak tahun 2017 (Tentang Kami); izin OJK sejak 2019 menurut situs yang sama.",
+   "kutipan": "PT Pendanaan Teknologi Nusa memulai bisnis sejak tahun 2017",
+   "url": "https://www.pendanaan.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Alamat kantor: Foresta Business Loft 3 No. 30 & 31, Jl. BSD Raya Utama, Kec. Pagedangan, Tangerang, Banten 15331.",
+   "kutipan": "Foresta Business Loft 3 No. 30 & 31, Jl. BSD Raya Utama, Kec. Pagedangan, Tangerang, Banten 15331.",
+   "url": "https://www.pendanaan.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Hadoop Fintech (Hong Kong) Limited memiliki 85% saham dan PT Martin Inovasi Digital memiliki 15% saham.",
+   "kutipan": "Hadoop Fintech (Hong Kong) Limited memiliki 85% kepemilikan saham mayoritas di PT Pendanaan Teknologi Nusa ... PT Martin Inovasi Digital memiliki kepemilikan saham sebesar 15% di PT Pendanaan Teknologi Nusa",
+   "url": "https://www.pendanaan.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Kontak pengaduan: email customer@pendanaan.com dan telepon 021 - 5020 1919 (Tentang Kami).",
+   "kutipan": "customer@pendanaan.com ... 021 - 5020 1919",
+   "url": "https://www.pendanaan.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Mitra penyedia dana pinjaman menurut RIPLAY: Hadoop Fintech (Hong Kong) Limited, PT Bank Perkreditan Rakyat Duta Pakuan Mandiri, dan PT Bank Perekonomian Rakyat Dassa.",
+   "kutipan": "PT Bank Perkreditan Rakyat Duta Pakuan Mandiri, dan PT Bank Perekonomian Rakyat Dassa",
+   "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Pendanaan Teknologi Nusa, izin usaha KEP-82/D.05/2019 tanggal 2019-09-30",
+   "kutipan": "PT Pendanaan Teknologi Nusa\nKTA Kilat\nKEP-82/D.05/2019\n30 September 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-09-30",
+   "kutipan": "PT Pendanaan Teknologi Nusa\nKTA Kilat\nKEP-82/D.05/2019\n30 September 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "KTA KILAT (pendanaan.com), status Terdaftar, terdaftar 24 Jun 2022; KTA KILAT BACKEND (ptnadmin.com), status Terdaftar, terdaftar 27 Oct 2022",
+   "kutipan": "KTA KILAT | pendanaan.com | PENDANAAN TEKNOLOGI NUSA | Domestik | Terdaftar | 24 Jun 2022 | KTA KILAT BACKEND | ptnadmin.com | PENDANAAN TEKNOLOGI NUSA | Domestik | Terdaftar | 27 Oct 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pendanaan Teknologi Nusa)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A002_pt_pendanaan_teknologi_nusa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_about_us_r3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_wb_20260101_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_wb_20260101_privasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_wb_20260101_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A002_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A002_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/A002_pse.png"
+ ]
+}

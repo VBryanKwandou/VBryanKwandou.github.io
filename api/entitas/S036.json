@@ -1,0 +1,400 @@
+{
+ "kode": "S036",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Modal Rakyat Indonesia",
+ "aplikasi": "ModalRakyat",
+ "situs": "http://modalrakyat.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tim Kami (diakses 19 Desember 2026) mencantumkan Wafa Taftazani sebagai Komisaris Utama, Christian Hanggra sebagai Direktur Utama, dan Marthin Simanjuntak sebagai Direktur.",
+   "kutipan": "Wafa Taftazani Komisaris Utama ... Christian Hanggra Direktur Utama ... Marthin Simanjuntak Direktur",
+   "url": "https://www.modalrakyat.id/our-team",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_06__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Bunga pinjaman berkisar 15-20% per tahun; provisi dapat berupa potongan pencairan, ditentukan saat penilaian risiko (halaman borrow).",
+   "kutipan": "Bunga (Interest berkisar 15-20% per tahun) ... Provisi (dapat berupa Potongan Pencairan, ditentukan saat penilaian Risiko)",
+   "url": "https://www.modalrakyat.id/borrow",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Beranda: total pinjaman tersalurkan Rp 12.70 T, total pinjaman tahun berjalan Rp 71 M, total aplikasi pinjaman 568.9 Rb.",
+   "kutipan": "Total Pinjaman Tersalurkan Rp 12.70 T ... Total Pinjaman Tahun Berjalan Rp 71 M ... Total Aplikasi Pinjaman 568.9 Rb",
+   "url": "https://www.modalrakyat.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Layanan P2P lending yang sudah berizin dan diawasi OJK.",
+   "kutipan": "P2P lending ini juga sudah berizin OJK, sehingga keamanannya akan dijamin.",
+   "url": "https://web.archive.org/web/20260514002615/https://www.modalrakyat.id/blog/cara-membuat-laporan-keuangan-sederhana",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pebisnis atau pelaku usaha yang membutuhkan modal tambahan.",
+   "kutipan": "Dapatkan Modal Tambahan untuk Bisnis Anda",
+   "url": "https://web.archive.org/web/20260514002615/https://www.modalrakyat.id/blog/cara-membuat-laporan-keuangan-sederhana",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Pebisnis yang mendaftar sebagai peminjam.",
+   "kutipan": "Anda dapat mendaftarkan diri sebagai peminjam layanan P2P lending Modal Rakyat",
+   "url": "https://web.archive.org/web/20260514002615/https://www.modalrakyat.id/blog/cara-membuat-laporan-keuangan-sederhana",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pencairan modal dalam waktu lima hari kerja bagi peminjam.",
+   "kutipan": "Anda akan memperoleh modal dalam waktu lima hari kerja",
+   "url": "https://web.archive.org/web/20260514002615/https://www.modalrakyat.id/blog/cara-membuat-laporan-keuangan-sederhana",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif (modal usaha).",
+   "kutipan": "Untuk melakukannya Anda tentu membutuhkan modal lebih.",
+   "url": "https://web.archive.org/web/20260514002615/https://www.modalrakyat.id/blog/cara-membuat-laporan-keuangan-sederhana",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman produktif (modal kerja UMKM, Modal Invoice berbasis tagihan pembelian), dan pinjaman tunai tanpa agunan multiguna lewat aplikasi Fazza.",
+   "kutipan": "Pembiayaan dalam bentuk tagihan pembelian barang/jasa pengerjaan dari pihak pembeli... Layanan pinjaman dana tunai kepada pengguna aplikasi Fazza",
+   "url": "https://static.modalrakyat.id/docs/RIPLAY.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_pdf_01__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Biaya ke peminjam: bunga 15-20% per tahun, provisi, administrasi (plus PPN), biaya akad, denda keterlambatan; contoh pinjaman tunai 30 hari: biaya pencairan 2,5% dan bunga 6,5% dari pokok.",
+   "kutipan": "Bunga (Interest berkisar 15-20% per tahun)... Provisi (dapat berupa Potongan Pencairan, ditentukan saat penilaian Risiko)... Biaya akad (Pengikatan perjanjian kredit, pengikatan agunan)",
+   "url": "https://www.modalrakyat.id/borrow",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Pinjaman tunai Fazza: tenor 14-360 hari, Rp100.000 s.d Rp100.000.000; pinjaman produktif invoice: tenor 30-120 hari dengan plafon kredit berjangka 1 tahun.",
+   "kutipan": "tenor 14-360 hari dan plafon pinjaman... Rp100.000 s.d Rp100.000.000... Jangka waktu plafon kredit 1 tahun",
+   "url": "https://static.modalrakyat.id/docs/RIPLAY.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_pdf_01__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Pinjaman produktif invoice dijamin personal guarantee dan fidusia piutang/inventory 125% dari plafon, tanpa jaminan aset tetap.",
+   "kutipan": "Jaminan: Personal Guarantee & Fidusia Piutang/Inventory 125% dari plafon",
+   "url": "https://static.modalrakyat.id/docs/RIPLAY.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_pdf_01__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar_lengkap": {
+   "isi": "Penggunaan fasilitas pinjaman dicatat di SLIK OJK, Fintech Data Center AFPI, lembaga biro kredit (dan credit scoring); tersedia halaman Proteksi Asuransi.",
+   "kutipan": "Penggunaan fasilitas pinjaman dicatat di SLIK OJK, Fintech Data Center AFPI, Lembaga Biro Kredit",
+   "url": "https://www.modalrakyat.id/borrow",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Tata kelola mengikuti sertifikasi ISO 27001; terdapat halaman Komitmen ISO 27001 dan Kebijakan Privasi.",
+   "kutipan": "Tata kelola mengikuti sertifikasi ISO 27001",
+   "url": "https://www.modalrakyat.id/borrow",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Komisaris Utama Wafa Taftazani; Direktur Utama Christian Hanggra; Direktur Marthin Simanjuntak.",
+   "kutipan": "Wafa Taftazani... Komisaris Utama... Christian Hanggra... Direktur Utama... Marthin Simanjuntak... Direktur",
+   "url": "https://www.modalrakyat.id/our-team",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_06__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Terdaftar dan diawasi OJK sejak 19 Nov 2018 (halaman Jejak Kami).",
+   "kutipan": "19 Nov 2018... Modal Rakyat Resmi Terdaftar dan Diawasi Oleh OJK",
+   "url": "https://www.modalrakyat.id/about-us",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_05__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "PT Modal Rakyat Indonesia, Ratu Plaza Office Tower Lantai 12, Jl. Jenderal Sudirman Kav No 9, Gelora, Tanah Abang, Jakarta Pusat 10270.",
+   "kutipan": "Ratu Plaza Office Tower Lantai 12... Jl. Jenderal Sudirman Blok Kav No 9, Gelora, Tanah Abang, Jakarta Pusat 10270",
+   "url": "https://www.modalrakyat.id/contact-us",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_08__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: PT Bhinneka Kapital Investama dan PT Bhinneka Teknologi Nusantara (persentase tidak disebut).",
+   "kutipan": "PT Bhinneka Kapital Investama adalah perusahaan yang didirikan berdasarkan hukum Indonesia pada tahun 2018... PT Bhinneka Teknologi Nusantara adalah perusahaan yang didirikan berdasarkan hukum Indonesia pada tahun 2018",
+   "url": "https://www.modalrakyat.id/our-team",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_06__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Sertifikasi ISO 27001:2013 (5 Des 2018).",
+   "kutipan": "Investasi Aman di Modal Rakyat Dengan Sertifikasi ISO 27001:2013",
+   "url": "https://www.modalrakyat.id/about-us",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_05__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Bagian dari AFPI dan PINDAR berizin.",
+   "kutipan": "merupakan bagian dari AFPI & PINDAR berizin",
+   "url": "https://www.modalrakyat.id/borrow",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Bank Negara Indonesia (BNI) untuk Rekening Dana Lender.",
+   "kutipan": "Saat ini Modal Rakyat bekerjasama dengan Bank Negara Indo",
+   "url": "https://www.modalrakyat.id/rekening-dana-lender",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_10.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_10.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_10__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama_lengkap": {
+   "isi": "Sinergi dengan Fazz Financial Group (aplikasi Fazza).",
+   "kutipan": "Modal Rakyat Perkuat Sinergi dengan Fazz Financial Group",
+   "url": "https://www.modalrakyat.id/about-us",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_05__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "cs@modalrakyat.id, (021) 5091-4792, WhatsApp 08111080669; whistleblowing.mri@modalrakyat.id (Senin-Jumat 09.00-17.00 WIB).",
+   "kutipan": "cs@modalrakyat.id... (021) 5091-4792... 08111080669",
+   "url": "https://www.modalrakyat.id/contact-us",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_08__teks.pdf"
+   ]
+  },
+  "rencana_sdm_2": {
+   "isi": "Christian Hanggra menandatangani Komitmen SMKI sebagai Direktur PT Modal Rakyat Indonesia.",
+   "kutipan": "Christian Hanggra",
+   "url": "https://www.modalrakyat.id/our-team",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_06__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Modal Rakyat Indonesia, izin usaha KEP-27/D.05/2021 tanggal 2021-04-21",
+   "kutipan": "PT Modal Rakyat Indonesia\n  \n  ModalRakyat\n  \n  KEP-27/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-04-21",
+   "kutipan": "PT Modal Rakyat Indonesia\n  \n  ModalRakyat\n  \n  KEP-27/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"ModalRakyat\" dan situs http://modalrakyat.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Modal Rakyat Indonesia\n  \n  ModalRakyat\n  \n  KEP-27/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "APLIKASI DAN SISTEM ELEKTRONIK MODAL RAKYAT (modalrakyat.id), status Terdaftar, terdaftar 02 Jun 2021; APLIKASI MODAL RAKYAT (ANDROID) (modalrakyat.id), status Terdaftar, terdaftar 24 Jun 2021; APLIKASI MODAL RAKYAT (IOS) (modalrakyat.id), status Terdaftar, terdaftar 24 Jun 2021",
+   "kutipan": "APLIKASI DAN SISTEM ELEKTRONIK MODAL RAKYAT | modalrakyat.id | MODAL RAKYAT INDONESIA | Domestik | Terdaftar | 02 Jun 2021 | APLIKASI MODAL RAKYAT (ANDROID) | modalrakyat.id | MODAL RAKYAT INDONESIA | Domestik | Terdaftar | 24 Jun 2021 | APLIKASI MODAL RAKYAT (IOS) | modalrakyat.id | MODAL RAKYAT INDONESIA | Domestik | Terdaftar | 24 Jun 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Modal Rakyat Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S036_pt_modal_rakyat_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_cara_cepat_dapat_uang_dan_kaya_raya_dengan_be.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_cara_investasi_paling_praktis_siapapun_bisa.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_cara_meminimalisir_risiko_investasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_contoh_risiko_investasi_dan_cara_menghadapiny.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__tambahan_1.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__tambahan_2.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S036_pt_modal_rakyat_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__blog_cara_cepat_dapat_uang_dan_kaya_raya_dengan_be.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__blog_cara_investasi_paling_praktis_siapapun_bisa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__blog_cara_meminimalisir_risiko_investasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__blog_contoh_risiko_investasi_dan_cara_menghadapiny.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_cepat_dapat_uang_dan_kaya_raya_dengan_be.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_cepat_dapat_uang_dan_kaya_raya_dengan_be__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_investasi_paling_praktis_siapapun_bisa.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_investasi_paling_praktis_siapapun_bisa__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_meminimalisir_risiko_investasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_meminimalisir_risiko_investasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_contoh_risiko_investasi_dan_cara_menghadapiny.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_contoh_risiko_investasi_dan_cara_menghadapiny__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__tambahan_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__tambahan_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__tambahan_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__tambahan_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S036/live_01_RIPLAY.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S036/live_02_complaint_report.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S036_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S036_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S036_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S036_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S036_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S036_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S036_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S036_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S036_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S036_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S036_pt_modal_rakyat_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_cara_cepat_dapat_uang_dan_kaya_raya_dengan_be.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_cara_investasi_paling_praktis_siapapun_bisa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_cara_meminimalisir_risiko_investasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_contoh_risiko_investasi_dan_cara_menghadapiny.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__tambahan_3.txt"
+ ]
+}

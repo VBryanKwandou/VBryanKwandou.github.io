@@ -1,0 +1,86 @@
+{
+ "kode": "X010",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Danakita Data Prima",
+ "aplikasi": "",
+ "situs": "",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "OJK menolak permohonan perizinan PT Danakita Data Prima sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi (siaran OJK).",
+   "kutipan": "Otoritas Jasa Keuangan (OJK) menolak permohonan perizinan sekaligus membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi",
+   "url": "https://web.archive.org/web/20190819231512/https://www.ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/OJK-Tolak-Permohonan-Izin-dan-Batalkan-Tanda-Terdaftar-Danakita.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X010__p2_ojk_tolak_danakita.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X010/X010__p2_ojk_tolak_danakita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X010/X010__p2_ojk_tolak_danakita__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Setelah pemeriksaan 25 Juni 2018 dan verifikasi lapangan 2-4 Juli 2018, OJK menolak permohonan izin dan membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima melalui surat S-539/NB.213/2018 tanggal 13 Juli 2018. Perusahaan dinyatakan melanggar Pasal 10 ayat (2), (3), dan (4) POJK 77/2016, diwajibkan menyelesaikan hak dan kewajiban pengguna, dan diwajibkan menghentikan operasional sistem elektroniknya.",
+   "kutipan": "Otoritas Jasa Keuangan (OJK) menolak permohonan perizinan sekaligus membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima ... OJK telah melakukan pemeriksaan dan evaluasi pada 25 Juni 2018, serta verifikasi ke lapangan pada 2-4 Juli 2018 ... Penolakan dan pembatalan tersebut dituangkan dalam Surat Direktur Pengaturan, Perizinan, dan Pengawasan Financial Technology Nomor S-539/NB.213/2018 tanggal 13 Juli 2018. ... dinyatakan melanggar Pasal 10 ayat (2), (3), dan (4) POJK Nomor 77/POJK.01/2016 ... menghentikan seluruh operasional sistem elektroniknya",
+   "url": "https://web.archive.org/web/20190819231512/https://www.ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/OJK-Tolak-Permohonan-Izin-dan-Batalkan-Tanda-Terdaftar-Danakita.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X010__p2_ojk_tolak_danakita.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X010/X010__p2_ojk_tolak_danakita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X010/X010__p2_ojk_tolak_danakita__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Danakita Data Prima, tanda terdaftar  tanggal",
+   "kutipan": "PT Danakita Data Prima\nhttps://www.danakita.com/\nS-1861/NB.111/2017\n04 Mei 2017\nDanaKita",
+   "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/publikasi/Documents/Pages/Penyelenggara-Fintech-Terdaftar-di-OJK-per-25-Januari-2018/Perusahaan%20fintech%20yang%20terdaftar%20250118.compressed.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Danakita Data Prima).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Danakita Data Prima)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "belum memenuhi persyaratan perizinan (halaman OJK per ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.txt)",
+   "kutipan": "Otoritas Jasa Keuangan (OJK) menolak permohonan perizinan sekaligus membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi karena tidak memenuhi persyaratan perizinan sesuai POJK Nomor 77/POJK.01/2016.",
+   "url": "https://web.archive.org/web/20190819231512/https://www.ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/OJK-Tolak-Permohonan-Izin-dan-Batalkan-Tanda-Terdaftar-Danakita.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "segmen",
+  "calon_pelanggan_awal",
+  "produk",
+  "layanan",
+  "saluran",
+  "wilayah",
+  "jenis_pendanaan",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X010_pt_danakita_data_prima.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X010__p2_cnbc_danakita.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X010__p2_live_beranda.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X010__p2_ojk_tolak_danakita.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X010/X010__p2_ojk_tolak_danakita.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X010/X010__p2_ojk_tolak_danakita__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X010_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X010_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X010_pse.png"
+ ]
+}

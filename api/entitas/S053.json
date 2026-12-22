@@ -1,0 +1,372 @@
+{
+ "kode": "S053",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Inclusive Finance Group",
+ "aplikasi": "Danacita",
+ "situs": "www.danacita.co.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Kami Danacita (diakses 19 Des 2026) mencantumkan Alfonsus Dwianto Wibowo sebagai Direktur Utama, Naga Tan sebagai Komisaris Utama, dan Isabella Yonathan sebagai Komisaris. Halaman yang sama menyebut PT Inclusive Finance Group sebagai perusahaan yang dimaksud.",
+   "kutipan": "Alfonsus Dwianto Wibowo Direktur Utama ... Naga Tan Komisaris Utama ... Isabella Yonathan Komisaris",
+   "url": "https://danacita.co.id/company/about-us/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_02__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Pelajar yang terlambat membayar cicilan bulanan dikenakan biaya keterlambatan sebesar 3% dari pembayaran bulanan (help center Danacita, diakses 19 Des 2026).",
+   "kutipan": "biaya keterlambatan sebesar 3% dari pembayaran bulanan",
+   "url": "https://danacita.co.id/help-center/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_04__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Danacita menyatakan telah menyalurkan lebih dari 500 milyar ke lebih dari 150 institusi pendidikan di Indonesia (halaman depan, diakses 19 Des 2026).",
+   "kutipan": "telah menyalurkan lebih dari 500 milyar ke lebih dari 150 institusi pendidikan",
+   "url": "https://danacita.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_01__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Danacita berdiri tahun 2018 menurut halaman depan (diakses 19 Des 2026). Catatan lama 2017 dari laporan keuangan tidak lagi tersedia di disk.",
+   "kutipan": "Sejak berdiri tahun 2018",
+   "url": "https://danacita.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_01__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Perusahaan menyatakan sistem keamanan informasinya berdasarkan standar ISO 27001 (syarat dan ketentuan). Ini pernyataan penerapan standar, bukan nomor sertifikat.",
+   "kutipan": "berdasarkan standar ISO 27001",
+   "url": "https://danacita.co.id/terms/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_09__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direktur Utama Alfonsus Dwianto Wibowo; Komisaris Utama Naga Tan; Komisaris Isabella Yonathan (halaman Tentang Kami, diakses 19 Des 2026).",
+   "kutipan": "Alfonsus Dwianto Wibowo ... Isabella Yonathan ... Komisaris Utama",
+   "url": "https://danacita.co.id/company/about-us/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_02__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "ErudiFi PTE. LTD (Singapura) memegang 85% saham PT Inclusive Finance Group dan PT Nuansa Digital Indonesia memegang 15% (halaman Tentang Kami).",
+   "kutipan": "ErudiFi PTE. LTD adalah suatu Perusahaan Holding ... memegang 85% dari seluruh total saham ... memegang 15% dari seluruh total saham",
+   "url": "https://danacita.co.id/company/about-us/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_02__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor Jakarta berlokasi di WeWork, Noble House Level 29, Mega Kuningan No. 2, Jakarta 12950 (halaman laporan keuangan, diakses 19 Des 2026).",
+   "kutipan": "WeWork, Noble House Level 29, Mega Kuningan No. 2, Jakarta 12950",
+   "url": "https://danacita.co.id/laporan-keuangan/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_12.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_12.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_12__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Pengaduan dikirim melalui form pengaduan konsumen di situs Danacita, dikelola sesuai POJK Nomor 22 Tahun 2023 (nomor telepon tidak tercantum di halaman ini).",
+   "kutipan": "Layanan Pengaduan Danacita dikelola sesuai dengan ketentuan dalam POJK Nomor 22 Tahun 2023",
+   "url": "https://danacita.co.id/form-pengaduan-konsumen-danacita/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_06__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Platform pendanaan pendidikan bagi pelajar, mahasiswa, dan tenaga profesional.",
+   "kutipan": "Danacita merupakan platform dengan solusi pendanaan bagi pelajar, mahasiswa, maupun tenaga profesional untuk menempuh studi di lembaga pendidikan tinggi dan program kejuruan.",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Mahasiswa aktif yang membutuhkan biaya tempat tinggal selama masa studi.",
+   "kutipan": "Layanan pembiayaan housing fee dari Danacita terbuka untuk seluruh mahasiswa aktif yang membutuhkan bantuan biaya tempat tinggal selama masa studi.",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Mahasiswa aktif atau mahasiswa baru di universitas luar negeri yang sudah mendapat LoA.",
+   "kutipan": "Mahasiswa aktif atau mahasiswa baru di universitas luar negeri yang telah mendapatkan LoA (Letter of Acceptance) atau confirmation letter",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Cicilan kuliah dan cicilan kursus.",
+   "kutipan": "Produk & Layanan\nCicilan Kuliah\nCicilan Kursus",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pengajuan online melalui situs atau aplikasi Danacita.",
+   "kutipan": "Kamu cukup melakukan pengajuan secara online melalui situs atau aplikasi Danacita",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Situs atau aplikasi Danacita.",
+   "kutipan": "Kamu cukup melakukan pengajuan secara online melalui situs atau aplikasi Danacita",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Bekerja sama dengan kampus dan penyedia tempat tinggal di berbagai kota besar di Indonesia.",
+   "kutipan": "Danacita telah bekerja sama dengan banyak institusi pendidikan dan penyedia tempat tinggal mahasiswa di berbagai kota besar di Indonesia.",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen: pembiayaan untuk biaya akademik dan kebutuhan hidup mahasiswa.",
+   "kutipan": "Artinya, kamu bisa mengajukan pembiayaan bukan hanya untuk biaya akademik, tapi juga untuk kebutuhan hidup yang esensial seperti kos, asrama, atau apartemen mahasiswa.",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga yang dikenakan tergolong rendah dan kompetitif dibanding opsi pinjaman lain.",
+   "kutipan": "bunga yang dikenakan juga tergolong rendah dan kompetitif dibanding opsi pinjaman lainnya",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor cicilan dapat disesuaikan dengan kemampuan finansial; angka tenor dan plafon tidak disebut.",
+   "kutipan": "Kamu bisa menyesuaikan tenor cicilan sesuai kemampuan finansial.",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Informasi pengguna dijaga kerahasiaannya dan hanya dipakai untuk verifikasi.",
+   "kutipan": "Semua informasi yang kamu berikan akan dijaga kerahasiaannya dan hanya digunakan untuk proses verifikasi.",
+   "url": "https://web.archive.org/web/20251211204915/https://danacita.co.id/blog/cicil-biaya-housing-fee-kuliah-luar-negeri-kamu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Wali (keluarga pelajar) menjadi penjamin/pihak bertanggung jawab; denda keterlambatan 3% dari pembayaran bulanan; mitra biro kredit dan agen penagihan eksternal (juga advokat) bila wanprestasi.",
+   "kutipan": "akan dikenakan biaya keterlambatan sebesar 3% dari pembayaran bulanan",
+   "url": "https://danacita.co.id/help-center/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_04__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "AFPI disebut sebagai asosiasi resmi Perusahaan yang ditunjuk otoritas.",
+   "kutipan": "Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) sebagai pihak yang ditunjuk otoritas sebagai asosiasi resmi Perusahaan",
+   "url": "https://danacita.co.id/terms/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_09__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Mitra: biro kredit, agen penagihan, penyedia tanda tangan digital, penyedia E-KYC; PrivyID untuk tanda tangan; Virtual Account Danacita untuk pembayaran; perguruan tinggi mitra.",
+   "kutipan": "seperti biro kredit, agen penagihan, penyedia jasa tanda tangan digital, dan penyedia jasa E-KYC",
+   "url": "https://danacita.co.id/terms/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_09__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Inclusive Finance Group, izin usaha KEP-68/D.05/2021 tanggal 2021-08-02",
+   "kutipan": "PT Inclusive Finance Group\n  \n  Danacita\n  \n  KEP-68/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-08-02",
+   "kutipan": "PT Inclusive Finance Group\n  \n  Danacita\n  \n  KEP-68/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "DANACITA (danacita.co.id/), status Terdaftar, terdaftar 07 May 2021; WEBSITE DANACITA (danacita.co.id), status Terdaftar, terdaftar 15 Jul 2022",
+   "kutipan": "DANACITA | danacita.co.id/ | INCLUSIVE FINANCE GROUP | Domestik | Terdaftar | 07 May 2021 | WEBSITE DANACITA | danacita.co.id | INCLUSIVE FINANCE GROUP | Domestik | Terdaftar | 15 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Inclusive Finance Group)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S053_pt_inclusive_finance_group.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_pmb_universitas_esa_unggul_2026_informasi_car.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_pmb_universitas_pasundan_2026_informasi_cara_.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_tag_biaya_productzilla.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S053_pt_inclusive_finance_group.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_pmb_universitas_esa_unggul_2026_informasi_car.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_pmb_universitas_pasundan_2026_informasi_cara_.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__blog_tag_biaya_productzilla.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_12.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_13.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__p2_karir_live.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__p2_kontak_live.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__p2_privasi_live.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__p2_syarat_live.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_pmb_universitas_esa_unggul_2026_informasi_car.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_pmb_universitas_esa_unggul_2026_informasi_car__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_pmb_universitas_pasundan_2026_informasi_cara_.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_pmb_universitas_pasundan_2026_informasi_cara___teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_tag_biaya_productzilla.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__blog_tag_biaya_productzilla__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_12.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_12__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_13.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_13__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053_pt_inclusive_finance_group.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053_pt_inclusive_finance_group__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S053_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S053_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S053_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S053_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S053_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S053_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S053_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S053_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S053_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S053_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S053_pt_inclusive_finance_group.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_pmb_universitas_esa_unggul_2026_informasi_car.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_pmb_universitas_pasundan_2026_informasi_cara_.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_tag_biaya_productzilla.txt"
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "kode": "A001",
+ "kelompok": "50",
+ "label": "aktif_tambahan",
+ "nama_pt": "PT Lunaria Annua Teknologi",
+ "aplikasi": "KoinP2P",
+ "situs": "https://koinp2p.com/",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tim Kami KoinP2P (arsip 4 Agustus 2020) mencantumkan Benedicto Haryono pada jabatan Direktur; Willy Arifin tercantum sebagai Komisaris pada halaman yang sama.",
+   "kutipan": "Benedicto Haryono",
+   "url": "https://web.archive.org/web/20200804195930/https://koinp2p.com/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20200804_r3_tentang_kami_2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Situs resmi KoinP2P (snapshot Wayback 29 Feb 2024) menyatakan KoinP2P adalah produk yang dikembangkan dan dimiliki PT Lunaria Annua Teknologi, berizin dan diawasi OJK.",
+   "kutipan": "KoinP2P adalah produk yang dikembangkan dan dimiliki oleh PT Lunaria Annua Teknologi. Berizin dan diawasi oleh OJK.",
+   "url": "https://web.archive.org/web/20240229205852/https://koinp2p.com/tentang-kami/profil-pemegang-saham/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_kami_profil_pemegang_saham.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_kami_profil_pemegang_saham.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_kami_profil_pemegang_saham__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk P2P lending KoinP2P sisi pendana: imbal hasil mulai 18% bunga efektif per tahun, mulai mendanai dari Rp100.000 (snapshot Wayback 24 Sep 2023).",
+   "kutipan": "Dapatkan imbal hasil mulai dari 18% bunga efektif per tahun dan mulai mendanai hanya dengan Rp100.000.",
+   "url": "https://web.archive.org/web/20230924050343/https://koinp2p.com/tentang-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Sasaran utama pendana (pemberi dana) yang ingin mengembangkan aset, dengan modal awal mulai Rp100.000 (snapshot Wayback 24 Sep 2023).",
+   "kutipan": "Kembangkan aset yang kamu miliki dengan modal awal mulai Rp100.000 dan imbal hasil efektif hingga 18% p.a.",
+   "url": "https://web.archive.org/web/20230924050343/https://koinp2p.com/tentang-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon peminjam harus lolos penilaian kredit yang ketat dengan standar Empat C perbankan; penilaian dibagi dari grade A sampai E (snapshot Wayback 24 Sep 2023).",
+   "kutipan": "Dengan menggunakan standar Empat C perbankan, hanya mereka yanglolos proses penilaian ketat kami ... Penilaian kredit ini dibagi dari A sampai E berdasarkan risiko",
+   "url": "https://web.archive.org/web/20230924050343/https://koinp2p.com/tentang-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Perlindungan asuransi: setiap pinjaman disertakan asuransi bila peminjam meninggal dunia (100%) atau cacat permanen (snapshot Wayback 24 Sep 2023).",
+   "kutipan": "Setiap pinjaman disertakan asuransi guna melidungi asetmu manakala peminjam meninggal dunia (100%) atau cacat secara permanen.",
+   "url": "https://web.archive.org/web/20230924050343/https://koinp2p.com/tentang-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Layanan diakses lewat aplikasi Super App Finansial KoinWorks, tersedia gratis di Play Store dan App Store (snapshot Wayback 24 Sep 2023).",
+   "kutipan": "Tersedia di Play Store dan App Store, Gratis.",
+   "url": "https://web.archive.org/web/20230924050343/https://koinp2p.com/tentang-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Layanan disebut beroperasi di Indonesia (situs: Pionir Platform P2P Lending di Indonesia).",
+   "kutipan": "Pionir Platform P2P Lending di Indonesia",
+   "url": "https://web.archive.org/web/20230924050343/https://koinp2p.com/tentang-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Situs menyatakan tidak ada biaya komisi pembelian, penjualan, dan potongan imbal hasil untuk setiap transaksi pendana (snapshot Wayback 24 Sep 2023).",
+   "kutipan": "Tidak ada biaya komisi pembelian, penjualan dan potongan imbal hasil sama sekali untuk setiap transaksi KoinP2P.",
+   "url": "https://web.archive.org/web/20230924050343/https://koinp2p.com/tentang-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Syarat dan ketentuan: tenor pengembalian pinjaman beserta bunga ditentukan pada deskripsi masing-masing target pinjaman; plafon tidak disebut di salinan ini (snapshot Wayback 4 Agu 2020).",
+   "kutipan": "Tenor pengembalian Pinjaman beserta bunga ditentukan dalam deskripsi masing-masing Target Pinjaman.",
+   "url": "https://web.archive.org/web/20200804193853/https://koinp2p.com/syarat-ketentuan/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Mitigasi gagal bayar: Dana Proteksi dipakai bila peminjam gagal bayar sesuai ketentuan, untuk meminimalisir kerugian pendana (snapshot Wayback 24 Sep 2023).",
+   "kutipan": "Untuk meminimalisir kerugian asetmu, kami menyediakan Dana Proteksi yang akan digunakan ketika peminjam mengalami gagal bayar sesuai ketentuan.",
+   "url": "https://web.archive.org/web/20230924050343/https://koinp2p.com/tentang-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Kebijakan privasi (snapshot 4 Agu 2020) menyebut kode etik perusahaan mengatur pengamanan informasi rahasia, termasuk informasi pelanggan, dan membatasi akses pegawai.",
+   "kutipan": "Kode Etik KoinWorks mengatur tata cara mengenai pengamanan informasi rahasia secara spesifik, termasuk di dalamnya informasi pelanggan.",
+   "url": "https://web.archive.org/web/20200804200735/https://koinp2p.com/kebijakan-privasi/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Situs menampilkan NPL 0,92% dan rata-rata bunga 18,89% p.a. pada tahun 2018 dengan 114 pinjaman (angka 2018 pada snapshot 24 Sep 2023, bukan data terbaru).",
+   "kutipan": "0,92% NPL 18,89% p.a. Rata-Rata Bunga di Tahun 2018",
+   "url": "https://web.archive.org/web/20230924050343/https://koinp2p.com/tentang-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham induk tercantum sebagai Lunaria Annua Holding Pte. Ltd, perusahaan Singapura yang didirikan 15 Mei 2018. Halaman yang sama memuat profil Benedicto Haryono dan Willy Arifin (snapshot 29 Feb 2024).",
+   "kutipan": "Lunaria Annua Holding Pte. Ltd Merupakan Private Company Limited by Shares, didirikan pada tanggal 15 Mei 2018 di Singapura.",
+   "url": "https://web.archive.org/web/20240229205852/https://koinp2p.com/tentang-kami/profil-pemegang-saham/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_kami_profil_pemegang_saham.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_kami_profil_pemegang_saham.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_kami_profil_pemegang_saham__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh per 31 Desember 2023 sebesar Rp225.901.088.645 (laporan keuangan 2023 yang diaudit).",
+   "kutipan": "Modal ditempatkan dan disetor penuh ... 225.901.088.645",
+   "url": "https://web.archive.org/web/20241010011903/https://koinp2p.com/wp-content/uploads/2024/07/Laporan-Keuangan-2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20241010_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20241010_lk_2023__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Alamat kantor yang tercantum pada surat pernyataan direksi laporan keuangan 2023: Cyber 2 Tower, Lantai 35 Unit D-E, Jl. H. R. Rasuna Said No.13, Kuningan, Jakarta.",
+   "kutipan": "Alamat Kantor Cyber 2 Tower, Lantai 35 Unit ... Said No.13, Kuningan, Jakarta",
+   "url": "https://web.archive.org/web/20241010011903/https://koinp2p.com/wp-content/uploads/2024/07/Laporan-Keuangan-2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20241010_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20241010_lk_2023__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan audit 31 Des 2023 (tahun buku 2023), dalam rupiah: total aset 66.728.239.886; total liabilitas 46.517.734.332; total ekuitas 20.210.505.554; pendapatan usaha 160.571.066.410; laba tahun berjalan 15.848.847.490.",
+   "kutipan": "TOTAL ASET 66.728.239.886 ... TOTAL EKUITAS 20.210.505.554 ... Pendapatan usaha 160.571.066.410 ... LABA (RUGI) TAHUN BERJALAN 15.848.847.490",
+   "url": "https://web.archive.org/web/20241010011903/https://koinp2p.com/wp-content/uploads/2024/07/Laporan-Keuangan-2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20241010_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20241010_lk_2023__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direktur Utama PT Lunaria Annua Teknologi tercantum sebagai Jonathan Bryan pada surat pernyataan direksi laporan keuangan 2023. Jumlah karyawan tidak tercantum di sumber ini.",
+   "kutipan": "Nama Jonathan Bryan ... Jabatan Direktur Utama",
+   "url": "https://web.archive.org/web/20241010011903/https://koinp2p.com/wp-content/uploads/2024/07/Laporan-Keuangan-2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20241010_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20241010_lk_2023__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Lunaria Annua Teknologi, izin usaha KEP-125/D.05/2019 tanggal 2019-12-13",
+   "kutipan": "PT Lunaria Annua Teknologi\nKoinP2P\nKEP-125/D.05/2019\n13 Desember\n  2019",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-12-13",
+   "kutipan": "PT Lunaria Annua Teknologi\nKoinP2P\nKEP-125/D.05/2019\n13 Desember\n  2019",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Lunaria Annua Teknologi\nKoinP2P\nKEP-125/D.05/2019\n13 Desember\n  2019",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "KOINP2P (koinp2p.com), status Terdaftar, terdaftar 17 May 2021",
+   "kutipan": "KOINP2P | koinp2p.com | LUNARIA ANNUA TEKNOLOGI | Domestik | Terdaftar | 17 May 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Lunaria Annua Teknologi)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "pendapatan"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A001_pt_lunaria_annua_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__faq_kategori_koinp2p.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_ojk_pengawasan_2026.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_r3_faq_koinp2p.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20200804_r3_faq_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20200804_r3_syarat_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20200804_r3_tentang_kami_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20241010_lk_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__r3_dok_lk_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__syarat_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_kami_profil_pemegang_saham.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__tentang_koinp2p.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__faq_kategori_koinp2p.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__faq_kategori_koinp2p__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__kebijakan_privasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__kebijakan_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_ojk_pengawasan_2026.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_ojk_pengawasan_2026__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20241010_lk_2023__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__r3_dok_lk_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__syarat_ketentuan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__syarat_ketentuan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_kami_profil_pemegang_saham.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_kami_profil_pemegang_saham__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__tentang_koinp2p__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/A001/lk_20250902_Laporan-Keuangan-Maret-2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/A001/lk_20250905_Laporan-Keuangan-Februari-2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/A001/lk_20250905_Laporan-Keuangan-Juni-2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A001_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A001_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/A001_pse.png"
+ ]
+}

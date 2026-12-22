@@ -1,0 +1,100 @@
+{
+ "kode": "X040",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Smart Karya Digital",
+ "aplikasi": "FinanKu",
+ "situs": "http://finanku.com",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "Artikel blog FinanKu (arsip 12 Juni 2021) menyebut FinanKu sebagai platform fintech P2P terdaftar OJK. Ini klaim blog, bukan dokumen OJK.",
+   "kutipan": "seperti FinanKu dan beberapa platform lainnya sebagai Fintech Terdaftar OJK",
+   "url": "https://web.archive.org/web/20210612095617/https://finanku.com/id/blog/perbedaan-fintech-terdaftar-ojk-dengan-fintech-ilegal-dari-cara-beriklan/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X040__p2_wb_20210612_blog_fintech_terdaftar.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X040/X040__p2_wb_20210612_blog_fintech_terdaftar.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X040/X040__p2_wb_20210612_blog_fintech_terdaftar__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "OJK (rilis per 2 September 2021) mencatat pembatalan tanda bukti terdaftar PT Smart Karya Digital, bersama PT Tujuh Mandiri Sejahtera, karena ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+   "kutipan": "(i) PT Smart Karya Digital; (ii) PT Tujuh Mandiri Sejahtera dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-2-September-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X040__p2_ojk_2sep2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X040/X040__p2_ojk_2sep2021.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X040/X040__p2_ojk_2sep2021__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Smart Karya Digital, tanda terdaftar S-452/NB.213/2019 tanggal 2019-08-07",
+   "kutipan": "PT Smart Karya Digital \nS-452/NB.213/2019 \n7 Agustus 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"FinanKu\" dan situs http://finanku.com (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Smart Karya Digital \nS-452/NB.213/2019 \n7 Agustus 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Smart Karya Digital \nS-452/NB.213/2019 \n7 Agustus 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "FINANKU (finanku.com), status Terdaftar, terdaftar 02 Jun 2021",
+   "kutipan": "FINANKU | finanku.com | SMART KARYA DIGITAL | Domestik | Terdaftar | 02 Jun 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Smart Karya Digital)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak mampu meneruskan kegiatan operasional (halaman OJK per 2 September 2021)",
+   "kutipan": "Selain itu, terdapat 2 (dua) pembatalan tanda bukti terdaftar fintech lending yaitu, (i) PT Smart Karya Digital; (ii) PT Tujuh Mandiri Sejahtera dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-2-September-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "segmen",
+  "calon_pelanggan_awal",
+  "produk",
+  "layanan",
+  "wilayah",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X040_pt_smart_karya_digital.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X040__p2_ojk_2sep2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X040__p2_tentang_wb.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X040__p2_wb_20210612_blog_fintech_terdaftar.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X040/X040__p2_ojk_2sep2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X040/X040__p2_ojk_2sep2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X040/X040__p2_wb_20210612_blog_fintech_terdaftar.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X040/X040__p2_wb_20210612_blog_fintech_terdaftar__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X040_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X040_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X040_pse.png"
+ ]
+}

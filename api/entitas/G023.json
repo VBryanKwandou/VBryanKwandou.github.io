@@ -1,0 +1,182 @@
+{
+ "kode": "G023",
+ "kelompok": "120",
+ "label": "gagal",
+ "nama_pt": "PT Digital Yinshan Technology",
+ "aplikasi": "LadangModal",
+ "situs": "www.ladangmodal.com",
+ "fakta": {
+  "riwayat_perusahaan": {
+   "isi": "Dokumen OJK (direktori penyelenggara fintech lending per 4 Mei 2021) mencatat pembatalan tanda bukti terdaftar PT Digital Yinshan Technology (LadangModal) karena penyelenggara mengembalikan tanda terdaftar. Daftar pembatalan memuat delapan penyelenggara.",
+   "kutipan": "karena penyelenggara tersebut mengembalikan tanda terdaftar, yaitu PT Arga Berkah Sejahtera, PT Berkah Kelola Dana, PT Danon Digital Nusantara, PT Mitra Pendanaan Mandiri, PT Amanah Karyananta Nusantara, PT Digilend Mobile Nusantara, PT Digital Yinshan Technology",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-4-Mei-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G023__p2_ojk_direktori_4mei2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023__p2_ojk_direktori_4mei2021.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023__p2_ojk_direktori_4mei2021__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Target pengguna adalah wiraswasta mikro (UMKM) yang membutuhkan modal usaha (beranda arsip Wayback 9 Agustus 2020).",
+   "kutipan": "Mempertemukan Para Wiraswasta Mikro (UMKM) & Pemberi Modal",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Menu layanan di situs: pinjaman, pinjaman produktif, dan pendanaan, dengan pusat bantuan dan FAQ (arsip 9 Agustus 2020).",
+   "kutipan": "Pinjaman Produktif Pendanaan Pusat Bantuan FAQ",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Tidak ada rencana mitigasi gagal bayar di halaman; disclaimer menyatakan risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman (arsip 2020).",
+   "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Kontak di situs (arsip 2020): telepon 02139506666 dan email cs@ladangmodal.com.",
+   "kutipan": "02139506666 cs@ladangmodal.com",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Situs LadangModal mempertemukan wiraswasta mikro (UMKM) dengan pemberi modal.",
+   "kutipan": "Mempertemukan Para Wiraswasta Mikro (UMKM) & Pemberi Modal Dengan Proses",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Wiraswasta mikro (UMKM).",
+   "kutipan": "Mempertemukan Para Wiraswasta Mikro (UMKM) & Pemberi Modal Dengan Proses",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk pinjaman produktif (menu situs).",
+   "kutipan": "Pinjaman Produktif",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pengguna mengunduh aplikasi lewat tombol DOWNLOAD APLIKASINYA SEKARANG.",
+   "kutipan": "DOWNLOAD APLIKASINYA SEKARANG",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Layanan dapat diakses di seluruh Indonesia.",
+   "kutipan": "yang Aman, Cepat, dan Mudah di Akses di Seluruh Indonesia.",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Pendanaan produktif untuk wiraswasta mikro (UMKM).",
+   "kutipan": "Mempertemukan Para Wiraswasta Mikro (UMKM) & Pemberi Modal Dengan Proses",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses dan menggunakan data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+   "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Digital Yinshan Technology, tanda terdaftar S-443/NB.213/2019 tanggal 2019-08-07",
+   "kutipan": "PT Digital Yinshan Technology \nS-443/NB.213/2019 \n7 Agustus 2019 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Digital Yinshan Technology).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Yinshan Technology)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "mengembalikan tanda terdaftar (halaman OJK per 4 Mei 2021)",
+   "kutipan": "Selain itu, terdapat 8 (delapan) pembatalan tanda bukti terdaftar fintech lending karena penyelenggara tersebut mengembalikan tanda terdaftar, yaitu PT Arga Berkah Sejahtera, PT Berkah Kelola Dana, PT Danon Digital Nusantara, PT Mitra Pendanaan Mandiri, PT Amanah Karyananta Nusantara, PT Digilend Mobile Nusantara, PT Digital Yinshan Technology, dan PT Finlink Technology Indonesia.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-4-Mei-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G023_pt_digital_yinshan_technology.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G023_pt_digital_yinshan_technology.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G023__p2_ojk_21apr2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G023__p2_ojk_batal5.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G023__p2_ojk_direktori_4mei2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G023__p2_wb_20190922_beranda_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G023__p2_wb_20200809_beranda_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023__p2_ojk_direktori_4mei2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023__p2_ojk_direktori_4mei2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G023/G023_pt_digital_yinshan_technology__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G023_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G023_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G023_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G023_pt_digital_yinshan_technology.txt"
+ ]
+}

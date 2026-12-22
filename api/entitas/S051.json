@@ -1,0 +1,367 @@
+{
+ "kode": "S051",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Sol Mitra Fintec",
+ "aplikasi": "Invoila",
+ "situs": "http://invoila.co.id",
+ "fakta": {
+  "tahun_berdiri": {
+   "isi": "Halaman Tentang Kami Invoila (diakses 2026-12-22) menyatakan didirikan tahun 2015 dan mulai beroperasi tahun 2016.",
+   "kutipan": "Didirikan tahun 2015 dan mulai beroperasi pada tahun 2016 oleh pendiri perusahaan",
+   "url": "https://invoila.co.id/About",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Kami Invoila (diakses 2026-12-22) mencantumkan Stephen Liestyo (Komisaris Utama), Jenny Chandra (Komisaris), James Christian Hamdani (Direktur Utama), dan Wiria Widodo (Direktur).",
+   "kutipan": "Stephen Liestyo Komisaris Utama Jenny Chandra Komisaris James Christian Hamdani Direktur Utama Wiria Widodo Direktur",
+   "url": "https://invoila.co.id/About",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Halaman Tentang Kami Invoila (diakses 2026-12-22) mencantumkan pemegang saham mayoritas PT Global Inter Asia.",
+   "kutipan": "Pemegang Saham Mayoritas: PT Global Inter Asia adalah sebuah perusahaan yang mengatur, mengendalikan, dan mengawasi kinerja",
+   "url": "https://invoila.co.id/About",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan audit tahun 2023 (KAP Haryono, Junianto & Asmoro; opini wajar tanpa pengecualian): pendapatan 622.335.450; beban operasional 3.664.493.621; laba (rugi) setelah pajak (3.021.553.340).",
+   "kutipan": "Pendapatan 622.335.450 ... Beban Operasional (3.664.493.621) ... Laba (Rugi) Setelah Pajak (3.021.553.340) ... Opini Audit 2023 Wajar tanpa pengecualian",
+   "url": "https://web.archive.org/web/20241013020738/http://invoila.co.id/Content/invassets/docs/LaporanAuditPTSMF2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__r3_dok_lk_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__r3_dok_lk_2__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "FAQ Invoila (arsip 2019): seluruh lalu lintas pendanaan dikelola oleh Invoila yang bekerja sama dengan bank mitra.",
+   "kutipan": "seluruh lalu lintas pendanaan akan dikelola oleh Invoila yang bekerjasama dengan Bank mitra",
+   "url": "https://web.archive.org/web/20190716102342/https://invoila.co.id/FAQ",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__faq__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Layanan untuk WNI berusia minimal 18 tahun yang tinggal di Indonesia (FAQ arsip 16 Juli 2019). Cakupan wilayah tidak disebut lebih luas.",
+   "kutipan": "Seluruh Warga Negara Indonesia (WNI) berusia minimal 18 tahun yang tinggal di Indonesia",
+   "url": "https://web.archive.org/web/20190716102342/https://invoila.co.id/FAQ",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__faq__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Beranda situs (diakses 19 Des 2026): pinjaman yang disetujui dikenakan bunga rendah mulai 1% sampai 2,5% per bulan sesuai hasil analisa risiko, tanpa biaya tersembunyi.",
+   "kutipan": "bunga pinjaman rendah mulai 1% - 2,5% per bulan",
+   "url": "https://invoila.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Platform peer to peer lending untuk pinjam meminjam uang berbasis teknologi informasi.",
+   "kutipan": "Invoila merupakan platform penyedia layanan pinjam meminjam uang berbasis teknologi informasi, yakni solusi peer to peer lending",
+   "url": "https://web.archive.org/web/20260812023415/https://invoila.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Peminjam UKM yang membutuhkan modal usaha.",
+   "kutipan": "mempunyai fokus untuk membantu UKM",
+   "url": "https://web.archive.org/web/20190819204554/https://invoila.co.id/About",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__about.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__about.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__about__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman berbasis invoice (Invoice Financing) bagi bisnis.",
+   "kutipan": "Sedangkan bagi Pendana, dengan memberikan pinjaman melalui Invoice Financing, pendana membantu perusahaan dalam mengembangkan bisnisnya.",
+   "url": "https://web.archive.org/web/20190819204647/https://invoila.co.id/CaraKerja",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__carakerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__carakerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__carakerja__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Invoila memverifikasi payor lalu menawarkan invoice ke marketplace untuk didanai pendana.",
+   "kutipan": "Tim Invoila akan memverifikasi Payor, kemudian menawarkan Invoice tersebut ke marketplace Invoila untuk didanai oleh para pendana.",
+   "url": "https://web.archive.org/web/20190819204647/https://invoila.co.id/CaraKerja",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__carakerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__carakerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__carakerja__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Seluruh proses dilakukan online di situs perusahaan.",
+   "kutipan": "Keseluruhan proses tersebut dilakukan secara online di situs perusahaan pemberi pinjaman peer to peer",
+   "url": "https://web.archive.org/web/20190819204647/https://invoila.co.id/CaraKerja",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__carakerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__carakerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__carakerja__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif: menyalurkan modal kerja kepada komunitas untuk meningkatkan pertumbuhan usaha UMKM.",
+   "kutipan": "Menyalurkan modal kerja kepada komunitas-komunitas dalam suatu ekosistem yang saling berintegrasi dan bermanfaat dalam meningkatkan pertumbuhan usaha UMKM melalui teknologi.",
+   "url": "https://web.archive.org/web/20190819204554/https://invoila.co.id/About",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__about.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__about.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__about__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Biaya administrasi 3 sampai 3,5% dari jumlah pinjaman yang disetujui, dibebankan ke peminjam.",
+   "kutipan": "Besar biaya administrasi yang dikenakan oleh Invoila sebesar 3 - 3,5% berdasarkan jumlah pinjaman yang disetujui dan risiko pinjaman.",
+   "url": "https://web.archive.org/web/20190819204647/https://invoila.co.id/CaraKerja",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__carakerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__carakerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__carakerja__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Plafon pinjaman mulai dari Rp10 juta; tenor tidak disebut.",
+   "kutipan": "Plafon pinjaman mulai dari Rp. 10 juta",
+   "url": "https://web.archive.org/web/20260812023415/https://invoila.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penyelenggara menyampaikan prosedur penyelesaian dan penagihan jika terjadi wanprestasi.",
+   "kutipan": "Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan",
+   "url": "https://web.archive.org/web/20260812023415/https://invoila.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pribadi pengguna diakses dan digunakan setelah mendapat persetujuan pengguna.",
+   "kutipan": "Penyelenggara hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna.",
+   "url": "https://web.archive.org/web/20260812023415/https://invoila.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Pelaku usaha/UKM yang membutuhkan modal usaha (pinjaman bisnis); plafon mulai Rp. 10 juta.",
+   "kutipan": "Plafon pinjaman dapat disesuai dengan kebutuhan Anda mulai dari Rp. 10 juta",
+   "url": "https://invoila.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "PT. Sol Mitra Fintec, Gedung Menara Citicon Lantai 11 B, Jl. Letjen S. Parman Kav 72, Slipi Palmerah, Jakarta Barat 11410.",
+   "kutipan": "Gedung Menara Citicon Lantai 11 B Jl. Letjen S. Parman Kav 72, Slipi Palmerah",
+   "url": "https://invoila.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Situs 7 Des 2026 menampilkan 'TKP = 97.87%' (diduga ukuran keberhasilan bayar); arsip 2019: TKB90 = 99,95%.",
+   "kutipan": "Pinjaman Bisnis ... TKP = 97.87%",
+   "url": "https://invoila.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Tel +6221 3882 5370, WA 0812 95478687 (situs 2026); arsip 2019: support@invoila.co.id.",
+   "kutipan": "Tel : +6221 3882 5370",
+   "url": "https://invoila.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_lengkap": {
+   "isi": "Bunga pinjaman mulai 1% - 2,5% per bulan sesuai analisa risiko; persetujuan tidak lebih dari 2 hari kerja.",
+   "kutipan": "Proses persetujuan pinjaman tidak lebih dari 2 hari kerja",
+   "url": "https://invoila.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Sol Mitra Fintec, izin usaha KEP-39/D.05/2021 tanggal 2021-05-11",
+   "kutipan": "PT Sol Mitra Fintec\n  \n  Invoila\n  \n  KEP-39/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-05-11",
+   "kutipan": "PT Sol Mitra Fintec\n  \n  Invoila\n  \n  KEP-39/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "INVOILA (invoila.co.id), status Terdaftar, terdaftar 15 Jul 2022",
+   "kutipan": "INVOILA | invoila.co.id | SOL MITRA FINTEC | Domestik | Terdaftar | 15 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Sol Mitra Fintec)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S051_pt_sol_mitra_fintec.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__about.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__carakerja.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__faq.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__persyaratan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__persyaratan_kebijakan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__registermember_indexpendana.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S051_pt_sol_mitra_fintec.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__about.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__carakerja.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__p2_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__persyaratan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__persyaratan_kebijakan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__r3_dok_lk_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__registermember_indexpendana.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__about.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__about__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__carakerja.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__carakerja__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__faq.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__faq__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__p2_tentang_kami.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__p2_tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__persyaratan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__persyaratan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__persyaratan_kebijakan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__persyaratan_kebijakan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__r3_dok_lk_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__registermember_indexpendana.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__registermember_indexpendana__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S051/live_01_LaporanAuditPTSMF2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S051/live_02_LaporanAuditPTSMF2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S051/lk_20240707_LaporanAuditPTSMF2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S051/lk_20241013_LaporanAuditPTSMF2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S051/lk_20260607_LaporanAuditPTSMF2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S051_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S051_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S051_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S051_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S051_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S051_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S051_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S051_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S051_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S051_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S051_pt_sol_mitra_fintec.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__about.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__carakerja.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__persyaratan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__persyaratan_kebijakan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__registermember_indexpendana.txt"
+ ]
+}

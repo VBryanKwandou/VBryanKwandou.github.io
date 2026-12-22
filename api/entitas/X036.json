@@ -1,0 +1,98 @@
+{
+ "kode": "X036",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Relasi Perdana Indonesia",
+ "aplikasi": "",
+ "situs": "",
+ "fakta": {
+  "riwayat_perusahaan_lengkap": {
+   "isi": "Pengumuman OJK (tanggal 12 September 2017 pada halaman) menyatakan OJK memberikan surat tanda bukti terdaftar kepada PT Relasi Perdana Indonesia sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi.",
+   "kutipan": "Otoritas Jasa Keuangan telah memberikan surat tanda bukti terdaftar bagi PT Relasi Perdana Indonesia",
+   "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/Pemberian-Surat-Tanda-Bukti-Terdaftar-PT-Relasi-Perdana-Indonesia-sebagai-Penyelenggara-Layanan-Pinjam-Meminjam-Uang-.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X036__p2_ojk_pemberian.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X036/X036__p2_ojk_pemberian.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X036/X036__p2_ojk_pemberian__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Pada daftar OJK tercantum nama pinjol Relasi yang dikelola PT Relasi Perdana Indonesia. Tidak ada penjelasan layanan pada sumber tersimpan.",
+   "kutipan": "Nama pinjol Relasi Perusahaan PT Relasi Perdana Indonesia",
+   "url": "https://newall.network/cek-pinjol-legal/relasiperdanaindonesia/",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X036__p2_newall_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X036/X036__p2_newall_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X036/X036__p2_newall_ojk__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Menurut Newall (agregator daftar OJK), PT Relasi Perdana Indonesia tidak lagi tercantum di daftar OJK sejak edisi 8 Agustus 2018; terakhir tercantum di edisi 8 Juni 2018. Newall tidak menemukan pengumuman OJK tentang alasannya. Data pemberi tugas mencatat tercatat di Direktori OJK 25 Jan 2018 s.d. 25 Jan 2018, berbeda dari Newall, dan keduanya dicatat apa adanya.",
+   "kutipan": "Tidak lagi tercantum di daftar OJK sejak edisi 8 Agustus 2018 ... Terakhir tercantum di edisi 8 Juni 2018 ... Kami tidak menemukan pengumuman OJK tentang alasannya",
+   "url": "https://newall.network/cek-pinjol-legal/relasiperdanaindonesia/",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X036__p2_newall_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X036/X036__p2_newall_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X036/X036__p2_newall_ojk__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Relasi Perdana Indonesia, tanda terdaftar  tanggal",
+   "kutipan": "PT Relasi Perdana Indonesia\nhttps://www.relasi.co.id/\nS-4193/NB.111/2017\n05 September 2017\nRelasi",
+   "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/publikasi/Documents/Pages/Penyelenggara-Fintech-Terdaftar-di-OJK-per-25-Januari-2018/Perusahaan%20fintech%20yang%20terdaftar%20250118.compressed.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Relasi Perdana Indonesia).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Relasi Perdana Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak disebut di kalimat yang memuat nama (halaman OJK per OJK_Batalkan_Tanda_Terdaftar_5_Penyelenggara_Fintech_aspx.txt)",
+   "kutipan": "Pembatalan tersebut dituangkan melalui Surat Direktur Pengaturan, Perizinan, dan Pengawasan Financial Technology tanggal 24 Agustus 2018, dengan rincian sebagai berikut: ... 1. PT Relasi Perdana Indonesia (Relasi)",
+   "url": "https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/OJK-Batalkan-Tanda-Terdaftar-5-Penyelenggara-Fintech-.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "segmen",
+  "calon_pelanggan_awal",
+  "produk",
+  "layanan",
+  "saluran",
+  "wilayah",
+  "jenis_pendanaan",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X036_pt_relasi_perdana_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X036__p2_newall_ojk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X036__p2_ojk_pemberian.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X036/X036__p2_newall_ojk.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X036/X036__p2_newall_ojk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X036/X036__p2_ojk_pemberian.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X036/X036__p2_ojk_pemberian__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X036_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X036_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X036_pse.png"
+ ]
+}

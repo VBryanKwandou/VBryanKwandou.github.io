@@ -1,0 +1,337 @@
+{
+ "kode": "G010",
+ "kelompok": "120",
+ "label": "gagal",
+ "nama_pt": "PT Dana Aguna Nusantara",
+ "aplikasi": "DANAMART",
+ "situs": "http://danamart.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tim Danamart mencantumkan Patrick Gunadi sebagai Chief Executive Officer (nama dan jabatan berurutan pada halaman; tanpa tanggal data).",
+   "kutipan": "Patrick Gunadi Chief Executive Officer",
+   "url": "https://danamart.id/about.html",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_03__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Pengumuman OJK PENG-1/PM.02/2023: OJK memberikan izin usaha Penyelenggara Penawaran Efek melalui Layanan Urun Dana Berbasis Teknologi Informasi kepada PT Dana Aguna Nusantara (KEP-15/D.04/2023), berlaku sejak ditetapkan pada 15 Februari 2023. Ini izin urun dana (securities crowdfunding), bukan izin pinjaman P2P. Dokumen ini tidak memuat riwayat izin P2P.",
+   "kutipan": "Dengan ini diumumkan bahwa Otoritas Jasa Keuangan telah memberikan izin usaha ... Pada tanggal 15 Februari 2023",
+   "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/pengumuman/documents/peng-1%20pm.02%202023%20pt%20dana%20aguna%20nusantara.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__p2_ojk_izin_urun_dana_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_ojk_izin_urun_dana_2023__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 88,21% dengan NPL90 11,79% pada kebijakan privasi aplikasi Danamart (arsip 5 Agustus 2020).",
+   "kutipan": "NPL90 : 11.79 % TKB90 : 88.21 %",
+   "url": "https://web.archive.org/web/20200805192414/https://danamart.id/app/kebijakan_privasi",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__app_kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__app_kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__app_kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Danamart adalah platform P2P lending yang mempertemukan pendana dan peminjam dalam satu platform pembiayaan yang berfokus pada produk berdampak sosial tinggi.",
+   "kutipan": "Danamart adalah platform P2P yang mempertemukan pendana dan peminjam dalam satu platform pembiayaan yang berfokus untuk produk-produk dengan dampak sosial tinggi.",
+   "url": "https://web.archive.org/web/20210613173101/https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pelajar Indonesia, dengan pembiayaan pendidikan melalui DanaStudi.",
+   "kutipan": "Danamart menyediakan solusi pembiayaan pendidikan bagi pelajar Indonesia melalui produk DanaStudi.",
+   "url": "https://web.archive.org/web/20210613173101/https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk DanaInstan untuk pinjaman karyawan melalui kerjasama korporasi.",
+   "kutipan": "Melalui kerjasama korporasi, Danamart menyediakan solusi pinjaman bagi karyawan untuk pemenuhan kebutuhan mendesak melalui produk DanaInstan.",
+   "url": "https://web.archive.org/web/20210613173101/https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Proses pinjaman tanpa agunan; agunan tambahan dapat menurunkan bunga pinjaman.",
+   "kutipan": "The loan process does not require collateral, but if you want to add collateral, it can reduce loan interest rates.",
+   "url": "https://web.archive.org/web/20210613173101/https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi DANAMART.",
+   "kutipan": "Aplikasi: DANAMART",
+   "url": "https://web.archive.org/web/20210613173101/https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Pembiayaan produktif untuk usaha kecil dan menengah dengan jaminan invoice dan pengadaan barang.",
+   "kutipan": "Demi membantu perekonomian usaha kecil dan menengah, Danamart memberikan solusi pembiayaan dengan jaminan invoice dan pengadaan barang melalui DanaProduktif.",
+   "url": "https://web.archive.org/web/20210613173101/https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Peminjam membayar bunga bulanan yang diterima pemberi pinjaman.",
+   "kutipan": "The borrower pays monthly interest payments and lenders receive interest.",
+   "url": "https://web.archive.org/web/20210613173101/https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor pinjaman hingga 6 bulan; plafon tidak tercantum dalam kutipan.",
+   "kutipan": "Loan Tenor Up to 6 Months",
+   "url": "https://web.archive.org/web/20210613173101/https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penilaian kredit ketat (credit scoring) sebelum pinjaman ditawarkan kepada pemberi pinjaman.",
+   "kutipan": "Danamart will only post loans that have passed a rigorous credit scoring selection.",
+   "url": "https://web.archive.org/web/20210613173101/https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Pengumpulan, penyimpanan, dan penggunaan informasi pengguna didasarkan pada persetujuan pengguna saat data dikirim.",
+   "kutipan": "When the User submits User Information, it will be considered as the User's approval for the collection, storage, use and / or disclosure of information by the Operator.",
+   "url": "https://web.archive.org/web/20200805192414/https://danamart.id/app/kebijakan_privasi",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__app_kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__app_kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__app_kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Citylofts Sudirman Lt. 26 unit 2602-2605, Jl. K.H. Mas Mansyur No.121, Tanah Abang, Jakarta Pusat 10220.",
+   "kutipan": "Citylofts Sudirman Lt. 26 unit 2602-2605 Jl. K.H. Mas Mansyur No.121 Tanah Abang, Jakarta Pusat 10220 Indonesia",
+   "url": "https://danamart.id/prosedur-pengaduan-pengguna.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Beranda resmi (7 Des 2026): 53 penerbit, 12.852 investor, total dana tersalurkan IDR 196+ miliar, keberhasilan investasi 99,39%.",
+   "kutipan": "Total Dana Tersalurkan...Keberhasilan Investasi...Platform Investasi",
+   "url": "https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_01__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Logo/teks ISO/IEC 27001:2022 tercantum di situs resmi.",
+   "kutipan": "ISO/IEC 27001:2022",
+   "url": "https://danamart.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_01__teks.pdf"
+   ]
+  },
+  "izin_usaha": {
+   "isi": "Layanan urun dana (securities crowdfunding) berbasis ESG pertama di Indonesia; No Keputusan KEP-15/ D.04/2023, berizin dan diawasi OJK.",
+   "kutipan": "No Keputusan KEP-15/ D.04/2023",
+   "url": "https://danamart.id/about.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_03__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon 021 2555 6719; email support@danamart.id; WhatsApp +62 877-7922-7077; surat/datang ke kantor; respons maksimal 1x24 jam; tanpa biaya; EDR via ALUDI, OJK (157, konsumen@ojk.go.id).",
+   "kutipan": "Telepon: 021 2555 6719...Email: support@danamart.id...WhatsApp: +62 877-7922-7077",
+   "url": "https://danamart.id/prosedur-pengaduan-pengguna.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Penyelesaian sengketa dapat difasilitasi/mediasi oleh asosiasi ALUDI (Asosiasi Layanan Urun Dana Indonesia); keanggotaan tidak dinyatakan tegas.",
+   "kutipan": "Fasilitasi/mediasi oleh Asosiasi, yaitu ALUDI (Asosiasi Layanan Urun Dana Indonesia)",
+   "url": "https://danamart.id/prosedur-pengaduan-pengguna.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Kebijakan privasi lama menyebut bank mitra penyelenggara untuk prinsip Know Your Customer (nama bank tidak disebut).",
+   "kutipan": "The Operator can share User information with the Banks business partner",
+   "url": "https://web.archive.org/web/20200805192414/https://danamart.id/app/kebijakan_privasi",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__app_kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__app_kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__app_kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Penerbit: UKM penyedia layanan esensial (air bersih, energi, kesehatan) dan proyek berdampak; investor: individu dan institusi (12.852 investor); donor/CSR lewat blended finance.",
+   "kutipan": "memperluas akses pembiayaan bagi UKM penyedia layanan esensial, secara transparan, bertanggung jawab, dan berkelanjutan",
+   "url": "https://danamart.id/blended-finance.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_02__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Tim Danamart: Patrick Gunadi (CEO), Darda Adnan Pritama (CIO), Darmawan Dewanto (CGO), Alexander Steven Rusli (Advisor).",
+   "kutipan": "Patrick Gunadi...Darda Adnan Pritama...Darmawan Dewanto",
+   "url": "https://danamart.id/about.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_03__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Dana Aguna Nusantara, tanda terdaftar S-1059/NB.213/2018 tanggal 2018-11-28",
+   "kutipan": "PT Dana Aguna Nusantara \nS-1059/NB.213/2018 \n28 November 2018 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "DANAMART (danamart.id), status Terdaftar, terdaftar 02 Jun 2021",
+   "kutipan": "DANAMART | danamart.id | DANA AGUNA NUSANTARA | Domestik | Terdaftar | 02 Jun 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Aguna Nusantara)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak mampu meneruskan kegiatan operasional (halaman OJK per 29 Juni 2021)",
+   "kutipan": "Selain itu, terdapat 1 (satu) pembatalan tanda bukti terdaftar fintech lending yaitu, PT Dana Aguna Nusantara dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-29-Juni-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah",
+  "biaya"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G010_pt_dana_aguna_nusantara.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G010__app_kebijakan_privasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G010_pt_dana_aguna_nusantara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__app_kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__p2_ojk_izin_urun_dana_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__p2_wb_20230924_kontak_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__p2_wb_20260415_tentang_kami_2026.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__app_kebijakan_privasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__app_kebijakan_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__blog_inilah_cara_investasi_saham_atau_stock_untuk___teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__blog_investasi_di_securities_crowdfunding_bagaiman.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__blog_investasi_di_securities_crowdfunding_bagaiman__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_ojk_izin_urun_dana_2023__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G010_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G010_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G010_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G010_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G010_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G010_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G010_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G010_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G010_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G010_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G010_pt_dana_aguna_nusantara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G010__app_kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt"
+ ]
+}

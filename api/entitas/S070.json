@@ -1,0 +1,257 @@
+{
+ "kode": "S070",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Kreditku Teknologi Indonesia",
+ "aplikasi": "Kredinesia",
+ "situs": "www.kredinesia.id",
+ "fakta": {
+  "akta_pendirian": {
+   "isi": "Kredinesia (PT Kreditku Teknologi Indonesia) didirikan dengan Akta Pendirian Perseroan Nomor 01 tanggal 5 Maret 2018, disahkan Kementerian Hukum dan HAM dengan Nomor AHU-0015288.AH.01.01 Tahun 2018 (sumber: halaman kebijakan privasi/perlindungan data situs resmi).",
+   "kutipan": "didirikan berdasarkan Akta Pendirian Perseroan Nomor 01 tanggal 5 Maret 2018 dan telah disahkan Kementerian Hukum dan HAM dengan Nomor AHU-0015288.AH.01.01. Tahun 2018",
+   "url": "https://compliance-h5.kredinesia.id/privacyProtocol",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_04__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Platform ditujukan bagi Warga Negara Indonesia untuk pendanaan konsumtif (perorangan).",
+   "kutipan": "Platform Kredinesia ditujukan bagi Warga Negara Indonesia untuk memperoleh pendanaan Konsumtif",
+   "url": "https://h5.kredinesia.id/regulations",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Penerima dana perorangan WNI berusia 20 sampai 60 tahun, memiliki kecakapan hukum, KTP atau NPWP (jika ada), nomor telepon tetap aktif dan kontak darurat.",
+   "kutipan": "Pengguna perorangan berusia minimum 20 tahun dan maksimum 60 tahun yang memiliki kecakapan hukum ... Perorangan yang memiliki Kartu Tanda Penduduk atau Nomor Pokok Wajib Pajak (jika ada)",
+   "url": "https://h5.kredinesia.id/regulations",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Fasilitas pendanaan yang diajukan lewat smartphone; seluruh proses peminjaman online dan tanpa survei.",
+   "kutipan": "Kredinesia menyediakan fasilitas pendanaan yang dapat diajukan melalui smartphone. ... Semua proses peminjaman dilakukan secara online dan tanpa survei",
+   "url": "https://www.kredinesia.id/#/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Sumber pendapatan dari biaya administrasi maksimum 5% per bulan sesuai periode pinjaman dan tingkat suku bunga harian variatif dengan batas maksimum sesuai ketentuan OJK.",
+   "kutipan": "Biaya administrasi dengan batas maksimum 5% per bulan sesuai periode pinjaman ... Tingkat suku bunga harian variatif dengan batas maksimum sesuai dengan ketentuan Otoritas Jasa Keuangan",
+   "url": "https://h5.kredinesia.id/regulations",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Penerima dana menanggung biaya transfer yang dikenakan bank (bila ada) dan dikenai biaya keterlambatan (bila ada).",
+   "kutipan": "Penerima Dana wajib menanggung seluruh biaya pemindahbukuan atau transfer yang dikenakan oleh bank (apabila ada) ... Biaya keterlambatan (jika ada)",
+   "url": "https://h5.kredinesia.id/regulations",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Batas pinjaman paling sedikit Rp800.000 dan paling banyak Rp25.000.000 (dapat naik sesuai ketentuan); tenor tidak disebut angka di halaman ini.",
+   "kutipan": "Batas pinjaman yang dapat diberikan melalui Layanan di Platform Kredinesia adalah paling sedikit Rp800.000,- (delapan ratus ribu Rupiah) dan paling banyak Rp 25.000.000,- (dua puluh lima juta Rupiah)",
+   "url": "https://h5.kredinesia.id/regulations",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penilaian kelayakan dengan watak, kemampuan membayar kembali, modal, dan prospek ekonomi; E-KYC dan uji tuntas perorangan; rasio cicilan maksimum 30 persen sejak 2026.",
+   "kutipan": "Kredinesia berhak untuk melakukan proses E-KYC dan uji tuntas (due diligence) perorangan terhadap Pengguna ... dengan melakukan pertimbangan watak (Character), kemampuan membayar kembali (Repayment Capacity), modal (Capital) dan prospek ekonomi (condition of economy)",
+   "url": "https://h5.kredinesia.id/regulations",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pribadi pengguna disimpan minimal 5 tahun sejak berakhirnya hubungan usaha, lalu dihapus atau dimusnahkan sesuai ketentuan.",
+   "kutipan": "Data Pribadi Pengguna disimpan oleh Kredinesia paling singkat selama 5 (lima) tahun sejak berakhirnya hubungan usaha",
+   "url": "https://h5.kredinesia.id/regulations",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Didirikan berdasarkan Akta Pendirian Nomor 01 tanggal 5 Maret 2018 (disahkan Kemenkumham dengan Nomor AHU-0015288.AH.01.01 Tahun 2018).",
+   "kutipan": "didirikan berdasarkan Akta Pendirian Perseroan Nomor 01 tanggal 5 Maret 2018",
+   "url": "https://compliance-h5.kredinesia.id/privacyProtocol",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_04__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor pusat dan layanan pengaduan konsumen di Blugreen Integrated Boutique Office Lantai 6, Jl. Lingkar Luar Barat No. 88, Kembangan Utara, Jakarta Barat 11610; kantor cabang administrasi di Ruko F55, Jl. Jenderal Sudirman No. 1, Cikokol, Tangerang 15117.",
+   "kutipan": "Blugreen Integrated Boutique Office Lantai 6 ... Jalan Lingkar Luar Barat Nomor 88, RT 6, RW 1 ... Ruko F55 ... Jalan Jenderal Sudirman Nomor 1, Cikokol",
+   "url": "https://www.kredinesia.id/#/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon 021 5086 5026 dan email cs@kredinesia.id; kantor pusat sekaligus layanan pengaduan konsumen.",
+   "kutipan": "Kantor Pusat & Layanan Pengaduan Konsumen ... 021 5086 5026 ... cs@kredinesia.id",
+   "url": "https://www.kredinesia.id/#/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Halaman diakses 19 Des 2026: total pendanaan tersalurkan sejak berdiri Rp2,58 T, tahun berjalan Rp342,6 M, posisi terakhir Rp127,2 M; penerima dana sejak berdiri 493.856, tahun berjalan 38.272, posisi terakhir 66.174; pemberi dana 10 sejak berdiri dan 6 pada tahun berjalan dan posisi terakhir.",
+   "kutipan": "SEJAK BERDIRI Rp 2,58 T ... TAHUN BERJALAN Rp 342,6 M ... POSISI TERAKHIR Rp 127,2 M",
+   "url": "https://www.kredinesia.id/#/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Terdaftar sebagai anggota Asosiasi Fintech Pendanaan Indonesia (AFPI).",
+   "kutipan": "Sudah terdaftar menjadi anggota Assosiasi Fintech Pendanaan Indonesia",
+   "url": "https://www.kredinesia.id/#/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Kredinesia adalah aplikasi pinjaman uang tunai online.",
+   "kutipan": "Kredinesia: Aplikasi pinjaman uang tunai online aman & cepat",
+   "url": "https://web.archive.org/web/20260820233143/https://www.kredinesia.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070_pt_kreditku_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070_pt_kreditku_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk pinjaman uang tunai online.",
+   "kutipan": "Kredinesia: Aplikasi pinjaman uang tunai online aman & cepat",
+   "url": "https://web.archive.org/web/20260820233143/https://www.kredinesia.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070_pt_kreditku_teknologi_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070_pt_kreditku_teknologi_indonesia__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Kreditku Teknologi Indonesia, izin usaha KEP-25/D.05/2021 tanggal 2021-04-21",
+   "kutipan": "PT Kreditku Teknologi Indonesia\n  \n  Kredinesia\n  \n  KEP-25/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-04-21",
+   "kutipan": "PT Kreditku Teknologi Indonesia\n  \n  Kredinesia\n  \n  KEP-25/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Kredinesia\" dan situs www.kredinesia.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Kreditku Teknologi Indonesia\n  \n  Kredinesia\n  \n  KEP-25/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Kreditku Teknologi Indonesia\n  \n  Kredinesia\n  \n  KEP-25/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "KREDINESIA (kredinesia.id), status Terdaftar, terdaftar 17 Feb 2021; KREDINESIA (kredinesia.id), status Terdaftar, terdaftar 05 Mar 2021; KREDINESIA (kredinesia.id), status Terdaftar, terdaftar 05 Mar 2021; KREDINESIA - PINJAMAN ONLINE (kredinesia.id), status Terdaftar, terdaftar 04 Jul 2022",
+   "kutipan": "KREDINESIA | kredinesia.id | KREDITKU TEKNOLOGI INDONESIA | Domestik | Terdaftar | 17 Feb 2021 | KREDINESIA | kredinesia.id | KREDITKU TEKNOLOGI INDONESIA | Domestik | Terdaftar | 05 Mar 2021 | KREDINESIA | kredinesia.id | KREDITKU TEKNOLOGI INDONESIA | Domestik | Terdaftar | 05 Mar 2021 | KREDINESIA - PINJAMAN ONLINE | kredinesia.id | KREDITKU TEKNOLOGI INDONESIA | Domestik | Terdaftar | 04 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kreditku Teknologi Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S070_pt_kreditku_teknologi_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S070_pt_kreditku_teknologi_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070_pt_kreditku_teknologi_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070_pt_kreditku_teknologi_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S070_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S070_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S070_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S070_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S070_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S070_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S070_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S070_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S070_pt_kreditku_teknologi_indonesia.txt"
+ ]
+}

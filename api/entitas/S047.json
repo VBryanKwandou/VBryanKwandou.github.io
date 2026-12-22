@@ -1,0 +1,367 @@
+{
+ "kode": "S047",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Toko Modal Mitra Usaha",
+ "aplikasi": "Tokomodal",
+ "situs": "https://www.tokomodal.co.id/",
+ "fakta": {
+  "tenor_dan_plafon_lengkap": {
+   "isi": "RIPLAY Tokomodal (Pembiayaan Modal Usaha, tipe pinjaman produktif): jumlah pinjaman Rp 300.000 sampai Rp 10.000.000 dengan tenor 7 hari.",
+   "kutipan": "Rp 300.000 - Rp 10.000.000 Jumlah Pinjaman 7 Hari Tenor Pinjaman",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Layanan Pembiayaan Modal Usaha: pembiayaan barang warung kepada Outlet Binaan Aksesmu (OBA), tipe pinjaman produktif.",
+   "kutipan": "Memberikan Pembiayaan Barang Warung kepada Outlet Binaan Aksesmu (OBA)",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon penerima dana: pemilik Outlet Binaan Aksesmu (OBA) yang membutuhkan modal stok warung.",
+   "kutipan": "Pembiayaan Modal Usaha dapat digunakan oleh pengguna untuk memenuhi",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Jumlah pinjaman Rp 300.000 - Rp 10.000.000 dengan tenor 7 hari (RIPLAY Pembiayaan Modal Usaha).",
+   "kutipan": "Rp 300.000 - Rp 10.000.000 ... 7 Hari",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Tokomodal melayani 50.000+ OBA yang tersebar pada 22 Provinsi dan lebih dari 150 kota (situs).",
+   "kutipan": "yang tersebar pada 22 Provinsi +150 Kota",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Alamat kantor: Kec. Mampang Prapatan, Kota Jakarta Selatan, DKI Jakarta 12710 (RIPLAY).",
+   "kutipan": "Kec. Mampang Prapatan, Kota Jakarta Selatan",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Nilai pendanaan disalurkan sejak melakukan kegiatan usaha Rp 1.626.442.017.484; tahun berjalan Rp 126.459.973.578; outstanding pembiayaan Rp 4.113.034.993 (situs).",
+   "kutipan": "Rp 1.626.442.017.484",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 Tokomodal tertulis 98,24% (halaman situs, diakses 19 Des 2026).",
+   "kutipan": "TKB 60\n94,81%\nTKB 90\n98,24%",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Pemanfaatan data pribadi pengguna hanya dengan persetujuan setiap pengguna dan diinformasikan terlebih dahulu (RIPLAY).",
+   "kutipan": "dengan persetujuan dari setiap Pengguna (baik sebagai Pemberi",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Kerja sama pembiayaan dengan PT Sumber Trijaya Lestari (Aksesmu) untuk pembiayaan ke OBA.",
+   "kutipan": "menjalin kerjasama dengan PT Sumber Trijaya Lestari (Aksesmu)",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Kontak: cs@tokomodal.co.id dan telepon +62 822-4698-8864 (situs).",
+   "kutipan": "cs@tokomodal.co.id",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Layanan pinjam meminjam uang berbasis teknologi.",
+   "kutipan": "Layanan pinjam meminjam uang berbasis teknologi telah diatur dengan POJK 77/POJK01/2016.",
+   "url": "https://web.archive.org/web/20171222232734/http://tokomodal.co.id:80/cms/AboutUsAction_sitemap.action;jsessionid=38BD9543CC2ADEA1DDC328F5955DC1AE.TModalapp",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__cms_aboutusaction_sitemap_action.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_aboutusaction_sitemap_action.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_aboutusaction_sitemap_action__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pemodal dengan tipe akun personal atau korporat.",
+   "kutipan": "Tipe Akun\nPERSONAL\nCORPORATE",
+   "url": "https://web.archive.org/web/20171222232830/http://tokomodal.co.id:80/cms/LenderRegistrationAction_add.action;jsessionid=38BD9543CC2ADEA1DDC328F5955DC1AE.TModalapp",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__cms_lenderregistrationaction_add_action.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_lenderregistrationaction_add_action.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_lenderregistrationaction_add_action__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi dapat diunduh gratis.",
+   "kutipan": "Download GRATIS Aplikasinya",
+   "url": "https://web.archive.org/web/20171222232734/http://tokomodal.co.id:80/cms/AboutUsAction_sitemap.action;jsessionid=38BD9543CC2ADEA1DDC328F5955DC1AE.TModalapp",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__cms_aboutusaction_sitemap_action.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_aboutusaction_sitemap_action.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_aboutusaction_sitemap_action__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pembiayaan Modal Usaha: pinjaman produktif untuk outlet binaan Aksesmu (kerja sama PT Sumber Trijaya Lestari/Aksesmu); pemberi dana memilih debitur sendiri.",
+   "kutipan": "PT Toko Modal Mitra Usaha menjalin kerjasama dengan PT Sumber Trijaya ... hal pembiayaan ke Outlet Binaan Aksesmu (OBA) untuk membeli barang",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Calon peminjam dipilih lewat seleksi ketat dengan prinsip kehati-hatian; risiko keterlambatan/gagal bayar ditanggung pemberi dana; lender memperoleh 100% denda keterlambatan.",
+   "kutipan": "Calon peminjam dipilih melalui seleksi yang ketat dan mengutamakan prinsip kehati-hatian",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "PT Toko Modal Mitra Usaha berdiri pada 23 Oktober 2017; izin OJK KEP-49/D.05/2019 pada 24 Mei 2019.",
+   "kutipan": "PT Toko Modal Mitra Usaha berdiri pada tanggal 23 Oktober 2017 sebagai",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "tahun_berdiri_2": {
+   "isi": "PT Toko Modal Mitra Usaha berdiri pada 23 Oktober 2017.",
+   "kutipan": "berdiri pada tanggal 23 Oktober 2017 sebagai",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor_2": {
+   "isi": "Menara Jamsostek, Jl. Jenderal Gatot Subroto Kav.38, Kuningan Barat, Mampang Prapatan, Jakarta Selatan 12710.",
+   "kutipan": "Jl. Jenderal Gatot Subroto Kav.38",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal_2": {
+   "isi": "Peminjam sasaran: Outlet Binaan Aksesmu (OBA), pembiayaan barang warung.",
+   "kutipan": "Memberikan Pembiayaan Barang Warung kepada Outlet Binaan Aksesmu (OBA).",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "layanan_2": {
+   "isi": "Perusahaan fintech pendanaan bersama (peer-to-peer).",
+   "kutipan": "Perusahaan Fintech Pendanaan Bersama (Peer-to-Peer).",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "wilayah_2": {
+   "isi": "Telah melayani 50.000+ OBA di 22 provinsi dan 150+ kota (RIPLAY).",
+   "kutipan": "pada 22 Provinsi +150 Kota",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_2": {
+   "isi": "Pinjaman produktif Rp 300.000 - Rp 10.000.000; tenor 7 hari; pembayaran penuh (label 'Jumlah Pinjaman', 'Tenor Pinjaman' ada di baris berikutnya dalam RIPLAY).",
+   "kutipan": "Rp 300.000 - Rp 10.000.000",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran_2": {
+   "isi": "Nilai pendanaan disalurkan sejak kegiatan usaha: Rp 1.626.442.017.484 (statistik diperbarui 30 November 2026).",
+   "kutipan": "Rp 1.626.442.017.484",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran_lengkap": {
+   "isi": "Nilai pendanaan disalurkan tahun berjalan: Rp 126.459.973.578 (diperbarui 30 November 2026); jumlah peminjam sejak awal 44.624, pemberi dana 1.115.",
+   "kutipan": "Rp 126.459.973.578",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama_lengkap": {
+   "isi": "Virtual Account Bank Sinarmas untuk top up dana siaga pemodal.",
+   "kutipan": "Anda akan mendapatkan Virtual Account Bank Sinarmas untuk melakukan Top up dana siaga",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan_2": {
+   "isi": "Pengaduan/CS: telepon +62 21-5012-7899, WhatsApp +62 822-4698-8864, email cs@tokomodal.co.id.",
+   "kutipan": "Email : cs@tokomodal.co.id",
+   "url": "https://www.tokomodal.co.id/#/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Toko Modal Mitra Usaha, izin usaha KEP-49/D.05/2019 tanggal 2019-05-24",
+   "kutipan": "PT Toko Modal Mitra Usaha\nTokomodal\nKEP-49/D.05/2019\n24 Mei 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-05-24",
+   "kutipan": "PT Toko Modal Mitra Usaha\nTokomodal\nKEP-49/D.05/2019\n24 Mei 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Toko Modal Mitra Usaha\nTokomodal\nKEP-49/D.05/2019\n24 Mei 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "TOKOMODAL (tokomodal.co.id), status Terdaftar, terdaftar 08 Nov 2021; VIRGOFLEX (virgoflex.co.id), status Terdaftar, terdaftar 13 Feb 2023",
+   "kutipan": "TOKOMODAL | tokomodal.co.id | TOKO MODAL MITRA USAHA | Domestik | Terdaftar | 08 Nov 2021 | VIRGOFLEX | virgoflex.co.id | TOKO MODAL MITRA USAHA | Domestik | Terdaftar | 13 Feb 2023",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Toko Modal Mitra Usaha)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "pendapatan",
+  "biaya",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S047_pt_toko_modal_mitra_usaha.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S047__cms_aboutusaction_sitemap_action.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S047__cms_contactusaction_add_action.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S047__cms_lenderregistrationaction_add_action.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S047_pt_toko_modal_mitra_usaha.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__cms_aboutusaction_sitemap_action.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__cms_contactusaction_add_action.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__cms_lenderregistrationaction_add_action.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_direktori_lpbbti_jun2026.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_izin_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_aboutusaction_sitemap_action.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_aboutusaction_sitemap_action__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_contactusaction_add_action.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_contactusaction_add_action__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_lenderregistrationaction_add_action.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_lenderregistrationaction_add_action__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S047/live_01_RIPLAY-Tokomodal-V2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S047_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S047_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S047_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S047_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S047_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S047_pt_toko_modal_mitra_usaha.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S047__cms_aboutusaction_sitemap_action.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S047__cms_contactusaction_add_action.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S047__cms_lenderregistrationaction_add_action.txt"
+ ]
+}

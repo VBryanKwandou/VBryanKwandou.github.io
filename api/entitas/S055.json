@@ -1,0 +1,363 @@
+{
+ "kode": "S055",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Teknologi Merlin Sejahtera",
+ "aplikasi": "UKU",
+ "situs": "ukuindo.com",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang UKU (akses langsung, tanpa tanggal data): Tony sebagai Komisaris Utama dan Kelvin sebagai Direktur Utama.",
+   "kutipan": "Kini sebagai Komisaris Utama, Tony mengawasi jalannya perusahaan ... Kini sebagai Direktur Utama, Kelvin",
+   "url": "https://ukuindo.com/tentanguku",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_03__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan audit tahun buku 2024 (dengan pembanding 2023) yang dipublikasikan UKU: pendapatan Rp107.349.042.101; laba bersih tahun berjalan Rp3.277.396.818; jumlah aset Rp30.718.953.882; jumlah ekuitas Rp29.692.353.243. Modal ditempatkan dan disetor penuh Rp59.000.000.000 (59.000 lembar saham).",
+   "kutipan": "Pendapatan 2.j,15 107.349.042.101 ... Laba bersih tahun berjalan 3.277.396.818 ... Jumlah aset 30.718.953.882 ... Jumlah ekuitas 29.692.353.243 ... Modal ditempatkan dan disetor penuh ... 2.a.d,14 59.000.000.000",
+   "url": "https://pub-file.ukuindo.com/202505/Laporan%20Keuangan%20PT%20Teknologi%20Merlin%20Sejahtera%202024_Audited.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_pdf_02__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham pengendali menurut halaman Tentang UKU: Liu Yi 85% (50.125 lembar saham) dan Steven Adrianus 15% (8.875 lembar saham).",
+   "kutipan": "Liu Yi merupakan Pemegang Saham Pengendali PT Teknologi Merlin Sejahtera dengan kepemilikan sebesar 85% ... Steven Adrianus adalah Pemegang Saham Pengendali PT Teknologi Merlin Sejahtera dengan kepemilikan sebesar 15%",
+   "url": "https://ukuindo.com/tentanguku",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_03__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Menurut halaman Pendanaan situs UKU (tanggal tampilan 17 Desember 2026): akumulasi pendanaan sejak UKU berdiri tertulis 11.1 T, dan akumulasi pendanaan selama 2026 tertulis 792 M. Angka tertulis apa adanya di situs, satuan T dan M mengikuti penulisan situs.",
+   "kutipan": "11.1 T Akumulasi Pendanaan Sejak UKU Berdiri ... 792 M Akumulasi Pendanaan Selama 2026",
+   "url": "https://ukuindo.com/pendanaan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_02__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Platform fintech lending yang diawasi OJK dan anggota AFPI, aplikasi UKU.",
+   "kutipan": "UKU adalah platform fintech lending terpercaya yang diawasi OJK dan anggota AFPI",
+   "url": "https://web.archive.org/web/20260731142906/https://ukuindo.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055_pt_teknologi_merlin_sejahtera.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055_pt_teknologi_merlin_sejahtera__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk pembiayaan di Aplikasi UKU.",
+   "kutipan": "Dengan menggunakan Aplikasi UKU, pengguna menyatakan telah membaca, memahami, dan menerima semua penjelasan terkait produk pembiayaan",
+   "url": "https://web.archive.org/web/20260611035148/https://www.ukuindo.com/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__riplay__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pengalaman pinjaman yang mudah dan cepat melalui platform digital.",
+   "kutipan": "Pengalaman pinjaman yang lebih mudah dan cepat dibandingkan layanan keuangan konvensional.",
+   "url": "https://web.archive.org/web/20260731142906/https://ukuindo.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055_pt_teknologi_merlin_sejahtera.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055_pt_teknologi_merlin_sejahtera__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi UKU.",
+   "kutipan": "Dengan menggunakan Aplikasi UKU, pengguna menyatakan telah membaca, memahami, dan menerima semua penjelasan terkait produk pembiayaan",
+   "url": "https://web.archive.org/web/20260611035148/https://www.ukuindo.com/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__riplay__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Limit dan tenor disesuaikan otomatis oleh sistem berdasarkan skor kredit peminjam.",
+   "kutipan": "Limit dan tenor pinjaman di Aplikasi UKU disesuaikan secara otomatis oleh sistem berdasarkan skor kredit peminjam.",
+   "url": "https://web.archive.org/web/20250527120643/https://www.ukuindo.com/kontakkami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__kontakkami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__kontakkami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__kontakkami__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penyelenggara menyampaikan prosedur penyelesaian dan penagihan jika terjadi wanprestasi.",
+   "kutipan": "Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan",
+   "url": "https://web.archive.org/web/20250527120643/https://www.ukuindo.com/kontakkami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__kontakkami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__kontakkami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__kontakkami__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pribadi pengguna diakses dan digunakan setelah mendapat persetujuan pengguna.",
+   "kutipan": "Penyelenggara hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/ atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna;",
+   "url": "https://web.archive.org/web/20250527120643/https://www.ukuindo.com/kontakkami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__kontakkami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__kontakkami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__kontakkami__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Halaman tentang kami memuat jajaran direksi UKU; jumlah dan nama tidak tersedia di sumber.",
+   "kutipan": "Kenalan Bersama Jajaran Direksi UKU",
+   "url": "https://web.archive.org/web/20260611044549/https://www.ukuindo.com/tentanguku",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__tentanguku.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__tentanguku.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__tentanguku__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh 59.000 lembar saham (nominal Rp1.000.000) = Rp59.000.000.000 pada 31 Desember 2024 dan 31 Desember 2023 (laporan keuangan 2024 audited; laporan 2025 belum tersedia di berkas).",
+   "kutipan": "Modal ditempatkan dan disetor penuh - ... sebanyak 59.000,- lembar saham ... 59.000.000.000",
+   "url": "https://pub-file.ukuindo.com/202505/Laporan%20Keuangan%20PT%20Teknologi%20Merlin%20Sejahtera%202024_Audited.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_pdf_02__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Laba rugi tahun buku 2024 (rupiah, 2024 vs 2023): pendapatan 107.349.042.101 (165.299.779.800); beban penjualan 84.171.273.103 (139.830.295.617); beban umum dan administrasi 19.545.007.041 (20.622.884.744); laba usaha 3.632.761.957 (4.846.599.439).",
+   "kutipan": "Pendapatan ... 107.349.042.101 ... 165.299.779.800 ... - Beban penjualan ... (84.171.273.103) ... (139.830.295.617) ... - Beban umum dan administrasi ... (19.545.007.041) ... (20.622.884.744)",
+   "url": "https://pub-file.ukuindo.com/202505/Laporan%20Keuangan%20PT%20Teknologi%20Merlin%20Sejahtera%202024_Audited.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_pdf_02__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pengguna individu untuk kebutuhan produktif maupun konsumtif; produk tanpa jaminan, limit Rp1.000.000 sampai Rp30.000.000.",
+   "kutipan": "Produk pinjaman digital tanpa jaminan dengan metode pembayaran dicicil. Limit pinjaman mulai dari Rp 1.000.000,- sampai Rp 30.000.000,- dan tenor 90 hari. ... Manfaat yang dapat dirasakan pengguna UKU dapat digunakan untuk memenuhi kebutuhan pelanggan baik untuk kebutuhan produktif maupun konsumtif dengan proses pengajuan mudah dan aman",
+   "url": "https://ukuindo.com/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_07__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Syarat pendaftaran: KTP, nomor rekening, dan nomor ponsel aktif; daftar via aplikasi dengan nomor telepon, isi data pribadi, verifikasi wajah.",
+   "kutipan": "Sediakan KTP, Nomor Rekening, dan Nomor Ponsel Aktif",
+   "url": "https://ukuindo.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_01__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga tidak lebih dari 0.3% per hari (tenor 90 hari); keterlambatan maksimal 0.3% per hari dan tidak lebih dari 100% pokok pinjaman.",
+   "kutipan": "Bunga yang UKU bebankan sudah sesuai dengan ketentuan yang diatur oleh OJK dan AFPI yaitu tidak lebih dari 0.3% per hari dan keterlambatan maksimal 0.3% per hari dan tidak lebih dari 100% pokok pinjaman",
+   "url": "https://ukuindo.com/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_07__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Lippo St. Moritz Office, Lantai 10, Suite 02, Jl. Puri Indah Raya Blok U1, Kembangan Selatan, Kembangan, Jakarta Barat 11610.",
+   "kutipan": "Lippo St. Moritz Office, Lantai 10, Suite 02,",
+   "url": "https://ukuindo.com/kontakkami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_04__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Sertifikasi ISO 27001 dari Bureau Veritas dan sertifikasi ISO 37001 (anti-penyuapan) dari Chesna.",
+   "kutipan": "Keamanan data Anda adalah prioritas kami. UKU telah memperoleh sertifikasi ISO 27001 dari Bureau Veritas, memastikan bahwa manajemen keamanan informasi kami telah memenuhi standar internasional yang ketat. Dengan sertifikasi ini, Anda dapat yakin bahwa informasi Anda aman bersama kami ... UKU berkomitmen penuh untuk menjaga integritas dalam setiap aspek operasional kami. Kami dengan bangga telah meraih sertifikasi IS0 37001 dari Chesna, sebagai pengakuan atas penerapan sistem manajemen anti-penyuapan yang sesuai dengan standar internasional. Sertifikasi ini menjadi bukti bahwa kami",
+   "url": "https://ukuindo.com/tentanguku",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_03__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI dan LAPS.",
+   "kutipan": "UKU merupakan anggota AFPI dan LAPS",
+   "url": "https://ukuindo.com/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_07__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Pelunasan lewat BCA, Mandiri, BNI, BRI, Permata, Alfa Mart dan QRIS; sertifikasi oleh Bureau Veritas dan Chesna. Transaksi lewat escrow account.",
+   "kutipan": "BCA, Mandiri, BNI, BRI, Permata, Alfa Mart & QRIS",
+   "url": "https://ukuindo.com/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email cs@ukuindo.com; telepon 021 8067 9606; WhatsApp 0877 1664 0284; Senin-Jumat 08:00-18.00 WIB, Sabtu-Minggu 09:00-17:00 WIB.",
+   "kutipan": "Pengguna dapat mengajukan keluhan ke Customer Service UKU melalui email di cs@ukuindo.com, layanan telepon di 021 8067 9606, dan Whatsapp di 0877 1664 0284 . Setelah menerima keluhan, Customer Service akan memberikan tanggapan langsung kepada pengguna baik melalui email, telepon, dan Whatsapp.",
+   "url": "https://ukuindo.com/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_07__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Teknologi Merlin Sejahtera, izin usaha KEP-46/D.05/2021 tanggal 2021-06-02",
+   "kutipan": "PT Teknologi Merlin Sejahtera\n  \n  UKU\n  \n  KEP-46/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-06-02",
+   "kutipan": "PT Teknologi Merlin Sejahtera\n  \n  UKU\n  \n  KEP-46/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Teknologi Merlin Sejahtera\n  \n  UKU\n  \n  KEP-46/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "UKU (ukuindo.com), status Terdaftar, terdaftar 02 Oct 2025; UKU (ukuindo.com), status Dicabut Mandiri, terdaftar 04 Jul 2022",
+   "kutipan": "UKU | ukuindo.com | TEKNOLOGI MERLIN SEJAHTERA | Domestik | Terdaftar | 02 Oct 2025 | UKU | ukuindo.com | TEKNOLOGI MERLIN SEJAHTERA | Domestik | Dicabut Mandiri | 04 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Teknologi Merlin Sejahtera)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S055_pt_teknologi_merlin_sejahtera.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__aboutus_news_html.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__kebijakanprivasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__kontakkami.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__pendanaan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__riplay.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__tentanguku.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S055_pt_teknologi_merlin_sejahtera.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__aboutus_news_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__kebijakanprivasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__kontakkami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__p2_wb_20190821_intro_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S055__tentanguku.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__aboutus_news_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__aboutus_news_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__kebijakanprivasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__kebijakanprivasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__kontakkami.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__kontakkami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_pdf_02_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__pendanaan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__pendanaan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__riplay.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__riplay__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__tentanguku.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055__tentanguku__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055_pt_teknologi_merlin_sejahtera.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S055/S055_pt_teknologi_merlin_sejahtera__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S055/live_01_Laporan_Keuangan_PT_Teknologi_Merlin_Sejahtera_2023_Audited.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S055/live_02_Laporan_Keuangan_PT_Teknologi_Merlin_Sejahtera_2024_Audited.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S055_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S055_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S055_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S055_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S055_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S055_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S055_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S055_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S055_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S055_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S055_pt_teknologi_merlin_sejahtera.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__aboutus_news_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__kebijakanprivasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__kontakkami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S055__tentanguku.txt"
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "kode": "S066",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Dana Kini Indonesia",
+ "aplikasi": "BantuFazz",
+ "situs": "www.bantufazz.id",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "Platform LPBBTI konvensional bernama BantuFazz; halaman situs menyebut operatornya PT Kami Inovasi Fintek (badan hukum Indonesia, diawasi OJK). Halaman diakses 19 Des 2026.",
+   "kutipan": "PT Kami Inovasi Fintek adalah badan hukum Indonesia yang menyediakan, mengelola, dan mengoperasikan LPBBTI secara konvensional dengan nama platform yaitu “BantuFazz”;",
+   "url": "https://www.bantufazz.id/home",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Sasaran: peminjam individu dan pemberi dana institusi. Halaman menampilkan 329.302 total peminjam individu sejak berdiri dan 12 pemberi dana institusi (diakses 19 Des 2026).",
+   "kutipan": "Total Peminjam Individu...Pemberi Dana Institusi",
+   "url": "https://www.bantufazz.id/home",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman digital melalui aplikasi dengan limit tertinggi 80.000.000 Rupiah.",
+   "kutipan": "Limit tertinggi hingga 80.000.000 Rupiah.",
+   "url": "https://www.bantufazz.id/home",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pengajuan dan persetujuan secara digital; setelah persetujuan dana langsung ditransfer ke akun peminjam (halaman diakses 19 Des 2026).",
+   "kutipan": "Pengajuan mudah, persetujuan cepat — kapan saja, di mana saja...Setelah persetujuan, dana akan langsung ditransfer ke akun Anda.",
+   "url": "https://www.bantufazz.id/home",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Plafon tertinggi 80.000.000 Rupiah; tenor tidak disebut pada halaman yang tersimpan.",
+   "kutipan": "Limit tertinggi hingga 80.000.000 Rupiah.",
+   "url": "https://www.bantufazz.id/home",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penyelesaian dan penagihan kepada pemberi dan penerima dana bila terjadi wanprestasi; seluruh risiko pendanaan ditanggung pemberi dana. Asuransi tidak disebut.",
+   "kutipan": "BantuFazz menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan yang dilakukan oleh Penerima Dana...Seluruh risiko Pendanaan yang timbul dalam transaksi LPBBTI ditanggung sepenuhnya oleh Pemberi Dana",
+   "url": "https://www.bantufazz.id/home",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pribadi pengguna hanya diakses, disimpan, dan diproses setelah persetujuan pengguna; akses gawai terbatas pada kamera, lokasi, dan mikrofon.",
+   "kutipan": "BantuFazz hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna...BantuFazz hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna",
+   "url": "https://www.bantufazz.id/home",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor Pusat dan Kantor Pengaduan: Sequis Tower Lt 16, Jl. Jend. Sudirman Kav. 71, SCBD, Kebayoran Baru, Jakarta Selatan 12190.",
+   "kutipan": "Sequis Tower Lt 16...Jl. Jend. Sudirman Kav. 71, SCBD, Kebayoran Baru, Jakarta Selatan, DKI Jakarta 12190",
+   "url": "https://www.bantufazz.id/home",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Nilai akumulasi pendanaan sejak berdiri 2,81T+; total peminjam individu sejak berdiri 329.302 (halaman diakses 19 Des 2026).",
+   "kutipan": "Nilai Akumulasi Pendanaan Sejak Berdiri...Total Peminjam Individu",
+   "url": "https://www.bantufazz.id/home",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Layanan pelanggan 021-30077080; WhatsApp resmi +62 821-2106-221; Senin-Sabtu 08:00-19:30.",
+   "kutipan": "Layanan pelanggan: 021-30077080...WhatsApp Resmi BantuFazz: +62 821-2106-221",
+   "url": "https://www.bantufazz.id/home",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Dana Kini Indonesia, izin usaha KEP-46/D.05/2020 tanggal 2020-10-16",
+   "kutipan": "PT Dana Kini Indonesia\nBantuFazz\nKEP-46/D.05/2020\n16 Oktober 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2020-10-16",
+   "kutipan": "PT Dana Kini Indonesia\nBantuFazz\nKEP-46/D.05/2020\n16 Oktober 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"BantuFazz\" dan situs www.bantufazz.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Dana Kini Indonesia\nBantuFazz\nKEP-46/D.05/2020\n16 Oktober 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Dana Kini Indonesia\nBantuFazz\nKEP-46/D.05/2020\n16 Oktober 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "BantuFazz (bantufazz.id), status Terdaftar, terdaftar 25 Feb 2026; DANAKINI (danakini.co.id), status Dicabut Mandiri, terdaftar 26 Jul 2022; DASHBOARD LENDER (danaku.danakini.co.id), status Dicabut Mandiri, terdaftar 18 Jul 2022; MANAGEMENT INFORMATION SYSTEM DANAKINI (mis.danakini.co.id), status Dicabut Mandiri, terdaftar 18 Jul 2022; MERCHANT DASHBOARD (merchant.danakini.co.id), status Dicabut Mandiri, terdaftar 18 Jul 2022; PLATFORM MOBILE APPS IOS P2P LENDING DANAKINI (), status Dicabut Mandiri, terdaftar 26 Sep 2023; PLATFORM MOBILE APPS ISO P2P LENDING DANAKINI (), status Dicabut Mandiri, terdaftar 07 Dec 2021; PLATFORM MOBILLEAPPS ANDROID P2P LENDING DANAKINI (), status Dicabut Mandiri, terdaftar 07 Dec 2021; WEBSITE ADMINISTRASI / BACKEND PLATFORM P2P LENDING DANAKINI (ops.danakini.co.id), status Dicabut Mandiri, terdaftar 07 Dec 2021; WEBSITE PLATFORM P2P LENDING DANAKINI - P2P.DANAKINI.CO.ID (p2p.danakini.co.id), status Dicabut Mandiri, terdaftar 02 Dec 2021",
+   "kutipan": "BantuFazz | bantufazz.id | DANA KINI INDONESIA | Domestik | Terdaftar | 25 Feb 2026 | DANAKINI | danakini.co.id | DANA KINI INDONESIA | Domestik | Dicabut Mandiri | 26 Jul 2022 | DASHBOARD LENDER | danaku.danakini.co.id | DANA KINI INDONESIA | Domestik | Dicabut Mandiri | 18 Jul 2022 | MANAGEMENT INFORMATION SYSTEM DANAKINI | mis.danakini.co.id | DANA KINI INDONESIA | Domestik | Dicabut Mandiri | 18 Jul 2022 | MERCHANT DASHBOARD | merchant.danakini.co.id | DANA KINI INDONESIA | Domestik | Dicabut Mandiri | 18 Jul 2022 | PLATFORM MOBILE APPS IOS P2P LENDING DANAKINI |  | DANA KINI INDONESIA | Domestik | Dicabut Mandiri | 26 Sep 2023 | PLATFORM MOBILE APPS ISO P2P LENDING DANAKINI |  | DANA KINI INDONESIA | Domestik | Dicabut Mandiri | 07 Dec 2021 | PLATFORM MOBILLEAPPS ANDROID P2P LENDING DANAKINI |  | DANA KINI INDONESIA | Domestik | Dicabut Mandiri | 07 Dec 2021 | WEBSITE ADMINISTRASI / BACKEND PLATFORM P2P LENDING DANAKINI | ops.danakini.co.id | DANA KINI INDONESIA | Domestik | Dicabut Mandiri | 07 Dec 2021 | WEBSITE PLATFORM P2P LENDING DANAKINI - P2P.DANAKINI.CO.ID | p2p.danakini.co.id | DANA KINI INDONESIA | Domestik | Dicabut Mandiri | 02 Dec 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Kini Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "calon_pelanggan_awal",
+  "wilayah",
+  "pendapatan",
+  "biaya",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S066_pt_dana_kini_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S066_pt_dana_kini_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__p2_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__p2_faq.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S066/S066__p2_faq__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S066_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S066_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S066_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S066_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S066_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S066_pt_dana_kini_indonesia.txt"
+ ]
+}

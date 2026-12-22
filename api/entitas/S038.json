@@ -1,0 +1,343 @@
+{
+ "kode": "S038",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Inovasi Terdepan Nusantara",
+ "aplikasi": "KrediOne",
+ "situs": "www.360kredi.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman tentang kami situs resmi (hak cipta 2026): Kuseryansyah (Direktur Utama), Yeni (Direktur Bisnis), Defrian Afdi (Direktur IT dan Operasional), Liu Yuting (Direktur Keuangan).",
+   "kutipan": "Kuseryansyah Direktur Utama ... Yeni Direktur Bisnis ... Defrian Afdi Direktur IT dan Operasional ... Liu Yuting Direktur Keuangan",
+   "url": "https://www.kredione.id/about",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Pernyataan keuangan 2023 PT Inovasi Terdepan Nusantara: laporan posisi keuangan per 31 Desember 2023 dan 2022; modal ditempatkan dan disetor penuh 10.000 saham. Angka rinci tidak dikutip karena tabel hasil OCR tidak sejajar.",
+   "kutipan": "PT INOVASI TERDEPAN NUSANTARA ... Per 31 Desember 2023 dan 2022 ... Issued and fully paid capital 10.000 shares",
+   "url": "https://itn-static.360kredi.id/pdf/Pernyataan%20Keuangan%202023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__p2_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__p2_lk_2023__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Sumber pendapatan PT Inovasi Terdepan Nusantara pada laporan laba rugi 2023 (PDF Pernyataan Keuangan 2023): administrasi transaksi platform.",
+   "kutipan": "Pendapatan Administration of platform transactions",
+   "url": "https://itn-static.360kredi.id/pdf/Pernyataan%20Keuangan%202023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__p2_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__p2_lk_2023__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Struktur beban pada laporan laba rugi 2023 (PDF Pernyataan Keuangan 2023) terdiri atas beban pokok penjualan (cost of income) dan beban usaha berupa administrasi dan umum. Angka per pos tidak dipakai karena tata letak tabel PDF rusak.",
+   "kutipan": "Beban Pokok Penjualan Cost Of Income ... Administrasi dan umum General and administration Expense",
+   "url": "https://itn-static.360kredi.id/pdf/Pernyataan%20Keuangan%202023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__p2_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__p2_lk_2023__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Laporan keuangan 2023 PT Inovasi Terdepan Nusantara mencatat modal saham nominal Rp1.000.000 per saham, dengan 10.000 saham ditempatkan dan disetor penuh. Tabel perubahan ekuitas menampilkan angka 10.000.000.000 pada kolom modal disetor, sehingga modal disetor sekitar Rp10 miliar. Angka ini dibaca dari PDF berlayout rusak dan belum diverifikasi ulang.",
+   "kutipan": "Rp. 1.000.000,- per share ... dan disetor penuh 10.000 saham ... Modal Disetor / Issued",
+   "url": "https://itn-static.360kredi.id/pdf/Pernyataan%20Keuangan%202023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__p2_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__p2_lk_2023__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Penyelenggara layanan pendanaan bersama berbasis teknologi informasi (LPBBTI).",
+   "kutipan": "adalah perusahaan penyelenggara Layanan Pendanaan Bersama Berbasi Teknologi Informasi (LPBBTI)",
+   "url": "https://web.archive.org/web/20241102033520/https://www.360kredi.id/gateway/idn-app-server/agreement/privacy/ios",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__gateway_idn_app_server_agreement_privacy_ios.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__gateway_idn_app_server_agreement_privacy_ios.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__gateway_idn_app_server_agreement_privacy_ios__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan untuk mempertemukan Pemberi Dana dengan Penerima Dana.",
+   "kutipan": "adalah layanan yang disediakan oleh 360Kredi untuk mempertemukan Pemberi Dana dengan Penerima Dana",
+   "url": "https://web.archive.org/web/20241102033520/https://www.360kredi.id/gateway/idn-app-server/agreement/privacy/ios",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__gateway_idn_app_server_agreement_privacy_ios.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__gateway_idn_app_server_agreement_privacy_ios.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__gateway_idn_app_server_agreement_privacy_ios__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Platform 360Kredi.",
+   "kutipan": "Layanan ini disediakan dan diberikan 360Kredi melalui Platform 360Kredi",
+   "url": "https://web.archive.org/web/20241102033520/https://www.360kredi.id/gateway/idn-app-server/agreement/privacy/ios",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__gateway_idn_app_server_agreement_privacy_ios.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__gateway_idn_app_server_agreement_privacy_ios.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__gateway_idn_app_server_agreement_privacy_ios__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Segmen: generasi muda yang produktif (misi perusahaan), pinjaman tanpa agunan lewat aplikasi.",
+   "kutipan": "Menyediakan layanan keuangan yang mendukung produktivitas dan kesuksesan generasi muda",
+   "url": "https://www.kredione.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Testimoni pengguna di situs: pemilik toko/usaha kecil membutuhkan dana tambahan belanja dagangan (indikasi calon peminjam, bukan pernyataan resmi perusahaan).",
+   "kutipan": "Toko saya sering butuh dana tambahan untuk belanja barang dagangan",
+   "url": "https://www.kredione.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk: aplikasi KrediOne (sebelumnya 360Kredi) berisi pinjaman tanpa agunan, bunga rendah, tenor panjang, cicilan ringan.",
+   "kutipan": "Aplikasi yang menyediakan layanan pinjaman tanpa agunan berbunga rendah, tenor panjang, cicilan ringan, proses verifikasi cepat dan mudah",
+   "url": "https://www.kredione.id/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_07__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor dan cicilan dapat disesuaikan dengan kemampuan peminjam; angka tenor/plafon tidak dicantumkan pada halaman.",
+   "kutipan": "Cicilan dan Tenor yang Bisa Disesuaikan Dengan Kemampuan",
+   "url": "https://www.kredione.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Alur: pendaftaran, penilaian kredit oleh sistem atas data yang diberikan, persetujuan, pelunasan lewat aplikasi.",
+   "kutipan": "Sistem akan memeriksa informasi yang telah Anda berikan.",
+   "url": "https://www.kredione.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pengguna dilindungi sesuai persyaratan ISO; halaman antifraud memuat imbauan perlindungan data pribadi.",
+   "kutipan": "Pinjaman Disetujui Dalam Hitungan Menit dan Data Dilindungi Sesuai Persyaratan ISO",
+   "url": "https://www.kredione.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direksi: Kuseryansyah (Direktur Utama), Yeni (Direktur Bisnis), Defrian Afdi (Direktur IT dan Operasional), Liu Yuting (Direktur Keuangan).",
+   "kutipan": "Kuseryansyah...Direktur Utama...Yeni...Direktur Bisnis...Defrian Afdi...Direktur IT dan Operasional...Liu Yuting...Direktur Keuangan",
+   "url": "https://www.kredione.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "360Kredi berdiri September 2019; mendapat lisensi OJK April 2021; kini bertransformasi menjadi KrediOne.",
+   "kutipan": "Sept 2019...360Kredi Berdiri",
+   "url": "https://www.kredione.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor Pusat: Sampoerna Strategic Square North Tower Lt 27, Jl. Jenderal Sudirman No.45-46, Karet Semanggi, Setiabudi, Jakarta Selatan 12930. Kantor Pelayanan Pelanggan: Ratu Plaza Office Tower Lt.8, Jl. Jenderal Sudirman Kav No.9, Jakarta Pusat 10270.",
+   "kutipan": "Sampoerna Strategic Square North Tower Lt 27,",
+   "url": "https://www.kredione.id/blog/mau-batalkan-pinjaman-daring-jangan-asal-pakai-jasa-kenali-modus-penipuan-yang-mengintai",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_05__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: XINFEI DIGITAL PTE. LTD (Singapura, dahulu 360 Fintech Asia Pte. Ltd) 85%; PT Solusi Perkasa Manajemen 15%.",
+   "kutipan": "saat ini memegang 85% dari seluruh total saham PT Inovasi Terdepan Nusantara",
+   "url": "https://www.kredione.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02__teks.pdf"
+   ]
+  },
+  "pemegang_saham_2": {
+   "isi": "PT Solusi Perkasa Manajemen memegang 15% saham.",
+   "kutipan": "saat ini memegang 15% dari seluruh total saham PT Inovasi Terdepan Nusantara",
+   "url": "https://www.kredione.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Agustus 2024 total penyaluran pinjaman mencapai Rp3 triliun; Januari 2022 pengguna teregistrasi lebih dari 3.000.000.",
+   "kutipan": "Aug 2024...Total Penyaluran Pinjaman Mencapai 3 Triliun Rupiah",
+   "url": "https://www.kredione.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Disebut 'sesuai persyaratan ISO' tanpa nomor standar.",
+   "kutipan": "Data Dilindungi Sesuai Persyaratan ISO",
+   "url": "https://www.kredione.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI.",
+   "kutipan": "Berizin dan Diawasi oleh OJK | Merupakan Anggota AFPI",
+   "url": "https://www.kredione.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Call center 021-50880188 (Senin-Minggu 08.00-20.00 WIB), email cs@kredione.id, live chat di aplikasi.",
+   "kutipan": "Bagi konsumen KrediOne yang ingin melakukan pertanyaan, keluhan, atau saran kepada KrediOne dapat disampaikan jalur telepon yang disediakan melalui nomor 021-50880188.",
+   "url": "https://www.kredione.id/contact-us",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_03__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Inovasi Terdepan Nusantara, izin usaha KEP-22/D.05/2021 tanggal 2021-04-14",
+   "kutipan": "PT Inovasi Terdepan Nusantara\n  \n  KrediOne\n  \n  KEP-22/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-04-14",
+   "kutipan": "PT Inovasi Terdepan Nusantara\n  \n  KrediOne\n  \n  KEP-22/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Inovasi Terdepan Nusantara\n  \n  KrediOne\n  \n  KEP-22/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "360KREDI (360kredi.id), status Terdaftar, terdaftar 22 Jun 2022; KREDIONE (kredione.id), status Terdaftar, terdaftar 26 Nov 2024",
+   "kutipan": "360KREDI | 360kredi.id | INOVASI TERDEPAN NUSANTARA | Domestik | Terdaftar | 22 Jun 2022 | KREDIONE | kredione.id | INOVASI TERDEPAN NUSANTARA | Domestik | Terdaftar | 26 Nov 2024",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Inovasi Terdepan Nusantara)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S038_pt_inovasi_terdepan_nusantara.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S038__gateway_idn_app_server_agreement_privacy_ios.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S038_pt_inovasi_terdepan_nusantara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__gateway_idn_app_server_agreement_privacy_ios.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S038__p2_lk_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__gateway_idn_app_server_agreement_privacy_ios.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__gateway_idn_app_server_agreement_privacy_ios__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S038/S038__p2_lk_2023__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S038_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S038_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S038_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S038_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S038_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S038_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S038_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S038_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S038_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S038_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S038_pt_inovasi_terdepan_nusantara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S038__gateway_idn_app_server_agreement_privacy_ios.txt"
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "kode": "S052",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Sejahtera Sama Kita",
+ "aplikasi": "SamaKita",
+ "situs": "samakita.co.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tim SamaKita (diambil 2026): Komisaris Utama Bambang Wijoyosatrio B., Komisaris Andy Nahil Gultom, Direktur Gandan Wicitra Wiranegara. Tanggal data tidak tertulis.",
+   "kutipan": "Bambang Wijoyosatrio B. merupakan Komisaris Utama PT Sejahtera Sama Kita ... Gandan Wicitra Wiranegara Direktur",
+   "url": "https://samakita.co.id/about",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_02__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Mitra SamaKita adalah perusahaan tempat calon peminjam bekerja, yang memiliki perjanjian kerja sama dengan SamaKita dan menjamin status karyawan calon peminjam (FAQ situs). Situs tidak memuat daftar nama mitra.",
+   "kutipan": "Mitra SamaKita merupakan perusahaan yang melakukan perjanjian kerja sama dengan SamaKita dalam layanan pinjam meminjam uang berbasis teknologi informasi",
+   "url": "https://web.archive.org/web/20191127131134/http://samakita.co.id:80/faq.html",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__faq_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Memberi kemudahan bagi pekerja dan pegawai untuk mendapatkan pinjaman.",
+   "kutipan": "Memberi kemudahan bagi masyarakat terutama kaum pekerja/pegawai untuk mendapatkan pinjaman.",
+   "url": "https://web.archive.org/web/20210918230541/https://samakita.co.id/about3.php",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__about3_php.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__about3_php.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__about3_php__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pegawai tetap perusahaan mitra dengan gaji tetap.",
+   "kutipan": "a. Calon peminjam SamaKita merupakan pegawai tetap perusahaan mitra yang memiliki nilai gaji yang tetap.",
+   "url": "https://web.archive.org/web/20191127131134/http://samakita.co.id:80/faq.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__faq_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Karyawan yang sedang membutuhkan pinjaman dana.",
+   "kutipan": "para karyawan yang sedang membutuhkan pinjaman dana",
+   "url": "https://web.archive.org/web/20191127131134/http://samakita.co.id:80/faq.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__faq_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Layanan pendanaan dan peminjaman.",
+   "kutipan": "PENDANAAN\nPEMINJAMAN",
+   "url": "https://web.archive.org/web/20260813054725/https://samakita.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052_pt_sejahtera_sama_kita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052_pt_sejahtera_sama_kita__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Dana pinjaman ditransfer langsung dari rekening virtual pemberi pinjaman ke rekening bank peminjam.",
+   "kutipan": "Seluruh dana pinjaman yang disetujui untuk dibiayai oleh para pemberi pinjaman di SamaKita akan ditransfer langsung dari rekening virtual pemberi pinjaman ke rekening bank calon peminjam",
+   "url": "https://web.archive.org/web/20191127131134/http://samakita.co.id:80/faq.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__faq_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pendaftaran online melalui situs samakita.co.id.",
+   "kutipan": "Caranya dengan daftarkan diri Anda di samakita.co.id.",
+   "url": "https://web.archive.org/web/20191127131134/http://samakita.co.id:80/faq.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__faq_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen: pinjaman untuk karyawan dengan angsuran dipotong dari gaji.",
+   "kutipan": "c. Pembayaran dilakukan dengan melakukan pemotongan gaji saat diterima oleh karyawan",
+   "url": "https://web.archive.org/web/20191127131134/http://samakita.co.id:80/faq.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__faq_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Biaya penyelenggaraan (administrasi dan provisi) serta biaya asuransi dikenakan saat pengajuan pinjaman.",
+   "kutipan": "Biaya yang dikenakan saat pengajuan pinjaman SamaKita adalah biaya penyelenggaraan yang termasuk biaya administrasi dan provisi, ditambah biaya asuransi.",
+   "url": "https://web.archive.org/web/20191127131134/http://samakita.co.id:80/faq.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__faq_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Pinjaman maksimal 4 kali pendapatan calon peminjam dengan tenor maksimal 12 bulan.",
+   "kutipan": "Secara umum, SamaKita menetapkan pinjaman maksimal 4 kali nilai pendapatan calon peminjam dengan tenor maksimal 12 bulan.",
+   "url": "https://web.archive.org/web/20191127131134/http://samakita.co.id:80/faq.html",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__faq_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman.",
+   "kutipan": "Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+   "url": "https://web.archive.org/web/20210918230541/https://samakita.co.id/about3.php",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__about3_php.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__about3_php.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__about3_php__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pribadi tidak diperjualbelikan kepada pihak mana pun.",
+   "kutipan": "SamaKita berkomitmen untuk tidak memperjualbelikan Data Pribadi Anda kepada pihak manapun",
+   "url": "https://web.archive.org/web/20210918230541/https://samakita.co.id/about3.php",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__about3_php.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__about3_php.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__about3_php__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Didirikan oleh tim dengan latar belakang bisnis, keuangan, dan IT.",
+   "kutipan": "SAMAKITA didirikan oleh tim dari berbagai latar belakang dan pengalaman di bidang bisnis, keuangan, dan IT.",
+   "url": "https://web.archive.org/web/20210918230541/https://samakita.co.id/about3.php",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__about3_php.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__about3_php.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__about3_php__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Pengguna wajib berdomisili di wilayah Indonesia (WNI, usia 18-55 tahun).",
+   "kutipan": "Berdomisili di wilayah Indonesia.",
+   "url": "https://protocol.samakita.co.id/RIPLAY.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_01__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Laporan audit 2023 (2022): pendapatan Rp23.394.624.632 (Rp5.006.210.977); beban pemasaran Rp(80.000.000) (-); beban administrasi dan umum Rp(20.379.540.001) (Rp(4.324.098.559)). Catatan: urutan kolom diasumsikan tahun berjalan di kolom pertama.",
+   "kutipan": "Beban administrasi dan-... (20.379.540.001) ... Beban pemasaran ... (80.000.000)",
+   "url": "https://samakita.co.id/files/audit/Laporan-Audit-Samakita-2023.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_05__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh 6.000 lembar saham, nilai nominal Rp1.000.000 per saham = Rp6.000.000.000 (tahun buku 2023; tercatat sama untuk 2024, modal dasar 6.000 lembar pada laporan 2024).",
+   "kutipan": "6.000 lembar saham ... 6.000.000.000 ... nilai nominal Rp1.000.000,-",
+   "url": "https://samakita.co.id/files/audit/Laporan-Audit-Samakita-2023.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_05__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor Pusat: Rukan Permata Senayan, Lantai 1-4, Jl. Tentara Pelajar No. B 10-11, RT 009/RW 007, Grogol Utara, Kebayoran Lama, Jakarta Selatan 12210.",
+   "kutipan": "Rukan Permata Senayan, Lantai 1 - 4, Jl. Tentara Pelajar, No. B 10-11, RT 009/RW 007 Kel. Grogol Utara, Kec. Kebayoran Lama, Jakarta Selatan, DKI Jakarta 12210",
+   "url": "https://samakita.co.id/contact",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_06__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: Humuntal Rumapea (perorangan) dan Finture Pte. Ltd. (Singapura, didirikan 2020).",
+   "kutipan": "Humuntal Rumapea ... Finture Pte. Ltd. adalah perusahaan berbasis di Singapura yang didirikan pada tahun 2020",
+   "url": "https://samakita.co.id/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_02__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Situs 7 Des 2026: pendanaan sejak berdiri 24.31 T, tahun berjalan 12.79 T, outstanding 1.74 T; pemberi dana 23 (sejak berdiri), 7 (tahun berjalan), 11 (posisi akhir); penerima dana sejak berdiri 1.371.435 (tahun berjalan 1.046.946, posisi akhir 636.117).",
+   "kutipan": "JUMLAH PENDANAAN ... 24.31 T ... 12.79 T ... 1371435",
+   "url": "https://samakita.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_01__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Tersertifikasi ISO27001.",
+   "kutipan": "SamaKita berizin dan diawasi oleh OJK serta tersertifikasi ISO27001",
+   "url": "https://samakita.co.id/lending",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_03__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI, SRO OJK.",
+   "kutipan": "Anggota AFPI, SRO OJK untuk memastikan praktik pemberian pinjaman yang bertanggung jawab dan transparan.",
+   "url": "https://samakita.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon +62 21-3000 2911, email cs@samakita.co.id; pengaduan diterima setiap hari.",
+   "kutipan": "Via Telp : +62 21-3000 2911 ... Via Email : cs@samakita.co.id",
+   "url": "https://protocol.samakita.co.id/RIPLAY.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_01__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_lengkap": {
+   "isi": "Suku bunga peminjam mulai 10% flat per tahun; pengembalian ke pemberi dana sampai 15% flat per tahun (situs); grace period 10 hari.",
+   "kutipan": "Para peminjam bisa mendapatkan pinjaman dengan bunga yang tidak memberatkan dimulai dari 10% flat per tahun",
+   "url": "https://samakita.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Sejahtera Sama Kita, izin usaha KEP-95/D.05/2021 tanggal 2021-09-08",
+   "kutipan": "PT Sejahtera Sama Kita\n  \n  SamaKita\n  \n  KEP-95/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-09-08",
+   "kutipan": "PT Sejahtera Sama Kita\n  \n  SamaKita\n  \n  KEP-95/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "APLIKASI SAMAKITA (), status Dicabut Mandiri, terdaftar 14 Aug 2024; Aplikasi SamaKita (), status Terdaftar, terdaftar 09 Oct 2025; SAMAKITA (samakita.co.id), status Terdaftar, terdaftar 20 Jul 2022",
+   "kutipan": "APLIKASI SAMAKITA |  | SEJAHTERA SAMA KITA | Domestik | Dicabut Mandiri | 14 Aug 2024 | Aplikasi SamaKita |  | SEJAHTERA SAMA KITA | Domestik | Terdaftar | 09 Oct 2025 | SAMAKITA | samakita.co.id | SEJAHTERA SAMA KITA | Domestik | Terdaftar | 20 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Sejahtera Sama Kita)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S052_pt_sejahtera_sama_kita.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S052__about3_php.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S052__faq_html.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S052__privacy_html.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S052__privasi_html.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S052__tim_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S052_pt_sejahtera_sama_kita.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__about3_php.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__faq_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_03_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_04_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_05_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_06_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__live_pdf_07_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__privacy_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__privasi_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__r3_dok_riplay_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__r3_dok_riplay_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S052__tim_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__about3_php.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__about3_php__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__faq_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_02_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_03_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_03_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_04_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_04_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_05_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_05_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_06_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_06_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_07_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__live_pdf_07_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__privacy_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__privacy_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__privasi_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__privasi_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__r3_dok_riplay_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__r3_dok_riplay_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__tim_index_html.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052__tim_index_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052_pt_sejahtera_sama_kita.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S052/S052_pt_sejahtera_sama_kita__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S052/live_01_RIPLAY.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S052/live_02_Laporan-Audit-Samakita-2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S052/live_03_Laporan-Audit-Samakita-2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S052/live_04_Laporan-Audit-Samakita-2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S052/live_05_Laporan-Audit-Samakita-2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S052/live_06_Laporan-Audit-Samakita-2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S052/live_07_Laporan-Audit-Samakita-2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S052/riplay_20250810_RIPLAY-SSK.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S052/riplay_20260309_RIPLAY-SSK.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S052_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S052_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S052_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S052_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S052_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S052_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S052_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S052_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S052_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S052_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S052_pt_sejahtera_sama_kita.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S052__about3_php.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S052__faq_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S052__privacy_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S052__privasi_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S052__tim_index_html.txt"
+ ]
+}

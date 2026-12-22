@@ -1,0 +1,397 @@
+{
+ "kode": "S022",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Lentera Dana Nusantara",
+ "aplikasi": "Lentera Dana Nusantara",
+ "situs": "www.lenteradana.co.id/lender/",
+ "fakta": {
+  "laporan_keuangan_lengkap": {
+   "isi": "Laporan keuangan tahunan 2025 (jutaan rupiah; kolom pertama 2025, kedua 2024): pendapatan usaha 611.292 (2025) dan 405.618 (2024); jumlah aset 193.465 (2025); jumlah ekuitas 77.757 (2025); laba tahun berjalan 57.793 (2025).",
+   "kutipan": "PENDAPATAN USAHA 611.292 2g,16 405.618 ... JUMLAH ASET 193.465 107.532 ... JUMLAH EKUITAS 77.757 42.197 ... LABA TAHUN BERJALAN 57.793 90.886",
+   "url": "https://www.lenteradana.co.id/pdf/LaporanKeuanganTahunan_2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_pdf_01__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Tim kami (halaman tentang kami, 19 Des 2026): Jonathan C. (Direktur Utama), Bonaventura I., Chindras R., Maya M. (Direktur), dan Hadi B. (Komisaris).",
+   "kutipan": "Tim Kami Jonathan C. Direktur Utama Bonaventura I. Direktur Chindras R. Direktur Maya M. Direktur Hadi B. Komisaris",
+   "url": "https://www.lenteradana.co.id/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_05__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham tercantum di halaman tentang kami: PT Indigo Trading dan Andy I.",
+   "kutipan": "PT Indigo Trading Pemegang Saham Andy I. Pemegang Saham",
+   "url": "https://www.lenteradana.co.id/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_05__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Didirikan pada tahun 2018.",
+   "kutipan": "Didirikan pada tahun 2018, kami menyediakan layanan pinjaman daring",
+   "url": "https://www.lenteradana.co.id/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_05__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon (021) 5086 7055 dan email cs@support.lenteradana.co.id untuk layanan pengaduan pelanggan dan LAPS.",
+   "kutipan": "(021) 5086 7055 ... cs@support.lenteradana.co.id",
+   "url": "https://www.lenteradana.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_01__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan tahunan 2025 (kolom pertama, 31 Desember 2025): jumlah aset 193.465; pendapatan usaha 611.292; rugi usaha (10.969), satuan tertulis pada laporan.",
+   "kutipan": "JUMLAH ASET 193.465 ... PENDAPATAN USAHA 611.292 ... (RUGI) LABA USAHA (10.969)",
+   "url": "https://web.archive.org/web/20260618071729/https://www.lenteradana.co.id/pdf/LaporanKeuanganTahunan_2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Sistem pengelolaan data menerapkan standar keamanan informasi ISO 27001.",
+   "kutipan": "telah menerapkan standar keamanan informasi ISO 27001",
+   "url": "https://www.lenteradana.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "SPinjam dari PT Lentera Dana Nusantara adalah layanan pinjaman daring legal yang telah berizin dan diawasi OJK.",
+   "kutipan": "SPinjam dari PT Lentera Dana Nusantara adalah layanan pinjaman daring legal yang telah berizin dan diawasi oleh Otoritas Jasa Keuangan (OJK).",
+   "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__products_spinjam.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pengguna yang membutuhkan dana tunai cepat untuk kebutuhan mendesak atau biaya pengobatan tak terduga.",
+   "kutipan": "Dapatkan dana tunai cepat untuk kebutuhan mendesak atau biaya pengobatan tak terduga",
+   "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__products_spinjam.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Pengguna yang ingin mengatur pengeluaran rutin belanja bulanan atau tagihan listrik dan air dengan bunga rendah.",
+   "kutipan": "Atur pengeluaran rutin belanja bulanan atau tagihan listrik serta air dengan bunga rendah",
+   "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__products_spinjam.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk SPinjam: pinjaman daring dengan bunga rendah.",
+   "kutipan": "SPinjam - Pinjaman daring bunga rendah",
+   "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__products_spinjam.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan pinjaman dana tunai di aplikasi Shopee dan ShopeePay.",
+   "kutipan": "SPinjam adalah layanan pinjaman dana tunai yang tersedia di aplikasi Shopee dan ShopeePay.",
+   "url": "https://web.archive.org/web/20260114132825/https://www.lenteradana.co.id/blog/cara-bayar-spinjam-lewat-dana",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__blog_cara_bayar_spinjam_lewat_dana.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_dana.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_dana__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Aplikasi Shopee atau ShopeePay untuk melihat informasi tagihan SPinjam.",
+   "kutipan": "di aplikasi Shopee atau ShopeePay untuk melihat informasi tagihan Anda.",
+   "url": "https://web.archive.org/web/20260420131455/https://www.lenteradana.co.id/blog/cara-bayar-spinjam-lewat-alfamart",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__blog_cara_bayar_spinjam_lewat_alfamart.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_alfamart.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_alfamart__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen (dana tunai untuk kebutuhan pribadi dan mendesak).",
+   "kutipan": "Dapatkan dana tunai cepat untuk kebutuhan mendesak atau biaya pengobatan tak terduga",
+   "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__products_spinjam.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga SPinjam mulai dari 0,06% per hari dengan tenor 2 sampai 24 bulan.",
+   "kutipan": "Bunga SPinjam mulai dari 0,06% per hari, dengan pilihan tenor fleksibel dari 2 hingga 24 bulan",
+   "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__products_spinjam.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Pilihan tenor 2, 3, 6, 12, atau 24 bulan; plafon tidak tercantum pada sumber.",
+   "kutipan": "Pilihan Tenor Pinjaman 2, 3, 6, 12, atau 24 bulan",
+   "url": "https://web.archive.org/web/20260307215751/https://www.lenteradana.co.id/products/spinjam",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__products_spinjam.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara dapat mengakses, memperoleh, menyimpan, dan menggunakan data pribadi pengguna setelah mendapat persetujuan.",
+   "kutipan": "Penyelenggara dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna",
+   "url": "https://web.archive.org/web/20260420131455/https://www.lenteradana.co.id/blog/cara-bayar-spinjam-lewat-alfamart",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__blog_cara_bayar_spinjam_lewat_alfamart.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_alfamart.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_alfamart__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Jika Penerima Dana gagal membayar, dapat dilakukan penagihan oleh penyelenggara, pemberi dana, atau pihak lain.",
+   "kutipan": "dilakukannya kegiatan penagihan oleh Penyelenggara, Pemberi Dana atau pihak lain, kepada Penerima Dana",
+   "url": "https://web.archive.org/web/20260904012803/https://www.lenteradana.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022_pt_lentera_dana_nusantara.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022_pt_lentera_dana_nusantara__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh 25.000.000 saham (nilai nominal Rp100 per saham) senilai 2.500 juta rupiah (Rp2,5 miliar) pada 31 Desember 2025 dan 2024; laporan disajikan dalam jutaan rupiah.",
+   "kutipan": "Modal ditempatkan dan disetor ... penuh –  25.000.000 saham pada ... tanggal 31 Desember 2025 ... 2.500",
+   "url": "https://www.lenteradana.co.id/pdf/LaporanKeuanganTahunan_2025.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_pdf_01__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Laporan laba rugi tahun buku 2025 (jutaan rupiah, 2025 vs 2024): pendapatan usaha 611.292 vs 405.618; beban penjualan 519.426 vs 274.331; beban umum dan administrasi 102.835 vs 66.912; jumlah beban usaha 622.261 vs 341.243; rugi usaha 10.969 pada 2025.",
+   "kutipan": "611.292 ... Beban penjualan ... (519.426) ... (274.331) ... dan administrasi ... (102.835) ... (66.912) ... Jumlah Beban Usaha ... (622.261)",
+   "url": "https://www.lenteradana.co.id/pdf/LaporanKeuanganTahunan_2025.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_pdf_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Tiga alamat kantor: Sopo Del Office Tower lantai 12 Mega Kuningan (Jakarta Selatan); Wisma Keiai lantai 14, Jl. Jenderal Sudirman Kav. 3 (Jakarta Pusat); The Grand Pandawa lantai 7, Sleman, DIY.",
+   "kutipan": "Mega Kuningan Barat Lot 10.1-6 Sopo Del Office Tower & Lifestyle Lantai 12, Kuningan Timur, Setiabudi, Kota Adm. Jakarta Selatan, DKI Jakarta, 12950 ... Wisma Keiai Lantai 14, Jl. Jenderal Sudirman Kav. 3, Jakarta Pusat, 10220 ... The Grand Pandawa Lantai 7, Jl. Gabugan, Pandowoharjo, Sleman, Sleman, Daerah Istimewa Yogyakarta, 55512",
+   "url": "https://www.lenteradana.co.id/about-us",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_05__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Data pengguna diteruskan ke Fintech Data Center (FDC) yang dikelola AFPI, asosiasi yang ditunjuk OJK; halaman Tentang Kami juga menyatakan \"Terdaftar sebagai anggota resmi\" (logo asosiasi tidak terbaca di teks).",
+   "kutipan": "Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Dana atau Penerima Dana. Kegagalan terhadap kewajiban pembayaran atau pelunasan pinjaman oleh Penerima Dana dapat berdampak pada (i) dilakukannya kegiatan penagihan oleh Penyelenggara, Pemberi Dana atau",
+   "url": "https://www.lenteradana.co.id/borrower/tnc",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_14.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_14.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_14__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Verifikasi identitas dan sertifikat elektronik dilakukan lewat PT Indonesia Digital Identity (VIDA) dan Privy sebagai mitra LDN; ketentuan juga menyebut asuransi kredit (sebagaimana relevan).",
+   "kutipan": "1. Sehubungan dengan verifikasi identitas untuk tujuan menggunakan Layanan, data pribadi Anda berupa data demografi dan/atau biometrik akan diperiksa kesesuaiannya, oleh PT Indonesia Digital Identity (VIDA) sebagai mitra LDN, dengan data yang tercatat pada sistem instansi pemerintahan yang berhak ... 2. Sehubungan dengan verifikasi identitas untuk tujuan menggunakan Layanan, data pribadi Anda berupa data demografi dan/atau biometrik akan diperiksa kesesuaiannya, oleh Privy sebagai mitra LDN, dengan data yang tercatat pada sistem instansi pemerintahan yang berhak mengeluarkan identitas tersebut.",
+   "url": "https://www.lenteradana.co.id/borrower/tnc",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_14.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_14.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_14__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Lentera Dana Nusantara, izin usaha KEP-49/D.05/2021 tanggal 2021-06-02",
+   "kutipan": "PT Lentera Dana Nusantara\n  \n  Lentera Dana Nusantara\n  \n  KEP-49/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-06-02",
+   "kutipan": "PT Lentera Dana Nusantara\n  \n  Lentera Dana Nusantara\n  \n  KEP-49/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "LENTERA DANA NUSANTARA (lenteradana.co.id), status Dicabut Mandiri, terdaftar 11 May 2021; Website Lentera Dana Nusantara (lenteradana.co.id), status Terdaftar, terdaftar 04 Sep 2025",
+   "kutipan": "LENTERA DANA NUSANTARA | lenteradana.co.id | LENTERA DANA NUSANTARA | Domestik | Dicabut Mandiri | 11 May 2021 | Website Lentera Dana Nusantara | lenteradana.co.id | LENTERA DANA NUSANTARA | Domestik | Terdaftar | 04 Sep 2025",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Lentera Dana Nusantara)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S022_pt_lentera_dana_nusantara.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_lewat_alfamart.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_lewat_atm_bri.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_lewat_dana.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_lewat_seabank.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_melalui_indomaret.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__products_spinjam.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S022_pt_lentera_dana_nusantara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__blog_cara_bayar_spinjam_lewat_alfamart.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__blog_cara_bayar_spinjam_lewat_atm_bri.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__blog_cara_bayar_spinjam_lewat_dana.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__blog_cara_bayar_spinjam_lewat_seabank.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__blog_cara_bayar_spinjam_melalui_indomaret.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_12.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_13.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_14.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_15.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_pdf_01_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__p2_wb_20260904_wb_beranda_2026.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__products_spinjam.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__r3_dok_lk_1_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_alfamart.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_alfamart__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_atm_bri.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_atm_bri__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_dana.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_dana__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_seabank.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_lewat_seabank__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_melalui_indomaret.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__blog_cara_bayar_spinjam_melalui_indomaret__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_12.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_12__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_13.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_13__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_14.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_14__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_15.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_15__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_pdf_01_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_pdf_01_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__products_spinjam__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__r3_dok_lk_1_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__r3_dok_lk_1_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022_pt_lentera_dana_nusantara.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022_pt_lentera_dana_nusantara__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S022/live_01_LaporanKeuanganTahunan_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S022/lk_20250919_LaporanKeuanganTahunan_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S022/lk_20260618_LaporanKeuanganTahunan_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S022_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S022_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S022_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S022_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S022_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S022_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S022_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S022_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S022_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S022_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S022_pt_lentera_dana_nusantara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_lewat_alfamart.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_lewat_atm_bri.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_lewat_dana.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_lewat_seabank.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_melalui_indomaret.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__products_spinjam.txt"
+ ]
+}

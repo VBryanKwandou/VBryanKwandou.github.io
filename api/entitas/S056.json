@@ -1,0 +1,328 @@
+{
+ "kode": "S056",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Tri Digi Fin",
+ "aplikasi": "KreditPro",
+ "situs": "www.kreditpro.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Siaran pers DBS Indonesia (dbs.com/newsroom, tanggal siaran tidak tercantum di berkas): Alexander Rusli disebut sebagai Komisaris Utama KreditPro.",
+   "kutipan": "Komisaris Utama KreditPro Alexander Rusli",
+   "url": "https://www.dbs.com/newsroom/DBS_dan_KreditPro_Dorong_Pertumbuhan_UMKM",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_dbs.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_dbs.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_dbs__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya platform dibebankan kepada borrower sekali per pinjaman, dipotong langsung saat pencairan. Penalty keterlambatan dibebankan sejak hari pertama keterlambatan (halaman Biaya-Biaya, arsip Wayback 28 Mei 2023). Besaran angka tidak tercantum.",
+   "kutipan": "Biaya yang dibebankan kepada borrower ketika pinjaman disetujui, dibayarkan pada saat pencairan dana pinjaman yang dipotong langsung ... Biaya yang dibebankan pada borrower ketika keterlambatan pembayaran pinjaman terjadi",
+   "url": "https://web.archive.org/web/20230528064417/https://kreditpro.id/biaya-biaya",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_wb_20230528_biaya.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_biaya.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_biaya__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Laporan laba rugi di halaman Laporan-laporan (arsip Wayback 28 Mei 2023) mencantumkan pendapatan Rp14.974.240.000 untuk tahun buku 2022. Angka ini tidak konsisten dengan satuan jutaan yang tertulis, dan sumber pendapatan (bunga atau biaya platform) tidak dirinci.",
+   "kutipan": "Pendapatan Rp14.974.240.000",
+   "url": "https://web.archive.org/web/20230528053210/https://kreditpro.id/profil-perusahaan",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_wb_20230528_profil.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_profil.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_profil__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Kerja sama dengan Bank DBS Indonesia untuk pembiayaan rantai pasok ekosistem UMKM, diumumkan 14 Februari 2023 (siaran pers DBS).",
+   "kutipan": "DBS Bank Ltd (DBS) dan Bank DBS Indonesia bekerja sama dengan KreditPro (PT. Tri Digi Fin)",
+   "url": "https://www.dbs.com/newsroom/DBS_dan_KreditPro_Dorong_Pertumbuhan_UMKM",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_dbs.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_dbs.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_dbs__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laba rugi tahun buku 31 Desember 2022 (dalam tampilan situs): pendapatan Rp14.974.240.000; beban operasional Rp2.276.092; laba/rugi Rp2.276.092. Angka ini berupa ringkasan laporan inhouse di situs, bukan laporan audit, dan satuannya tidak konsisten.",
+   "kutipan": "Akumulasi untuk Tahun yang Berakhir Pada tanggal 31 Desember 2022 (dalam jutaan Rupiah) Pendapatan Rp14.974.240.000 Beban Operasional Rp2.276.092 Laba/Rugi Rp2.276.092",
+   "url": "https://web.archive.org/web/20230528053210/https://kreditpro.id/profil-perusahaan",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_wb_20230528_profil.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_profil.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_profil__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "KreditPro, merek PT Tri Digi Fin, berizin OJK sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi sejak 13 Desember 2019 (KEP -130/D.05/2019).",
+   "kutipan": "PT Tri Digi Fin (\"KreditPro\") telah berizin di Otoritas Jasa Keuangan (\"OJK\") sebagai Perusahaan Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dengan Surat Tanda Berizin KEP -130/D.05/2019 pada tanggal 13 Desember 2019",
+   "url": "https://web.archive.org/web/20230528054115/https://kreditpro.id/kebijakan-privasi",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Situs memposisikan diri sebagai marketplace P2P lending dengan fokus pendanaan UMKM di Indonesia.",
+   "kutipan": "KreditPro - Marketplace P2P Lending Terpercaya | Solusi Pendanaan UMKM di Indonesia",
+   "url": "https://web.archive.org/web/20240618014132/https://kreditpro.id/en/registration-type/borrower",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__en_registration_type_borrower.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon peminjam berupa badan usaha dalam bentuk perusahaan atau institusi.",
+   "kutipan": "Option for those who want to create an account representing a business entity in the form of a company or institution.",
+   "url": "https://web.archive.org/web/20240618014120/https://kreditpro.id/en/registration-type/borrower/badan-usaha",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__en_registration_type_borrower_badan_usaha.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower_badan_usaha.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower_badan_usaha__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman bisnis dengan invoice sebagai jaminan; situs juga memuat pinjaman bisnis dengan PO sebagai jaminan dan modal kerja.",
+   "kutipan": "Pinjaman bisnis yang menggunakan invoice sebagai jaminan.",
+   "url": "https://web.archive.org/web/20230528051629/https://kreditpro.id/pinjaman/working-capital-loan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__pinjaman_working_capital_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Situs menyediakan informasi cara kerja layanan sebelum pengajuan dan pendanaan.",
+   "kutipan": "Ketahui detail cara kerja KreditPro sebelum pengajuan dan pendanaan.",
+   "url": "https://web.archive.org/web/20230528051629/https://kreditpro.id/pinjaman/working-capital-loan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__pinjaman_working_capital_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Belum ada layanan melalui aplikasi di AppStore maupun Google Play.",
+   "kutipan": "Saat ini KreditPro belum menyediakan layanan melalui aplikasi baik melalui AppStore ataupun Google Play.",
+   "url": "https://web.archive.org/web/20230528054115/https://kreditpro.id/kebijakan-privasi",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Alamat kantor di Jakarta (Kota Kasablanka) yang tercantum di situs.",
+   "kutipan": "Prudential Center - Kota Kasablanka, Lt.5 Unit F-G Jl. Casablanca Raya Kav. 88 Jakarta 12870",
+   "url": "https://web.archive.org/web/20230528054115/https://kreditpro.id/kebijakan-privasi",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif-UMKM: pinjaman bisnis untuk modal kerja perusahaan.",
+   "kutipan": "Pinjaman bisnis untuk melancarkan modal kerja perusahaan.",
+   "url": "https://web.archive.org/web/20230528051629/https://kreditpro.id/pinjaman/working-capital-loan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__pinjaman_working_capital_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Plafon pinjaman hingga 80% dari kebutuhan modal kerja, dengan basis laporan keuangan perusahaan 2 tahun terakhir.",
+   "kutipan": "Ajukan pembiayaan dengan laporan keuangan perusahaan dalam 2 tahun terakhir sebagai underlying (basis pinjaman), dan dapatkan dana pinjaman hingga 80% dari kebutuhan modal kerja.",
+   "url": "https://web.archive.org/web/20230528051629/https://kreditpro.id/pinjaman/working-capital-loan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__pinjaman_working_capital_loan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Jika gagal bayar terjadi, KreditPro melakukan penagihan secara skematis dan memberi kabar perkembangan penagihan kepada Borrower lewat email dan notifikasi aplikasi.",
+   "kutipan": "Pada situasi gagal bayar terjadi, usaha-usaha penagihan akan dilakukan secara skematis oleh KreditPro. Kami akan memperbaharui perkembangan terbaru upaya penagihan pada Borrower melalui email dan notifikasi aplikasi untuk mendapatkan penyelesaian yang tidak merugikan semua pihak.",
+   "url": "https://web.archive.org/web/20230528064312/https://kreditpro.id/risiko-pendanaan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__risiko_pendanaan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__risiko_pendanaan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__risiko_pendanaan__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Situs menyatakan akan menempatkan pengaturan pengamanan yang wajar agar Data Pribadi pengguna terlindungi dan aman.",
+   "kutipan": "Kami juga akan menempatkan pengaturan pengamanan yang wajar untuk memastikan Data Pribadi Anda cukup terlindungi dan aman.",
+   "url": "https://web.archive.org/web/20230528054115/https://kreditpro.id/kebijakan-privasi",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Situs menyebut didukung manajemen dan tim operasional yang solid, berkompetensi tinggi, profesional, dan berpengalaman; jumlah karyawan dan direksi tidak tercantum.",
+   "kutipan": "Perusahaan KreditPro memiliki fondasi perusahaan yang kuat dan didukung oleh manajemen dan tim operasional yang solid, berkompetensi tinggi, profesional, dan berpengalaman dibidangnya.",
+   "url": "https://web.archive.org/web/20230528064312/https://kreditpro.id/risiko-pendanaan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__risiko_pendanaan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__risiko_pendanaan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__risiko_pendanaan__teks.pdf"
+   ]
+  },
+  "izin_usaha": {
+   "isi": "Surat Tanda Berizin OJK KEP-130/D.05/2019 tanggal 13 Desember 2019.",
+   "kutipan": "Surat Tanda Berizin KEP -130/D.05/2019 pada tanggal 13 Desember 2019",
+   "url": "https://web.archive.org/web/20260921132552/https://kreditpro.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056_pt_tri_digi_fin.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056_pt_tri_digi_fin__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Prudential Center - Kota Kasablanka, Lt.5 Unit F-G, Jl. Casablanca Raya Kav. 88, Jakarta 12870.",
+   "kutipan": "Prudential Center - Kota Kasablanka, Lt.5 Unit F-G Jl. Casablanca Raya Kav. 88 Jakarta 12870",
+   "url": "https://web.archive.org/web/20230528054115/https://kreditpro.id/kebijakan-privasi",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "KreditPro disebut sebagai perusahaan finansial teknologi di bawah PT Digiasia Bios (komposisi saham tidak tertulis).",
+   "kutipan": "KreditPro merupakan perusahan finansial teknologi dibawah PT Digiasia Bios.",
+   "url": "https://web.archive.org/web/20260921132552/https://kreditpro.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056_pt_tri_digi_fin.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056_pt_tri_digi_fin__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB Total = 99.16% (header arsip 28 Mei 2023); NPL 0.80% (data inhouse Juni 2022).",
+   "kutipan": "TKB Total = 99.16%",
+   "url": "https://web.archive.org/web/20230528054115/https://kreditpro.id/kebijakan-privasi",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon/WA 082114313433; support@kreditpro.id; ada halaman Layanan Pengaduan.",
+   "kutipan": "082114313433...support@kreditpro.id",
+   "url": "https://web.archive.org/web/20260921132552/https://kreditpro.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056_pt_tri_digi_fin.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056_pt_tri_digi_fin__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Tri Digi Fin, izin usaha KEP-130/D.05/2019 tanggal 2019-12-13",
+   "kutipan": "PT Tri Digi Fin\nKreditPro\nKEP-130/D.05/2019\n13 Desember 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-12-13",
+   "kutipan": "PT Tri Digi Fin\nKreditPro\nKEP-130/D.05/2019\n13 Desember 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "KREDITPRO (kreditpro.id), status Terdaftar, terdaftar 03 Aug 2021",
+   "kutipan": "KREDITPRO | kreditpro.id | TRI DIGI FIN | Domestik | Terdaftar | 03 Aug 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Tri Digi Fin)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S056_pt_tri_digi_fin.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__en_registration_type_borrower.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__en_registration_type_borrower_badan_usaha.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__en_registration_type_borrower_badan_usaha_individu.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__kebijakan_privasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__pinjaman_working_capital_loan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__risiko_pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S056_pt_tri_digi_fin.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__en_registration_type_borrower.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__en_registration_type_borrower_badan_usaha.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__en_registration_type_borrower_badan_usaha_individu.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_dbs.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_wb_20180415_about_2018.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_wb_20230528_biaya.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_wb_20230528_profil.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__pinjaman_working_capital_loan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__risiko_pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower_badan_usaha.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower_badan_usaha__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower_badan_usaha_individu.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower_badan_usaha_individu__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_dbs.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_dbs__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_biaya.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_biaya__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_profil.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_profil__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__risiko_pendanaan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__risiko_pendanaan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056_pt_tri_digi_fin.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056_pt_tri_digi_fin__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S056_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S056_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S056_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S056_pt_tri_digi_fin.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__en_registration_type_borrower.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__en_registration_type_borrower_badan_usaha.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__en_registration_type_borrower_badan_usaha_individu.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__pinjaman_working_capital_loan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__risiko_pendanaan.txt"
+ ]
+}

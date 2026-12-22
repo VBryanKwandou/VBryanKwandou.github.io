@@ -1,0 +1,339 @@
+{
+ "kode": "S064",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Pembiayaan Digital Indonesia",
+ "aplikasi": "AdaKami",
+ "situs": "https://www.adakami.id/",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Direktur Keuangan AdaKami: Valentina Juveline (disebut pada agenda 26 Agustus 2026 di halaman about situs adakami.id).",
+   "kutipan": "Ibu Valentina Juveline, Direktur Keuangan AdaKami",
+   "url": "https://www.adakami.id/about/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_03__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Situs menyatakan AdaKami tidak mengenakan potongan biaya di awal pinjaman, menerapkan cicilan tetap 30 hari per periode, dan menyampaikan seluruh biaya secara transparan sejak awal pengajuan (halaman beranda, diakses 19 Desember 2026). Besaran biaya tidak disebut di halaman.",
+   "kutipan": "AdaKami tidak mengenakan potongan biaya di awal pinjaman",
+   "url": "https://www.adakami.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_01__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan tahun buku 2025 (PDF resmi di static.adakami.id, dalam jutaan rupiah): pendapatan 2.058.494; laba bersih tahun berjalan 112.007; jumlah aset 1.243.651 per 31 Desember 2025.",
+   "kutipan": "Pendapatan 2.058.494 ... Laba Bersih Tahun Berjalan 112.007 ... Jumlah Aset 1.243.651",
+   "url": "https://static.adakami.id/gfe/www/content/financial-report-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_03__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Situs RIPLAY AdaKami menyatakan perusahaan terdaftar sebagai anggota aktif Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) dan Asosiasi Fintech Indonesia (AFTECH).",
+   "kutipan": "terdaftar sebagai anggota aktif Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+   "url": "https://www.adakami.id/riplay/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_04__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Halaman About AdaKami mencatat memperoleh sertifikasi ISO 27001:2022 pada Juni (tahun tidak tertulis di potongan ini) sebagai komitmen manajemen keamanan informasi.",
+   "kutipan": "Memperoleh sertifikasi ISO 27001:2022 sebagai wujud komitmen dalam menerapkan standar internasional sistem manajemen keamanan informasi",
+   "url": "https://www.adakami.id/about/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_03__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "AdaKami adalah platform pinjaman online berizin dan diawasi OJK yang memakai teknologi untuk menilai calon pengguna secara terukur.",
+   "kutipan": "Sebagai platform pinjaman online (pinjaman daring) yang berizin dan diawasi OJK, AdaKami menggunakan teknologi untuk membantu proses penilaian calon pengguna secara lebih terukur.",
+   "url": "https://web.archive.org/web/20260809040325/https://www.adakami.id/blog/pinjaman-produktif-konsumtif",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_pinjaman_produktif_konsumtif.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Calon peminjam untuk kebutuhan pribadi, bisnis, pendidikan, atau lainnya.",
+   "kutipan": "Sesuaikan jenis pinjaman dengan kebutuhan kamu, apakah untuk pribadi, bisnis, pendidikan, atau lainnya.",
+   "url": "https://web.archive.org/web/20250908121717/https://www.adakami.id/blog/syarat-dan-langkah-langkah-ajukan-pinjaman-uang",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Kantor di Jakarta Selatan (Kuningan Timur).",
+   "kutipan": "PT Pembiayaan Digital Indonesia JI.H.R. Rasuna Sahid Blok X-5 No. 13 Kuningan Timur, Jakarta Selatan",
+   "url": "https://web.archive.org/web/20250805071817/https://www.adakami.id/blog/biaya-pernikahan-bujet-dan-cara-mempersiapkannya",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Campuran: jenis pinjaman disesuaikan kebutuhan pribadi maupun bisnis.",
+   "kutipan": "Sesuaikan jenis pinjaman dengan kebutuhan kamu, apakah untuk pribadi, bisnis, pendidikan, atau lainnya.",
+   "url": "https://web.archive.org/web/20250908121717/https://www.adakami.id/blog/syarat-dan-langkah-langkah-ajukan-pinjaman-uang",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "AdaKami memakai kecerdasan buatan dan big data dalam credit scoring untuk memetakan kemampuan membayar dan menyesuaikan limit.",
+   "kutipan": "AdaKami juga menggunakan kecerdasan buatan dan big data dalam proses credit scoring untuk memetakan kemampuan membayar serta menyesuaikan limit dengan profil pengguna.",
+   "url": "https://web.archive.org/web/20260809040325/https://www.adakami.id/blog/pinjaman-produktif-konsumtif",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_pinjaman_produktif_konsumtif.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direktur Utama AdaKami adalah Bernardino Moningka Vega.",
+   "kutipan": "Direktur Utama AdaKami , Bernardino Moningka Vega, menekankan pentingnya layanan keuangan digital yang aman",
+   "url": "https://web.archive.org/web/20260809040325/https://www.adakami.id/blog/pinjaman-produktif-konsumtif",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_pinjaman_produktif_konsumtif.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman uang online tanpa jaminan yang cair dalam 1 hari.",
+   "kutipan": "Dapatkan akses pinjaman uang online tanpa jaminan",
+   "url": "https://web.archive.org/web/20260829170915/https://www.adakami.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Persetujuan pinjaman dalam 48 jam.",
+   "kutipan": "48 jam proses persetujuan",
+   "url": "https://web.archive.org/web/20260829170915/https://www.adakami.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pengajuan dan pencairan melalui aplikasi AdaKami.",
+   "kutipan": "melalui aplikasi AdaKami",
+   "url": "https://web.archive.org/web/20260829170915/https://www.adakami.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Peminjam membayar bunga pinjaman yang dinyatakan terjangkau.",
+   "kutipan": "Dapatkan pinjaman dengan bunga terjangkau",
+   "url": "https://web.archive.org/web/20260829170915/https://www.adakami.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Menurut testimoni pengguna, tenor bisa dipilih sendiri.",
+   "kutipan": "Bisa pilih tenor sendiri dan bunganya juga rendah.",
+   "url": "https://web.archive.org/web/20260829170915/https://www.adakami.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Data pribadi pengguna disebut terlindungi.",
+   "kutipan": "Data pribadi terlindungi",
+   "url": "https://web.archive.org/web/20260829170915/https://www.adakami.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Pengguna individu untuk kebutuhan produktif dan konsumtif; mendaftar dengan foto KTP, verifikasi wajah, data pribadi, dan rekening tabungan.",
+   "kutipan": "Produk AdaKami dapat digunakan oleh pengguna untuk memenuhi berbagai kebutuhan, baik kebutuhan produktif dan konsumtif",
+   "url": "https://www.adakami.id/riplay/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_04__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Head office: Cyber 2 Tower, Jl. H.R. Rasuna Sahid Blok X-5 No. 13, Kuningan Timur, Jakarta Selatan; walk-in customer service di Mall Balekota Tangerang, Ground Floor blok GB. 27.",
+   "kutipan": "Cyber 2 Tower, Jl. H.R. Rasuna Sahid Blok X-5 No. 13, Kuningan Timur, Jakarta Selatan",
+   "url": "https://www.adakami.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_01__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Situs 7 Des 2026: nilai pendanaan tersalurkan sejak melakukan kegiatan usaha Rp 82,38 Triliun, tahun berjalan Rp 18,42 Triliun, bulan terakhir Rp 1,60 Triliun; penerima dana sejak awal 7,97 juta (tahun berjalan 2,68 juta); pemberi dana sejak awal 16; outstanding Rp 3,67 Triliun.",
+   "kutipan": "82,38 ... Nilai pendanaan yang tersalurkan ... 7,97 ... Jumlah Outstanding Pinjaman",
+   "url": "https://www.adakami.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_03__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email tanya@adakami-cs.id dan hotline 15000-77 (customer service Senin-Minggu 08.00-20.00 WIB).",
+   "kutipan": "tanya@adakami-cs.id dan nomor Hotline di 15000-77",
+   "url": "https://www.adakami.id/riplay/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_04__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon_lengkap": {
+   "isi": "Pinjaman tunai tanpa jaminan, tenor mulai 30 hari, cicilan per bulan hingga 12 kali; biaya layanan atau bunga tidak melebihi 0,3% per hari.",
+   "kutipan": "Produk pinjaman dana tunai tanpa jaminan dengan metode pembayaran dicicil per bulan hingga 12 kali",
+   "url": "https://www.adakami.id/riplay/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_04__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Pembiayaan Digital Indonesia, izin usaha KEP-128/D.05/2019 tanggal 2019-12-13",
+   "kutipan": "PT Pembiayaan Digital Indonesia\nAdaKami\nKEP-128/D.05/2019\n13 Desember 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2019-12-13",
+   "kutipan": "PT Pembiayaan Digital Indonesia\nAdaKami\nKEP-128/D.05/2019\n13 Desember 2019\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "ADAKAMI (adakami.id), status Terdaftar, terdaftar 02 Jun 2021",
+   "kutipan": "ADAKAMI | adakami.id | PEMBIAYAAN DIGITAL INDONESIA | Domestik | Terdaftar | 02 Jun 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pembiayaan Digital Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S064_pt_pembiayaan_digital_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_pinjaman_produktif_konsumtif.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_membuat_skck_dan_cara_membuatnya_apaka.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_yuk_turunkan_risiko_investasi_dengan_trik_ber.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S064_pt_pembiayaan_digital_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_pinjaman_produktif_konsumtif.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_syarat_membuat_skck_dan_cara_membuatnya_apaka.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_yuk_turunkan_risiko_investasi_dengan_trik_ber.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_syarat_membuat_skck_dan_cara_membuatnya_apaka.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_syarat_membuat_skck_dan_cara_membuatnya_apaka__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_yuk_turunkan_risiko_investasi_dengan_trik_ber.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_yuk_turunkan_risiko_investasi_dengan_trik_ber__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S064/live_01_financial-report-2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S064/live_02_financial-report-2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S064/live_03_financial-report-2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S064_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S064_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S064_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S064_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S064_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S064_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S064_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S064_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S064_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S064_pt_pembiayaan_digital_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_pinjaman_produktif_konsumtif.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_membuat_skck_dan_cara_membuatnya_apaka.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_yuk_turunkan_risiko_investasi_dengan_trik_ber.txt"
+ ]
+}

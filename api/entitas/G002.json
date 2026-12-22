@@ -1,0 +1,308 @@
+{
+ "kode": "G002",
+ "kelompok": "120",
+ "label": "gagal",
+ "nama_pt": "PT Danafix Online Indonesia",
+ "aplikasi": "Danafix",
+ "situs": "danafix.id",
+ "fakta": {
+  "pendapatan": {
+   "isi": "Biaya platform 3% per bulan (dipotong dari dana pemberi pinjaman), menurut halaman Danafix tahun 2020",
+   "kutipan": "Biaya platform : Rp. 3% per bulan",
+   "url": "https://web.archive.org/web/20200814131028/https://danafix.id/about-danafix",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_72c69151.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_72c69151.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_72c69151__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman online tunai melalui aplikasi Danafix, dengan promo First Loan For Free bagi pelanggan baru.",
+   "kutipan": "First Loan For Free",
+   "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_de1caa26.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_de1caa26.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_de1caa26__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Pelanggan baru pinjaman pertama (promo First Loan For Free).",
+   "kutipan": "First Loan For Free",
+   "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_de1caa26.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_de1caa26.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_de1caa26__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "PT Danafix Online Indonesia adalah penyelenggara pinjaman daring berbasis aplikasi. Produknya pinjaman tunai Rp500.000 hingga Rp15 juta dengan tenor 91 sampai 180 hari.",
+   "kutipan": "Rp500.000 hingga Rp15 juta",
+   "url": "https://infobanknews.com/ojk-cabut-izin-usaha-danafix-online-ini-dia-profil-perusahaannya",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_9ff6bec8.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_9ff6bec8.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_9ff6bec8__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumtif (pinjaman dana tunai untuk perorangan)",
+   "kutipan": "INFORMASI UTAMA PRODUK PINJAMAN DANA TUNAI YANG ADA DI DanaFix",
+   "url": "https://web.archive.org/web/20210927041207/https://danafix.id/annualreport2020",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_dd7f86da.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_dd7f86da.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_dd7f86da__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Penyaringan usia 22 sampai 60 tahun dan penghasilan minimal per bulan; penagihan online; data kredit dan agen penagihan",
+   "kutipan": "Minimal penghasilan perbulan Rp 2.000.000,-",
+   "url": "https://web.archive.org/web/20200814144744/https://danafix.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_711b427d.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_711b427d.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_711b427d__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Keamanan data memakai firewall, enkripsi data, dan kontrol akses; transfer data dienkripsi",
+   "kutipan": "firewall dan enkripsi data, kontrol akses ke pusat data",
+   "url": "https://web.archive.org/web/20200814143039/https://danafix.id/privacy_policy_web",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_1ee02757.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_1ee02757.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_1ee02757__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Jumlah karyawan 51-100 orang",
+   "kutipan": "Company size 51-100",
+   "url": "https://id.jobstreet.com/companies/danafix-online-indonesia-168550277638015",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_2554533b.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_2554533b.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_2554533b__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Pengumuman OJK nomor PENG-19/PL.02/2023: sejak 29 Agustus 2023 OJK mencabut izin usaha PT Danafix Online Indonesia sebagai penyelenggara fintech lending; keputusan KEP-6/D.06/2023 tanggal 29 Agustus 2023.",
+   "kutipan": "as of 29th August 2023 Indonesia Financial Services Authority (OJK) has revoked the business license of PT Danafix Online Indonesia",
+   "url": "https://ojk.go.id/en/berita-dan-kegiatan/pengumuman/Documents/PENG%20-%20FINANCIAL%20TECHNOLOGY%20LENDING%20COMPANY%20PT%20DANAFIX%20ONLINE%20INDONESIA%20BUSINESS%20LICENSE%20REVOCATION.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_ojk_pengumuman_pdf.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_ojk_pengumuman_pdf__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "FAQ Danafix (arsip 14 Agustus 2020): pengguna layanan pinjaman adalah nasabah berumur 22 tahun sampai 60 tahun, yang bertempat tinggal dan bekerja di Indonesia.",
+   "kutipan": "Nasabah dengan umur 22 tahun - 60 tahun ... Bertempat tinggal dan bekerja di Indonesia",
+   "url": "https://web.archive.org/web/20200814144744/https://danafix.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_711b427d.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_711b427d.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_711b427d__teks.pdf"
+   ]
+  },
+  "putusan_pengadilan": {
+   "isi": "Pengadilan Pajak, nomor PUT-001380.16.2025.PP.M.XVA Tahun 2025, sengketa PPN Masa Pajak Juni 2020 antara PT Danafix Online Indonesia dan Direktorat Jenderal Pajak; diucapkan 31 Oktober 2025; amar: banding dikabulkan seluruhnya, PPN ditetapkan nihil.",
+   "kutipan": "PUT-001380.16.2025.PP.M.XVA Tahun 2025 ... Tanggal diucapkan 31 Oktober 2025 ... Mengabulkan seluruhnya Banding Pemohon Banding dan menetapkan",
+   "url": "https://rrtc.id/putusan/put-001380162025ppmxva-2025",
+   "jenis_sumber": "putusan_pengadilan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_putusan_pajak_1380.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_putusan_pajak_1380.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_putusan_pajak_1380__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Produk utama pada informasi laporan tahunan 2020 situs DanaFix adalah pinjaman dana tunai.",
+   "kutipan": "INFORMASI UTAMA PRODUK PINJAMAN DANA TUNAI YANG ADA DI DanaFix",
+   "url": "https://web.archive.org/web/20210927041207/https://danafix.id/annualreport2020",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__annualreport2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__annualreport2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__annualreport2020__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Area jangkauan produk pinjaman DanaFix mencakup seluruh wilayah Indonesia (arsip 2020).",
+   "kutipan": "Area jangkauan: mencakup seluruh wilayah Indonesia",
+   "url": "https://web.archive.org/web/20210927041207/https://danafix.id/annualreport2020",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__annualreport2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__annualreport2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__annualreport2020__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Kisaran pinjaman Rp500.000 sampai Rp15.000.000 dengan periode pinjaman 91 hari sampai 180 hari (arsip 2020).",
+   "kutipan": "Kisaran pinjaman: 500.000 - 15.000.000; Periode pinjaman: 91 hari - 180 hari",
+   "url": "https://web.archive.org/web/20210927041207/https://danafix.id/annualreport2020",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__annualreport2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__annualreport2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__annualreport2020__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Contoh perhitungan pada arsip blog DanaFix: bunga 15% dikali 3 bulan untuk pinjaman IDR 500.000 menghasilkan total bayar IDR 727.000.",
+   "kutipan": "Jika Anda meminjam 15% dari bunga pinjaman selama 3 bulan untuk meminjam IDR 500.000, maka Anda harus membayar IDR 500.000 * (1 + 15% * 3) = IDR 727.000",
+   "url": "https://web.archive.org/web/20200920034831/https://danafix.id/blog/temukan-solusi-pinjaman-di-danafix",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__blog_temukan_solusi_pinjaman_di_danafix.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__blog_temukan_solusi_pinjaman_di_danafix.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__blog_temukan_solusi_pinjaman_di_danafix__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Alamat lengkap DanaFix pada arsip blog: Menara Dea, Tower 2, Lantai 2, Suite 202, Kawasan Mega Kuningan, Jakarta Selatan 12950.",
+   "kutipan": "Alamat lengkap: Menara Dea, Tower 2, Lantai 2, Suite 202, Kawasan Mega Kuningan, Jl Mega Kuningan Barat Kav E4.3 No 1-2. Kuningan Timur, Setiabudi, Jakarta Selatan, DKI Jakarta 12950",
+   "url": "https://web.archive.org/web/20200920034831/https://danafix.id/blog/temukan-solusi-pinjaman-di-danafix",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__blog_temukan_solusi_pinjaman_di_danafix.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__blog_temukan_solusi_pinjaman_di_danafix.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__blog_temukan_solusi_pinjaman_di_danafix__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Keluhan layanan DanaFix diajukan lewat surat elektronik ke alamat yang tertulis di syarat dan ketentuan, atau melalui pos langsung ke alamat perusahaan (alamat email disamarkan pada arsip).",
+   "kutipan": "Semua keluhan tentang layanan oleh Danafix diajukan ke Danafix via surat elektronik",
+   "url": "https://web.archive.org/web/20200920032157/https://danafix.id/application/terms-and-conditions",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__application_terms_and_conditions.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__application_terms_and_conditions.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__application_terms_and_conditions__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Berita TimesIndonesia (arsip) menyebut Danafix berada di urutan ke-81 dan urutan ke-22 pada situs AFPI; ini kutipan media, bukan sertifikat keanggotaan.",
+   "kutipan": "Danafix berada di urutan ke-81 dan urutan ke-22 pada website AFPI",
+   "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_de1caa26.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_de1caa26.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_de1caa26__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Danafix Online Indonesia, izin usaha KEP-93/D.05/2021 tanggal 2021-09-08",
+   "kutipan": "PT Danafix Online Indonesia \nKEP-93/D.05/2021 \n8 September 2021 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20lending%20berizin%20per%203%20Januari%202022.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-09-08",
+   "kutipan": "PT Danafix Online Indonesia \nKEP-93/D.05/2021 \n8 September 2021 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20lending%20berizin%20per%203%20Januari%202022.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Danafix\" dan situs danafix.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Danafix Online Indonesia \nKEP-93/D.05/2021 \n8 September 2021 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20lending%20berizin%20per%203%20Januari%202022.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "DANAFIX (danafix.id), status Terdaftar, terdaftar 26 Apr 2021",
+   "kutipan": "DANAFIX | danafix.id | DANAFIX ONLINE INDONESIA | Domestik | Terdaftar | 26 Apr 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Danafix Online Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "perusahaan mengembalikan izin usaha (halaman OJK per ojk__PENG_-PENCABUTAN_IZIN_USAHA_PERUSAHAAN_PENYELENGGARA_LAYANAN_PENDANAAN_BERSAMA_BERBASIS_TI_PT_DANAFIX_ONLINE_INDONESIA.txt)",
+   "kutipan": "Otoritas Jasa Keuangan telah mencabut izin usaha\nPerusahaan Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi,\nsebagai berikut:\nNama\nPerusahaan\nNomor\nKeputusan\nIzin Usaha\nTanggal\nKeputusan\nIzin Usaha\nAlasan Pencabutan\nPT Danafix\nOnline\nIndonesia\nKEP-\n6/D.",
+   "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Documents/PENG%20-PENCABUTAN%20IZIN%20USAHA%20PERUSAHAAN%20PENYELENGGARA%20LAYANAN%20PENDANAAN%20BERSAMA%20BERBASIS%20TI%20PT%20DANAFIX%20ONLINE%20INDONESIA.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G002_pt_danafix_online_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G002__annualreport2020.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G002__application_terms_and_conditions.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G002__blog_temukan_solusi_pinjaman_di_danafix.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G002__merlin_terms_and_conditions.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G002_pt_danafix_online_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__annualreport2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__application_terms_and_conditions.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__blog_temukan_solusi_pinjaman_di_danafix.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__merlin_terms_and_conditions.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_ojk_pengumuman_pdf.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_putusan_ma.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_putusan_pajak_1380.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_setpp_beranda.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_setpp_beranda_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_setpp_indexputusan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_1ee02757.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_2554533b.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_711b427d.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_72c69151.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_9ff6bec8.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_dd7f86da.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__p2_uji_de1caa26.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__annualreport2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__annualreport2020__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__application_terms_and_conditions.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__application_terms_and_conditions__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__blog_temukan_solusi_pinjaman_di_danafix.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__blog_temukan_solusi_pinjaman_di_danafix__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__merlin_terms_and_conditions.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__merlin_terms_and_conditions__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_ojk_pengumuman_pdf__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_putusan_pajak_1380.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_putusan_pajak_1380__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_1ee02757.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_1ee02757__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_2554533b.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_2554533b__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_711b427d.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_711b427d__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_72c69151.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_72c69151__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_9ff6bec8.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_9ff6bec8__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_dd7f86da.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_dd7f86da__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_de1caa26.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G002/G002__p2_uji_de1caa26__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G002_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G002_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G002_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G002_pt_danafix_online_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G002__annualreport2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G002__application_terms_and_conditions.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G002__blog_temukan_solusi_pinjaman_di_danafix.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G002__merlin_terms_and_conditions.txt"
+ ]
+}

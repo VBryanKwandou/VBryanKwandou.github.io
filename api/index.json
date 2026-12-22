@@ -1,0 +1,477 @@
+{
+ "judul": "Arsip data penelitian LPBBTI (cadangan statis)",
+ "dibangun": "2026-12-22 22:41 WITA",
+ "commit_sumber": "00689278a154cf2dff662c164eb0da272c45b7d7",
+ "tanggal_commit_sumber": "2026-12-22T22:10:51+08:00",
+ "repo_sumber": "VBryanKwandou/referensi-usulan-ta-2361021 (privat)",
+ "jumlah_berkas": 10614,
+ "jumlah_bita": 2893973593,
+ "jumlah_pdf": 4411,
+ "situs": [
+  {
+   "id": 0,
+   "repo": "VBryanKwandou/VBryanKwandou.github.io",
+   "pages": "https://vbryankwandou.github.io/",
+   "berkas": 5244,
+   "bita": 880800504
+  },
+  {
+   "id": 1,
+   "repo": "VBryanKwandou/arsip-data-ojk-1",
+   "pages": "https://vbryankwandou.github.io/arsip-data-ojk-1/",
+   "berkas": 2334,
+   "bita": 922733877
+  },
+  {
+   "id": 2,
+   "repo": "VBryanKwandou/arsip-data-ojk-2",
+   "pages": "https://vbryankwandou.github.io/arsip-data-ojk-2/",
+   "berkas": 2516,
+   "bita": 901926926
+  },
+  {
+   "id": 3,
+   "repo": "VBryanKwandou/arsip-data-ojk-3",
+   "pages": "https://vbryankwandou.github.io/arsip-data-ojk-3/",
+   "berkas": 520,
+   "bita": 188512286
+  }
+ ],
+ "kategori": [
+  {
+   "id": "01_dataset_90_sukses_30_gagal",
+   "berkas": 172,
+   "bita": 1264869,
+   "pdf": 0
+  },
+  {
+   "id": "02_populasi_170",
+   "berkas": 4,
+   "bita": 187669,
+   "pdf": 0
+  },
+  {
+   "id": "03_profil_hasil_gabung",
+   "berkas": 8,
+   "bita": 5053265,
+   "pdf": 0
+  },
+  {
+   "id": "04_sumber_halaman_teks",
+   "berkas": 1937,
+   "bita": 27855257,
+   "pdf": 0
+  },
+  {
+   "id": "05_bukti_pdf",
+   "berkas": 3475,
+   "bita": 890248893,
+   "pdf": 3469
+  },
+  {
+   "id": "06_dokumen_resmi_pdf",
+   "berkas": 223,
+   "bita": 472991426,
+   "pdf": 223
+  },
+  {
+   "id": "07_ojk_go_id",
+   "berkas": 404,
+   "bita": 65311030,
+   "pdf": 112
+  },
+  {
+   "id": "08_pse_komdigi",
+   "berkas": 511,
+   "bita": 741764155,
+   "pdf": 170
+  },
+  {
+   "id": "09_tangkapan_situs_resmi",
+   "berkas": 520,
+   "bita": 188512286,
+   "pdf": 0
+  },
+  {
+   "id": "10_arsip_situs_wayback",
+   "berkas": 313,
+   "bita": 15963721,
+   "pdf": 0
+  },
+  {
+   "id": "11_isian_agen_mentah_per_batch",
+   "berkas": 50,
+   "bita": 3157700,
+   "pdf": 0
+  },
+  {
+   "id": "12_tugas_dan_instruksi_agen",
+   "berkas": 47,
+   "bita": 2602109,
+   "pdf": 0
+  },
+  {
+   "id": "13_log_perayapan_dan_pencarian",
+   "berkas": 56,
+   "bita": 1417065,
+   "pdf": 0
+  },
+  {
+   "id": "14_skrip",
+   "berkas": 67,
+   "bita": 349537,
+   "pdf": 0
+  },
+  {
+   "id": "15_aturan",
+   "berkas": 7,
+   "bita": 1141856,
+   "pdf": 1
+  },
+  {
+   "id": "16_data_uji_18_entitas",
+   "berkas": 1364,
+   "bita": 112546037,
+   "pdf": 112
+  },
+  {
+   "id": "aturan-bi-uu-dan-ojk-sebelum-2015",
+   "berkas": 107,
+   "bita": 119195381,
+   "pdf": 106
+  },
+  {
+   "id": "aturan-ojk-2015-2026",
+   "berkas": 150,
+   "bita": 85014588,
+   "pdf": 128
+  },
+  {
+   "id": "bukti-entitas-uji",
+   "berkas": 64,
+   "bita": 14098878,
+   "pdf": 20
+  },
+  {
+   "id": "daftar-induk-lpbbti",
+   "berkas": 916,
+   "bita": 71078673,
+   "pdf": 61
+  },
+  {
+   "id": "data mentah (berkas induk)",
+   "berkas": 1,
+   "bita": 1249039,
+   "pdf": 0
+  },
+  {
+   "id": "data-ojk (berkas induk)",
+   "berkas": 15,
+   "bita": 7093716,
+   "pdf": 2
+  },
+  {
+   "id": "dokumen tesis",
+   "berkas": 5,
+   "bita": 47812703,
+   "pdf": 2
+  },
+  {
+   "id": "referensi resmi (pdf/)",
+   "berkas": 5,
+   "bita": 17598660,
+   "pdf": 5
+  },
+  {
+   "id": "uji-buta-tersensor",
+   "berkas": 193,
+   "bita": 465080,
+   "pdf": 0
+  }
+ ],
+ "dikecualikan": [
+  {
+   "jalur": ".gitattributes",
+   "alasan": "konfigurasi git"
+  },
+  {
+   "jalur": ".gitignore",
+   "alasan": "konfigurasi git"
+  },
+  {
+   "jalur": "data-ojk/bukti-entitas-uji/02_pengumuman_pencabutan_izin_ojk/html_asli/investree.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_assetku_mitra_bangsa.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_bbx_digital_teknologi.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_berkah_kelola_dana.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_glotech_prima_vista.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_gradana_teknoruci_indonesia.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_intekno_raya.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_kuaikuai_tech_indonesia.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_qazwa_mitra_hasanah.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_tani_fund_madani_indonesia.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/07_ojk_go_id/pengumuman_pencabutan_izin/html_asli/investree.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_assetku_mitra_bangsa.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_bbx_digital_teknologi.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_berkah_kelola_dana.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_glotech_prima_vista.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_gradana_teknoruci_indonesia.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_intekno_raya.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_kuaikuai_tech_indonesia.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_qazwa_mitra_hasanah.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_tani_fund_madani_indonesia.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/bukti_resmi_ojk_6des2026/02_pengumuman_pencabutan_izin_ojk/html_asli/investree.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_assetku_mitra_bangsa.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_bbx_digital_teknologi.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_berkah_kelola_dana.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_glotech_prima_vista.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_gradana_teknoruci_indonesia.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_intekno_raya.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_kuaikuai_tech_indonesia.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_qazwa_mitra_hasanah.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_tani_fund_madani_indonesia.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/17_kunci_uji_buta/KUNCI_LABEL_DAN_BUKTI_JANGAN_DIBERIKAN_KE_PENILAI.xlsx",
+   "alasan": "kunci uji buta (tidak dibuka ke publik agar uji buta tetap buta)"
+  },
+  {
+   "jalur": "pdf/Anita2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Bae2026.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Bisnis2025.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/CBInsights2026.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Cemri2025.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Dasril2023.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Deshmukh2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Ferdina2025.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Hajari2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Hong2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Hutagalung2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Junianto2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Kapoor2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Kim2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Kim2026.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Kupczyk2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Li2023.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Maarouf2026.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/MachaHuaman2023.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Marewski2025.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Opitz2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Palavesh2023.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Pramana2023.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Pratama2023.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Pratama2026.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Sapkota2026.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Sener2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Shinn2023.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Szymanski2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Wang2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/WangSahid2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Watanabe2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Wu2024.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Yao2023.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Yehudai2026.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  },
+  {
+   "jalur": "pdf/Yuliani2025.pdf",
+   "alasan": "PDF referensi pihak ketiga (hak cipta penerbit); tetap tersimpan di repo privat"
+  }
+ ],
+ "urutan_sumber_baca": [
+  "GitHub Pages",
+  "raw.githubusercontent.com",
+  "GitHub REST API (contents, Accept: application/vnd.github.raw)",
+  "jsDelivr"
+ ],
+ "catatan": "Berkas HTML mentah diterbitkan dengan akhiran .txt supaya tidak dijalankan sebagai halaman web. SHA-256 dihitung dari berkas di commit sumber; penampil mencocokkannya dengan berkas yang diunduh."
+}

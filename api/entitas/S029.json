@@ -1,0 +1,381 @@
+{
+ "kode": "S029",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Sahabat Mikro Fintek",
+ "aplikasi": "SAMIR",
+ "situs": "www.samir.co.id",
+ "fakta": {
+  "direksi_komisaris": {
+   "isi": "Laporan audit 2025 PT Sahabat Mikro Fintek (surat pernyataan Jakarta 27 April 2026, hasil OCR PDF): Yonathan Gautama sebagai Direktur Utama.",
+   "kutipan": "Yonathan Gautama Direktur Utama / President Director",
+   "url": "https://www.samir.co.id/surat/Laporan_Audit_Samir_2025_lengkap.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_03_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_03_ocr__asli.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_03_ocr__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Halaman Tentang Kami arsip 2020-09-18 mencantumkan TKB90 0 persen.",
+   "kutipan": "TKB90 : 0 % Mengenai Kami",
+   "url": "https://web.archive.org/web/20200918190608/https://samir.co.id/Awal/tentang_kami",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__p2_wb_20200918_tentang_kami_2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__p2_wb_20200918_tentang_kami_2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__p2_wb_20200918_tentang_kami_2020__teks.pdf"
+   ]
+  },
+  "laporan_keuangan_lengkap": {
+   "isi": "Laporan keuangan tahun buku 31 Desember 2024 (dalam jutaan rupiah) menurut PDF Samir: total aset 23.259, jumlah penghasilan 132.381, dan jumlah beban (137.803).",
+   "kutipan": "Total Aset / Total Assets 23.259 ... Jumlah Penghasilan / Amount of income 132.381 ... Jumlah Beban / Amount of expense (137.803)",
+   "url": "https://www.samir.co.id/surat/Laporan_Audit_Samir_2024_lengkap.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_02__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Kantor operasional di Jakarta dan Yogyakarta; kantor pusat di Jakarta Selatan. Halaman tidak merinci wilayah layanan (diakses 19 Des 2026).",
+   "kutipan": "Kantor Operasional Jakarta...Kantor Operasional Yogyakarta",
+   "url": "https://www.samir.co.id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_03__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya administrasi 5% dari pokok pinjaman (contoh simulasi: pinjaman Rp1.000.000 tenor 30 hari, admin Rp50.000, PPN 11% atas biaya admin Rp5.500). Biaya lain: tanda tangan elektronik, e-meterai, pajak; denda keterlambatan sesuai perjanjian (RIPLAY 2026).",
+   "kutipan": "Biaya Administrasi merupakan biaya yang dikenakan oleh Penyelenggara atas penyediaan layanan, pengelolaan sistem elektronik, serta operasional pendanaan...Admin % (dihitung dari pokok pinjaman)",
+   "url": "https://www.samir.co.id/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_05__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Total disbursement Rp9.024.940.900.778 (Rp9,02 T total transaksi dari awal) pada beranda yang diakses 19 Des 2026.",
+   "kutipan": "Rp.9.024.940.900.778...Total Disbursement",
+   "url": "https://www.samir.co.id/beranda",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_01__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan tahun buku 2024 (jutaan rupiah, laporan audit): total aset 23.259; total modal (ekuitas) 8.411; jumlah penghasilan 132.381; laba (rugi) tahun berjalan (4.598) per 31 Des 2024.",
+   "kutipan": "Total Aset / Total Assets 23.259...Total Modal / Total Equitas 8.411...Jumlah Penghasilan / Amount of income...Laba (rugi) tahun berjalan / Current year profit (loss)",
+   "url": "https://www.samir.co.id/surat/Laporan_Audit_Samir_2024_lengkap.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_02__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Fintech P2P lending bernama Sahabat Mikro.",
+   "kutipan": "Sahabat Mikro - Fintech P2P Lending Indonesia",
+   "url": "https://web.archive.org/web/20260810021325/https://samir.co.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029_pt_sahabat_mikro_fintek.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029_pt_sahabat_mikro_fintek__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Karyawan perusahaan mitra yang membutuhkan pinjaman dana.",
+   "kutipan": "para karyawan yang sedang membutuhkan pinjaman dana",
+   "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon peminjam adalah pegawai tetap perusahaan mitra dengan gaji tetap.",
+   "kutipan": "Calon peminjam Sahabat Mikro merupakan pegawai tetap perusahaan mitra yang memiliki nilai gaji yang tetap.",
+   "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pembayaran angsuran dengan pemotongan gaji karyawan atas persetujuan manajemen perusahaan mitra.",
+   "kutipan": "Pembayaran dilakukan dengan melakukan pemotongan gaji saat diterima oleh karyawan dengan dibantu oleh persetujuan dari manajemen perusahaan mitra.",
+   "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pendaftaran melalui situs samir.co.id.",
+   "kutipan": "Caranya dengan daftarkan diri Anda di samir.co.id.",
+   "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen (pinjaman karyawan).",
+   "kutipan": "Calon peminjam Sahabat Mikro merupakan pegawai tetap perusahaan mitra yang memiliki nilai gaji yang tetap.",
+   "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Biaya administrasi dan provisi serta biaya asuransi dikenakan saat pengajuan pinjaman.",
+   "kutipan": "Biaya yang dikenakan saat pengajuan pinjaman Sahabat Mikro adalah biaya penyelenggaraan yang termasuk biaya administrasi dan provisi, ditambah biaya asuransi.",
+   "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Setiap pengajuan pinjaman dinilai dengan credit scoring dan dikonfirmasi kepada calon peminjam.",
+   "kutipan": "Seluruh pengajuan pinjaman yang diterima Sahabat Mikro akan dilakukan credit scoring dan akan dikonfirmasi kepada para calon peminjam.",
+   "url": "https://web.archive.org/web/20200918191759/https://samir.co.id/Awal/faq",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Kantor Pusat: Mayapada Tower 1 Lt.20 Jl. Jend. Sudirman Kav. 28, Karet Kuningan, Setiabudi, Jakarta Selatan 12920; kantor operasional di Jakarta (Jl. Kemang Timur Raya No. 15) dan Yogyakarta (Banguntapan, Bantul).",
+   "kutipan": "Mayapada Tower 1 Lt.20 Jl. Jend. Sudirman Kav. 28. Kelurahan Karet Kuningan, kecamatan Setiabudi, Kota Jakarta Selatan Provinsi DKI Jakarta 12920...Jl. Raya Berbah No.RT 26, Karang Bendo, Banguntapan",
+   "url": "https://www.samir.co.id/beranda",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_01__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Samir merupakan anggota Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) dan berizin OJK (KEP-105/D.05/2021, 17 September 2021).",
+   "kutipan": "serta merupakan anggota Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+   "url": "https://www.samir.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_05__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Tonggak 2023: sign channeling agreement dengan BNC dan BSS.",
+   "kutipan": "Sign channeling agreement dengan BNC dan BSS",
+   "url": "https://www.samir.co.id/tentang-kami",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_03__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email customerservice@samir.co.id; Call Center 1500966 (Senin-Jumat 08.00-18.00, Sabtu 09.00-18.00 WIB); live chat aplikasi; saluran sosial media resmi; pengaduan tanpa biaya.",
+   "kutipan": "Email PT Sahabat Mikro Fintek: customerservice@samir.co.id...Call Center Samir : 1500966",
+   "url": "https://www.samir.co.id/pengaduan",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_06__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk pendanaan multiguna Sahabat Prima (LPBBTI/Pindar) dengan pilihan tenor dan jumlah pendanaan sesuai kebutuhan; pencairan via transfer ke rekening bank, pembayaran via Virtual Account.",
+   "kutipan": "Produk pendanaan multiguna Sahabat Prima sebagai Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI)",
+   "url": "https://www.samir.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_05__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Limit Rp 200.000 sampai Rp 100.000.000; jangka waktu 30, 60, 90, 120, 150, dan 180 hari; suku bunga mulai 0,03%* - 0,3% (sudah termasuk biaya admin; * hanya pelanggan terpilih).",
+   "kutipan": "Rp 200.000 sampai dengan Rp 100.000.000...30, 60, 90, 120, 150, dan 180 hari...Dimulai dari 0,03%* - 0,3% (sudah termasuk biaya admin)",
+   "url": "https://www.samir.co.id/riplay",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_05__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Informasi pribadi disimpan dengan aman di wilayah Republik Indonesia; pengiriman ke luar negeri sesuai peraturan dan UU PDP 27/2022; data hanya diakses setelah persetujuan Pengguna.",
+   "kutipan": "disimpan dengan aman di wilayah Republik Indonesia",
+   "url": "https://www.samir.co.id/kebijakan-privasi",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_08__teks.pdf"
+   ]
+  },
+  "biaya_lengkap_2024": {
+   "isi": "Laporan keuangan 2024 (jutaan rupiah): jumlah penghasilan 132.381, jumlah beban (137.803), rugi tahun berjalan (4.598); 2023: penghasilan 64.348, beban (55.823), laba 7.988.",
+   "kutipan": "Jumlah Beban / Amount of expense",
+   "url": "https://www.samir.co.id/surat/Laporan_Audit_Samir_2024_lengkap.pdf",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_02__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Sahabat Mikro Fintek, izin usaha KEP-105/D.05/2021 tanggal 2021-09-17",
+   "kutipan": "PT Sahabat Mikro Fintek\n  \n  SAMIR\n  \n  KEP-105/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-09-17",
+   "kutipan": "PT Sahabat Mikro Fintek\n  \n  SAMIR\n  \n  KEP-105/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "SAMIR (samir.co.id), status Terdaftar, terdaftar 27 Oct 2025; SAMIR (samir.co.id), status Terdaftar, terdaftar 01 Jul 2021",
+   "kutipan": "SAMIR | samir.co.id | SAHABAT MIKRO FINTEK | Domestik | Terdaftar | 27 Oct 2025 | SAMIR | samir.co.id | SAHABAT MIKRO FINTEK | Domestik | Terdaftar | 01 Jul 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Sahabat Mikro Fintek)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S029_pt_sahabat_mikro_fintek.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__awal_syaratketentuan.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__kebijakanprivasi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__login_borrower_reset_password.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__tambahan_1.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__tambahan_2.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S029_pt_sahabat_mikro_fintek.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__awal_syaratketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__kebijakanprivasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_03_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__login_borrower_reset_password.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__p2_wb_20200918_tentang_kami_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__p2_wb_20230606_lk_2022.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__p2_wb_20240618_lk_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__awal_syaratketentuan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__awal_syaratketentuan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__kebijakanprivasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__kebijakanprivasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_03_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_03_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__login_borrower_reset_password.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__login_borrower_reset_password__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__p2_wb_20200918_tentang_kami_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__p2_wb_20200918_tentang_kami_2020__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029_pt_sahabat_mikro_fintek.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029_pt_sahabat_mikro_fintek__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S029/live_01_Laporan_Audit_Samir_2023_lengkap.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S029/live_02_Laporan_Audit_Samir_2024_lengkap.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S029/live_03_Laporan_Audit_Samir_2025_lengkap.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S029_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S029_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S029_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S029_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S029_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S029_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S029_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S029_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S029_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S029_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S029_pt_sahabat_mikro_fintek.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__awal_syaratketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__kebijakanprivasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__login_borrower_reset_password.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__tambahan_3.txt"
+ ]
+}

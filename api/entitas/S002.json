@@ -1,0 +1,439 @@
+{
+ "kode": "S002",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Cerita Teknologi Indonesia",
+ "aplikasi": "Restock",
+ "situs": "Restock.ID",
+ "fakta": {
+  "jenis_pendanaan": {
+   "isi": "Produktif (pembiayaan untuk usaha berbasis inventori).",
+   "kutipan": "Berbasis Aset dan Inventory Usaha",
+   "url": "https://restock.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_be2c7445.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_be2c7445.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_be2c7445__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Pendapatan PT Cerita Teknologi Indonesia tahun 2020 sebesar Rp1.922.207.420 (laporan keuangan audit tahun 2020; tahun 2019 Rp332.578.000). Platform memungut biaya layanan platform dalam skema pembiayaan.",
+   "kutipan": "PENDAPATAN                          1.922.207.420               5j                332.578.000",
+   "url": "https://web.archive.org/web/20211017162425/https://restock.id/financial-report-download/Laporan%20Keuangan%20Restock%20-%2020210730161732142974.pdf",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_3698caf8.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_3698caf8__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Anggota Direksi: Muhammad Farid Andika (Direktur Utama/CEO), Rega Prasidhagiwa Sardjono (Chief Sales Officer), Muhammad Audi Vialdo (Chief Risk Officer). Dewan Komisaris dicantumkan di laman tim.",
+   "kutipan": "Muhammad Farid Andika (Warga Negara Indonesia) merupakan Direktur Utama",
+   "url": "https://web.archive.org/web/20210116035048/https://restock.id/about",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_659ba933.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_659ba933.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_659ba933__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Pelaku UMKM yang membutuhkan pembiayaan untuk mengembangkan usaha, dengan pemberi pembiayaan sebagai mitra dana.",
+   "kutipan": "RESTOCK adalah peer-to-peer lending platform di Indonesia yang menghubungkan pelaku UMKM yang",
+   "url": "https://web.archive.org/web/20210116035048/https://restock.id/about",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_659ba933.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_659ba933.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_659ba933__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor 1 sampai 24 bulan (simulasi pembiayaan). Plafon maksimal tidak tercantum; pembiayaan di luar Jabodetabek, Banten, dan Bandung harus di atas Rp200 juta.",
+   "kutipan": "Minimal 1 bulan dan maksimal 24 bulan.",
+   "url": "https://web.archive.org/web/20210116021158/https://restock.id/borrower/product",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_350a1905.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_350a1905.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_350a1905__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Restock (akses langsung, tanpa tanggal data) memuat biografi Muhammad Audi Vialdo (Direktur Utama) dan Rega Prasidhagiwa Sardjono (Direktur).",
+   "kutipan": "Muhammad Audi Vialdo, warga negara Indonesia, berdomisili di DKI Jakarta. ... Rega Prasidhagiwa Sardjono, warga negara Indonesia, berdomisili di DKI Jakarta.",
+   "url": "https://restock.id/company/about",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_09__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Restock adalah platform peer-to-peer lending di Indonesia yang menghubungkan pelaku UMKM yang membutuhkan pembiayaan dengan kumpulan pemberi pembiayaan (situs resmi, halaman kontak).",
+   "kutipan": "Restock adalah Peer-to-Peer lending platform di Indonesia yang menghubungkan pelaku UMKM yang membutuhkan Pembiayaan untuk mengembangkan usaha dengan kumpulan Pemberi Pembiayaan yang memiliki dana lebih untuk membiayai usaha tersebut.",
+   "url": "https://restock.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Sasaran pasar pelaku UMKM: pembiayaan bisnis UMKM dengan menggunakan aset dan inventori usaha sebagai jaminan (situs resmi).",
+   "kutipan": "Restock.id adalah P2P Lending pertama di Indonesia yang memudahkan pembiayaan bisnis UMKM dengan menggunakan aset dan inventori usaha untuk dijadikan jaminan pembiayaan",
+   "url": "https://restock.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk pendanaan P2P konvensional, tipe berbasis stok dagang (inventory financing) atau berbasis invoice/purchase order (supply chain financing), tenor 1 sampai 12 bulan (RIPLAY versi umum, arsip Wayback 2026-05-13).",
+   "kutipan": "Jenis Produk: Pendanaan P2P Konvensional ... Tipe Pendanaan Pendanaan Berbasis Stok Dagang (Inventory Financing) atau Pendanaan",
+   "url": "https://web.archive.org/web/20260513183224/https://restock.id/files/public/riplay-restock-id-lender.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__r3_dok_riplay_4.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__r3_dok_riplay_4__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan pendanaan P2P dilakukan melalui sistem terintegrasi berupa website yang dapat diakses pemberi pendanaan (RIPLAY versi umum).",
+   "kutipan": "Pendanaan dilakukan melalui sistem terintegrasi yaitu",
+   "url": "https://web.archive.org/web/20260513183224/https://restock.id/files/public/riplay-restock-id-lender.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__r3_dok_riplay_4.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__r3_dok_riplay_4__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pembiayaan, dan tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar (disclaimer risiko situs resmi).",
+   "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pembiayaan. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.",
+   "url": "https://restock.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi pengguna dengan persetujuan masing-masing pengguna, setelah memberitahukan tujuan, batasan dan mekanisme pemanfaatan data (situs resmi).",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pembiayaan dan/atau Penerima Pembiayaan) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+   "url": "https://restock.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan Keuangan 2025 PT Cerita Teknologi Indonesia (situs resmi, laporan keuangan audit 2025): total aset Rp12.845.712.528; total liabilitas Rp3.309.691.838; ekuitas Rp9.536.020.688; pendapatan Rp8.279.750.757; total laba rugi tahun berjalan -Rp3.448.775.743.",
+   "kutipan": "Total Aset Rp 12.845.712.528 ... Total Liabilitas Rp 3.309.691.838 ... Ekuitas Rp 9.536.020.688 ... Pendapatan Rp 8.279.750.757 ... Total Laba Rugi Tahun Berjalan -Rp 3.448.775.743",
+   "url": "https://restock.id/report/financial",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_13.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Dalam laporan keuangan PDF arsip (judul: untuk tahun yang berakhir pada 31 Desember 2020), modal saham disetor penuh 5.000 saham senilai Rp5.000.000.000 pada kolom pertama dan Rp2.500.000.000 pada kolom pembanding. Urutan kolom diasumsikan dari judul, belum diverifikasi.",
+   "kutipan": "dan disetor penuh 5.000 saham 5.000.000.000 5i 2.500.000.000",
+   "url": "https://web.archive.org/web/20211017162425/https://restock.id/financial-report-download/Laporan%20Keuangan%20Restock%20-%2020210730161732142974.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_3698caf8.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_3698caf8__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Situs menyatakan catatan kredit penerima pembiayaan dilaporkan secara berkala kepada OJK dan Asosiasi Fintech Pendanaan Bersama Indonesia. Keanggotaan formal tidak dinyatakan secara eksplisit di sumber ini.",
+   "kutipan": "dilaporkan secara berkala kepada Otoritas Jasa Keuangan dan Asosiasi Fintech Pendanaan Bersama Indonesia",
+   "url": "https://restock.id/information/risk",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_07__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "PT Cerita Teknologi Indonesia: Sequis Tower Level 19 Unit 7, Jl. Jenderal Sudirman Kav. 71, SCBD, Senayan, Jakarta Selatan 12190.",
+   "kutipan": "Sequis Tower Level 19 Unit 7...Jl. Jenderal Sudirman Kav. 71 Kawasan SCBD, Senayan, Jakarta Selatan 12190",
+   "url": "https://restock.id/company/contact",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_10.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_10.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_10__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham: PT Cerita Restock Teknologi Amannah (Restock Tech); halaman memuat pula profil Muhammad Audi Vialdo di bagian pemegang saham.",
+   "kutipan": "PT Cerita Restock Teknologi Amannah (Restock Tech)",
+   "url": "https://restock.id/company/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_09__teks.pdf"
+   ]
+  },
+  "rencana_sdm_lengkap": {
+   "isi": "Direktur Utama Muhammad Audi Vialdo; Direktur Rega Prasidhagiwa Sardjono; Komisaris dan Direksi disebut mantan manajemen senior industri perbankan dan regulatornya.",
+   "kutipan": "Muhammad Audi Vialdo...Direktur Utama...Rega Prasidhagiwa Sardjono...Direktur",
+   "url": "https://restock.id/company/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_09__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Pengaduan: admin@restock.id, telepon (021) 5794 1845 (Senin-Jumat 10.00-17.00 WIB), formulir Hubungi Kami; whistleblowing wbs@restock.id.",
+   "kutipan": "Kirimkan pengaduan Anda ke admin@restock.id",
+   "url": "https://restock.id/legal/complaint",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_15.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_15.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_15__teks.pdf"
+   ]
+  },
+  "biaya_lengkap": {
+   "isi": "Ringkasan laporan keuangan 2025: pendapatan Rp 8.279.750.757; beban Rp 864.779.372; beban umum dan administrasi Rp 11.053.685.869; total aset Rp 12.845.712.528; ekuitas Rp 9.536.020.688.",
+   "kutipan": "Beban Umum dan Adminis...Rp 11.053.685.869",
+   "url": "https://restock.id/report/financial",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_13.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13__teks.pdf"
+   ]
+  },
+  "ekuitas_2025": {
+   "isi": "Ekuitas 2025 Rp 9.536.020.688 (modal disetor tidak dirinci pada ringkasan).",
+   "kutipan": "Ekuitas...Rp 9.536.020.688",
+   "url": "https://restock.id/report/financial",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_13.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Menu legal memuat Kebijakan PrivyID (tanda tangan elektronik) dan Ketentuan Asuransi Kredit; nama perusahaan asuransi tidak disebut pada teks.",
+   "kutipan": "Kebijakan PrivyID",
+   "url": "https://restock.id/company/about",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_09__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Imbal hasil pemberi pembiayaan hingga 25% per tahun; izin usaha KEP-52/D.05/2021 tanggal 2 Juni 2021 (total penyaluran tidak ditampilkan).",
+   "kutipan": "Dapatkan hingga 25% per tahun dan bantu pertumbuhan UMKM potensial",
+   "url": "https://restock.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Ringkasan laporan keuangan 2025: pendapatan Rp 8.279.750.757; beban Rp 864.779.372; beban umum dan administrasi Rp 11.053.685.869; total aset Rp 12.845.712.528; ekuitas Rp 9.536.020.688.",
+   "kutipan": "Beban Umum dan Adminis...Rp 11.053.685.869",
+   "url": "https://restock.id/report/financial",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_13.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Cerita Teknologi Indonesia, izin usaha KEP-52/D.05/2021 tanggal 2021-06-02",
+   "kutipan": "PT Cerita Teknologi Indonesia\n  \n  Restock.ID\n  \n  KEP-52/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-06-02",
+   "kutipan": "PT Cerita Teknologi Indonesia\n  \n  Restock.ID\n  \n  KEP-52/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Restock\" dan situs Restock.ID (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Cerita Teknologi Indonesia\n  \n  Restock.ID\n  \n  KEP-52/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "RESTOCK (restock.id), status Terdaftar, terdaftar 02 Jun 2021",
+   "kutipan": "RESTOCK | restock.id | CERITA TEKNOLOGI INDONESIA | Domestik | Terdaftar | 02 Jun 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Cerita Teknologi Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S002_pt_cerita_teknologi_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__borrower_product.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__company_about.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__information_faq.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__lender_product.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__product_borrower.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__product_lender.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S002_pt_cerita_teknologi_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__borrower_product.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__company_about.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__information_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__lender_product.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_12.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_13.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_14.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_15.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_mintos_a.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_mintos_b.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_350a1905.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_3698caf8.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_659ba933.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_be2c7445.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_wb_20210920_lk_list_2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__product_borrower.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__product_lender.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__r3_dok_lk_2_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__r3_dok_lk_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__r3_dok_riplay_4.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__r3_dok_riplay_5.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__borrower_product.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__borrower_product__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__company_about.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__company_about__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__information_faq.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__information_faq__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__lender_product.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__lender_product__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_10.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_12.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_12__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_14.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_14__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_15.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_15__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_350a1905.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_350a1905__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_3698caf8__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_659ba933.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_659ba933__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_be2c7445.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_be2c7445__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__product_borrower.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__product_borrower__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__product_lender.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__product_lender__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__r3_dok_lk_2_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__r3_dok_lk_2_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__r3_dok_lk_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__r3_dok_riplay_4__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__r3_dok_riplay_5__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S002/live_01_riplay-restock-id-borrower.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S002/live_02_riplay-restock-id-inventory-financing-borrower.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S002/live_03_riplay-restock-id-lender.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S002/lk_20220930_LaporanKeuanganRestockID-20220509165347025110.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S002/lk_20220930_LaporanKeuanganRestockID-20220509165414163930.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S002/lk_20230921_LaporanKeuanganRestockID-20230711222533045251.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S002/riplay_20260513_riplay-restock-id-inventory-financing-borrower.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S002/riplay_20260513_riplay-restock-id-lender.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S002_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S002_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S002_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S002_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S002_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S002_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S002_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S002_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S002_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S002_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S002_pt_cerita_teknologi_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__borrower_product.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__company_about.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__information_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__lender_product.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__product_borrower.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__product_lender.txt"
+ ]
+}

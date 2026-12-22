@@ -1,0 +1,307 @@
+{
+ "kode": "S005",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Indonesia Fintopia Technology",
+ "aplikasi": "Easycash",
+ "situs": "https://www.easycash.id/",
+ "fakta": {
+  "rencana_sdm": {
+   "isi": "Direktur Utama: Nucky Poedjiardjo (disebut sebagai Direktur Utama); Direktur: Harza Sandityo. Komisaris dan dewan pengawas tidak disebut.",
+   "kutipan": "Nucky Poedjiardjo, Direktur Utama Easycash mendapatkan penghargaan ... Harza Sandityo (Direktur Easycash)",
+   "url": "https://easycash.id/about/us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_uji_b020978e.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_b020978e.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_b020978e__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Saat ini: risiko pendanaan atau gagal bayar menjadi tanggung jawab Pemberi Dana; proses penilaian tidak dijelaskan",
+   "kutipan": "sepenuhnya menjadi tanggung jawab dari Pemberi Dana",
+   "url": "https://easycash.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_uji_411f04fd.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Pemanfaatan data pribadi berdasarkan persetujuan setiap pengguna (saat ini)",
+   "kutipan": "dengan persetujuan dari setiap Pengguna",
+   "url": "https://easycash.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_uji_411f04fd.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Daring: pengajuan pinjaman dalam tiga langkah (saat ini); kantor di Jakarta Selatan",
+   "kutipan": "dalam tiga langkah",
+   "url": "https://easycash.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_uji_411f04fd.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Plafon maksimum hingga Rp100 juta (saat ini); tenor tidak disebutkan",
+   "kutipan": "Batas maksimum pinjaman hingga 100 juta rupiah.",
+   "url": "https://easycash.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_uji_411f04fd.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Direktur Utama Easycash Nucky Poedjiardjo, dan Direktur Easycash Harza Sandityo, sebagaimana disebut di halaman penghargaan situs (2025).",
+   "kutipan": "Nucky Poedjiardjo, Direktur Utama Easycash, mendapatkan penghargaan ... Harza Sandityo (Direktur Easycash)",
+   "url": "https://www.easycash.id/about/us/compliance-qualifications",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_05__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Simulasi pinjaman di halaman borrow menampilkan cicilan per bulan yang sudah termasuk bunga (contoh Rp684.667); besaran biaya admin tidak tercantum.",
+   "kutipan": "Cicilan per bulan Termasuk bunga Rp684.667",
+   "url": "https://www.easycash.id/borrow",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_03__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Halaman borrow Easycash menawarkan pinjaman tanpa agunan dengan limit fleksibel hingga Rp100 juta; simulator menampilkan lama pinjaman 3 bulan (di atas 90 hari) sampai 12 bulan.",
+   "kutipan": "Dapatkan pinjaman tanpa agunan dengan limit fleksibel hingga Rp100 juta. ... Lama Pinjaman 3 Bulan 3 Bulan (> 90 hari) 12 Bulan",
+   "url": "https://www.easycash.id/borrow",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_03__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Beranda Easycash (diakses 19 Desember 2026) menampilkan TKB90 sebesar 97,86%.",
+   "kutipan": "TKB90:97,86% Beranda Pinjaman Pendanaan",
+   "url": "https://www.easycash.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Easycash adalah layanan pendanaan bersama berbasis teknologi informasi (LPBBTI) yang berizin dan diawasi OJK, menghubungkan pemberi dana dan penerima dana lewat platform online.",
+   "kutipan": "Sebagai Layanan Pendanaan Bersama Berbasis Teknologi Informasi yang berizin dan diawasi OJK, Easycash menghubungkan Pemberi Dana & Penerima Dana lewat platform online.",
+   "url": "https://www.easycash.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Persyaratan dasar pengajuan Easycash mencakup dokumen identitas yang sah (KTP), foto diri untuk verifikasi wajah, dan rekening bank atas nama peminjam sendiri (halaman blog resmi Easycash, 2026).",
+   "kutipan": "Pada RIPLAY Umum Easycash, persyaratan dasar pengajuan mencakup dokumen identitas yang sah seperti KTP, foto diri (verifikasi wajah), dan rekening bank atas nama peminjam sendiri.",
+   "url": "https://www.easycash.id/blog/top-10-ojk-legal-pinjol-yg-gampang-cair-2026",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_07__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "DEA Tower 2 lantai 18-20, Kawasan Mega Kuningan, Jl. Mega Kuningan Barat Kav. E4 No. 1-2, Kuningan Timur, Setiabudi, Jakarta Selatan 12950.",
+   "kutipan": "Kec. Setiabudi, Kota Adm. Jakarta Selatan, Provinsi DKl Jakarta, Kode Pos: 12950",
+   "url": "https://web.archive.org/web/20260905185723/https://easycash.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005_pt_indonesia_fintopia_technology.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005_pt_indonesia_fintopia_technology__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Beranda resmi (7 Des 2026): total akumulasi pinjaman pada 2026 Rp 18,19 Triliun; total pinjaman terutang Rp 5,65 Triliun; pemberi dana sejak berdiri 250.819; total pinjaman akumulatif sejak berdiri Rp 106,18 Triliun.",
+   "kutipan": "Total pinjaman akumulatif sejak berdiri",
+   "url": "https://www.easycash.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Tersertifikasi ISO/IEC 27001; terdaftar di KOMDIGI dan LAPS SJK.",
+   "kutipan": "Tersertifikasi ISO/IEC 27001",
+   "url": "https://www.easycash.id/about/us/compliance-qualifications",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_05__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Terdaftar di AFPI dan AFTECH.",
+   "kutipan": "Kami terdaftar di AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia) & AFTECH (Asosiasi Fintech Indonesia).",
+   "url": "https://www.easycash.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Layanan konsumen 1500866; email cs.pinjaman@easycash.id (peminjam) dan cs.lender@easycash.id (pemberi dana); WhatsApp 081141500866; live chat; Instagram resmi.",
+   "kutipan": "Layanan Konsumen kami via WhatsApp (081141500866), email (cs.pinjaman@easycash.id, cs.lender@easycash.id)",
+   "url": "https://www.easycash.id/anti-fraud",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_02__teks.pdf"
+   ]
+  },
+  "izin_usaha": {
+   "isi": "Berizin dan diawasi OJK sejak 16 Oktober 2020 berdasarkan KEP-49/D.05/2020.",
+   "kutipan": "Easycash mendapatkan status berizin dan diawasi OJK sejak 16 Oktober 2020 berdasarkan KEP-49/D.05/2020.",
+   "url": "https://www.easycash.id/about/us/compliance-qualifications",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_05__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Situs menyebut kolaborasi dengan instansi/perusahaan lain, tetapi nama mitra tidak tertulis; menyebut 'perlindungan asuransi' di halaman pendanaan.",
+   "kutipan": "Sistem pengendalian risiko yang canggih, kualitas aset terbaik, dan perlindungan asuransi.",
+   "url": "https://www.easycash.id/lend",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_04__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Indonesia Fintopia Technology, izin usaha KEP-49/D.05/2020 tanggal 2020-10-16",
+   "kutipan": "PT Indonesia Fintopia Technology\nEasycash\nKEP-49/D.05/2020\n16 Oktober 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2020-10-16",
+   "kutipan": "PT Indonesia Fintopia Technology\nEasycash\nKEP-49/D.05/2020\n16 Oktober 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Easycash\" dan situs https://www.easycash.id/ (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Indonesia Fintopia Technology\nEasycash\nKEP-49/D.05/2020\n16 Oktober 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Indonesia Fintopia Technology\nEasycash\nKEP-49/D.05/2020\n16 Oktober 2020\nKonvensional",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "EASYCASH (geteasycash.asia), status Terdaftar, terdaftar 14 Mar 2022",
+   "kutipan": "EASYCASH | geteasycash.asia | INDONESIA FINTOPIA TECHNOLOGY | Domestik | Terdaftar | 14 Mar 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Indonesia Fintopia Technology)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "segmen",
+  "wilayah",
+  "pendapatan"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S005_pt_indonesia_fintopia_technology.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S005__about_faq_borrow.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S005_pt_indonesia_fintopia_technology.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__about_faq_borrow.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_laba_2024_suara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_uji_411f04fd.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_uji_b020978e.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_wb_20230131_lk_halaman.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__about_faq_borrow.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__about_faq_borrow__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_b020978e.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_b020978e__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_wb_20230131_lk_halaman.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_wb_20230131_lk_halaman__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005_pt_indonesia_fintopia_technology.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005_pt_indonesia_fintopia_technology__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S005_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S005_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S005_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S005_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S005_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S005_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S005_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S005_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S005_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S005_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S005_pt_indonesia_fintopia_technology.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S005__about_faq_borrow.txt"
+ ]
+}

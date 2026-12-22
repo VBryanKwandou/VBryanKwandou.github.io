@@ -1,0 +1,344 @@
+{
+ "kode": "S077",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Idana Solusi Sejahtera",
+ "aplikasi": "Cairin",
+ "situs": "www.cairin.id",
+ "fakta": {
+  "sertifikasi": {
+   "isi": "Situs Cairin mencantumkan ISO Certificate: ISO/IEC 27001:2022 pada blok Regulator, Sertifikasi dan Keanggotaan (halaman beranda, diakses 19 Desember 2026).",
+   "kutipan": "ISO Certificate: ISO/IEC 27001:2022",
+   "url": "https://www.cairin.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pinjaman multiguna tanpa jaminan untuk memenuhi kebutuhan mendesak melalui aplikasi Cairin.",
+   "kutipan": "Cairin memberikan kemudahan pinjaman multiguna untuk memenuhi kebutuhan mendesak Anda",
+   "url": "https://www.cairin.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Pengguna terdaftar WNI berusia 18 sampai 60 tahun, memiliki nomor HP aktif dan tetap, KTP, pekerjaan atau penghasilan tetap, dan rekening bank atas nama sendiri.",
+   "kutipan": "Warga Negara Indonesia (WNI) ... Berusia antara 18 hingga 60 tahun ... Memiliki nomor HP aktif dan tetap ... Memiliki Kartu Tanda Penduduk (KTP) ... Mempunyai pekerjaan/penghasilan tetap ... Memiliki rekening bank atas nama Penerima Dana",
+   "url": "https://www.cairin.id/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_06__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Limit pinjaman dapat dipilih mulai Rp 500.000 sampai Rp 100.000.000; pembayaran dengan tenor 30 hari sampai 360 hari.",
+   "kutipan": "yang dapat dipilih mulai dari Rp 500.000 hingga Rp 100.000.000 ... pembayaran mulai dari 30 hari hingga 360 hari",
+   "url": "https://www.cairin.id/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_06__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga pinjaman yang dibebankan kepada peminjam, maksimal 0,3 persen per hari untuk tenor 6 bulan ke bawah atau 0,2 persen per hari untuk tenor lebih dari 6 bulan, ditambah PPN 11 persen. Sumber pendapatan lain tidak disebut.",
+   "kutipan": "maksimal 0,3%/hari (tenor ≤6 bulan) atau 0,2%/hari (tenor > 6 bulan) ... PPN sebesar 11%",
+   "url": "https://www.cairin.id/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_06__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya mengikuti aturan OJK; bunga pinjaman maksimal 0,3 persen per hari; bunga keterlambatan tidak melebihi 0,3 persen per hari dan tidak boleh melebihi 100 persen dari pokok pinjaman.",
+   "kutipan": "Semua biaya mengikuti aturan OJK dengan bunga pinjaman maksimal 0,3% per hari, dan bunga keterlambatan tidak melebihi 0,3% per hari serta bunga keterlambatan tidak boleh melebihi 100% dari pokok pinjaman",
+   "url": "https://www.cairin.id/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_06__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Cairin menyampaikan prosedur penyelesaian dan penagihan kepada pemberi dan penerima dana bila terjadi wanprestasi pendanaan oleh penerima dana.",
+   "kutipan": "Cairin menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan",
+   "url": "https://www.cairin.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Cairin hanya mengakses, menyimpan, dan memproses data pribadi pengguna setelah mendapat persetujuan pengguna.",
+   "kutipan": "Cairin hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna",
+   "url": "https://www.cairin.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Daftar direksi dan komisaris (halaman arsip 2022): Presiden Komisaris Syam Agus Chandra; Presiden Direktur Charles Chow Chun Hoong; direktur Antonius Gunawan dan Vincent Ennio Gunawan. Jumlah karyawan tidak disebut.",
+   "kutipan": "Direksi dan Komisaris ... Syam Agus Chandra ... Charles Chow Chun Hoong ... Antonius Gunawan ... Vincent Ennio Gunawan",
+   "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "PT Idana Solusi Sejahtera didirikan pada Juli 2018 (halaman arsip 2022).",
+   "kutipan": "PT. Idana Solusi Sejahtera didirikan pada Juli 2018",
+   "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Rukan Permata Senayan, Blok E52, E53 dan E55, Jl. Tentara Pelajar, Grogol Utara, Kebayoran Lama, Jakarta Selatan 12210.",
+   "kutipan": "Rukan Permata Senayan, Blok E52, E53 dan E55, Jl. Tentara Pelajar, RT1/RW7, Grogol Utara, Kec. Kby. Lama, Kota Jakarta Selatan",
+   "url": "https://www.cairin.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham (halaman arsip 2022): AIFIN PTE LTD yang didirikan di Singapura, dan PT Persada Ciptanusa, anak perusahaan yang sepenuhnya dimiliki PT Indonusa Dwitama.",
+   "kutipan": "AIFIN PTE LTD, didirikan di Singapura dengan aktivitas utama ... PT Persada Ciptanusa, anak perusahaan yang sepenuhnya dimiliki oleh PT Indonusa Dwitama",
+   "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Halaman tentang Cairin (diakses 19 Des 2026): akumulasi pinjaman sejak berdiri 7,7 triliun; tahun ini 1,5 triliun; akumulasi penerima dana 1.677.284.",
+   "kutipan": "7.7 Triliun Akumulasi Pinjaman Sejak Berdiri ... 1.5 Triliun Akumulasi Pinjaman Tahun Ini ... 1,677,284 Jumlah Akumulasi Penerima Dana",
+   "url": "https://www.cairin.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Berizin dan diawasi OJK serta terdaftar sebagai anggota AFPI.",
+   "kutipan": "Cairin berizin dan diawasi OJK dan resmi terdaftar sebagai anggota AFPI",
+   "url": "https://www.cairin.id/about",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_04__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Layanan pelanggan lewat nomor 021-24163377 pada hari kerja pukul 09.00-18.00 WIB, dan email cs@cairin.id.",
+   "kutipan": "dapat disampaikan melalui nomor 021-24163377 ... melalui email cs@cairin.id",
+   "url": "https://www.cairin.id/saranaAlur",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_07.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_07__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan audit tahun buku 2025 (laporan posisi dan laba rugi komprehensif, dalam rupiah): total aset 67.534.949.584; pendapatan 275.344.533.007; beban operasional 98.940.138.179; laba komprehensif 3.272.453.415.",
+   "kutipan": "Untuk Tahun yang Berakhir Pada tanggal 31 Desember 2025 ... Jumlah Aset 67.534.949.584 ... Pendapatan 275.344.533.007 ... Beban Operasional 98.940.138.179 ... Laba Komprehensif 3.272.453.415",
+   "url": "https://www.cairin.id/cairin/files/reports/LaporanKeuanganTahunanAudited2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_pdf_02__teks.pdf"
+   ]
+  },
+  "laporan_keuangan_2024": {
+   "isi": "Laporan keuangan audit tahun buku 2024: total aset 57.149.720.048; pendapatan 213.174.488.352; laba komprehensif 2.508.332.184.",
+   "kutipan": "Jumlah Aset 57.149.720.048 ... Pendapatan 213.174.488.352 ... Laba Komprehensif 2.508.332.184",
+   "url": "https://www.cairin.id/cairin/files/reports/LaporanKeuanganTahunanAudited2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_pdf_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "PT Idana Solusi Sejahtera adalah perusahaan fintech di bidang pembiayaan konsumen (consumer finance) dengan aplikasi Cairin.",
+   "kutipan": "PT. Idana Solusi Sejahtera adalah perusahaan Fintech yang bergerak di bidang pembiayaan konsumen (consumer finance).",
+   "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Konsumen: pembiayaan konsumen (consumer finance).",
+   "kutipan": "PT. Idana Solusi Sejahtera adalah perusahaan Fintech yang bergerak di bidang pembiayaan konsumen (consumer finance).",
+   "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk utama Idana adalah layanan pinjaman uang tunai.",
+   "kutipan": "Saat ini, produk utama Idana adalah layanan pinjaman uang tunai.",
+   "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Konsumen perorangan pengguna pinjaman tunai.",
+   "kutipan": "Saat ini, produk utama Idana adalah layanan pinjaman uang tunai.",
+   "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Pengajuan dilakukan lewat aplikasi: pilih nominal dan tenor, lalu lengkapi data diri.",
+   "kutipan": "Pengguna dapat masuk ke aplikasi kami dan memilih nominal pinjaman yang diinginkan",
+   "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Idana Solusi Sejahtera, izin usaha KEP-29/D.05/2021 tanggal 2021-04-21",
+   "kutipan": "PT Idana Solusi Sejahtera\n  \n  Cairin\n  \n  KEP-29/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-04-21",
+   "kutipan": "PT Idana Solusi Sejahtera\n  \n  Cairin\n  \n  KEP-29/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "CAIRIN (cairin.id), status Terdaftar, terdaftar 23 Feb 2022",
+   "kutipan": "CAIRIN | cairin.id | IDANA SOLUSI SEJAHTERA | Domestik | Terdaftar | 23 Feb 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Idana Solusi Sejahtera)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S077_pt_idana_solusi_sejahtera.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_1.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_2.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S077_pt_idana_solusi_sejahtera.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S077/live_01_LaporanKeuanganTahunanAudited2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S077/live_02_LaporanKeuanganTahunanAudited2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S077_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S077_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S077_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S077_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S077_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S077_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S077_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S077_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S077_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S077_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S077_pt_idana_solusi_sejahtera.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_3.txt"
+ ]
+}

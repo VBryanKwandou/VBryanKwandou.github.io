@@ -1,0 +1,242 @@
+{
+ "kode": "X031",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Pasar Dana Teknologi",
+ "aplikasi": "Danadidik",
+ "situs": "http://danadidik.id",
+ "fakta": {
+  "wilayah": {
+   "isi": "Katadata (pemberitaan Januari 2024) menulis bahwa DANAdidik mengelola dan menyalurkan dana kepada mahasiswa di seluruh Indonesia.",
+   "kutipan": "DANAdidik mengelola dan menyalurkan setiap dana kepada mahasiswa di seluruh Indonesia",
+   "url": "https://katadata.co.id/digital/fintech/659ba13810632/startup-pinjol-danadidik-milik-anak-rizal-ramli-tak-lagi-terdaftar-ojk",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_katadata_tak_terdaftar.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_katadata_tak_terdaftar.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_katadata_tak_terdaftar__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Katadata (pemberitaan Januari 2024) mencatat DANAdidik menyalurkan dana total Rp 9,4 miliar kepada 761 peminjam.",
+   "kutipan": "Startup pinjol DANAdidik tercatat menyalurkan dana total Rp 9,4 miliar kepada 761 peminjam",
+   "url": "https://katadata.co.id/digital/fintech/659ba13810632/startup-pinjol-danadidik-milik-anak-rizal-ramli-tak-lagi-terdaftar-ojk",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_katadata_tak_terdaftar.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_katadata_tak_terdaftar.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_katadata_tak_terdaftar__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Katadata (pemberitaan Januari 2024) mengutip TKB90 DANAkami sebesar 95%. Bisnis.com (4 Jan 2024) menulis 2,95%; angka itu tidak dipakai karena berbeda.",
+   "kutipan": "Tingkat keberhasilan bayar dalam 90 hari atau TKB 90 DANAkami 95%",
+   "url": "https://katadata.co.id/digital/fintech/659ba13810632/startup-pinjol-danadidik-milik-anak-rizal-ramli-tak-lagi-terdaftar-ojk",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_katadata_tak_terdaftar.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_katadata_tak_terdaftar.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_katadata_tak_terdaftar__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "DANAdidik.id adalah situs penggalangan dana (crowdfunding) untuk pinjaman pendidikan tinggi yang dijalankan oleh PT Pasar Dana Teknologi.",
+   "kutipan": "DANAdidik.id adalah situs penggalangan dana (crowdfunding) untuk pinjaman pendidikan tinggi, yang dijalankan oleh PT Pasar Dana Teknologi",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Sasaran: mahasiswa-mahasiswi Indonesia yang membutuhkan pembiayaan pendidikan tinggi, dibantu dari dana abadi pendidikan.",
+   "kutipan": "Dana Abadi Pendidikan (atau disebut juga dana bergilir) dapat terus menerus membantu mahasiswa-mahasiswi Indonesia",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Calon peminjam adalah pelajar yang mengajukan pinjaman untuk listing di situs; profil dan data diserahkan melalui situs.",
+   "kutipan": "pinjaman yang diajukan Pengguna untuk listing",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk pinjaman pendidikan DANAdidik.",
+   "kutipan": "produk pinjaman pendidikan danadidik",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Penggalangan dana secara online untuk pinjaman pendidikan atau usaha.",
+   "kutipan": "penggalangan dana secara online untuk pinjaman pendidikan atau usaha",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Situs danadidik.id.",
+   "kutipan": "DANAdidik.id adalah situs penggalangan dana (crowdfunding)",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Pendanaan dari dana abadi pendidikan atau dana bergilir untuk pinjaman pendidikan. Skema syariah atau konvensional tidak disebut.",
+   "kutipan": "Dana Abadi Pendidikan (atau disebut juga dana bergilir)",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Impact investor berhak atas imbal hasil (return) berupa persentase dari penghasilan peminjam ketika bekerja.",
+   "kutipan": "berhak atas pengembalian imbal-hasil (return) yang diperoleh melalui persentase dari penghasilan",
+   "url": "https://web.archive.org/web/20190507081426/https://danadidik.id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_wb_20190507_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190507_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190507_tentang_kami__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman, dan tidak ada lembaga negara yang bertanggung jawab atas risiko itu.",
+   "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Jl. Bangka XIA No. 30 Pela Mampang, Mampang Prapatan, Jakarta Selatan 12720.",
+   "kutipan": "Jl. Bangka XIA No. 30 Pela Mampang. Mampang Prapatan Jakarta Selatan 12720, Indonesia",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Bekerja sama dengan Yayasan Dana Abadi Pelajar.",
+   "kutipan": "dengan bekerja sama dengan Yayasan Dana Abadi Pelajar",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Email info@danadidik.id untuk surat elektronik.",
+   "kutipan": "info@danadidik.id",
+   "url": "https://web.archive.org/web/20190507081341/https://danadidik.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Bisnis.com (4 Jan 2024): OJK menyebut tanda terdaftar PT Pasar Dana Teknologi (DANAdidik) telah dibatalkan, dan pinjol DANAdidik beroperasi terbatas. Data pemberi tugas: tanda terdaftar S-700/NB.213/2018 (21 Sep 2018) dan tercatat di Direktori OJK 28 Okt 2018 s.d. 24 Mei 2021.",
+   "kutipan": "Pinjol DANAdidik Beroperasi Terbatas, OJK: Tanda Terdaftar Dibatalkan ... OJK menyebut pinjol PT Pasar Dana Teknologi (DANAdidik) telah dibatalkan tanda terdaftarnya",
+   "url": "https://finansial.bisnis.com/read/20240104/563/1729405/pinjol-danadidik-beroperasi-terbatas-ojk-tanda-terdaftar-dibatalkan",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_bisnis_ojk_dibatalkan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_bisnis_ojk_dibatalkan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_bisnis_ojk_dibatalkan__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Pasar Dana Teknologi, tanda terdaftar S-700/NB.213/2018 tanggal 2018-09-21",
+   "kutipan": "PT Pasar Dana Teknologi \nS-700/NB.213/2018 \n21 September 2018 \nKonvensional",
+   "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/PERUSAHAAN%20FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2024%20MEI%202021.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "Tidak ditemukan pendaftaran PSE atas nama PT ini (kata kunci: Pasar Dana Teknologi).",
+   "kutipan": "",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pasar Dana Teknologi)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  },
+  "alasan_keluar_resmi_ojk": {
+   "isi": "tidak mampu meneruskan kegiatan operasional (halaman OJK per 10 Juni 2021)",
+   "kutipan": "Selain itu, terdapat 6 (enam) pembatalan tanda bukti terdaftar fintech lending yaitu, PT Mikro Kapital Indonesia, PT Pasar Dana Teknologi, PT Teknologi Finansial Asia, dan PT Artha Simo Indonesia dikarenakan belum menyampaikan pemenuhan persyaratan perizinan sehingga penyelenggara tidak memenuhi ketentuan Pasal 10 POJK nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi, serta pembatalan tanda terdaftar PT Empat Kali Indonesia dan PT Indo Fintek Digital dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+   "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-10-Juni-2021.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X031_pt_pasar_dana_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_bisnis_ojk_dibatalkan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_katadata_tak_terdaftar.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_putusan_ma.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_wb_20190507_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__syarat_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__kebijakan_privasi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__kebijakan_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_bisnis_ojk_dibatalkan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_bisnis_ojk_dibatalkan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_katadata_tak_terdaftar.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_katadata_tak_terdaftar__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190507_tentang_kami.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190507_tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X031_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X031_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X031_pse.png"
+ ]
+}

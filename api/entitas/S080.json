@@ -1,0 +1,316 @@
+{
+ "kode": "S080",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Berdayakan Usaha Indonesia",
+ "aplikasi": "BATUMBU",
+ "situs": "www.batumbu.id",
+ "fakta": {
+  "produk": {
+   "isi": "Halaman Produk Batumbu 'Pembiayaan Modal Kerja': Batumbu menyediakan pembiayaan modal kerja hingga Rp2 miliar.",
+   "kutipan": "Kami menyediakan pembiayaan modal kerja hingga Rp2 miliar",
+   "url": "https://batumbu.id/id/produk-kami/modal-kerja",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_produk_modal_kerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_produk_modal_kerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_produk_modal_kerja__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Halaman Pembiayaan Modal Kerja Batumbu mencantumkan akses pembiayaan hingga Rp2 miliar (plafon). Tenor tidak tercantum di halaman ini.",
+   "kutipan": "Akses Pembiayaan Hingga Rp2 Miliar",
+   "url": "https://batumbu.id/id/produk-kami/modal-kerja",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_produk_modal_kerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_produk_modal_kerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_produk_modal_kerja__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Kami Batumbu mencantumkan Manggi Taruna Habir sebagai Komisaris Utama dan Reza Perazi Armadi sebagai Presiden Direktur.",
+   "kutipan": "Manggi Taruna Habir Komisaris Utama ... Reza Perazi Armadi Presiden Direktur*",
+   "url": "https://batumbu.id/id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_live_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Ringkasan laporan keuangan audit tahun buku 2022 (dalam jutaan rupiah) pada laporan posisi keuangan dan laba rugi: total aset 49.973, pendapatan 58.418, laba bersih tahun berjalan 5.533. Opini audit 2022 wajar tanpa pengecualian.",
+   "kutipan": "Pada tanggal 31 Desember 2022 ... Total Aset 49,973 ... Pendapatan 58,418 ... Laba (Rugi) Bersih Tahun Berjalan 5,533 ... Wajar tanpa pengecualian",
+   "url": "https://web.archive.org/web/20230529182858/https://batumbu.id/wp-content/uploads/2023/05/20230502-AUDITED-FS-DEC-22-1.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__r3_dok_lk_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__r3_dok_lk_1__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Pemohon pembiayaan wajib menyerahkan dokumen identitas (KTP untuk perorangan, akta pendirian beserta pengesahan Kemenkumham untuk perusahaan), dokumen perizinan usaha, NPWP dan SPT, serta dokumen underlying pinjaman berupa invoice atau kontrak kerja. Pembiayaan supplier khusus untuk supplier dalam jaringan perdagangan.",
+   "kutipan": "Dokumen Identitas, berupa KTP untuk perorangan ... Dokumen Underlying Pinjaman, yaitu dokumen pembuktian kebutuhan pembiayaan berupa invoice",
+   "url": "https://web.archive.org/web/20200810061703/https://batumbu.id/faq-items/apa-syarat-pengajuan-pembiayaan-di-batumbu/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Layanan pembiayaan supplier hingga Rp2 miliar untuk membantu arus kas, memenuhi pesanan, dan memperluas jangkauan bisnis pemasok (halaman produk, arsip Wayback 16 Juli 2026).",
+   "kutipan": "Dapatkan kemudahan pembiayaan hingga Rp2 miliar dari Batumbu",
+   "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__id_produk_kami_pembiayaan_supplier.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Bunga pembiayaan mulai dari 15% per tahun (FAQ arsip Agustus 2020). Besarnya bergantung pada tingkat risiko usaha dan profil pengguna, jenis produk, dan jangka waktu pembiayaan.",
+   "kutipan": "Bunga pembiayaan di Batumbu mulai dari 15% per tahun",
+   "url": "https://web.archive.org/web/20200810061049/https://batumbu.id/faq-items/berapa-bunga-pembiayaan-di-batumbu/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Batumbu didirikan pada tahun 2018 (halaman Tentang Kami, diakses 19 Des 2026).",
+   "kutipan": "Sejak didirikan pada tahun 2018",
+   "url": "https://batumbu.id/id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_live_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Validus Investment Holdings Pte. Ltd. 84.81%; pemegang saham dalam negeri 15.19% (halaman Tentang Kami, diakses 19 Des 2026).",
+   "kutipan": "Validus Investment Holdings Pte. Ltd. ... 84.81 % ... Pemegang Saham Dalam Negeri ... 15.19 %",
+   "url": "https://batumbu.id/id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_live_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Komisaris Utama Manggi Taruna Habir; Presiden Direktur Reza Perazi Armadi (halaman Tentang Kami, diakses 19 Des 2026).",
+   "kutipan": "Manggi Taruna Habir ... Komisaris Utama ... Reza Perazi Armadi ... Presiden Direktur",
+   "url": "https://batumbu.id/id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_live_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Sejak didirikan pada 2018, Batumbu telah mendukung lebih dari 3.500 usaha (halaman Tentang Kami, diakses 19 Des 2026).",
+   "kutipan": "telah mendukung lebih dari 3.500 usaha",
+   "url": "https://batumbu.id/id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_live_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon (021) 30022706; email pengaduan tersedia di situs (disamarkan pada salinan arsip). Hari operasional Senin sampai Jumat, pukul 08.30 sampai 17.30 WIB.",
+   "kutipan": "Telepon : (021) 30022706",
+   "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__id_produk_kami_pembiayaan_supplier.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Batumbu menawarkan pembiayaan yang cepat dan mudah, khusus untuk supplier dalam jaringan perdagangan.",
+   "kutipan": "Batumbu menawarkan pembiayaan yang cepat dan mudah, khusus untuk supplier dalam jaringan perdagangan",
+   "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__id_produk_kami_pembiayaan_supplier.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Supplier dalam jaringan perdagangan, dengan Wira UKM sebagai peminjam.",
+   "kutipan": "khusus untuk supplier dalam jaringan perdagangan",
+   "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__id_produk_kami_pembiayaan_supplier.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Produktif: pembiayaan bagi Wira UKM.",
+   "kutipan": "Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Penyedia Dana dengan Wira UKM",
+   "url": "https://web.archive.org/web/20200810061703/https://batumbu.id/faq-items/apa-syarat-pengajuan-pembiayaan-di-batumbu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga pembiayaan yang dibayar peminjam mulai dari 15% per tahun; sumber tidak merinci bagian pendapatan platform.",
+   "kutipan": "Bunga pembiayaan di Batumbu mulai dari 15% per tahun.",
+   "url": "https://web.archive.org/web/20200810061049/https://batumbu.id/faq-items/berapa-bunga-pembiayaan-di-batumbu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Calon peminjam wajib menyerahkan dokumen underlying berupa invoice, kontrak kerja, atau dokumen lain sebagai bukti kebutuhan pembiayaan.",
+   "kutipan": "Dokumen Underlying Pinjaman, yaitu dokumen pembuktian kebutuhan pembiayaan berupa invoice / kontrak kerja / atau dokumen lainnya.",
+   "url": "https://web.archive.org/web/20200810061703/https://batumbu.id/faq-items/apa-syarat-pengajuan-pembiayaan-di-batumbu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Bursa Efek Indonesia, Tower 1, Lantai 8, Ruangan 803, Jl. Jendral Sudirman Kav. 52-53 Lot. 2, Jakarta Selatan; Senin-Jumat 08.30-17.30 WIB.",
+   "kutipan": "Bursa Efek Indonesia, Tower 1, Lantai 8, Ruangan 803",
+   "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__id_produk_kami_pembiayaan_supplier.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 = 100% pada arsip situs 9 Agustus 2020 (data lama).",
+   "kutipan": "TKB90 = 100% ... TKB90 adalah ukuran tingkat keberhasilan",
+   "url": "https://web.archive.org/web/20200810061703/https://batumbu.id/faq-items/apa-syarat-pengajuan-pembiayaan-di-batumbu/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Bagian dari Validus Investment Holdings Pte Ltd (grup Validus Singapura, Vietnam, Thailand); transaksi lewat escrow account dan virtual account.",
+   "kutipan": "Bagian dari Validus Investment Holdings Pte Ltd",
+   "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__id_produk_kami_pembiayaan_supplier.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Berdayakan Usaha Indonesia, izin usaha KEP-11/D.05/2021 tanggal 2021-02-23",
+   "kutipan": "PT Berdayakan Usaha Indonesia\n  \n  BATUMBU\n  \n  KEP-11/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-02-23",
+   "kutipan": "PT Berdayakan Usaha Indonesia\n  \n  BATUMBU\n  \n  KEP-11/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"BATUMBU\" dan situs www.batumbu.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Berdayakan Usaha Indonesia\n  \n  BATUMBU\n  \n  KEP-11/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "BATUMBU (batumbu.id), status Terdaftar, terdaftar 16 Jan 2025; BATUMBU PLATFORM (platform.batumbu.id), status Terdaftar, terdaftar 28 Jul 2022",
+   "kutipan": "BATUMBU | batumbu.id | BERDAYAKAN USAHA INDONESIA | Domestik | Terdaftar | 16 Jan 2025 | BATUMBU PLATFORM | platform.batumbu.id | BERDAYAKAN USAHA INDONESIA | Domestik | Terdaftar | 28 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Berdayakan Usaha Indonesia)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "wilayah",
+  "rencana_data"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S080_pt_berdayakan_usaha_indonesia.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S080__id_produk_kami_pembiayaan_supplier.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S080_pt_berdayakan_usaha_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__id_produk_kami_pembiayaan_supplier.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_live_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_produk_modal_kerja.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__r3_dok_lk_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__r3_dok_lk_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__r3_dok_lk_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__r3_dok_riplay_4.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__r3_dok_riplay_5.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__r3_dok_riplay_5_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__id_produk_kami_pembiayaan_supplier__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_live_tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_produk_modal_kerja.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__p2_produk_modal_kerja__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__r3_dok_lk_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__r3_dok_lk_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__r3_dok_lk_3__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__r3_dok_riplay_4__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__r3_dok_riplay_5__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__r3_dok_riplay_5_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__r3_dok_riplay_5_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S080/lk_20210918_20210819-AUDITED-FS-DEC-20.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S080/lk_20220705_20220531-AUDITED-FS-DEC-21.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S080/lk_20230529_20230502-AUDITED-FS-DEC-22-1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S080/riplay_20250616_RIPLAY.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S080/riplay_20251014_RIPLAY-29092025-rev1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S080_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S080_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S080_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S080_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S080_pt_berdayakan_usaha_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S080__id_produk_kami_pembiayaan_supplier.txt"
+ ]
+}

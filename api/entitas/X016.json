@@ -1,0 +1,83 @@
+{
+ "kode": "X016",
+ "kelompok": "50",
+ "label": "keluar_tambahan",
+ "nama_pt": "PT Digital Synergy Technology",
+ "aplikasi": "",
+ "situs": "",
+ "fakta": {
+  "deskripsi_singkat": {
+   "isi": "Pada daftar OJK tercantum nama pinjol Rupiah Plus yang dikelola PT Digital Synergy Technology. Tidak ada penjelasan layanan pada sumber tersimpan.",
+   "kutipan": "Nama pinjol Rupiah Plus Perusahaan PT Digital Synergy Technology",
+   "url": "https://newall.network/cek-pinjol-legal/digitalsynergytechnology/",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X016__p2_newall_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_newall_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_newall_ojk__teks.pdf"
+   ]
+  },
+  "riwayat_perusahaan": {
+   "isi": "Menurut Newall (agregator daftar OJK), PT Digital Synergy Technology tidak lagi tercantum di daftar OJK sejak edisi 15 Mei 2019; terakhir tercantum di edisi 8 April 2019. Newall tidak menemukan pengumuman OJK tentang alasannya. Nomor surat S-59/NB. Data pemberi tugas: tercatat di Direktori OJK 28 Agu 2018 s.d. 28 Apr 2019.",
+   "kutipan": "Tidak lagi tercantum di daftar OJK sejak edisi 15 Mei 2019 ... Terakhir tercantum di edisi 8 April 2019 ... Kami tidak menemukan pengumuman OJK tentang alasannya",
+   "url": "https://newall.network/cek-pinjol-legal/digitalsynergytechnology/",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X016__p2_newall_ojk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_newall_ojk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_newall_ojk__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Digital Synergy Technology, tanda terdaftar  tanggal",
+   "kutipan": "PT Digital Synergy Technology\nhttps://www.rupiahplus.com\nS-59/NB.213/2018\n26 Februari 2018\nRupiah Plus",
+   "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/publikasi/Documents/Pages/Penyelenggara-Fintech-Terdaftar-di-OJK-per-8-April-2019/Penyelenggara%20Fintech%20Terdaftar%20April%202019.pdf",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp1 miliar saat pendaftaran (syarat Pasal 4 ayat 1 POJK 77/POJK.01/2016). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara berbentuk badan hukum perseroan terbatas wajib memiliki modal disetor paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) pada saat pendaftaran.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "PYXIS (pyxis.world), status Terdaftar, terdaftar 19 Jul 2022",
+   "kutipan": "PYXIS | pyxis.world | DIGITAL SYNERGY TECHNOLOGY | Domestik | Terdaftar | 19 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Digital Synergy Technology)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "segmen",
+  "calon_pelanggan_awal",
+  "produk",
+  "layanan",
+  "saluran",
+  "wilayah",
+  "jenis_pendanaan",
+  "pendapatan",
+  "biaya",
+  "tenor_dan_plafon",
+  "rencana_gagal_bayar",
+  "rencana_data",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X016_pt_digital_synergy_technology.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X016__p2_ch_profil.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X016__p2_infobelpro.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X016__p2_newall_ojk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X016__p2_preqin.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X016__p2_sini.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_ch_profil.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_ch_profil__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_newall_ojk.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_newall_ojk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X016_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X016_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X016_pse.png"
+ ]
+}

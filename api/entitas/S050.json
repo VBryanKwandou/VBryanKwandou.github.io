@@ -1,0 +1,219 @@
+{
+ "kode": "S050",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Kredit Plus Teknologi",
+ "aplikasi": "Pinjam Gampang",
+ "situs": "http://www.kreditplusteknologi.id",
+ "fakta": {
+  "tkb90": {
+   "isi": "TKB90 Pinjam Gampang tercantum 100% pada halaman utama.",
+   "kutipan": "TKB90 = 100% Halaman Utama",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya di depan terdiri dari biaya E-KYC, tanda tangan digital, SMS, dan pengecekan kredit scoring (nominal tidak tertulis).",
+   "kutipan": "Biaya depan terdiri dari Biaya E-KYC, Digital Signature, SMS, dan Pengecheckan Kredit Scoring",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Penyelenggara yang berizin dan tercantum di Direktori OJK.",
+   "kutipan": "Dasar label: berizin dan tercantum di Direktori OJK Agustus 2026",
+   "url": "https://web.archive.org/web/20260820233142/https://www.kreditplusteknologi.id/",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050_pt_kredit_plus_teknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050_pt_kredit_plus_teknologi__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Warga negara Indonesia berusia 21 tahun ke atas dengan penghasilan stabil.",
+   "kutipan": "Warga Negara Indonesia...Berusia 21 tahun ke atas...Berpenghasilan stabil",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Produk Dana Gampang di aplikasi Pinjam Gampang, pinjaman hingga Rp9.000.000.",
+   "kutipan": "Dana Gampang...Hingga Rp9.000.000",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Perusahaan menyediakan layanan interfacing sebagai penghubung pemberi dan peminjam; pengisian data dan pengajuan hanya lewat aplikasi Android Pinjam Gampang di Google Play dengan verifikasi 3 langkah.",
+   "kutipan": "Perusahaan menyediakan layanan interfacing sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga mulai 0.1% hingga 0.3% per hari, ditambah biaya depan (E-KYC, tanda tangan digital, SMS, pengecekan kredit scoring); simulasi Rp5.000.000 tenor 60 hari: total bunga dan biaya Rp2.415.643.",
+   "kutipan": "Mulai dari 0.1% hingga 0.3% per hari...Biaya depan terdiri dari Biaya E-KYC, Digital Signature, SMS, dan Pengecheckan Kredit Scoring...Rp2.415.643",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Plafon hingga Rp9.000.000, tenor 60 hari.",
+   "kutipan": "Hingga Rp9.000.000...60Hari",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit/gagal bayar ditanggung sepenuhnya pemberi pinjaman; ada pengecekan kredit scoring di biaya depan; pembayaran hanya lewat Virtual Account atas nama peminjam.",
+   "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Pengguna memberi persetujuan sebelum penyelenggara mengakses dan mengelola data pribadi, dengan pemberitahuan tujuan, batasan, dan mekanisme.",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "The Prominence Office Tower, Lantai 1 Unit A&F, Jl. Jalur Sutera Barat No.15, Kel. Panunggangan Timur, Kec. Pinang, Kota Tangerang, Banten 15143.",
+   "kutipan": "Jl. Jalur Sutera Barat No.15",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Total akumulasi pinjaman sejak berdiri Rp1.694.484.781.496; akumulasi borrower 314.252; total akumulasi sepanjang tahun, outstanding, dan bulan berjalan Rp0 (halaman diakses 7 Des 2026).",
+   "kutipan": "Rp1.694.484.781.496...Jumlah Akumulasi Borrower...314.252",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Customer Service tel (021) 5091 9033, email cs@kreditplusteknologi.id, WhatsApp 0811 888 3147, Senin-Jumat 09:00-17:00 WIB.",
+   "kutipan": "Email: cs@kreditplusteknologi.id",
+   "url": "https://www.kreditplusteknologi.id/#/index",
+   "jenis_sumber": "",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Kredit Plus Teknologi, izin usaha KEP-16/D.05/2021 tanggal 2021-03-16",
+   "kutipan": "PT Kredit Plus Teknologi\n  \n  Pinjam Gampang\n  \n  KEP-16/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-03-16",
+   "kutipan": "PT Kredit Plus Teknologi\n  \n  Pinjam Gampang\n  \n  KEP-16/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "saluran": {
+   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"Pinjam Gampang\" dan situs http://www.kreditplusteknologi.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
+   "kutipan": "PT Kredit Plus Teknologi\n  \n  Pinjam Gampang\n  \n  KEP-16/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Kredit Plus Teknologi\n  \n  Pinjam Gampang\n  \n  KEP-16/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "PINJAM GAMPANG (kreditplusteknologi.id), status Terdaftar, terdaftar 29 Sep 2021",
+   "kutipan": "PINJAM GAMPANG | kreditplusteknologi.id | KREDIT PLUS TEKNOLOGI | Domestik | Terdaftar | 29 Sep 2021",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kredit Plus Teknologi)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [
+  "calon_pelanggan_awal",
+  "wilayah",
+  "rencana_sdm"
+ ],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S050_pt_kredit_plus_teknologi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S050__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S050_pt_kredit_plus_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__tambahan_1.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__tambahan_1__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050_pt_kredit_plus_teknologi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050_pt_kredit_plus_teknologi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S050_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S050_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S050_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S050_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S050_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S050_pt_kredit_plus_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S050__tambahan_1.txt"
+ ]
+}

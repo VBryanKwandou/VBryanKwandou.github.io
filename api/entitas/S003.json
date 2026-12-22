@@ -1,0 +1,408 @@
+{
+ "kode": "S003",
+ "kelompok": "120",
+ "label": "sukses",
+ "nama_pt": "PT Cicil Solusi Mitra Teknologi",
+ "aplikasi": "cicil",
+ "situs": "https://www.cicil.co.id",
+ "fakta": {
+  "saluran": {
+   "isi": "Pendekatan berbasis teknologi dan kemitraan strategis (rincian kanal tidak disebut).",
+   "kutipan": "pendekatan berbasis teknologi",
+   "url": "https://www.jawapos.com/finance/2510100297/langkah-transformasi-cicil-dorong-pertumbuhan-ekonomi-melalui-pendanaan-produktif",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_ac92338c.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_ac92338c.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_ac92338c__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Direktur: Edward Widjonarko, Ricky Jeremiah, Leslie Lim; Komisaris: Melisa Irene",
+   "kutipan": "Melisa menjabat sebagai Komisaris CICIL",
+   "url": "https://web.archive.org/web/20210118201853/https://www.cicil.co.id/about-us",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_88a079d7.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_88a079d7.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_88a079d7__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga atau biaya cicilan uang kuliah sekitar 0,1% per hari atau 3% per bulan (simulasi Bisnis: tagihan Rp7 juta, tenor 6 bulan, uang muka Rp1,4 juta, akumulasi biaya Rp667.030)",
+   "kutipan": "Dengan perincian tersebut bunganya mencapai 0,1% per hari dan 3% per bulannya.",
+   "url": "https://finansial.bisnis.com/read/20240129/563/1736263/simulasi-cicilan-pinjol-danacita-dan-cicil-untuk-bayar-ukt",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_7288ada4.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_7288ada4.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_7288ada4__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Jangka waktu pelunasan cicilan 1 sampai 24 bulan, sesuai anggaran mahasiswa (plafon belum ditemukan di sumber yang dibuka)",
+   "kutipan": "dengan jangka waktu pelunasan cicilan yang bisa diatur dari satu bulan hingga 24 bulan sesuai dengan budget mahasiswa",
+   "url": "https://keuangan.kontan.co.id/news/cicilcoid-memperluas-akses-pinjaman-untuk-mahasiswa-di-bali",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_97c7237d.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_97c7237d.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_97c7237d__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Indonesia (layanan untuk mahasiswa Indonesia)",
+   "kutipan": "CICIL - Akses Cicilan Ringan Untuk Mahasiswa Indonesia",
+   "url": "https://web.archive.org/web/20210118201853/https://www.cicil.co.id/about-us",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_88a079d7.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_88a079d7.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_88a079d7__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Analisis kredit memakai profil akademis mahasiswa dan beragam variabel lain",
+   "kutipan": "Kami menganalisa beragam variabel, termasuk profil akademis mahasiswa",
+   "url": "https://web.archive.org/web/20210118201853/https://www.cicil.co.id/about-us",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_88a079d7.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_88a079d7.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_88a079d7__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Pemanfaatan data pribadi pengguna hanya dengan persetujuan pengguna (ketentuan P2P)",
+   "kutipan": "mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+   "url": "https://web.archive.org/web/20210118200431/https://www.cicil.co.id/aboutus",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_65799de0.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_65799de0.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_65799de0__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Daring melalui cicil.co.id; kantor di Plaza Kuningan, Jakarta Selatan",
+   "kutipan": "Plaza Kuningan, Menara Selatan, lantai 10, Jl. H.R Rasuna Said, Karet Kuningan Setiabudi, Jakarta Selatan 12920",
+   "url": "https://web.archive.org/web/20210118200431/https://www.cicil.co.id/aboutus",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_65799de0.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_65799de0.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_65799de0__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Mahasiswa Indonesia",
+   "kutipan": "memberikan akses kemudahan pembiayaan bagi mahasiswa",
+   "url": "https://web.archive.org/web/20210118201853/https://www.cicil.co.id/about-us",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_88a079d7.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_88a079d7.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_88a079d7__teks.pdf"
+   ]
+  },
+  "deskripsi_singkat": {
+   "isi": "Situs CICIL: PT Cicil Solusi Mitra Teknologi adalah LPBBTI atau P2P lending (Pindar) yang memulai perjalanan pada 2016 melalui akses pendanaan kebutuhan pendidikan.",
+   "kutipan": "PT Cicil Solusi Mitra Teknologi (CICIL) merupakan perusahaan Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) atau Peer to Peer (P2P) Lending atau Pinjaman Daring (Pindar) yang memulai perjalanan pada tahun 2016",
+   "url": "https://www.cicil.co.id/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_02__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pemberi dana: investor institusi/retail; penerima dana: perusahaan (modal kerja) melalui rantai pasok (Supplier, Distributor, Reseller dari Anchor), menurut RIPLAY Nov 2024.",
+   "kutipan": "Pendanaan Modal Kerja bagi perusahaan melalui skema pembiayaan ... Merupakan pembiayaan yang diberikan kepada para Supplier, Distributor atau Reseller dari suatu Anchor",
+   "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/CICIL-RIPLAY.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_01__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Dua produk menurut RIPLAY (Nov 2024): Supply Chain Financing dan Ecosystem Financing.",
+   "kutipan": "Supply Chain Financing ... Ecosystem Financing",
+   "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/CICIL-RIPLAY.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_01__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya bagi pengguna menurut RIPLAY Nov 2024: biaya administrasi 0,5% per pencairan; platform fee 1%-1,5% per bulan; suku bunga 13%-18% per tahun (Supply Chain Financing).",
+   "kutipan": "Biaya administrasi 0.5% per-pencairan ... Platform fee 1% -1.5% per-bulan ... Suku Bunga 13% - 18% per-tahun",
+   "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/CICIL-RIPLAY.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_01__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Situs menyebut CICIL memulai perjalanan pada tahun 2016 (bukan tanggal akta pendirian).",
+   "kutipan": "yang memulai perjalanan pada tahun 2016 melalui pemberian akses pendanaan kebutuhan pendidikan yang terjangkau",
+   "url": "https://www.cicil.co.id/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_02__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Landmark Centre Tower A Lantai 7, Jl. Jend. Sudirman Kav 1, Kuningan, Setiabudi, Jakarta Selatan, DKI Jakarta 12910.",
+   "kutipan": "Landmark Centre Tower A. Lantai 7 Jl. Jend. Sudirman Kav 1 Kuningan, Setiabudi, Jakarta Selatan DKI Jakarta 12910",
+   "url": "https://www.cicil.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_01__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "CICIL Technologies Private Limited (Singapura) pemegang saham mayoritas; PT Cicil Teknologi Investasi pemegang saham lain (situs CICIL).",
+   "kutipan": "CICIL Technologies Private Limited berdomisili di Singapura merupakan Pemegang Saham Mayoritas dari PT Cicil Solusi Mitra Teknologi",
+   "url": "https://www.cicil.co.id/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_02.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_02__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal saham Rp90.511.300.000 per 30 Juni 2025 (laporan posisi keuangan APOLO OJK, cetak 27/08/2025).",
+   "kutipan": "1. Modal Saham 90.511.300.000",
+   "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/Laporan_Keuangan_30_Juni_2025_%28In-house%29.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_08__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Situs CICIL (tampilan saat diakses 2026-12-19): total dana tersalur Rp5,25 triliun; TKP lancar 94,6%; 1.309 jumlah pemberi dana; 62.343 jumlah penerima dana. Tanggal data tidak tercantum.",
+   "kutipan": "Rp5.25T Total Dana Tersalur ... 94.6% TKP Lancar ... 1,309 Jumlah Pemberi Dana",
+   "url": "https://www.cicil.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_01__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Implementasi ISO/IEC 27001:2022 Sistem Manajemen Keamanan Informasi (SMKI), menurut kebijakan privasi situs.",
+   "kutipan": "implementasi ISO/IEC 27001:2022 Sistem Manajemen Keamanan Informasi (SMKI)",
+   "url": "https://www.cicil.co.id/privacy-policy",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_09__teks.pdf"
+   ]
+  },
+  "keanggotaan_asosiasi": {
+   "isi": "Kebijakan privasi menyebut pelaporan data kredit ke FDC yang dikelola AFPI (asosiasi LPBBTI yang disetujui OJK); pernyataan ini bukan bukti keanggotaan langsung.",
+   "kutipan": "yang dikelola oleh Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI), asosiasi Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) yang disetujui oleh OJK",
+   "url": "https://www.cicil.co.id/privacy-policy",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_09.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_09.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_09__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Situs CICIL menampilkan bagian Mitra Kami dengan kategori Mitra Pendana BPR (nama mitra tidak tercantum dalam teks).",
+   "kutipan": "Mitra Kami Mitra Pendana BPR",
+   "url": "https://www.cicil.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_01__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Pengaduan diajukan ke tim Customer Care melalui halaman kontak; tiket dikirim ke email terdaftar penerima pembiayaan.",
+   "kutipan": "Penerima Pembiayaan dapat mengajukan pertanyaan dan atau keluhan pada tim Customer Care melalui halaman kontak kami",
+   "url": "https://www.cicil.co.id/complaint-procedure",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_06__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan audit tahun buku 31 Desember 2024: pendapatan bersih Rp20.496.307.859; laba tahun berjalan Rp10.863.250.194; jumlah aset Rp18.989.761.699; jumlah ekuitas bersih Rp14.940.165.231.",
+   "kutipan": "Untuk tahun yang berakhir pada tanggal 31 Desember 2024 ... PENDAPATAN – BERSIH 20.496.307.859 ... LABA (RUGI) TAHUN BERJALAN 10.863.250.194 ... JUMLAH ASET 18.989.761.699 ... JUMLAH EKUITAS – BERSIH 14.940.165.231",
+   "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/PT%20Cicil%20Solusi%20Mitra%20Teknologi%20-%2031%20Desember%202024%20-%20Completed-1-13.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_07.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_07__teks.pdf"
+   ]
+  },
+  "badan_hukum": {
+   "isi": "PT Cicil Solusi Mitra Teknologi, izin usaha KEP-20/D.05/2021 tanggal 2021-04-14",
+   "kutipan": "PT Cicil Solusi Mitra Teknologi\n  \n  cicil\n  \n  KEP-20/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "tanggal_izin_usaha": {
+   "isi": "2021-04-14",
+   "kutipan": "PT Cicil Solusi Mitra Teknologi\n  \n  cicil\n  \n  KEP-20/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "modal_disetor": {
+   "isi": "Paling sedikit Rp2,5 miliar saat mengajukan izin (syarat Pasal 4 ayat 3 POJK 77/POJK.01/2016; izin terbit sebelum POJK 10/POJK.05/2022). Angka modal aktual tidak tercantum di Direktori.",
+   "kutipan": "Penyelenggara wajib memiliki modal disetor ... paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada saat mengajukan permohonan perizinan.",
+   "url": "",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "jenis_pendanaan": {
+   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
+   "kutipan": "PT Cicil Solusi Mitra Teknologi\n  \n  cicil\n  \n  KEP-20/D.05/2021",
+   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": []
+  },
+  "pendaftaran_pse": {
+   "isi": "APLIKASI MOBILE CICIL CICILAN KHUSUS MAHASISWA (cicil.co.id), status Terdaftar, terdaftar 20 Jul 2022; WEBSITE CICIL.CO.ID (cicil.co.id), status Terdaftar, terdaftar 20 Jul 2022",
+   "kutipan": "APLIKASI MOBILE CICIL CICILAN KHUSUS MAHASISWA | cicil.co.id | CICIL SOLUSI MITRA TEKNOLOGI | Domestik | Terdaftar | 20 Jul 2022 | WEBSITE CICIL.CO.ID | cicil.co.id | CICIL SOLUSI MITRA TEKNOLOGI | Domestik | Terdaftar | 20 Jul 2022",
+   "url": "https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Cicil Solusi Mitra Teknologi)",
+   "jenis_sumber": "dokumen_resmi_pemerintah",
+   "bukti": []
+  }
+ },
+ "masih_kosong": [],
+ "berkas_terkait": [
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S003_pt_cicil_solusi_mitra_teknologi.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S003__about_us.txt",
+  "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S003__aboutus.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S003_pt_cicil_solusi_mitra_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__about_us.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__aboutus.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_02_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_03_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_04.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_04_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_05_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_06_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_07_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__live_pdf_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_65799de0.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_7288ada4.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_88a079d7.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_97c7237d.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_ac92338c.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_b4053160.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S003__p2_uji_b4053160_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__about_us.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__about_us__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__aboutus.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__aboutus__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_01.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_02.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_03.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_04.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_05.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_06.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_07.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_08.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_09.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_09__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_02_ocr.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_02_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_03_ocr.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_03_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_04_ocr.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_04_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_05_ocr.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_05_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_06_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_06_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_07_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_07_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__live_pdf_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_65799de0.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_65799de0__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_7288ada4.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_7288ada4__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_88a079d7.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_88a079d7__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_97c7237d.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_97c7237d__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_ac92338c.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_ac92338c__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_b4053160__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_b4053160_ocr__asli.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S003/S003__p2_uji_b4053160_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S003/live_01_CICIL-RIPLAY.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S003/live_02_PT_CICIL_SOLUSI_MITRA_TEKNOLOGI_-_31_Desember_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S003/live_03_PT_CICIL_SOLUSI_MITRA_TEKNOLOGI_-_31_Desember_2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S003/live_04_PT_CICIL_SOLUSI_MITRA_TEKNOLOGI_-_31_Desember_2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S003/live_05_PT_CICIL_SOLUSI_MITRA_TEKNOLOGI_-_31_Desember_2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S003/live_06_PT_Cicil_Solusi_Mitra_Teknologi_-_Review_30_Juni_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S003/live_07_PT_Cicil_Solusi_Mitra_Teknologi_-_31_Desember_2024_-_Completed-1-13.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S003/live_08_Laporan_Keuangan_30_Juni_2025__In-house_.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S003_pse.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S003_pse.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S003_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S003_beranda.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S003_live_01.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S003_live_02.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S003_live_03.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S003_live_04.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S003_live_05.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S003_live_06.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S003_pt_cicil_solusi_mitra_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S003__about_us.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S003__aboutus.txt"
+ ]
+}
