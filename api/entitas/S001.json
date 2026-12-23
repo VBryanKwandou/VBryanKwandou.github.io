@@ -94,6 +94,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664__teks.pdf"
    ]
   },
+  "direksi_komisaris": {
+   "isi": "Halaman Profil Direksi dan Komisaris situs resmi cashcepat.id/director (tanpa tanggal data): INDRA JOSEPHA dengan keterangan 'KOMISARIS DAN PEMEGANG SAHAM', ARIBOWO 'DIREKSI', MAOLANA HAKIM 'DIREKSI', LILI DARMAWAN 'PEMEGANG SAHAM'.",
+   "kutipan": "INDRA JOSEPHA KOMISARIS DAN PEMEGANG SAHAM ... ARIBOWO DIREKSI ... MAOLANA HAKIM DIREKSI",
+   "url": "https://cashcepat.id/director",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_direksi_komisaris_tab.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_direksi_komisaris_tab.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_direksi_komisaris_tab__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "PT Artha Permata Makmur (CASHCEPAT) adalah badan hukum yang didirikan berdasarkan hukum Republik Indonesia dan diawasi OJK.",
    "kutipan": "PT Artha Permata Makmur (CASHCEPAT) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia",
@@ -293,6 +304,10 @@
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__privacypolicy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S001_pt_artha_permata_makmur.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_direksi_komisaris_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_faq_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_hubungi_kami_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_produk_tab2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_03d1c4e8.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_127c3e72.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_906d2f8c.txt",
@@ -303,6 +318,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__privacypolicy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_direksi_komisaris_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_direksi_komisaris_tab__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_03d1c4e8.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_03d1c4e8__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_127c3e72.pdf",
@@ -326,6 +343,21 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S001_live_01.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S001_pt_artha_permata_makmur.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__page_privacypolicy_html.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__privacypolicy.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__privacypolicy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_direksi_komisaris_tab.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_direksi_komisaris_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_faq_tab.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_faq_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_hubungi_kami_tab.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_hubungi_kami_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_produk_tab2.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_produk_tab2__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_produk_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_tentang_kami_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_127c3e72.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_906d2f8c.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_9ab2a88d.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_b710ca9c.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_d1636664.html"
  ]
 }

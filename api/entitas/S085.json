@@ -16,6 +16,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__p2_wb_20251214_lk_2024__teks.pdf"
    ]
   },
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Kami Danamerdeka (danamerdeka.co.id/about, diunduh 2026-12-22) mencantumkan Djoni Gunawan sebagai Komisaris Utama dan Prionald Kornelius Effendi sebagai Direktur Utama.",
+   "kutipan": "KOMISARIS UTAMA Djoni Gunawan ... DIREKTUR UTAMA Prionald Kornelius Effendi",
+   "url": "https://danamerdeka.co.id/about",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__p2_about_tab.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__p2_about_tab.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__p2_about_tab__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Halaman Tentang Kami Danamerdeka (danamerdeka.co.id/about, diunduh 2026-12-22) mencantumkan pemegang saham PT. Matra Jaya Mas dan PT. Matra Sumber Harapan.",
+   "kutipan": "PT. Matra Jaya Mas ... PT. Matra Sumber Harapan",
+   "url": "https://danamerdeka.co.id/about",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__p2_about_tab.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__p2_about_tab.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__p2_about_tab__teks.pdf"
+   ]
+  },
   "pendapatan": {
    "isi": "Pendapatan neto tahun 2023 sebesar Rp22.102.301, dibandingkan Rp2.507.498.899 untuk 2022 (disajikan kembali), menurut laporan keuangan 2023 (hasil OCR PDF resmi). Sumber pendapatan tidak dirinci.",
    "kutipan": "Pendapatan neto 22.102.301",
@@ -267,6 +289,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S085_pt_intekno_raya.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__about_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__p2_about_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__p2_wb_20251214_lk_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__r3_dok_lk_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__r3_dok_lk_1_ocr.txt",
@@ -276,6 +299,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__about_html__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__p2_about_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__p2_about_tab__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__p2_wb_20251214_lk_2024__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__r3_dok_lk_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__r3_dok_lk_1_ocr__asli.pdf",
@@ -293,6 +318,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S085_beranda.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S085_live_01.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S085_pt_intekno_raya.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S085__about_html.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S085__about_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S085/S085__p2_about_tab.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S085/S085__p2_about_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S085/S085__p2_wb_20251214_lk_2024.pdf"
  ]
 }

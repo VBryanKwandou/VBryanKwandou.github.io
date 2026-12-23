@@ -6,6 +6,37 @@
  "aplikasi": "Gradana",
  "situs": "gradana.co.id",
  "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Manajemen dan Komisaris situs resmi gradana.co.id (board-of-management, tanpa tanggal data): William Susilo (Direktur), Freenyan Liwang (Komisaris).",
+   "kutipan": "WILLIAM SUSILO Direktur ... FREENYAN LIWANG Komisaris",
+   "url": "https://www.gradana.co.id/board-of-management",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_board_of_management.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_board_of_management.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_board_of_management__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan publikasi tahun buku 2025 (angka disarikan dari laporan audit, opini wajar tanpa pengecualian): jumlah aset Rp14.491.091.176, pendapatan Rp2.660.428.329, rugi komprehensif tahun berjalan Rp(1.447.974.761).",
+   "kutipan": "Angka disarikan dari laporan keuangan yang telah diaudit untuk tahun yang berakhir 31 Desember 2025 ... Jumlah aset 14.491.091.176 ... Pendapatan 2.660.428.329 ... Rugi komprehensif tahun berjalan (1.447.974.761)",
+   "url": "https://gradana-prod.oss-ap-southeast-5.aliyuncs.com/prod/lapkeu/Laporan%20Keuangan%20Publikasi%20PT%20Gradana%202025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_lk_publikasi_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_lk_publikasi_2025__teks.pdf"
+   ]
+  },
+  "laporan_keuangan_2024": {
+   "isi": "Laporan keuangan publikasi tahun buku 2024 (angka disarikan dari laporan audit, opini wajar tanpa pengecualian): jumlah aset Rp10.469.221.446, pendapatan Rp4.579.402.488, rugi komprehensif tahun berjalan Rp(255.231.517).",
+   "kutipan": "Angka disarikan dari laporan keuangan yang telah diaudit untuk tahun yang berakhir 31 Desember 2024 ... Jumlah aset 10.469.221.446 ... Pendapatan 4.579.402.488 ... Rugi komprehensif tahun berjalan (255.231.517)",
+   "url": "https://gradana-prod.oss-ap-southeast-5.aliyuncs.com/prod/lapkeu/Laporan%20Keuangan%20Publikasi%20PT%20Gradana%202024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_lk_publikasi_2024.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_lk_publikasi_2024__teks.pdf"
+   ]
+  },
   "tkb90": {
    "isi": "TKB90 Gradana tercantum 95,87% pada halaman beranda.",
    "kutipan": "TKB90 95.87% TKB90: 95.87%",
@@ -231,8 +262,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_03.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_04.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_faq.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_syarat.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_board_of_management.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_lk_publikasi_2024.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_lk_publikasi_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_tentang_kami.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01__teks.pdf",
@@ -242,6 +274,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_03__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_04__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_board_of_management.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_board_of_management__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_lk_publikasi_2024__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_lk_publikasi_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011_pt_gradana_teknoruci_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011_pt_gradana_teknoruci_indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S011_pse.pdf",
@@ -252,6 +288,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S011_live_02.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S011_live_03.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S011_live_04.png",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S011_pt_gradana_teknoruci_indonesia.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S011_pt_gradana_teknoruci_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__p2_board_of_management__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__p2_lk_publikasi_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__p2_lk_publikasi_2025.pdf"
  ]
 }

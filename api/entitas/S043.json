@@ -7,7 +7,7 @@
  "situs": "https://klika2c.co.id",
  "fakta": {
   "direksi_komisaris": {
-   "isi": "Dewan Komisaris dan Direksi menurut halaman Tentang Kami KlikA2C (diakses 2026-12-19): R. Ananda Hamid (Commisioner), Yogi Romadhan (Business Director), Angela Oetama (Operational Director).",
+   "isi": "Halaman Tentang Kami KlikA2C (diakses 2026-12-19) menyebut R. Ananda Hamid (Commisioner), Yogi Romadhan (Business Director), dan Angela Oetama (Operational Director).",
    "kutipan": "Dewan Komisaris & Direksi R. Ananda Hamid Commisioner Yogi Romadhan Business Director Angela Oetama Operational Director",
    "url": "https://klika2c.co.id/tentang-kami",
    "jenis_sumber": "situs_resmi",
@@ -15,6 +15,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami.txt",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami.pdf",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "RIPLAY Umum KlikA2C (diakses 2026-12-22) mencantumkan limit pinjaman Rp 50.000.000 sampai Rp 2.000.000.000 dengan tenor 60 hari sampai 90 hari untuk Invoice Financing, dan tenor 30 hari sampai 90 hari untuk Showroom Financing.",
+   "kutipan": "Limit Pinjaman Rp 50.000.000 – Rp 2.000.000.000 Tenor 60 hari – 90 hari ... Limit Pinjaman Rp 50.000.000 – Rp 2.000.000.000 Tenor 30 hari – 90 hari",
+   "url": "https://klika2c.co.id/landing-assets/documents/RIPLAY.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_riplay__teks.pdf"
    ]
   },
   "biaya": {
@@ -226,8 +236,7 @@
   }
  },
  "masih_kosong": [
-  "wilayah",
-  "tenor_dan_plafon"
+  "wilayah"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S043_pt_aman_cermat_cepat.txt",
@@ -240,6 +249,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__live_03.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_laporan_keuangan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_riplay.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__tambahan_2.txt",
@@ -252,6 +262,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__live_03__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_privasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_riplay__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__tambahan_1.pdf",
@@ -270,6 +281,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S043_pt_aman_cermat_cepat.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S043__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S043__tambahan_2.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S043__tambahan_3.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S043__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_laporan_keuangan.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_privasi.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_riplay.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_tentang_kami.html"
  ]
 }

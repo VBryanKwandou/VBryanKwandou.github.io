@@ -6,6 +6,17 @@
  "aplikasi": "AdaPundi",
  "situs": "www.adapundi.com",
  "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Adapundi (adapundi.com/about, diunduh 2026-12-22) mencantumkan Achmad Indrawan sebagai Direktur Utama, Minerva Agustiani sebagai Direktur Operasional, dan Nova Novianti sebagai Komisaris PT Info Tekno Siaga.",
+   "kutipan": "Achmad Indrawan Direktur Utama PT Info Tekno Siaga ... Minerva Agustiani Direktur Operasional PT Info Tekno Siaga ... Nova Novianti Komisaris PT Info Tekno Siaga",
+   "url": "https://www.adapundi.com/about/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S020__p2_about_tab.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S020/S020__p2_about_tab.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S020/S020__p2_about_tab__teks.pdf"
+   ]
+  },
   "kontak_pengaduan": {
    "isi": "Kantor Pengaduan Adapundi berada di Jl. Letjen Suprapto No. 3, Kelurahan Cempaka Putih Barat, Jakarta Pusat 10520 (halaman beranda).",
    "kutipan": "Kantor Pengaduan Jl. Letjen Suprapto No. 3, RT.004/RW.001, Kel. Cempaka Putih Barat, Kec. Cempaka Putih, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10520",
@@ -345,6 +356,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S020__live_pdf_05_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S020__live_pdf_06.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S020__live_pdf_07.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S020__p2_about_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S020__p2_wb_20191019_aboutus.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S020__r3_dok_lk_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S020__r3_dok_lk_1_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S020__r3_dok_lk_2.txt",
@@ -399,6 +412,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S020/S020__live_pdf_05_ocr__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S020/S020__live_pdf_06__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S020/S020__live_pdf_07__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S020/S020__p2_about_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S020/S020__p2_about_tab__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S020/S020__r3_dok_lk_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S020/S020__r3_dok_lk_1_ocr__asli.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S020/S020__r3_dok_lk_1_ocr__teks.pdf",
@@ -433,6 +448,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S020__blog_cara_memilih_pinjaman_modal_ktp.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S020__blog_kontak_resmi_layanan_customer_service_adapund.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S020__blog_persyaratan_pinjaman_online.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S020__blog_pinjaman_produktif.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S020__blog_pinjaman_produktif.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S020/S020__p2_about_tab.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S020/S020__p2_about_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S020/S020__p2_wb_20191019_aboutus.html"
  ]
 }

@@ -50,6 +50,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G007/G007__p2_uji_be0f38a0__teks.pdf"
    ]
   },
+  "riwayat_perusahaan_lengkap": {
+   "isi": "Pengumuman OJK (halaman resmi ojk.go.id, diunduh 22 Des 2026) menyatakan izin usaha PT Ringan Teknologi Indonesia dicabut melalui KEP-17/D.06/2025 tanggal 24 April 2025, dan perusahaan dilarang melakukan kegiatan usaha LPBBTI.",
+   "kutipan": "Otoritas Jasa Keuangan melalui Keputusan Anggota Dewan Komisioner Otoritas Jasa Keuangan nomor KEP-17/D.06/2025 tanggal 24 April 2025 telah mencabut izin usaha",
+   "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/OJK-Cabut-Izin-Usaha-Penyelenggara-LPBBTI-PT-Ringan-Teknologi-Indonesia.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G007__p2_r3_ojk_pages.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G007/G007__p2_r3_ojk_pages.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G007/G007__p2_r3_ojk_pages__teks.pdf"
+   ]
+  },
   "segmen": {
    "isi": "Segmen konsumtif (pinjaman tunai tanpa agunan) sebagai lini utama; sempat berniat merambah segmen produktif UMKM lewat RinganKTA (diumumkan September 2021, menurut media).",
    "kutipan": "RINGAN juga sempat menyatakan ambisi merambah segmen pembiayaan produktif untuk UMKM ... lini bisnis pinjaman konsumtifnya yang selama ini menjadi andalan",
@@ -262,6 +273,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G007__p2_uji_be0f38a0.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G007__p2_uji_f03e8d9e.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G007/G007__p2_ojk_peng22_cabut__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G007/G007__p2_r3_ojk_pages.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G007/G007__p2_r3_ojk_pages__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G007/G007__p2_uji_be0f38a0.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G007/G007__p2_uji_be0f38a0__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G007/G007__p2_uji_f03e8d9e.pdf",
@@ -271,6 +284,12 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G007_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G007_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G007_pse.png",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G007_pt_ringan_teknologi_indonesia.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G007_pt_ringan_teknologi_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G007/G007__p2_ojk_peng22_cabut.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G007/G007__p2_r2_home.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G007/G007__p2_r2_tentang.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G007/G007__p2_r3_ojk_pages.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G007/G007__p2_uji_be0f38a0.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G007/G007__p2_uji_f03e8d9e.html"
  ]
 }

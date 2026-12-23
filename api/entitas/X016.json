@@ -6,6 +6,17 @@
  "aplikasi": "",
  "situs": "",
  "fakta": {
+  "tahun_berdiri": {
+   "isi": "Profil Preqin (direktori pihak ketiga, bukan dokumen resmi) mencantumkan Established 2017 dan lokasi Jakarta untuk PT Digital Synergy Technology.",
+   "kutipan": "Established 2017",
+   "url": "https://www.preqin.com/data/profile/asset/pt-digital-synergy-technology/300883",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X016__p2_preqin.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_preqin.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_preqin__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "Pada daftar OJK tercantum nama pinjol Rupiah Plus yang dikelola PT Digital Synergy Technology. Tidak ada penjelasan layanan pada sumber tersimpan.",
    "kutipan": "Nama pinjol Rupiah Plus Perusahaan PT Digital Synergy Technology",
@@ -76,8 +87,15 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_ch_profil__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_newall_ojk.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_newall_ojk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_preqin.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_preqin__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X016_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X016_pse.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X016_pse.png"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X016_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X016/X016__p2_ch_profil.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X016/X016__p2_infobelpro.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X016/X016__p2_newall_ojk.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X016/X016__p2_preqin.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X016/X016__p2_sini.html"
  ]
 }

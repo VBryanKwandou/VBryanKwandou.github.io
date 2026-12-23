@@ -6,6 +6,17 @@
  "aplikasi": "bsalam",
  "situs": "www.bsalam.id",
  "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Kami arsip situs bsalam.id 12 November 2019: Muhamad Idrus (Komisaris); Tri Israharjo Santoso (Direktur Utama); Sofyan Islamie (Direktur Bisnis); Budi Prasetyo (Direktur Operasional dan Keuangan).",
+   "kutipan": "Muhamad Idrus Komisaris ... Tri Israharjo Santoso Direktur Utama ... Sofyan Islamie Direktur Bisnis ... Budi Prasetyo Direktur Operasional dan Keuangan",
+   "url": "https://web.archive.org/web/20191112070005/https://www.bsalam.id/about-us",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G019__p2_wb_20191112_wb_about_us.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__p2_wb_20191112_wb_about_us.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__p2_wb_20191112_wb_about_us__teks.pdf"
+   ]
+  },
   "biaya": {
    "isi": "FAQ arsip 12 November 2019: biaya layanan 2,5% dari limit pembiayaan untuk penerima pembiayaan; tidak ada biaya untuk pemberi pembiayaan.",
    "kutipan": "Bsalam mengenakan biaya layanan kepada Penerima Pembiayaan sebesar 2,5% dari limit pembiayaan yang diterimanya. ... Bsalam saat ini tidak megenakan biaya apapun kepada Pemberi Pembiayaan.",
@@ -241,6 +252,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G019__contact_us.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G019__faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G019__how_it_works.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G019__p2_wb_20191112_wb_about_us.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G019__privacy_policy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G019__terms.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__contact_us.pdf",
@@ -249,6 +261,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__faq__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__how_it_works.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__how_it_works__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__p2_wb_20191112_wb_about_us.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__p2_wb_20191112_wb_about_us__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__privacy_policy.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__privacy_policy__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__terms.pdf",
@@ -262,6 +276,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G019__faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G019__how_it_works.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G019__privacy_policy.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G019__terms.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G019__terms.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G019/G019__p2_wb_20191112_wb_about_us.html"
  ]
 }

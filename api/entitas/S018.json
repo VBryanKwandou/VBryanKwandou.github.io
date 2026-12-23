@@ -7,14 +7,13 @@
  "situs": "www.edufund.co.id",
  "fakta": {
   "tahun_berdiri": {
-   "isi": "Menurut halaman Tentang Kami, Edufund dibangun dari ide yang dikemukakan pada tahun 2018.",
-   "kutipan": "Edufund dibangun dari sebuah ide yang dikemukakan oleh Ir. Budi Wong Setiawan dan direktur lainnya pada tahun 2018.",
-   "url": "https://www.edufund.co.id/about-us",
-   "jenis_sumber": "situs_resmi",
+   "isi": "Menurut catatan 1 LK audited 2024, PT Fintech Bina Bangsa didirikan pada 22 Maret 2018 (akta pendirian).",
+   "kutipan": "berdasarkan Akta No.06 tanggal 22 Maret 2018 dari",
+   "url": "https://edustorage.oss-ap-southeast-5.aliyuncs.com/finance-report/report-audited-2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
    "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__live_03.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__live_03.pdf",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__live_03__teks.pdf"
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__p2_r6_lk_audited_2024.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__p2_r6_lk_audited_2024__teks.pdf"
    ]
   },
   "direksi_komisaris": {
@@ -26,6 +25,46 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__live_03.txt",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__live_03.pdf",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__live_03__teks.pdf"
+   ]
+  },
+  "akta_pendirian": {
+   "isi": "PT Fintech Bina Bangsa didirikan berdasarkan Akta No.06 tanggal 22 Maret 2018 dari Notaris Muliani Santoso SH., di Jakarta; disahkan dengan SK AHU-0016386.AH.01.01.Tahun 2012 tanggal 27 Maret 2018 (catatan 1, LK audited 31 Desember 2024).",
+   "kutipan": "berdasarkan Akta No.06 tanggal 22 Maret 2018 dari ... Muliani Santoso SH., Notaris di Jakarta ... 0016386.AH.01.01.Tahun 2012 tanggal 27 Maret 2018.",
+   "url": "https://edustorage.oss-ap-southeast-5.aliyuncs.com/finance-report/report-audited-2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__p2_r6_lk_audited_2024.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__p2_r6_lk_audited_2024__teks.pdf"
+   ]
+  },
+  "direksi_komisaris_2": {
+   "isi": "Susunan direksi dan dewan komisaris per 31 Desember 2024 menurut LK audited: Tn. Aries (Direktur Utama), Ny. Cindy Permatasari (Direktur), Tn. Freddy Soejandy (Komisaris).",
+   "kutipan": "Tn. Freddy Soejandy ... Ny. Cindy Permatasari",
+   "url": "https://edustorage.oss-ap-southeast-5.aliyuncs.com/finance-report/report-audited-2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__p2_r6_lk_audited_2024.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__p2_r6_lk_audited_2024__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Akta No. 03 tanggal 2 September 2024 menetapkan modal ditempatkan dan modal disetor menjadi Rp47.000.000.000 (catatan 14 LK audited 31 Desember 2024).",
+   "kutipan": "menjadi sebesar Rp.47.000.000.000,-",
+   "url": "https://edustorage.oss-ap-southeast-5.aliyuncs.com/finance-report/report-audited-2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__p2_r6_lk_audited_2024.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__p2_r6_lk_audited_2024__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "LK audited tahun buku 31 Desember 2024 PT Fintech Bina Bangsa: laba (rugi) tahun berjalan (8.022.780.860) rupiah; (angka pendapatan tidak dikutip di sini).",
+   "kutipan": "LABA (RUGI) TAHUN BERJALAN ... (8.022.780.860)",
+   "url": "https://edustorage.oss-ap-southeast-5.aliyuncs.com/finance-report/report-audited-2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__p2_r6_lk_audited_2024.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__p2_r6_lk_audited_2024__teks.pdf"
    ]
   },
   "biaya": {
@@ -304,6 +343,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__live_06.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__live_07.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__live_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S018__p2_r6_lk_audited_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__about_team.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__about_team__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__blog_faq_produk_edufund.pdf",
@@ -324,6 +364,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__live_07__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__live_08.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018__p2_r6_lk_audited_2024__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018_pt_fintech_bina_bangsa.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S018/S018_pt_fintech_bina_bangsa__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S018_pse.pdf",
@@ -338,6 +379,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S018_live_06.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S018_pt_fintech_bina_bangsa.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S018__about_team.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S018__blog_faq_produk_edufund.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S018__blog_faq_produk_edufund.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S018/S018__p2_r6_lk_audited_2024.pdf"
  ]
 }

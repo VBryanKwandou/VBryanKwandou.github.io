@@ -6,6 +6,17 @@
  "aplikasi": "Finmas",
  "situs": "www.finmas.co.id",
  "fakta": {
+  "kontak_pengaduan": {
+   "isi": "Arsip halaman Hubungi Kami finmas.co.id 25 Mei 2019: telepon 021 - 278 996 66 dan email cs@finmas.co.id, kantor di Jakarta Pusat.",
+   "kutipan": "021 - 278 996 66 ... cs@finmas.co.id",
+   "url": "https://web.archive.org/web/20190525042102/https://www.finmas.co.id/hubungi-kami",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__p2_wb_20190525_wb_hubungi_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__p2_wb_20190525_wb_hubungi_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__p2_wb_20190525_wb_hubungi_kami__teks.pdf"
+   ]
+  },
   "akta_pendirian": {
    "isi": "Didirikan berdasarkan Akta Notaris No. 25 tanggal 21 Agustus 2017 oleh notaris Lanawaty Darmadi di Jakarta; disetujui Menteri Hukum dan HAM dengan SK AHU-0036209.AH.01.01. Tahun 2017 tanggal 22 Agustus 2017 (sumber: catatan atas laporan keuangan per 31 Desember 2020).",
    "kutipan": "didirikan berdasarkan Akta Notaris No. 25 tanggal 21 Agustus 2017 oleh Lanawaty Darmadi ... AHU-0036209.AH.01.01.",
@@ -223,6 +234,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__live_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__p2_tentang_kami_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__p2_wb_20190525_wb_hubungi_kami.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__r3_dok_lk_1.txt",
@@ -235,6 +248,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__live_02__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__live_03.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__live_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__p2_wb_20190525_wb_hubungi_kami.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__p2_wb_20190525_wb_hubungi_kami__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.pdf",
@@ -253,6 +268,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S071_pt_oriente_mas_sejahtera.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S071__kata_kata_tentang_kerjasama_tim_teamwork.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S071/S071__p2_tentang_kami_tab.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S071/S071__p2_tentang_kami_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S071/S071__p2_wb_20190525_wb_hubungi_kami.html"
  ]
 }

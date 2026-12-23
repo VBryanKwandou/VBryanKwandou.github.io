@@ -6,6 +6,17 @@
  "aplikasi": "Ivoji",
  "situs": "www.ivoji.id",
  "fakta": {
+  "tahun_berdiri_lengkap": {
+   "isi": "PT Finansia Aira Teknologi resmi berdiri pada tanggal 29 Januari 2019 (halaman Tentang Perusahaan situs IVOJI, diakses 2026-12-22).",
+   "kutipan": "PT Finansia Aira Teknologi resmi berdiri pada tanggal 29 Januari 2019",
+   "url": "https://www.ivoji.id/perusahaan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S016__p2_tab_perusahaan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S016/S016__p2_tab_perusahaan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S016/S016__p2_tab_perusahaan__teks.pdf"
+   ]
+  },
   "laporan_keuangan": {
    "isi": "Laporan Keuangan 2025 (posisi per 31 Desember 2025, PT Finansia Aira Teknologi, dalam rupiah): pendapatan 7,153,378,681; laba bersih tahun berjalan 2,222,355,976; jumlah aset 14,370,232,021; jumlah liabilitas 203,752,025; jumlah ekuitas 14,166,479,996; opini audit 2025 'Wajar Dengan Pengecualian'.",
    "kutipan": "Pendapatan 7,153,378,681 ... Laba Bersih Tahun Berjalan 2,222,355,976 ... Jumlah Aset 14,370,232,021 ... Opini Audit 2025 : Wajar Dengan Pengecualian",
@@ -275,6 +286,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S016__live_pdf_04.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S016__live_pdf_05.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S016__live_pdf_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S016__p2_tab_perusahaan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S016__p2_wb_20200812_tentang_perusahaan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S016__pinjaman.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S016__produk_pinjaman_html.txt",
@@ -305,6 +317,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S016/S016__live_pdf_04__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S016/S016__live_pdf_05__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S016/S016__live_pdf_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S016/S016__p2_tab_perusahaan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S016/S016__p2_tab_perusahaan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S016/S016__pinjaman.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S016/S016__pinjaman__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S016/S016__produk_pinjaman_html.pdf",
@@ -342,6 +356,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S016__pinjaman.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S016__produk_pinjaman_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S016__services_faq.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S016__syarat_dan_ketentuan_html.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S016__syarat_dan_ketentuan_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S016/S016__p2_tab_perusahaan.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S016/S016__p2_tab_perusahaan__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S016/S016__p2_wb_20200812_tentang_perusahaan.html"
  ]
 }

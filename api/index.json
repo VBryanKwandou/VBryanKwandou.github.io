@@ -1,40 +1,40 @@
 {
  "judul": "Arsip data penelitian LPBBTI (cadangan statis)",
- "dibangun": "2026-12-22 22:41 WITA",
- "commit_sumber": "00689278a154cf2dff662c164eb0da272c45b7d7",
- "tanggal_commit_sumber": "2026-12-22T22:10:51+08:00",
+ "dibangun": "2026-12-23 12:42 WITA",
+ "commit_sumber": "d244f3c1d99392e8db3b0bb63d163f93df4c73ca",
+ "tanggal_commit_sumber": "2026-12-23T12:31:50+08:00",
  "repo_sumber": "VBryanKwandou/referensi-usulan-ta-2361021 (privat)",
- "jumlah_berkas": 10614,
- "jumlah_bita": 2893973593,
- "jumlah_pdf": 4411,
+ "jumlah_berkas": 11294,
+ "jumlah_bita": 3127550653,
+ "jumlah_pdf": 4556,
  "situs": [
   {
    "id": 0,
    "repo": "VBryanKwandou/VBryanKwandou.github.io",
    "pages": "https://vbryankwandou.github.io/",
-   "berkas": 5244,
-   "bita": 880800504
+   "berkas": 5271,
+   "bita": 880789565
   },
   {
    "id": 1,
    "repo": "VBryanKwandou/arsip-data-ojk-1",
    "pages": "https://vbryankwandou.github.io/arsip-data-ojk-1/",
-   "berkas": 2334,
-   "bita": 922733877
+   "berkas": 2281,
+   "bita": 922738405
   },
   {
    "id": 2,
    "repo": "VBryanKwandou/arsip-data-ojk-2",
    "pages": "https://vbryankwandou.github.io/arsip-data-ojk-2/",
-   "berkas": 2516,
-   "bita": 901926926
+   "berkas": 2577,
+   "bita": 922739965
   },
   {
    "id": 3,
    "repo": "VBryanKwandou/arsip-data-ojk-3",
    "pages": "https://vbryankwandou.github.io/arsip-data-ojk-3/",
-   "berkas": 520,
-   "bita": 188512286
+   "berkas": 1165,
+   "bita": 401282718
   }
  ],
  "kategori": [
@@ -53,20 +53,20 @@
   {
    "id": "03_profil_hasil_gabung",
    "berkas": 8,
-   "bita": 5053265,
+   "bita": 5106554,
    "pdf": 0
   },
   {
    "id": "04_sumber_halaman_teks",
-   "berkas": 1937,
-   "bita": 27855257,
+   "berkas": 1994,
+   "bita": 28300846,
    "pdf": 0
   },
   {
    "id": "05_bukti_pdf",
-   "berkas": 3475,
-   "bita": 890248893,
-   "pdf": 3469
+   "berkas": 3519,
+   "bita": 896891695,
+   "pdf": 3513
   },
   {
    "id": "06_dokumen_resmi_pdf",
@@ -76,8 +76,8 @@
   },
   {
    "id": "07_ojk_go_id",
-   "berkas": 404,
-   "bita": 65311030,
+   "berkas": 405,
+   "bita": 65711375,
    "pdf": 112
   },
   {
@@ -94,32 +94,32 @@
   },
   {
    "id": "10_arsip_situs_wayback",
-   "berkas": 313,
-   "bita": 15963721,
+   "berkas": 314,
+   "bita": 20977812,
    "pdf": 0
   },
   {
    "id": "11_isian_agen_mentah_per_batch",
    "berkas": 50,
-   "bita": 3157700,
+   "bita": 3218363,
    "pdf": 0
   },
   {
    "id": "12_tugas_dan_instruksi_agen",
    "berkas": 47,
-   "bita": 2602109,
+   "bita": 3276378,
    "pdf": 0
   },
   {
    "id": "13_log_perayapan_dan_pencarian",
-   "berkas": 56,
-   "bita": 1417065,
+   "berkas": 60,
+   "bita": 1428266,
    "pdf": 0
   },
   {
    "id": "14_skrip",
-   "berkas": 67,
-   "bita": 349537,
+   "berkas": 70,
+   "bita": 382517,
    "pdf": 0
   },
   {
@@ -130,9 +130,21 @@
   },
   {
    "id": "16_data_uji_18_entitas",
-   "berkas": 1364,
-   "bita": 112546037,
+   "berkas": 1366,
+   "bita": 117966214,
    "pdf": 112
+  },
+  {
+   "id": "18_bahan_mentah_asli_html_pdf",
+   "berkas": 562,
+   "bita": 209255232,
+   "pdf": 101
+  },
+  {
+   "id": "19_unduhan_manual_browser_fisik",
+   "berkas": 4,
+   "bita": 56080,
+   "pdf": 0
   },
   {
    "id": "aturan-bi-uu-dan-ojk-sebelum-2015",
@@ -148,26 +160,26 @@
   },
   {
    "id": "bukti-entitas-uji",
-   "berkas": 64,
-   "bita": 14098878,
+   "berkas": 65,
+   "bita": 14499223,
    "pdf": 20
   },
   {
    "id": "daftar-induk-lpbbti",
-   "berkas": 916,
-   "bita": 71078673,
+   "berkas": 917,
+   "bita": 76092764,
    "pdf": 61
   },
   {
    "id": "data mentah (berkas induk)",
    "berkas": 1,
-   "bita": 1249039,
+   "bita": 1343670,
    "pdf": 0
   },
   {
    "id": "data-ojk (berkas induk)",
    "berkas": 15,
-   "bita": 7093716,
+   "bita": 7094382,
    "pdf": 2
   },
   {
@@ -185,7 +197,7 @@
   {
    "id": "uji-buta-tersensor",
    "berkas": 193,
-   "bita": 465080,
+   "bita": 465689,
    "pdf": 0
   }
  ],
@@ -197,10 +209,6 @@
   {
    "jalur": ".gitignore",
    "alasan": "konfigurasi git"
-  },
-  {
-   "jalur": "data-ojk/bukti-entitas-uji/02_pengumuman_pencabutan_izin_ojk/html_asli/investree.html",
-   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
   {
    "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_assetku_mitra_bangsa.html",
@@ -231,15 +239,7 @@
    "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
   {
-   "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_qazwa_mitra_hasanah.html",
-   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
-  },
-  {
    "jalur": "data-ojk/daftar-induk-lpbbti/02_arsip_situs_wayback/pt_tani_fund_madani_indonesia.html",
-   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
-  },
-  {
-   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/07_ojk_go_id/pengumuman_pencabutan_izin/html_asli/investree.html",
    "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
   {
@@ -271,15 +271,7 @@
    "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
   {
-   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_qazwa_mitra_hasanah.html",
-   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
-  },
-  {
    "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/10_arsip_situs_wayback/pt_tani_fund_madani_indonesia.html",
-   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
-  },
-  {
-   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/bukti_resmi_ojk_6des2026/02_pengumuman_pencabutan_izin_ojk/html_asli/investree.html",
    "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
   {
@@ -311,16 +303,96 @@
    "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
   {
-   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_qazwa_mitra_hasanah.html",
-   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
-  },
-  {
    "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/02_arsip_situs_wayback/pt_tani_fund_madani_indonesia.html",
    "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
   {
    "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/17_kunci_uji_buta/KUNCI_LABEL_DAN_BUKTI_JANGAN_DIBERIKAN_KE_PENILAI.xlsx",
    "alasan": "kunci uji buta (tidak dibuka ke publik agar uji buta tetap buta)"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G001/G001__p2_hukumonline_gugatan.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G001/G001__p2_uji_e9edfe0f.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G004/G004__p2_uji_24c23e51.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G005/G005__p2_uji_dd55f787.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G014/G014__p2_wb_20190902_index_2019.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_03d1c4e8.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_laba_2024_suara.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S008/S008__p2_uji_94dbf5fd.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__p2_board_of_management.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__p2_faq.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__p2_syarat.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__p2_tentang_kami.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S023/S023__p2_wb_20190325_about_2019.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S053/S053__p2_about_us_tab.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S082/S082__p2_wb_20220626_laporankeuangan_2022.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X007/X007__p2_wb_20210417_wb_beranda.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X021/X021__p2_wb_20191206_r3_wb_statistik.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X023/X023__p2_media_kumparan.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X023/X023__p2_wb_20190917_kontak_kami_2019.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X034/X034__p2_wb_20200322_kontak_2020.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X044/X044__p2_kumparan_ilegal.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
   {
    "jalur": "pdf/Anita2024.pdf",

@@ -17,6 +17,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_03__teks.pdf"
    ]
   },
+  "laporan_keuangan_lengkap": {
+   "isi": "Laporan posisi keuangan AdaKami per 31 Desember 2025 (dalam jutaan rupiah) dari PDF publikasi situs static.adakami.id: Jumlah Aset 1.243.651; Jumlah Liabilitas 780.273; Jumlah Ekuitas 463.378; Pendapatan 2.058.494. Angka pada berkas tersusun per baris.",
+   "kutipan": "Laporan Posisi Keuangan ... 31 Desember 2025 (Dalam Jutaan)",
+   "url": "https://static.adakami.id/gfe/www/content/financial-report-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_lk_2025__teks.pdf"
+   ]
+  },
   "biaya": {
    "isi": "Situs menyatakan AdaKami tidak mengenakan potongan biaya di awal pinjaman, menerapkan cicilan tetap 30 hari per periode, dan menyampaikan seluruh biaya secara transparan sejak awal pengajuan (halaman beranda, diakses 19 Desember 2026). Besaran biaya tidak disebut di halaman.",
    "kutipan": "AdaKami tidak mengenakan potongan biaya di awal pinjaman",
@@ -292,6 +302,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_about_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_lk_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif.pdf",
@@ -315,6 +327,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_02__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_lk_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S064/live_01_financial-report-2023.pdf",
@@ -334,6 +347,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_pinjaman_produktif_konsumtif.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_membuat_skck_dan_cara_membuatnya_apaka.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_yuk_turunkan_risiko_investasi_dengan_trik_ber.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_yuk_turunkan_risiko_investasi_dengan_trik_ber.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__p2_about_tab.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__p2_about_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__p2_lk_2025.pdf"
  ]
 }

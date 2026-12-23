@@ -17,6 +17,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__margin_biaya__teks.pdf"
    ]
   },
+  "alamat_kantor": {
+   "isi": "Halaman Kontak Kami Duha Syariah (arsip Wayback 22 Des 2018) mencantumkan alamat di SCBD, Jl. Jend. Sudirman Kav. 52-53, Jakarta.",
+   "kutipan": "Office 8 Lt.31 SCBD Lot 28 Jl. Jend.Sudirman Kav.52-53",
+   "url": "https://web.archive.org/web/20181222151542/http://www.duhasyariah.com:80/kontak-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S004__p2_wb_20181222_kontak_2018.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__p2_wb_20181222_kontak_2018.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__p2_wb_20181222_kontak_2018__teks.pdf"
+   ]
+  },
   "produk": {
    "isi": "Berita Republika: Duha Syariah tidak memberikan pinjaman tunai. Jenis pembiayaan yang ditawarkan adalah pembiayaan multiguna untuk pembelian barang atau jasa, pembiayaan perjalanan umroh-wisata halal, dan pembiayaan produktif.",
    "kutipan": "Adapun jenis pembiayaan yang ditawarkan yaitu pembiayaan multiguna untuk pembelian barang atau jasa, pembiayaan perjalanan umroh- wisata halal, dan pembiayaan produktif.",
@@ -234,6 +245,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__margin_biaya__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__p2_uji_e999fd67.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__p2_uji_e999fd67__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__p2_wb_20181222_kontak_2018.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__p2_wb_20181222_kontak_2018__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__resiko_pendanaan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__resiko_pendanaan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__syarat_ketentuan.pdf",
@@ -247,6 +260,11 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S004__kebijakan_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S004__margin_biaya.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S004__resiko_pendanaan.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S004__syarat_ketentuan.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S004__syarat_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__p2_uji_e999fd67.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__p2_wb_20181220_tentang_kami_2018.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__p2_wb_20181222_faq_2018.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__p2_wb_20181222_kontak_2018.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__p2_wb_20181222_privasi_2018.html"
  ]
 }

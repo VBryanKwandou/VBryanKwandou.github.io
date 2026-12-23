@@ -6,6 +6,17 @@
  "aplikasi": "Pinjam",
  "situs": "http://smartcapital.id",
  "fakta": {
+  "layanan": {
+   "isi": "Pengumuman OJK 19 Februari 2020: PT Pinjam Meminjam Global menyelenggarakan platform Pinjam (layanan pinjam meminjam uang berbasis teknologi informasi); tanda terdaftarnya dibatalkan OJK.",
+   "kutipan": "PT Pinjam Meminjam Global, dengan platform Pinjam",
+   "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/-Pembatalan-Tanda-Terdaftar-Penyelenggara-LPMUBTI-.aspx",
+   "jenis_sumber": "dokumen_resmi_ojk",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X032__p2_ojk_pembatalan_lpmubti.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X032/X032__p2_ojk_pembatalan_lpmubti.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X032/X032__p2_ojk_pembatalan_lpmubti__teks.pdf"
+   ]
+  },
   "alamat_kantor": {
    "isi": "Alamat PT Pinjam Meminjam Global menurut direktori pihak ketiga (companyhouse.id, diakses 22 Des 2026): Gedung Cyber 2 Tower lantai 33, Jalan Hajjah Rangkayo Rasuna Said Blok X-5 nomor 13. Bukan dari situs resmi.",
    "kutipan": "based at Gedung Cyber 2 Tower lantai 33, jalan Hajjah Rangkayo Rasuna Said Blok X-5 nomor 13",
@@ -76,7 +87,6 @@
   "segmen",
   "calon_pelanggan_awal",
   "produk",
-  "layanan",
   "wilayah",
   "pendapatan",
   "biaya",
@@ -95,10 +105,16 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X032/X032__p2_companyhouse__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X032/X032__p2_ojk_19feb2020.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X032/X032__p2_ojk_19feb2020__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X032/X032__p2_ojk_pembatalan_lpmubti.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X032/X032__p2_ojk_pembatalan_lpmubti__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X032/X032__p2_wb_20241114_wb_beranda.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X032/X032__p2_wb_20241114_wb_beranda__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X032_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X032_pse.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X032_pse.png"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X032_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X032/X032__p2_companyhouse.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X032/X032__p2_ojk_19feb2020.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X032/X032__p2_ojk_pembatalan_lpmubti.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X032/X032__p2_wb_20241114_wb_beranda.html"
  ]
 }

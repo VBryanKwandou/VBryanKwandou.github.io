@@ -6,6 +6,17 @@
  "aplikasi": "iKredo",
  "situs": "www.ikredo.id",
  "fakta": {
+  "alamat_kantor": {
+   "isi": "Direktori alamat pihak ketiga alamatperusahaan.my.id mencantumkan alamat PT Investdana Fintek Nusantara di Kencana Tower, Jl. Meruya Ilir No 88, Kembangan, Jakarta Barat.",
+   "kutipan": "KENCANA TOWER LT.7 SUITE F , BUSINESS PARK KEBON JERUK , JL MERUYA ILIR NO 88",
+   "url": "https://www.alamatperusahaan.my.id/jakarta/pt-investdana-fintek-nusantara/",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_alamat_perusahaan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_alamat_perusahaan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_alamat_perusahaan__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "Menurut berita OJK (Nov 2020), iKredo memberikan layanan pinjam meminjam berbasis teknologi informasi yang menjembatani pendana dan peminjam pengusaha UMKM.",
    "kutipan": "iKredo memberikan layanan pinjam meminjam berbasis teknologi informasi yang menjembatani pendana dan peminjam yang merupakan pengusaha usaha mikro kecil dan menengah",
@@ -147,6 +158,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_kontan_154.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_newall_investdana.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_alamat_perusahaan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_alamat_perusahaan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_detik_ojk.pdf",
@@ -157,6 +170,12 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G029_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G029_pse.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G029_pt_investdana_fintek_nusantara.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G029__tambahan_1.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G029__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G029/G029__p2_alamat_perusahaan.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G029/G029__p2_bareksa_ojk.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G029/G029__p2_detik_ojk.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G029/G029__p2_jobindo.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G029/G029__p2_kontan_154.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G029/G029__p2_newall_investdana.html"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "disusun": "2026-12-22",
+ "disusun": "2026-12-23",
  "keterangan": "Isian profil 50 entitas (4 aktif_tambahan, 46 keluar_tambahan). Setiap isian lolos audit otomatis: kutipan ada persis di berkas sumber, dan berkas sumber punya bukti txt + PDF offline.",
  "entitas": [
   {
@@ -655,11 +655,12 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "A002__p2_about_us_r3.txt",
       "A002__p2_riplay_2026.txt",
       "A002__p2_tentang_kami.txt",
+      "A002__p2_tentang_kami_tab.txt",
       "A002__p2_wb_20260101_privasi.txt",
       "A002_pt_pendanaan_teknologi_nusa.txt"
      ],
@@ -668,11 +669,11 @@
       "A002__p2_wb_20260101_privasi.txt (kebijakan privasi, tidak memuat jumlah karyawan atau direksi)",
       "cari.py \"PT Pendanaan Teknologi Nusa KTA Kilat\" (tidak ada hasil mengenai jumlah karyawan)",
       "https://web.archive.org/web/20260810130936/https://www.pendanaan.com/ (arsip beranda: halaman JavaScript tanpa teks, 1451 byte)",
-      "periksa.py grep A002 atas 4 berkas sumber: tidak ada baris yang memuat rencana_sdm"
+      "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat rencana_sdm"
      ]
     }
    },
-   "catatan": "4_7: Berkas sumber dibaca. Tidak ada nama direksi atau komisaris (judul 'Jajaran Direksi dan Komisaris' tanpa nama), tidak ada angka TKB90 atau penyaluran. Kalimat AFPI pada kebijakan privasi hanya menyebut pengelola data, bukan bukti keanggotaan, sehingga tidak dikutip. | 3_12: Dokumen RIPLAY menyebut izin OJK melalui Surat Keputusan Nomor 028/ID/27.VI/2018 tanggal 27 Juni 2018, sedangkan Direktori OJK mencatat izin usaha KEP-82/D.05/2019 2019-09-30; perbedaan ini tidak diselesaikan dan dicatat apa adanya. Halaman beranda dan llms.txt di arsip Wayback Agustus 2026 hanya berisi kerangka JavaScript. Pengumuman laporan keuangan tidak tersedia sebagai berkas. Halaman Wayback 2021 yang memuat laporan tahunan 2020 rusak. Pencarian web menemukan berita Pikiran Rakyat dan toko aplikasi (Google Play dan App Store), tetapi belum diunduh sehingga tidak dipakai sebagai kutipan."
+   "catatan": "4_7: Halaman tentang-kami dan RIPLAY 2026 dibaca lewat tab dan ambil.py: judul 'Jajaran Direksi dan Komisaris' tampil tanpa nama; RIPLAY memuat biaya dan tenor tetapi tidak direksi atau angka penyaluran. Berkas sumber dibaca. Tidak ada nama direksi atau komisaris (judul 'Jajaran Direksi dan Komisaris' tanpa nama), tidak ada angka TKB90 atau penyaluran. Kalimat AFPI pada kebijakan privasi hanya menyebut pengelola data, bukan bukti keanggotaan, sehingga tidak dikutip. | 3_12: Dokumen RIPLAY menyebut izin OJK melalui Surat Keputusan Nomor 028/ID/27.VI/2018 tanggal 27 Juni 2018, sedangkan Direktori OJK mencatat izin usaha KEP-82/D.05/2019 2019-09-30; perbedaan ini tidak diselesaikan dan dicatat apa adanya. Halaman beranda dan llms.txt di arsip Wayback Agustus 2026 hanya berisi kerangka JavaScript. Pengumuman laporan keuangan tidak tersedia sebagai berkas. Halaman Wayback 2021 yang memuat laporan tahunan 2020 rusak. Pencarian web menemukan berita Pikiran Rakyat dan toko aplikasi (Google Play dan App Store), tetapi belum diunduh sehingga tidak dipakai sebagai kutipan."
   },
   {
    "kode": "A003",
@@ -2456,7 +2457,7 @@
       "X003_pt_artha_simo_indonesia.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu).",
+      "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu). Putaran 3: ambil.py https://www.cankul.com/ dan https://cankul.co.id/ gagal (DNS NXDOMAIN). WebSearch 'PT Artha Simo Indonesia' laporan keuangan dan pailit: tidak ada hasil untuk perusahaan ini.",
       "X003__p2_wb_20190131_beranda_2019.txt (tidak ada tenor atau plafon; hanya proses verifikasi maksimal 2 jam dan pencairan maksimal 24 jam)",
       "X003_pt_artha_simo_indonesia.txt (tidak ada tenor atau plafon)",
       "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
@@ -2473,7 +2474,7 @@
       "X003_pt_artha_simo_indonesia.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu).",
+      "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu). Putaran 3: ambil.py https://www.cankul.com/ dan https://cankul.co.id/ gagal (DNS NXDOMAIN). WebSearch 'PT Artha Simo Indonesia' laporan keuangan dan pailit: tidak ada hasil untuk perusahaan ini.",
       "X003_pt_artha_simo_indonesia.txt (tidak ada direksi, komisaris, atau jumlah karyawan)",
       "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "grep X003 \"direktur|komisaris|karyawan|pemegang|saham\" (tidak ada baris cocok)"
@@ -4875,12 +4876,13 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X011__application_public_landingpage_syaratketentuan.txt",
       "X011__landingpage_kebijakanprivasi.txt",
       "X011__landingpage_syaratketentuan.txt",
       "X011__p2_ch_profil.txt",
+      "X011__p2_wb_20230127_about.txt",
       "X011_pt_danakoo_mitra_artha.txt"
      ],
      "penelusuran_tambahan": [
@@ -4892,12 +4894,13 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X011__application_public_landingpage_syaratketentuan.txt",
       "X011__landingpage_kebijakanprivasi.txt",
       "X011__landingpage_syaratketentuan.txt",
       "X011__p2_ch_profil.txt",
+      "X011__p2_wb_20230127_about.txt",
       "X011_pt_danakoo_mitra_artha.txt"
      ],
      "penelusuran_tambahan": [
@@ -4908,12 +4911,13 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X011__application_public_landingpage_syaratketentuan.txt",
       "X011__landingpage_kebijakanprivasi.txt",
       "X011__landingpage_syaratketentuan.txt",
       "X011__p2_ch_profil.txt",
+      "X011__p2_wb_20230127_about.txt",
       "X011_pt_danakoo_mitra_artha.txt"
      ],
      "penelusuran_tambahan": [
@@ -5875,6 +5879,7 @@
       "X014_pt_digital_bertahan_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "WebSearch \"PT Digital Bertahan Indonesia\" PasarPinjam putusan/pailit/PKPU (tidak ada hasil)",
       "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'pendapatan'",
       "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
       "X014_pt_digital_bertahan_indonesia.txt (hanya pernyataan umum soal biaya lainnya; sumber pendapatan tidak ada)",
@@ -5894,6 +5899,7 @@
       "X014_pt_digital_bertahan_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "WebSearch \"PT Digital Bertahan Indonesia\" PasarPinjam putusan/pailit/PKPU (tidak ada hasil)",
       "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'biaya'",
       "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
       "X014_pt_digital_bertahan_indonesia.txt (tidak ada angka biaya)",
@@ -5913,6 +5919,7 @@
       "X014_pt_digital_bertahan_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "WebSearch \"PT Digital Bertahan Indonesia\" PasarPinjam putusan/pailit/PKPU (tidak ada hasil)",
       "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'tenor_dan_plafon'",
       "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
       "X014_pt_digital_bertahan_indonesia.txt (tidak ada tenor atau plafon)",
@@ -5933,6 +5940,7 @@
       "X014_pt_digital_bertahan_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "WebSearch \"PT Digital Bertahan Indonesia\" PasarPinjam putusan/pailit/PKPU (tidak ada hasil)",
       "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'rencana_gagal_bayar'",
       "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
       "X014_pt_digital_bertahan_indonesia.txt (hanya disclaimer bahwa risiko gagal bayar ditanggung Pemberi Pinjaman)",
@@ -5952,6 +5960,7 @@
       "X014_pt_digital_bertahan_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "WebSearch \"PT Digital Bertahan Indonesia\" PasarPinjam putusan/pailit/PKPU (tidak ada hasil)",
       "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'rencana_sdm'",
       "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
       "X014_pt_digital_bertahan_indonesia.txt (tidak ada direksi, komisaris, atau jumlah karyawan)",
@@ -6304,6 +6313,20 @@
    "aplikasi": "",
    "situs": "",
    "fakta": {
+    "tahun_berdiri": {
+     "isi": "Profil Preqin (direktori pihak ketiga, bukan dokumen resmi) mencantumkan Established 2017 dan lokasi Jakarta untuk PT Digital Synergy Technology.",
+     "kutipan": "Established 2017",
+     "url": "https://www.preqin.com/data/profile/asset/pt-digital-synergy-technology/300883",
+     "berkas": "sumber_halaman/X016__p2_preqin.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X016__p2_preqin.txt",
+     "sha256_txt": "7b52be23d6b5a69c109e730848e07850730b0d16faa11ed97093d186f1dbd2d1",
+     "bukti_pdf": "bukti_pdf/X016/X016__p2_preqin.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X016/X016__p2_preqin.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X016/X016__p2_preqin__teks.pdf"
+    },
     "deskripsi_singkat": {
      "isi": "Pada daftar OJK tercantum nama pinjol Rupiah Plus yang dikelola PT Digital Synergy Technology. Tidak ada penjelasan layanan pada sumber tersimpan.",
      "kutipan": "Nama pinjol Rupiah Plus Perusahaan PT Digital Synergy Technology",
@@ -6392,7 +6415,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "X016 tidak memiliki situs dan arsip (arsip_situs kosong dari pemberi tugas); arsip.py tidak dijalankan",
       "X016__p2_newall_ojk.txt (hanya status OJK)",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai"
@@ -6410,7 +6433,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "X016__p2_ch_profil.txt (companieshouse dibalas halaman verifikasi Cloudflare, tanpa isi)",
       "X016__p2_newall_ojk.txt (tidak ada syarat peminjam)",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai"
@@ -6428,7 +6451,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "X016__p2_newall_ojk.txt (hanya nama pinjol Rupiah Plus tanpa produk)",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "cari: \"PT Digital Synergy Technology\" OJK (hanya companieshouse dan daftar IKD OJK, tidak memuat produk)"
@@ -6446,7 +6469,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "X016__p2_newall_ojk.txt (tidak ada layanan yang dijelaskan)",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai"
      ]
@@ -6463,7 +6486,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "X016 tidak memiliki situs (kolom situs kosong pada data pemberi tugas)",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai"
      ]
@@ -6480,7 +6503,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "cari: \"PT Digital Synergy Technology\" OJK (companieshouse hanya memuat alamat, belum terbaca karena verifikasi Cloudflare)"
      ]
@@ -6497,7 +6520,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "X016__p2_newall_ojk.txt (tidak ada informasi skema)",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai"
      ]
@@ -6514,7 +6537,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "cari: \"PT Digital Synergy Technology\" Rupiah Plus pinjaman (hanya halaman komunitas dan EMIS, tidak dipakai)",
       "tidak ada sumber tersimpan yang menyebut pendapatan"
@@ -6532,7 +6555,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "cari: \"PT Digital Synergy Technology\" Rupiah Plus pinjaman (hanya halaman komunitas dan EMIS, tidak dipakai)",
       "tidak ada sumber tersimpan yang menyebut biaya"
@@ -6550,7 +6573,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "cari: \"PT Digital Synergy Technology\" Rupiah Plus pinjaman (hanya halaman komunitas dan EMIS, tidak dipakai)",
       "tidak ada sumber tersimpan yang menyebut tenor atau plafon"
@@ -6568,7 +6591,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "tidak ada sumber tersimpan yang memuat rencana gagal bayar"
      ]
@@ -6585,7 +6608,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "tidak ada kebijakan privasi tersimpan untuk X016"
      ]
@@ -6602,7 +6625,7 @@
       "X016_pt_digital_synergy_technology.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan).",
+      "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "cari: \"PT Digital Synergy Technology\" Rupiah Plus pinjaman (hanya halaman komunitas dan EMIS, tidak dipakai)",
       "tidak ada sumber tersimpan yang memuat direksi atau karyawan (companieshouse tidak terbaca)"
@@ -8285,7 +8308,7 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 11,
      "daftar_berkas": [
       "X021__about_html.txt",
       "X021__career_html.txt",
@@ -8294,6 +8317,7 @@
       "X021__p2_newall_ojk.txt",
       "X021__p2_wb_20180808_faq.txt",
       "X021__p2_wb_20180808_produk.txt",
+      "X021__p2_wb_20191206_r3_wb_statistik.txt",
       "X021__pinjaman_html.txt",
       "X021__syaratdan_html.txt",
       "X021_pt_glotech_prima_vista.txt"
@@ -8304,7 +8328,7 @@
       "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
       "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
       "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
-      "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+      "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27"
      ]
     }
    },
@@ -8560,7 +8584,7 @@
    "penelusuran_isian_kosong": {
     "layanan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X022__faq.txt",
       "X022__kontak.txt",
@@ -8568,6 +8592,7 @@
       "X022__p2_ojk_10jun2021.txt",
       "X022__p2_r2_home.txt",
       "X022__p2_r2_tentang.txt",
+      "X022__p2_wb_20200930_r3_wb_tentang.txt",
       "X022__privasi.txt",
       "X022_pt_indo_fintek_digital.txt"
      ],
@@ -8583,7 +8608,7 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X022__faq.txt",
       "X022__kontak.txt",
@@ -8591,6 +8616,7 @@
       "X022__p2_ojk_10jun2021.txt",
       "X022__p2_r2_home.txt",
       "X022__p2_r2_tentang.txt",
+      "X022__p2_wb_20200930_r3_wb_tentang.txt",
       "X022__privasi.txt",
       "X022_pt_indo_fintek_digital.txt"
      ],
@@ -8605,7 +8631,7 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X022__faq.txt",
       "X022__kontak.txt",
@@ -8613,6 +8639,7 @@
       "X022__p2_ojk_10jun2021.txt",
       "X022__p2_r2_home.txt",
       "X022__p2_r2_tentang.txt",
+      "X022__p2_wb_20200930_r3_wb_tentang.txt",
       "X022__privasi.txt",
       "X022_pt_indo_fintek_digital.txt"
      ],
@@ -8627,7 +8654,7 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X022__faq.txt",
       "X022__kontak.txt",
@@ -8635,6 +8662,7 @@
       "X022__p2_ojk_10jun2021.txt",
       "X022__p2_r2_home.txt",
       "X022__p2_r2_tentang.txt",
+      "X022__p2_wb_20200930_r3_wb_tentang.txt",
       "X022__privasi.txt",
       "X022_pt_indo_fintek_digital.txt"
      ],
@@ -9542,9 +9570,11 @@
       "X025_pt_kinerja_sukses_gemilang.txt"
      ],
      "penelusuran_tambahan": [
+      "WebSearch \"PT Kinerja Sukses Gemilang\" KFUND pailit/putusan/OJK dicabut (tidak ada hasil)",
       "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'wilayah'",
       "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)",
       "cari: periksa.py grep X025 (kata kunci 'wilayah' dan istilah terkait) tanpa hasil yang bisa dikutip",
+      "diminta unduh manual #26 (kfund.id: unduhan langsung gagal)",
       "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
       "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
       "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
@@ -9564,9 +9594,11 @@
       "X025_pt_kinerja_sukses_gemilang.txt"
      ],
      "penelusuran_tambahan": [
+      "WebSearch \"PT Kinerja Sukses Gemilang\" KFUND pailit/putusan/OJK dicabut (tidak ada hasil)",
       "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'pendapatan'",
       "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)",
       "cari: periksa.py grep X025 (kata kunci 'pendapatan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+      "diminta unduh manual #26 (kfund.id: unduhan langsung gagal)",
       "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
       "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
       "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
@@ -9586,9 +9618,11 @@
       "X025_pt_kinerja_sukses_gemilang.txt"
      ],
      "penelusuran_tambahan": [
+      "WebSearch \"PT Kinerja Sukses Gemilang\" KFUND pailit/putusan/OJK dicabut (tidak ada hasil)",
       "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'rencana_sdm'",
       "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)",
       "cari: periksa.py grep X025 (kata kunci 'rencana_sdm' dan istilah terkait) tanpa hasil yang bisa dikutip",
+      "diminta unduh manual #26 (kfund.id: unduhan langsung gagal)",
       "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
       "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
       "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
@@ -11648,6 +11682,20 @@
    "aplikasi": "Pinjam",
    "situs": "http://smartcapital.id",
    "fakta": {
+    "layanan": {
+     "isi": "Pengumuman OJK 19 Februari 2020: PT Pinjam Meminjam Global menyelenggarakan platform Pinjam (layanan pinjam meminjam uang berbasis teknologi informasi); tanda terdaftarnya dibatalkan OJK.",
+     "kutipan": "PT Pinjam Meminjam Global, dengan platform Pinjam",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/-Pembatalan-Tanda-Terdaftar-Penyelenggara-LPMUBTI-.aspx",
+     "berkas": "sumber_halaman/X032__p2_ojk_pembatalan_lpmubti.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "dokumen_resmi_ojk",
+     "bukti_txt": "sumber_halaman/X032__p2_ojk_pembatalan_lpmubti.txt",
+     "sha256_txt": "1c2063fcb2c74b0749753b479233629bc1aaa372f66d6be7ed8cadd1b593d783",
+     "bukti_pdf": "bukti_pdf/X032/X032__p2_ojk_pembatalan_lpmubti.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X032/X032__p2_ojk_pembatalan_lpmubti.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X032/X032__p2_ojk_pembatalan_lpmubti__teks.pdf"
+    },
     "alamat_kantor": {
      "isi": "Alamat PT Pinjam Meminjam Global menurut direktori pihak ketiga (companyhouse.id, diakses 22 Des 2026): Gedung Cyber 2 Tower lantai 33, Jalan Hajjah Rangkayo Rasuna Said Blok X-5 nomor 13. Bukan dari situs resmi.",
      "kutipan": "based at Gedung Cyber 2 Tower lantai 33, jalan Hajjah Rangkayo Rasuna Said Blok X-5 nomor 13",
@@ -11743,7 +11791,6 @@
     "segmen",
     "calon_pelanggan_awal",
     "produk",
-    "layanan",
     "wilayah",
     "pendapatan",
     "biaya",
@@ -11769,7 +11816,8 @@
       "arsip.py daftar smartcapital.id belum dijalankan (daftar tangkapan tidak diperiksa di batch ini)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     },
     "segmen": {
@@ -11787,7 +11835,8 @@
       "X032__p2_wb_20241114_wb_beranda.txt (situs judi, tidak dipakai)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     },
     "calon_pelanggan_awal": {
@@ -11804,7 +11853,8 @@
       "X032__p2_wb_20241114_wb_beranda.txt (situs judi, tidak dipakai)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     },
     "produk": {
@@ -11822,24 +11872,8 @@
       "X032_pt_pinjam_meminjam_global.txt (tanpa URL sumber, tidak dipakai)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
-     ]
-    },
-    "layanan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
-     "daftar_berkas": [
-      "X032__p2_companyhouse.txt",
-      "X032__p2_ojk_19feb2020.txt",
-      "X032__p2_ojk_pembatalan_lpmubti.txt",
-      "X032__p2_wb_20241114_wb_beranda.txt",
-      "X032_pt_pinjam_meminjam_global.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X032__p2_wb_20241114_wb_beranda.txt (situs judi, tidak dipakai)",
-      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
-      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     },
     "wilayah": {
@@ -11856,7 +11890,8 @@
       "X032__p2_ojk_19feb2020.txt (OJK tidak menyebut wilayah layanan)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     },
     "pendapatan": {
@@ -11873,7 +11908,8 @@
       "X032__p2_ojk_19feb2020.txt (tidak ada sumber pendapatan)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     },
     "biaya": {
@@ -11890,7 +11926,8 @@
       "X032__p2_ojk_19feb2020.txt (tidak ada biaya)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     },
     "tenor_dan_plafon": {
@@ -11907,7 +11944,8 @@
       "X032__p2_ojk_19feb2020.txt (tidak ada tenor atau plafon)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     },
     "rencana_gagal_bayar": {
@@ -11924,7 +11962,8 @@
       "X032__p2_ojk_19feb2020.txt (tidak ada rencana gagal bayar)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     },
     "rencana_data": {
@@ -11941,7 +11980,8 @@
       "X032__p2_wb_20241114_wb_beranda.txt (situs judi, tidak dipakai)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     },
     "rencana_sdm": {
@@ -11958,11 +11998,12 @@
       "X032__p2_ojk_19feb2020.txt (tidak ada nama direksi atau karyawan)",
       "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
       "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+      "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+      "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
      ]
     }
    },
-   "catatan": "4_11: Arsip Wayback smartcapital.id 2024-11-14 berisi konten judi slot (DOKU188), domain itu disusupi, jadi tidak dipakai. companyhouse.id adalah direktori pihak ketiga yang hanya memuat nomor usaha dan alamat (alamat sudah ada di isian). Halaman OJK 19 Feb 2020 tidak memuat PT Pinjam Meminjam Global. Tidak ada laporan keuangan, akta, atau susunan pengurus yang bisa dikutip. Putaran 2: Wayback smartcapital.id: daftar 31 tangkapan, semua 2023 ke atas (CDX tidak memuat tangkapan sebelum 2023). Tangkapan tentang, kontak, dan aplikasi 2023 kosong (75 karakter). Tidak ada tangkapan sebelum domain disusupi. Tiga unduhan gagal, nol berkas baru. Dead end. | 3_11: Domain smartcapital.id pada arsip 14 Nov 2024 telah diambil alih situs judi online (Doku188) dan tidak dipakai. Snapshot yang layak tidak ditemukan di daftar arsip. Entitas keluar; hanya riwayat dari OJK 19 Feb 2020 yang bisa dikutip. Nama aplikasi Pinjam tidak punya halaman resmi yang bisa diakses."
+   "catatan": "4_11: Arsip Wayback smartcapital.id 2024-11-14 berisi konten judi slot (DOKU188), domain itu disusupi, jadi tidak dipakai. companyhouse.id adalah direktori pihak ketiga yang hanya memuat nomor usaha dan alamat (alamat sudah ada di isian). Halaman OJK 19 Feb 2020 tidak memuat PT Pinjam Meminjam Global. Tidak ada laporan keuangan, akta, atau susunan pengurus yang bisa dikutip. Putaran 2: Wayback smartcapital.id: daftar 31 tangkapan, semua 2023 ke atas (CDX tidak memuat tangkapan sebelum 2023). Tangkapan tentang, kontak, dan aplikasi 2023 kosong (75 karakter). Tidak ada tangkapan sebelum domain disusupi. Tiga unduhan gagal, nol berkas baru. Dead end. Putaran 4: pengumuman OJK 19 Feb 2020 (ojk.go.id) memuat PT Pinjam Meminjam Global dan platform Pinjam; dipakai untuk layanan. Pencarian putusan lewat WebSearch tidak menemukan putusan pengadilan atas PT ini. | 3_11: Domain smartcapital.id pada arsip 14 Nov 2024 telah diambil alih situs judi online (Doku188) dan tidak dipakai. Snapshot yang layak tidak ditemukan di daftar arsip. Entitas keluar; hanya riwayat dari OJK 19 Feb 2020 yang bisa dikutip. Nama aplikasi Pinjam tidak punya halaman resmi yang bisa diakses."
   },
   {
    "kode": "X033",
@@ -12086,8 +12127,9 @@
    "penelusuran_isian_kosong": {
     "deskripsi_singkat": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12096,21 +12138,25 @@
      ],
      "penelusuran_tambahan": [
       "X033_pt_prima_fintech_indonesia.txt (dosir hanya memuat judul TEMAN PRIMA, tanpa deskripsi)",
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip temanprima.co.id (arsip.py daftar, 58 tangkapan 2019 sampai 2024; hampir seluruhnya konten APK dan game dari 2022 sampai 2024, tidak dipakai)",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia TEMAN PRIMA pinjol OJK\" (hasil: newall.network, CNBC, Kompas, dan portal OJK; tidak ada profil perusahaan)",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "https://web.archive.org/web/20191207095456/https://www.temanprima.co.id/ (arsip beranda 2019, unduhan gagal: 11 karakter)",
       "https://web.archive.org/web/20210922085755/http://temanprima.co.id/ (arsip beranda 2021, unduhan gagal: 11 karakter)",
       "https://www.temanprima.co.id/privacy-policy/ (arsip Desember 2022, situs APK dan panduan pihak lain, tidak dipakai)",
-      "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini"
+      "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)"
      ]
     },
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12118,17 +12164,21 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
-      "sama dengan deskripsi_singkat: tidak ada halaman situs resmi yang dapat diakses"
+      "sama dengan deskripsi_singkat: tidak ada halaman situs resmi yang dapat diakses",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)"
      ]
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12136,17 +12186,21 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
-      "sama dengan deskripsi_singkat: tidak ada syarat pengguna yang dapat diakses"
+      "sama dengan deskripsi_singkat: tidak ada syarat pengguna yang dapat diakses",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)"
      ]
     },
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12154,17 +12208,21 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
-      "sama dengan deskripsi_singkat: tidak ada produk yang dapat diakses"
+      "sama dengan deskripsi_singkat: tidak ada produk yang dapat diakses",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)"
      ]
     },
     "layanan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12172,17 +12230,21 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
-      "sama dengan deskripsi_singkat: tidak ada informasi layanan yang dapat diakses"
+      "sama dengan deskripsi_singkat: tidak ada informasi layanan yang dapat diakses",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)"
      ]
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12190,17 +12252,21 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "daftar OJK 10 Januari 2021 (X033__p2_daftar_ojk_10jan2021.txt) tidak memuat wilayah",
-      "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini"
+      "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)"
      ]
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12208,17 +12274,21 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)",
       "tidak ada sumber pendapatan yang dapat diakses; situs 2019 dan 2021 gagal diunduh"
      ]
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12226,17 +12296,21 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)",
       "tidak ada informasi biaya yang dapat diakses"
      ]
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12244,17 +12318,21 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)",
       "tidak ada informasi tenor atau plafon yang dapat diakses"
      ]
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12262,17 +12340,21 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)",
       "tidak ada kebijakan gagal bayar yang dapat diakses"
      ]
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12280,17 +12362,21 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)",
       "tidak ada kebijakan data yang dapat diakses; halaman privasi 2022 bukan milik perusahaan"
      ]
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
       "X033__p2_riwayat_newall.txt",
@@ -12298,10 +12384,13 @@
       "X033_pt_prima_fintech_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
       "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
       "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
+      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
       "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
       "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)",
       "tidak ada data pengurus yang dapat diakses"
      ]
     }
@@ -14065,6 +14154,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X039/X039__tentang_kami_tim_kredible.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X039/X039__tentang_kami_tim_kredible__teks.pdf"
     },
+    "alamat_kantor": {
+     "isi": "Halaman Hubungi Kami Kredible (arsip Wayback 6 Agustus 2020) mencantumkan alamat Plaza 89 Lt. 12, Jl. H.R Rasuna Said, Jakarta Selatan.",
+     "kutipan": "Plaza 89 Lt. 12 #19-20 Jl. H.R Rasuna Said Kav. X.7 No.6, Karet Kuningan, Setia Budi, Jakarta Selatan 12940",
+     "url": "https://web.archive.org/web/20200806015025/https://www.kredible.co.id/tentang-kami/hubungi-kami",
+     "berkas": "sumber_halaman/X039__p2_wb_20200806_hubungi_kami.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/X039__p2_wb_20200806_hubungi_kami.txt",
+     "sha256_txt": "65e6d4de7e0b83f4f5e39855444501108930aed28a6940e094f9ded542dadea6",
+     "bukti_pdf": "bukti_pdf/X039/X039__p2_wb_20200806_hubungi_kami.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X039/X039__p2_wb_20200806_hubungi_kami.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X039/X039__p2_wb_20200806_hubungi_kami__teks.pdf"
+    },
     "deskripsi_singkat": {
      "isi": "Kredible adalah layanan pinjam meminjam uang berbasis teknologi informasi yang dijalankan PT Sinergi Mitra Finansial, berkantor di Jakarta Selatan (syarat dan ketentuan, arsip Agustus 2020).",
      "kutipan": "PT Sinergi Mitra Finansial, sebuah perusahaan yang didirikan berdasarkan hukum Negara Republik Indonesia, berkantor di Jakarta Selatan",
@@ -14276,7 +14379,7 @@
       "X039_pt_sinergi_mitra_finansial.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip.",
+      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip. Putaran 6: diminta unduh manual #35 (laporan keuangan publikasi).",
       "X039__syarat_dan_ketentuan.txt (hanya definisi peminjam orang perorangan; syarat rinci tidak ada)",
       "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai"
      ]
@@ -14301,7 +14404,7 @@
       "X039_pt_sinergi_mitra_finansial.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip.",
+      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip. Putaran 6: diminta unduh manual #35 (laporan keuangan publikasi).",
       "X039__syarat_dan_ketentuan.txt (hanya 'berkantor di Jakarta Selatan', tidak dijadikan wilayah layanan)",
       "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai"
      ]
@@ -14326,7 +14429,7 @@
       "X039_pt_sinergi_mitra_finansial.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip.",
+      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip. Putaran 6: diminta unduh manual #35 (laporan keuangan publikasi).",
       "X039__syarat_dan_ketentuan.txt (layanan memberi masukan suku bunga; tidak ada angka pendapatan)",
       "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai"
      ]
@@ -14351,7 +14454,7 @@
       "X039_pt_sinergi_mitra_finansial.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip.",
+      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip. Putaran 6: diminta unduh manual #35 (laporan keuangan publikasi).",
       "X039__syarat_dan_ketentuan.txt, X039__tentang_kami_tim_kredible.txt (tidak ada angka biaya; hanya komisi referral untuk pengguna)",
       "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai"
      ]
@@ -14376,7 +14479,7 @@
       "X039_pt_sinergi_mitra_finansial.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip.",
+      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip. Putaran 6: diminta unduh manual #35 (laporan keuangan publikasi).",
       "X039__syarat_dan_ketentuan.txt, X039__tentang_kami_tim_kredible.txt (tidak ada tenor atau plafon)",
       "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai"
      ]
@@ -14401,7 +14504,7 @@
       "X039_pt_sinergi_mitra_finansial.txt"
      ],
      "penelusuran_tambahan": [
-      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip.",
+      "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip. Putaran 6: diminta unduh manual #35 (laporan keuangan publikasi).",
       "X039__syarat_dan_ketentuan.txt (hanya disclaimer risiko gagal bayar ditanggung Pemberi Pinjaman; tidak ada rencana penagihan atau asuransi)",
       "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai"
      ]
@@ -14884,7 +14987,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
      ]
     },
     "calon_pelanggan_awal": {
@@ -14903,7 +15006,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
      ]
     },
     "produk": {
@@ -14923,7 +15026,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
      ]
     },
     "layanan": {
@@ -14941,7 +15044,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
      ]
     },
     "wilayah": {
@@ -14958,7 +15061,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)",
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29",
       "tidak ada sumber tersimpan yang memuat wilayah"
      ]
     },
@@ -14976,7 +15079,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)",
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29",
       "tidak ada sumber tersimpan yang menyebut pendapatan"
      ]
     },
@@ -14994,7 +15097,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)",
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29",
       "tidak ada sumber tersimpan yang menyebut biaya"
      ]
     },
@@ -15012,7 +15115,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)",
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29",
       "tidak ada sumber tersimpan yang menyebut tenor atau plafon"
      ]
     },
@@ -15030,7 +15133,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)",
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29",
       "tidak ada sumber tersimpan yang memuat rencana gagal bayar"
      ]
     },
@@ -15048,7 +15151,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)",
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29",
       "tidak ada kebijakan privasi tersimpan untuk X041"
      ]
     },
@@ -15067,7 +15170,7 @@
       "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
       "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
      ]
     }
    },
@@ -15187,10 +15290,11 @@
    "penelusuran_isian_kosong": {
     "deskripsi_singkat": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15201,15 +15305,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15219,15 +15324,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15237,15 +15343,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15256,15 +15363,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "layanan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15274,15 +15382,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15292,15 +15401,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15310,15 +15420,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15328,15 +15439,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15346,15 +15458,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15364,15 +15477,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15382,15 +15496,16 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X042__p2_companyhouse.txt",
       "X042__p2_ojk_15des2020.txt",
+      "X042__p2_wb_20180828_r3_wb_home.txt",
       "X042__p2_wb_20200729_wb_beranda.txt",
       "X042_pt_solusi_finansial_inklusif_indonesia.txt"
      ],
@@ -15400,7 +15515,7 @@
       "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
       "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
       "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+      "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
      ]
     }
    },
@@ -16072,7 +16187,7 @@
      ]
     }
    },
-   "catatan": "4_5: Nama di S&K dan halaman pinjaman (PT Teknologi Indonesia Sejahtera) berbeda dari nama entitas (PT Teknologi Indonesia Sentosa), sehingga bagian itu tidak dipakai. Kumparan (18 Oktober 2021): One Hope mengembalikan tanda daftar per Agustus 2021 dan OJK mengarahkan hanya penagihan. LK 2020 tertulis Unaudited. Kontak dan alamat dari arsip wayback 2020. Isian biaya, tenor_dan_plafon, dan laporan_keuangan sudah ada di data sebelumnya, sehingga hanya LK 2020 yang ditulis sebagai laporan_keuangan_lengkap. | 3_13: Laporan keuangan dari dua berkas PDF (audit sheet) yang tertulis 'Unaudited' dan kolom tahunnya terbaca dengan pemetaan 2019 dan 2020 dari urutan baris; pembacaan kolom perlu dikonfirmasi karena PDF hasil tangkapan memisahkan kolom. Pendirian dan keluar dari OJK: sumber OJK tidak ditemukan untuk One Hope; hasil cari OJK 'Siaran Pers' terkait lain. Entitas ini juga muncul dalam daftar pencabutan CNBC/Econopost September 2021, tetapi kutipan itu belum dipakai karena berasal dari berkas lain."
+   "catatan": "4_5: Nama di S&K dan halaman pinjaman (PT Teknologi Indonesia Sejahtera) berbeda dari nama entitas (PT Teknologi Indonesia Sentosa), sehingga bagian itu tidak dipakai. Kumparan (18 Oktober 2021): One Hope mengembalikan tanda daftar per Agustus 2021 dan OJK mengarahkan hanya penagihan. LK 2020 tertulis Unaudited. Kontak dan alamat dari arsip wayback 2020. Isian biaya, tenor_dan_plafon, dan laporan_keuangan sudah ada di data sebelumnya, sehingga hanya LK 2020 yang ditulis sebagai laporan_keuangan_lengkap. CNN Indonesia (18 Oktober 2021, arsip X044__p2_cnn_onehope.txt) menyebut 'One Hope dari PT. Teknologi Indonesia Sentosa', sehingga nama entitas terkonfirmasi media. | 3_13: Laporan keuangan dari dua berkas PDF (audit sheet) yang tertulis 'Unaudited' dan kolom tahunnya terbaca dengan pemetaan 2019 dan 2020 dari urutan baris; pembacaan kolom perlu dikonfirmasi karena PDF hasil tangkapan memisahkan kolom. Pendirian dan keluar dari OJK: sumber OJK tidak ditemukan untuk One Hope; hasil cari OJK 'Siaran Pers' terkait lain. Entitas ini juga muncul dalam daftar pencabutan CNBC/Econopost September 2021, tetapi kutipan itu belum dipakai karena berasal dari berkas lain."
   },
   {
    "kode": "X045",
@@ -16563,163 +16678,173 @@
    "penelusuran_isian_kosong": {
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X046__p2_ch_profil.txt",
       "X046__p2_newall_ojk.txt",
       "X046__p2_newall_ojk_2.txt",
+      "X046__p2_wb_20190717_wb_beranda_2019.txt",
       "X046__p2_wb_20191114_wb_home.txt",
       "X046_pt_unikas_indonesia_pasifik.txt"
      ],
      "penelusuran_tambahan": [
       "arsip.py daftar adakita.co.id (0 tangkapan)",
-      "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
       "dataset_90_30\\entitas\\X046 (beranda 2019 hanya dalam berkas pemberi tugas, tanpa baris Sumber, tidak dikutip)",
       "grep kata kunci 'segmen|pengguna|pelanggan|UMKM|karyawan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
      ]
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X046__p2_ch_profil.txt",
       "X046__p2_newall_ojk.txt",
       "X046__p2_newall_ojk_2.txt",
+      "X046__p2_wb_20190717_wb_beranda_2019.txt",
       "X046__p2_wb_20191114_wb_home.txt",
       "X046_pt_unikas_indonesia_pasifik.txt"
      ],
      "penelusuran_tambahan": [
       "X046__p2_newall_ojk.txt (tidak ada syarat peminjam)",
       "arsip.py daftar adakita.co.id (0 tangkapan)",
-      "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
       "grep kata kunci 'calon|sasaran|target' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
      ]
     },
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X046__p2_ch_profil.txt",
       "X046__p2_newall_ojk.txt",
       "X046__p2_newall_ojk_2.txt",
+      "X046__p2_wb_20190717_wb_beranda_2019.txt",
       "X046__p2_wb_20191114_wb_home.txt",
       "X046_pt_unikas_indonesia_pasifik.txt"
      ],
      "penelusuran_tambahan": [
       "arsip.py daftar adakita.co.id (0 tangkapan)",
-      "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
       "cari: \"PT Unikas Indonesia Pasifik\" AdaKita (snippet Cybo dan companyhouse saja)",
       "grep kata kunci 'produk|pinjaman|pembiayaan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
      ]
     },
     "layanan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X046__p2_ch_profil.txt",
       "X046__p2_newall_ojk.txt",
       "X046__p2_newall_ojk_2.txt",
+      "X046__p2_wb_20190717_wb_beranda_2019.txt",
       "X046__p2_wb_20191114_wb_home.txt",
       "X046_pt_unikas_indonesia_pasifik.txt"
      ],
      "penelusuran_tambahan": [
       "arsip.py daftar adakita.co.id (0 tangkapan)",
-      "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
       "grep kata kunci 'layanan|fitur' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
      ]
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X046__p2_ch_profil.txt",
       "X046__p2_newall_ojk.txt",
       "X046__p2_newall_ojk_2.txt",
+      "X046__p2_wb_20190717_wb_beranda_2019.txt",
       "X046__p2_wb_20191114_wb_home.txt",
       "X046_pt_unikas_indonesia_pasifik.txt"
      ],
      "penelusuran_tambahan": [
       "X046__p2_ch_profil.txt (kota tidak disebut sebagai cakupan layanan; Cybo menyebut Tangerang, snippet tidak dikutip)",
-      "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
       "grep kata kunci 'wilayah|seluruh Indonesia|Jabodetabek|kota' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
      ]
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X046__p2_ch_profil.txt",
       "X046__p2_newall_ojk.txt",
       "X046__p2_newall_ojk_2.txt",
+      "X046__p2_wb_20190717_wb_beranda_2019.txt",
       "X046__p2_wb_20191114_wb_home.txt",
       "X046_pt_unikas_indonesia_pasifik.txt"
      ],
      "penelusuran_tambahan": [
-      "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
       "grep kata kunci 'pendapatan|revenue' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
       "tidak ada sumber tersimpan yang menyebut pendapatan"
      ]
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X046__p2_ch_profil.txt",
       "X046__p2_newall_ojk.txt",
       "X046__p2_newall_ojk_2.txt",
+      "X046__p2_wb_20190717_wb_beranda_2019.txt",
       "X046__p2_wb_20191114_wb_home.txt",
       "X046_pt_unikas_indonesia_pasifik.txt"
      ],
      "penelusuran_tambahan": [
-      "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
       "grep kata kunci 'tenor|plafon|limit' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
       "tidak ada sumber tersimpan yang menyebut tenor atau plafon"
      ]
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X046__p2_ch_profil.txt",
       "X046__p2_newall_ojk.txt",
       "X046__p2_newall_ojk_2.txt",
+      "X046__p2_wb_20190717_wb_beranda_2019.txt",
       "X046__p2_wb_20191114_wb_home.txt",
       "X046_pt_unikas_indonesia_pasifik.txt"
      ],
      "penelusuran_tambahan": [
-      "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
       "grep kata kunci 'gagal bayar|wanprestasi|denda' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
       "tidak ada sumber tersimpan yang memuat rencana gagal bayar"
      ]
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X046__p2_ch_profil.txt",
       "X046__p2_newall_ojk.txt",
       "X046__p2_newall_ojk_2.txt",
+      "X046__p2_wb_20190717_wb_beranda_2019.txt",
       "X046__p2_wb_20191114_wb_home.txt",
       "X046_pt_unikas_indonesia_pasifik.txt"
      ],
      "penelusuran_tambahan": [
-      "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
       "grep kata kunci 'data|ISO|keamanan' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
       "tidak ada kebijakan privasi tersimpan untuk X046"
      ]
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
       "X046__p2_ch_profil.txt",
       "X046__p2_newall_ojk.txt",
       "X046__p2_newall_ojk_2.txt",
+      "X046__p2_wb_20190717_wb_beranda_2019.txt",
       "X046__p2_wb_20191114_wb_home.txt",
       "X046_pt_unikas_indonesia_pasifik.txt"
      ],
      "penelusuran_tambahan": [
-      "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
       "grep kata kunci 'karyawan|karir|SDM|recruit' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
       "tidak ada sumber tersimpan yang memuat direksi atau karyawan"
      ]
