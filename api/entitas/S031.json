@@ -6,6 +6,16 @@
  "aplikasi": "UATAS",
  "situs": "www.uatas.id",
  "fakta": {
+  "akta_pendirian": {
+   "isi": "Laporan audit 2022 PT Plus Ultra Abadi (Uatas): semula bernama PT Fintech Uang Saku Indonesia, didirikan berdasarkan Akta Pendirian No. 15 tanggal 12 Maret 2018 oleh Notaris Suwanda, SH., MKn. di Cibinong, disahkan Menteri Hukum dan HAM dengan Surat Keputusan tanggal 16 Maret 2018 Nomor AHU-0014466.AH.01.01.Tahun 2018.",
+   "kutipan": "semula Perusahaan bernama PT. Fintech Uang Saku Indonesia yang didirikan berdasarkan Akta ... Pendirian tanggal 12 Maret 2018, Oleh Notaris Suwanda, SH., MKn. No. 15 ... Nomor AHU-0014466.AH.01.01.Tahun 2018",
+   "url": "https://web.archive.org/web/20250727054051/https://www.uatas.id/webOfficial/assets/txt/2022.%20Laporan%20Audit%20-%20UATAS.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S031__r3_dok_lk_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S031/S031__r3_dok_lk_3__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Susunan pengurus PT Plus Ultra Abadi pada catatan atas laporan keuangan tanggal 31 Desember 2023 dan 2022: Komisaris Utama Wikancahyo Wicaksono; Komisaris Bayu Pahala Radityo; Direktur Utama Iwan Setiawan; Direktur Taufiq Budiman.",
    "kutipan": "Dewan Direksi : ... : Iwan Setiawan. ... : Wikancahyo Wicaksono.",
@@ -269,16 +279,6 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S031__live_05.txt",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S031/S031__live_05.pdf",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S031/S031__live_05__teks.pdf"
-   ]
-  },
-  "akta_pendirian": {
-   "isi": "Laporan audit 2022 PT Plus Ultra Abadi (Uatas): semula bernama PT Fintech Uang Saku Indonesia, didirikan berdasarkan Akta Pendirian No. 15 tanggal 12 Maret 2018 oleh Notaris Suwanda, SH., MKn. di Cibinong, disahkan Menteri Hukum dan HAM dengan Surat Keputusan tanggal 16 Maret 2018 Nomor AHU-0014466.AH.01.01.Tahun 2018.",
-   "kutipan": "semula Perusahaan bernama PT. Fintech Uang Saku Indonesia yang didirikan berdasarkan Akta ... Pendirian tanggal 12 Maret 2018, Oleh Notaris Suwanda, SH., MKn. No. 15 ... Nomor AHU-0014466.AH.01.01.Tahun 2018",
-   "url": "https://web.archive.org/web/20250727054051/https://www.uatas.id/webOfficial/assets/txt/2022.%20Laporan%20Audit%20-%20UATAS.pdf",
-   "jenis_sumber": "laporan_keuangan",
-   "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S031__r3_dok_lk_3.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S031/S031__r3_dok_lk_3__teks.pdf"
    ]
   },
   "tenor_dan_plafon": {

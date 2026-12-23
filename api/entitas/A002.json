@@ -6,6 +6,26 @@
  "aplikasi": "KTA Kilat",
  "situs": "https://www.pendanaan.com/",
  "fakta": {
+  "direksi_komisaris": {
+   "isi": "Susunan manajemen menurut beranda pendanaan.com (arsip Wayback 19 Juni 2021): Dino Rari Purantara Aldaka sebagai Direktur Utama, Jasmine sebagai Direktur, dan Luhur Budiyarso sebagai Komisaris Independen.",
+   "kutipan": "Manajemen Dino Rari Purantara Aldaka Direktur Utama ... Jasmine Direktur Jasmine, lulus dari Universitas Fudan ... Luhur Budiyarso Komisaris Independen",
+   "url": "https://web.archive.org/web/20210619123609/https://www.pendanaan.com/index.htm",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 sebesar 94% menurut beranda pendanaan.com (arsip Wayback 19 Juni 2021).",
+   "kutipan": "TKB90=94% TENTANG KAMI KEUNTUNGAN",
+   "url": "https://web.archive.org/web/20210619123609/https://www.pendanaan.com/index.htm",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "Penyelenggara yang menjalankan aplikasi KTA Kilat; menurut halaman Tentang Kami, usaha dimulai sejak 2017 dan menawarkan layanan pinjaman melalui aplikasi ponsel KTA Kilat.",
    "kutipan": "kami menawarkan layanan pinjaman yang terjangkau, cepat, dan aman melalui aplikasi ponsel KTA Kilat kami",
@@ -227,11 +247,13 @@
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A002_pt_pendanaan_teknologi_nusa.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_about_us_r3.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_wb_20260101_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami__teks.pdf",
@@ -240,11 +262,17 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A002_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A002_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/A002_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_about_us_r3.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_riplay_2026.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_tentang_kami.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_tentang_kami_tab.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_tentang_kami_tab__cetak_tab.pdf",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_wb_20260101_privasi.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_wayback_20210619123609.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_wayback_20210619123609__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_wayback_20210619123609__teks_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_wb_20260101_privasi.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf"
  ]
 }

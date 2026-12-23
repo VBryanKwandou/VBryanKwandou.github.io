@@ -9,6 +9,20 @@
    "aplikasi": "KoinP2P",
    "situs": "https://koinp2p.com/",
    "fakta": {
+    "tahun_berdiri": {
+     "isi": "2016: halaman Tentang Kami koinp2p.com (arsip Wayback 4 Agustus 2020) menyatakan KoinWorks didirikan pada tahun 2016 sebagai perusahaan peer-to-peer lending; KoinP2P dikembangkan dan dimiliki PT Lunaria Annua Teknologi.",
+     "kutipan": "KoinWorks didirikan pada tahun 2016 sebagai perusahaan Peer-to-Peer Lending. ... KoinP2P adalah produk yang dikembangkan dan dimiliki oleh PT Lunaria Annua Teknologi",
+     "url": "https://web.archive.org/web/20200804195930/https://koinp2p.com/tentang-kami/",
+     "berkas": "sumber_halaman/A001__p2_wb_20200804_r3_tentang_kami_2020.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi_arsip",
+     "bukti_txt": "sumber_halaman/A001__p2_wb_20200804_r3_tentang_kami_2020.txt",
+     "sha256_txt": "a8900723674023d0036631d8ea06ed4e07529912af4a5e2562fe7dc03d12daf3",
+     "bukti_pdf": "bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tim Kami KoinP2P (arsip 4 Agustus 2020) mencantumkan Benedicto Haryono pada jabatan Direktur; Willy Arifin tercantum sebagai Komisaris pada halaman yang sama.",
      "kutipan": "Benedicto Haryono",
@@ -261,20 +275,6 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/A001/A001__p2_wb_20241010_lk_2023__teks.pdf"
     },
-    "tahun_berdiri": {
-     "isi": "2016: halaman Tentang Kami koinp2p.com (arsip Wayback 4 Agustus 2020) menyatakan KoinWorks didirikan pada tahun 2016 sebagai perusahaan peer-to-peer lending; KoinP2P dikembangkan dan dimiliki PT Lunaria Annua Teknologi.",
-     "kutipan": "KoinWorks didirikan pada tahun 2016 sebagai perusahaan Peer-to-Peer Lending. ... KoinP2P adalah produk yang dikembangkan dan dimiliki oleh PT Lunaria Annua Teknologi",
-     "url": "https://web.archive.org/web/20200804195930/https://koinp2p.com/tentang-kami/",
-     "berkas": "sumber_halaman/A001__p2_wb_20200804_r3_tentang_kami_2020.txt",
-     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
-     "jenis_sumber": "situs_resmi_arsip",
-     "bukti_txt": "sumber_halaman/A001__p2_wb_20200804_r3_tentang_kami_2020.txt",
-     "sha256_txt": "a8900723674023d0036631d8ea06ed4e07529912af4a5e2562fe7dc03d12daf3",
-     "bukti_pdf": "bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020.pdf",
-     "bukti_pdf_asli": "",
-     "bukti_pdf_cetak_halaman": "bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020.pdf",
-     "bukti_pdf_cetak_teks": "bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020__teks.pdf"
-    },
     "badan_hukum": {
      "isi": "PT Lunaria Annua Teknologi, izin usaha KEP-125/D.05/2019 tanggal 2019-12-13",
      "kutipan": "PT Lunaria Annua Teknologi\nKoinP2P\nKEP-125/D.05/2019\n13 Desember\n  2019",
@@ -371,6 +371,34 @@
    "aplikasi": "KTA Kilat",
    "situs": "https://www.pendanaan.com/",
    "fakta": {
+    "direksi_komisaris": {
+     "isi": "Susunan manajemen menurut beranda pendanaan.com (arsip Wayback 19 Juni 2021): Dino Rari Purantara Aldaka sebagai Direktur Utama, Jasmine sebagai Direktur, dan Luhur Budiyarso sebagai Komisaris Independen.",
+     "kutipan": "Manajemen Dino Rari Purantara Aldaka Direktur Utama ... Jasmine Direktur Jasmine, lulus dari Universitas Fudan ... Luhur Budiyarso Komisaris Independen",
+     "url": "https://web.archive.org/web/20210619123609/https://www.pendanaan.com/index.htm",
+     "berkas": "sumber_halaman/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+     "sha256_txt": "eda751a62161e64e7ee6eac852b6c4a108215798f3b96046296fbfc771126d74",
+     "bukti_pdf": "mentah/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50__teks.pdf"
+    },
+    "tkb90": {
+     "isi": "TKB90 sebesar 94% menurut beranda pendanaan.com (arsip Wayback 19 Juni 2021).",
+     "kutipan": "TKB90=94% TENTANG KAMI KEUNTUNGAN",
+     "url": "https://web.archive.org/web/20210619123609/https://www.pendanaan.com/index.htm",
+     "berkas": "sumber_halaman/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+     "sha256_txt": "eda751a62161e64e7ee6eac852b6c4a108215798f3b96046296fbfc771126d74",
+     "bukti_pdf": "mentah/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50__teks.pdf"
+    },
     "deskripsi_singkat": {
      "isi": "Penyelenggara yang menjalankan aplikasi KTA Kilat; menurut halaman Tentang Kami, usaha dimulai sejak 2017 dan menawarkan layanan pinjaman melalui aplikasi ponsel KTA Kilat.",
      "kutipan": "kami menawarkan layanan pinjaman yang terjangkau, cepat, dan aman melalui aplikasi ponsel KTA Kilat kami",
@@ -671,8 +699,9 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
       "A002__p2_about_us_r3.txt",
       "A002__p2_riplay_2026.txt",
       "A002__p2_tentang_kami.txt",
@@ -689,7 +718,7 @@
      ]
     }
    },
-   "catatan": "4_7: Halaman tentang-kami dan RIPLAY 2026 dibaca lewat tab dan ambil.py: judul 'Jajaran Direksi dan Komisaris' tampil tanpa nama; RIPLAY memuat biaya dan tenor tetapi tidak direksi atau angka penyaluran. Berkas sumber dibaca. Tidak ada nama direksi atau komisaris (judul 'Jajaran Direksi dan Komisaris' tanpa nama), tidak ada angka TKB90 atau penyaluran. Kalimat AFPI pada kebijakan privasi hanya menyebut pengelola data, bukan bukti keanggotaan, sehingga tidak dikutip. | 3_12: Dokumen RIPLAY menyebut izin OJK melalui Surat Keputusan Nomor 028/ID/27.VI/2018 tanggal 27 Juni 2018, sedangkan Direktori OJK mencatat izin usaha KEP-82/D.05/2019 2019-09-30; perbedaan ini tidak diselesaikan dan dicatat apa adanya. Halaman beranda dan llms.txt di arsip Wayback Agustus 2026 hanya berisi kerangka JavaScript. Pengumuman laporan keuangan tidak tersedia sebagai berkas. Halaman Wayback 2021 yang memuat laporan tahunan 2020 rusak. Pencarian web menemukan berita Pikiran Rakyat dan toko aplikasi (Google Play dan App Store), tetapi belum diunduh sehingga tidak dipakai sebagai kutipan."
+   "catatan": "8_11: Kalimat \"Kami memulai platform ... sejak Desember 2016, di bawah kendali perusahaan induk Hadoop Fintech (Hong Kong) Limited\" ada di berkas yang sama; isian pemegang_saham sudah ada dari P3_12. | 4_7: Halaman tentang-kami dan RIPLAY 2026 dibaca lewat tab dan ambil.py: judul 'Jajaran Direksi dan Komisaris' tampil tanpa nama; RIPLAY memuat biaya dan tenor tetapi tidak direksi atau angka penyaluran. Berkas sumber dibaca. Tidak ada nama direksi atau komisaris (judul 'Jajaran Direksi dan Komisaris' tanpa nama), tidak ada angka TKB90 atau penyaluran. Kalimat AFPI pada kebijakan privasi hanya menyebut pengelola data, bukan bukti keanggotaan, sehingga tidak dikutip. | 3_12: Dokumen RIPLAY menyebut izin OJK melalui Surat Keputusan Nomor 028/ID/27.VI/2018 tanggal 27 Juni 2018, sedangkan Direktori OJK mencatat izin usaha KEP-82/D.05/2019 2019-09-30; perbedaan ini tidak diselesaikan dan dicatat apa adanya. Halaman beranda dan llms.txt di arsip Wayback Agustus 2026 hanya berisi kerangka JavaScript. Pengumuman laporan keuangan tidak tersedia sebagai berkas. Halaman Wayback 2021 yang memuat laporan tahunan 2020 rusak. Pencarian web menemukan berita Pikiran Rakyat dan toko aplikasi (Google Play dan App Store), tetapi belum diunduh sehingga tidak dipakai sebagai kutipan."
   },
   {
    "kode": "A003",
@@ -1475,6 +1504,34 @@
    "aplikasi": "KREDITCEPAT",
    "situs": "http://kreditcepat.co.id",
    "fakta": {
+    "putusan_pengadilan": {
+     "isi": "Penetapan Pengadilan Negeri Jakarta Selatan Nomor 401/Pdt.G/2021/PN.JKT.SEL tanggal 2 Juni 2021 (perkara perdata): PT Alfa Fintech Indonesia sebagai Penggugat melawan Dessy Christin Sitorus sebagai Tergugat. Permohonan pencabutan gugatan dari Penggugat dikabulkan, perkara dinyatakan dicabut, dan Penggugat dihukum membayar biaya perkara Rp340.000,00.",
+     "kutipan": "PT ALFA FINTECH INDONESIA, berkedudukan di Menara Dea Tower ... Dessy Christin Sitorus, Perempuan, Warga Negara Indonesia ... menyatakan mencabut gugatannya dengan surat permohonannya ... Pengadilan Negeri Jakarta Selatan pada hari Rabu, tanggal 2 Juni 2021, oleh ... Menghukum Penggugat ... sebesar Rp340.000,00",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/download_file/78d6a4a9107befb7ad487be9827724c1/pdf/zaebf924ec5fe14491b7323231373334",
+     "berkas": "sumber_halaman/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "putusan_pengadilan",
+     "bukti_txt": "sumber_halaman/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+     "sha256_txt": "4cbc9655264303446ce7004c88705481c9c71050cd9ef116fe189a054a9f57c5",
+     "bukti_pdf": "mentah/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.pdf",
+     "bukti_pdf_asli": "mentah/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36__teks.pdf"
+    },
+    "putusan_pengadilan_2": {
+     "isi": "PT Alfa Fintech Indonesia sebagai Penggugat melawan Tergugat PT Qomunitas Petani Satu dalam perkara wanprestasi Nomor 263/Pdt.G/2021/PN Jkt.Sel, PN Jakarta Selatan, dibacakan 26 Oktober 2021. Amar: gugatan dikabulkan sebagian dengan verstek; Tergugat dinyatakan telah melakukan wanprestasi; Tergugat dihukum melunasi pinjaman yang jatuh tempo beserta penalti.",
+     "kutipan": "Penggugat: PT Alfa Fintech Indonesia ... Mengabulkan gugatan Penggugat sebagian dengan verstek ... Menyatakan bahwa Tergugat telah melakukan tindakan cidera janji (wanprestasi) terhadap Penggugat",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/zaed397df09296cc9959313432303538.html",
+     "berkas": "sumber_halaman/X001__p2_putusan_ma_zaed397d.txt",
+     "asal": "halaman diakses langsung (2026-12-23 (html (tab Chrome agen K7_MA)) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "putusan_pengadilan",
+     "bukti_txt": "sumber_halaman/X001__p2_putusan_ma_zaed397d.txt",
+     "sha256_txt": "5df083b7aa2eec8527cacbdb8ad1124c6717eb9b4b2816084327df8e5e8a7e74",
+     "bukti_pdf": "bukti_pdf/X001/X001__p2_putusan_ma_zaed397d.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X001/X001__p2_putusan_ma_zaed397d.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X001/X001__p2_putusan_ma_zaed397d__teks.pdf"
+    },
     "layanan": {
      "isi": "Menurut finaton.com (situs perbandingan pinjaman, diakses 2026-12-22), Kreditcepat (PT Alfa Fintech Indonesia) menyediakan pinjaman dana tunai online tanpa agunan.",
      "kutipan": "Kreditcepat merupakan perusahaan penyedia pinjaman dana tunai yang dapat diakses secara online dan tanpa agunan.",
@@ -1648,14 +1705,19 @@
    "penelusuran_isian_kosong": {
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
       "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
       "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
       "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
       "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
       "X001__p2_finaton_profil.txt",
+      "X001__p2_putusan_ma_zaebf924.txt",
+      "X001__p2_putusan_ma_zaed397d.txt",
       "X001__p2_tempo_hapus.txt",
       "X001__p2_wb_20250209_pinjaman_pribadi.txt",
       "X001__p2_wb_20250216_kebijakan_privasi.txt",
@@ -1663,6 +1725,7 @@
      ],
      "penelusuran_tambahan": [
       "X001 sumber artikel blog 2025 (tidak relevan dengan sasaran pasar)",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat segmen usaha)",
       "berkas diperiksa: X001_pt_alfa_fintech_indonesia.txt; enam arsip artikel kreditcepat.co.id (edukasi investasi, tidak memuat profil); X001__p2_tempo_hapus.txt (berita pembatalan OJK 17 Okt 2021)",
       "cari: \"PT Alfa Fintech Indonesia\" KREDITCEPAT (tidak ada sumber yang disimpan memuat sasaran pasar)",
       "pola/grep: grep 'segmen|pinjaman|wilayah|biaya|tenor|plafon|pendapatan|karyawan|direktur|akta|pemegang' di semua berkas X001: hanya artikel edukasi dan berita Tempo; tidak ada data segmen, biaya, tenor, pendapatan, atau pengurus",
@@ -1672,14 +1735,19 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
       "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
       "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
       "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
       "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
       "X001__p2_finaton_profil.txt",
+      "X001__p2_putusan_ma_zaebf924.txt",
+      "X001__p2_putusan_ma_zaed397d.txt",
       "X001__p2_tempo_hapus.txt",
       "X001__p2_wb_20250209_pinjaman_pribadi.txt",
       "X001__p2_wb_20250216_kebijakan_privasi.txt",
@@ -1687,6 +1755,7 @@
      ],
      "penelusuran_tambahan": [
       "X001 artikel blog 2025 (tidak relevan)",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat calon pelanggan awal)",
       "arsip.py daftar kreditcepat.co.id (0 tangkapan)",
       "berkas diperiksa: X001_pt_alfa_fintech_indonesia.txt; enam arsip artikel kreditcepat.co.id (edukasi investasi, tidak memuat profil); X001__p2_tempo_hapus.txt (berita pembatalan OJK 17 Okt 2021)",
       "pola/grep: grep 'segmen|pinjaman|wilayah|biaya|tenor|plafon|pendapatan|karyawan|direktur|akta|pemegang' di semua berkas X001: hanya artikel edukasi dan berita Tempo; tidak ada data segmen, biaya, tenor, pendapatan, atau pengurus",
@@ -1696,14 +1765,19 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
       "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
       "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
       "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
       "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
       "X001__p2_finaton_profil.txt",
+      "X001__p2_putusan_ma_zaebf924.txt",
+      "X001__p2_putusan_ma_zaed397d.txt",
       "X001__p2_tempo_hapus.txt",
       "X001__p2_wb_20250209_pinjaman_pribadi.txt",
       "X001__p2_wb_20250216_kebijakan_privasi.txt",
@@ -1711,6 +1785,7 @@
      ],
      "penelusuran_tambahan": [
       "X001 artikel blog 2025 (tidak relevan)",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat pendapatan)",
       "berkas diperiksa: X001_pt_alfa_fintech_indonesia.txt; enam arsip artikel kreditcepat.co.id (edukasi investasi, tidak memuat profil); X001__p2_tempo_hapus.txt (berita pembatalan OJK 17 Okt 2021)",
       "pola/grep: grep 'segmen|pinjaman|wilayah|biaya|tenor|plafon|pendapatan|karyawan|direktur|akta|pemegang' di semua berkas X001: hanya artikel edukasi dan berita Tempo; tidak ada data segmen, biaya, tenor, pendapatan, atau pengurus",
       "putaran 2: arsip.py ambil kebijakan_privasi 2025 dan pinjaman_pribadi 2025 (artikel edukasi, tanpa layanan/wilayah/alamat PT)",
@@ -1720,14 +1795,19 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
       "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
       "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
       "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
       "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
       "X001__p2_finaton_profil.txt",
+      "X001__p2_putusan_ma_zaebf924.txt",
+      "X001__p2_putusan_ma_zaed397d.txt",
       "X001__p2_tempo_hapus.txt",
       "X001__p2_wb_20250209_pinjaman_pribadi.txt",
       "X001__p2_wb_20250216_kebijakan_privasi.txt",
@@ -1735,6 +1815,7 @@
      ],
      "penelusuran_tambahan": [
       "X001 artikel blog 2025 (tidak relevan)",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat biaya)",
       "berkas diperiksa: X001_pt_alfa_fintech_indonesia.txt; enam arsip artikel kreditcepat.co.id (edukasi investasi, tidak memuat profil); X001__p2_tempo_hapus.txt (berita pembatalan OJK 17 Okt 2021)",
       "finaton.com menyebut 'tanpa memberlakukan biaya' sebagai klaim pemasaran tanpa angka; tidak dikutip",
       "pola/grep: grep 'segmen|pinjaman|wilayah|biaya|tenor|plafon|pendapatan|karyawan|direktur|akta|pemegang' di semua berkas X001: hanya artikel edukasi dan berita Tempo; tidak ada data segmen, biaya, tenor, pendapatan, atau pengurus",
@@ -1745,14 +1826,19 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
       "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
       "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
       "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
       "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
       "X001__p2_finaton_profil.txt",
+      "X001__p2_putusan_ma_zaebf924.txt",
+      "X001__p2_putusan_ma_zaed397d.txt",
       "X001__p2_tempo_hapus.txt",
       "X001__p2_wb_20250209_pinjaman_pribadi.txt",
       "X001__p2_wb_20250216_kebijakan_privasi.txt",
@@ -1760,6 +1846,7 @@
      ],
      "penelusuran_tambahan": [
       "X001 artikel blog 2025 (tidak relevan)",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat tenor dan plafon)",
       "arsip.py daftar kreditcepat.co.id (0 tangkapan)",
       "berkas diperiksa: X001_pt_alfa_fintech_indonesia.txt; enam arsip artikel kreditcepat.co.id (edukasi investasi, tidak memuat profil); X001__p2_tempo_hapus.txt (berita pembatalan OJK 17 Okt 2021)",
       "finaton.com menampilkan 'Rp300 Rp400' hanya sebagai pilihan kalkulator, bukan plafon perusahaan; tidak dikutip",
@@ -1770,14 +1857,19 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
       "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
       "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
       "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
       "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
       "X001__p2_finaton_profil.txt",
+      "X001__p2_putusan_ma_zaebf924.txt",
+      "X001__p2_putusan_ma_zaed397d.txt",
       "X001__p2_tempo_hapus.txt",
       "X001__p2_wb_20250209_pinjaman_pribadi.txt",
       "X001__p2_wb_20250216_kebijakan_privasi.txt",
@@ -1785,6 +1877,7 @@
      ],
      "penelusuran_tambahan": [
       "X001 artikel blog 2025 (tidak relevan)",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat rencana gagal bayar)",
       "berkas diperiksa: X001_pt_alfa_fintech_indonesia.txt; enam arsip artikel kreditcepat.co.id (edukasi investasi, tidak memuat profil); X001__p2_tempo_hapus.txt (berita pembatalan OJK 17 Okt 2021)",
       "pola/grep: grep 'segmen|pinjaman|wilayah|biaya|tenor|plafon|pendapatan|karyawan|direktur|akta|pemegang' di semua berkas X001: hanya artikel edukasi dan berita Tempo; tidak ada data segmen, biaya, tenor, pendapatan, atau pengurus",
       "putaran 2: arsip.py ambil kebijakan_privasi 2025 dan pinjaman_pribadi 2025 (artikel edukasi, tanpa layanan/wilayah/alamat PT)",
@@ -1794,14 +1887,19 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
       "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
       "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
       "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
       "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
       "X001__p2_finaton_profil.txt",
+      "X001__p2_putusan_ma_zaebf924.txt",
+      "X001__p2_putusan_ma_zaed397d.txt",
       "X001__p2_tempo_hapus.txt",
       "X001__p2_wb_20250209_pinjaman_pribadi.txt",
       "X001__p2_wb_20250216_kebijakan_privasi.txt",
@@ -1809,6 +1907,7 @@
      ],
      "penelusuran_tambahan": [
       "X001 artikel blog 2025 (tidak relevan)",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat rencana data)",
       "arsip.py daftar kreditcepat.co.id (0 tangkapan)",
       "berkas diperiksa: X001_pt_alfa_fintech_indonesia.txt; enam arsip artikel kreditcepat.co.id (edukasi investasi, tidak memuat profil); X001__p2_tempo_hapus.txt (berita pembatalan OJK 17 Okt 2021)",
       "pola/grep: grep 'segmen|pinjaman|wilayah|biaya|tenor|plafon|pendapatan|karyawan|direktur|akta|pemegang' di semua berkas X001: hanya artikel edukasi dan berita Tempo; tidak ada data segmen, biaya, tenor, pendapatan, atau pengurus",
@@ -1818,14 +1917,19 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
       "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
       "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
       "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
       "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
       "X001__p2_finaton_profil.txt",
+      "X001__p2_putusan_ma_zaebf924.txt",
+      "X001__p2_putusan_ma_zaed397d.txt",
       "X001__p2_tempo_hapus.txt",
       "X001__p2_wb_20250209_pinjaman_pribadi.txt",
       "X001__p2_wb_20250216_kebijakan_privasi.txt",
@@ -1833,6 +1937,7 @@
      ],
      "penelusuran_tambahan": [
       "X001 artikel blog 2025 (tidak relevan)",
+      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat rencana sdm)",
       "berkas diperiksa: X001_pt_alfa_fintech_indonesia.txt; enam arsip artikel kreditcepat.co.id (edukasi investasi, tidak memuat profil); X001__p2_tempo_hapus.txt (berita pembatalan OJK 17 Okt 2021)",
       "pola/grep: grep 'segmen|pinjaman|wilayah|biaya|tenor|plafon|pendapatan|karyawan|direktur|akta|pemegang' di semua berkas X001: hanya artikel edukasi dan berita Tempo; tidak ada data segmen, biaya, tenor, pendapatan, atau pengurus",
       "putaran 2: arsip.py ambil kebijakan_privasi 2025 dan pinjaman_pribadi 2025 (artikel edukasi, tanpa layanan/wilayah/alamat PT)",
@@ -1841,7 +1946,7 @@
      ]
     }
    },
-   "catatan": "4_11: Penjelasan OJK (Tempo, 17 Okt 2021) soal pembatalan tanda terdaftar sudah ada di isian alasan_keluar_resmi_ojk dan tidak diubah. finaton.com adalah situs perbandingan dengan kepentingan komisi, jadi jenis sumbernya dicatat sebagai direktori_pihak_ketiga. Halaman kreditcepat.co.id tidak tersedia sebagai profil, hanya artikel edukasi arsip 2025. Putaran 2: arsip kreditcepat.co.id 2025 (kebijakan privasi, pinjaman pribadi) hanya artikel edukasi tanpa profil PT, sehingga isian finaton.com dipertahankan dengan catatan sumber pembanding. Daftar Wayback: 95 tangkapan, tidak ada tentang kami. | 3_15: Lima artikel kreditcepat.co.id (arsip 2025, X001__cara_*.txt) berisi konten investasi generik dan tidak memuat profil perusahaan; domain tampaknya sudah berganti isi, sehingga tidak dipakai. Deskripsi dan produk diambil dari Finaton (direktori pihak ketiga, halaman diunduh). Tempo menyebut situs resmi tetapi nomor telepon tidak ikut dikutip. riwayat_perusahaan terisi dari Tempo."
+   "catatan": "8_5: Penetapan (bukan putusan pokok): perkara dicabut sebelum jawab-menjawab. Berkas X001__manual_..._2.txt dan _3.txt hanya berisi kepala tautan dan catatan pengunduhan tanpa teks putusan, sehingga tidak dikutip. Kuasa hukum PT dalam penetapan adalah Kantor Hukum Hutauruk Mirdiyan Roem & Partners, bukan pihak perkara. | 8_9: Penetapan dan putusan kepailitan X001 (X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36*) tidak dikerjakan di batch ini karena sudah menjadi isian putusan_pengadilan dari batch lain. | 4_11: Penjelasan OJK (Tempo, 17 Okt 2021) soal pembatalan tanda terdaftar sudah ada di isian alasan_keluar_resmi_ojk dan tidak diubah. finaton.com adalah situs perbandingan dengan kepentingan komisi, jadi jenis sumbernya dicatat sebagai direktori_pihak_ketiga. Halaman kreditcepat.co.id tidak tersedia sebagai profil, hanya artikel edukasi arsip 2025. Putaran 2: arsip kreditcepat.co.id 2025 (kebijakan privasi, pinjaman pribadi) hanya artikel edukasi tanpa profil PT, sehingga isian finaton.com dipertahankan dengan catatan sumber pembanding. Daftar Wayback: 95 tangkapan, tidak ada tentang kami. | 3_15: Lima artikel kreditcepat.co.id (arsip 2025, X001__cara_*.txt) berisi konten investasi generik dan tidak memuat profil perusahaan; domain tampaknya sudah berganti isi, sehingga tidak dipakai. Deskripsi dan produk diambil dari Finaton (direktori pihak ketiga, halaman diunduh). Tempo menyebut situs resmi tetapi nomor telepon tidak ikut dikutip. riwayat_perusahaan terisi dari Tempo."
   },
   {
    "kode": "X002",
@@ -2750,8 +2855,9 @@
    "penelusuran_isian_kosong": {
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 2,
+     "berkas_arsip_diperiksa": 3,
      "daftar_berkas": [
+      "X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt",
       "X004__p2_ojk_terdaftar_jun2020.txt",
       "X004_pt_arthatech_internasional_manajemen.txt"
      ],
@@ -2763,8 +2869,9 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 2,
+     "berkas_arsip_diperiksa": 3,
      "daftar_berkas": [
+      "X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt",
       "X004__p2_ojk_terdaftar_jun2020.txt",
       "X004_pt_arthatech_internasional_manajemen.txt"
      ],
@@ -2775,8 +2882,9 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 2,
+     "berkas_arsip_diperiksa": 3,
      "daftar_berkas": [
+      "X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt",
       "X004__p2_ojk_terdaftar_jun2020.txt",
       "X004_pt_arthatech_internasional_manajemen.txt"
      ],
@@ -2787,8 +2895,9 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 2,
+     "berkas_arsip_diperiksa": 3,
      "daftar_berkas": [
+      "X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt",
       "X004__p2_ojk_terdaftar_jun2020.txt",
       "X004_pt_arthatech_internasional_manajemen.txt"
      ],
@@ -2799,8 +2908,9 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 2,
+     "berkas_arsip_diperiksa": 3,
      "daftar_berkas": [
+      "X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt",
       "X004__p2_ojk_terdaftar_jun2020.txt",
       "X004_pt_arthatech_internasional_manajemen.txt"
      ],
@@ -2810,8 +2920,9 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 2,
+     "berkas_arsip_diperiksa": 3,
      "daftar_berkas": [
+      "X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt",
       "X004__p2_ojk_terdaftar_jun2020.txt",
       "X004_pt_arthatech_internasional_manajemen.txt"
      ],
@@ -2822,8 +2933,9 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 2,
+     "berkas_arsip_diperiksa": 3,
      "daftar_berkas": [
+      "X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt",
       "X004__p2_ojk_terdaftar_jun2020.txt",
       "X004_pt_arthatech_internasional_manajemen.txt"
      ],
@@ -2833,7 +2945,7 @@
      ]
     }
    },
-   "catatan": "4_2: Entitas keluar (keluar_tambahan). Sumber: arsip situs kaching.id Agustus 2020, dataset entitas. Situs menyatakan terdaftar di OJK pada 30 April 2019, sedangkan Direktori OJK mencatat 2019-05-28 s.d. 2020-06-11; perbedaan ini dicatat dan tidak dipakai untuk isian. Isian produk, layanan, jenis_pendanaan, biaya, saluran, dan riwayat sudah ada, sehingga tidak dikerjakan ulang. Pencarian putusan pengadilan dan dokumen akta belum dilakukan pada batch ini. | 3_13: Tangkapan kaching.id Agustus 2020 dan daftar OJK 11 Juni 2020 dipakai. Daftar OJK menulis jenis usaha konvensional dan tanda terdaftar 30 April 2019; tanggal keluar dari daftar yang tercatat di Direktori (2020-06-11) tidak dikutip karena tidak ada sumber OJK pencabutan yang tersimpan. Kaching! tidak muncul di artikel pencabutan CNBC 2021 yang diunduh."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_2: Entitas keluar (keluar_tambahan). Sumber: arsip situs kaching.id Agustus 2020, dataset entitas. Situs menyatakan terdaftar di OJK pada 30 April 2019, sedangkan Direktori OJK mencatat 2019-05-28 s.d. 2020-06-11; perbedaan ini dicatat dan tidak dipakai untuk isian. Isian produk, layanan, jenis_pendanaan, biaya, saluran, dan riwayat sudah ada, sehingga tidak dikerjakan ulang. Pencarian putusan pengadilan dan dokumen akta belum dilakukan pada batch ini. | 3_13: Tangkapan kaching.id Agustus 2020 dan daftar OJK 11 Juni 2020 dipakai. Daftar OJK menulis jenis usaha konvensional dan tanda terdaftar 30 April 2019; tanggal keluar dari daftar yang tercatat di Direktori (2020-06-11) tidak dikutip karena tidak ada sumber OJK pencabutan yang tersimpan. Kaching! tidak muncul di artikel pencabutan CNBC 2021 yang diunduh."
   },
   {
    "kode": "X005",
@@ -3471,10 +3583,11 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
       "X006__about_us.txt",
       "X006__how_it_works.txt",
+      "X006__manual_putusan_pt_assetku_mitra_bangsa_kepailit_39.txt",
       "X006__p2_newall_ojk.txt",
       "X006_pt_assetku_mitra_bangsa.txt"
      ],
@@ -3486,7 +3599,7 @@
      ]
     }
    },
-   "catatan": "4_11: Arsip about_us tahun 2019 dipakai untuk susunan pengurus, tanggal arsip 2019-10-17. Kartu jabatan dan bio tidak konsisten (bio Andre menyebut Komisaris dan juga Direktur Utama di perusahaan lain), jadi hanya kalimat bio yang dikutip. Putaran 2: daftar Wayback assetkita.com hanya 1 tangkapan yang sudah tersimpan; tidak ada unduhan baru. Dead end. | 3_15: Situs assetkita.com dan arsip 2019 dipakai. Snippet LinkedIn dan companyhouse.id tidak dikutip karena halaman tersebut tidak tersimpan sebagai berkas. Halaman asetku.co.id di hasil pencarian adalah domain lain (pihak berbeda), tidak dipakai."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_11: Arsip about_us tahun 2019 dipakai untuk susunan pengurus, tanggal arsip 2019-10-17. Kartu jabatan dan bio tidak konsisten (bio Andre menyebut Komisaris dan juga Direktur Utama di perusahaan lain), jadi hanya kalimat bio yang dikutip. Putaran 2: daftar Wayback assetkita.com hanya 1 tangkapan yang sudah tersimpan; tidak ada unduhan baru. Dead end. | 3_15: Situs assetkita.com dan arsip 2019 dipakai. Snippet LinkedIn dan companyhouse.id tidak dikutip karena halaman tersebut tidak tersimpan sebagai berkas. Halaman asetku.co.id di hasil pencarian adalah domain lain (pihak berbeda), tidak dipakai."
   },
   {
    "kode": "X007",
@@ -4442,14 +4555,16 @@
    "penelusuran_isian_kosong": {
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat segmen)",
       "X010__p2_ojk_tolak_danakita.txt (hanya berisi siaran pers penolakan izin, tidak ada info segmen)",
       "cari web: \"PT Danakita Data Prima\" putusan pailit (hanya hasil berita OJK dan CNBC Indonesia, tidak ada putusan)",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
@@ -4462,14 +4577,16 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat calon pelanggan awal)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4482,14 +4599,16 @@
     },
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat produk)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4502,14 +4621,16 @@
     },
     "layanan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat layanan)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4522,14 +4643,16 @@
     },
     "saluran": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat saluran)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4542,14 +4665,16 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat wilayah)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4562,14 +4687,16 @@
     },
     "jenis_pendanaan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat jenis pendanaan)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4582,14 +4709,16 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat pendapatan)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4602,14 +4731,16 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat biaya)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4622,14 +4753,16 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat tenor dan plafon)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4642,14 +4775,16 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat rencana gagal bayar)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4662,14 +4797,16 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat rencana data)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4682,14 +4819,16 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt",
       "X010__p2_cnbc_danakita.txt",
       "X010__p2_live_beranda.txt",
       "X010__p2_ojk_tolak_danakita.txt",
       "X010_pt_danakita_data_prima.txt"
      ],
      "penelusuran_tambahan": [
+      "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat rencana sdm)",
       "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
       "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
       "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
@@ -4701,7 +4840,7 @@
      ]
     }
    },
-   "catatan": "4_2: Entitas keluar. Sumber resmi (siaran pers OJK arsip Wayback 2019): OJK menolak perizinan dan membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima karena POJK 77/POJK.01/2016, pemeriksaan 25 Juni 2018 dan verifikasi lapangan 2-4 Juli 2018. Isian ini sudah ada di isian_sudah_ada dan tidak diulang. Isian operasional (produk, layanan, wilayah, dan lainnya) tidak pernah dioperasikan, dan sumber yang ada tidak memuatnya, sehingga dibiarkan kosong. Tidak ada putusan pengadilan yang ditemukan. Dataset tidak memuat arsip situs (danakita.com tidak punya teks arsip). | 3_14: Entitas gagal sebelum berjalan: situs dan aplikasi tidak tercantum di Direktori, arsip situs kosong, sehingga sebagian besar isian produk tidak tersedia dari sumber publik. Rilis OJK tidak memuat profil bisnis. Tanggal tercatat di Direktori 2018-01-25 (ENT X010)."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 8_5: Berkas manual X010 hanya hasil pencarian Direktori Putusan MA yang kosong; hasil nihil ini dicatat di penelusuran, bukan sebagai fakta. Berkas X010__p2_live_beranda.txt berasal dari halaman domain parkir yang dijual dan tidak dipakai. Berkas X010__p2_ojk_tolak_danakita.txt dan X010__p2_cnbc_danakita.txt berada di luar masukan putaran ini dan tidak dikutip. | 4_2: Entitas keluar. Sumber resmi (siaran pers OJK arsip Wayback 2019): OJK menolak perizinan dan membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima karena POJK 77/POJK.01/2016, pemeriksaan 25 Juni 2018 dan verifikasi lapangan 2-4 Juli 2018. Isian ini sudah ada di isian_sudah_ada dan tidak diulang. Isian operasional (produk, layanan, wilayah, dan lainnya) tidak pernah dioperasikan, dan sumber yang ada tidak memuatnya, sehingga dibiarkan kosong. Tidak ada putusan pengadilan yang ditemukan. Dataset tidak memuat arsip situs (danakita.com tidak punya teks arsip). | 3_14: Entitas gagal sebelum berjalan: situs dan aplikasi tidak tercantum di Direktori, arsip situs kosong, sehingga sebagian besar isian produk tidak tersedia dari sumber publik. Rilis OJK tidak memuat profil bisnis. Tanggal tercatat di Direktori 2018-01-25 (ENT X010)."
   },
   {
    "kode": "X011",
@@ -7540,8 +7679,9 @@
    "penelusuran_isian_kosong": {
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt",
       "X019__p2_econopost_optima.txt",
       "X019__p2_putusan_ma.txt",
       "X019_pt_evian_teknologi_indonesia.txt"
@@ -7554,8 +7694,9 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt",
       "X019__p2_econopost_optima.txt",
       "X019__p2_putusan_ma.txt",
       "X019_pt_evian_teknologi_indonesia.txt"
@@ -7568,8 +7709,9 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt",
       "X019__p2_econopost_optima.txt",
       "X019__p2_putusan_ma.txt",
       "X019_pt_evian_teknologi_indonesia.txt"
@@ -7582,8 +7724,9 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt",
       "X019__p2_econopost_optima.txt",
       "X019__p2_putusan_ma.txt",
       "X019_pt_evian_teknologi_indonesia.txt"
@@ -7596,8 +7739,9 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt",
       "X019__p2_econopost_optima.txt",
       "X019__p2_putusan_ma.txt",
       "X019_pt_evian_teknologi_indonesia.txt"
@@ -7610,8 +7754,9 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt",
       "X019__p2_econopost_optima.txt",
       "X019__p2_putusan_ma.txt",
       "X019_pt_evian_teknologi_indonesia.txt"
@@ -7623,8 +7768,9 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt",
       "X019__p2_econopost_optima.txt",
       "X019__p2_putusan_ma.txt",
       "X019_pt_evian_teknologi_indonesia.txt"
@@ -7636,7 +7782,7 @@
      ]
     }
    },
-   "catatan": "4_1: Berita econopost (media) memuat pembubaran PT Evian Teknologi Indonesia sejak 13 April 2022 dan likuidasi; ini bukan putusan pengadilan. Isian deskripsi dan riwayat sudah ada. | 3_13: Halaman depan arsip Oktober 2021 dan artikel The Econopost (April 2022) adalah dua-satunya sumber tersimpan. Daftar OJK menyatakan tanda terdaftar 2019-12-20 dan tercatat hingga 2021-07-27, tetapi tanggal itu bukan dari sumber web dan tidak dikutip. Arsip optimaapp.co.id 2022 berisi konten situs lain (berita game), sehingga tidak dipakai."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_1: Berita econopost (media) memuat pembubaran PT Evian Teknologi Indonesia sejak 13 April 2022 dan likuidasi; ini bukan putusan pengadilan. Isian deskripsi dan riwayat sudah ada. | 3_13: Halaman depan arsip Oktober 2021 dan artikel The Econopost (April 2022) adalah dua-satunya sumber tersimpan. Daftar OJK menyatakan tanda terdaftar 2019-12-20 dan tercatat hingga 2021-07-27, tetapi tanggal itu bukan dari sumber web dan tidak dikutip. Arsip optimaapp.co.id 2022 berisi konten situs lain (berita game), sehingga tidak dipakai."
   },
   {
    "kode": "X020",
@@ -7755,12 +7901,13 @@
    "penelusuran_isian_kosong": {
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -7779,12 +7926,13 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -7803,12 +7951,13 @@
     },
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -7826,12 +7975,13 @@
     },
     "layanan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -7849,12 +7999,13 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -7872,12 +8023,13 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -7895,12 +8047,13 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -7918,12 +8071,13 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -7941,12 +8095,13 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -7964,12 +8119,13 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -7987,12 +8143,13 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X020__5_cara_mudah_melunasi_utangmu.txt",
       "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt",
       "X020__cara_menggunakan_layanan_call_center_mandiri.txt",
       "X020__category_investasi_reksa_dana.txt",
+      "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt",
       "X020__p2_ojk_22jan2021.txt",
       "X020__p2_wb_20201031_beranda.txt",
       "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt",
@@ -8009,7 +8166,7 @@
      ]
     }
    },
-   "catatan": "4_14: Domain finsy.co.id yang tersimpan berisi artikel blog keuangan dan beranda tanpa profil layanan pinjaman; artikel bertanda penulis mykredit dan daftar kategori tidak dipakai. Tidak ada isian yang bisa dikutip dari sumber resmi. | 3_14: Profil bisnis finsy minim di arsip yang diunduh. Artikel blog Finsy menyebut pinjaman online dari lembaga keuangan resmi, tetapi tidak merinci produk. Tanda terdaftar S-614/NB.213/2019 tanggal 30 Oktober 2019 (ENT X020). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_14: Domain finsy.co.id yang tersimpan berisi artikel blog keuangan dan beranda tanpa profil layanan pinjaman; artikel bertanda penulis mykredit dan daftar kategori tidak dipakai. Tidak ada isian yang bisa dikutip dari sumber resmi. | 3_14: Profil bisnis finsy minim di arsip yang diunduh. Artikel blog Finsy menyebut pinjaman online dari lembaga keuangan resmi, tetapi tidak merinci produk. Tanda terdaftar S-614/NB.213/2019 tanggal 30 Oktober 2019 (ENT X020). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
   },
   {
    "kode": "X021",
@@ -8402,11 +8559,13 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 13,
      "daftar_berkas": [
       "X021__about_html.txt",
       "X021__career_html.txt",
       "X021__kebijakanprivasi_html.txt",
+      "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt",
+      "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27_2.txt",
       "X021__p2_ch_profil.txt",
       "X021__p2_newall_ojk.txt",
       "X021__p2_wb_20180808_faq.txt",
@@ -8418,6 +8577,7 @@
      ],
      "penelusuran_tambahan": [
       "X021__about_html.txt, X021__pinjaman_html.txt (tidak menyebut pendapatan perusahaan)",
+      "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt dan _27_2.txt (halaman About Us 2018 dan About 2019 (do-it.id) tidak memuat pendapatan, modal, laporan keuangan, akta, atau putusan pengadilan; 'Rp 700+ M' hanya dana tersalurkan; kata kunci putusan, pengadilan, pailit, PKPU tidak cocok)",
       "X021__syaratdan_html.txt (memuat biaya Jasa 24% per tahun, tetapi pendapatan perusahaan tidak dirinci; belum dikutip karena bukan angka pendapatan)",
       "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
       "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
@@ -8426,7 +8586,7 @@
      ]
     }
    },
-   "catatan": "4_12: Sumber arsip about, career, FAQ, kebijakan privasi, pinjaman, syarat, dan companyhouse. Pencarian putusan pailit mengembalikan halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan yang tersimpan sebagai berkas. | 3_15: Kutipan OJK primer (pengumuman pencabutan izin) belum tersimpan. Snippet Putusan Mahkamah Agung di hasil pencarian menyebut izin dicabut 7 Des 2020, tetapi halaman tidak diunduh sehingga tidak dikutip. Newall dipakai sebagai direktori pihak ketiga. Glints dan companyhouse.id hanya snippet."
+   "catatan": "8_6: Salinan Wayback About (2019-12-06) memuat susunan Jajaran Direksi dan Komisaris (Winston Lays Direktur Utama, Kadi Kusuma Direktur dan pemegang saham, Budianto Ali pemegang saham, Yenny Lukito Komisaris), tetapi direksi_komisaris dan pemegang_saham sudah ada dan tidak ditulis ulang. Halaman menyebut 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta. Isian sudah ada yang tidak ditulis ulang: alamat_kantor, tahun_berdiri, dan lainnya. | 4_12: Sumber arsip about, career, FAQ, kebijakan privasi, pinjaman, syarat, dan companyhouse. Pencarian putusan pailit mengembalikan halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan yang tersimpan sebagai berkas. | 3_15: Kutipan OJK primer (pengumuman pencabutan izin) belum tersimpan. Snippet Putusan Mahkamah Agung di hasil pencarian menyebut izin dicabut 7 Des 2020, tetapi halaman tidak diunduh sehingga tidak dikutip. Newall dipakai sebagai direktori pihak ketiga. Glints dan companyhouse.id hanya snippet."
   },
   {
    "kode": "X022",
@@ -9313,11 +9473,12 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
       "X024__blog_how_to_make_a_loan_in_the_cash_loan_applicati.txt",
       "X024__cara_melihat_kontak_darurat_di_akulaku.txt",
+      "X024__manual_putusan_pailit_pkpu_perdata_dengan_nama__21.txt",
       "X024__p2_ojk_pengumuman_terdaftar.txt",
       "X024__p2_putusan_ma.txt",
       "X024__p2_wb_20260305_tentang_kami.txt",
@@ -9333,11 +9494,12 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
       "X024__blog_how_to_make_a_loan_in_the_cash_loan_applicati.txt",
       "X024__cara_melihat_kontak_darurat_di_akulaku.txt",
+      "X024__manual_putusan_pailit_pkpu_perdata_dengan_nama__21.txt",
       "X024__p2_ojk_pengumuman_terdaftar.txt",
       "X024__p2_putusan_ma.txt",
       "X024__p2_wb_20260305_tentang_kami.txt",
@@ -9353,11 +9515,12 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
       "X024__blog_how_to_make_a_loan_in_the_cash_loan_applicati.txt",
       "X024__cara_melihat_kontak_darurat_di_akulaku.txt",
+      "X024__manual_putusan_pailit_pkpu_perdata_dengan_nama__21.txt",
       "X024__p2_ojk_pengumuman_terdaftar.txt",
       "X024__p2_putusan_ma.txt",
       "X024__p2_wb_20260305_tentang_kami.txt",
@@ -9371,11 +9534,12 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
       "X024__blog_how_to_make_a_loan_in_the_cash_loan_applicati.txt",
       "X024__cara_melihat_kontak_darurat_di_akulaku.txt",
+      "X024__manual_putusan_pailit_pkpu_perdata_dengan_nama__21.txt",
       "X024__p2_ojk_pengumuman_terdaftar.txt",
       "X024__p2_putusan_ma.txt",
       "X024__p2_wb_20260305_tentang_kami.txt",
@@ -9391,11 +9555,12 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
       "X024__blog_how_to_make_a_loan_in_the_cash_loan_applicati.txt",
       "X024__cara_melihat_kontak_darurat_di_akulaku.txt",
+      "X024__manual_putusan_pailit_pkpu_perdata_dengan_nama__21.txt",
       "X024__p2_ojk_pengumuman_terdaftar.txt",
       "X024__p2_putusan_ma.txt",
       "X024__p2_wb_20260305_tentang_kami.txt",
@@ -9408,7 +9573,7 @@
      ]
     }
    },
-   "catatan": "4_1: Halaman blog Cashwagon arsip 2020 dipakai sebagai sumber. X024__cara_melihat_kontak_darurat_di_akulaku.txt dan X024__syarat_pinjaman_ksp_pangestu.txt tidak dipakai karena bukan halaman perusahaan ini. | 3_13: Domain cashwagon.id memiliki tangkapan 2026 (Akulaku, KSP Pangestu, dan dc lapangan) yang bukan konten Cashwagon, sehingga tidak dipakai. Tanggal keluar dari OJK menurut daftar Direktori (tercatat sampai 2021-11-17) tidak dikutip karena tidak ada sumber OJK yang tersimpan untuk pencabutan. Pernyataan 'tercatat hingga 2021' perlu dikonfirmasi dari pengumuman pencabutan OJK. Cari.py menemukan pengumuman OJK 2017, dan itu satu-satunya sumber OJK."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_1: Halaman blog Cashwagon arsip 2020 dipakai sebagai sumber. X024__cara_melihat_kontak_darurat_di_akulaku.txt dan X024__syarat_pinjaman_ksp_pangestu.txt tidak dipakai karena bukan halaman perusahaan ini. | 3_13: Domain cashwagon.id memiliki tangkapan 2026 (Akulaku, KSP Pangestu, dan dc lapangan) yang bukan konten Cashwagon, sehingga tidak dipakai. Tanggal keluar dari OJK menurut daftar Direktori (tercatat sampai 2021-11-17) tidak dikutip karena tidak ada sumber OJK yang tersimpan untuk pencabutan. Pernyataan 'tercatat hingga 2021' perlu dikonfirmasi dari pengumuman pencabutan OJK. Cari.py menemukan pengumuman OJK 2017, dan itu satu-satunya sumber OJK."
   },
   {
    "kode": "X025",
@@ -11910,8 +12075,9 @@
    "penelusuran_isian_kosong": {
     "deskripsi_singkat": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -11931,8 +12097,9 @@
     },
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -11951,8 +12118,9 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -11970,8 +12138,9 @@
     },
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -11990,8 +12159,9 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -12009,8 +12179,9 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -12028,8 +12199,9 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -12047,8 +12219,9 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -12066,8 +12239,9 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -12085,8 +12259,9 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -12104,8 +12279,9 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
+     "berkas_arsip_diperiksa": 6,
      "daftar_berkas": [
+      "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt",
       "X032__p2_companyhouse.txt",
       "X032__p2_ojk_19feb2020.txt",
       "X032__p2_ojk_pembatalan_lpmubti.txt",
@@ -12122,7 +12298,7 @@
      ]
     }
    },
-   "catatan": "4_11: Arsip Wayback smartcapital.id 2024-11-14 berisi konten judi slot (DOKU188), domain itu disusupi, jadi tidak dipakai. companyhouse.id adalah direktori pihak ketiga yang hanya memuat nomor usaha dan alamat (alamat sudah ada di isian). Halaman OJK 19 Feb 2020 tidak memuat PT Pinjam Meminjam Global. Tidak ada laporan keuangan, akta, atau susunan pengurus yang bisa dikutip. Putaran 2: Wayback smartcapital.id: daftar 31 tangkapan, semua 2023 ke atas (CDX tidak memuat tangkapan sebelum 2023). Tangkapan tentang, kontak, dan aplikasi 2023 kosong (75 karakter). Tidak ada tangkapan sebelum domain disusupi. Tiga unduhan gagal, nol berkas baru. Dead end. Putaran 4: pengumuman OJK 19 Feb 2020 (ojk.go.id) memuat PT Pinjam Meminjam Global dan platform Pinjam; dipakai untuk layanan. Pencarian putusan lewat WebSearch tidak menemukan putusan pengadilan atas PT ini. | 3_11: Domain smartcapital.id pada arsip 14 Nov 2024 telah diambil alih situs judi online (Doku188) dan tidak dipakai. Snapshot yang layak tidak ditemukan di daftar arsip. Entitas keluar; hanya riwayat dari OJK 19 Feb 2020 yang bisa dikutip. Nama aplikasi Pinjam tidak punya halaman resmi yang bisa diakses."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_11: Arsip Wayback smartcapital.id 2024-11-14 berisi konten judi slot (DOKU188), domain itu disusupi, jadi tidak dipakai. companyhouse.id adalah direktori pihak ketiga yang hanya memuat nomor usaha dan alamat (alamat sudah ada di isian). Halaman OJK 19 Feb 2020 tidak memuat PT Pinjam Meminjam Global. Tidak ada laporan keuangan, akta, atau susunan pengurus yang bisa dikutip. Putaran 2: Wayback smartcapital.id: daftar 31 tangkapan, semua 2023 ke atas (CDX tidak memuat tangkapan sebelum 2023). Tangkapan tentang, kontak, dan aplikasi 2023 kosong (75 karakter). Tidak ada tangkapan sebelum domain disusupi. Tiga unduhan gagal, nol berkas baru. Dead end. Putaran 4: pengumuman OJK 19 Feb 2020 (ojk.go.id) memuat PT Pinjam Meminjam Global dan platform Pinjam; dipakai untuk layanan. Pencarian putusan lewat WebSearch tidak menemukan putusan pengadilan atas PT ini. | 3_11: Domain smartcapital.id pada arsip 14 Nov 2024 telah diambil alih situs judi online (Doku188) dan tidak dipakai. Snapshot yang layak tidak ditemukan di daftar arsip. Entitas keluar; hanya riwayat dari OJK 19 Feb 2020 yang bisa dikutip. Nama aplikasi Pinjam tidak punya halaman resmi yang bisa diakses."
   },
   {
    "kode": "X033",
@@ -12782,9 +12958,10 @@
    "penelusuran_isian_kosong": {
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 9,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "X034__faq.txt",
+      "X034__manual_putusan_pt_pundiku_mitra_sejahtera_kepai_37.txt",
       "X034__p2_cnbc_cabut_2021.txt",
       "X034__p2_wb_20200322_about.txt",
       "X034__p2_wb_20200322_kontak_2020.txt",
@@ -12803,9 +12980,10 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 9,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "X034__faq.txt",
+      "X034__manual_putusan_pt_pundiku_mitra_sejahtera_kepai_37.txt",
       "X034__p2_cnbc_cabut_2021.txt",
       "X034__p2_wb_20200322_about.txt",
       "X034__p2_wb_20200322_kontak_2020.txt",
@@ -12823,7 +13001,7 @@
      ]
     }
    },
-   "catatan": "4_11: FAQ arsip 2020-03-22 menyebut 'PT. KAS Utama Digital (Pundiku)' sebagai penyelenggara, nama PT yang berbeda dari PT Pundiku Mitra Sejahtera. Kutipan produk dan wilayah diambil dari FAQ situs Pundiku (pundiku.net) yang kalimatnya tidak menyebut nama PT tersebut; dicatat di sini supaya penguji bisa menilai. Tidak ada angka pinjaman yang dikutip. Pencabutan izin oleh OJK sudah tercatat di alasan_keluar_resmi_ojk. Putaran 2: about 2020 dan syarat PDF 2020 Pundiku dua unduhan baru: hanya memuat kantor pusat di Bali dan klausul UMKM, tidak ada pengurus, akta, atau laporan keuangan. | 3_13: FAQ Pundiku menyebut 'PT. KAS Utama Digital (Pundiku)' sebagai penyelenggara, sedangkan nama di daftar OJK dan CNBC adalah PT Pundiku Mitra Sejahtera; isi FAQ itu tidak dipakai untuk identitas badan hukum. Halaman pr-025025 (2023) dan lainnya berisi konten Akulaku, sehingga tidak dipakai. Halaman keuangan 2021 tidak memuat angka dan hanya menjadi jejak."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_11: FAQ arsip 2020-03-22 menyebut 'PT. KAS Utama Digital (Pundiku)' sebagai penyelenggara, nama PT yang berbeda dari PT Pundiku Mitra Sejahtera. Kutipan produk dan wilayah diambil dari FAQ situs Pundiku (pundiku.net) yang kalimatnya tidak menyebut nama PT tersebut; dicatat di sini supaya penguji bisa menilai. Tidak ada angka pinjaman yang dikutip. Pencabutan izin oleh OJK sudah tercatat di alasan_keluar_resmi_ojk. Putaran 2: about 2020 dan syarat PDF 2020 Pundiku dua unduhan baru: hanya memuat kantor pusat di Bali dan klausul UMKM, tidak ada pengurus, akta, atau laporan keuangan. | 3_13: FAQ Pundiku menyebut 'PT. KAS Utama Digital (Pundiku)' sebagai penyelenggara, sedangkan nama di daftar OJK dan CNBC adalah PT Pundiku Mitra Sejahtera; isi FAQ itu tidak dipakai untuk identitas badan hukum. Halaman pr-025025 (2023) dan lainnya berisi konten Akulaku, sehingga tidak dipakai. Halaman keuangan 2021 tidak memuat angka dan hanya menjadi jejak."
   },
   {
    "kode": "X035",
@@ -14482,9 +14660,10 @@
    "penelusuran_isian_kosong": {
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X039__cara_kerja_karir.txt",
+      "X039__manual_putusan_pengadilan_pt_sinergi_mitra_fina_34.txt",
       "X039__p2_cnbc_45_cabut_2021.txt",
       "X039__p2_cnbc_daftar_2021.txt",
       "X039__p2_putusan_ma.txt",
@@ -14507,9 +14686,10 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X039__cara_kerja_karir.txt",
+      "X039__manual_putusan_pengadilan_pt_sinergi_mitra_fina_34.txt",
       "X039__p2_cnbc_45_cabut_2021.txt",
       "X039__p2_cnbc_daftar_2021.txt",
       "X039__p2_putusan_ma.txt",
@@ -14532,9 +14712,10 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X039__cara_kerja_karir.txt",
+      "X039__manual_putusan_pengadilan_pt_sinergi_mitra_fina_34.txt",
       "X039__p2_cnbc_45_cabut_2021.txt",
       "X039__p2_cnbc_daftar_2021.txt",
       "X039__p2_putusan_ma.txt",
@@ -14557,9 +14738,10 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X039__cara_kerja_karir.txt",
+      "X039__manual_putusan_pengadilan_pt_sinergi_mitra_fina_34.txt",
       "X039__p2_cnbc_45_cabut_2021.txt",
       "X039__p2_cnbc_daftar_2021.txt",
       "X039__p2_putusan_ma.txt",
@@ -14582,9 +14764,10 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X039__cara_kerja_karir.txt",
+      "X039__manual_putusan_pengadilan_pt_sinergi_mitra_fina_34.txt",
       "X039__p2_cnbc_45_cabut_2021.txt",
       "X039__p2_cnbc_daftar_2021.txt",
       "X039__p2_putusan_ma.txt",
@@ -14607,9 +14790,10 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X039__cara_kerja_karir.txt",
+      "X039__manual_putusan_pengadilan_pt_sinergi_mitra_fina_34.txt",
       "X039__p2_cnbc_45_cabut_2021.txt",
       "X039__p2_cnbc_daftar_2021.txt",
       "X039__p2_putusan_ma.txt",
@@ -14631,7 +14815,7 @@
      ]
     }
    },
-   "catatan": "4_3: Identitas perusahaan dicek dari syarat dan ketentuan arsip 6 Agustus 2020 (PT Sinergi Mitra Finansial). Data direksi berasal dari halaman tim arsip 2020, bukan data terkini. | 3_13: Situs kredible.co.id memakai nama 'Kredible' untuk PT Sinergi Mitra Finansial. Halaman tim dan syarat tahun 2020 dipakai. Artikel CNBC 2021 mencantumkan PT Sinergi Mitra Finansial dalam daftar pencabutan, tanggal berlaku tidak dicantumkan. Daftar Direktori (tanda terdaftar 2019-04-08) tidak dikutip."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_3: Identitas perusahaan dicek dari syarat dan ketentuan arsip 6 Agustus 2020 (PT Sinergi Mitra Finansial). Data direksi berasal dari halaman tim arsip 2020, bukan data terkini. | 3_13: Situs kredible.co.id memakai nama 'Kredible' untuk PT Sinergi Mitra Finansial. Halaman tim dan syarat tahun 2020 dipakai. Artikel CNBC 2021 mencantumkan PT Sinergi Mitra Finansial dalam daftar pencabutan, tanggal berlaku tidak dicantumkan. Daftar Direktori (tanda terdaftar 2019-04-08) tidak dikutip."
   },
   {
    "kode": "X040",
@@ -16238,8 +16422,9 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
+     "berkas_arsip_diperiksa": 8,
      "daftar_berkas": [
+      "X044__manual_putusan_pengadilan_pt_teknologi_indonesi_9.txt",
       "X044__p2_cnn_onehope.txt",
       "X044__p2_kumparan_ilegal.txt",
       "X044__pinjaman_html.txt",
@@ -16256,8 +16441,9 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
+     "berkas_arsip_diperiksa": 8,
      "daftar_berkas": [
+      "X044__manual_putusan_pengadilan_pt_teknologi_indonesi_9.txt",
       "X044__p2_cnn_onehope.txt",
       "X044__p2_kumparan_ilegal.txt",
       "X044__pinjaman_html.txt",
@@ -16274,8 +16460,9 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
+     "berkas_arsip_diperiksa": 8,
      "daftar_berkas": [
+      "X044__manual_putusan_pengadilan_pt_teknologi_indonesi_9.txt",
       "X044__p2_cnn_onehope.txt",
       "X044__p2_kumparan_ilegal.txt",
       "X044__pinjaman_html.txt",
@@ -16291,8 +16478,9 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
+     "berkas_arsip_diperiksa": 8,
      "daftar_berkas": [
+      "X044__manual_putusan_pengadilan_pt_teknologi_indonesi_9.txt",
       "X044__p2_cnn_onehope.txt",
       "X044__p2_kumparan_ilegal.txt",
       "X044__pinjaman_html.txt",
@@ -16308,7 +16496,7 @@
      ]
     }
    },
-   "catatan": "4_5: Nama di S&K dan halaman pinjaman (PT Teknologi Indonesia Sejahtera) berbeda dari nama entitas (PT Teknologi Indonesia Sentosa), sehingga bagian itu tidak dipakai. Kumparan (18 Oktober 2021): One Hope mengembalikan tanda daftar per Agustus 2021 dan OJK mengarahkan hanya penagihan. LK 2020 tertulis Unaudited. Kontak dan alamat dari arsip wayback 2020. Isian biaya, tenor_dan_plafon, dan laporan_keuangan sudah ada di data sebelumnya, sehingga hanya LK 2020 yang ditulis sebagai laporan_keuangan_lengkap. CNN Indonesia (18 Oktober 2021, arsip X044__p2_cnn_onehope.txt) menyebut 'One Hope dari PT. Teknologi Indonesia Sentosa', sehingga nama entitas terkonfirmasi media. | 3_13: Laporan keuangan dari dua berkas PDF (audit sheet) yang tertulis 'Unaudited' dan kolom tahunnya terbaca dengan pemetaan 2019 dan 2020 dari urutan baris; pembacaan kolom perlu dikonfirmasi karena PDF hasil tangkapan memisahkan kolom. Pendirian dan keluar dari OJK: sumber OJK tidak ditemukan untuk One Hope; hasil cari OJK 'Siaran Pers' terkait lain. Entitas ini juga muncul dalam daftar pencabutan CNBC/Econopost September 2021, tetapi kutipan itu belum dipakai karena berasal dari berkas lain."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_5: Nama di S&K dan halaman pinjaman (PT Teknologi Indonesia Sejahtera) berbeda dari nama entitas (PT Teknologi Indonesia Sentosa), sehingga bagian itu tidak dipakai. Kumparan (18 Oktober 2021): One Hope mengembalikan tanda daftar per Agustus 2021 dan OJK mengarahkan hanya penagihan. LK 2020 tertulis Unaudited. Kontak dan alamat dari arsip wayback 2020. Isian biaya, tenor_dan_plafon, dan laporan_keuangan sudah ada di data sebelumnya, sehingga hanya LK 2020 yang ditulis sebagai laporan_keuangan_lengkap. CNN Indonesia (18 Oktober 2021, arsip X044__p2_cnn_onehope.txt) menyebut 'One Hope dari PT. Teknologi Indonesia Sentosa', sehingga nama entitas terkonfirmasi media. | 3_13: Laporan keuangan dari dua berkas PDF (audit sheet) yang tertulis 'Unaudited' dan kolom tahunnya terbaca dengan pemetaan 2019 dan 2020 dari urutan baris; pembacaan kolom perlu dikonfirmasi karena PDF hasil tangkapan memisahkan kolom. Pendirian dan keluar dari OJK: sumber OJK tidak ditemukan untuk One Hope; hasil cari OJK 'Siaran Pers' terkait lain. Entitas ini juga muncul dalam daftar pencabutan CNBC/Econopost September 2021, tetapi kutipan itu belum dipakai karena berasal dari berkas lain."
   },
   {
    "kode": "X045",

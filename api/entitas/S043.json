@@ -6,6 +6,61 @@
  "aplikasi": "KlikA2C",
  "situs": "https://klika2c.co.id",
  "fakta": {
+  "laporan_keuangan_lengkap": {
+   "isi": "Laporan posisi keuangan dan laba rugi PT Aman Cermat Cepat (KlikA2C) per 31 Desember 2025, dalam jutaan rupiah: total aset 19.402; ekuitas 16.366; total liabilitas 3.036; pendapatan neto 2.784; rugi tahun berjalan (11.835). Opini audit 2025 pada halaman: laporan keuangan menyajikan secara wajar sesuai Standar Akuntansi Keuangan di Indonesia.",
+   "kutipan": "Total aset 19.402 ... Ekuitas 16.366 Liabilitas jangka pendek 772 ... Total liabilitas 3.036 ... Pendapatan neto 2.784 ... Rugi tahun berjalan (11.835) ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar",
+   "url": "https://klika2c.co.id/tentang-kami",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025__teks.pdf"
+   ]
+  },
+  "laporan_keuangan_2024_lengkap": {
+   "isi": "Laporan posisi keuangan dan laba rugi PT Aman Cermat Cepat (KlikA2C) per 31 Desember 2024, dalam jutaan rupiah: total aset 22.328; ekuitas 10.826; total liabilitas 11.502; pendapatan neto 2.976; rugi tahun berjalan (4.367). Opini audit 2024 pada halaman: laporan keuangan menyajikan secara wajar sesuai Standar Akuntansi Keuangan di Indonesia.",
+   "kutipan": "Total aset 22.328 ... Ekuitas 10.826 Liabilitas jangka pendek 9.411 ... Total liabilitas 11.502 ... Pendapatan neto 2.976 ... Rugi tahun berjalan (4.367) ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar",
+   "url": "https://klika2c.co.id/tentang-kami",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2024.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran_lengkap": {
+   "isi": "Statistik KlikA2C di halaman, data per 22 Desember 2026: total pinjaman tersalurkan Rp 47.727.220.000; jumlah pinjaman tersalurkan 55; jumlah pendana 9; jumlah peminjam 20; total outstanding pinjaman Rp 52.316.319.585,03. Halaman tidak menulis periode tiap angka secara jelas (tab Per Akhir Bulan Lalu, Tahun Berjalan, Sejak Didirikan).",
+   "kutipan": "Data per 22 Desember 2026. ... Rp 47.727.220.000 ... Jumlah Pinjaman Tersalurkan 55 ... Jumlah Pendana 9 ... Jumlah Peminjam 20 ... Rp 52.316.319.585,03",
+   "url": "https://klika2c.co.id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025__teks.pdf"
+   ]
+  },
+  "jenis_pendanaan": {
+   "isi": "Pinjaman: platform mempertemukan pemberi pinjaman dan penerima pinjaman. Pemberi pinjaman menentukan sendiri kepada penerima pinjaman mana dana disalurkan dan menanggung risiko kredit serta kerugian jika ada.",
+   "kutipan": "KlikA2C adalah platform digital yang menjembatani pemberi dan penerima pinjaman ... Menanggung resiko kredit dan kerugian jika ada",
+   "url": "https://klika2c.co.id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025__teks.pdf"
+   ]
+  },
+  "saluran": {
+   "isi": "Platform digital KlikA2C yang menjembatani pemberi dan penerima pinjaman. Halaman tidak merinci kanal lain (situs atau aplikasi) secara terpisah.",
+   "kutipan": "KlikA2C adalah platform digital yang menjembatani pemberi dan penerima pinjaman",
+   "url": "https://klika2c.co.id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tentang Kami KlikA2C (diakses 2026-12-19) menyebut R. Ananda Hamid (Commisioner), Yogi Romadhan (Business Director), dan Angela Oetama (Operational Director).",
    "kutipan": "Dewan Komisaris & Direksi R. Ananda Hamid Commisioner Yogi Romadhan Business Director Angela Oetama Operational Director",
@@ -213,20 +268,6 @@
    "jenis_sumber": "dokumen_resmi_ojk",
    "bukti": []
   },
-  "saluran": {
-   "isi": "Layanan disalurkan melalui platform daring: aplikasi \"KlikA2C\" dan situs https://klika2c.co.id (nama aplikasi dan situs yang didaftarkan ke OJK).",
-   "kutipan": "PT Aman Cermat Cepat\nKlikA2C\nKEP-87/D.05/2019\n30 September 2019\nKonvensional",
-   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
-   "jenis_sumber": "dokumen_resmi_ojk",
-   "bukti": []
-  },
-  "jenis_pendanaan": {
-   "isi": "Konvensional (menurut Direktori OJK). Direktori tidak memuat pembagian konsumen atau produktif.",
-   "kutipan": "PT Aman Cermat Cepat\nKlikA2C\nKEP-87/D.05/2019\n30 September 2019\nKonvensional",
-   "url": "Direktori Penyelenggara LPBBTI, ojk.go.id (URL berkas tidak tercatat di log unduhan)",
-   "jenis_sumber": "dokumen_resmi_ojk",
-   "bukti": []
-  },
   "pendaftaran_pse": {
    "isi": "KlikA2C (klika2c.co.id), status Terdaftar, terdaftar 21 Jul 2025; WWW.KLIKA2C.CO.ID (klika2c.co.id), status Dicabut Mandiri, terdaftar 26 Oct 2021",
    "kutipan": "KlikA2C | klika2c.co.id | AMAN CERMAT CEPAT | Domestik | Terdaftar | 21 Jul 2025 | WWW.KLIKA2C.CO.ID | klika2c.co.id | AMAN CERMAT CEPAT | Domestik | Dicabut Mandiri | 26 Oct 2021",
@@ -251,6 +292,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_riplay.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2024.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__tambahan_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__tambahan_3.txt",
@@ -265,6 +308,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_riplay__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__tambahan_1.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__tambahan_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__tambahan_2.pdf",
@@ -285,6 +332,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_laporan_keuangan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_privasi.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_riplay.pdf",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_tentang_kami.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_tentang_kami.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025__cetak_tab.pdf"
  ]
 }

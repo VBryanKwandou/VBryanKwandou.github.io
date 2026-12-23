@@ -1,40 +1,40 @@
 {
  "judul": "Arsip data penelitian LPBBTI (cadangan statis)",
- "dibangun": "2026-12-23 13:11 WITA",
- "commit_sumber": "567dbf4bcb1d91815090233962dd78a911de50d5",
- "tanggal_commit_sumber": "2026-12-23T13:05:16+08:00",
+ "dibangun": "2026-12-23 23:10 WITA",
+ "commit_sumber": "56ed633ae3253844bde8d35bd466e60867a6b2c7",
+ "tanggal_commit_sumber": "2026-12-23T23:06:00+08:00",
  "repo_sumber": "VBryanKwandou/referensi-usulan-ta-2361021 (privat)",
- "jumlah_berkas": 11366,
- "jumlah_bita": 3213206270,
- "jumlah_pdf": 4594,
+ "jumlah_berkas": 11845,
+ "jumlah_bita": 3600455263,
+ "jumlah_pdf": 4887,
  "situs": [
   {
    "id": 0,
    "repo": "VBryanKwandou/VBryanKwandou.github.io",
    "pages": "https://vbryankwandou.github.io/",
-   "berkas": 5263,
-   "bita": 880719478
+   "berkas": 5378,
+   "bita": 878979280
   },
   {
    "id": 1,
    "repo": "VBryanKwandou/arsip-data-ojk-1",
    "pages": "https://vbryankwandou.github.io/arsip-data-ojk-1/",
-   "berkas": 2267,
-   "bita": 922743832
+   "berkas": 2237,
+   "bita": 922659657
   },
   {
    "id": 2,
    "repo": "VBryanKwandou/arsip-data-ojk-2",
    "pages": "https://vbryankwandou.github.io/arsip-data-ojk-2/",
-   "berkas": 2640,
-   "bita": 919259590
+   "berkas": 2667,
+   "bita": 920028435
   },
   {
    "id": 3,
    "repo": "VBryanKwandou/arsip-data-ojk-3",
    "pages": "https://vbryankwandou.github.io/arsip-data-ojk-3/",
-   "berkas": 1196,
-   "bita": 490483370
+   "berkas": 1563,
+   "bita": 878787891
   }
  ],
  "kategori": [
@@ -53,20 +53,20 @@
   {
    "id": "03_profil_hasil_gabung",
    "berkas": 8,
-   "bita": 5138363,
+   "bita": 5247204,
    "pdf": 0
   },
   {
    "id": "04_sumber_halaman_teks",
-   "berkas": 2013,
-   "bita": 28837752,
+   "berkas": 2101,
+   "bita": 31706199,
    "pdf": 0
   },
   {
    "id": "05_bukti_pdf",
-   "berkas": 3538,
-   "bita": 900975445,
-   "pdf": 3532
+   "berkas": 3569,
+   "bita": 904590857,
+   "pdf": 3563
   },
   {
    "id": "06_dokumen_resmi_pdf",
@@ -100,26 +100,26 @@
   },
   {
    "id": "11_isian_agen_mentah_per_batch",
-   "berkas": 51,
-   "bita": 3241910,
+   "berkas": 62,
+   "bita": 3366440,
    "pdf": 0
   },
   {
    "id": "12_tugas_dan_instruksi_agen",
-   "berkas": 47,
-   "bita": 3467024,
+   "berkas": 59,
+   "bita": 3541028,
    "pdf": 0
   },
   {
    "id": "13_log_perayapan_dan_pencarian",
-   "berkas": 62,
-   "bita": 1445539,
+   "berkas": 66,
+   "bita": 1457219,
    "pdf": 0
   },
   {
    "id": "14_skrip",
-   "berkas": 70,
-   "bita": 382603,
+   "berkas": 75,
+   "bita": 442224,
    "pdf": 0
   },
   {
@@ -131,20 +131,20 @@
   {
    "id": "16_data_uji_18_entitas",
    "berkas": 1366,
-   "bita": 117966854,
+   "bita": 118002889,
    "pdf": 112
   },
   {
    "id": "18_bahan_mentah_asli_html_pdf",
-   "berkas": 593,
-   "bita": 290009563,
-   "pdf": 120
+   "berkas": 718,
+   "bita": 425466813,
+   "pdf": 219
   },
   {
    "id": "19_unduhan_manual_browser_fisik",
-   "berkas": 4,
-   "bita": 61970,
-   "pdf": 0
+   "berkas": 207,
+   "bita": 244874988,
+   "pdf": 163
   },
   {
    "id": "aturan-bi-uu-dan-ojk-sebelum-2015",
@@ -173,13 +173,13 @@
   {
    "id": "data mentah (berkas induk)",
    "berkas": 1,
-   "bita": 1353080,
+   "bita": 1430321,
    "pdf": 0
   },
   {
    "id": "data-ojk (berkas induk)",
    "berkas": 15,
-   "bita": 7094382,
+   "bita": 7094387,
    "pdf": 2
   },
   {
@@ -197,7 +197,7 @@
   {
    "id": "uji-buta-tersensor",
    "berkas": 193,
-   "bita": 467018,
+   "bita": 469927,
    "pdf": 0
   }
  ],
@@ -379,6 +379,10 @@
    "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
   {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X021/X021__p2_wayback_20191206131401.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
    "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X021/X021__p2_wb_20191206_r3_wb_statistik.html",
    "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
@@ -396,6 +400,10 @@
   },
   {
    "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X044/X044__p2_kumparan_ilegal.html",
+   "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
+  },
+  {
+   "jalur": "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/html_S053__manual_laporan_keuangan_publikasi_pt_inclusive__45.html",
    "alasan": "memuat pola data pribadi atau kunci; tidak diterbitkan"
   },
   {

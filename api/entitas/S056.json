@@ -6,6 +6,16 @@
  "aplikasi": "KreditPro",
  "situs": "www.kreditpro.id",
  "fakta": {
+  "laporan_keuangan": {
+   "isi": "Salinan Wayback profil KreditPro (tangkapan 28 Mei 2023) mencantumkan laporan laba rugi akumulasi tahun yang berakhir 31 Desember 2022 untuk PT Tri Digi Fin: pendapatan Rp14.974.240.000 dan beban operasional Rp2.276.092. Halaman menulis satuan 'dalam jutaan Rupiah', sedangkan angkanya tidak konsisten dengan satuan itu, sehingga angka dicatat apa adanya.",
+   "kutipan": "Pendapatan Rp14.974.240.000 Beban Operasional Rp2.276.092",
+   "url": "https://web.archive.org/web/20230528053210/https://kreditpro.id/profil-perusahaan",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Siaran pers DBS Indonesia (dbs.com/newsroom, tanggal siaran tidak tercantum di berkas): Alexander Rusli disebut sebagai Komisaris Utama KreditPro.",
    "kutipan": "Komisaris Utama KreditPro Alexander Rusli",
@@ -48,17 +58,6 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_dbs.txt",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_dbs.pdf",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_dbs__teks.pdf"
-   ]
-  },
-  "laporan_keuangan": {
-   "isi": "Laba rugi tahun buku 31 Desember 2022 (dalam tampilan situs): pendapatan Rp14.974.240.000; beban operasional Rp2.276.092; laba/rugi Rp2.276.092. Angka ini berupa ringkasan laporan inhouse di situs, bukan laporan audit, dan satuannya tidak konsisten.",
-   "kutipan": "Akumulasi untuk Tahun yang Berakhir Pada tanggal 31 Desember 2022 (dalam jutaan Rupiah) Pendapatan Rp14.974.240.000 Beban Operasional Rp2.276.092 Laba/Rugi Rp2.276.092",
-   "url": "https://web.archive.org/web/20230528053210/https://kreditpro.id/profil-perusahaan",
-   "jenis_sumber": "arsip_wayback",
-   "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_wb_20230528_profil.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_profil.pdf",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_profil__teks.pdf"
    ]
   },
   "deskripsi_singkat": {
@@ -288,6 +287,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__en_registration_type_borrower_badan_usaha.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__en_registration_type_borrower_badan_usaha_individu.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__manual_profil_perusahaan_akta_pendirian_susunan_42.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_dbs.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_wb_20180415_about_2018.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_wb_20230528_biaya.txt",
@@ -302,6 +303,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower_badan_usaha_individu__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__kebijakan_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_dbs.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_dbs__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__p2_wb_20230528_biaya.pdf",
@@ -324,9 +326,21 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__kebijakan_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__pinjaman_working_capital_loan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S056__risiko_pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__manual_profil_perusahaan_akta_pendirian_susunan_42.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_dbs.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wayback_20230528053210.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wayback_20230528053210__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wayback_20230528053210__teks_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wayback_20230528054027.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wayback_20230528054027__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wayback_20230528054027__teks_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wb_20180415_about_2018.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wb_20230528_biaya.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wb_20230528_profil.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wb_20230528_profil.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S056__manual_profil_perusahaan_akta_pendirian_susunan_42 (2).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S056__manual_profil_perusahaan_akta_pendirian_susunan_42.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S056__manual_profil_perusahaan_akta_pendirian_susunan_42.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.pdf"
  ]
 }

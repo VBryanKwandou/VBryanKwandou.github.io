@@ -6,6 +6,16 @@
  "aplikasi": "AdaKami",
  "situs": "https://www.adakami.id/",
  "fakta": {
+  "laporan_keuangan": {
+   "isi": "Laporan posisi keuangan PT Pembiayaan Digital Indonesia (aplikasi AdaKami) per 31 Desember 2025, dalam jutaan Rupiah: jumlah aset 1.243.651, jumlah liabilitas 780.273, jumlah ekuitas 463.378; laba bersih tahun berjalan 2025 sebesar 112.007 dan pendapatan 2.058.494 (dokumen PDF financial-report-2025 yang diunduh dari tautan di halaman About AdaKami).",
+   "kutipan": "Jumlah Ekuitas 463.378 Jumlah Liabilitas dan Ekuitas 1.243.651 ... Laba Bersih Tahun Berjalan 112.007",
+   "url": "https://static.adakami.id/gfe/www/content/financial-report-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Direktur Keuangan AdaKami: Valentina Juveline (disebut pada agenda 26 Agustus 2026 di halaman about situs adakami.id).",
    "kutipan": "Ibu Valentina Juveline, Direktur Keuangan AdaKami",
@@ -36,16 +46,6 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_01.txt",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_01.pdf",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_01__teks.pdf"
-   ]
-  },
-  "laporan_keuangan": {
-   "isi": "Laporan keuangan tahun buku 2025 (PDF resmi di static.adakami.id, dalam jutaan rupiah): pendapatan 2.058.494; laba bersih tahun berjalan 112.007; jumlah aset 1.243.651 per 31 Desember 2025.",
-   "kutipan": "Pendapatan 2.058.494 ... Laba Bersih Tahun Berjalan 112.007 ... Jumlah Aset 1.243.651",
-   "url": "https://static.adakami.id/gfe/www/content/financial-report-2025.pdf",
-   "jenis_sumber": "laporan_keuangan",
-   "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_03.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_03__teks.pdf"
    ]
   },
   "keanggotaan_asosiasi": {
@@ -302,6 +302,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_about_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_lk_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.pdf",
@@ -327,6 +331,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_02__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_03__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_lk_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf",
@@ -348,8 +353,20 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_membuat_skck_dan_cara_membuatnya_apaka.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_yuk_turunkan_risiko_investasi_dengan_trik_ber.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__p2_about_tab.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__p2_about_tab__cetak_tab.pdf",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__p2_lk_2025.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__p2_lk_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44 (2).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44 (3).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44 (4).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4.pdf"
  ]
 }

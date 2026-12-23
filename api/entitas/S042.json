@@ -6,6 +6,16 @@
  "aplikasi": "AdaModal",
  "situs": "www.adamodal.co.id",
  "fakta": {
+  "laporan_keuangan": {
+   "isi": "Laporan tahunan 2024 PT Solid Fintek Indonesia (posisi keuangan dan laba rugi per 31 Desember 2024, PDF asli): opini audit 2024 'Wajar Dengan Pengecualian'; total aset Rp9.952.432.273; total ekuitas Rp9.940.121.676; jumlah pendapatan Rp6.550.876.361; laba (rugi) tahun berjalan Rp(569.810.372).",
+   "kutipan": "Opini Audit 2024 : Wajar Dengan Pengecualian ... Total Aset 9.952.432.273 ... Total Ekuitas 9.940.121.676 ... Jumlah Pendapatan 6.550.876.361 ... Laba (Rugi) Tahun Berjalan (569.810.372)",
+   "url": "https://drive.usercontent.google.com/download?id=1JPRfAi3Et4gHeNEFV_sFPrtDjqzMgyby&export=download",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tim Kami AdaModal mencantumkan Safety Welya Niti sebagai Direktur (tanggal data halaman tidak tercantum).",
    "kutipan": "Safety Welya Niti",
@@ -331,6 +341,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_04.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_05.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__p2_p8_laporan_tahunan_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__p2_wb_20191208_r3_aboutus_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__p2_wb_20191208_r3_teamus_2019.txt",
@@ -354,6 +365,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_05__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_06.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__p2_wb_20191208_r3_teamus_2019.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__p2_wb_20191208_r3_teamus_2019__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__privacy_web.pdf",
@@ -383,7 +395,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__report.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S042/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S042/S042__p2_wb_20191208_r3_aboutus_2019.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S042/S042__p2_wb_20191208_r3_teamus_2019.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S042/S042__p2_wb_20191208_r3_teamus_2019.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.pdf"
  ]
 }

@@ -60,6 +60,38 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__p2_uji_350a1905__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Halaman Tentang Kami restock.id (arsip Wayback 16 April 2024) menyatakan ekosistem Restock melibatkan mitra penyedia teknologi dan pusat pergudangan di seluruh Indonesia.",
+   "kutipan": "pusat pergudangan di seluruh Indonesia",
+   "url": "https://web.archive.org/web/20240416011502/https://restock.id/company/about",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__company_about.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__company_about.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__company_about__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Header situs restock.id (arsip Wayback 12 Agustus 2020) menampilkan TKB90 : 100%.",
+   "kutipan": "Tentang Kami TKB90 : 100% MASUK",
+   "url": "https://web.archive.org/web/20200812143814/https://www.restock.id/borrower/product",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__borrower_product.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__borrower_product.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__borrower_product__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Ringkasan informasi produk RIPLAY borrower (restock.id, diakses 19 Desember 2026): biaya layanan platform 1% s.d. 3%; biaya administrasi 0,1% s.d. 0,2% per bulan; keterangan sesuai ketentuan yang berlaku.",
+   "kutipan": "Biaya Layanan Platform 1 % s.d. 3 %",
+   "url": "https://restock.id/files/public/riplay-restock-id-borrower.pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_pdf_01__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tentang Restock (akses langsung, tanpa tanggal data) memuat biografi Muhammad Audi Vialdo (Direktur Utama) dan Rega Prasidhagiwa Sardjono (Direktur).",
    "kutipan": "Muhammad Audi Vialdo, warga negara Indonesia, berdomisili di DKI Jakarta. ... Rega Prasidhagiwa Sardjono, warga negara Indonesia, berdomisili di DKI Jakarta.",
@@ -255,17 +287,6 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_01__teks.pdf"
    ]
   },
-  "biaya": {
-   "isi": "Ringkasan laporan keuangan 2025: pendapatan Rp 8.279.750.757; beban Rp 864.779.372; beban umum dan administrasi Rp 11.053.685.869; total aset Rp 12.845.712.528; ekuitas Rp 9.536.020.688.",
-   "kutipan": "Beban Umum dan Adminis...Rp 11.053.685.869",
-   "url": "https://restock.id/report/financial",
-   "jenis_sumber": "",
-   "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_13.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13.pdf",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S002/S002__live_13__teks.pdf"
-   ]
-  },
   "badan_hukum": {
    "isi": "PT Cerita Teknologi Indonesia, izin usaha KEP-52/D.05/2021 tanggal 2021-06-02",
    "kutipan": "PT Cerita Teknologi Indonesia\n  \n  Restock.ID\n  \n  KEP-52/D.05/2021",
@@ -302,9 +323,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S002_pt_cerita_teknologi_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__borrower_product.txt",
@@ -336,6 +355,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_pdf_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_pdf_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__live_pdf_03.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__manual_laporan_keuangan_2023_dan_2024_pt_cerita_6.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_mintos_a.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_mintos_b.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__p2_uji_350a1905.txt",
@@ -435,12 +455,15 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__lender_product.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__product_borrower.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S002__product_lender.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S002/S002__manual_laporan_keuangan_2023_dan_2024_pt_cerita_6.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S002/S002__p2_mintos_a.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S002/S002__p2_mintos_b.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S002/S002__p2_uji_350a1905.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S002/S002__p2_uji_3698caf8.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S002/S002__p2_uji_659ba933.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S002/S002__p2_uji_be2c7445.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S002/S002__p2_wb_20210920_lk_list_2021.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S002/S002__p2_wb_20210920_lk_list_2021.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S002__manual_laporan_keuangan_2023_dan_2024_pt_cerita_6.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S002__manual_laporan_keuangan_2023_dan_2024_pt_cerita_6.pdf"
  ]
 }

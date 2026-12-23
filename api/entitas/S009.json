@@ -127,6 +127,56 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__p2_uji_26a15795__teks.pdf"
    ]
   },
+  "akta_pendirian": {
+   "isi": "PT Mediator Komunitas Indonesia didirikan berdasarkan Akta Notaris No. 19 tanggal 16 September 2015 yang dibuat di hadapan Ashoya Ratam, S.H., M.Kn., Notaris di Jakarta Selatan. Akta pendirian disahkan Menteri Hukum dan HAM melalui Surat Keputusan No. AHU-2457403.AH.01.01. Tahun 2015 tanggal 22 September 2015 (sumber: laporan keuangan teraudit tahun buku 2025, catatan 1 Umum).",
+   "kutipan": "didirikan berdasarkan Akta Notaris No. 19 tanggal 16 ... Ashoya Ratam, S.H., M.Kn., Notaris di Jakarta Selatan",
+   "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal dasar 11.000 saham; modal ditempatkan dan disetor penuh 11.000 saham senilai Rp11.000.000.000 (tahun buku 2025, catatan 14 Modal Saham).",
+   "kutipan": "Authorized –11.000 shares ... disetor penuh – 11.000 saham",
+   "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan teraudit tahun buku 2025 (per 31 Desember 2025, diotorisasi terbit oleh Dewan Direksi 28 April 2026): modal ditempatkan dan disetor penuh Rp11.000.000.000; karyawan tetap 8 orang pada 31 Desember 2025 (tidak diaudit).",
+   "kutipan": "mempunyai karyawan tetap masing-masing sebanyak 8",
+   "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf"
+   ]
+  },
+  "direksi_komisaris_lengkap": {
+   "isi": "Susunan komisaris dan direksi per 31 Desember 2025 (akta RUPS luar biasa no. 15 tanggal 13 Agustus 2024): Komisaris Ronald Haeg S Halomoan; Direktur Utama Bonar Gema Soaloon; Direktur Lia Arti Setiawati.",
+   "kutipan": "Ronald Haeg S Halomoan ... Bonar Gema Soaloon ... Lia Arti Setiawati",
+   "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf"
+   ]
+  },
+  "pemegang_saham_lengkap": {
+   "isi": "Pemegang saham (catatan 15 Modal Saham, laporan keuangan tahun buku 2025): Crowdo Holdings Pte Ltd 8.500 saham (77%, Rp8.500.000.000); IR. Gottfried Tampubolon 2.500 saham (23%, Rp2.500.000.000).",
+   "kutipan": "Crowdo Holdings Pte Ltd ... IR.Gottfried Tampubolon",
+   "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf"
+   ]
+  },
   "biaya": {
    "isi": "Kebijakan biaya Crowdo (Tabel 1, biaya bagi peminjam): manfaat ekonomi 0,1% per hari dan denda keterlambatan 0,1% per hari untuk invoice financing, PO financing, dan working capital; biaya diambil dari nilai pencairan. Halaman tidak bertanggal.",
    "kutipan": "Bagi peminjam, biaya-biaya diambil dari nilai pencairan saat dilakukan pencairan. ... Manfaat Ekonomi 0,1% per hari ... Denda Keterlambatan 0,1% per hari",
@@ -342,6 +392,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__live_03.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__live_04.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_4.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__p2_laporan_keuangan_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__p2_uji_26a15795.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__p2_uji_4904e098.txt",
@@ -367,6 +421,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__live_04__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__live_05.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__p2_uji_26a15795.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__p2_uji_26a15795__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S009/S009__p2_uji_4904e098.pdf",
@@ -387,6 +442,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S009__legal_en_lender_registration_and_bidding_guide.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S009__legal_en_privacy_policy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S009__legal_en_terms_of_use.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_4.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__p2_about_tab.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__p2_about_tab__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__p2_laporan_keuangan_tab.html",
@@ -394,6 +453,14 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__p2_team_tab.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__p2_team_tab__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__p2_uji_26a15795.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__p2_uji_4904e098.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S009/S009__p2_uji_4904e098.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46 (2).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46 (3).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46 (4).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_4.pdf"
  ]
 }

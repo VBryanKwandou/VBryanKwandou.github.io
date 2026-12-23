@@ -6,6 +6,26 @@
  "aplikasi": "FINTAG",
  "situs": "https://fintag.id",
  "fakta": {
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh PT Fintegra Homido Indonesia per 31 Desember 2025 sebesar Rp40.000.000.000 (40.000 saham, nilai nominal Rp100.000 per saham); per 31 Desember 2024 Rp30.000.000.000 (laporan keuangan 2025).",
+   "kutipan": "Modal ditempatkan dan disetor ... penuh sebesar 40.000 saham ... 40.000.000.000 5h 30.000.000.000",
+   "url": "https://fintag-production.oss-ap-southeast-5.aliyuncs.com/laporan_keuangan/Laporan_Keuangan_%26_Opini_Fintag_2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S054/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan PT Fintegra Homido Indonesia per 31 Desember 2025 dan 2024: total aset (sama dengan total kewajiban dan ekuitas) Rp15.868.136.655 (2024 Rp8.855.439.731); total ekuitas Rp15.155.179.392 (2024 Rp8.249.662.952).",
+   "kutipan": "TOTAL KEWAJIBAN DAN EKUITAS 15.868.136.655 8.855.439.731 TOTAL LIABILITIES AND EQUITY ... TOTAL EKUITAS 15.155.179.392 8.249.662.952 TOTAL EQUITY",
+   "url": "https://fintag-production.oss-ap-southeast-5.aliyuncs.com/laporan_keuangan/Laporan_Keuangan_%26_Opini_Fintag_2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S054/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Komisaris: Leonardus Soewandi Chairi. Direktur Utama: Dwi Novy Wildany (Direktur Utama PT. Fintegra Homido Indonesia). Tanggal data tidak tercantum di halaman; diambil dari halaman Tentang Perusahaan situs fintag.id.",
    "kutipan": "Leonardus Soewandi Chairi ... Dwi Novy Wildany ... Menjabat sebagai Direktur Utama PT. Fintegra Homido Indonesia.",
@@ -318,6 +338,11 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__live_08.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__live_09.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__live_10.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_4.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_5.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__p2_lk_2020_2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__p2_lk_2021_2022.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__p2_lk_2021_2022_2.txt",
@@ -350,6 +375,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S054/S054__live_09__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S054/S054__live_10.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S054/S054__live_10__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S054/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S054/S054__p2_lk_2020_2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S054/S054__p2_lk_2020_2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S054/S054__p2_lk_2021_2022.pdf",
@@ -377,11 +403,26 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S054__ketentuan_layanan_pengaduan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S054__laporan_tahunan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S054__syarat_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_4.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_5.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__p2_lk_2020_2021.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__p2_lk_2021_2022.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__p2_lk_2021_2022_2.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__p2_lk_2025.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__p2_tentang_tab.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__p2_tentang_tab__cetak_tab.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S054/S054__p2_tentang_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40 (2).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40 (3).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40 (4).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40 (5).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_4.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_5.pdf"
  ]
 }

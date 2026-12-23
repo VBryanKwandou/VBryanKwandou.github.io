@@ -6,15 +6,65 @@
  "aplikasi": "SAMIR",
  "situs": "www.samir.co.id",
  "fakta": {
-  "direksi_komisaris": {
-   "isi": "Laporan audit 2025 PT Sahabat Mikro Fintek (surat pernyataan Jakarta 27 April 2026, hasil OCR PDF): Yonathan Gautama sebagai Direktur Utama.",
-   "kutipan": "Yonathan Gautama Direktur Utama / President Director",
+  "modal_disetor_aktual": {
+   "isi": "Laporan audit 2025 PT Sahabat Mikro Fintek (Samir), teks hasil OCR: modal ditempatkan dan disetor penuh 12.500 saham dengan nilai nominal Rp1.000.000 per saham (Rp12.500.000.000); angka tahun sebelumnya Rp9.864.000.000.",
+   "kutipan": "Issued and fully paid capital 12.500 shares ... dan disetor penuh 12.500 saham",
    "url": "https://www.samir.co.id/surat/Laporan_Audit_Samir_2025_lengkap.pdf",
    "jenis_sumber": "laporan_keuangan",
    "bukti": [
     "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_03_ocr.txt",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_03_ocr__asli.pdf",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_03_ocr__teks.pdf"
+   ]
+  },
+  "akta_pendirian": {
+   "isi": "PT Sahabat Mikro Fintek didirikan berdasarkan Akta Notaris No. 08 tanggal 9 September 2019 oleh Notaris Wahyuni Asih, S.H., M.Kn. di Tangerang; disahkan Menteri Hukum dan Hak Asasi Manusia melalui Surat Keputusan No. AHU-0046245.AH.01.01 Tahun 2019 tanggal 12 September 2019 (catatan 1 Umum, laporan keuangan 2020) (teks OCR).",
+   "kutipan": "didirikan berdasarkan Akta Notaris No. 08 tanggal 9 September 2019 oleh Wahyuni Asih ... Surat Keputusan No. AHU-0046245.AH.01.01 TAHUN 2019 tanggal 12 September 2019",
+   "url": "https://web.archive.org/web/20240616182504/https://samir.co.id/assets/surat/Laporan_Audit_Samir_2020_lengkap.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Perusahaan didirikan pada 9 September 2019 dan memulai operasi komersial pada tahun 2019 (catatan 1 Umum, laporan keuangan 2020) (teks OCR).",
+   "kutipan": "Perusahaan memulai operasi komersialnya pada tahun 2019",
+   "url": "https://web.archive.org/web/20240616182504/https://samir.co.id/assets/surat/Laporan_Audit_Samir_2020_lengkap.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Berdasarkan Akta Notaris No. 03 tanggal 06-01-2020 (Notaris Wahyuni Asih), 200 saham milik PT Teknologi Putra Daerah dijual kepada PT Agro Wijaya Prima dan 50 saham dijual kepada David Sebastian (teks OCR; persentase kepemilikan per pemegang per 31 Desember 2020 tidak terbaca pasti dari tata letak tabel).",
+   "kutipan": "saham milik PT Teknologi Putra Daerah sebanyak 200 saham dijual kepada PT Agro Wijaya Prima dan sebanyak 50 saham dijual kepada Tuan David Sebastian",
+   "url": "https://web.archive.org/web/20240616182504/https://samir.co.id/assets/surat/Laporan_Audit_Samir_2020_lengkap.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Susunan dewan komisaris dan direksi per 31 Desember 2020 (teks OCR, tata letak tabel rusak): Handy Juniandri dan Asep Darmawan di dewan komisaris; Adryan Aryo Pradipto sebagai Direktur Utama dan Ade Hari Wijayanto sebagai Direktur. Pemetaan jabatan untuk Asep Darmawan tidak terbaca pasti.",
+   "kutipan": "Handy Juniandri Commissioner Asep Darmawan President Director Director ... Adryan Aryo Pradipto Direktur Utama Direktur Ade Hari Wijayanto",
+   "url": "https://web.archive.org/web/20240616182504/https://samir.co.id/assets/surat/Laporan_Audit_Samir_2020_lengkap.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual_lengkap": {
+   "isi": "Modal ditempatkan dan disetor semula Rp 1.000.000.000 (1.000 saham) menjadi Rp 2.500.000.000 (2.500 saham) berdasarkan Akta perubahan tanggal 27 November 2020, dengan nilai nominal Rp 1.000.000 per saham (catatan 1 Umum dan catatan modal saham, laporan keuangan 2020) (teks OCR).",
+   "kutipan": "ditempatkan dan disetor semula Rp 1.000.000.000,- dengan 1.000 saham menjadi Rp 2.500.000.000,- dengan 2.500 saham.",
+   "url": "https://web.archive.org/web/20240616182504/https://samir.co.id/assets/surat/Laporan_Audit_Samir_2020_lengkap.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43__teks.pdf"
    ]
   },
   "tkb90": {
@@ -255,17 +305,6 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_02__teks.pdf"
    ]
   },
-  "modal_disetor_aktual": {
-   "isi": "Laporan audit 2025 PT Sahabat Mikro Fintek (Samir), teks hasil OCR: modal ditempatkan dan disetor penuh 12.500 saham dengan nilai nominal Rp1.000.000 per saham (Rp12.500.000.000); angka tahun sebelumnya Rp9.864.000.000.",
-   "kutipan": "Issued and fully paid capital 12.500 shares ... dan disetor penuh 12.500 saham",
-   "url": "https://www.samir.co.id/surat/Laporan_Audit_Samir_2025_lengkap.pdf",
-   "jenis_sumber": "laporan_keuangan",
-   "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_03_ocr.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_03_ocr__asli.pdf",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_03_ocr__teks.pdf"
-   ]
-  },
   "badan_hukum": {
    "isi": "PT Sahabat Mikro Fintek, izin usaha KEP-105/D.05/2021 tanggal 2021-09-17",
    "kutipan": "PT Sahabat Mikro Fintek\n  \n  SAMIR\n  \n  KEP-105/D.05/2021",
@@ -323,6 +362,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_03.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__live_pdf_03_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__login_borrower_reset_password.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__p2_lk_2023_pdf_live.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__p2_lk_2024_pdf.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__p2_tentang_kami_putaran6.txt",
@@ -361,6 +401,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__live_pdf_03_ocr__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__login_borrower_reset_password.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__login_borrower_reset_password__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__p2_wb_20200918_tentang_kami_2020.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__p2_wb_20200918_tentang_kami_2020__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S029/S029__tambahan_1.pdf",
@@ -391,12 +432,15 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__tambahan_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S029__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S029/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S029/S029__p2_lk_2023_pdf_live.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S029/S029__p2_lk_2024_pdf.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S029/S029__p2_tentang_kami_putaran6.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S029/S029__p2_tentang_kami_putaran6__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S029/S029__p2_wb_20200918_tentang_kami_2020.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S029/S029__p2_wb_20230606_lk_2022.pdf",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S029/S029__p2_wb_20240618_lk_2023.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S029/S029__p2_wb_20240618_lk_2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.pdf"
  ]
 }

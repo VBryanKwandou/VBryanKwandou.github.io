@@ -6,6 +6,27 @@
  "aplikasi": "KREDITCEPAT",
  "situs": "http://kreditcepat.co.id",
  "fakta": {
+  "putusan_pengadilan": {
+   "isi": "Penetapan Pengadilan Negeri Jakarta Selatan Nomor 401/Pdt.G/2021/PN.JKT.SEL tanggal 2 Juni 2021 (perkara perdata): PT Alfa Fintech Indonesia sebagai Penggugat melawan Dessy Christin Sitorus sebagai Tergugat. Permohonan pencabutan gugatan dari Penggugat dikabulkan, perkara dinyatakan dicabut, dan Penggugat dihukum membayar biaya perkara Rp340.000,00.",
+   "kutipan": "PT ALFA FINTECH INDONESIA, berkedudukan di Menara Dea Tower ... Dessy Christin Sitorus, Perempuan, Warga Negara Indonesia ... menyatakan mencabut gugatannya dengan surat permohonannya ... Pengadilan Negeri Jakarta Selatan pada hari Rabu, tanggal 2 Juni 2021, oleh ... Menghukum Penggugat ... sebesar Rp340.000,00",
+   "url": "https://putusan3.mahkamahagung.go.id/direktori/download_file/78d6a4a9107befb7ad487be9827724c1/pdf/zaebf924ec5fe14491b7323231373334",
+   "jenis_sumber": "putusan_pengadilan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36__teks.pdf"
+   ]
+  },
+  "putusan_pengadilan_2": {
+   "isi": "PT Alfa Fintech Indonesia sebagai Penggugat melawan Tergugat PT Qomunitas Petani Satu dalam perkara wanprestasi Nomor 263/Pdt.G/2021/PN Jkt.Sel, PN Jakarta Selatan, dibacakan 26 Oktober 2021. Amar: gugatan dikabulkan sebagian dengan verstek; Tergugat dinyatakan telah melakukan wanprestasi; Tergugat dihukum melunasi pinjaman yang jatuh tempo beserta penalti.",
+   "kutipan": "Penggugat: PT Alfa Fintech Indonesia ... Mengabulkan gugatan Penggugat sebagian dengan verstek ... Menyatakan bahwa Tergugat telah melakukan tindakan cidera janji (wanprestasi) terhadap Penggugat",
+   "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/zaed397df09296cc9959313432303538.html",
+   "jenis_sumber": "putusan_pengadilan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__p2_putusan_ma_zaed397d.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_putusan_ma_zaed397d.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_putusan_ma_zaed397d__teks.pdf"
+   ]
+  },
   "layanan": {
    "isi": "Menurut finaton.com (situs perbandingan pinjaman, diakses 2026-12-22), Kreditcepat (PT Alfa Fintech Indonesia) menyediakan pinjaman dana tunai online tanpa agunan.",
    "kutipan": "Kreditcepat merupakan perusahaan penyedia pinjaman dana tunai yang dapat diakses secara online dan tanpa agunan.",
@@ -143,7 +164,12 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__p2_finaton_profil.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__p2_putusan_ma_zaebf924.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__p2_putusan_ma_zaed397d.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__p2_tempo_hapus.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__p2_wb_20250209_pinjaman_pribadi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__p2_wb_20250216_kebijakan_privasi.txt",
@@ -157,16 +183,32 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__cara_memilih_produk_investasi_yang_memiliki_risiko__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__cara_menghindari_biaya_tersembunyi_dalam_investasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_finaton_profil.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_finaton_profil__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_putusan_ma_zaed397d.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_putusan_ma_zaed397d__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_tempo_hapus.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_tempo_hapus__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X001_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X001_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X001_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__p2_finaton_profil.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__p2_putusan_ma_zaebf924.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__p2_putusan_ma_zaebf924__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__p2_putusan_ma_zaed397d.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__p2_putusan_ma_zaed397d__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__p2_tempo_hapus.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__p2_wb_20250209_pinjaman_pribadi.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__p2_wb_20250216_kebijakan_privasi.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__p2_wb_20250216_kebijakan_privasi.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36 (2).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36 (3).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.pdf"
  ]
 }

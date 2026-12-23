@@ -6,6 +6,66 @@
  "aplikasi": "Danacita",
  "situs": "www.danacita.co.id",
  "fakta": {
+  "akta_pendirian": {
+   "isi": "PT Inclusive Finance Group didirikan di Indonesia pada tanggal 4 Mei 2017 berdasarkan Akta No. 4 dari Notaris Mudita Chitta Odang, S.H., M.Kn., disahkan Menteri Hukum dan Hak Asasi Manusia melalui Surat Keputusan No. AHU-0024356.AH.01.01 Th. 2017 tanggal 29 Mei 2017 (catatan 1.a Umum, laporan keuangan audit per 31 Desember 2025). Perubahan terakhir anggaran dasar: Akta No. 1938 tanggal 13 Desember 2023 (Notaris Ida Ayu Putu Swandewi, S.H., M.Kn.) tentang peningkatan modal ditempatkan/disetor.",
+   "kutipan": "didirikan di Indonesia pada tanggal 4 Mei 2017 berdasarkan Akta No. 4 dari ... Surat Keputusan No. AHU-0024356.AH.01.01",
+   "url": "https://drive.google.com/file/d/1mqScyzd0Zo00qumeMUPHYB2E0SNaOSmY/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2__teks.pdf"
+   ]
+  },
+  "direksi_komisaris_lengkap": {
+   "isi": "Susunan Dewan Komisaris dan Dewan Direksi per 31 Desember 2025 dan 2024 (catatan 1.b): Naga Tan Zheng Yan, Isabella, Alfonsus Dwianto Wibowo, dan Harry Noviandry. Tabel LK menyusun dua jabatan komisaris (Komisaris Utama, Komisaris) dan dua jabatan direksi (Direktur Utama, Direktur); teks PDF tidak mencantumkan pemetaan nama ke jabatan secara eksplisit.",
+   "kutipan": "Naga Tan Zheng Yan Isabella Alfonsus Dwianto Wibowo Harry Noviandry",
+   "url": "https://drive.google.com/file/d/1mqScyzd0Zo00qumeMUPHYB2E0SNaOSmY/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2__teks.pdf"
+   ]
+  },
+  "pemegang_saham_lengkap": {
+   "isi": "Pemegang saham per 31 Desember 2025 dan 2024 (catatan 14, modal saham): Erudifi Pte. Ltd sebanyak 226.296 saham (85%) dan PT Nuansa Digital Indonesia sebanyak 39.935 saham (15%); total 266.231 saham.",
+   "kutipan": "226.296 85% 36.074.524.248 ... 39.935 15% 6.366.158.155",
+   "url": "https://drive.google.com/file/d/1mqScyzd0Zo00qumeMUPHYB2E0SNaOSmY/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh per 31 Desember 2025: 266.231 saham senilai Rp 42.440.682.403 (catatan 14, modal saham; nilai nominal Rp 159.413 per saham, modal dasar 746.524 saham).",
+   "kutipan": "266.231 100% 42.440.682.403",
+   "url": "https://drive.google.com/file/d/1mqScyzd0Zo00qumeMUPHYB2E0SNaOSmY/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Tingkat keberhasilan penyelesaian pinjaman sampai dengan 90 hari (TKB90) sebesar 98,33% per 31 Desember 2025 dan 93,25% per 31 Desember 2024; TWP90 sebesar 1,67% (2025) dan 6,75% (2024).",
+   "kutipan": "(TKB90) adalah masing-masing sebesar 98,33% ... dan 93,25%, pada tanggal 31 Desember 2025",
+   "url": "https://drive.google.com/file/d/1mqScyzd0Zo00qumeMUPHYB2E0SNaOSmY/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan audit per 31 Desember 2025 (disetujui direksi 7 April 2026): total aset Rp 15.010.663.603 (2024: Rp 10.533.343.347) dan rugi neto tahun berjalan Rp 12.774.783.023 (2024: Rp 6.770.303.022).",
+   "kutipan": "TOTAL ASET 15.010.663.603 10.533.343.347 ... RUGI NETO TAHUN BERJALAN (12.774.783.023) (6.770.303.022)",
+   "url": "https://drive.google.com/file/d/1mqScyzd0Zo00qumeMUPHYB2E0SNaOSmY/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tentang Kami Danacita (diakses 19 Des 2026) mencantumkan Alfonsus Dwianto Wibowo sebagai Direktur Utama, Naga Tan sebagai Komisaris Utama, dan Isabella Yonathan sebagai Komisaris. Halaman yang sama menyebut PT Inclusive Finance Group sebagai perusahaan yang dimaksud.",
    "kutipan": "Alfonsus Dwianto Wibowo Direktur Utama ... Naga Tan Komisaris Utama ... Isabella Yonathan Komisaris",
@@ -313,6 +373,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_11.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_12.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__live_13.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__p2_about_us_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__p2_karir_live.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__p2_kontak_live.txt",
@@ -352,6 +414,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_12__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_13.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__live_13__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053_pt_inclusive_finance_group.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S053/S053_pt_inclusive_finance_group__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S053_pse.pdf",
@@ -369,10 +432,16 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_pmb_universitas_esa_unggul_2026_informasi_car.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_pmb_universitas_pasundan_2026_informasi_cara_.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S053__blog_tag_biaya_productzilla.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S053/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S053/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S053/S053__p2_about_us_tab__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S053/S053__p2_karir_live.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S053/S053__p2_kontak_live.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S053/S053__p2_privasi_live.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S053/S053__p2_syarat_live.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S053/S053__p2_syarat_live.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45 (2).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.pdf"
  ]
 }

@@ -6,6 +6,76 @@
  "aplikasi": "LAHAN SIKAM",
  "situs": "www.lahansikam.co.id",
  "fakta": {
+  "akta_pendirian_lengkap": {
+   "isi": "PT Lampung Berkah Finansial Teknologi didirikan dengan akta Notaris No. 01 dibuat oleh Merlia Diaz Endika, S.H., M.Kn.; akta disahkan Menteri Hukum dan HAM dengan surat keputusan AHU-0029601.AH.OI.11 tahun 2018 tanggal 01 Maret 2018 (teks OCR, laporan keuangan audit 2023).",
+   "kutipan": "dengan berdasarkan akta Notaris No. 01 Dibuat Oleh Merlia Diaz Endika, S.H., M.Kn. ... dalam surat keputusan No.AHU-0029601.AH.OI.11. Tahun 2018 Tanggal 01 Maret 2018.",
+   "url": "https://lahansikam.co.id/assets/documents/report/2023_AUDITED.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32__teks.pdf"
+   ]
+  },
+  "tahun_berdiri_lengkap": {
+   "isi": "PT Lampung Berkah Finansial Teknologi didirikan pada 17 Februari 2018 (teks OCR, laporan keuangan audit 2023).",
+   "kutipan": "Didirikan Pada tanggal 17 Februari 2018",
+   "url": "https://lahansikam.co.id/assets/documents/report/2023_AUDITED.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32__teks.pdf"
+   ]
+  },
+  "direksi_komisaris_lengkap": {
+   "isi": "Susunan direksi dan komisaris per 31 Desember 2023 menurut Akta Notaris Algy Belamy Deseandre, S.H., M.Kn. No. 01 tanggal 02 Desember 2022: Direktur Tn. Ade Surmayadi, Komisaris Utama Tn. Firmansyah, Komisaris Nn. Wiliana Wijaya. Awal 2024 (Akta No. 16 tanggal 23 Januari 2024): Direktur Utama Tn. Ade Surmayadi, Direktur Tn. Amran, Komisaris Tn. Firmansyah (teks OCR).",
+   "kutipan": "Direktur   Tn. Ade Surmayadi ... Komisaris Utama   Tn. Firmansyah ... Komisaris   Nn. Wiliana Wijaya ... Direktur Utama   Tn. Ade Surmayadi ... Direktur   Tn. Amran",
+   "url": "https://lahansikam.co.id/assets/documents/report/2023_AUDITED.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Susunan pemegang saham menurut Akta Notaris Algy Belamy Deseandre, S.H., M.Kn. No. 01 tanggal 02 Desember 2022 (teks OCR): PT Venteny Fortuna International 5.205 lembar saham (Rp5.205.000.000, dibaca dari 5.205.ooo.ooo); total 10.205 lembar (100%, Rp10.205.000.000). Nama pemegang lain (Firmansyah, Ade Sumaryadi, Dody Setiawan) tidak terbaca persis dari OCR.",
+   "kutipan": "Berdasarkan Akta Notaris Algy Belamy Deseandre, S.H., M.Kn. No. 01 tanggal 02 Desember 2022 ... PT Venteny Fortuna International   5.205   5.205.ooo.ooo ... Jumlah   10.205   100%   10.205.ooo.ooo",
+   "url": "https://lahansikam.co.id/assets/documents/report/2023_AUDITED.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal saham PT Lampung Berkah Finansial Teknologi per 31 Desember 2024 tercatat Rp10.205.000.000 (teks OCR; kolom 2024 terbaca 10.205.OOO.OOO, kolom 2023 10.205.000.000).",
+   "kutipan": "Modal Saham   12   10.205.OOO.OOO   10.205.000.000   Share Capital",
+   "url": "https://web.archive.org/web/20250621231330/https://lahansikam.co.id/assets/documents/report/2024_AUDITED.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Pendapatan jasa layanan PT Lampung Berkah Finansial Teknologi tahun 2024 Rp220.613.500 dan tahun 2023 Rp1.558.033.500 (teks OCR, laporan keuangan 2024).",
+   "kutipan": "Jasa Layanan   21,13   220.613.500   I .558.033.500   Service Income",
+   "url": "https://web.archive.org/web/20250621231330/https://lahansikam.co.id/assets/documents/report/2024_AUDITED.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33__teks.pdf"
+   ]
+  },
+  "laporan_keuangan_lengkap": {
+   "isi": "Laporan keuangan audit PT Lampung Berkah Finansial Teknologi tahun 2024 (tanggal 27 Februari 2025, teks OCR): jumlah ekuitas per 31 Desember 2024 Rp7.014.086.613 (2023 Rp6.125.715.054); laba (rugi) setelah pajak 2024 Rp(3.811.628.440) (2023 Rp(1.857.513.797)); jasa layanan 2024 Rp220.613.500.",
+   "kutipan": "Jumlah Ekuitas   7.014.086.613   6.125.715.054   Total Equity ... LABA (RUGI) SETELAH PAJAK   (3.811.628.440)   (1.857.513.797)   INCOME AFTER TAX EXPENSE ... Jasa Layanan   21,13   220.613.500",
+   "url": "https://web.archive.org/web/20250621231330/https://lahansikam.co.id/assets/documents/report/2024_AUDITED.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33__teks.pdf"
+   ]
+  },
   "akta_pendirian": {
    "isi": "Lahan Sikam (sejarah perusahaan, arsip Wayback 12 Apr 2024) menyebut berdiri sejak 17 Februari 2018 berdasarkan Akta Pendirian No. 01 yang dibuat di hadapan Notaris Merlia Diaz Endika, SH., M.Kn. Nomor pengesahan Menteri Hukum tidak tercantum.",
    "kutipan": "Berdiri sejak 17 Februari 2018 (berdasarkan Akta Pendirian No. 01 yang dibuat dihadapan Notaris Merlia Diaz Endika SH., M.Kn )",
@@ -266,9 +336,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S035_pt_lampung_berkah_finansial_teknologi.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S035__informasi_syarat_dan_ketentuan.txt",
@@ -278,6 +346,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S035_pt_lampung_berkah_finansial_teknologi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__informasi_syarat_dan_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__menu_pendana_kebijakan_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__menu_pendana_syarat_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__p2_lk_publikasi_live.txt",
@@ -293,6 +363,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__informasi_syarat_dan_ketentuan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__menu_pendana_kebijakan_privasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__menu_pendana_kebijakan_privasi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__menu_pendana_syarat_ketentuan.pdf",
@@ -317,6 +389,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S035__menu_pendana_kebijakan_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S035__menu_pendana_syarat_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S035__pinjaman_tata_cara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_lk_publikasi_live.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_lk_publikasi_live__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_wb_20191020_tentang_kami.html",
@@ -325,6 +399,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_wb_20240412_sejarah.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_wb_20241208_blog_perlindungan_2024.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_wb_20250210_blog_kickoff_2025.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_wb_20250621_blog_detox_2025.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_wb_20250621_blog_detox_2025.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.pdf"
  ]
 }

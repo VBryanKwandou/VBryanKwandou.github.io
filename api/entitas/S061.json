@@ -6,6 +6,16 @@
  "aplikasi": "Pinjamin",
  "situs": "https://pinjamwinwin.com/",
  "fakta": {
+  "alamat_kantor": {
+   "isi": "Alamat kantor PT Progo Puncak Group (operator Pinjamin, LPBBTI berizin OJK) tercantum di halaman Tentang Pinjamin: Menara Caraka, Jakarta Selatan, DKI Jakarta 12950.",
+   "kutipan": "Menara Caraka, 1 Jl. Mega Kuningan Barat Blok E.4.7, Kota Administrasi Jakarta Selatan, DKI Jakarta 12950",
+   "url": "https://pinjamin.com/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S061/S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tentang Kami Pinjamin menyebut Radityo Utomo Suhud sebagai Komisaris (direksi tidak tercantum dalam kutipan ini).",
    "kutipan": "Radityo Utomo Suhud menjabat sebagai Komisaris, dengan membawa pengalaman profesional selama 15 tahun",
@@ -279,6 +289,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S061__live_09.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S061__live_10.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S061__live_11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S061__p2_lk_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S061__p2_p8_tentang.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S061__r3_dok_lk_1.txt",
@@ -305,6 +316,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S061/S061__live_10__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S061/S061__live_11.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S061/S061__live_11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S061/S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S061/S061__p2_lk_2024__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S061/S061__r3_dok_lk_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S061/S061__r3_dok_lk_2__teks.pdf",
@@ -323,8 +335,11 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S061_live_05.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S061_live_06.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S061_pt_progo_puncak_group.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S061/S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S061/S061__p2_lk_2024.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S061/S061__p2_p8_tentang.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S061/S061__p2_p8_tentang__cetak_tab.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S061/S061__p2_p8_tentang__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.pdf"
  ]
 }

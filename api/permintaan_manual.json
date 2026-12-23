@@ -8,9 +8,13 @@
 "alasan": "pencarian putusan diblokir captcha Cloudflare",
 "dicari": "putusan pailit/PKPU/pidana PT Danakita Data Prima",
 "nama_saran": "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt"
+]
 },
 {
 "id": 2,
@@ -21,48 +25,66 @@
 "alasan": "pencarian putusan diblokir captcha Cloudflare",
 "dicari": "putusan pengadilan PT Investree Radhika Jaya (pailit, pidana, perdata)",
 "nama_saran": "G005__manual_putusan_pengadilan_pt_investree_radhika__2",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt",
+"G005__manual_putusan_pengadilan_pt_investree_radhika__2_2.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__manual_putusan_pengadilan_pt_investree_radhika__2_2.txt"
+]
 },
 {
 "id": 3,
 "waktu": "2026-12-22 22:36:52",
 "agen": "P4_2",
 "kode": "G009",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Berkah+Finteck+Syariah%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Berkah+Finteck+Syariah%22",
 "alasan": "pencarian putusan diblokir captcha Cloudflare",
 "dicari": "putusan pengadilan PT Berkah Finteck Syariah",
 "nama_saran": "G009__manual_putusan_pengadilan_pt_berkah_finteck_sya_3",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G009__manual_putusan_pengadilan_pt_berkah_finteck_sya_3.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__manual_putusan_pengadilan_pt_berkah_finteck_sya_3.txt"
+]
 },
 {
 "id": 4,
 "waktu": "2026-12-22 22:36:53",
 "agen": "P4_2",
 "kode": "G011",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+BBX+Digital+Teknologi%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22BBX+Digital+Teknologi%22",
 "alasan": "pencarian putusan diblokir captcha Cloudflare",
 "dicari": "putusan pengadilan PT BBX Digital Teknologi",
 "nama_saran": "G011__manual_putusan_pengadilan_pt_bbx_digital_teknol_4",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G011__manual_putusan_pengadilan_pt_bbx_digital_teknol_4.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G011__manual_putusan_pengadilan_pt_bbx_digital_teknol_4.txt"
+]
 },
 {
 "id": 5,
 "waktu": "2026-12-22 22:36:53",
 "agen": "P4_2",
 "kode": "X004",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Arthatech+Internasional+Manajemen%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Arthatech+Internasional+Manajemen%22",
 "alasan": "pencarian putusan diblokir captcha Cloudflare",
 "dicari": "putusan pengadilan PT Arthatech Internasional Manajemen",
 "nama_saran": "X004__manual_putusan_pengadilan_pt_arthatech_internas_5",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt"
+]
 },
 {
 "id": 6,
@@ -73,9 +95,13 @@
 "alasan": "unduhan PDF gagal (berkas kosong) dan halaman daftar laporan keuangan",
 "dicari": "laporan keuangan 2023 dan 2024 PT Cerita Teknologi Indonesia",
 "nama_saran": "S002__manual_laporan_keuangan_2023_dan_2024_pt_cerita_6",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S002__manual_laporan_keuangan_2023_dan_2024_pt_cerita_6.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S002__manual_laporan_keuangan_2023_dan_2024_pt_cerita_6.txt"
+]
 },
 {
 "id": 7,
@@ -86,35 +112,59 @@
 "alasan": "pemeriksaan keamanan atau JavaScript pada halaman laporan keuangan",
 "dicari": "laporan keuangan yang telah diaudit PT Progo Puncak Group 2023 dan 2024",
 "nama_saran": "S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt"
+]
 },
 {
 "id": 8,
 "waktu": "2026-12-22 22:37:09",
 "agen": "P4_5",
 "kode": "G001",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Digital+Alpha+Indonesia%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Digital+Alpha+Indonesia%22",
 "alasan": "pencarian putusan diblokir captcha",
 "dicari": "putusan PTUN Jakarta perkara 125/G/2022/PTUN.JKT, PT Digital Alpha Indonesia",
 "nama_saran": "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8.txt",
+"G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt",
+"G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_3.txt",
+"G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_4.txt",
+"G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_5.txt",
+"G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_6.txt",
+"G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_7.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_3.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_4.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_5.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_6.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_7.txt"
+]
 },
 {
 "id": 9,
 "waktu": "2026-12-22 22:37:10",
 "agen": "P4_5",
 "kode": "X044",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Teknologi+Indonesia+Sentosa%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Teknologi+Indonesia+Sentosa%22",
 "alasan": "pencarian putusan diblokir captcha",
 "dicari": "putusan pengadilan PT Teknologi Indonesia Sentosa",
 "nama_saran": "X044__manual_putusan_pengadilan_pt_teknologi_indonesi_9",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X044__manual_putusan_pengadilan_pt_teknologi_indonesi_9.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X044__manual_putusan_pengadilan_pt_teknologi_indonesi_9.txt"
+]
 },
 {
 "id": 10,
@@ -125,9 +175,29 @@
 "alasan": "pencarian putusan diblokir captcha",
 "dicari": "putusan pengadilan PT Astra Welab Digital Arta",
 "nama_saran": "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G008__manual_putusan_pengadilan_pt_astra_welab_digita_10.txt",
+"G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_2.txt",
+"G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_3.txt",
+"G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_4.txt",
+"G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_5.txt",
+"G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_6.txt",
+"G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_7.txt",
+"G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_8.txt",
+"G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_9.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_2.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_3.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_4.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_5.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_6.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_7.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_8.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_9.txt"
+]
 },
 {
 "id": 11,
@@ -138,22 +208,34 @@
 "alasan": "halaman management tidak tersimpan (unduhan gagal)",
 "dicari": "susunan direksi dan komisaris PT Indonesia Fintopia Technology",
 "nama_saran": "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt",
+"S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt"
+]
 },
 {
 "id": 12,
 "waktu": "2026-12-22 22:37:16",
 "agen": "P4_7",
 "kode": "G002",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Danafix+Online+Indonesia%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Danafix+Online+Indonesia%22",
 "alasan": "Direktori Putusan MA diblokir (Akses Ditolak, captcha)",
 "dicari": "putusan PT Danafix Online Indonesia, sengketa PPN Juni 2020 nomor PUT-001380.16.2025 (Pengadilan Pajak)",
 "nama_saran": "G002__manual_putusan_pt_danafix_online_indonesia_seng_12",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G002__manual_putusan_pt_danafix_online_indonesia_seng_12.txt",
+"G002__manual_putusan_pt_danafix_online_indonesia_seng_12_2.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__manual_putusan_pt_danafix_online_indonesia_seng_12.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__manual_putusan_pt_danafix_online_indonesia_seng_12_2.txt"
+]
 },
 {
 "id": 13,
@@ -164,9 +246,13 @@
 "alasan": "indeks putusan dimuat JavaScript, daftar kosong",
 "dicari": "salinan resmi PUT-001380.16.2025 (Danafix, PPN Juni 2020)",
 "nama_saran": "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt"
+]
 },
 {
 "id": 14,
@@ -177,100 +263,135 @@
 "alasan": "diblokir pemeriksaan keamanan (ambil.py)",
 "dicari": "laporan keuangan publikasi 2024 dan 2025",
 "nama_saran": "S043__manual_laporan_keuangan_publikasi_2024_dan_2025_14",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+"S043__p2_tentang_kami_laporan_keuangan_2024.txt"
+],
+"catatan_koordinator": "2026-12-23 22:55: alamat /laporan-keuangan tidak ada di situs (rute aplikasi diperiksa); laporan posisi keuangan, laba rugi dan opini audit 2025 dan 2024 ternyata ada di https://klika2c.co.id/tentang-kami (tab tahun). Disimpan lewat tab Chrome desktop 2 (tab.py): sumber_halaman/*.txt + mentah/S043/*.html + *__cetak_tab.pdf",
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2024.txt"
+]
 },
 {
 "id": 15,
 "waktu": "2026-12-22 22:37:48",
 "agen": "P4_14",
 "kode": "G003",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Tani+Fund+Madani+Indonesia%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Tani+Fund+Madani+Indonesia%22",
 "alasan": "Direktori Putusan MA menampilkan pemeriksaan bukan robot",
 "dicari": "PT Tani Fund Madani Indonesia, putusan pailit/PKPU/pidana",
 "nama_saran": "G003__manual_pt_tani_fund_madani_indonesia_putusan_pa_15",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G003__manual_pt_tani_fund_madani_indonesia_putusan_pa_15.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G003__manual_pt_tani_fund_madani_indonesia_putusan_pa_15.txt"
+]
 },
 {
 "id": 16,
 "waktu": "2026-12-22 22:37:49",
 "agen": "P4_14",
 "kode": "G017",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Gerakan+Digital+Akselerasi+Indonesia%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Gerakan+Digital+Akselerasi+Indonesia%22",
 "alasan": "Direktori Putusan MA menampilkan pemeriksaan bukan robot",
 "dicari": "PT Gerakan Digital Akselerasi Indonesia, putusan pailit/PKPU/pidana",
 "nama_saran": "G017__manual_pt_gerakan_digital_akselerasi_indonesia__16",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G017__manual_pt_gerakan_digital_akselerasi_indonesia__16.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__manual_pt_gerakan_digital_akselerasi_indonesia__16.txt"
+]
 },
 {
 "id": 17,
 "waktu": "2026-12-22 22:37:50",
 "agen": "P4_14",
 "kode": "G022",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Finlink+Technology+Indonesia%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Finlink+Technology+Indonesia%22",
 "alasan": "Direktori Putusan MA menampilkan pemeriksaan bukan robot",
 "dicari": "PT Finlink Technology Indonesia, putusan pailit/PKPU/pidana",
 "nama_saran": "G022__manual_pt_finlink_technology_indonesia_putusan__17",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G022__manual_pt_finlink_technology_indonesia_putusan__17.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G022__manual_pt_finlink_technology_indonesia_putusan__17.txt"
+]
 },
 {
 "id": 18,
 "waktu": "2026-12-22 22:37:51",
 "agen": "P4_14",
 "kode": "G030",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Pendanaan+Gotong+Royong%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Pendanaan+Gotong+Royong%22",
 "alasan": "Direktori Putusan MA menampilkan pemeriksaan bukan robot",
 "dicari": "PT Pendanaan Gotong Royong, putusan pailit/PKPU/pidana",
 "nama_saran": "G030__manual_pt_pendanaan_gotong_royong_putusan_paili_18",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G030__manual_pt_pendanaan_gotong_royong_putusan_paili_18.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G030__manual_pt_pendanaan_gotong_royong_putusan_paili_18.txt"
+]
 },
 {
 "id": 19,
 "waktu": "2026-12-22 22:37:51",
 "agen": "P4_14",
 "kode": "X020",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Global+Kapital+Tech%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Global+Kapital+Tech%22",
 "alasan": "Direktori Putusan MA menampilkan pemeriksaan bukan robot",
 "dicari": "PT Global Kapital Tech, putusan pailit/PKPU/pidana",
 "nama_saran": "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt"
+]
 },
 {
 "id": 20,
 "waktu": "2026-12-22 22:37:56",
 "agen": "P4_1",
 "kode": "X019",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Evian+Teknologi+Indonesia%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Evian+Teknologi+Indonesia%22",
 "alasan": "captcha Saya bukan robot di Direktori Putusan MA",
 "dicari": "putusan pailit/PKPU/perdata dengan nama PT Evian Teknologi Indonesia",
 "nama_saran": "X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt"
+]
 },
 {
 "id": 21,
 "waktu": "2026-12-22 22:37:56",
 "agen": "P4_1",
 "kode": "X024",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Kas+Wagon+Indonesia%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Kas+Wagon+Indonesia%22",
 "alasan": "captcha Saya bukan robot di Direktori Putusan MA",
 "dicari": "putusan pailit/PKPU/perdata dengan nama PT Kas Wagon Indonesia",
 "nama_saran": "X024__manual_putusan_pailit_pkpu_perdata_dengan_nama__21",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X024__manual_putusan_pailit_pkpu_perdata_dengan_nama__21.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X024__manual_putusan_pailit_pkpu_perdata_dengan_nama__21.txt"
+]
 },
 {
 "id": 22,
@@ -281,9 +402,17 @@
 "alasan": "unduh PDF gagal lewat curl dan ambil.py (tidak ada berkas tersimpan)",
 "dicari": "laporan keuangan 2023 PT Pasar Dana Pinjaman (pernyataan keuangan 2023, teks berlapis)",
 "nama_saran": "S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22.txt",
+"S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+"S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_3.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_3.txt"
+]
 },
 {
 "id": 23,
@@ -294,9 +423,13 @@
 "alasan": "tautan PDF Laporan Audit Keuangan 2023 tidak ditemukan lewat klik tab; halaman tetap daftar tahun",
 "dicari": "Laporan Audit Keuangan 2023 PT Ethis Fintek Indonesia (PDF)",
 "nama_saran": "S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.txt"
+]
 },
 {
 "id": 24,
@@ -307,9 +440,13 @@
 "alasan": "laporan audit keuangan dan Jajaran Direksi dan Komisaris dimuat lewat JavaScript, tautan tidak terbaca lewat tab",
 "dicari": "laporan keuangan audit 2024 dan 2025, nama direksi dan komisaris, akta pendirian",
 "nama_saran": "S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt"
+]
 },
 {
 "id": 25,
@@ -320,9 +457,13 @@
 "alasan": "halaman laporan keuangan tidak tersedia (Page Not Found) saat diambil",
 "dicari": "laporan keuangan publikasi PT Indo Fin Tek",
 "nama_saran": "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt"
+]
 },
 {
 "id": 26,
@@ -346,9 +487,15 @@
 "alasan": "gagal koneksi timeout saat diambil ambil.py",
 "dicari": "akta pendirian, direksi dan komisaris, laporan keuangan publikasi",
 "nama_saran": "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt",
+"X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27_2.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27_2.txt"
+]
 },
 {
 "id": 28,
@@ -385,9 +532,13 @@
 "alasan": "halaman hanya ringkasan, LK audit lengkap belum tersedia",
 "dicari": "laporan keuangan audit lengkap tahun 2024 dan 2025",
 "nama_saran": "S044__manual_laporan_keuangan_audit_lengkap_tahun_202_30",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S044__manual_laporan_keuangan_audit_lengkap_tahun_202_30.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S044__manual_laporan_keuangan_audit_lengkap_tahun_202_30.txt"
+]
 },
 {
 "id": 31,
@@ -398,9 +549,13 @@
 "alasan": "diblokir captcha/proteksi saat ambil.py",
 "dicari": "laporan keuangan tahunan 2025 audited PT Pinjaman Kemakmuran Rakyat (akta, pemegang saham, modal disetor)",
 "nama_saran": "S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.txt"
+]
 },
 {
 "id": 32,
@@ -411,9 +566,13 @@
 "alasan": "PDF diunduh ambil.py gagal (teks kosong)",
 "dicari": "laporan keuangan audit 2023 PT Lampung Berkah Finansial Teknologi",
 "nama_saran": "S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt"
+]
 },
 {
 "id": 33,
@@ -424,35 +583,47 @@
 "alasan": "PDF diunduh ambil.py gagal (teks kosong)",
 "dicari": "laporan keuangan audit 2024 PT Lampung Berkah Finansial Teknologi",
 "nama_saran": "S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt"
+]
 },
 {
 "id": 34,
 "waktu": "2026-12-22 22:43:15",
 "agen": "P4_3",
 "kode": "X039",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Sinergi+Mitra+Finansial%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Sinergi+Mitra+Finansial%22",
 "alasan": "halaman pencarian diblokir captcha Saya bukan robot",
 "dicari": "putusan pengadilan PT Sinergi Mitra Finansial",
 "nama_saran": "X039__manual_putusan_pengadilan_pt_sinergi_mitra_fina_34",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X039__manual_putusan_pengadilan_pt_sinergi_mitra_fina_34.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X039__manual_putusan_pengadilan_pt_sinergi_mitra_fina_34.txt"
+]
 },
 {
 "id": 35,
 "waktu": "2026-12-22 22:43:58",
 "agen": "P4_11",
 "kode": "X032",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Pinjam+Meminjam+Global%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Pinjam+Meminjam+Global%22",
 "alasan": "pencarian Direktori Putusan MA memerlukan centang captcha; tidak diakses agen",
 "dicari": "putusan PT Pinjam Meminjam Global (kepailitan, PKPU, perdata)",
 "nama_saran": "X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt"
+]
 },
 {
 "id": 36,
@@ -463,48 +634,68 @@
 "alasan": "pencarian Direktori Putusan MA memerlukan centang captcha; tidak diakses agen",
 "dicari": "putusan PT Alfa Fintech Indonesia (kepailitan, PKPU, perdata)",
 "nama_saran": "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+"X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+"X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt"
+]
 },
 {
 "id": 37,
 "waktu": "2026-12-22 22:44:00",
 "agen": "P4_11",
 "kode": "X034",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Pundiku+Mitra+Sejahtera%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Pundiku+Mitra+Sejahtera%22",
 "alasan": "pencarian Direktori Putusan MA memerlukan centang captcha; tidak diakses agen",
 "dicari": "putusan PT Pundiku Mitra Sejahtera (kepailitan, PKPU, perdata)",
 "nama_saran": "X034__manual_putusan_pt_pundiku_mitra_sejahtera_kepai_37",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X034__manual_putusan_pt_pundiku_mitra_sejahtera_kepai_37.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X034__manual_putusan_pt_pundiku_mitra_sejahtera_kepai_37.txt"
+]
 },
 {
 "id": 38,
 "waktu": "2026-12-22 22:44:00",
 "agen": "P4_11",
 "kode": "G014",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Satrio+Jaya+Persada%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Satrio+Jaya+Persada%22",
 "alasan": "pencarian Direktori Putusan MA memerlukan centang captcha; tidak diakses agen",
 "dicari": "putusan PT Satrio Jaya Persada (kepailitan, PKPU, perdata)",
 "nama_saran": "G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.txt"
+]
 },
 {
 "id": 39,
 "waktu": "2026-12-22 22:44:01",
 "agen": "P4_11",
 "kode": "X006",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Assetku+Mitra+Bangsa%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Assetku+Mitra+Bangsa%22",
 "alasan": "pencarian Direktori Putusan MA memerlukan centang captcha; tidak diakses agen",
 "dicari": "putusan PT Assetku Mitra Bangsa (kepailitan, PKPU, perdata)",
 "nama_saran": "X006__manual_putusan_pt_assetku_mitra_bangsa_kepailit_39",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"X006__manual_putusan_pt_assetku_mitra_bangsa_kepailit_39.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X006__manual_putusan_pt_assetku_mitra_bangsa_kepailit_39.txt"
+]
 },
 {
 "id": 40,
@@ -515,22 +706,38 @@
 "alasan": "PDF laporan keuangan diblokir bucket referer policy (AccessDenied)",
 "dicari": "laporan keuangan 2022, 2023, 2024, 2025 (PDF publik di halaman laporan tahunan)",
 "nama_saran": "S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.txt",
+"S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_2.txt",
+"S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_3.txt",
+"S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_4.txt",
+"S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_5.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_2.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_3.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_4.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_5.txt"
+]
 },
 {
 "id": 41,
 "waktu": "2026-12-22 22:44:02",
 "agen": "P4_11",
 "kode": "G013",
-"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22PT+Perlu+Fintech+Indonesia%22",
+"url": "https://putusan3.mahkamahagung.go.id/search.html?q=%22Perlu+Fintech+Indonesia%22",
 "alasan": "pencarian Direktori Putusan MA memerlukan centang captcha; tidak diakses agen",
 "dicari": "putusan PT Perlu Fintech Indonesia (kepailitan, PKPU, perdata)",
 "nama_saran": "G013__manual_putusan_pt_perlu_fintech_indonesia_kepai_41",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"G013__manual_putusan_pt_perlu_fintech_indonesia_kepai_41.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G013__manual_putusan_pt_perlu_fintech_indonesia_kepai_41.txt"
+]
 },
 {
 "id": 42,
@@ -541,9 +748,15 @@
 "alasan": "situs terblokir Error 522 (connection timed out) saat dibuka tab.py",
 "dicari": "profil perusahaan, akta pendirian, susunan pengurus, sertifikasi",
 "nama_saran": "S056__manual_profil_perusahaan_akta_pendirian_susunan_42",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S056__manual_profil_perusahaan_akta_pendirian_susunan_42.txt",
+"S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__manual_profil_perusahaan_akta_pendirian_susunan_42.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt"
+]
 },
 {
 "id": 43,
@@ -554,9 +767,13 @@
 "alasan": "unduhan PDF arsip Wayback 2020 gagal (kosong) lewat ambil.py",
 "dicari": "laporan keuangan 2020 (akta, direksi, pemegang saham)",
 "nama_saran": "S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt"
+]
 },
 {
 "id": 44,
@@ -567,9 +784,19 @@
 "alasan": "PDF laporan posisi keuangan tidak terambil (unduhan PDF gagal)",
 "dicari": "Laporan Posisi Keuangan 2023, 2024, 2025 (static.adakami.id)",
 "nama_saran": "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.txt",
+"S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt",
+"S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_3.txt",
+"S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_3.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4.txt"
+]
 },
 {
 "id": 45,
@@ -580,9 +807,15 @@
 "alasan": "halaman laporan keuangan dari tab kosong, tautan PDF tidak terbaca",
 "dicari": "laporan keuangan publikasi PT Inclusive Finance Group",
 "nama_saran": "S053__manual_laporan_keuangan_publikasi_pt_inclusive__45",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S053__manual_laporan_keuangan_publikasi_pt_inclusive__45.txt",
+"S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.txt"
+]
 },
 {
 "id": 46,
@@ -593,9 +826,19 @@
 "alasan": "dokumen PDF tersembunyi di accordion (Lihat dokumen), tidak terbuka dengan tab.py",
 "dicari": "laporan keuangan teraudit 2020, 2021, 2022, 2023, 2024, 2025 PT Mediator Komunitas Indonesia",
 "nama_saran": "S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46.txt",
+"S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_2.txt",
+"S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+"S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_4.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_2.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_4.txt"
+]
 },
 {
 "id": 47,
@@ -606,9 +849,15 @@
 "alasan": "peringatan sertifikat tidak valid (Koneksi tidak pribadi), tidak bisa dibuka tab",
 "dicari": "halaman tentang kami, direksi/komisaris, laporan keuangan publikasi, TKB90",
 "nama_saran": "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt",
+"S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt"
+]
 },
 {
 "id": 48,
@@ -619,9 +868,13 @@
 "alasan": "halaman kosong (0 karakter) saat dibuka tab, butuh JavaScript",
 "dicari": "laporan keuangan audit, akta pendirian, direksi dan komisaris",
 "nama_saran": "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt"
+]
 },
 {
 "id": 49,
@@ -629,12 +882,17 @@
 "agen": "P4_12",
 "kode": "S066",
 "url": "https://www.bantufazz.id/tentang-kami",
-"alasan": "halaman memuat 'Memuat...' saja, butuh JavaScript",
+"alasan": "halaman memuat 'Memuat...' saja, butuh JavaScript; cetakan 23-12-2026 13:47 hanya berisi \"Memuat...\" (isi tidak termuat), dipindah ke mentah/S066/ dan permintaan dibuka lagi",
 "dicari": "akta pendirian, direksi dan komisaris, laporan keuangan publikasi",
 "nama_saran": "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S066__p2_about_pemegang_saham_tim_eksekutif.txt"
+],
+"catatan_koordinator": "2026-12-23 22:55: rute /tentang-kami tidak ada di aplikasi BantuFazz (hanya memuat \"Memuat...\"); halaman resmi yang benar https://www.bantufazz.id/about (pemegang saham, komisaris, direksi) disimpan lewat tab Chrome desktop 2 (tab.py): sumber_halaman/*.txt + mentah/S066/*.html + *__cetak_tab.pdf. Enam tautan laporan keuangan teraudit 2020-2025 di halaman itu tidak tersedia di server (mengembalikan halaman aplikasi, bukan PDF) per 23-12-2026; Internet Archive sedang offline.",
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S066__p2_about_pemegang_saham_tim_eksekutif.txt"
+]
 },
 {
 "id": 50,
@@ -645,9 +903,13 @@
 "alasan": "unduhan PDF gagal (arsip Wayback 2021 kosong)",
 "dicari": "laporan tahunan 2020 PT Pendanaan Teknologi Nusa: akta pendirian, direksi dan komisaris, pemegang saham, modal disetor",
 "nama_saran": "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt"
+]
 },
 {
 "id": 51,
@@ -658,8 +920,12 @@
 "alasan": "berkas Google Drive hanya tampil penampil PDF, unduhan langsung tidak tersedia",
 "dicari": "Laporan Keuangan/Laporan Tahunan 2024 PT Solid Fintek Indonesia (catatan akta, modal saham)",
 "nama_saran": "S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51",
-"status": "menunggu",
-"berkas": [],
-"berkas_terbit": []
+"status": "selesai",
+"berkas": [
+"S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt"
+]
 }
 ]
