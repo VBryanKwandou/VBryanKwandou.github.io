@@ -6,6 +6,16 @@
  "aplikasi": "DanaBagus",
  "situs": "www.danabagus.id",
  "fakta": {
+  "akta_pendirian": {
+   "isi": "Laporan keuangan PT Dana Bagus Indonesia tahun 2019-2020: perusahaan didirikan berdasarkan Akta No. 118 tanggal 23 November 2017 dari notaris Humberg Lie, S.H., S.E., M.Kn., dengan Surat Keputusan AHU-0055045.AH.01.01 Tahun 2017 tanggal 5 Desember 2017.",
+   "kutipan": "berdasarkan Akta No. 118 tanggal 23 November 2017 dari Humberg Lie, S.H., S.E., M.Kn., notaris ... Keputusannya No. AHU-0055045.AH.01.01 Tahun 2017 tanggal 5 Desember 2017",
+   "url": "https://danabagus.id/media/annual_finance_report/DBI_report_2019_2020.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_01__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman tentang kami DanaBagus (diakses 19 Desember 2026) mencantumkan Mario Iwan sebagai Direktur Utama PT. Dana Bagus Indonesia dan Peterson Joe H. sebagai Komisaris PT. Dana Bagus Indonesia.",
    "kutipan": "Mario Iwan Direktur Utama PT. Dana Bagus Indonesia ... Peterson Joe H. Komisaris PT. Dana Bagus Indonesia",

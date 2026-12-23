@@ -6,6 +6,16 @@
  "aplikasi": "AwanTunai",
  "situs": "https://awantunai.co.id/",
  "fakta": {
+  "akta_pendirian": {
+   "isi": "Catatan a. Pendirian dan informasi umum pada laporan keuangan audited 31 Desember 2025 PT SimpleFi Teknologi Indonesia: didirikan berdasarkan Akta Notaris No. 300 tanggal 22 Juni 2015 dari Yunita Aristina, S.H., M.Kn., Notaris di Jakarta Utara; disahkan Menteri Hukum dan HAM dengan AHU-2444794.AH.01.01 Tahun 2015.",
+   "kutipan": "didirikan berdasarkan Akta Notaris No. 300 tanggal ... 22 Juni 2015 dari Yunita Aristina, S.H., M.Kn. Notaris ... No.AHU-2444794.AH.01.01. Tahun 2015 tanggal",
+   "url": "https://awantunai.co.id/wp-content/uploads/2026/11/Laporan-Keuangan-PT-Simplefi-Teknologi-Indonesia-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_lk_2025__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "AwanTunai (PT Simplefi Teknologi Indonesia) menyelenggarakan pendanaan bersama berbasis teknologi informasi yang berfokus pada ekosistem rantai pasok FMCG-Sembako (halaman Tentang Kami, arsip 25 Mei 2024).",
    "kutipan": "AwanTunai bergerak dalam kegiatan penyelenggaraan pendanaan bersama berbasis teknologi informasi yang berfokus pada pengembangan ekosistem rantai pasok industri FMCG-Sembako.",
@@ -262,9 +272,12 @@
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A004_pt_simplefi_teknologi_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_lk_2025.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_p8_tentang.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_awantempo_en.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_tentang_kami_en.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240619_supplier_financing_en.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_lk_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_awantempo_en__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en.pdf",
@@ -276,6 +289,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A004_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A004_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/A004_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A004/A004__p2_lk_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A004/A004__p2_p8_tentang.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A004/A004__p2_p8_tentang__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A004/A004__p2_wb_20240525_awantempo_en.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A004/A004__p2_wb_20240525_tentang_kami_en.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A004/A004__p2_wb_20240619_supplier_financing_en.html"

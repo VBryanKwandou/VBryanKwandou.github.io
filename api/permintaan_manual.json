@@ -596,5 +596,70 @@
 "status": "menunggu",
 "berkas": [],
 "berkas_terbit": []
+},
+{
+"id": 47,
+"waktu": "2026-12-23 12:55:04",
+"agen": "P4_2",
+"kode": "S039",
+"url": "https://www.avantee.co.id/",
+"alasan": "peringatan sertifikat tidak valid (Koneksi tidak pribadi), tidak bisa dibuka tab",
+"dicari": "halaman tentang kami, direksi/komisaris, laporan keuangan publikasi, TKB90",
+"nama_saran": "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47",
+"status": "menunggu",
+"berkas": [],
+"berkas_terbit": []
+},
+{
+"id": 48,
+"waktu": "2026-12-23 12:55:59",
+"agen": "P4_12",
+"kode": "S084",
+"url": "https://kawancicil.co.id/laporan-keuangan",
+"alasan": "halaman kosong (0 karakter) saat dibuka tab, butuh JavaScript",
+"dicari": "laporan keuangan audit, akta pendirian, direksi dan komisaris",
+"nama_saran": "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48",
+"status": "menunggu",
+"berkas": [],
+"berkas_terbit": []
+},
+{
+"id": 49,
+"waktu": "2026-12-23 12:56:40",
+"agen": "P4_12",
+"kode": "S066",
+"url": "https://www.bantufazz.id/tentang-kami",
+"alasan": "halaman memuat 'Memuat...' saja, butuh JavaScript",
+"dicari": "akta pendirian, direksi dan komisaris, laporan keuangan publikasi",
+"nama_saran": "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49",
+"status": "menunggu",
+"berkas": [],
+"berkas_terbit": []
+},
+{
+"id": 50,
+"waktu": "2026-12-23 12:58:02",
+"agen": "P4_7",
+"kode": "A002",
+"url": "https://www.pendanaan.com/static/pdf/LAPORAN_%20TAHUNAN_2020.pdf",
+"alasan": "unduhan PDF gagal (arsip Wayback 2021 kosong)",
+"dicari": "laporan tahunan 2020 PT Pendanaan Teknologi Nusa: akta pendirian, direksi dan komisaris, pemegang saham, modal disetor",
+"nama_saran": "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50",
+"status": "menunggu",
+"berkas": [],
+"berkas_terbit": []
+},
+{
+"id": 51,
+"waktu": "2026-12-23 12:58:05",
+"agen": "P4_6",
+"kode": "S042",
+"url": "https://drive.google.com/file/d/1JPRfAi3Et4gHeNEFV_sFPrtDjqzMgyby/view?usp=sharing",
+"alasan": "berkas Google Drive hanya tampil penampil PDF, unduhan langsung tidak tersedia",
+"dicari": "Laporan Keuangan/Laporan Tahunan 2024 PT Solid Fintek Indonesia (catatan akta, modal saham)",
+"nama_saran": "S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51",
+"status": "menunggu",
+"berkas": [],
+"berkas_terbit": []
 }
 ]

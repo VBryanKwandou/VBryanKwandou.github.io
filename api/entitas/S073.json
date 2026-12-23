@@ -6,6 +6,16 @@
  "aplikasi": "PinjamanGo",
  "situs": "https://pinjamango.co.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Laporan keuangan PinjamanGo tahun 2022 (PDF) memuat bagian Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) yang menyatakan tim penagihan perusahaan telah bersertifikasi AFPI.",
+   "kutipan": "Tim penagihan kami telah bersertifikasi AFPI",
+   "url": "https://www.pinjamango.co.id/laporan/FinacialReport_DPI_2022.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S073/S073__live_pdf_03__teks.pdf"
+   ]
+  },
   "mitra_kerja_sama": {
    "isi": "Laporan keuangan 2022 (PinjamanGo): perusahaan memiliki program perlindungan risiko untuk memastikan pengembalian pokok pendanaan dan bekerja sama dengan salah satu provider asuransi (nama provider tidak disebut).",
    "kutipan": "bekerja sama dengan salah satu provider asuransi",
@@ -330,6 +340,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__live_pdf_06_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__p2_direktori_lpbbti_agustus_2026.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__p2_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__p2_p8_lk_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__p2_p8_lk_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__p2_syarat_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__p2_tentang_putaran6.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S073__tambahan_1.txt",
@@ -395,6 +407,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S073__tambahan_3.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S073/S073__p2_direktori_lpbbti_agustus_2026.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S073/S073__p2_faq.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S073/S073__p2_p8_lk_2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S073/S073__p2_p8_lk_2024.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S073/S073__p2_syarat_ketentuan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S073/S073__p2_tentang_putaran6.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S073/S073__p2_tentang_putaran6__cetak_tab.pdf"

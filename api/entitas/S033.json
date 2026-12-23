@@ -6,6 +6,17 @@
  "aplikasi": "Sanders One Stop Solution",
  "situs": "http://sanders.co.id",
  "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Jajaran Manajemen Sanders (diakses 23 Desember 2026) menyebut Syahrial Aziz, SH, M.M. sebagai Komisaris PT Satustop Finansial Solusi.",
+   "kutipan": "Syahrial Aziz, SH, M.M. menjabat sebagai Komisaris PT Satustop Finansial Solusi (Sanders)",
+   "url": "https://sanders.co.id/id/tentang-kami/manajemen",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__p2_p8_manajemen.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__p2_p8_manajemen.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__p2_p8_manajemen__teks.pdf"
+   ]
+  },
   "laporan_keuangan": {
    "isi": "Laporan keuangan tahun buku 31 Desember 2022 (dengan 2021, Rupiah): modal Rp7.000.000.000; pendapatan operasional 2022 Rp16.301.338.943; laba berjalan 2022 Rp5.672.728.754 (2021: Rp242.379.297); jumlah kewajiban dan ekuitas 2022 Rp11.513.070.126.",
    "kutipan": "Modal 17 7.000.000.000 ... Pendapatan Operasional 2i, 18 16.301.338.943 ... Laba berjalan 5.672.728.754 242.379.297 ... JUMLAH KEWAJIBAN DAN EKUITAS 11.513.070.126",
@@ -299,6 +310,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_13.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_14.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_15.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__p2_p8_manajemen.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__r3_dok_lk_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__r3_dok_lk_1_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__r3_dok_lk_2.txt",
@@ -341,6 +353,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_14__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_15.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_15__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__p2_p8_manajemen.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__p2_p8_manajemen__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_1_ocr__asli.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__r3_dok_lk_1_ocr__teks.pdf",
@@ -363,6 +377,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__en_produk_layanan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__en_produk_pinjaman_bulanan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__en_produk_pinjaman_harian.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__id_edukasi_cara_memilih_pendanaan_sesuai_profil_ri.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__id_edukasi_cara_memilih_pendanaan_sesuai_profil_ri.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S033/S033__p2_p8_manajemen.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S033/S033__p2_p8_manajemen__cetak_tab.pdf"
  ]
 }

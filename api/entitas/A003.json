@@ -6,6 +6,28 @@
  "aplikasi": "Pintek",
  "situs": "http://pintek.id",
  "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Beranda/Tentang Kami pintek.id (diperbarui 7 Oktober 2026) mencantumkan Direksi: Tommy Yuwono (Co-Founder, Direktur), Christina Windy (Direktur); Dewan Komisaris: Dinesvara Airlangga (Komisaris).",
+   "kutipan": "Co-Founder, Direktur ... Christina Windy ... Dewan Komisaris ... Dinesvara Airlangga",
+   "url": "https://pintek.id/perusahaan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A003__p2_p8_perusahaan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_p8_perusahaan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_p8_perusahaan__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Beranda pintek.id menyatakan berizin dan diawasi OJK serta tersertifikasi ISO/IEC 27001:2022.",
+   "kutipan": "Berizin & Diawasi oleh OJK,dan Tersertifikasi ISO/IEC 27001:2022",
+   "url": "https://pintek.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A003__p2_p8_beranda.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_p8_beranda.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_p8_beranda__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "PT Pinduit Teknologi Indonesia (Pintek) adalah perusahaan teknologi finansial yang menawarkan pendampingan kepada bisnis dan akses pendanaan untuk kegiatan bisnis (blog resmi Pintek).",
    "kutipan": "PT Pinduit Teknologi Indonesia (Pintek) adalah perusahaan teknologi finansial",
@@ -201,12 +223,18 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A003_pt_pinduit_teknologi_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A003__blog_mengoptimalkan_cara_berbisnis_online_dengan_i.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A003__p2_p8_beranda.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A003__p2_p8_perusahaan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A003__p2_wb_20190825_tentang_kami_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A003__p2_wb_20240318_kebijakan_privasi_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__blog_cara_mendapatkan_invoice_financing_proses_dan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__blog_cara_mendapatkan_invoice_financing_proses_dan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__blog_mengoptimalkan_cara_berbisnis_online_dengan_i.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__blog_mengoptimalkan_cara_berbisnis_online_dengan_i__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_p8_beranda.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_p8_beranda__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_p8_perusahaan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_p8_perusahaan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_wb_20190825_tentang_kami_2019.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_wb_20190825_tentang_kami_2019__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A003/A003__p2_wb_20240318_kebijakan_privasi_2024.pdf",
@@ -214,6 +242,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A003_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A003_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/A003_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A003/A003__p2_p8_beranda.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A003/A003__p2_p8_beranda__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A003/A003__p2_p8_perusahaan.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A003/A003__p2_p8_perusahaan__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A003/A003__p2_wb_20190825_tentang_kami_2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A003/A003__p2_wb_20240318_kebijakan_privasi_2024.html"
  ]

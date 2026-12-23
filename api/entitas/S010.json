@@ -166,6 +166,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S010/S010__live_pdf_01__teks.pdf"
    ]
   },
+  "pendapatan": {
+   "isi": "Laporan keuangan PT Pasar Dana Pinjaman memuat pos pendapatan usaha 'Pendapatan jasa layanan' (nilai per tahun tidak dikutip karena kolom tahun pada berkas tidak terbaca jelas).",
+   "kutipan": "Pendapatan jasa layanan",
+   "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S010__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S010/S010__live_pdf_01__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "Situs resmi Danamas menyatakan bahwa Danamas adalah platform P2P lending pertama di Indonesia yang berizin dan diawasi OJK sejak 2017.",
    "kutipan": "Danamas adalah platform P2P lending pertama di Indonesia yang berizin dan diawasi OJK sejak 2017.",
@@ -322,9 +332,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S010_pt_pasar_dana_pinjaman.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S010__cms_aboutusaction_borrower_action.txt",

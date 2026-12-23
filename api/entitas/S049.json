@@ -6,6 +6,28 @@
  "aplikasi": "Findaya",
  "situs": "https://www.findaya.co.id",
  "fakta": {
+  "modal_disetor_aktual": {
+   "isi": "Catatan modal saham pada laporan keuangan audit tahun 2025 mencatat modal dasar, ditempatkan dan disetor penuh 300.000 lembar saham dengan nilai nominal Rp1.000 per saham, dengan angka 300.000.000 pada kolom 2025.",
+   "kutipan": "penuh 300.000 lembar ... Rp1,000 per share",
+   "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_03_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03_ocr__asli.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03_ocr__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Surat pernyataan direksi dalam laporan keuangan audit tahunan 2025 PT Mapan Global Reksa mencantumkan Marcella Chandra Wijayanti dengan jabatan Direktur Utama (President Director).",
+   "kutipan": "Nama Marcella Chandra Wijayanti ... Jabatan Direktur Utama Title President Director",
+   "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_03_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03_ocr__asli.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03_ocr__teks.pdf"
+   ]
+  },
   "pendapatan": {
    "isi": "Pendapatan tahun 2025 menurut laporan keuangan audited 31 Desember 2025 (dalam ribuan rupiah): Rp2.239.857.739 ribu (sekitar Rp2,24 triliun).",
    "kutipan": "Pendapatan 2.239.857.739",
@@ -261,16 +283,6 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03__teks.pdf"
    ]
   },
-  "modal_disetor_aktual": {
-   "isi": "Per 31 Desember 2025 (dan 2024): modal dasar, ditempatkan dan disetor penuh 300.000 lembar saham, nilai nominal Rp1.000 per saham, dicatat 300.000.000 (laporan dalam ribuan Rupiah).",
-   "kutipan": "ditempatkan dan disetor...penuh 300.000 lembar",
-   "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
-   "jenis_sumber": "",
-   "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_03.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S049/S049__live_pdf_03__teks.pdf"
-   ]
-  },
   "badan_hukum": {
    "isi": "PT Mapan Global Reksa, izin usaha KEP-124/D.05/2021 tanggal 2021-12-23",
    "kutipan": "PT Mapan Global Reksa\n  \n  Findaya\n  \n  KEP-124/D.05/2021",
@@ -336,6 +348,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_07.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_07_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__live_pdf_08.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__p2_p8_tentang.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__paylater_faq_index_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_lk_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S049__r3_dok_lk_2.txt",
@@ -442,6 +455,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__kebijakan_privasi_index_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__paylater_faq_index_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__syarat_ketentuan.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__syarat_ketentuan_index_html.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S049__syarat_ketentuan_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S049/S049__p2_p8_tentang.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S049/S049__p2_p8_tentang__cetak_tab.pdf"
  ]
 }

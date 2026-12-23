@@ -6,6 +6,17 @@
  "aplikasi": "DUMI",
  "situs": "minjem.com",
  "fakta": {
+  "direksi_komisaris": {
+   "isi": "Halaman Tentang Kami DUMI (arsip Wayback 8 Juni 2023) mencantumkan Arief Sugiyo sebagai Presiden Komisaris Independen, Harry Fardan Zaini sebagai Presiden Direktur, dan Bayu Sasongko sebagai Direktur.",
+   "kutipan": "Arief Sugiyo Presiden Komisaris Independen ... Harry Fardan Zaini Presiden Direktur ... Bayu Sasongko Direktur",
+   "url": "https://web.archive.org/web/20230608004903/https://minjem.com/tentang/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20230608_tentang_wb.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20230608_tentang_wb.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20230608_tentang_wb__teks.pdf"
+   ]
+  },
   "kinerja_penyaluran": {
    "isi": "Beranda DUMI (arsip Wayback 8 Juli 2025): Pendanaan Tahun Ini Rp 162 M.",
    "kutipan": "Rp 162 M Pendanaan Tahun Ini",
@@ -264,6 +275,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__id_kebijakan_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__id_syarat_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__kontak_3_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20230608_tentang_wb.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20240808_lk_2023.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20250708_wb_beranda_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__tentang.txt",
@@ -275,6 +287,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__id_syarat_ketentuan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__kontak_3_2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__kontak_3_2__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20230608_tentang_wb.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20230608_tentang_wb__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20240808_lk_2023__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20250708_wb_beranda_2025.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20250708_wb_beranda_2025__teks.pdf",
@@ -291,6 +305,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S068__id_syarat_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S068__kontak_3_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S068__tentang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S068/S068__p2_wb_20230608_tentang_wb.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S068/S068__p2_wb_20240808_lk_2023.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S068/S068__p2_wb_20250708_wb_beranda_2025.html"
  ]

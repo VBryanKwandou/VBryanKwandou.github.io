@@ -3607,5 +3607,45 @@
   "cetak_teks": "bukti_pdf/X016/X016__p2_preqin__teks.pdf",
   "sha256_cetak_teks": "51458aaf54fc5c232712d57980244890657442753cc7128df7ed57c871c0a501",
   "selesai": true
+ },
+ "S014__p2_lk_drive.txt": {
+  "kode": "S014",
+  "berkas_txt": "sumber_halaman/S014__p2_lk_drive.txt",
+  "sha256_txt": "07083ae3ac0155f5f342daaf7c39d0c2721bd6251a6a5d99d533c77e380e9992",
+  "url": "https://drive.usercontent.google.com/download?id=1dETxjr3PvvsyRdlMQuntlk2UoJR42Rq0&export=download",
+  "diakses": "2026-12-23 (pdf); bahan mentah: mentah/S014/S014__p2_lk_drive.pdf sha256 8c9f3829cb016c671b401eeb2afd3a892977c759e4e3db4c6878cb40f822d17e",
+  "pdf_asli": "mentah/S014/S014__p2_lk_drive.pdf",
+  "sha256_pdf_asli": "8c9f3829cb016c671b401eeb2afd3a892977c759e4e3db4c6878cb40f822d17e",
+  "cetak_teks": "bukti_pdf/S014/S014__p2_lk_drive__teks.pdf",
+  "sha256_cetak_teks": "93dba24a4e6be69183d7de63cbee9205ba447e00eedf41c5be25dfff04cada68",
+  "selesai": true
+ },
+ "S035__p2_wb_20250210_blog_kickoff_2025.txt": {
+  "kode": "S035",
+  "berkas_txt": "sumber_halaman/S035__p2_wb_20250210_blog_kickoff_2025.txt",
+  "sha256_txt": "e101263361f1f36e194b65af223c5eff3f464c1ec48c5679fb4e8c31a3231166",
+  "url": "https://web.archive.org/web/20250210073513/https://lahansikam.co.id/blog/read/1738385414/lahan-sikam-gelar-kick-off-meeting-untuk-mengawali-langkah-optimis-di-tahun-2025",
+  "diakses": "",
+  "cetak_halaman": "bukti_pdf/S035/S035__p2_wb_20250210_blog_kickoff_2025.pdf",
+  "sha256_cetak": "0e6597251e60574773e50f5b3bb536c4982468d46557b2e75cb359ef3f978e04",
+  "cara_cetak": "arsip_wayback_id",
+  "kemiripan_teks": 0.91,
+  "cetak_teks": "bukti_pdf/S035/S035__p2_wb_20250210_blog_kickoff_2025__teks.pdf",
+  "sha256_cetak_teks": "85000399a19b82e18b1c5ba5fe9f5a0e007f70e74a480e3ab9d89175770c3d33",
+  "selesai": true
+ },
+ "A003__p2_p8_beranda.txt": {
+  "kode": "A003",
+  "berkas_txt": "sumber_halaman/A003__p2_p8_beranda.txt",
+  "sha256_txt": "4a722f51b3c755ee21744a06988246ffd29ceab7a6b866e302e480949d001e1f",
+  "url": "https://pintek.id/",
+  "diakses": "2026-12-23 (html (tab Chrome agen P4_13)); bahan mentah: mentah/A003/A003__p2_p8_beranda.html sha256 a39793581bf2e0b01738bff38550af5c621614b0bdfb1dd266d254ae36583c2f; cetak halaman: mentah/A003/A003__p2_p8_beranda__cetak_tab.pdf",
+  "cetak_halaman": "bukti_pdf/A003/A003__p2_p8_beranda.pdf",
+  "sha256_cetak": "197173011be13564dcb17b2fb8ce3a10cd455cf4c1201d63d6faf17c86e2d078",
+  "cara_cetak": "halaman_langsung",
+  "kemiripan_teks": 0.8,
+  "cetak_teks": "bukti_pdf/A003/A003__p2_p8_beranda__teks.pdf",
+  "sha256_cetak_teks": "ce0102a2932dd330b0c73df5140a59829fefde63fc121f8099849cd7d2dee78e",
+  "selesai": true
  }
 }

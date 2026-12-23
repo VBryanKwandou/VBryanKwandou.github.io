@@ -17,19 +17,20 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2_ocr__teks.pdf"
    ]
   },
-  "laporan_keuangan": {
-   "isi": "Laporan keuangan audited tahun buku 2020 (PT Aktivaku Investama Teknologi, Rupiah, arsip Wayback 4 November 2021): jumlah aset 983.728.914 per 31 Desember 2020; jumlah ekuitas 273.161.818; rugi tahun berjalan (5.163.893.170). Data terbaru dari Laporan 2021 atau 2024 tidak tersedia di berkas.",
-   "kutipan": "JUMLAH ASET 983.728.914 ... JUMLAH EKUITAS 273.161.818 ... RUGI TAHUN BERJALAN (5.163.893.170)",
+  "modal_disetor_aktual": {
+   "isi": "Catatan modal saham LK audited 31 Desember 2020 PT Aktivaku Investama Teknologi: modal ditempatkan dan disetor penuh 10.051 saham per 31 Desember 2020, nilai nominal Rp1.000.000 per saham.",
+   "kutipan": "Modal Ditempatkan dan Disetor Penuh - ... 2020: 10.051 Saham",
    "url": "https://web.archive.org/web/20211104141932/https://aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf",
    "jenis_sumber": "laporan_keuangan",
    "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__r3_dok_lk_2.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2__teks.pdf"
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S076__r3_dok_lk_2_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2_ocr__asli.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S076/S076__r3_dok_lk_2_ocr__teks.pdf"
    ]
   },
-  "modal_disetor_aktual": {
-   "isi": "Catatan modal dalam laporan keuangan FY2020: nilai nominal Rp1.000.000 per saham, modal dasar 35.000 saham, dan modal ditempatkan dan disetor penuh 10.051 saham pada 2020 (8.850 saham pada 2019), dengan nilai 10.051.000.000 pada 2020.",
-   "kutipan": "Rp1.000.000 per Saham Modal Dasar - 35.000 Saham Modal Ditempatkan dan Disetor Penuh - 2020: 10.051 Saham",
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan audited tahun buku 2020 (PT Aktivaku Investama Teknologi, Rupiah, arsip Wayback 4 November 2021): jumlah aset 983.728.914 per 31 Desember 2020; jumlah ekuitas 273.161.818; rugi tahun berjalan (5.163.893.170). Data terbaru dari Laporan 2021 atau 2024 tidak tersedia di berkas.",
+   "kutipan": "JUMLAH ASET 983.728.914 ... JUMLAH EKUITAS 273.161.818 ... RUGI TAHUN BERJALAN (5.163.893.170)",
    "url": "https://web.archive.org/web/20211104141932/https://aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf",
    "jenis_sumber": "laporan_keuangan",
    "bukti": [

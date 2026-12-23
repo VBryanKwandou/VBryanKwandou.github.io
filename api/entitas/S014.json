@@ -17,6 +17,27 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10__teks.pdf"
    ]
   },
+  "laporan_keuangan": {
+   "isi": "Ringkasan laporan keuangan tautan Laporan Keuangan di situs Modalku (diakses 23 Desember 2026): per 31 Desember 2025 (jutaan Rupiah) jumlah aset 51.749, jumlah liabilitas 12.339, jumlah ekuitas 39.410; total rugi komprehensif tahun berjalan (18.763); opini audit 2025 Wajar Tanpa Pengecualian. Nama PT tidak tertulis pada ringkasan.",
+   "kutipan": "Pada tanggal 31 Desember 2025 ... Jumlah Aset 51.749jt ... Total Rugi Komprehensif Tahun Berjalan (18.763jt) ... OPINI AUDIT 2025 ... Wajar Tanpa Pengecualian",
+   "url": "https://drive.usercontent.google.com/download?id=1dETxjr3PvvsyRdlMQuntlk2UoJR42Rq0&export=download",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__p2_lk_drive.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__p2_lk_drive__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Halaman Tentang Kami (dibuka 23 Desember 2026) di bawah judul Pemegang Saham Perusahaan mencantumkan Funding Asia Group, Pte. Ltd dan PT Modalku Indonesia Makmur. Belum dicocokkan dengan akta.",
+   "kutipan": "Pemegang Saham Perusahaan Funding Asia Group, Pte. Ltd",
+   "url": "https://modalku.co.id/tentang-kami",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__p2_tentang_tab.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__p2_tentang_tab.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__p2_tentang_tab__teks.pdf"
+   ]
+  },
   "biaya": {
    "isi": "Ketentuan Modalku (diakses 19 Des 2026): penerima dana wajib membayar setiap biaya terkait fasilitas pendanaan, termasuk biaya awal dan biaya fasilitas, sesuai perjanjian. Besaran biaya tidak tercantum di sumber.",
    "kutipan": "untuk membayar setiap biaya terkait dengan fasilitas Pendanaan, termasuk biaya awal, biaya fasilitas",
@@ -203,17 +224,6 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10__teks.pdf"
    ]
   },
-  "pemegang_saham": {
-   "isi": "Funding Asia Group, Pte. Ltd (Singapura, holding) dan PT Modalku Indonesia Makmur.",
-   "kutipan": "PT Modalku Indonesia Makmur diatur berdasarkan hukum Negara Republik Indonesia",
-   "url": "https://modalku.co.id/tentang-kami",
-   "jenis_sumber": "",
-   "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_10.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10.pdf",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_10__teks.pdf"
-   ]
-  },
   "kinerja_penyaluran": {
    "isi": "Situs 7 Des 2026: nilai pendanaan tersalurkan sejak berdiri Rp9,59 triliun; tahun berjalan Rp393,22 miliar; penerima dana sejak berdiri 74.796 (tahun berjalan 446, aktif 176); pemberi dana sejak berdiri 7.266 (tahun berjalan 369, aktif 49).",
    "kutipan": "Nilai Pendanaan Tersalurkan ... Rp9,59 triliun ... Jumlah Penerima Dana ... 74.796",
@@ -302,6 +312,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_13.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_14.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__live_15.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__p2_lk_drive.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__p2_tentang_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf",
@@ -339,6 +351,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_14__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_15.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__live_15__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__p2_lk_drive__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__p2_tentang_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__p2_tentang_tab__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014_pt_mitrausaha_indonesia_grup.pdf",
@@ -357,6 +372,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__borrow_e_commerce_loan_ketentuan_produk.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__borrow_sme_loan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__e_commerce_loan_ketentuan_produk.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S014/S014__p2_lk_drive.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S014/S014__p2_tentang_tab.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S014/S014__p2_tentang_tab__cetak_tab.pdf"
  ]
 }

@@ -6,6 +6,17 @@
  "aplikasi": "ModalUsaha",
  "situs": "MODALUSAHA.ID",
  "fakta": {
+  "akta_pendirian": {
+   "isi": "Registri pihak ketiga companyhouse.id mencatat PT. Indo Fintek Digital dengan nomor SK AHU-0044979.AH.01.02.TAHUN 2020, akta nomor 77 tanggal 30 Juni 2020; nama notaris tidak tercantum di halaman ini.",
+   "kutipan": "AHU-0044979.AH.01.02.TAHUN 2020 ... Deed Date 30 June 2020",
+   "url": "https://companyhouse.id/indo-fintek-digital",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__p2_companyhouse.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_companyhouse.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_companyhouse__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "PT Indo Fintek Digital (Modal Usaha) tercatat sebagai penyelenggara LPMUBTI yang diawasi OJK menurut kebijakan privasi (snapshot Wayback 29 Nov 2020).",
    "kutipan": "adalah perusahaan yang telah terdaftar pada dan diawasi oleh Otoritas Jasa Keuangan sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi",

@@ -26,6 +26,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S023/S023__p2_lk_s3_2022__teks.pdf"
    ]
   },
+  "direksi_komisaris_lengkap": {
+   "isi": "Laporan keuangan 31 Desember 2025 dan 2024 PT Bursa Akselerasi Indonesia mencantumkan Direktur Utama Ryan Filbert Wijaya, Direktur Fandy Gunawan, dan Komisaris Arwani Pranajaya (susunan berdasarkan Akta Notaris No. 1 tanggal 1 Oktober 2024).",
+   "kutipan": "Direktur Utama : Ryan Filbert Wijaya ... Komisaris : Arwani Pranajaya",
+   "url": "https://indofund-laporan-keuangan.s3.ap-southeast-1.amazonaws.com/production/laporan-keuangan/FINAL%20LAPORAN%20KEUANGAN%20PT.BAI%202025",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S023/S023__p2_lk_2025__teks.pdf"
+   ]
+  },
   "biaya": {
    "isi": "Indofund.id mengenakan biaya admin 3% sampai 5% per pendanaan, hanya berlaku saat pendanaan berhasil didanai. Pendaftaran pemberi maupun penerima dana tidak dikenakan biaya. Total biaya bagi penerima dana tidak melebihi bunga tetap 0,40% per hari (kode etik AFPI).",
    "kutipan": "Indofund.id hanya mengenakan Biaya admin sebesar 3% - 5% ... tingkat bunga tetap sebesar 0,40% per hari",
@@ -318,8 +328,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__live_13.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__live_14.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__live_15.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__p2_lk_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__p2_lk_s3_2022.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__p2_lk_s3_2022_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__p2_p8_laporan_keuangan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__p2_profil_www.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__p2_wb_20190325_about_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S023__tambahan_1.txt",
@@ -353,6 +365,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S023/S023__live_14__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S023/S023__live_15.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S023/S023__live_15__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S023/S023__p2_lk_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S023/S023__p2_lk_s3_2022__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S023/S023__p2_lk_s3_2022_ocr.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S023/S023__p2_lk_s3_2022_ocr__teks.pdf",
@@ -372,7 +385,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S023_live_06.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S023_pt_bursa_akselerasi_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S023__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S023/S023__p2_lk_2025.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S023/S023__p2_lk_s3_2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S023/S023__p2_p8_laporan_keuangan.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S023/S023__p2_p8_laporan_keuangan__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S023/S023__p2_profil_www.html"
  ]
 }
