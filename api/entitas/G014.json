@@ -6,6 +6,17 @@
  "aplikasi": "Tree+",
  "situs": "www.treeplus.id",
  "fakta": {
+  "mitra_kerja_sama": {
+   "isi": "Bekerja sama dengan PT Trida Kimia Sakti dalam pengenalan produk pembiayaan Tree+ kepada petani cabai dan toko di Kabupaten Pringsewu, Kecamatan Adiluwih, Lampung (acara 4 Maret 2020 di halaman profil anggota AFPI, arsip Wayback 26 September 2021).",
+   "kutipan": "Pengenalan produk Tree+ yang bekerja sama dengan PT. Trida Kimia Sakti dalam pengenalan produk pembiayaan kepada Petani Cabe dan Toko",
+   "url": "https://web.archive.org/web/20210926133122/https://www.afpi.or.id/profilemember/Treeplus",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__wb_afpi_profil_20210926.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__wb_afpi_profil_20210926.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__wb_afpi_profil_20210926__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Treeplus memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/Treeplus, arsip Wayback 26 September 2021).",
    "kutipan": "Treeplus PT Satrio Jaya Persada",
@@ -237,8 +248,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__p2_newall.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__p2_ojk_pdf_22des2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__p2_wb_20190902_contact_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__p2_wb_20190902_faq_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__p2_wb_20190902_index_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__p2_wb_20190902_product_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__privacy_policy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__wb_afpi_profil_20210926.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__about_us.pdf",
@@ -273,7 +286,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G014/G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G014/G014__p2_newall.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G014/G014__p2_ojk_pdf_22des2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G014/G014__p2_wb_20190902_contact_2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G014/G014__p2_wb_20190902_faq_2019.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G014/G014__p2_wb_20190902_product_2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G014/G014__wb_afpi_profil_20210926.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.pdf"

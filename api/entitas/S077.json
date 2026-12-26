@@ -6,6 +6,28 @@
  "aplikasi": "Cairin",
  "situs": "www.cairin.id",
  "fakta": {
+  "wilayah": {
+   "isi": "Indonesia (syarat: warga negara Indonesia berusia 18 tahun ke atas dengan nomor telepon seluler Indonesia) (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Warga Negara Indonesia berusia 18 tahun ke atas ... Memiliki nomor telepon seluler Indonesia",
+   "url": "https://apps.apple.com/id/app/id6447351335",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__appstore_6447351335.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__appstore_6447351335.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__appstore_6447351335__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Bekerja sama dengan BCA, Mandiri, BRI, BNI, dan bank besar lainnya (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Bekerja sama dengan: BCA, Mandiri, BRI, BNI, dan bank-bank besar lainnya",
+   "url": "https://apps.apple.com/id/app/id6447351335",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__appstore_6447351335.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__appstore_6447351335.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__appstore_6447351335__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Susunan direksi dan komisaris pada arsip situs cairin.id tanggal 27 Januari 2022 antara lain: Syam Agus Chandra (Presiden Komisaris), Charles Chow Chun Hoong (Presiden Direktur), Kent Geoffrey (Direktur), Antonius Gunawan (Direktur). Data ini dari arsip 2022 dan belum diverifikasi ke tanggal terkini.",
    "kutipan": "Syam Agus Chandra Presiden Komisaris ... Charles Chow Chun Hoong Presiden Direktur ... Kent Geoffrey Direktur ... Antonius Gunawan Direktur",
@@ -286,15 +308,14 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S077_pt_idana_solusi_sejahtera.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_1.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_2.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_3.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S077_pt_idana_solusi_sejahtera.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__appstore_6447351335.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_03.txt",
@@ -309,6 +330,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__appstore_6447351335.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__appstore_6447351335__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_02.pdf",
@@ -350,6 +373,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S077_pt_idana_solusi_sejahtera.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_2.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_3.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S077/S077__appstore_6447351335.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S077/S077__appstore_6447351335_itunes_api.json"
  ]
 }

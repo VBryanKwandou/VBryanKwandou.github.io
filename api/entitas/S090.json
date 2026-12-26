@@ -6,6 +6,94 @@
  "aplikasi": "BantuSaku",
  "situs": "bantusaku.id",
  "fakta": {
+  "produk": {
+   "isi": "Pinjaman tunai daring tanpa agunan (Kredit Tanpa Agunan) dengan cicilan bulanan, Rp1.000.000 sampai Rp20.000.000 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "BantuSaku - Aplikasi pinjaman daring tanpa agunan, mengajukan kredit daring tanpa agunan ... Pinjaman uang tunai daring : Rp1.000.000 - Rp20.000.000",
+   "url": "https://apps.apple.com/id/app/id1619483828",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__appstore_1619483828.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Individu berusia 21 tahun ke atas yang memiliki KTP; pengajuan tanpa slip gaji (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Hanya dengan KTP, Anda dapat mengajukan pinjaman rupiah cepat dari kita dengan mudah. ... Pinjaman daring mudah tanpa slip gaji ... 6. Berusia 21 tahun keatas.",
+   "url": "https://apps.apple.com/id/app/id1619483828",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__appstore_1619483828.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Tidak ada batas wilayah yang disebut; seluruh proses pinjaman diselesaikan lewat ponsel di mana pun dan kapan pun (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Seluruh proses pinjaman dapat diselesaikan lewat ponsel dimanapun kapanpun.",
+   "url": "https://apps.apple.com/id/app/id1619483828",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__appstore_1619483828.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Biaya layanan sesuai produk pinjaman yang dipilih (untuk penilaian skor kredit, pengelolaan akun, dan pihak ketiga) serta bunga dengan APR maksimal 36% per tahun (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "BantuSaku adalah platform layanan Peer to Peer Lending atau layanan pinjaman daring yang akan mengenakan biaya layanan sesuai dengan produk pinjaman kredit daring yang Anda pilih ... Maksimal APR: 36% / tahun",
+   "url": "https://apps.apple.com/id/app/id1619483828",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__appstore_1619483828.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Contoh di halaman aplikasi: pinjaman Rp1.000.000 tenor 91 hari, total bunga Rp72.800 (0,08% x 91), total dikembalikan Rp1.072.800 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Contoh: Jika Anda pilih pinjaman tunai Rp 1.000.000 tenor 91 hari, maka total bunga yg harus dibayar: Rp1.000.000 * 0,08% * 91 = Rp72.800 ... Total Pinjaman yang harus dikembalikan=Rp1.000.000 +Rp72.800= Rp1.072.800",
+   "url": "https://apps.apple.com/id/app/id1619483828",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__appstore_1619483828.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Pinjaman Rp1.000.000 sampai Rp20.000.000 dengan jangka waktu 91-180 hari (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Pinjaman uang tunai daring : Rp1.000.000 - Rp20.000.000 ... Jangka waktu pinjaman : 91-180 hari",
+   "url": "https://apps.apple.com/id/app/id1619483828",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__appstore_1619483828.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Tersertifikasi ISO/IEC 27001:2022 ISMS, menurut halaman aplikasi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "BantuSaku sudah tersertifikasi ISO/IEC 27001:2022 ISMS yang juga sudah terdaftar di OJK.",
+   "url": "https://apps.apple.com/id/app/id1619483828",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__appstore_1619483828.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Bank mitra: Mandiri, BCA, BNI, CIMB, BTN, Panin, Permata, Maybank, Danamon, BRI; pembayaran juga di semua cabang Alfa Group (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Anda dapat membayar tagihan melalui transfer ATM, M-Banking, dan semua cabang ALFA GROUP. ... Bank mitra BantuSaku; MANDIRI, BCA, BNI, CIMB, BTN, PANIN, PERMATA",
+   "url": "https://apps.apple.com/id/app/id1619483828",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__appstore_1619483828.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek BantuSaku tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
    "kutipan": "\"platform_name\": \"BantuSaku\"",
@@ -219,26 +307,22 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "calon_pelanggan_awal",
-  "produk",
-  "wilayah",
-  "pendapatan",
-  "biaya",
-  "tenor_dan_plafon"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S090_pt_smartec_teknologi_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S090__about.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S090__lender.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S090_pt_smartec_teknologi_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__about.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__appstore_1619483828.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__lender.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__p2_wb_20230601_lk_2022.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__wb_afpi_anggota_json_20261011.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__about.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__about__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__appstore_1619483828__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__lender.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__lender__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__live_01.pdf",
@@ -254,6 +338,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S090_pt_smartec_teknologi_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S090__about.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S090__lender.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S090/S090__appstore_1619483828.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S090/S090__appstore_1619483828_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S090/S090__p2_wb_20230601_lk_2022.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S090/S090__wb_afpi_anggota_json_20261011.json"
  ]

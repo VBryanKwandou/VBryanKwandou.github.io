@@ -6,6 +6,17 @@
  "aplikasi": "Danaku",
  "situs": "http://danaku.id",
  "fakta": {
+  "wilayah": {
+   "isi": "Indonesia: platform pinjaman daring Indonesia; syarat peminjam berkewarganegaraan Indonesia (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Danaku adalah platform pinjaman online Indonesia yang berizin dan diawasi oleh OJK ... 2.Kewarganegaraan Indonesia.",
+   "url": "https://apps.apple.com/id/app/id6740813704",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__appstore_6740813704.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__appstore_6740813704.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__appstore_6740813704__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman danaku.id/tentang (diakses 2026-12-19): Robert (Komisaris), Irwan (Direktur Utama), dan Andre (Direktur Teknologi), ditampilkan dengan nama depan saja.",
    "kutipan": "Robert Komisaris ... Irwan Direktur Utama ... Andre Direktur Teknologi",
@@ -297,14 +308,13 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S034_pt_trust_teknologi_finansial.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S034__tambahan_1.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S034__tambahan_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S034_pt_trust_teknologi_finansial.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__appstore_6740813704.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__live_03.txt",
@@ -330,6 +340,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__p2_wb_20251113_riplay_pdf.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S034__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__appstore_6740813704.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__appstore_6740813704__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S034/S034__live_02.pdf",
@@ -391,6 +403,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S034_pt_trust_teknologi_finansial.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S034__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S034__tambahan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S034/S034__appstore_6740813704.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S034/S034__appstore_6740813704_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S034/S034__p2_tentang_putaran6.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S034/S034__p2_tentang_putaran6__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S034/S034__p2_wb_20251113_riplay_pdf.pdf"

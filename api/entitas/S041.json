@@ -6,6 +6,28 @@
  "aplikasi": "Uangme",
  "situs": "https://www.uangme.id/",
  "fakta": {
+  "calon_pelanggan_awal": {
+   "isi": "Semua kalangan termasuk karyawan, wiraswasta, ibu rumah tangga, dan pelaku UMKM yang butuh dana cepat tanpa jaminan; syarat WNI usia 21-60 tahun dengan penghasilan minimal Rp3 juta per bulan (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "UangMe adalah aplikasi pinjaman online resmi dan terpercaya untuk semua kalangan, termasuk untuk karyawan, wiraswasta, ibu rumah tangga, dan pelaku UMKM. ... Usia antara 21-60 tahun ... Memiliki penghasilan setidaknya Rp 3 Juta/bulan",
+   "url": "https://apps.apple.com/id/app/id1461448269",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__appstore_1461448269.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__appstore_1461448269.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__appstore_1461448269__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Didukung bank besar: BCA, BNI, BRI, Permata, dan lainnya (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "7.Didukung Bank Besar — BCA, BNI, BRI, Permata, dan lainnya",
+   "url": "https://apps.apple.com/id/app/id1461448269",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__appstore_1461448269.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__appstore_1461448269.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__appstore_1461448269__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek UangMe tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
    "kutipan": "UangMe PT. UANGME FINTEK INDONESIA",
@@ -281,9 +303,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "calon_pelanggan_awal"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S041_pt_uangme_fintek_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_about_financial_report.txt",
@@ -291,6 +311,7 @@
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_blog_detail_pertamax_naik_cara_atur_keuang.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S041_pt_uangme_fintek_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__appstore_1461448269.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_about_financial_report.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_about_publication_report.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
@@ -305,6 +326,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_wb_20200814_about.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_wb_20260113_exec.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__wb_afpi_anggota_20210926.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__appstore_1461448269.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__appstore_1461448269__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_financial_report.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_financial_report__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_publication_report.pdf",
@@ -346,6 +369,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_about_publication_report.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_blog_detail_pertamax_naik_cara_atur_keuang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S041/S041__appstore_1461448269.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S041/S041__appstore_1461448269_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S041/S041__p2_lk_2025.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S041/S041__p2_p9_lapkeu.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S041/S041__p2_wb_20200814_about.html",

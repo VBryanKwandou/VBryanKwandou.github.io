@@ -61,6 +61,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd__teks.pdf"
    ]
   },
+  "pendapatan": {
+   "isi": "Bunga pinjaman dengan APR maksimum 36% per tahun, tanpa biaya manajemen tambahan (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Suku bunga (maksimum): APR 36% per tahun, tidak ada biaya manajemen tambahan",
+   "url": "https://apps.apple.com/id/app/id1435044790",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__appstore_1435044790.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__appstore_1435044790.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__appstore_1435044790__teks.pdf"
+   ]
+  },
   "pemegang_saham": {
    "isi": "Halaman Manajemen (salinan Wayback 31 Jan 2023) dari Fintopia Indonesia (PT Indonesia Fintopia Technology): Mitou Hongkong Limited memiliki 85% saham (212.500 lembar, nilai nominal Rp2.215.000.000) dan Freddy Karyadi memiliki 15% saham (37.500 saham).",
    "kutipan": "Mitou Hongkong Limited ... Mitou memiliki 85% dari total ... 212.500 lembar saham dengan nilai ... nominal Rp2.215.000.000,- ... Freddy Karyadi merupakan salah satu ... yang memiliki 15% dari total saham ... terdiri dari 37.500 saham dengan nilai",
@@ -288,14 +299,14 @@
   }
  },
  "masih_kosong": [
-  "wilayah",
-  "pendapatan"
+  "wilayah"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S005_pt_indonesia_fintopia_technology.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S005__about_faq_borrow.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S005_pt_indonesia_fintopia_technology.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__about_faq_borrow.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__appstore_1435044790.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_03.txt",
@@ -311,6 +322,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_wb_20230131_lk_halaman.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__about_faq_borrow.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__about_faq_borrow__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__appstore_1435044790.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__appstore_1435044790__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_02.pdf",
@@ -348,6 +361,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S005_live_06.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S005_pt_indonesia_fintopia_technology.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S005__about_faq_borrow.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__appstore_1435044790.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__appstore_1435044790_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_uji_411f04fd.html",

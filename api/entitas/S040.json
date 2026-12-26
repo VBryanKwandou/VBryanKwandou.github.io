@@ -6,6 +6,138 @@
  "aplikasi": "Indodana",
  "situs": "https://www.indodanafintech.id",
  "fakta": {
+  "deskripsi_singkat": {
+   "isi": "Indodana Fintech adalah aplikasi pinjaman milik PT Artha Dana Teknologi yang menyediakan solusi pinjaman dana tunai daring untuk berbagai kebutuhan masyarakat; berizin dan diawasi OJK serta anggota AFPI (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Indodana Fintech is a loan application owned by PT Artha Dana Teknologi which is committed to providing online cash loan solutions for various community needs.",
+   "url": "https://apps.apple.com/id/app/id6473518831",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman dana tunai daring tanpa agunan, limit Rp1.000.000 sampai Rp50.000.000 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Unsecured online cash loans that have OJK permission, with a fast and easy application process. ... Loan limit from IDR 1,000,000 - IDR 50,000,000",
+   "url": "https://apps.apple.com/id/app/id6473518831",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Pengajuan pinjaman lewat aplikasi cukup dengan KTP dan data pribadi, pencairan dana segera setelah disetujui, dan cicilan dengan pilihan tenor hingga 24 bulan (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Easy installments: Tenor options available up to 24 months which you can adjust to your needs. ... Easy and fast application: You only need an ID card and fill in your personal data, you can immediately apply for funds without any hassle. ... Instant disbursement of funds: No need to wait long, you can get the approved funds immediately.",
+   "url": "https://apps.apple.com/id/app/id6473518831",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+   ]
+  },
+  "segmen": {
+   "isi": "Pinjaman tunai konsumtif tanpa agunan untuk individu/masyarakat dengan berbagai kebutuhan dana (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Need additional funds for various needs? No need to worry, you can get funds of up to IDR 50 million from Indodana Fintech!",
+   "url": "https://apps.apple.com/id/app/id6473518831",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+   ]
+  },
+  "calon_pelanggan_awal": {
+   "isi": "Masyarakat yang tidak berhasil mendapatkan pelayanan produk keuangan dari bank di Indonesia; PT Artha Dana Teknologi menghadirkan Indodana sebagai solusinya (halaman profil anggota AFPI, arsip Wayback 4 Februari 2026).",
+   "kutipan": "Berawal dari banyaknya permintaan masyarakat yang tidak berhasil mendapatkan pelayanan produk keuangan oleh bank di Indonesia, PT Artha Dana Teknologi menghadirkan Indodana sebagai solusi",
+   "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__wb_afpi_profil_20260204.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Bunga pinjaman mulai 1,25% per bulan (APR maksimum 48%) dan biaya provisi 3,4% sampai maksimum 20% dari jumlah pinjaman, tergantung tenor dan penilaian risiko (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Interest rate: from 1.25% per month (Maximum APR = 48%) ... Provision fee: from 3.4% up to a maximum of 20% of the loan amount, depending on tenor and risk assessment",
+   "url": "https://apps.apple.com/id/app/id6473518831",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Contoh di halaman aplikasi: pinjaman Rp5.000.000 tenor 12 bulan, biaya provisi Rp601.320 (12% dari Rp5.000.000 + bea meterai elektronik Rp11.000), bunga 1,8% per bulan, cicilan Rp568.000 per bulan, total dibayar Rp6.816.000, total bunga Rp1.214.680 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Provision fee: 12% x (IDR 5,000,000 + IDR 11,000 e-stamp duty) = IDR 601,320 ... Total loan to be paid (monthly installment x tenor): IDR 6,816,000 (IDR 568,000 x 12 months) ... Total interest (Total loan - Amount borrowed - Provision fee): IDR 1,214,680",
+   "url": "https://apps.apple.com/id/app/id6473518831",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor minimum 2 bulan (60 hari) dan maksimum 24 bulan (720 hari); limit pinjaman Rp1.000.000 sampai Rp50.000.000 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Loan tenor: minimum 2 months (60 days) and maximum 24 months (720 days) ... Loan limit from IDR 1,000,000 - IDR 50,000,000",
+   "url": "https://apps.apple.com/id/app/id6473518831",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Menurut deklarasi privasi pengembang (PT Artha Dana Teknologi) di App Store, data yang dapat dikumpulkan dan dikaitkan dengan identitas pengguna: info keuangan, lokasi, info kontak, konten pengguna, pengenal, dan data penggunaan; data diagnostik dikumpulkan tanpa dikaitkan dengan identitas. Aplikasi menyatakan semua data dan privasi pengguna dilindungi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "The following data may be collected and linked to your identity: Financial Info Location Contact Info User Content Identifiers Usage Data ... Safe: All your data and privacy is protected, and is registered and licensed by the OJK.",
+   "url": "https://apps.apple.com/id/app/id6473518831",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Telepon (021) 3026 6888 dan surel cs@indodanafintech.com (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "No. Telephone: (021) 3026 6888 Email: cs@indodanafintech.com",
+   "url": "https://apps.apple.com/id/app/id6473518831",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+   ]
+  },
+  "alamat_kantor": {
+   "isi": "Jl. KH Hasyim Ashari No. 26, RT 001 RW 004, Petojo Utara, Gambir, Jakarta Pusat 10130 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal). Profil anggota AFPI (arsip Wayback 4 Februari 2026) mencantumkan alamat sebelumnya: Jl. Tomang Raya No.38, Jakarta Barat.",
+   "kutipan": "Address: Jl. KH Hasyim Ashari no. 26, RT 001 RW 004, North Petojo, Gambir, Central Jakarta 10130.",
+   "url": "https://apps.apple.com/id/app/id6473518831",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Direksi: CEO Ronny Wijaya (halaman profil anggota AFPI, arsip Wayback 4 Februari 2026).",
+   "kutipan": "Direksi CEO Ronny Wijaya",
+   "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__wb_afpi_profil_20260204.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Indodana memiliki halaman profil anggota di situs AFPI (afpi.or.id/profilemember/Indodana, arsip Wayback 4 Februari 2026).",
    "kutipan": "Indodana Berizin dan Diawasi oleh",
@@ -72,22 +204,14 @@
   }
  },
  "masih_kosong": [
-  "deskripsi_singkat",
-  "segmen",
-  "calon_pelanggan_awal",
-  "produk",
-  "layanan",
   "wilayah",
-  "pendapatan",
-  "biaya",
-  "tenor_dan_plafon",
   "rencana_gagal_bayar",
-  "rencana_data",
   "rencana_sdm"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S040_pt_artha_dana_teknologi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S040_pt_artha_dana_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_laporan_keuangan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_live_beranda.txt",
@@ -99,6 +223,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_syarat.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_tentang_kami.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__wb_afpi_profil_20260204.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_faq.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_faq__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_laporan_keuangan.pdf",
@@ -121,6 +247,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S040_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S040_pse.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S040_pt_artha_dana_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__appstore_6473518831.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__appstore_6473518831_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_faq.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_laporan_keuangan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_live_beranda.html",

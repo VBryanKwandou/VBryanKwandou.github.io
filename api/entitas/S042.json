@@ -6,6 +6,17 @@
  "aplikasi": "AdaModal",
  "situs": "www.adamodal.co.id",
  "fakta": {
+  "mitra_kerja_sama": {
+   "isi": "Kanal pembayaran: dompet elektronik, internet banking (BCA, Mandiri, BRI, BNI, CIMB) dan Alfamart; halaman tidak menyebutnya mitra resmi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Anda dapat melakukan pembayaran melalui dompet elektronik atau internet banking (BCA, Mandiri, BRI, BNI, CIMB, dll.) atau di Alfamart!",
+   "url": "https://apps.apple.com/id/app/id1589371137",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__appstore_1589371137.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__appstore_1589371137.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__appstore_1589371137__teks.pdf"
+   ]
+  },
   "laporan_keuangan_lengkap": {
    "isi": "Laporan posisi keuangan dan laporan laba rugi PT Solid Fintek Indonesia per 31 Desember 2024 (opini audit 2024 tercatat Wajar Dengan Pengecualian): total aset Rp9.952.432.273, total ekuitas Rp9.940.121.676, jumlah pendapatan Rp6.550.876.361.",
    "kutipan": "Total Aset 9.952.432.273 ... Total Ekuitas 9.940.121.676 ... Jumlah Pendapatan 6.550.876.361",
@@ -343,6 +354,7 @@
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__report.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__riplay.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S042_pt_solid_fintek_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__appstore_1589371137.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__borrower_borrower_first_time.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__kebijakanprivasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__live_01.txt",
@@ -359,6 +371,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__report.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__appstore_1589371137.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__appstore_1589371137__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__borrower_borrower_first_time.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__borrower_borrower_first_time__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__kebijakanprivasi.pdf",
@@ -405,6 +419,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__report.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S042__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S042/S042__appstore_1589371137.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S042/S042__appstore_1589371137_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S042/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S042/S042__p2_wb_20191208_r3_aboutus_2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S042/S042__p2_wb_20191208_r3_teamus_2019.html",

@@ -1,5 +1,5 @@
 {
- "disusun": "2026-12-26",
+ "disusun": "2026-12-27",
  "keterangan": "Isian profil 50 entitas (4 aktif_tambahan, 46 keluar_tambahan). Setiap isian lolos audit otomatis: kutipan ada persis di berkas sumber, dan berkas sumber punya bukti txt + PDF offline.",
  "entitas": [
   {
@@ -787,8 +787,9 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 11,
      "daftar_berkas": [
+      "A002__appstore_6472646842.txt",
       "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
       "A002__p2_about_us_r3.txt",
       "A002__p2_laporan_tahunan_2023.txt",

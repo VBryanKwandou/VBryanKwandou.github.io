@@ -1,5 +1,5 @@
 {
- "disusun": "2026-12-26",
+ "disusun": "2026-12-27",
  "keterangan": "Isian profil 120 entitas (30 gagal, 90 sukses). Setiap isian lolos audit otomatis: kutipan ada persis di berkas sumber, dan berkas sumber punya bukti txt + PDF offline.",
  "entitas": [
   {
@@ -403,8 +403,9 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 15,
+     "berkas_arsip_diperiksa": 16,
      "daftar_berkas": [
+      "S001__appstore_6673896257.txt",
       "S001__live_01.txt",
       "S001__p2_direksi_komisaris_tab.txt",
       "S001__p2_faq_tab.txt",
@@ -1267,6 +1268,20 @@
    "aplikasi": "Duha SYARIAH",
    "situs": "www.duhasyariah.com",
    "fakta": {
+    "tenor_dan_plafon": {
+     "isi": "Pembelian barang maksimal Rp20.000.000 tenor 3, 6, 9, 12 bulan; paket umrah/wisata halal/jasa lain maksimal Rp30.000.000 tenor maksimal 24 bulan; pembiayaan produktif (invoice financing) maksimal Rp2.000.000.000 tenor 1-6 bulan (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Pembelian barang : Max Rp. 20.000.000,- dengan Tenor 3,6,9,12 bulan Pembelian paket Umroh/Wisata Halal/Jasa Lainnya : Max Rp. 30.000.000,- dengan Tenor maksimal 24 bulan Pembiayaan Produktif (Invoice Financing) : Max Rp. 2.000.000.000, dengan Tenor 1-6 bulan",
+     "url": "https://apps.apple.com/id/app/id1462611352",
+     "berkas": "sumber_halaman/S004__appstore_1462611352.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S004__appstore_1462611352.txt",
+     "sha256_txt": "9c01aed788064805f204a499b50c585c1523684085e9f16cabb185b89adb2fe4",
+     "bukti_pdf": "bukti_pdf/S004/S004__appstore_1462611352.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S004/S004__appstore_1462611352.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S004/S004__appstore_1462611352__teks.pdf"
+    },
     "keanggotaan_asosiasi": {
      "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Duha Syariah tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021) dengan nama perusahaan \"Duha Syariah\" sebagaimana tertulis di daftar tersebut.",
      "kutipan": "Duha Syariah Duha Syariah",
@@ -1582,37 +1597,14 @@
     }
    },
    "masih_kosong": [
-    "tenor_dan_plafon",
     "rencana_sdm"
    ],
    "penelusuran_isian_kosong": {
-    "tenor_dan_plafon": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
-     "daftar_berkas": [
-      "S004__kebijakan_privasi.txt",
-      "S004__margin_biaya.txt",
-      "S004__p2_uji_e999fd67.txt",
-      "S004__p2_wb_20181220_tentang_kami_2018.txt",
-      "S004__p2_wb_20181222_faq_2018.txt",
-      "S004__p2_wb_20181222_kontak_2018.txt",
-      "S004__p2_wb_20181222_privasi_2018.txt",
-      "S004__resiko_pendanaan.txt",
-      "S004__syarat_ketentuan.txt",
-      "S004__wb_afpi_anggota_20210926.txt",
-      "S004_pt_duha_madani_syariah.txt"
-     ],
-     "penelusuran_tambahan": [
-      "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
-      "berkas S004 diperiksa: syarat dan ketentuan dan uji_e999fd67 hanya menyebut plafon tanpa angka tenor; limit Rp 20.000.000 hanya ada di salinan dataset entitas tanpa URL, ditolak",
-      "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
-      "tenor_dan_plafon: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
-     ]
-    },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
+      "S004__appstore_1462611352.txt",
       "S004__kebijakan_privasi.txt",
       "S004__margin_biaya.txt",
       "S004__p2_uji_e999fd67.txt",
@@ -1714,6 +1706,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/S005/S005__p2_uji_411f04fd.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S005/S005__p2_uji_411f04fd__teks.pdf"
+    },
+    "pendapatan": {
+     "isi": "Bunga pinjaman dengan APR maksimum 36% per tahun, tanpa biaya manajemen tambahan (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Suku bunga (maksimum): APR 36% per tahun, tidak ada biaya manajemen tambahan",
+     "url": "https://apps.apple.com/id/app/id1435044790",
+     "berkas": "sumber_halaman/S005__appstore_1435044790.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S005__appstore_1435044790.txt",
+     "sha256_txt": "a36a6aba86cd9db8e5ea559685e9bb79dbed79a3b82e51421cb635148598364e",
+     "bukti_pdf": "bukti_pdf/S005/S005__appstore_1435044790.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S005/S005__appstore_1435044790.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S005/S005__appstore_1435044790__teks.pdf"
     },
     "pemegang_saham": {
      "isi": "Halaman Manajemen (salinan Wayback 31 Jan 2023) dari Fintopia Indonesia (PT Indonesia Fintopia Technology): Mitou Hongkong Limited memiliki 85% saham (212.500 lembar, nilai nominal Rp2.215.000.000) dan Freddy Karyadi memiliki 15% saham (37.500 saham).",
@@ -2016,15 +2022,15 @@
     }
    },
    "masih_kosong": [
-    "wilayah",
-    "pendapatan"
+    "wilayah"
    ],
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 15,
+     "berkas_arsip_diperiksa": 16,
      "daftar_berkas": [
       "S005__about_faq_borrow.txt",
+      "S005__appstore_1435044790.txt",
       "S005__live_01.txt",
       "S005__live_02.txt",
       "S005__live_03.txt",
@@ -2046,35 +2052,6 @@
       "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt (tidak menyebut wilayah layanan selain alamat kantor Jakarta Selatan yang sudah ada)",
       "grep S005 'wilayah|provinsi|jangkauan': hanya alamat kantor di Setiabudi, Jakarta Selatan, bukan wilayah layanan",
       "periksa.py grep S005 'wilayah|Wilayah|seluruh Indonesia|provinsi|Provinsi|jangkauan' (hanya alamat kantor 'Provinsi DKI Jakarta' di S005__live_01.txt baris 98, bukan wilayah layanan)"
-     ]
-    },
-    "pendapatan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 15,
-     "daftar_berkas": [
-      "S005__about_faq_borrow.txt",
-      "S005__live_01.txt",
-      "S005__live_02.txt",
-      "S005__live_03.txt",
-      "S005__live_04.txt",
-      "S005__live_05.txt",
-      "S005__live_06.txt",
-      "S005__live_07.txt",
-      "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt",
-      "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
-      "S005__p2_laba_2024_suara.txt",
-      "S005__p2_uji_411f04fd.txt",
-      "S005__p2_uji_b020978e.txt",
-      "S005__p2_wb_20230131_lk_halaman.txt",
-      "S005_pt_indonesia_fintopia_technology.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S005__live_01.txt (angka Rp 18,19 Triliun dan Rp 106,18 Triliun adalah penyaluran/dana, bukan pendapatan)",
-      "S005__live_01.txt baris 58-59 dan S005__live_03.txt baris 60: 'Bunga rendah' dan 'Bunga pinjaman wajar' (klaim pemasaran, tanpa struktur pendapatan)",
-      "S005__live_01.txt sampai live_07.txt (hanya kalimat umum 'bunga dan biaya layanan', tanpa angka atau sumber pendapatan)",
-      "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt (hanya tautan laporan keuangan audit 2020 dan 2021, tanpa angka pendapatan)",
-      "grep S005 'Pendapatan|laba|rugi' (tidak ada)",
-      "periksa.py grep S005 'pendapatan|Pendapatan|margin|fee platform|biaya layanan' (tidak ada struktur pendapatan perusahaan)"
      ]
     }
    },
@@ -2969,6 +2946,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S008/S008__p2_uji_5f78d70d.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S008/S008__p2_uji_5f78d70d__teks.pdf"
     },
+    "wilayah": {
+     "isi": "Indonesia (syarat pengajuan: warga negara Indonesia) (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Syarat Pengajuan Pinjaman: 1. Warga Negara Indonesia",
+     "url": "https://apps.apple.com/id/app/id1603261831",
+     "berkas": "sumber_halaman/S008__appstore_1603261831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S008__appstore_1603261831.txt",
+     "sha256_txt": "9c055820a26db1a785976c15a81c3c0d1ad2026ee98606386cdfb9f9683b59ef",
+     "bukti_pdf": "bukti_pdf/S008/S008__appstore_1603261831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S008/S008__appstore_1603261831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S008/S008__appstore_1603261831__teks.pdf"
+    },
     "modal_disetor_aktual": {
      "isi": "Modal ditempatkan dan disetor sebesar Rp11.000.000.000 (11.000 saham) per 31 Desember 2023, menurut laporan posisi keuangan audit tahun 2023 (catatan 14). Pada 31 Desember 2022 modal ditempatkan dan disetor Rp10.000.000.000 (10.000 saham).",
      "kutipan": "Modal Ditempatkan dan Disetor 11.000 Saham pada Tanggal 31 Desember 2023 ... 14 11.000.000.000 10.000.000.000",
@@ -3297,56 +3288,8 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "wilayah"
-   ],
-   "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 26,
-     "daftar_berkas": [
-      "S008__kebijakan_privasi_android.txt",
-      "S008__kebijakan_privasi_ios.txt",
-      "S008__kebijakan_privasi_umum.txt",
-      "S008__live_01.txt",
-      "S008__live_02.txt",
-      "S008__live_03.txt",
-      "S008__live_04.txt",
-      "S008__live_05.txt",
-      "S008__live_06.txt",
-      "S008__live_07.txt",
-      "S008__live_08.txt",
-      "S008__live_09.txt",
-      "S008__live_10.txt",
-      "S008__live_11.txt",
-      "S008__live_12.txt",
-      "S008__p2_lk_2023.txt",
-      "S008__p2_uji_4c216832.txt",
-      "S008__p2_uji_599875b5.txt",
-      "S008__p2_uji_5f78d70d.txt",
-      "S008__p2_uji_94dbf5fd.txt",
-      "S008__p2_uji_b113aa20.txt",
-      "S008__p2_uji_ef4bd92b.txt",
-      "S008__p2_wb_20260114_tentang_2026.txt",
-      "S008__p2_wb_20260606_profil_2026b.txt",
-      "S008__syarat_ketentuan.txt",
-      "S008_pt_klikcair_magga_jaya.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S008__live_01.txt sampai S008__live_12.txt dan kebijakan privasi (tidak ada kata wilayah layanan atau daftar kota)",
-      "S008__p2_uji_5f78d70d.txt baris 134 hanya menyebut 'Pembaruan data alamat Provinsi, Kota/Kabupaten, dan Kecamatan' di formulir (bukan wilayah layanan)",
-      "arsip.py ambil klikcair profil-perusahaan 20260606073338: TERSIMPAN S008__p2_wb_20260606_profil_2026b.txt, tidak ada wilayah atau LK bernilai",
-      "arsip.py ambil klikcair tentang-kami 20260114033806: TERSIMPAN S008__p2_wb_20260114_tentang_2026.txt, tidak ada wilayah atau akta",
-      "berkas diperiksa: S008__live_01.txt sampai live_12.txt, S008__p2_uji_*.txt, S008__kebijakan_privasi_*.txt, S008__syarat_ketentuan.txt",
-      "grep 'Akta|Notaris|AHU-|modal (ditempatkan|disetor)': tidak ada baris cocok",
-      "grep 'seluruh Indonesia|jangkauan|wilayah' S008: tidak ada pernyataan cakupan wilayah",
-      "grep 'seluruh Indonesia|provinsi|kota|wilayah': hanya alamat kantor Jakarta Barat (Wisma Presisi), bukan wilayah layanan, tidak dipakai",
-      "halaman 'Laporan Keuangan 2023/2024/2025' (S008__live_05.txt) hanya tautan tanpa angka pokok yang dapat dikutip",
-      "https://klikcair.com/profil-perusahaan: hanya alamat kantor Jakarta Barat",
-      "periksa.py grep S008 'wilayah|Wilayah|seluruh Indonesia|Jabodetabek|Provinsi' (hasil: 3 baris, tidak relevan)"
-     ]
-    }
-   },
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
    "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 10_10: LK 2023 dipakai dari S008__p2_lk_2023.txt (PDF dengan lapisan teks, bukan hasil OCR; angka utuh). LK 2024 dan 2025 tidak diunduh ulang sesuai catatan (ditolak server 403). Tidak ada angka OCR rusak yang dikutip. | 9_6: Situs klikcair.com hidup. Profil dan kinerja dibuka di tab P9_6. Tidak ada isian baru yang lolos kutipan; permintaan unduh manual #53 diajukan untuk laporan keuangan. Halaman kinerja menampilkan 'Rp0' dan '0' untuk total pinjaman dan borrower per 22 Desember 2026 (tidak dikutip). | 4_10: Entitas KlikCair = PT Klikcair Magga Jaya. Halaman profil mencantumkan KSP Maju Wijaya sebagai pemegang 15% saham (tidak dikutip sebagai pemegang saham karena isian pemegang_saham sudah ada). | 3_7: Konflik sumber: halaman kinerja-perusahaan (S008__live_05.txt) menampilkan Rp0 dan 0 untuk semua angka, sedangkan beranda (S008__live_01.txt) menampilkan 473M+ per 14 Desember 2026; angka beranda dikutip, dan konflik ditulis di isi. TKB90 pada S008_pt_klikcair_magga_jaya.txt tertulis 98.57%, berbeda dari 98.51% di beranda; yang dikutip adalah beranda. Laporan keuangan tidak tersedia: PDF yang ditautkan berstatus 404. | 1_pulih: R4_8: KlikCair. Halaman Kinerja Perusahaan menampilkan Rp0/0 (diperbarui 30 November 2026), jadi tidak dipakai sebagai angka penyaluran. Laporan Keuangan 2024/2025 hanya tautan tanpa teks."
   },
   {
@@ -4720,8 +4663,9 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 9,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
+      "S011__appstore_1480350671.txt",
       "S011__live_01.txt",
       "S011__live_02.txt",
       "S011__live_03.txt",
@@ -6641,8 +6585,9 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 24,
+     "berkas_arsip_diperiksa": 25,
      "daftar_berkas": [
+      "S016__appstore_1519599799.txt",
       "S016__kontak.txt",
       "S016__live_01.txt",
       "S016__live_02.txt",
@@ -7029,10 +6974,12 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 30,
+     "berkas_arsip_diperiksa": 32,
      "daftar_berkas": [
       "S017__7_cara_bijak_gunakan_dana_pinjaman_fokus_produktif.txt",
       "S017__agar_pendanaan_aman_terapkan_5_cara_kelola_risiko_.txt",
+      "S017__appstore_1661747618.txt",
+      "S017__appstore_6740075449.txt",
       "S017__biar_cuan_maksimal_5_cara_investasi_p2p_lending_un.txt",
       "S017__cara_atur_portofolio_pendanaan_p2p_sesuai_profil_r.txt",
       "S017__cara_jadi_lender_di_singafund_investasi_praktis_am.txt",
@@ -10516,6 +10463,20 @@
    "aplikasi": "Alami",
    "situs": "https://alamisharia.co.id/",
    "fakta": {
+    "kontak_pengaduan": {
+     "isi": "Telepon (+62-21) 311-161-91 dan surel info@alamisharia.co.id (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Phone: (+62-21)311-161-91 E-mail: info@alamisharia.co.id",
+     "url": "https://apps.apple.com/id/app/id1555600327",
+     "berkas": "sumber_halaman/S026__appstore_1555600327.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S026__appstore_1555600327.txt",
+     "sha256_txt": "e782f5189920043063cace3eec5854f3ad49121879943ea36268be0026585a73",
+     "bukti_pdf": "bukti_pdf/S026/S026__appstore_1555600327.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S026/S026__appstore_1555600327.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S026/S026__appstore_1555600327__teks.pdf"
+    },
     "keanggotaan_asosiasi": {
      "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Alami Sharia tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
      "kutipan": "\"platform_name\": \"Alami Sharia\"",
@@ -10877,6 +10838,20 @@
    "aplikasi": "ETHIS",
    "situs": "ethis.co.id",
    "fakta": {
+    "sertifikasi": {
+     "isi": "Tersertifikasi ISO 27001, menurut halaman aplikasi ETHIS Mobile (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Ethis juga telah tersertifikasi ISO 27001.",
+     "url": "https://apps.apple.com/id/app/id1607459739",
+     "berkas": "sumber_halaman/S027__appstore_1607459739.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S027__appstore_1607459739.txt",
+     "sha256_txt": "d8f7af1dabf34a2dcf1b9b46210c1b654ce1d68ef70db41eb076ed8be09fc420",
+     "bukti_pdf": "bukti_pdf/S027/S027__appstore_1607459739.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S027/S027__appstore_1607459739.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S027/S027__appstore_1607459739__teks.pdf"
+    },
     "keanggotaan_asosiasi": {
      "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Ethis tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
      "kutipan": "Ethis PT. Ethis Fintek Indonesia",
@@ -11206,8 +11181,9 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 16,
+     "berkas_arsip_diperiksa": 17,
      "daftar_berkas": [
+      "S027__appstore_1607459739.txt",
       "S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt",
       "S027__en_kebijakan_privasi.txt",
       "S027__live_01.txt",
@@ -11238,8 +11214,9 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 16,
+     "berkas_arsip_diperiksa": 17,
      "daftar_berkas": [
+      "S027__appstore_1607459739.txt",
       "S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt",
       "S027__en_kebijakan_privasi.txt",
       "S027__live_01.txt",
@@ -13862,6 +13839,20 @@
    "aplikasi": "Danaku",
    "situs": "http://danaku.id",
    "fakta": {
+    "wilayah": {
+     "isi": "Indonesia: platform pinjaman daring Indonesia; syarat peminjam berkewarganegaraan Indonesia (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Danaku adalah platform pinjaman online Indonesia yang berizin dan diawasi oleh OJK ... 2.Kewarganegaraan Indonesia.",
+     "url": "https://apps.apple.com/id/app/id6740813704",
+     "berkas": "sumber_halaman/S034__appstore_6740813704.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S034__appstore_6740813704.txt",
+     "sha256_txt": "201127e3182e6040588bb9a063c389d1fd88ac23f30172995769c8d42363eb22",
+     "bukti_pdf": "bukti_pdf/S034/S034__appstore_6740813704.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S034/S034__appstore_6740813704.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S034/S034__appstore_6740813704__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman danaku.id/tentang (diakses 2026-12-19): Robert (Komisaris), Irwan (Direktur Utama), dan Andre (Direktur Teknologi), ditampilkan dengan nama depan saja.",
      "kutipan": "Robert Komisaris ... Irwan Direktur Utama ... Andre Direktur Teknologi",
@@ -14254,59 +14245,8 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "wilayah"
-   ],
-   "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 26,
-     "daftar_berkas": [
-      "S034__live_01.txt",
-      "S034__live_02.txt",
-      "S034__live_03.txt",
-      "S034__live_04.txt",
-      "S034__live_05.txt",
-      "S034__live_06.txt",
-      "S034__live_07.txt",
-      "S034__live_08.txt",
-      "S034__live_09.txt",
-      "S034__live_pdf_01.txt",
-      "S034__live_pdf_01_ocr.txt",
-      "S034__live_pdf_02.txt",
-      "S034__live_pdf_02_ocr.txt",
-      "S034__live_pdf_03.txt",
-      "S034__live_pdf_03_ocr.txt",
-      "S034__live_pdf_04.txt",
-      "S034__live_pdf_04_ocr.txt",
-      "S034__live_pdf_05.txt",
-      "S034__live_pdf_05_ocr.txt",
-      "S034__live_pdf_06.txt",
-      "S034__live_pdf_06_ocr.txt",
-      "S034__p2_tentang_putaran6.txt",
-      "S034__p2_wb_20251113_riplay_pdf.txt",
-      "S034__tambahan_1.txt",
-      "S034__tambahan_2.txt",
-      "S034_pt_trust_teknologi_finansial.txt"
-     ],
-     "penelusuran_tambahan": [
-      "CDX danaku.id/*: 6 halaman dan 1 PDF; tidak ada pernyataan cakupan wilayah layanan",
-      "S034__live_01.txt",
-      "S034__live_01.txt, live_09.txt (tidak ada wilayah layanan; hanya profil Grup ANS dengan jaringan BPR di berbagai daerah)",
-      "S034__live_09.txt",
-      "S034__r3_hal_2.txt (beranda 2026)",
-      "S034__r3_play_1.txt",
-      "S034__r3_play_1.txt (Play Store 2025)",
-      "berkas diperiksa: S034_pt_trust_teknologi_finansial.txt (dataset, tanpa baris Sumber); S034__live_01.txt sampai live_09.txt; S034__live_pdf_*.txt (laporan keuangan 2025); S034__tambahan_1.txt; S034__tambahan_2.txt (arsip 2016)",
-      "grep S034 'seluruh Indonesia|Provinsi|Jangkauan|wilayah': hanya S034__live_04.txt baris 396 tentang memperluas jangkauan layanan, bukan wilayah layanan",
-      "grep S034 (wilayah|provinsi|seluruh Indonesia|jangkauan): tidak ada cakupan wilayah spesifik; hanya kalimat umum 'perluasan jangkauan layanan'",
-      "pola/grep: grep 'seluruh Indonesia|se-Indonesia|wilayah|provinsi|kota' di berkas Danaku: satu-satunya hasil 'berbagai wilayah di Indonesia' menyangkut jaringan BPR milik PT Artha Nusa Sembada (pemegang saham), bukan jangkauan layanan Danaku; tidak dikutip",
-      "putaran 2: arsip.py ambil riplay_pdf 2025 (contoh tenor dan syarat WNI, tanpa wilayah)",
-      "putaran 6: tab.py buka https://danaku.id/tentang, tautan Tim Pengurus, Pemegang Saham, Izin & Regulasi (tersimpan; tanpa wilayah layanan atau akta pendirian)",
-      "putaran 7: kandidat wilayah dan akta (teks laporan auditor, bukan wilayah atau akta) ditolak"
-     ]
-    }
-   },
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
    "catatan": "9_2: Tidak ada isian baru yang lolos kutipan dari berkas yang ada. | 4_11: Halaman tentang menampilkan pengurus sebagai nama depan saja, jadi kutipan direksi hanya memuat nama depan. Pemegang saham (PT Arthatama Nusa Sejahtera 99,3%) sudah ada di isian. Kalimat jangkauan BPR bukan milik Danaku. Putaran 2: RIPLAY Danaku 2025 hanya memuat contoh tenor 100 hari dan syarat WNI, tanpa wilayah layanan; wilayah tetap kosong. | 3_9: Entitas punya PDF laporan keuangan 2023-2025 (live_pdf_01..06). Pemilik 99.3% saham TTF oleh PT Arthatama Nusa Sejahtera tercantum di S034__live_01 (baris 311), belum dipakai karena pemegang_saham sudah ada. live_pdf_01 (2025) hanya memuat judul (gambar). | 2_5: Angka TKB 90 pada arsip trust file 100,00 persen berbeda dengan beranda 19 Des 2026 (98,75 persen). Data yang dipakai adalah beranda 19 Des 2026. Laporan keuangan PDF tidak dipakai karena kolom tahun tidak terbaca pasti dari hasil ekstraksi. | : Halaman depan arsip berupa data biner rusak. Dua halaman tambahan dari Wayback (danaku.id/p/danasiswa.html dan /p/eksekutif.html, 2016) berisi produk asuransi jiwa BRINGIN, bukan layanan pinjam meminjam, dan tidak menyebut PT Trust Teknologi Finansial, sehingga tidak dipakai. Tidak ada sumber yang bisa dipakai untuk S034. | 1: Halaman tambahan danaku.id (tambahan_1 dan tambahan_2) berisi produk asuransi Bringin dari arsip 2016 dan tidak dipakai karena tidak jelas milik Danaku atau pihak lain. Tenor 1 sampai 6 bulan ada di beranda, tetapi kutipan yang dipakai hanya plafon. Biaya perusahaan dan SDM tidak ditemukan. | 1_pulih: R4_8: Danaku. Laporan keuangan 2025 (live_pdf_01) berupa gambar tanpa teks; angka modal/beban dari laporan audit 2024 (live_pdf_02). Teks Inggris laporan itu menyebut 34,950 saham untuk 2024 sedangkan teks Indonesia 28.600 saham; angka Indonesia (28.600.000.000) dipakai. | R3_3: Nama PT dan aplikasi cocok: Play Store (turstiq.id.fintech) memuat \"Danaku (ex-TrustIQ)\" dengan \"PT Trust Teknologi Finansial\". Beranda 2026 juga menyebut PT Trust Teknologi Finansial. Dua halaman 2016 (BRINGIN) tidak dipakai karena produk asuransi lain."
   },
   {
@@ -15660,8 +15600,9 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 23,
+     "berkas_arsip_diperiksa": 24,
      "daftar_berkas": [
+      "S037__appstore_6446885044.txt",
       "S037__blog_keuangan_gaya_hidup_cara_balik_nama_rumah_sya.txt",
       "S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan.txt",
       "S037__blog_lenders_corner_ateam_beli_produk_digital_amar.txt",
@@ -15713,8 +15654,9 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 23,
+     "berkas_arsip_diperiksa": 24,
      "daftar_berkas": [
+      "S037__appstore_6446885044.txt",
       "S037__blog_keuangan_gaya_hidup_cara_balik_nama_rumah_sya.txt",
       "S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan.txt",
       "S037__blog_lenders_corner_ateam_beli_produk_digital_amar.txt",
@@ -16153,8 +16095,9 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
+      "S038__appstore_6474530590.txt",
       "S038__gateway_idn_app_server_agreement_privacy_ios.txt",
       "S038__live_01.txt",
       "S038__live_02.txt",
@@ -16582,6 +16525,174 @@
    "aplikasi": "Indodana",
    "situs": "https://www.indodanafintech.id",
    "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Indodana Fintech adalah aplikasi pinjaman milik PT Artha Dana Teknologi yang menyediakan solusi pinjaman dana tunai daring untuk berbagai kebutuhan masyarakat; berizin dan diawasi OJK serta anggota AFPI (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Indodana Fintech is a loan application owned by PT Artha Dana Teknologi which is committed to providing online cash loan solutions for various community needs.",
+     "url": "https://apps.apple.com/id/app/id6473518831",
+     "berkas": "sumber_halaman/S040__appstore_6473518831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S040__appstore_6473518831.txt",
+     "sha256_txt": "507c293fc3b9556f3181a6bacf7fd02e57d06ec01446cb62d29f69c3aa265db8",
+     "bukti_pdf": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+    },
+    "produk": {
+     "isi": "Pinjaman dana tunai daring tanpa agunan, limit Rp1.000.000 sampai Rp50.000.000 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Unsecured online cash loans that have OJK permission, with a fast and easy application process. ... Loan limit from IDR 1,000,000 - IDR 50,000,000",
+     "url": "https://apps.apple.com/id/app/id6473518831",
+     "berkas": "sumber_halaman/S040__appstore_6473518831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S040__appstore_6473518831.txt",
+     "sha256_txt": "507c293fc3b9556f3181a6bacf7fd02e57d06ec01446cb62d29f69c3aa265db8",
+     "bukti_pdf": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+    },
+    "layanan": {
+     "isi": "Pengajuan pinjaman lewat aplikasi cukup dengan KTP dan data pribadi, pencairan dana segera setelah disetujui, dan cicilan dengan pilihan tenor hingga 24 bulan (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Easy installments: Tenor options available up to 24 months which you can adjust to your needs. ... Easy and fast application: You only need an ID card and fill in your personal data, you can immediately apply for funds without any hassle. ... Instant disbursement of funds: No need to wait long, you can get the approved funds immediately.",
+     "url": "https://apps.apple.com/id/app/id6473518831",
+     "berkas": "sumber_halaman/S040__appstore_6473518831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S040__appstore_6473518831.txt",
+     "sha256_txt": "507c293fc3b9556f3181a6bacf7fd02e57d06ec01446cb62d29f69c3aa265db8",
+     "bukti_pdf": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+    },
+    "segmen": {
+     "isi": "Pinjaman tunai konsumtif tanpa agunan untuk individu/masyarakat dengan berbagai kebutuhan dana (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Need additional funds for various needs? No need to worry, you can get funds of up to IDR 50 million from Indodana Fintech!",
+     "url": "https://apps.apple.com/id/app/id6473518831",
+     "berkas": "sumber_halaman/S040__appstore_6473518831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S040__appstore_6473518831.txt",
+     "sha256_txt": "507c293fc3b9556f3181a6bacf7fd02e57d06ec01446cb62d29f69c3aa265db8",
+     "bukti_pdf": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Masyarakat yang tidak berhasil mendapatkan pelayanan produk keuangan dari bank di Indonesia; PT Artha Dana Teknologi menghadirkan Indodana sebagai solusinya (halaman profil anggota AFPI, arsip Wayback 4 Februari 2026).",
+     "kutipan": "Berawal dari banyaknya permintaan masyarakat yang tidak berhasil mendapatkan pelayanan produk keuangan oleh bank di Indonesia, PT Artha Dana Teknologi menghadirkan Indodana sebagai solusi",
+     "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+     "berkas": "sumber_halaman/S040__wb_afpi_profil_20260204.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S040__wb_afpi_profil_20260204.txt",
+     "sha256_txt": "776f94413336afac6c6c44301fc87ebcb725c48f0698e1f6fd5e65caaa8f172f",
+     "bukti_pdf": "bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf"
+    },
+    "pendapatan": {
+     "isi": "Bunga pinjaman mulai 1,25% per bulan (APR maksimum 48%) dan biaya provisi 3,4% sampai maksimum 20% dari jumlah pinjaman, tergantung tenor dan penilaian risiko (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Interest rate: from 1.25% per month (Maximum APR = 48%) ... Provision fee: from 3.4% up to a maximum of 20% of the loan amount, depending on tenor and risk assessment",
+     "url": "https://apps.apple.com/id/app/id6473518831",
+     "berkas": "sumber_halaman/S040__appstore_6473518831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S040__appstore_6473518831.txt",
+     "sha256_txt": "507c293fc3b9556f3181a6bacf7fd02e57d06ec01446cb62d29f69c3aa265db8",
+     "bukti_pdf": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+    },
+    "biaya": {
+     "isi": "Contoh di halaman aplikasi: pinjaman Rp5.000.000 tenor 12 bulan, biaya provisi Rp601.320 (12% dari Rp5.000.000 + bea meterai elektronik Rp11.000), bunga 1,8% per bulan, cicilan Rp568.000 per bulan, total dibayar Rp6.816.000, total bunga Rp1.214.680 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Provision fee: 12% x (IDR 5,000,000 + IDR 11,000 e-stamp duty) = IDR 601,320 ... Total loan to be paid (monthly installment x tenor): IDR 6,816,000 (IDR 568,000 x 12 months) ... Total interest (Total loan - Amount borrowed - Provision fee): IDR 1,214,680",
+     "url": "https://apps.apple.com/id/app/id6473518831",
+     "berkas": "sumber_halaman/S040__appstore_6473518831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S040__appstore_6473518831.txt",
+     "sha256_txt": "507c293fc3b9556f3181a6bacf7fd02e57d06ec01446cb62d29f69c3aa265db8",
+     "bukti_pdf": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Tenor minimum 2 bulan (60 hari) dan maksimum 24 bulan (720 hari); limit pinjaman Rp1.000.000 sampai Rp50.000.000 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Loan tenor: minimum 2 months (60 days) and maximum 24 months (720 days) ... Loan limit from IDR 1,000,000 - IDR 50,000,000",
+     "url": "https://apps.apple.com/id/app/id6473518831",
+     "berkas": "sumber_halaman/S040__appstore_6473518831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S040__appstore_6473518831.txt",
+     "sha256_txt": "507c293fc3b9556f3181a6bacf7fd02e57d06ec01446cb62d29f69c3aa265db8",
+     "bukti_pdf": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+    },
+    "rencana_data": {
+     "isi": "Menurut deklarasi privasi pengembang (PT Artha Dana Teknologi) di App Store, data yang dapat dikumpulkan dan dikaitkan dengan identitas pengguna: info keuangan, lokasi, info kontak, konten pengguna, pengenal, dan data penggunaan; data diagnostik dikumpulkan tanpa dikaitkan dengan identitas. Aplikasi menyatakan semua data dan privasi pengguna dilindungi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "The following data may be collected and linked to your identity: Financial Info Location Contact Info User Content Identifiers Usage Data ... Safe: All your data and privacy is protected, and is registered and licensed by the OJK.",
+     "url": "https://apps.apple.com/id/app/id6473518831",
+     "berkas": "sumber_halaman/S040__appstore_6473518831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S040__appstore_6473518831.txt",
+     "sha256_txt": "507c293fc3b9556f3181a6bacf7fd02e57d06ec01446cb62d29f69c3aa265db8",
+     "bukti_pdf": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+    },
+    "kontak_pengaduan": {
+     "isi": "Telepon (021) 3026 6888 dan surel cs@indodanafintech.com (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "No. Telephone: (021) 3026 6888 Email: cs@indodanafintech.com",
+     "url": "https://apps.apple.com/id/app/id6473518831",
+     "berkas": "sumber_halaman/S040__appstore_6473518831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S040__appstore_6473518831.txt",
+     "sha256_txt": "507c293fc3b9556f3181a6bacf7fd02e57d06ec01446cb62d29f69c3aa265db8",
+     "bukti_pdf": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+    },
+    "alamat_kantor": {
+     "isi": "Jl. KH Hasyim Ashari No. 26, RT 001 RW 004, Petojo Utara, Gambir, Jakarta Pusat 10130 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal). Profil anggota AFPI (arsip Wayback 4 Februari 2026) mencantumkan alamat sebelumnya: Jl. Tomang Raya No.38, Jakarta Barat.",
+     "kutipan": "Address: Jl. KH Hasyim Ashari no. 26, RT 001 RW 004, North Petojo, Gambir, Central Jakarta 10130.",
+     "url": "https://apps.apple.com/id/app/id6473518831",
+     "berkas": "sumber_halaman/S040__appstore_6473518831.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S040__appstore_6473518831.txt",
+     "sha256_txt": "507c293fc3b9556f3181a6bacf7fd02e57d06ec01446cb62d29f69c3aa265db8",
+     "bukti_pdf": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__appstore_6473518831.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__appstore_6473518831__teks.pdf"
+    },
+    "direksi_komisaris": {
+     "isi": "Direksi: CEO Ronny Wijaya (halaman profil anggota AFPI, arsip Wayback 4 Februari 2026).",
+     "kutipan": "Direksi CEO Ronny Wijaya",
+     "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+     "berkas": "sumber_halaman/S040__wb_afpi_profil_20260204.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S040__wb_afpi_profil_20260204.txt",
+     "sha256_txt": "776f94413336afac6c6c44301fc87ebcb725c48f0698e1f6fd5e65caaa8f172f",
+     "bukti_pdf": "bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf"
+    },
     "keanggotaan_asosiasi": {
      "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Indodana memiliki halaman profil anggota di situs AFPI (afpi.or.id/profilemember/Indodana, arsip Wayback 4 Februari 2026).",
      "kutipan": "Indodana Berizin dan Diawasi oleh",
@@ -16673,142 +16784,16 @@
     }
    },
    "masih_kosong": [
-    "deskripsi_singkat",
-    "segmen",
-    "calon_pelanggan_awal",
-    "produk",
-    "layanan",
     "wilayah",
-    "pendapatan",
-    "biaya",
-    "tenor_dan_plafon",
     "rencana_gagal_bayar",
-    "rencana_data",
     "rencana_sdm"
    ],
    "penelusuran_isian_kosong": {
-    "deskripsi_singkat": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "S040__p2_faq.txt",
-      "S040__p2_laporan_keuangan.txt",
-      "S040__p2_live_beranda.txt",
-      "S040__p2_lk_audited_2025.txt",
-      "S040__p2_lk_audited_2025_ocr.txt",
-      "S040__p2_privasi.txt",
-      "S040__p2_rakb.txt",
-      "S040__p2_riplay_umum.txt",
-      "S040__p2_syarat.txt",
-      "S040__p2_tentang_kami.txt",
-      "S040__wb_afpi_profil_20260204.txt",
-      "S040_pt_artha_dana_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id).",
-      "S040__p2_live_beranda.txt (halaman indodana.id, operator tertulis PT Indodana Multi Finance; bukan PT Artha Dana Teknologi)",
-      "arsip Wayback indodanafintech.id (timeout, tidak ada tangkapan terbaca)",
-      "berkas diperiksa (10): S040__p2_faq.txt, S040__p2_laporan_keuangan.txt, S040__p2_live_beranda.txt, S040__p2_lk_audited_2025.txt, S040__p2_privasi.txt, S040__p2_rakb.txt dan 4 lainnya",
-      "https://www.indodanafintech.id (gagal: ERR_CONNECTION_REFUSED)",
-      "semua sumber menyebut PT Indodana Multi Finance, nama PT berbeda: ditolak"
-     ]
-    },
-    "segmen": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "S040__p2_faq.txt",
-      "S040__p2_laporan_keuangan.txt",
-      "S040__p2_live_beranda.txt",
-      "S040__p2_lk_audited_2025.txt",
-      "S040__p2_lk_audited_2025_ocr.txt",
-      "S040__p2_privasi.txt",
-      "S040__p2_rakb.txt",
-      "S040__p2_riplay_umum.txt",
-      "S040__p2_syarat.txt",
-      "S040__p2_tentang_kami.txt",
-      "S040__wb_afpi_profil_20260204.txt",
-      "S040_pt_artha_dana_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id).",
-      "berkas diperiksa (10): S040__p2_faq.txt, S040__p2_laporan_keuangan.txt, S040__p2_live_beranda.txt, S040__p2_lk_audited_2025.txt, S040__p2_privasi.txt, S040__p2_rakb.txt dan 4 lainnya",
-      "semua sumber menyebut PT Indodana Multi Finance, nama PT berbeda: ditolak"
-     ]
-    },
-    "calon_pelanggan_awal": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "S040__p2_faq.txt",
-      "S040__p2_laporan_keuangan.txt",
-      "S040__p2_live_beranda.txt",
-      "S040__p2_lk_audited_2025.txt",
-      "S040__p2_lk_audited_2025_ocr.txt",
-      "S040__p2_privasi.txt",
-      "S040__p2_rakb.txt",
-      "S040__p2_riplay_umum.txt",
-      "S040__p2_syarat.txt",
-      "S040__p2_tentang_kami.txt",
-      "S040__wb_afpi_profil_20260204.txt",
-      "S040_pt_artha_dana_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id).",
-      "berkas diperiksa (10): S040__p2_faq.txt, S040__p2_laporan_keuangan.txt, S040__p2_live_beranda.txt, S040__p2_lk_audited_2025.txt, S040__p2_privasi.txt, S040__p2_rakb.txt dan 4 lainnya",
-      "semua sumber menyebut PT Indodana Multi Finance, nama PT berbeda: ditolak"
-     ]
-    },
-    "produk": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "S040__p2_faq.txt",
-      "S040__p2_laporan_keuangan.txt",
-      "S040__p2_live_beranda.txt",
-      "S040__p2_lk_audited_2025.txt",
-      "S040__p2_lk_audited_2025_ocr.txt",
-      "S040__p2_privasi.txt",
-      "S040__p2_rakb.txt",
-      "S040__p2_riplay_umum.txt",
-      "S040__p2_syarat.txt",
-      "S040__p2_tentang_kami.txt",
-      "S040__wb_afpi_profil_20260204.txt",
-      "S040_pt_artha_dana_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id).",
-      "berkas diperiksa (10): S040__p2_faq.txt, S040__p2_laporan_keuangan.txt, S040__p2_live_beranda.txt, S040__p2_lk_audited_2025.txt, S040__p2_privasi.txt, S040__p2_rakb.txt dan 4 lainnya",
-      "semua sumber menyebut PT Indodana Multi Finance, nama PT berbeda: ditolak"
-     ]
-    },
-    "layanan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "S040__p2_faq.txt",
-      "S040__p2_laporan_keuangan.txt",
-      "S040__p2_live_beranda.txt",
-      "S040__p2_lk_audited_2025.txt",
-      "S040__p2_lk_audited_2025_ocr.txt",
-      "S040__p2_privasi.txt",
-      "S040__p2_rakb.txt",
-      "S040__p2_riplay_umum.txt",
-      "S040__p2_syarat.txt",
-      "S040__p2_tentang_kami.txt",
-      "S040__wb_afpi_profil_20260204.txt",
-      "S040_pt_artha_dana_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id).",
-      "berkas diperiksa (10): S040__p2_faq.txt, S040__p2_laporan_keuangan.txt, S040__p2_live_beranda.txt, S040__p2_lk_audited_2025.txt, S040__p2_privasi.txt, S040__p2_rakb.txt dan 4 lainnya",
-      "semua sumber menyebut PT Indodana Multi Finance, nama PT berbeda: ditolak"
-     ]
-    },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
+     "berkas_arsip_diperiksa": 13,
      "daftar_berkas": [
+      "S040__appstore_6473518831.txt",
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
       "S040__p2_live_beranda.txt",
@@ -16829,102 +16814,11 @@
       "semua sumber menyebut PT Indodana Multi Finance, nama PT berbeda: ditolak"
      ]
     },
-    "pendapatan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "S040__p2_faq.txt",
-      "S040__p2_laporan_keuangan.txt",
-      "S040__p2_live_beranda.txt",
-      "S040__p2_lk_audited_2025.txt",
-      "S040__p2_lk_audited_2025_ocr.txt",
-      "S040__p2_privasi.txt",
-      "S040__p2_rakb.txt",
-      "S040__p2_riplay_umum.txt",
-      "S040__p2_syarat.txt",
-      "S040__p2_tentang_kami.txt",
-      "S040__wb_afpi_profil_20260204.txt",
-      "S040_pt_artha_dana_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id).",
-      "berkas diperiksa (10): S040__p2_faq.txt, S040__p2_laporan_keuangan.txt, S040__p2_live_beranda.txt, S040__p2_lk_audited_2025.txt, S040__p2_privasi.txt, S040__p2_rakb.txt dan 4 lainnya",
-      "semua sumber menyebut PT Indodana Multi Finance, nama PT berbeda: ditolak"
-     ]
-    },
-    "biaya": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "S040__p2_faq.txt",
-      "S040__p2_laporan_keuangan.txt",
-      "S040__p2_live_beranda.txt",
-      "S040__p2_lk_audited_2025.txt",
-      "S040__p2_lk_audited_2025_ocr.txt",
-      "S040__p2_privasi.txt",
-      "S040__p2_rakb.txt",
-      "S040__p2_riplay_umum.txt",
-      "S040__p2_syarat.txt",
-      "S040__p2_tentang_kami.txt",
-      "S040__wb_afpi_profil_20260204.txt",
-      "S040_pt_artha_dana_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id).",
-      "berkas diperiksa (10): S040__p2_faq.txt, S040__p2_laporan_keuangan.txt, S040__p2_live_beranda.txt, S040__p2_lk_audited_2025.txt, S040__p2_privasi.txt, S040__p2_rakb.txt dan 4 lainnya",
-      "semua sumber menyebut PT Indodana Multi Finance, nama PT berbeda: ditolak"
-     ]
-    },
-    "tenor_dan_plafon": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "S040__p2_faq.txt",
-      "S040__p2_laporan_keuangan.txt",
-      "S040__p2_live_beranda.txt",
-      "S040__p2_lk_audited_2025.txt",
-      "S040__p2_lk_audited_2025_ocr.txt",
-      "S040__p2_privasi.txt",
-      "S040__p2_rakb.txt",
-      "S040__p2_riplay_umum.txt",
-      "S040__p2_syarat.txt",
-      "S040__p2_tentang_kami.txt",
-      "S040__wb_afpi_profil_20260204.txt",
-      "S040_pt_artha_dana_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id).",
-      "berkas diperiksa (10): S040__p2_faq.txt, S040__p2_laporan_keuangan.txt, S040__p2_live_beranda.txt, S040__p2_lk_audited_2025.txt, S040__p2_privasi.txt, S040__p2_rakb.txt dan 4 lainnya",
-      "semua sumber menyebut PT Indodana Multi Finance, nama PT berbeda: ditolak"
-     ]
-    },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
+     "berkas_arsip_diperiksa": 13,
      "daftar_berkas": [
-      "S040__p2_faq.txt",
-      "S040__p2_laporan_keuangan.txt",
-      "S040__p2_live_beranda.txt",
-      "S040__p2_lk_audited_2025.txt",
-      "S040__p2_lk_audited_2025_ocr.txt",
-      "S040__p2_privasi.txt",
-      "S040__p2_rakb.txt",
-      "S040__p2_riplay_umum.txt",
-      "S040__p2_syarat.txt",
-      "S040__p2_tentang_kami.txt",
-      "S040__wb_afpi_profil_20260204.txt",
-      "S040_pt_artha_dana_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id).",
-      "berkas diperiksa (10): S040__p2_faq.txt, S040__p2_laporan_keuangan.txt, S040__p2_live_beranda.txt, S040__p2_lk_audited_2025.txt, S040__p2_privasi.txt, S040__p2_rakb.txt dan 4 lainnya",
-      "semua sumber menyebut PT Indodana Multi Finance, nama PT berbeda: ditolak"
-     ]
-    },
-    "rencana_data": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
+      "S040__appstore_6473518831.txt",
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
       "S040__p2_live_beranda.txt",
@@ -16946,8 +16840,9 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
+     "berkas_arsip_diperiksa": 13,
      "daftar_berkas": [
+      "S040__appstore_6473518831.txt",
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
       "S040__p2_live_beranda.txt",
@@ -16979,6 +16874,34 @@
    "aplikasi": "Uangme",
    "situs": "https://www.uangme.id/",
    "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Semua kalangan termasuk karyawan, wiraswasta, ibu rumah tangga, dan pelaku UMKM yang butuh dana cepat tanpa jaminan; syarat WNI usia 21-60 tahun dengan penghasilan minimal Rp3 juta per bulan (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "UangMe adalah aplikasi pinjaman online resmi dan terpercaya untuk semua kalangan, termasuk untuk karyawan, wiraswasta, ibu rumah tangga, dan pelaku UMKM. ... Usia antara 21-60 tahun ... Memiliki penghasilan setidaknya Rp 3 Juta/bulan",
+     "url": "https://apps.apple.com/id/app/id1461448269",
+     "berkas": "sumber_halaman/S041__appstore_1461448269.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S041__appstore_1461448269.txt",
+     "sha256_txt": "e6e58507d174e127219e1796777e72a85318fd296586be167259aa046d42a4b8",
+     "bukti_pdf": "bukti_pdf/S041/S041__appstore_1461448269.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S041/S041__appstore_1461448269.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S041/S041__appstore_1461448269__teks.pdf"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Didukung bank besar: BCA, BNI, BRI, Permata, dan lainnya (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "7.Didukung Bank Besar — BCA, BNI, BRI, Permata, dan lainnya",
+     "url": "https://apps.apple.com/id/app/id1461448269",
+     "berkas": "sumber_halaman/S041__appstore_1461448269.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S041__appstore_1461448269.txt",
+     "sha256_txt": "e6e58507d174e127219e1796777e72a85318fd296586be167259aa046d42a4b8",
+     "bukti_pdf": "bukti_pdf/S041/S041__appstore_1461448269.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S041/S041__appstore_1461448269.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S041/S041__appstore_1461448269__teks.pdf"
+    },
     "keanggotaan_asosiasi": {
      "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek UangMe tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
      "kutipan": "UangMe PT. UANGME FINTEK INDONESIA",
@@ -17353,41 +17276,8 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "calon_pelanggan_awal"
-   ],
-   "penelusuran_isian_kosong": {
-    "calon_pelanggan_awal": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 15,
-     "daftar_berkas": [
-      "S041__explore_about_financial_report.txt",
-      "S041__explore_about_publication_report.txt",
-      "S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
-      "S041__explore_blog_detail_pertamax_naik_cara_atur_keuang.txt",
-      "S041__live_01.txt",
-      "S041__live_02.txt",
-      "S041__live_03.txt",
-      "S041__live_04.txt",
-      "S041__live_05.txt",
-      "S041__p2_lk_2025.txt",
-      "S041__p2_p9_lapkeu.txt",
-      "S041__p2_wb_20200814_about.txt",
-      "S041__p2_wb_20260113_exec.txt",
-      "S041__wb_afpi_anggota_20210926.txt",
-      "S041_pt_uangme_fintek_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'calon_pelanggan_awal'",
-      "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
-      "S041__live_01.txt sampai live_05.txt (tidak ada daftar syarat pemohon; kutipan lama r3_play_1 tidak ada di sumber_halaman)",
-      "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
-      "calon_pelanggan_awal: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
-      "cari: periksa.py grep S041 (kata kunci 'calon_pelanggan_awal' dan istilah terkait) tanpa hasil yang bisa dikutip",
-      "tab.py buka uangme.id/explore/about/financial-report: tautan PDF tidak tampil (hanya 2 tautan halaman)"
-     ]
-    }
-   },
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
    "catatan": "10_10: Isian rencana_sdm diambil dari catatan 1e laporan keuangan 2025 (sumber publikasi perusahaan, PDF tersimpan sebagai txt). Isian keanggotaan_asosiasi dan kinerja_penyaluran tetap kosong. | 9_4: Laporan keuangan 2025 diunduh dari https://www.uangme.id/report/report-2025.pdf (teks, tidak perlu OCR). Persentase pemegang saham tidak dipetakan ke nama karena urutan tabel PDF tidak jelas. Tab Chrome bersama macet karena kunci agen lain, tidak ada tab terbuka. | 4_6: Halaman laporan keuangan (explore/about/financial-report) hanya mendaftar nama berkas PDF 2020-2024, tanpa angka. Tidak ada akta atau direksi. | 3_1: Halaman explore_about_financial_report menampilkan nama file Laporan Keuangan 2020-2024 tanpa isi angka. PDF-nya tidak tersimpan, jadi tidak dikutip. | 2_7: Kutipan lama dari r3_play_1 (syarat WNI usia 18 tahun dan suku bunga APR 109.5%) tidak ada di berkas yang tersimpan, jadi dibuang. | : Sumber berbentuk halaman pemasaran dan blog; Direktori OJK mencatat jenis usaha konvensional, yang tidak cocok dengan empat pilihan jenis pendanaan sehingga dikosongkan. Bunga 0,2%/hari tidak menyebut bagian platform. Biaya dan jumlah karyawan tidak ada di sumber. | 1_pulih: R4_6: Laporan keuangan 2020-2024 hanya daftar tautan PDF tanpa isi. Halaman tim eksekutif tidak ada di berkas."
   },
   {
@@ -17397,6 +17287,20 @@
    "aplikasi": "AdaModal",
    "situs": "www.adamodal.co.id",
    "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Kanal pembayaran: dompet elektronik, internet banking (BCA, Mandiri, BRI, BNI, CIMB) dan Alfamart; halaman tidak menyebutnya mitra resmi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Anda dapat melakukan pembayaran melalui dompet elektronik atau internet banking (BCA, Mandiri, BRI, BNI, CIMB, dll.) atau di Alfamart!",
+     "url": "https://apps.apple.com/id/app/id1589371137",
+     "berkas": "sumber_halaman/S042__appstore_1589371137.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S042__appstore_1589371137.txt",
+     "sha256_txt": "cf8f38ed659850d04ed8808b8179688f81158bf3ee6e03d5be435f23c44e4909",
+     "bukti_pdf": "bukti_pdf/S042/S042__appstore_1589371137.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S042/S042__appstore_1589371137.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S042/S042__appstore_1589371137__teks.pdf"
+    },
     "laporan_keuangan_lengkap": {
      "isi": "Laporan posisi keuangan dan laporan laba rugi PT Solid Fintek Indonesia per 31 Desember 2024 (opini audit 2024 tercatat Wajar Dengan Pengecualian): total aset Rp9.952.432.273, total ekuitas Rp9.940.121.676, jumlah pendapatan Rp6.550.876.361.",
      "kutipan": "Total Aset 9.952.432.273 ... Total Ekuitas 9.940.121.676 ... Jumlah Pendapatan 6.550.876.361",
@@ -19431,8 +19335,9 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 37,
+     "berkas_arsip_diperiksa": 38,
      "daftar_berkas": [
+      "S046__appstore_1473092902.txt",
       "S046__live_01.txt",
       "S046__live_02.txt",
       "S046__live_03.txt",
@@ -19492,8 +19397,9 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 37,
+     "berkas_arsip_diperiksa": 38,
      "daftar_berkas": [
+      "S046__appstore_1473092902.txt",
       "S046__live_01.txt",
       "S046__live_02.txt",
       "S046__live_03.txt",
@@ -23351,9 +23257,10 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 19,
+     "berkas_arsip_diperiksa": 20,
      "daftar_berkas": [
       "S055__aboutus_news_html.txt",
+      "S055__appstore_1488050503.txt",
       "S055__kebijakanprivasi.txt",
       "S055__kontakkami.txt",
       "S055__live_01.txt",
@@ -23776,6 +23683,20 @@
    "aplikasi": "SOLUSIKU",
    "situs": "www.solusi-ku.id",
    "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Kanal pembayaran cicilan: Virtual Account Bank Permata, Bank Mandiri, BNI, BCA dan bank lain, serta minimarket; halaman tidak menyebutnya mitra resmi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "mendukung pembayaran dari Virtual Account Bank Permata, Bank Mandiri, BNI, BCA dan bank lainnya",
+     "url": "https://apps.apple.com/id/app/id1486755731",
+     "berkas": "sumber_halaman/S057__appstore_1486755731.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S057__appstore_1486755731.txt",
+     "sha256_txt": "a255378904c02468b65f8deb42949500bd5d1c1d34487d19c58f0cc1ac6d036a",
+     "bukti_pdf": "bukti_pdf/S057/S057__appstore_1486755731.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S057/S057__appstore_1486755731.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__appstore_1486755731__teks.pdf"
+    },
     "biaya": {
      "isi": "Menurut dokumen RIPLAY (solusi-ku.id): bunga pinjaman maksimal 0,3% per hari dan tidak ada pemotongan biaya di muka.",
      "kutipan": "Bunga Pinjaman relatif rendah dengan bunga maksimal 0.3% perhari ... Tidak ada pemotongan biaya didepan",
@@ -24068,8 +23989,9 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "S057__appstore_1486755731.txt",
       "S057__live_01.txt",
       "S057__live_02.txt",
       "S057__live_pdf_01.txt",
@@ -26482,6 +26404,20 @@
    "aplikasi": "AdaKami",
    "situs": "https://www.adakami.id/",
    "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Bank mitra AdaKami: Mandiri, BCA, BNI, CIMB, BTN, Panin, Permata, Maybank, Danamon, BRI (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Bank mitra AdaKami; MANDIRI, BCA, BNI, CIMB, BTN, PANIN, PERMATA MAYBANK, DANAMON, BRI",
+     "url": "https://apps.apple.com/id/app/id1462715669",
+     "berkas": "sumber_halaman/S064__appstore_1462715669.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S064__appstore_1462715669.txt",
+     "sha256_txt": "6fb0fff33ca31d57cafe65bf351221f3a9240dac7744ab16356fc7f8b08ea948",
+     "bukti_pdf": "bukti_pdf/S064/S064__appstore_1462715669.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S064/S064__appstore_1462715669.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S064/S064__appstore_1462715669__teks.pdf"
+    },
     "tahun_berdiri": {
      "isi": "2018 (tanggal pendirian perusahaan 2018-06-05 menurut basis data anggota AFPI untuk PT Pembiayaan Digital Indonesia, arsip Wayback 7 November 2023).",
      "kutipan": "\"company_establishment_date\": \"2018-06-05\"",
@@ -27766,6 +27702,48 @@
    "aplikasi": "Pijar",
    "situs": "www.pijar.com",
    "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Peminjam yang punya banyak pinjaman di beberapa tempat dan kesulitan membayar karena bunga tinggi dan tenor pendek, dengan rumah sebagai jaminan (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Punya banyak pinjaman di beberapa tempat? Bingung untuk membayar karena bunga yang tinggi serta tenor yang pendek? Tenang, Pijar memberikan solusi pinjaman berjaminan rumah",
+     "url": "https://apps.apple.com/id/app/id6742451748",
+     "berkas": "sumber_halaman/S067__appstore_6742451748.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S067__appstore_6742451748.txt",
+     "sha256_txt": "d0d4206d991988c2b819bb90871725b628eb42bf2ad01a65a97fc79f7b362763",
+     "bukti_pdf": "bukti_pdf/S067/S067__appstore_6742451748.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S067/S067__appstore_6742451748.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S067/S067__appstore_6742451748__teks.pdf"
+    },
+    "biaya": {
+     "isi": "Contoh di halaman aplikasi: pinjaman Rp300.000.000 tenor 60 bulan, bunga 21% p.a. efektif; biaya awal: administrasi 3% Rp9.000.000, notaris Rp4.400.000, biaya lain (asuransi kebakaran dan transaksi) Rp741.000, survei mulai Rp300.000; estimasi total biaya awal Rp14.441.000 dan angsuran Rp8.116.008 per bulan (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Kawan Pijar mendapat pinjaman sebesar Rp300.000.000 dengan tenor 60 bulan dan suku bunga 21% p.a efektif ... Biaya Administrasi (3%): Rp9.000.000 ... Estimasi total biaya di awal: Rp14.441.000 ... Estimasi angsuran per bulan: Rp8.116.008",
+     "url": "https://apps.apple.com/id/app/id6742451748",
+     "berkas": "sumber_halaman/S067__appstore_6742451748.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S067__appstore_6742451748.txt",
+     "sha256_txt": "d0d4206d991988c2b819bb90871725b628eb42bf2ad01a65a97fc79f7b362763",
+     "bukti_pdf": "bukti_pdf/S067/S067__appstore_6742451748.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S067/S067__appstore_6742451748.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S067/S067__appstore_6742451748__teks.pdf"
+    },
+    "kontak_pengaduan": {
+     "isi": "Surel hello@pijar.com dan WhatsApp 087877952022 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "e-mail: hello@pijar.com WhatsApp: 087877952022",
+     "url": "https://apps.apple.com/id/app/id6742451748",
+     "berkas": "sumber_halaman/S067__appstore_6742451748.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S067__appstore_6742451748.txt",
+     "sha256_txt": "d0d4206d991988c2b819bb90871725b628eb42bf2ad01a65a97fc79f7b362763",
+     "bukti_pdf": "bukti_pdf/S067/S067__appstore_6742451748.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S067/S067__appstore_6742451748.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S067/S067__appstore_6742451748__teks.pdf"
+    },
     "akta_pendirian": {
      "isi": "PT IKI Karunia didirikan berdasarkan Akta Notaris Sriwi Bawana Nawaksari, S.H., M.Kn. No. 02 tanggal 3 Juli 2019, disahkan Menteri Hukum dan HAM dengan Surat Keputusan No. AHU-0032323.AH.01.01. Tahun 2019 tanggal 8 Juli 2019 (laporan keuangan audited 2024, catatan Pendirian dan Informasi Umum; nama PT berubah dari PT IKI Dana Indonesia lewat Akta No. 03 tanggal 14 Agustus 2019).",
      "kutipan": "didirikan berdasarkan Akta Notaris Sriwi Bawana Nawaksari, S.H., M.Kn. No. 02 tanggal 3 Juli 2019 ... Surat Keputusan No. AHU-0032323.AH.01.01. Tahun 2019 tanggal 8 Juli 2019",
@@ -28098,50 +28076,8 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "calon_pelanggan_awal",
-    "biaya"
-   ],
-   "penelusuran_isian_kosong": {
-    "calon_pelanggan_awal": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
-     "daftar_berkas": [
-      "S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt",
-      "S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt",
-      "S067__r3_dok_lk_1.txt",
-      "S067__r3_dok_lk_1_ocr.txt",
-      "S067_pt_iki_karunia_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt (tidak ada syarat peminjam)",
-      "S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt (hanya penjelasan jenis pinjaman umum, tidak ada syarat Pijar)",
-      "S067__r3_dok_lk_1.txt (laporan keuangan, tidak ada profil pelanggan)",
-      "berkas diperiksa: S067_pt_iki_karunia_indonesia.txt (berkas dataset tanpa baris Sumber, tidak dikutip); S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt; S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt; S067__r3_dok_lk_1_ocr.txt",
-      "pola/grep: grep 'calon|pelanggan|biaya|bunga|Fatmawati|alamat|pemegang|sertifikat|ISO|AFPI|asosiasi|kontak|pengaduan' di berkas bersumber: bunga dan alamat Fatmawati hanya di berkas dataset tanpa baris Sumber, jadi tidak dikutip",
-      "putaran 7: kandidat calon pelanggan dan biaya (artikel blog, catatan aset tetap) ditolak"
-     ]
-    },
-    "biaya": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
-     "daftar_berkas": [
-      "S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt",
-      "S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt",
-      "S067__r3_dok_lk_1.txt",
-      "S067__r3_dok_lk_1_ocr.txt",
-      "S067_pt_iki_karunia_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt (tidak ada biaya)",
-      "S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt (tidak ada biaya Pijar; baris biaya hanya klausul umum OJK)",
-      "S067__r3_dok_lk_1.txt (beban usaha, bukan biaya bagi pengguna)",
-      "berkas diperiksa: S067_pt_iki_karunia_indonesia.txt (berkas dataset tanpa baris Sumber, tidak dikutip); S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt; S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt; S067__r3_dok_lk_1_ocr.txt",
-      "pola/grep: grep 'calon|pelanggan|biaya|bunga|Fatmawati|alamat|pemegang|sertifikat|ISO|AFPI|asosiasi|kontak|pengaduan' di berkas bersumber: bunga dan alamat Fatmawati hanya di berkas dataset tanpa baris Sumber, jadi tidak dikutip",
-      "putaran 7: kandidat calon pelanggan dan biaya (artikel blog, catatan aset tetap) ditolak"
-     ]
-    }
-   },
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
    "catatan": "9_6: Isian akta dan pemegang saham diambil dari laporan keuangan audited 2024 (PDF arsip Wayback, teks OCR) yang sudah ada di disk. laporan_keuangan_lengkap ditulis karena LK audited 2024 lebih kuat dari isian laporan_keuangan yang sudah ada. Nama 'PT IKI Karunia' di awal kalimat akta adalah nama sebelum penyebutan lengkap; isi tetap PT IKI Karunia Indonesia menurut Akta No. 03 tahun 2019. | 4_11: Angka bunga efektif mulai 8% per tahun dan alamat Jl. RS Fatmawati Raya No. 16 hanya ada di berkas dataset yang tidak memuat baris 'Sumber:', jadi tidak bisa dikutip dengan url. Laporan keuangan 2024 memuat akta pendirian dan susunan pengurus; daftar pemegang saham tidak dikutip. Tercatat 16 karyawan tetap per 31 Des 2024 (tidak dipakai, isian rencana_sdm sudah ada). Putaran 2: laporan keuangan 2024 dibandingkan dengan isian laporan_keuangan; ditambah modal disetor penuh sebagai laporan_keuangan_lengkap. Tidak ada unduhan baru. | 3_5: Footer blog kenali produk memuat teks 'situs IKI Modal/WEBSITE'; nama itu dicatat, tidak dipakai sebagai nama lain. Angka TKB 90 berasal dari widget situs yang diarsipkan 2025-04-21, bukan laporan resmi. | : Pijar adalah program konsolidasi kredit dengan agunan rumah, bukan pinjaman tanpa agunan. Tenor hingga 15 tahun ada di halaman depan tetapi tidak dikutip karena kutipan limit dipakai untuk tenor_dan_plafon. Halaman blog hanya dipakai sebagai konteks."
   },
   {
@@ -29057,6 +28993,34 @@
    "aplikasi": "Kredinesia",
    "situs": "www.kredinesia.id",
    "fakta": {
+    "wilayah": {
+     "isi": "Indonesia (syarat peminjam: warga negara Indonesia) (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Persyaratan untuk melakukan pinjaman online di Kredinesia: 1. Warga negara Indonesia",
+     "url": "https://apps.apple.com/id/app/id6444848364",
+     "berkas": "sumber_halaman/S070__appstore_6444848364.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S070__appstore_6444848364.txt",
+     "sha256_txt": "d21afeef47702a04a2213041b2df867b868cbf1ad021a7bac5e152d656a8379a",
+     "bukti_pdf": "bukti_pdf/S070/S070__appstore_6444848364.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S070/S070__appstore_6444848364.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S070/S070__appstore_6444848364__teks.pdf"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Kanal pembayaran tagihan: BNI Virtual Account; halaman tidak menyebutnya mitra resmi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Anda dapat dengan mudah membayar tagihan Anda dengan BNI Virtual Account atas nama Anda sendiri.",
+     "url": "https://apps.apple.com/id/app/id6444848364",
+     "berkas": "sumber_halaman/S070__appstore_6444848364.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S070__appstore_6444848364.txt",
+     "sha256_txt": "d21afeef47702a04a2213041b2df867b868cbf1ad021a7bac5e152d656a8379a",
+     "bukti_pdf": "bukti_pdf/S070/S070__appstore_6444848364.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S070/S070__appstore_6444848364.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S070/S070__appstore_6444848364__teks.pdf"
+    },
     "akta_pendirian": {
      "isi": "Kredinesia (PT Kreditku Teknologi Indonesia) didirikan dengan Akta Pendirian Perseroan Nomor 01 tanggal 5 Maret 2018, disahkan Kementerian Hukum dan HAM dengan Nomor AHU-0015288.AH.01.01 Tahun 2018 (sumber: halaman kebijakan privasi/perlindungan data situs resmi).",
      "kutipan": "didirikan berdasarkan Akta Pendirian Perseroan Nomor 01 tanggal 5 Maret 2018 dan telah disahkan Kementerian Hukum dan HAM dengan Nomor AHU-0015288.AH.01.01. Tahun 2018",
@@ -29344,36 +29308,14 @@
     }
    },
    "masih_kosong": [
-    "wilayah",
     "rencana_sdm"
    ],
    "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "S070__live_01.txt",
-      "S070__live_02.txt",
-      "S070__live_03.txt",
-      "S070__live_04.txt",
-      "S070__p2_p8_tentang.txt",
-      "S070_pt_kreditku_teknologi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S070__live_01.txt sampai S070__live_04.txt (kantor pusat Jakarta Barat dan kantor cabang administrasi Tangerang tercantum sebagai alamat kantor, bukan wilayah layanan)",
-      "S070__live_03.txt",
-      "S070__live_03.txt (syarat dan ketentuan, tanpa data karyawan atau wilayah layanan)",
-      "S070_pt_kreditku_teknologi_indonesia.txt (ringkasan dataset, tanpa isian ini)",
-      "arsip.py daftar kredinesia.id: 0 tangkapan Wayback",
-      "grep wilayah/seluruh/jangkauan di S070 (tidak ada)",
-      "https://h5.kredinesia.id/regulations (hanya syarat WNI, tidak ada batas wilayah geografis)",
-      "periksa.py grep S070 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
-     ]
-    },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "S070__appstore_6444848364.txt",
       "S070__live_01.txt",
       "S070__live_02.txt",
       "S070__live_03.txt",
@@ -30714,6 +30656,20 @@
    "aplikasi": "RpDana",
    "situs": "http://rpdana.co.id",
    "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Kanal pembayaran: virtual account lewat ATM/m-banking dan gerai Alfamart/Indomaret; halaman tidak menyebutnya mitra resmi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Berikan nomor kode VA yang disediakan di aplikasi kepada staf Alfamart /Indomaret",
+     "url": "https://apps.apple.com/id/app/id6474658907",
+     "berkas": "sumber_halaman/S074__appstore_6474658907.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S074__appstore_6474658907.txt",
+     "sha256_txt": "24b35b92f92226536da38472c39ae86eca1a50943cd56844599d2daaa47d683e",
+     "bukti_pdf": "bukti_pdf/S074/S074__appstore_6474658907.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S074/S074__appstore_6474658907.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S074/S074__appstore_6474658907__teks.pdf"
+    },
     "akta_pendirian": {
      "isi": "Laporan keuangan PT Lumbung Dana Indonesia (audit 2021): didirikan berdasarkan Akta Pendirian No. 5 tanggal 13 September 2017 dibuat di hadapan Edwar, SH, Notaris di Kota Jakarta Barat; disahkan dengan Surat Keputusan No. AHU-0040784.AH.01.01.Tahun 2017.",
      "kutipan": "PT. LUMBUNG DANA INDONESIA (Perusahaan) didirikan berdasarkan Akta Pendirian No. 5 tanggal 13 September 2017, yang dibuat dihadapan Edwar, SH, Notaris di Kota Jakarta Barat",
@@ -31109,6 +31065,20 @@
    "aplikasi": "Kredit Pintar",
    "situs": "https://www.kreditpintar.com/",
    "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Bank mitra Kredit Pintar: BCA, Mandiri, BRI, BNI; pembayaran juga lewat BluePay, Alfamart, Alfamidi, Alfa Express, Lawson, dan DAN+DAN (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Anda dapat membayar tagihan melalui transfer ATM, M-Banking, BluePay, Alfamart, Alfamidi, Alfa Express, Lawson dan DAN + DAN. Bank mitra Kredit Pintar: BCA, Mandiri, BRI, BNI",
+     "url": "https://apps.apple.com/id/app/id6444848617",
+     "berkas": "sumber_halaman/S075__appstore_6444848617.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S075__appstore_6444848617.txt",
+     "sha256_txt": "6b7d2d9dbae20b1ba9c99b76e882c5c0219a6b53b7b7200be060c9d1cb3a6ff4",
+     "bukti_pdf": "bukti_pdf/S075/S075__appstore_6444848617.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S075/S075__appstore_6444848617.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S075/S075__appstore_6444848617__teks.pdf"
+    },
     "keanggotaan_asosiasi": {
      "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Kredit Pintar tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
      "kutipan": "Kredit Pintar PT Kredit Pintar Indonesia",
@@ -31479,8 +31449,9 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 27,
+     "berkas_arsip_diperiksa": 28,
      "daftar_berkas": [
+      "S075__appstore_6444848617.txt",
       "S075__education_10_hal_yang_wajib_diketahui_tentang_inve.txt",
       "S075__education_4_cara_membangun_brand_produk_paling_efe.txt",
       "S075__education_5_cara_memilih_produk_skincare_untuk_kul.txt",
@@ -31931,6 +31902,34 @@
    "aplikasi": "Cairin",
    "situs": "www.cairin.id",
    "fakta": {
+    "wilayah": {
+     "isi": "Indonesia (syarat: warga negara Indonesia berusia 18 tahun ke atas dengan nomor telepon seluler Indonesia) (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Warga Negara Indonesia berusia 18 tahun ke atas ... Memiliki nomor telepon seluler Indonesia",
+     "url": "https://apps.apple.com/id/app/id6447351335",
+     "berkas": "sumber_halaman/S077__appstore_6447351335.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S077__appstore_6447351335.txt",
+     "sha256_txt": "f7cf33b6cf08b1410807eba5e6643010c3fbbe40ff7943b7b6c9129614e090ca",
+     "bukti_pdf": "bukti_pdf/S077/S077__appstore_6447351335.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S077/S077__appstore_6447351335.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S077/S077__appstore_6447351335__teks.pdf"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Bekerja sama dengan BCA, Mandiri, BRI, BNI, dan bank besar lainnya (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Bekerja sama dengan: BCA, Mandiri, BRI, BNI, dan bank-bank besar lainnya",
+     "url": "https://apps.apple.com/id/app/id6447351335",
+     "berkas": "sumber_halaman/S077__appstore_6447351335.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S077__appstore_6447351335.txt",
+     "sha256_txt": "f7cf33b6cf08b1410807eba5e6643010c3fbbe40ff7943b7b6c9129614e090ca",
+     "bukti_pdf": "bukti_pdf/S077/S077__appstore_6447351335.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S077/S077__appstore_6447351335.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S077/S077__appstore_6447351335__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Susunan direksi dan komisaris pada arsip situs cairin.id tanggal 27 Januari 2022 antara lain: Syam Agus Chandra (Presiden Komisaris), Charles Chow Chun Hoong (Presiden Direktur), Kent Geoffrey (Direktur), Antonius Gunawan (Direktur). Data ini dari arsip 2022 dan belum diverifikasi ke tanggal terkini.",
      "kutipan": "Syam Agus Chandra Presiden Komisaris ... Charles Chow Chun Hoong Presiden Direktur ... Kent Geoffrey Direktur ... Antonius Gunawan Direktur",
@@ -32295,42 +32294,8 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "wilayah"
-   ],
-   "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 15,
-     "daftar_berkas": [
-      "S077__live_01.txt",
-      "S077__live_02.txt",
-      "S077__live_03.txt",
-      "S077__live_04.txt",
-      "S077__live_05.txt",
-      "S077__live_06.txt",
-      "S077__live_07.txt",
-      "S077__live_08.txt",
-      "S077__live_09.txt",
-      "S077__live_pdf_01.txt",
-      "S077__live_pdf_02.txt",
-      "S077__tambahan_1.txt",
-      "S077__tambahan_2.txt",
-      "S077__tambahan_3.txt",
-      "S077_pt_idana_solusi_sejahtera.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S077__live_01.txt sampai S077__live_09.txt (hanya alamat kantor di Jakarta Selatan dan klausul umum; tidak ada cakupan wilayah layanan)",
-      "S077__live_01.txt sampai live_09 (tidak ada batas wilayah geografis; hanya WNI)",
-      "S077__live_pdf_01.txt dan S077__live_pdf_02.txt (laporan keuangan, tanpa wilayah)",
-      "berkas diperiksa: S077__live_01.txt, S077__live_02.txt, S077__live_03.txt, S077__live_04.txt, S077__live_05.txt, S077__live_06.txt, S077__live_07.txt, S077__live_08.txt, S077__live_09.txt, S077__live_pdf_01.txt, S077__live_pdf_02.txt, S077__tambahan_1.txt ...",
-      "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini",
-      "cari disk S077: tidak ada informasi wilayah layanan",
-      "grep 'wilayah|kota|provinsi|jabodetabek|jawa|sumatera' pada seluruh berkas S077 (hanya alamat dan klausul Peristiwa Keadaan Memaksa)",
-      "periksa.py grep S077 \"wilayah|seluruh Indonesia|provinsi|kota\": tidak ada kutipan yang memenuhi isi"
-     ]
-    }
-   },
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
    "catatan": "10_6: Tidak ada isian baru. Label TKB90 pada arsip 2022 kosong dan tidak dikutip. Cairin menyebut keanggotaan AFPI pada S077__live_04.txt, tetapi isian itu sudah ada dan tidak ditulis ulang. | 9_4: LK 2024 audited (S077__live_pdf_01.txt, KAP Kanaka Puradiredja Suhartono) hanya memuat posisi keuangan dan laba rugi. Direksi diambil dari arsip 2022 karena halaman live tidak memuatnya sebagai teks. Tab Chrome bersama macet. | 4_15: Halaman situs Cairin dan LK 2024/2025 (PDF) tersimpan; wilayah belum ditemukan kutipan persis. | 3_4: Entitas sukses. Laporan keuangan 2025 ada di S077__live_pdf_02.txt (pendapatan 275.344.533.007; jumlah aset 67.534.949.584; ekuitas 28.370.184.199, dalam rupiah). Isian laporan_keuangan sudah ada dan tidak diubah. Nilai TKB90 pada arsip Wayback tidak tercantum, sehingga tkb90 tetap kosong. | 2_5: Syarat usia bertentangan antara halaman RIPLAY 2026 (18-60 tahun) dan arsip 2022 (minimal 21 tahun pada syarat dan ketentuan). Kutipan 2026 dipakai. Daftar direksi dan pemegang saham hanya dari arsip 2022 dan mungkin sudah berubah. Angka 'Lain-lain' di laporan keuangan dicatat seperti tertulis pada PDF. Isian sertifikasi dan mitra kerja sama tidak ditemukan. | : Sumber: halaman about dan cost situs cairin.id (arsip 2022). Tambahan_3 (halaman kontak) tidak dipakai karena tidak memuat fakta yang dibutuhkan. Halaman depan entitas hanya berisi judul. Bunga 0,3% per hari dan contoh pinjaman Rp 2.000.000 dengan tenor 2 bulan ada di halaman biaya, tetapi isian tenor hanya memakai contoh pertama. Pendapatan: sumber tidak menyatakan secara eksplisit bagian pendapatan platform, hanya komponen biaya pada simulasi. | 2: Sumber arsip cairin.id (2022): halaman tentang, biaya, dan kontak. Halaman tambahan memuat teks serupa. Jumlah karyawan tidak tersedia. Contoh biaya di sumber dipakai sebagai pendapatan, bukan biaya perusahaan."
   },
   {
@@ -34049,6 +34014,34 @@
    "aplikasi": "Pinjamyuk",
    "situs": "https://www.pinjamyuk.co.id/",
    "fakta": {
+    "pendapatan": {
+     "isi": "Bunga pinjaman dengan APR maksimal 14% per tahun, dikenakan sebagai biaya layanan harian 0,0388% (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Suku Bunga Pinjaman (Maksimal APR): 14%/tahun ... Biaya Layanan Harian: 0,0388% (14% / 365 hari)",
+     "url": "https://apps.apple.com/id/app/id1350403324",
+     "berkas": "sumber_halaman/S082__appstore_1350403324.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S082__appstore_1350403324.txt",
+     "sha256_txt": "76a07d134c5c848eb23d48ecb69e387c022034a3ef0d23c6ce9b325901ee3576",
+     "bukti_pdf": "bukti_pdf/S082/S082__appstore_1350403324.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S082/S082__appstore_1350403324.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S082/S082__appstore_1350403324__teks.pdf"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Kanal pembayaran: ATM, mobile/internet banking, Alfamart, BCA, BNI, BRI, Mandiri, Permata, Danamon; halaman tidak menyebutnya mitra resmi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Anda dapat membayar melalui ATM, Mobile Banking, Internet Banking dan Alfamart, BCA, BNI, BRI, BNI, Mandiri, Permata, Danamon",
+     "url": "https://apps.apple.com/id/app/id1350403324",
+     "berkas": "sumber_halaman/S082__appstore_1350403324.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S082__appstore_1350403324.txt",
+     "sha256_txt": "76a07d134c5c848eb23d48ecb69e387c022034a3ef0d23c6ce9b325901ee3576",
+     "bukti_pdf": "bukti_pdf/S082/S082__appstore_1350403324.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S082/S082__appstore_1350403324.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S082/S082__appstore_1350403324__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Pinjam Yuk (arsip/ snapshot, bagian Pengurus): Komisaris Agung Hari Pamuji; Direktur Utama Leonard Timothy; Direktur Ao Liu. Tanggal data tidak tertulis.",
      "kutipan": "Agung Hari Pamuji Komisaris ... Leonard Timothy Direktur Utama",
@@ -34385,35 +34378,8 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "pendapatan"
-   ],
-   "penelusuran_isian_kosong": {
-    "pendapatan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "S082__index_privacypolicy.txt",
-      "S082__laporanpublikasi.txt",
-      "S082__live_01.txt",
-      "S082__live_02.txt",
-      "S082__live_03.txt",
-      "S082__live_04.txt",
-      "S082__live_05.txt",
-      "S082__p2_wb_20220626_laporankeuangan_2022.txt",
-      "S082__pinjamringan.txt",
-      "S082__productive_loan.txt",
-      "S082__tentang_kami.txt",
-      "S082_pt_kuaikuai_tech_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S082 seluruh berkas (tidak ada data pendapatan)",
-      "S082__laporanpublikasi.txt: halaman laporan keuangan hanya memuat judul, tanpa angka pendapatan",
-      "S082__live_01.txt, S082__live_02.txt, S082__live_03.txt (tidak ada sumber pendapatan)",
-      "periksa.py grep S082 'pendapatan|Pendapatan|PENDAPATAN|margin|fee platform|biaya layanan' (6 baris: hanya kalimat pelanggan 'Dengan pendapatan saya yang terbatas' di S082__live_01.txt baris 37 dan klausul privasi)"
-     ]
-    }
-   },
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
    "catatan": "9_9: Akta pendirian hanya berupa tanggal pendirian dari kebijakan privasi arsip 2024. Beranda live memuat klaim anggota AFPI dan sertifikasi ISO, tetapi kedua isian itu sudah ada sebelumnya. | 4_2: Entitas sukses. Isian tahun berdiri (2018) sudah ada di isian_sudah_ada. Direksi diambil dari halaman Pengurus; tanggal data tidak tercantum. | 3_7: Halaman laporan publikasi memuat judul laporan 2023 dan 2024 tanpa angka. Angka TKB berasal dari arsip Wayback Agustus 2025 dan diberi tanggal update tertulis di sumber. | 2_3: Arsip TKB90 92,08% (2022) tidak dipakai karena berkas r3_hal_3 tidak ada di sumber_halaman. Halaman Tentang Kami (live_03) memuat pengurus dan pemegang saham. | : Sumber: halaman tentang kami, productive loan, PinjamRingan, laporan publikasi, dan privacy policy PinjamYuk (arsip 2019-2025). Tidak ada angka plafon atau tenor yang tercantum pada kutipan yang terbaca. Jumlah karyawan tidak tercantum. | 2: Sumber arsip pinjamyuk.co.id (2019-2025): tentang kami, produk, kebijakan privasi, dan laporan publikasi. Biaya dan tenor tidak tersedia dalam teks yang terbaca."
   },
   {
@@ -34423,6 +34389,20 @@
    "aplikasi": "KreditOK",
    "situs": "kreditok.id",
    "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Sebagai perantara, bekerja sama dengan lembaga keuangan tepercaya dan berkualitas (nama lembaga tidak disebut) (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Sebagai perantara profesional, kami bekerja sama dengan lembaga keuangan tepercaya dan berkualitas untuk membantu Anda menemukan produk pinjaman yang sesuai kebutuhan.",
+     "url": "https://apps.apple.com/id/app/id6755520214",
+     "berkas": "sumber_halaman/S083__appstore_6755520214.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S083__appstore_6755520214.txt",
+     "sha256_txt": "009c19434ded449861711944744220fbe2e3291e7a5da4746022bf7fdc84d78d",
+     "bukti_pdf": "bukti_pdf/S083/S083__appstore_6755520214.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S083/S083__appstore_6755520214.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S083/S083__appstore_6755520214__teks.pdf"
+    },
     "keanggotaan_asosiasi": {
      "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek DoeKu tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
      "kutipan": "DoeKu PT Doeku Peduli Indonesia",
@@ -37185,6 +37165,118 @@
    "aplikasi": "BantuSaku",
    "situs": "bantusaku.id",
    "fakta": {
+    "produk": {
+     "isi": "Pinjaman tunai daring tanpa agunan (Kredit Tanpa Agunan) dengan cicilan bulanan, Rp1.000.000 sampai Rp20.000.000 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "BantuSaku - Aplikasi pinjaman daring tanpa agunan, mengajukan kredit daring tanpa agunan ... Pinjaman uang tunai daring : Rp1.000.000 - Rp20.000.000",
+     "url": "https://apps.apple.com/id/app/id1619483828",
+     "berkas": "sumber_halaman/S090__appstore_1619483828.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S090__appstore_1619483828.txt",
+     "sha256_txt": "1e065cac283b9302388fda8110b876ff41c957e0c3753afa67e43d92bca60053",
+     "bukti_pdf": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Individu berusia 21 tahun ke atas yang memiliki KTP; pengajuan tanpa slip gaji (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Hanya dengan KTP, Anda dapat mengajukan pinjaman rupiah cepat dari kita dengan mudah. ... Pinjaman daring mudah tanpa slip gaji ... 6. Berusia 21 tahun keatas.",
+     "url": "https://apps.apple.com/id/app/id1619483828",
+     "berkas": "sumber_halaman/S090__appstore_1619483828.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S090__appstore_1619483828.txt",
+     "sha256_txt": "1e065cac283b9302388fda8110b876ff41c957e0c3753afa67e43d92bca60053",
+     "bukti_pdf": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+    },
+    "wilayah": {
+     "isi": "Tidak ada batas wilayah yang disebut; seluruh proses pinjaman diselesaikan lewat ponsel di mana pun dan kapan pun (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Seluruh proses pinjaman dapat diselesaikan lewat ponsel dimanapun kapanpun.",
+     "url": "https://apps.apple.com/id/app/id1619483828",
+     "berkas": "sumber_halaman/S090__appstore_1619483828.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S090__appstore_1619483828.txt",
+     "sha256_txt": "1e065cac283b9302388fda8110b876ff41c957e0c3753afa67e43d92bca60053",
+     "bukti_pdf": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+    },
+    "pendapatan": {
+     "isi": "Biaya layanan sesuai produk pinjaman yang dipilih (untuk penilaian skor kredit, pengelolaan akun, dan pihak ketiga) serta bunga dengan APR maksimal 36% per tahun (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "BantuSaku adalah platform layanan Peer to Peer Lending atau layanan pinjaman daring yang akan mengenakan biaya layanan sesuai dengan produk pinjaman kredit daring yang Anda pilih ... Maksimal APR: 36% / tahun",
+     "url": "https://apps.apple.com/id/app/id1619483828",
+     "berkas": "sumber_halaman/S090__appstore_1619483828.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S090__appstore_1619483828.txt",
+     "sha256_txt": "1e065cac283b9302388fda8110b876ff41c957e0c3753afa67e43d92bca60053",
+     "bukti_pdf": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+    },
+    "biaya": {
+     "isi": "Contoh di halaman aplikasi: pinjaman Rp1.000.000 tenor 91 hari, total bunga Rp72.800 (0,08% x 91), total dikembalikan Rp1.072.800 (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Contoh: Jika Anda pilih pinjaman tunai Rp 1.000.000 tenor 91 hari, maka total bunga yg harus dibayar: Rp1.000.000 * 0,08% * 91 = Rp72.800 ... Total Pinjaman yang harus dikembalikan=Rp1.000.000 +Rp72.800= Rp1.072.800",
+     "url": "https://apps.apple.com/id/app/id1619483828",
+     "berkas": "sumber_halaman/S090__appstore_1619483828.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S090__appstore_1619483828.txt",
+     "sha256_txt": "1e065cac283b9302388fda8110b876ff41c957e0c3753afa67e43d92bca60053",
+     "bukti_pdf": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Pinjaman Rp1.000.000 sampai Rp20.000.000 dengan jangka waktu 91-180 hari (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Pinjaman uang tunai daring : Rp1.000.000 - Rp20.000.000 ... Jangka waktu pinjaman : 91-180 hari",
+     "url": "https://apps.apple.com/id/app/id1619483828",
+     "berkas": "sumber_halaman/S090__appstore_1619483828.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S090__appstore_1619483828.txt",
+     "sha256_txt": "1e065cac283b9302388fda8110b876ff41c957e0c3753afa67e43d92bca60053",
+     "bukti_pdf": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+    },
+    "sertifikasi": {
+     "isi": "Tersertifikasi ISO/IEC 27001:2022 ISMS, menurut halaman aplikasi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "BantuSaku sudah tersertifikasi ISO/IEC 27001:2022 ISMS yang juga sudah terdaftar di OJK.",
+     "url": "https://apps.apple.com/id/app/id1619483828",
+     "berkas": "sumber_halaman/S090__appstore_1619483828.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S090__appstore_1619483828.txt",
+     "sha256_txt": "1e065cac283b9302388fda8110b876ff41c957e0c3753afa67e43d92bca60053",
+     "bukti_pdf": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Bank mitra: Mandiri, BCA, BNI, CIMB, BTN, Panin, Permata, Maybank, Danamon, BRI; pembayaran juga di semua cabang Alfa Group (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+     "kutipan": "Anda dapat membayar tagihan melalui transfer ATM, M-Banking, dan semua cabang ALFA GROUP. ... Bank mitra BantuSaku; MANDIRI, BCA, BNI, CIMB, BTN, PANIN, PERMATA",
+     "url": "https://apps.apple.com/id/app/id1619483828",
+     "berkas": "sumber_halaman/S090__appstore_1619483828.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/S090__appstore_1619483828.txt",
+     "sha256_txt": "1e065cac283b9302388fda8110b876ff41c957e0c3753afa67e43d92bca60053",
+     "bukti_pdf": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S090/S090__appstore_1619483828.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S090/S090__appstore_1619483828__teks.pdf"
+    },
     "keanggotaan_asosiasi": {
      "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek BantuSaku tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
      "kutipan": "\"platform_name\": \"BantuSaku\"",
@@ -37471,135 +37563,8 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "calon_pelanggan_awal",
-    "produk",
-    "wilayah",
-    "pendapatan",
-    "biaya",
-    "tenor_dan_plafon"
-   ],
-   "penelusuran_isian_kosong": {
-    "calon_pelanggan_awal": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "S090__about.txt",
-      "S090__lender.txt",
-      "S090__live_01.txt",
-      "S090__p2_wb_20230601_lk_2022.txt",
-      "S090__wb_afpi_anggota_json_20261011.txt",
-      "S090_pt_smartec_teknologi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk calon_pelanggan_awal)",
-      "grep S090 (syarat|persyaratan|calon|usia|KTP): tidak ada kriteria peminjam pada about.txt, lender.txt, live_01",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
-      "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)"
-     ]
-    },
-    "produk": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "S090__about.txt",
-      "S090__lender.txt",
-      "S090__live_01.txt",
-      "S090__p2_wb_20230601_lk_2022.txt",
-      "S090__wb_afpi_anggota_json_20261011.txt",
-      "S090_pt_smartec_teknologi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk produk)",
-      "grep S090 (produk|layanan|pinjaman): hanya kategori navigasi 'Layanan Pinjaman / Pendanaan' tanpa rincian produk",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
-      "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)"
-     ]
-    },
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "S090__about.txt",
-      "S090__lender.txt",
-      "S090__live_01.txt",
-      "S090__p2_wb_20230601_lk_2022.txt",
-      "S090__wb_afpi_anggota_json_20261011.txt",
-      "S090_pt_smartec_teknologi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S090__about.txt",
-      "S090__live_01.txt",
-      "S090__r3_hal_2.txt",
-      "S090__r3_hal_3.txt",
-      "berkas S090 yang dicek: tidak ada informasi wilayah layanan",
-      "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk wilayah)",
-      "grep S090 (provinsi|seluruh Indonesia|wilayah): tidak ada; hanya acara HIPMI Kepulauan Riau di about.txt sebagai kegiatan, bukan wilayah layanan",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
-      "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)"
-     ]
-    },
-    "pendapatan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "S090__about.txt",
-      "S090__lender.txt",
-      "S090__live_01.txt",
-      "S090__p2_wb_20230601_lk_2022.txt",
-      "S090__wb_afpi_anggota_json_20261011.txt",
-      "S090_pt_smartec_teknologi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk pendapatan)",
-      "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
-      "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)"
-     ]
-    },
-    "biaya": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "S090__about.txt",
-      "S090__lender.txt",
-      "S090__live_01.txt",
-      "S090__p2_wb_20230601_lk_2022.txt",
-      "S090__wb_afpi_anggota_json_20261011.txt",
-      "S090_pt_smartec_teknologi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk biaya)",
-      "grep S090 (biaya|bunga): hanya disclaimer 'tingkat bunga pinjaman dan biaya lainnya' tanpa angka",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
-      "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)"
-     ]
-    },
-    "tenor_dan_plafon": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "S090__about.txt",
-      "S090__lender.txt",
-      "S090__live_01.txt",
-      "S090__p2_wb_20230601_lk_2022.txt",
-      "S090__wb_afpi_anggota_json_20261011.txt",
-      "S090_pt_smartec_teknologi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk tenor_dan_plafon)",
-      "grep S090 (tenor|plafon|limit): tidak ditemukan di 4 berkas entitas; arsip lender menyebut bunga tanpa angka",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)",
-      "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
-      "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)"
-     ]
-    }
-   },
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
    "catatan": "9_7: Laporan keuangan 2022 (S090__p2_wb_20230601_lk_2022.txt) dipakai hanya untuk tahun berdiri. Laporan keuangan tidak terbaca sebagai PDF pindai. | 4_4: Halaman Tentang Kami arsip 2022 memuat direksi; alamat dan kontak sudah ada. Laporan keuangan hanya berupa tautan tanpa angka di berkas yang tersimpan. Mitra Kami pada beranda hanya logo, tanpa nama. Putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF); arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt); arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong). | 3_9: Entitas sukses berizin (KEP-91/D.05/2021). Arsip about dan lender berasal dari 2022; live_01 (bantusaku.id) dipakai hanya untuk pengecekan. | : Sumber: halaman about dan lender bantusaku.id (arsip 2022) plus homepage arsip 2026 (berisi satu baris). Tidak ada angka bunga, tenor, atau plafon. Lender page dan produk tidak dipakai karena tidak memuat fakta baru. Pendapatan platform dan biaya tidak tercantum. | 1_pulih: R4_6: Kegiatan sosialisasi di Medan, Bengkulu, Kepri, Kupang (2020) tidak dianggap wilayah layanan. Kutipan pemegang saham dan rencana_sdm berupa judul bagian; nama/angka dari baris berdekatan (PDF per-token). Laporan 2022 adalah yang terbaru berisi teks."
   },
   {
@@ -39272,7 +39237,7 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 16,
+     "berkas_arsip_diperiksa": 24,
      "daftar_berkas": [
       "G004__ketentuan_penggunaan_jembatan_emas.txt",
       "G004__mekanisme_layanan_pengaduan_pengguna.txt",
@@ -39283,10 +39248,18 @@
       "G004__p2_uji_78616c70.txt",
       "G004__p2_uji_9c75fc3e.txt",
       "G004__p2_uji_e83310a7.txt",
+      "G004__p2_wb_20191121_faq.txt",
+      "G004__p2_wb_20191121_ketentuan_penggunaan.txt",
+      "G004__p2_wb_20191121_peminjaman.txt",
+      "G004__p2_wb_20191121_pendanaan.txt",
+      "G004__p2_wb_20200924_portofolio.txt",
+      "G004__p2_wb_20220522_informasi_angsuran.txt",
       "G004__p2_wb_20220624_lk_2021.txt",
       "G004__p2_wb_20220624_lk_2021_ocr.txt",
       "G004__p2_wb_20230610_lk_2022.txt",
       "G004__p2_wb_20230610_lk_2022_ocr.txt",
+      "G004__p2_wb_20230610_tentang_kami_2.txt",
+      "G004__p2_wb_20230610_x.txt",
       "G004__privacy_policy_mobile_app.txt",
       "G004__tentang_kami_2.txt",
       "G004_pt_akur_dana_abadi.txt"
@@ -39302,7 +39275,7 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 16,
+     "berkas_arsip_diperiksa": 24,
      "daftar_berkas": [
       "G004__ketentuan_penggunaan_jembatan_emas.txt",
       "G004__mekanisme_layanan_pengaduan_pengguna.txt",
@@ -39313,10 +39286,18 @@
       "G004__p2_uji_78616c70.txt",
       "G004__p2_uji_9c75fc3e.txt",
       "G004__p2_uji_e83310a7.txt",
+      "G004__p2_wb_20191121_faq.txt",
+      "G004__p2_wb_20191121_ketentuan_penggunaan.txt",
+      "G004__p2_wb_20191121_peminjaman.txt",
+      "G004__p2_wb_20191121_pendanaan.txt",
+      "G004__p2_wb_20200924_portofolio.txt",
+      "G004__p2_wb_20220522_informasi_angsuran.txt",
       "G004__p2_wb_20220624_lk_2021.txt",
       "G004__p2_wb_20220624_lk_2021_ocr.txt",
       "G004__p2_wb_20230610_lk_2022.txt",
       "G004__p2_wb_20230610_lk_2022_ocr.txt",
+      "G004__p2_wb_20230610_tentang_kami_2.txt",
+      "G004__p2_wb_20230610_x.txt",
       "G004__privacy_policy_mobile_app.txt",
       "G004__tentang_kami_2.txt",
       "G004_pt_akur_dana_abadi.txt"
@@ -39332,7 +39313,7 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 16,
+     "berkas_arsip_diperiksa": 24,
      "daftar_berkas": [
       "G004__ketentuan_penggunaan_jembatan_emas.txt",
       "G004__mekanisme_layanan_pengaduan_pengguna.txt",
@@ -39343,10 +39324,18 @@
       "G004__p2_uji_78616c70.txt",
       "G004__p2_uji_9c75fc3e.txt",
       "G004__p2_uji_e83310a7.txt",
+      "G004__p2_wb_20191121_faq.txt",
+      "G004__p2_wb_20191121_ketentuan_penggunaan.txt",
+      "G004__p2_wb_20191121_peminjaman.txt",
+      "G004__p2_wb_20191121_pendanaan.txt",
+      "G004__p2_wb_20200924_portofolio.txt",
+      "G004__p2_wb_20220522_informasi_angsuran.txt",
       "G004__p2_wb_20220624_lk_2021.txt",
       "G004__p2_wb_20220624_lk_2021_ocr.txt",
       "G004__p2_wb_20230610_lk_2022.txt",
       "G004__p2_wb_20230610_lk_2022_ocr.txt",
+      "G004__p2_wb_20230610_tentang_kami_2.txt",
+      "G004__p2_wb_20230610_x.txt",
       "G004__privacy_policy_mobile_app.txt",
       "G004__tentang_kami_2.txt",
       "G004_pt_akur_dana_abadi.txt"
@@ -41753,9 +41742,10 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 17,
+     "berkas_arsip_diperiksa": 23,
      "daftar_berkas": [
       "G010__app_kebijakan_privasi.txt",
+      "G010__appstore_6469023933.txt",
       "G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt",
       "G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt",
       "G010__live_01.txt",
@@ -41768,6 +41758,11 @@
       "G010__live_08.txt",
       "G010__live_09.txt",
       "G010__p2_ojk_izin_urun_dana_2023.txt",
+      "G010__p2_wb_20190722_tentang_kami_2019.txt",
+      "G010__p2_wb_20200805_biaya_bunga.txt",
+      "G010__p2_wb_20200805_faq.txt",
+      "G010__p2_wb_20200805_syarat_ketentuan.txt",
+      "G010__p2_wb_20200805_tentang_kami.txt",
       "G010__p2_wb_20230924_kontak_2023.txt",
       "G010__p2_wb_20260415_tentang_kami_2026.txt",
       "G010__wb_afpi_profil_20190819.txt",
@@ -41785,9 +41780,10 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 17,
+     "berkas_arsip_diperiksa": 23,
      "daftar_berkas": [
       "G010__app_kebijakan_privasi.txt",
+      "G010__appstore_6469023933.txt",
       "G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt",
       "G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt",
       "G010__live_01.txt",
@@ -41800,6 +41796,11 @@
       "G010__live_08.txt",
       "G010__live_09.txt",
       "G010__p2_ojk_izin_urun_dana_2023.txt",
+      "G010__p2_wb_20190722_tentang_kami_2019.txt",
+      "G010__p2_wb_20200805_biaya_bunga.txt",
+      "G010__p2_wb_20200805_faq.txt",
+      "G010__p2_wb_20200805_syarat_ketentuan.txt",
+      "G010__p2_wb_20200805_tentang_kami.txt",
       "G010__p2_wb_20230924_kontak_2023.txt",
       "G010__p2_wb_20260415_tentang_kami_2026.txt",
       "G010__wb_afpi_profil_20190819.txt",
@@ -42938,6 +42939,20 @@
    "aplikasi": "Tree+",
    "situs": "www.treeplus.id",
    "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Bekerja sama dengan PT Trida Kimia Sakti dalam pengenalan produk pembiayaan Tree+ kepada petani cabai dan toko di Kabupaten Pringsewu, Kecamatan Adiluwih, Lampung (acara 4 Maret 2020 di halaman profil anggota AFPI, arsip Wayback 26 September 2021).",
+     "kutipan": "Pengenalan produk Tree+ yang bekerja sama dengan PT. Trida Kimia Sakti dalam pengenalan produk pembiayaan kepada Petani Cabe dan Toko",
+     "url": "https://web.archive.org/web/20210926133122/https://www.afpi.or.id/profilemember/Treeplus",
+     "berkas": "sumber_halaman/G014__wb_afpi_profil_20210926.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G014__wb_afpi_profil_20210926.txt",
+     "sha256_txt": "d5540af77d94ed38bf2895893587ea7023da32e9441d53f86c4ab9170c0f5f32",
+     "bukti_pdf": "bukti_pdf/G014/G014__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G014/G014__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G014/G014__wb_afpi_profil_20210926__teks.pdf"
+    },
     "keanggotaan_asosiasi": {
      "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Treeplus memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/Treeplus, arsip Wayback 26 September 2021).",
      "kutipan": "Treeplus PT Satrio Jaya Persada",
@@ -43222,7 +43237,7 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
+     "berkas_arsip_diperiksa": 14,
      "daftar_berkas": [
       "G014__about_us.txt",
       "G014__contact.txt",
@@ -43231,8 +43246,10 @@
       "G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.txt",
       "G014__p2_newall.txt",
       "G014__p2_ojk_pdf_22des2020.txt",
+      "G014__p2_wb_20190902_contact_2019.txt",
       "G014__p2_wb_20190902_faq_2019.txt",
       "G014__p2_wb_20190902_index_2019.txt",
+      "G014__p2_wb_20190902_product_2019.txt",
       "G014__privacy_policy.txt",
       "G014__wb_afpi_profil_20210926.txt",
       "G014_pt_satrio_jaya_persada.txt"
@@ -43253,7 +43270,7 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
+     "berkas_arsip_diperiksa": 14,
      "daftar_berkas": [
       "G014__about_us.txt",
       "G014__contact.txt",
@@ -43262,8 +43279,10 @@
       "G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.txt",
       "G014__p2_newall.txt",
       "G014__p2_ojk_pdf_22des2020.txt",
+      "G014__p2_wb_20190902_contact_2019.txt",
       "G014__p2_wb_20190902_faq_2019.txt",
       "G014__p2_wb_20190902_index_2019.txt",
+      "G014__p2_wb_20190902_product_2019.txt",
       "G014__privacy_policy.txt",
       "G014__wb_afpi_profil_20210926.txt",
       "G014_pt_satrio_jaya_persada.txt"
@@ -43284,7 +43303,7 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
+     "berkas_arsip_diperiksa": 14,
      "daftar_berkas": [
       "G014__about_us.txt",
       "G014__contact.txt",
@@ -43293,8 +43312,10 @@
       "G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.txt",
       "G014__p2_newall.txt",
       "G014__p2_ojk_pdf_22des2020.txt",
+      "G014__p2_wb_20190902_contact_2019.txt",
       "G014__p2_wb_20190902_faq_2019.txt",
       "G014__p2_wb_20190902_index_2019.txt",
+      "G014__p2_wb_20190902_product_2019.txt",
       "G014__privacy_policy.txt",
       "G014__wb_afpi_profil_20210926.txt",
       "G014_pt_satrio_jaya_persada.txt"
@@ -44279,7 +44300,7 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 19,
      "daftar_berkas": [
       "G017__contact_html.txt",
       "G017__faq.txt",
@@ -44287,7 +44308,15 @@
       "G017__manual_pt_gerakan_digital_akselerasi_indonesia__16.txt",
       "G017__p2_ojk_30mar2021.txt",
       "G017__p2_wb_20191208_team.txt",
+      "G017__p2_wb_20191209_borrower.txt",
+      "G017__p2_wb_20200216_lender.txt",
+      "G017__p2_wb_20200814_hubungi_kami.txt",
+      "G017__p2_wb_20200814_tanah.txt",
       "G017__p2_wb_20200814_tentang_kami.txt",
+      "G017__p2_wb_20200926_pengajuan.txt",
+      "G017__p2_wb_20201027_calculator_ao.txt",
+      "G017__p2_wb_20201125_index.txt",
+      "G017__p2_wb_20201126_pendanaan_2020.txt",
       "G017__pendanaan.txt",
       "G017__team_html.txt",
       "G017__tentang_kami.txt",
@@ -44310,7 +44339,7 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 19,
      "daftar_berkas": [
       "G017__contact_html.txt",
       "G017__faq.txt",
@@ -44318,7 +44347,15 @@
       "G017__manual_pt_gerakan_digital_akselerasi_indonesia__16.txt",
       "G017__p2_ojk_30mar2021.txt",
       "G017__p2_wb_20191208_team.txt",
+      "G017__p2_wb_20191209_borrower.txt",
+      "G017__p2_wb_20200216_lender.txt",
+      "G017__p2_wb_20200814_hubungi_kami.txt",
+      "G017__p2_wb_20200814_tanah.txt",
       "G017__p2_wb_20200814_tentang_kami.txt",
+      "G017__p2_wb_20200926_pengajuan.txt",
+      "G017__p2_wb_20201027_calculator_ao.txt",
+      "G017__p2_wb_20201125_index.txt",
+      "G017__p2_wb_20201126_pendanaan_2020.txt",
       "G017__pendanaan.txt",
       "G017__team_html.txt",
       "G017__tentang_kami.txt",
@@ -45294,7 +45331,7 @@
    "penelusuran_isian_kosong": {
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 18,
      "daftar_berkas": [
       "G020__en_about.txt",
       "G020__kontak_backup.txt",
@@ -45302,6 +45339,16 @@
       "G020__p2_media_bisnis_2021.txt",
       "G020__p2_newall_dir.txt",
       "G020__p2_ojk_batal5.txt",
+      "G020__p2_wb_20180817_berita.txt",
+      "G020__p2_wb_20180817_cicilan.txt",
+      "G020__p2_wb_20180817_kontak.txt",
+      "G020__p2_wb_20180817_legal.txt",
+      "G020__p2_wb_20180817_tentang.txt",
+      "G020__p2_wb_20180817_tk_manfaat.txt",
+      "G020__p2_wb_20190918_kegiatan.txt",
+      "G020__p2_wb_20190918_layananpengaduan.txt",
+      "G020__p2_wb_20190918_news_utamakan.txt",
+      "G020__p2_wb_20190921_alasan_pinjam.txt",
       "G020__wb_afpi_anggota_20210926.txt",
       "G020_pt_digital_tunai_kita.txt"
      ],
@@ -45323,7 +45370,7 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 18,
      "daftar_berkas": [
       "G020__en_about.txt",
       "G020__kontak_backup.txt",
@@ -45331,6 +45378,16 @@
       "G020__p2_media_bisnis_2021.txt",
       "G020__p2_newall_dir.txt",
       "G020__p2_ojk_batal5.txt",
+      "G020__p2_wb_20180817_berita.txt",
+      "G020__p2_wb_20180817_cicilan.txt",
+      "G020__p2_wb_20180817_kontak.txt",
+      "G020__p2_wb_20180817_legal.txt",
+      "G020__p2_wb_20180817_tentang.txt",
+      "G020__p2_wb_20180817_tk_manfaat.txt",
+      "G020__p2_wb_20190918_kegiatan.txt",
+      "G020__p2_wb_20190918_layananpengaduan.txt",
+      "G020__p2_wb_20190918_news_utamakan.txt",
+      "G020__p2_wb_20190921_alasan_pinjam.txt",
       "G020__wb_afpi_anggota_20210926.txt",
       "G020_pt_digital_tunai_kita.txt"
      ],
@@ -45828,12 +45885,15 @@
    "penelusuran_isian_kosong": {
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -45851,12 +45911,15 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -45873,12 +45936,15 @@
     },
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -45895,12 +45961,15 @@
     },
     "layanan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -45917,12 +45986,15 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -45940,12 +46012,15 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -45961,12 +46036,15 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -45982,12 +46060,15 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -46003,12 +46084,15 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -46024,12 +46108,15 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -46045,12 +46132,15 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "G022__manual_pt_finlink_technology_indonesia_putusan__17.txt",
       "G022__p2_cnbc_dicabut_2021.txt",
       "G022__p2_newall_status.txt",
       "G022__p2_ojk_daftar_6apr2021.txt",
+      "G022__p2_wb_20190408_beranda.txt",
+      "G022__p2_wb_20190717_kebijakan_privasi.txt",
+      "G022__p2_wb_20210227_job_ref.txt",
       "G022__privacy_policy.txt",
       "G022_pt_finlink_technology_indonesia.txt"
      ],
@@ -47060,7 +47150,7 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
+     "berkas_arsip_diperiksa": 21,
      "daftar_berkas": [
       "G025__borrow_html.txt",
       "G025__contactus_html.txt",
@@ -47072,6 +47162,14 @@
       "G025__p2_ojk_direktori_27jul2021.txt",
       "G025__p2_putusan_ma.txt",
       "G025__p2_wb_20191219_team_2019.txt",
+      "G025__p2_wb_20200208_managemoney_en.txt",
+      "G025__p2_wb_20200208_problem_en.txt",
+      "G025__p2_wb_20200813_information_id.txt",
+      "G025__p2_wb_20200813_managemoney_id.txt",
+      "G025__p2_wb_20200813_problem_id.txt",
+      "G025__p2_wb_20200930_index_id.txt",
+      "G025__p2_wb_20200930_information_en.txt",
+      "G025__p2_wb_20210423_event_id.txt",
       "G025__team_html.txt",
       "G025__wb_afpi_profil_20210926.txt",
       "G025_pt_jayindo_fintek_pratama.txt"
@@ -47099,7 +47197,7 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
+     "berkas_arsip_diperiksa": 21,
      "daftar_berkas": [
       "G025__borrow_html.txt",
       "G025__contactus_html.txt",
@@ -47111,6 +47209,14 @@
       "G025__p2_ojk_direktori_27jul2021.txt",
       "G025__p2_putusan_ma.txt",
       "G025__p2_wb_20191219_team_2019.txt",
+      "G025__p2_wb_20200208_managemoney_en.txt",
+      "G025__p2_wb_20200208_problem_en.txt",
+      "G025__p2_wb_20200813_information_id.txt",
+      "G025__p2_wb_20200813_managemoney_id.txt",
+      "G025__p2_wb_20200813_problem_id.txt",
+      "G025__p2_wb_20200930_index_id.txt",
+      "G025__p2_wb_20200930_information_en.txt",
+      "G025__p2_wb_20210423_event_id.txt",
       "G025__team_html.txt",
       "G025__wb_afpi_profil_20210926.txt",
       "G025_pt_jayindo_fintek_pratama.txt"
@@ -47132,7 +47238,7 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
+     "berkas_arsip_diperiksa": 21,
      "daftar_berkas": [
       "G025__borrow_html.txt",
       "G025__contactus_html.txt",
@@ -47144,6 +47250,14 @@
       "G025__p2_ojk_direktori_27jul2021.txt",
       "G025__p2_putusan_ma.txt",
       "G025__p2_wb_20191219_team_2019.txt",
+      "G025__p2_wb_20200208_managemoney_en.txt",
+      "G025__p2_wb_20200208_problem_en.txt",
+      "G025__p2_wb_20200813_information_id.txt",
+      "G025__p2_wb_20200813_managemoney_id.txt",
+      "G025__p2_wb_20200813_problem_id.txt",
+      "G025__p2_wb_20200930_index_id.txt",
+      "G025__p2_wb_20200930_information_en.txt",
+      "G025__p2_wb_20210423_event_id.txt",
       "G025__team_html.txt",
       "G025__wb_afpi_profil_20210926.txt",
       "G025_pt_jayindo_fintek_pratama.txt"
@@ -47168,7 +47282,7 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
+     "berkas_arsip_diperiksa": 21,
      "daftar_berkas": [
       "G025__borrow_html.txt",
       "G025__contactus_html.txt",
@@ -47180,6 +47294,14 @@
       "G025__p2_ojk_direktori_27jul2021.txt",
       "G025__p2_putusan_ma.txt",
       "G025__p2_wb_20191219_team_2019.txt",
+      "G025__p2_wb_20200208_managemoney_en.txt",
+      "G025__p2_wb_20200208_problem_en.txt",
+      "G025__p2_wb_20200813_information_id.txt",
+      "G025__p2_wb_20200813_managemoney_id.txt",
+      "G025__p2_wb_20200813_problem_id.txt",
+      "G025__p2_wb_20200930_index_id.txt",
+      "G025__p2_wb_20200930_information_en.txt",
+      "G025__p2_wb_20210423_event_id.txt",
       "G025__team_html.txt",
       "G025__wb_afpi_profil_20210926.txt",
       "G025_pt_jayindo_fintek_pratama.txt"
@@ -47208,6 +47330,90 @@
    "aplikasi": "pinjamindo",
    "situs": "https//www.pinjamindo.co.id",
    "fakta": {
+    "segmen": {
+     "isi": "Pinjaman tunai daring tanpa jaminan untuk individu yang membutuhkan dana mendesak (aplikasi Modal Nasional dengan penjual PT. Serba Digital Teknologi di App Store, versi 1.0 dirilis 14 Juli 2021 menurut riwayat versi di halaman itu; deskripsi saat diakses 26 Desember 2026, sesudah entitas tidak lagi tercantum di daftar OJK).",
+     "kutipan": "ModalNasional adalah aplikasi pinjaman online yang disetujui secara instan, dikreditkan secara instan, dan menyediakan solusi pinjaman yang aman untuk membantu memenuhi kebutuhan dana mendesak Anda.",
+     "url": "https://apps.apple.com/id/app/id1576288375",
+     "berkas": "sumber_halaman/G026__appstore_1576288375.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/G026__appstore_1576288375.txt",
+     "sha256_txt": "39e2aa2d2f7d69ec7c418dde0a15700c90ae3714bf744ef01cd25adf9ed573df",
+     "bukti_pdf": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G026/G026__appstore_1576288375__teks.pdf"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Peminjam berusia 21 tahun ke atas yang memiliki penghasilan tetap (aplikasi Modal Nasional dengan penjual PT. Serba Digital Teknologi di App Store, versi 1.0 dirilis 14 Juli 2021 menurut riwayat versi di halaman itu; deskripsi saat diakses 26 Desember 2026, sesudah entitas tidak lagi tercantum di daftar OJK).",
+     "kutipan": "Persyaratan pengajuan pinjaman: Untuk Usia : 21 Tahun Keatas Memiliki penghasilan tetap",
+     "url": "https://apps.apple.com/id/app/id1576288375",
+     "berkas": "sumber_halaman/G026__appstore_1576288375.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/G026__appstore_1576288375.txt",
+     "sha256_txt": "39e2aa2d2f7d69ec7c418dde0a15700c90ae3714bf744ef01cd25adf9ed573df",
+     "bukti_pdf": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G026/G026__appstore_1576288375__teks.pdf"
+    },
+    "pendapatan": {
+     "isi": "Bunga pinjaman dengan APR maksimum 21,9%; biaya layanan awal 0 (aplikasi Modal Nasional dengan penjual PT. Serba Digital Teknologi di App Store, versi 1.0 dirilis 14 Juli 2021 menurut riwayat versi di halaman itu; deskripsi saat diakses 26 Desember 2026, sesudah entitas tidak lagi tercantum di daftar OJK).",
+     "kutipan": "2.Biaya layanan awal :0 ... 4.Suku bunga pinjaman ：maximum APR 21.9%",
+     "url": "https://apps.apple.com/id/app/id1576288375",
+     "berkas": "sumber_halaman/G026__appstore_1576288375.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/G026__appstore_1576288375.txt",
+     "sha256_txt": "39e2aa2d2f7d69ec7c418dde0a15700c90ae3714bf744ef01cd25adf9ed573df",
+     "bukti_pdf": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G026/G026__appstore_1576288375__teks.pdf"
+    },
+    "biaya": {
+     "isi": "Contoh di halaman aplikasi: pinjaman Rp1.000.000 tenor 120 hari, total bunga Rp72.000 (0,06% per hari), cicilan Rp268.000 per bulan, total dibayar Rp1.072.000 (aplikasi Modal Nasional dengan penjual PT. Serba Digital Teknologi di App Store, versi 1.0 dirilis 14 Juli 2021 menurut riwayat versi di halaman itu; deskripsi saat diakses 26 Desember 2026, sesudah entitas tidak lagi tercantum di daftar OJK).",
+     "kutipan": "total bunga yang harus dibayar adalah:Rp1,000,000*0.06%*120=Rp72,000, ... Jadi setiap bulan perlu bayar:Rp1,000,000/4+Rp18,000=Rp268,000, ... maka pada tanggal jatuh tempo jumlah total yang harus dibayar adalah Rp1,000,000+(Rp1,000,000*0.06%*120)=Rp1,072,000",
+     "url": "https://apps.apple.com/id/app/id1576288375",
+     "berkas": "sumber_halaman/G026__appstore_1576288375.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/G026__appstore_1576288375.txt",
+     "sha256_txt": "39e2aa2d2f7d69ec7c418dde0a15700c90ae3714bf744ef01cd25adf9ed573df",
+     "bukti_pdf": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G026/G026__appstore_1576288375__teks.pdf"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Pinjaman Rp500.000 sampai Rp20.000.000 dengan jangka waktu 91-120 hari (aplikasi Modal Nasional dengan penjual PT. Serba Digital Teknologi di App Store, versi 1.0 dirilis 14 Juli 2021 menurut riwayat versi di halaman itu; deskripsi saat diakses 26 Desember 2026, sesudah entitas tidak lagi tercantum di daftar OJK).",
+     "kutipan": "1.Dana dari Rp 500,000 - Rp 20,000,000 ... 3.Batas waktu 91-120 hari",
+     "url": "https://apps.apple.com/id/app/id1576288375",
+     "berkas": "sumber_halaman/G026__appstore_1576288375.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/G026__appstore_1576288375.txt",
+     "sha256_txt": "39e2aa2d2f7d69ec7c418dde0a15700c90ae3714bf744ef01cd25adf9ed573df",
+     "bukti_pdf": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G026/G026__appstore_1576288375__teks.pdf"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Kanal pembayaran tagihan: transfer bank (BCA, BNI) dan minimarket (Alfamart, Indomaret); halaman tidak menyebutnya mitra resmi (aplikasi Modal Nasional dengan penjual PT. Serba Digital Teknologi di App Store, versi 1.0 dirilis 14 Juli 2021 menurut riwayat versi di halaman itu; deskripsi saat diakses 26 Desember 2026, sesudah entitas tidak lagi tercantum di daftar OJK).",
+     "kutipan": "metode yang pertama adalah transfer bank, seperti Bank BCA atau Bank BNI, dan metode yang kedua dapat dibayar melalui minimarket, seperti di Alfamart atau Indomaret",
+     "url": "https://apps.apple.com/id/app/id1576288375",
+     "berkas": "sumber_halaman/G026__appstore_1576288375.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/G026__appstore_1576288375.txt",
+     "sha256_txt": "39e2aa2d2f7d69ec7c418dde0a15700c90ae3714bf744ef01cd25adf9ed573df",
+     "bukti_pdf": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G026/G026__appstore_1576288375.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G026/G026__appstore_1576288375__teks.pdf"
+    },
     "layanan": {
      "isi": "Menu situs Pinjamindo (arsip beranda 14 Agustus 2020) mencantumkan produk Pinjaman Usaha.",
      "kutipan": "Produk Pinjaman Usaha",
@@ -47401,62 +47607,16 @@
     }
    },
    "masih_kosong": [
-    "segmen",
-    "calon_pelanggan_awal",
     "wilayah",
-    "pendapatan",
-    "biaya",
-    "tenor_dan_plafon",
     "rencana_gagal_bayar",
     "rencana_sdm"
    ],
    "penelusuran_isian_kosong": {
-    "segmen": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "G026__p2_newall.txt",
-      "G026__tambahan_1.txt",
-      "G026_pt_serba_digital_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G026__r3_hal_1.txt",
-      "G026__r3_hal_2.txt",
-      "G026__tambahan_1.txt",
-      "G026_pt_serba_digital_teknologi.txt",
-      "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk segmen)",
-      "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini",
-      "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
-      "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
-     ]
-    },
-    "calon_pelanggan_awal": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "G026__p2_newall.txt",
-      "G026__tambahan_1.txt",
-      "G026_pt_serba_digital_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G026__r3_hal_1.txt",
-      "G026__r3_hal_2.txt",
-      "G026__tambahan_1.txt",
-      "G026_pt_serba_digital_teknologi.txt",
-      "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk calon_pelanggan_awal)",
-      "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini",
-      "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
-      "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
-     ]
-    },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "G026__appstore_1576288375.txt",
       "G026__p2_newall.txt",
       "G026__tambahan_1.txt",
       "G026_pt_serba_digital_teknologi.txt"
@@ -47475,76 +47635,11 @@
       "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
      ]
     },
-    "pendapatan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "G026__p2_newall.txt",
-      "G026__tambahan_1.txt",
-      "G026_pt_serba_digital_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G026__r3_hal_1.txt",
-      "G026__r3_hal_2.txt",
-      "G026__tambahan_1.txt",
-      "G026_pt_serba_digital_teknologi.txt",
-      "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk pendapatan)",
-      "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini",
-      "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
-      "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
-     ]
-    },
-    "biaya": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "G026__p2_newall.txt",
-      "G026__tambahan_1.txt",
-      "G026_pt_serba_digital_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G026__p2_newall.txt (tidak ada biaya)",
-      "G026__r3_hal_1.txt",
-      "G026__r3_hal_2.txt",
-      "G026__tambahan_1.txt",
-      "G026__tambahan_1.txt (arsip 2020, hanya beranda tanpa angka biaya)",
-      "G026_pt_serba_digital_teknologi.txt",
-      "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk biaya)",
-      "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini",
-      "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
-      "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
-     ]
-    },
-    "tenor_dan_plafon": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "G026__p2_newall.txt",
-      "G026__tambahan_1.txt",
-      "G026_pt_serba_digital_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G026__r3_hal_1.txt",
-      "G026__r3_hal_2.txt",
-      "G026__tambahan_1.txt",
-      "G026__tambahan_1.txt (tidak ada tenor)",
-      "G026_pt_serba_digital_teknologi.txt",
-      "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk tenor_dan_plafon)",
-      "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini",
-      "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
-      "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
-     ]
-    },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "G026__appstore_1576288375.txt",
       "G026__p2_newall.txt",
       "G026__tambahan_1.txt",
       "G026_pt_serba_digital_teknologi.txt"
@@ -47565,8 +47660,9 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "G026__appstore_1576288375.txt",
       "G026__p2_newall.txt",
       "G026__tambahan_1.txt",
       "G026_pt_serba_digital_teknologi.txt"
@@ -48481,7 +48577,7 @@
    "penelusuran_isian_kosong": {
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "G029__p2_alamat_perusahaan.txt",
       "G029__p2_bareksa_ojk.txt",
@@ -48489,6 +48585,8 @@
       "G029__p2_jobindo.txt",
       "G029__p2_kontan_154.txt",
       "G029__p2_newall_investdana.txt",
+      "G029__p2_wb_20201128_blog_lending.txt",
+      "G029__p2_wb_20201128_risiko_p2p.txt",
       "G029__tambahan_1.txt",
       "G029_pt_investdana_fintek_nusantara.txt"
      ],
@@ -48503,7 +48601,7 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "G029__p2_alamat_perusahaan.txt",
       "G029__p2_bareksa_ojk.txt",
@@ -48511,6 +48609,8 @@
       "G029__p2_jobindo.txt",
       "G029__p2_kontan_154.txt",
       "G029__p2_newall_investdana.txt",
+      "G029__p2_wb_20201128_blog_lending.txt",
+      "G029__p2_wb_20201128_risiko_p2p.txt",
       "G029__tambahan_1.txt",
       "G029_pt_investdana_fintek_nusantara.txt"
      ],
@@ -48524,7 +48624,7 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "G029__p2_alamat_perusahaan.txt",
       "G029__p2_bareksa_ojk.txt",
@@ -48532,6 +48632,8 @@
       "G029__p2_jobindo.txt",
       "G029__p2_kontan_154.txt",
       "G029__p2_newall_investdana.txt",
+      "G029__p2_wb_20201128_blog_lending.txt",
+      "G029__p2_wb_20201128_risiko_p2p.txt",
       "G029__tambahan_1.txt",
       "G029_pt_investdana_fintek_nusantara.txt"
      ],
@@ -48545,7 +48647,7 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "G029__p2_alamat_perusahaan.txt",
       "G029__p2_bareksa_ojk.txt",
@@ -48553,6 +48655,8 @@
       "G029__p2_jobindo.txt",
       "G029__p2_kontan_154.txt",
       "G029__p2_newall_investdana.txt",
+      "G029__p2_wb_20201128_blog_lending.txt",
+      "G029__p2_wb_20201128_risiko_p2p.txt",
       "G029__tambahan_1.txt",
       "G029_pt_investdana_fintek_nusantara.txt"
      ],
@@ -48566,7 +48670,7 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "G029__p2_alamat_perusahaan.txt",
       "G029__p2_bareksa_ojk.txt",
@@ -48574,6 +48678,8 @@
       "G029__p2_jobindo.txt",
       "G029__p2_kontan_154.txt",
       "G029__p2_newall_investdana.txt",
+      "G029__p2_wb_20201128_blog_lending.txt",
+      "G029__p2_wb_20201128_risiko_p2p.txt",
       "G029__tambahan_1.txt",
       "G029_pt_investdana_fintek_nusantara.txt"
      ],
@@ -48586,7 +48692,7 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "G029__p2_alamat_perusahaan.txt",
       "G029__p2_bareksa_ojk.txt",
@@ -48594,6 +48700,8 @@
       "G029__p2_jobindo.txt",
       "G029__p2_kontan_154.txt",
       "G029__p2_newall_investdana.txt",
+      "G029__p2_wb_20201128_blog_lending.txt",
+      "G029__p2_wb_20201128_risiko_p2p.txt",
       "G029__tambahan_1.txt",
       "G029_pt_investdana_fintek_nusantara.txt"
      ],
@@ -48606,7 +48714,7 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "G029__p2_alamat_perusahaan.txt",
       "G029__p2_bareksa_ojk.txt",
@@ -48614,6 +48722,8 @@
       "G029__p2_jobindo.txt",
       "G029__p2_kontan_154.txt",
       "G029__p2_newall_investdana.txt",
+      "G029__p2_wb_20201128_blog_lending.txt",
+      "G029__p2_wb_20201128_risiko_p2p.txt",
       "G029__tambahan_1.txt",
       "G029_pt_investdana_fintek_nusantara.txt"
      ],
@@ -48626,7 +48736,7 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "G029__p2_alamat_perusahaan.txt",
       "G029__p2_bareksa_ojk.txt",
@@ -48634,6 +48744,8 @@
       "G029__p2_jobindo.txt",
       "G029__p2_kontan_154.txt",
       "G029__p2_newall_investdana.txt",
+      "G029__p2_wb_20201128_blog_lending.txt",
+      "G029__p2_wb_20201128_risiko_p2p.txt",
       "G029__tambahan_1.txt",
       "G029_pt_investdana_fintek_nusantara.txt"
      ],

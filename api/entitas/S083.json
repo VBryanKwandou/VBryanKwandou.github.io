@@ -6,6 +6,17 @@
  "aplikasi": "KreditOK",
  "situs": "kreditok.id",
  "fakta": {
+  "mitra_kerja_sama": {
+   "isi": "Sebagai perantara, bekerja sama dengan lembaga keuangan tepercaya dan berkualitas (nama lembaga tidak disebut) (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Sebagai perantara profesional, kami bekerja sama dengan lembaga keuangan tepercaya dan berkualitas untuk membantu Anda menemukan produk pinjaman yang sesuai kebutuhan.",
+   "url": "https://apps.apple.com/id/app/id6755520214",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__appstore_6755520214.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__appstore_6755520214.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__appstore_6755520214__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek DoeKu tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
    "kutipan": "DoeKu PT Doeku Peduli Indonesia",
@@ -271,6 +282,7 @@
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S083_pt_doeku_peduli_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S083__faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S083_pt_doeku_peduli_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__appstore_6755520214.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_02.txt",
@@ -283,6 +295,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__p2_laporan_keuangan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__p2_laporan_keuangan_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__wb_afpi_anggota_20210926.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__appstore_6755520214.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__appstore_6755520214__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__faq.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__faq__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_01.pdf",
@@ -321,6 +335,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S083_live_06.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S083_pt_doeku_peduli_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S083__faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S083/S083__appstore_6755520214.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S083/S083__appstore_6755520214_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S083/S083__p2_laporan_keuangan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S083/S083__p2_laporan_keuangan_2.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S083/S083__wb_afpi_anggota_20210926.html"

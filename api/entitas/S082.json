@@ -6,6 +6,28 @@
  "aplikasi": "Pinjamyuk",
  "situs": "https://www.pinjamyuk.co.id/",
  "fakta": {
+  "pendapatan": {
+   "isi": "Bunga pinjaman dengan APR maksimal 14% per tahun, dikenakan sebagai biaya layanan harian 0,0388% (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Suku Bunga Pinjaman (Maksimal APR): 14%/tahun ... Biaya Layanan Harian: 0,0388% (14% / 365 hari)",
+   "url": "https://apps.apple.com/id/app/id1350403324",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__appstore_1350403324.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__appstore_1350403324.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__appstore_1350403324__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Kanal pembayaran: ATM, mobile/internet banking, Alfamart, BCA, BNI, BRI, Mandiri, Permata, Danamon; halaman tidak menyebutnya mitra resmi (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Anda dapat membayar melalui ATM, Mobile Banking, Internet Banking dan Alfamart, BCA, BNI, BRI, BNI, Mandiri, Permata, Danamon",
+   "url": "https://apps.apple.com/id/app/id1350403324",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__appstore_1350403324.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__appstore_1350403324.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__appstore_1350403324__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Pinjam Yuk (arsip/ snapshot, bagian Pengurus): Komisaris Agung Hari Pamuji; Direktur Utama Leonard Timothy; Direktur Ao Liu. Tanggal data tidak tertulis.",
    "kutipan": "Agung Hari Pamuji Komisaris ... Leonard Timothy Direktur Utama",
@@ -263,9 +285,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S082_pt_kuaikuai_tech_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__index_privacypolicy.txt",
@@ -274,6 +294,7 @@
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__productive_loan.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__tentang_kami.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S082_pt_kuaikuai_tech_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__appstore_1350403324.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__index_privacypolicy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__laporanpublikasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__live_01.txt",
@@ -285,6 +306,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__pinjamringan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__productive_loan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S082__tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__appstore_1350403324.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__appstore_1350403324__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__index_privacypolicy.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__index_privacypolicy__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S082/S082__laporanpublikasi.pdf",
@@ -321,6 +344,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__laporanpublikasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__pinjamringan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__productive_loan.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__tentang_kami.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S082__tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S082/S082__appstore_1350403324.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S082/S082__appstore_1350403324_itunes_api.json"
  ]
 }

@@ -6,6 +6,17 @@
  "aplikasi": "AdaKami",
  "situs": "https://www.adakami.id/",
  "fakta": {
+  "mitra_kerja_sama": {
+   "isi": "Bank mitra AdaKami: Mandiri, BCA, BNI, CIMB, BTN, Panin, Permata, Maybank, Danamon, BRI (listing App Store saat diakses 26 Desember 2026, bukan keadaan awal).",
+   "kutipan": "Bank mitra AdaKami; MANDIRI, BCA, BNI, CIMB, BTN, PANIN, PERMATA MAYBANK, DANAMON, BRI",
+   "url": "https://apps.apple.com/id/app/id1462715669",
+   "jenis_sumber": "toko_aplikasi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__appstore_1462715669.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__appstore_1462715669.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__appstore_1462715669__teks.pdf"
+   ]
+  },
   "tahun_berdiri": {
    "isi": "2018 (tanggal pendirian perusahaan 2018-06-05 menurut basis data anggota AFPI untuk PT Pembiayaan Digital Indonesia, arsip Wayback 7 November 2023).",
    "kutipan": "\"company_establishment_date\": \"2018-06-05\"",
@@ -322,6 +333,7 @@
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_membuat_skck_dan_cara_membuatnya_apaka.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_yuk_turunkan_risiko_investasi_dengan_trik_ber.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S064_pt_pembiayaan_digital_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__appstore_1462715669.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_pinjaman_produktif_konsumtif.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.txt",
@@ -344,6 +356,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_pemegang_saham_p11.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_tkb90_antara_p11.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__wb_afpi_anggota_json_20231107.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__appstore_1462715669.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__appstore_1462715669__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif.pdf",
@@ -395,6 +409,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_dan_langkah_langkah_ajukan_pinjaman_ua.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_syarat_membuat_skck_dan_cara_membuatnya_apaka.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S064__blog_yuk_turunkan_risiko_investasi_dengan_trik_ber.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__appstore_1462715669.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__appstore_1462715669_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_3.pdf",
