@@ -6,6 +6,17 @@
  "aplikasi": "Sanders One Stop Solution",
  "situs": "http://sanders.co.id",
  "fakta": {
+  "pendapatan": {
+   "isi": "Halaman produk Invoice Financing situs resmi Sanders (diakses 19 Desember 2026, keadaan saat diakses): penyelenggara memotong komisi borrower/disbursement fee 0.6% saat pencairan (contoh Rp 2.400.000 untuk pinjaman Rp 400.000.000) dan mengurangkan biaya layanan platform dari sisa dana cadangan 20% sebelum dikembalikan; contoh bunga jasa layanan 18%/Th untuk 60 hari.",
+   "kutipan": "POTONGAN PENCAIRAN Komisi Borrower / Disb. Fee (0.6%) Rp 2.400.000 ... Bunga Jasa Layanan (18%/Th, 60 Hari) Rp 12.000.000 ... Sanders mencairkan sisa dana cadangan 20% ke rekening Anda setelah dikurangi biaya layanan platform yang transparan",
+   "url": "https://sanders.co.id/id/produk/invoice-financing",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S033__live_06.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_06.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S033/S033__live_06__teks.pdf"
+   ]
+  },
   "kinerja_penyaluran": {
    "isi": "Total penyaluran PT Satustop Finansial Solusi (Sanders) sejak didirikan tahun 2017: Rp 2.7T+ (halaman tentang kami, tanpa tanggal posisi tertulis)",
    "kutipan": "TOTAL PENYALURAN Rp 2.7T+ ... Sejak didirikan tahun 2017",
@@ -292,9 +303,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S033_pt_satustop_finansial_solusi.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S033__en_produk_layanan.txt",

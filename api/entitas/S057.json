@@ -17,6 +17,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__appstore_1486755731__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"Solusi-ku\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 51-200 karyawan; 21 karyawan tercantum di LinkedIn.",
+   "kutipan": "Lihat seluruh 21 karyawan ... Ukuran perusahaan 51-200 karyawan",
+   "url": "https://id.linkedin.com/company/solusi-ku",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S057__linkedin_solusiku.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__linkedin_solusiku.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__linkedin_solusiku__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Tahun pendirian 2019 menurut halaman perusahaan LinkedIn \"Solusi-ku\" (diisi sendiri oleh perusahaan; diakses 26 Desember 2026).",
+   "kutipan": "Tahun Pendirian 2019",
+   "url": "https://id.linkedin.com/company/solusi-ku",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S057__linkedin_solusiku.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__linkedin_solusiku.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__linkedin_solusiku__teks.pdf"
+   ]
+  },
   "biaya": {
    "isi": "Menurut dokumen RIPLAY (solusi-ku.id): bunga pinjaman maksimal 0,3% per hari dan tidak ada pemotongan biaya di muka.",
    "kutipan": "Bunga Pinjaman relatif rendah dengan bunga maksimal 0.3% perhari ... Tidak ada pemotongan biaya didepan",
@@ -225,18 +247,19 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S057_pt_anugerah_digital_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S057_pt_anugerah_digital_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S057__appstore_1486755731.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S057__linkedin_solusiku.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S057__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S057__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S057__live_pdf_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__appstore_1486755731.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__appstore_1486755731__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__linkedin_solusiku.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__linkedin_solusiku__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S057/S057__live_02.pdf",
@@ -253,6 +276,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S057_live_02.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S057_pt_anugerah_digital_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S057/S057__appstore_1486755731.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S057/S057__appstore_1486755731_itunes_api.json"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S057/S057__appstore_1486755731_itunes_api.json",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S057/S057__linkedin_solusiku.html"
  ]
 }

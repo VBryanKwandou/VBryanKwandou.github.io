@@ -6,6 +6,17 @@
  "aplikasi": "danabijak",
  "situs": "danabijak.com",
  "fakta": {
+  "biaya": {
+   "isi": "RIPLAY situs resmi DanaBijak (diakses 19 Desember 2026, keadaan saat diakses): Single Payment Loan berjangka waktu 30 hari, pinjaman pokok Rp. 500.000 sampai Rp. 6.000.000, biaya dan bunga hingga 0.3% per hari dari pinjaman pokok yang dipotong saat pencairan, denda keterlambatan hingga 0.2% per hari. Simulasi: pinjaman Rp. 1.000.000 selama 30 hari dikenai bunga dan biaya Rp. 90.000 sehingga peminjam menerima Rp. 910.000.",
+   "kutipan": "Jangka Waktu: 30 hari Jumlah Pinjaman Pokok yang diberikan: minimal Rp. 500.000,- (lima ratus ribu rupiah) sampai Rp. 6.000.000,- (enam juta Rupiah). Biaya dan Bunga: hingga 0.3% per hari dari pinjaman pokok Jumlah yang diberikan oleh Peminjam adalah: Pinjaman Pokok dikurangi Biaya dan Bunga Denda Keterlambatan (berlaku setelah tanggal jatuh tempo): hingga 0.2% per hari Simulasi Contoh: Jumlah Pinjaman Pokok Rp. 1.000.000,- Jangka waktu Pinjaman 30 Hari Bunga dan Biaya (0.3% per hari dari pinjaman pokok) Rp. 90.000,- Jumlah yang diterima Peminjam Rp. 910.000,-",
+   "url": "https://daftar.danabijak.com/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S087__live_08.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S087/S087__live_08.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S087/S087__live_08__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Laporan keuangan 31 Desember 2025 (Catatan 1.2, sesuai Akta No. 22 tanggal 10 Oktober 2025): Komisaris Andar Perdana Widiastono; Direktur Utama Markus Prommik; Direktur Kemal Fadhil Armansyah.",
    "kutipan": "Komisaris : Andar Perdana Widiastono ... Direktur Utama : Markus Prommik ... Direktur : Kemal Fadhil Armansyah",
@@ -316,9 +327,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "biaya"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S087_pt_digital_micro_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S087__tambahan_1.txt",

@@ -6,6 +6,17 @@
  "aplikasi": "Mekar",
  "situs": "https://mekar.id",
  "fakta": {
+  "biaya": {
+   "isi": "Halaman peminjam situs resmi Mekar (diakses 19 Desember 2026, keadaan saat diakses): pinjaman koperasi dengan suku bunga mulai dari 1,5% flat per bulan dan tenor hingga 60 bulan.",
+   "kutipan": "Pinjaman koperasi kami menawarkan keuntungan sebagai berikut Persyaratan kredit yang lebih sederhana Proses persetujuan kredit tanpa ribet Suku bunga mulai dari 1,5% flat per bulan Dukungan pelanggan 24/7 Rentang tenor pinjaman bervariasi hingga 60 bulan",
+   "url": "https://mekar.id/microlending/borrower/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__live_03__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Mekar tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021) dengan nama perusahaan \"PT Mekar Investama Sampoerna\" sebagaimana tertulis di daftar tersebut.",
    "kutipan": "Mekar PT Mekar Investama Sampoerna",
@@ -298,9 +309,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "biaya"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S069_pt_mekar_investamateknologi.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S069__en_microlending_help_center_about_loans_lending_pa.txt",

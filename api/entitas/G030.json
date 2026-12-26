@@ -6,6 +6,28 @@
  "aplikasi": "Pinjam Disini",
  "situs": "www.pinjamdisini.com",
  "fakta": {
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"Pinjam Disini\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 51-200 karyawan. Jumlah karyawan tidak ditampilkan; halaman memuat situs web pinjamdisini.com, sesuai aplikasi Pinjam Disini. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Website https://www.pinjamdisini.com/ ... Ukuran perusahaan 51-200 karyawan",
+   "url": "https://id.linkedin.com/company/pinjamdisini",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G030__linkedin_pinjamdisini.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G030/G030__linkedin_pinjamdisini.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G030/G030__linkedin_pinjamdisini__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Tahun pendirian 2019 menurut halaman perusahaan LinkedIn \"Pinjam Disini\" (diisi sendiri oleh perusahaan; diakses 26 Desember 2026).",
+   "kutipan": "Tahun Pendirian 2019",
+   "url": "https://id.linkedin.com/company/pinjamdisini",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G030__linkedin_pinjamdisini.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G030/G030__linkedin_pinjamdisini.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G030/G030__linkedin_pinjamdisini__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "Platform untuk memberi pinjaman bagi usaha kecil dan mikro secara profesional, dengan pinjaman sederhana dan cepat.",
    "kutipan": "Pinjam Disini adalah platform untuk memberi pinjaman untuk usaha kecil dan mikro secara profesional.",
@@ -184,17 +206,19 @@
  "masih_kosong": [
   "wilayah",
   "pendapatan",
-  "biaya",
-  "rencana_sdm"
+  "biaya"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G030_pt_pendanaan_gotong_royong.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G030__tentang.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G030_pt_pendanaan_gotong_royong.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G030__linkedin_pinjamdisini.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G030__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G030__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G030__manual_pt_pendanaan_gotong_royong_putusan_paili_18.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G030__tentang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G030/G030__linkedin_pinjamdisini.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G030/G030__linkedin_pinjamdisini__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G030/G030__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G030/G030__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G030/G030__live_02.pdf",
@@ -209,6 +233,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G030_live_02.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G030_pt_pendanaan_gotong_royong.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G030__tentang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G030/G030__linkedin_pinjamdisini.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G030/G030__manual_pt_pendanaan_gotong_royong_putusan_paili_18.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/G030__manual_pt_pendanaan_gotong_royong_putusan_paili_18.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/G030__manual_pt_pendanaan_gotong_royong_putusan_paili_18.pdf"

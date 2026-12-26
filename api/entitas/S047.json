@@ -6,6 +6,28 @@
  "aplikasi": "Tokomodal",
  "situs": "https://www.tokomodal.co.id/",
  "fakta": {
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"Tokomodal (PT Toko Modal Mitra Usaha)\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 57 karyawan tercantum di LinkedIn.",
+   "kutipan": "Lihat seluruh 57 karyawan ... Ukuran perusahaan 11-50 karyawan",
+   "url": "https://id.linkedin.com/company/tokomodal",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__linkedin_tokomodal.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__linkedin_tokomodal.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__linkedin_tokomodal__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Berita Bisnis.com 19 September 2019, saat Tokomodal memperoleh izin OJK: menurut perusahaan, bunga bagi pemilik warung (OBA) sebesar 0,5% per minggu; selama promosi bunganya 0% bila dibayar di bawah 7 hari, dan tidak ada biaya administrasi.",
+   "kutipan": "bunga yang diberikan adalah sebesar 0,5% per minggu ... Selama promosi, jika mereka bisa bayar di bawah 7 hari, bunganya 0%. Mereka juga tidak dikenakan biaya administrasi",
+   "url": "https://finansial.bisnis.com/read/20190919/89/1150216/fintech-lending-tokomodal-kantongi-izin-ojk",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_izin_2019.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_izin_2019.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_izin_2019__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek tokomodal tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
    "kutipan": "tokomodal PT TOKO MODAL MITRA USAHA",
@@ -349,9 +371,7 @@
   }
  },
  "masih_kosong": [
-  "pendapatan",
-  "biaya",
-  "rencana_sdm"
+  "pendapatan"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S047_pt_toko_modal_mitra_usaha.txt",
@@ -362,6 +382,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__cms_aboutusaction_sitemap_action.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__cms_contactusaction_add_action.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__cms_lenderregistrationaction_add_action.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__linkedin_tokomodal.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_direktori_lpbbti_jun2026.txt",
@@ -373,6 +394,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_contactusaction_add_action__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_lenderregistrationaction_add_action.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_lenderregistrationaction_add_action__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__linkedin_tokomodal.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__linkedin_tokomodal__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf",
@@ -390,6 +413,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S047__cms_aboutusaction_sitemap_action.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S047__cms_contactusaction_add_action.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S047__cms_lenderregistrationaction_add_action.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S047/S047__linkedin_tokomodal.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S047/S047__p2_direktori_lpbbti_jun2026.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S047/S047__p2_izin_2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S047/S047__wb_afpi_anggota_20211016.html"

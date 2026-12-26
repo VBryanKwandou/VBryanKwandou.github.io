@@ -17,6 +17,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__appstore_1462611352__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"Duha Syariah\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 51-200 karyawan; 13 karyawan tercantum di LinkedIn.",
+   "kutipan": "Lihat seluruh 13 karyawan ... Ukuran perusahaan 51-200 karyawan",
+   "url": "https://id.linkedin.com/company/duhasyariah",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S004__linkedin_duhasyariah.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__linkedin_duhasyariah.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__linkedin_duhasyariah__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Duha Syariah tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021) dengan nama perusahaan \"Duha Syariah\" sebagaimana tertulis di daftar tersebut.",
    "kutipan": "Duha Syariah Duha Syariah",
@@ -252,9 +263,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S004_pt_duha_madani_syariah.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S004__kebijakan_privasi.txt",
@@ -264,6 +273,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S004_pt_duha_madani_syariah.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S004__appstore_1462611352.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S004__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S004__linkedin_duhasyariah.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S004__margin_biaya.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S004__p2_uji_e999fd67.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S004__p2_wb_20181220_tentang_kami_2018.txt",
@@ -277,6 +287,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__appstore_1462611352__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__kebijakan_privasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__kebijakan_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__linkedin_duhasyariah.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__linkedin_duhasyariah__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__margin_biaya.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__margin_biaya__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__p2_uji_e999fd67.pdf",
@@ -301,6 +313,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S004__syarat_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__appstore_1462611352.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__appstore_1462611352_itunes_api.json",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__linkedin_duhasyariah.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__p2_uji_e999fd67.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__p2_wb_20181220_tentang_kami_2018.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S004/S004__p2_wb_20181222_faq_2018.html",

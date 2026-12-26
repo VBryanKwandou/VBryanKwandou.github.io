@@ -17,6 +17,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__wb_afpi_profil_20210926__teks.pdf"
    ]
   },
+  "tenor_dan_plafon": {
+   "isi": "Jumlah pinjaman Rp 5,000,000~ Rp 10,000,000 dengan jangka waktu pinjaman 120 hari (arsip Wayback 2 September 2019, halaman produk Tree+).",
+   "kutipan": "Jumlah Pinjaman Rp 5,000,000~ Rp 10,000,000 Jangka waktu pinjaman 120 Hari",
+   "url": "https://web.archive.org/web/20190902183849/http://www.treeplus.id:80/product.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G014__p2_wb_20190902_product_2019.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__p2_wb_20190902_product_2019.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__p2_wb_20190902_product_2019__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Treeplus memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/Treeplus, arsip Wayback 26 September 2021).",
    "kutipan": "Treeplus PT Satrio Jaya Persada",
@@ -231,7 +242,6 @@
  },
  "masih_kosong": [
   "pendapatan",
-  "tenor_dan_plafon",
   "rencana_sdm"
  ],
  "berkas_terkait": [
@@ -269,6 +279,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__p2_wb_20190902_faq_2019__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__p2_wb_20190902_index_2019.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__p2_wb_20190902_index_2019__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__p2_wb_20190902_product_2019.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__p2_wb_20190902_product_2019__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__privacy_policy.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__privacy_policy__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G014/G014__wb_afpi_profil_20210926.pdf",

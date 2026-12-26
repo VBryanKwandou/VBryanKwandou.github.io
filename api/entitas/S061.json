@@ -6,6 +6,16 @@
  "aplikasi": "Pinjamin",
  "situs": "https://pinjamwinwin.com/",
  "fakta": {
+  "modal_disetor_aktual": {
+   "isi": "Laporan posisi keuangan auditan PT Progo Puncak Group per 31 Desember 2024 dan 2023 (lk2024.pdf di situs pinjamin.com): modal ditempatkan dan disetor penuh 125.000 saham dengan nilai nominal Rp100.000 per saham, yaitu Rp12.500.000.000 pada 2024; pada 2023 sebanyak 2.500 saham dengan nilai nominal Rp1.000.000 per saham, yaitu Rp2.500.000.000. Pasangan tahun dicek pada halaman 7 PDF asli (kolom 2024 di kiri, 2023 di kanan).",
+   "kutipan": "PT PROGO PUNCAK GROUP Laporan Posisi Keuangan ... Per 31 Desember 2024 dan 2023 ... Rp100.000 per saham ... Issued and fully paid capital 125.000 shares dan disetor penuh 125.000 saham ... Rp1.000.000 per saham Issued and fully paid capital 2.500 shares Modal dasar ditempatkan dan disetor penuh 2.500 saham ... 2.500.000.000 12.500.000.000",
+   "url": "https://pinjamin.com/lk2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S061__p2_lk_2024.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S061/S061__p2_lk_2024__teks.pdf"
+   ]
+  },
   "alamat_kantor": {
    "isi": "Alamat kantor PT Progo Puncak Group (operator Pinjamin, LPBBTI berizin OJK) tercantum di halaman Tentang Pinjamin: Menara Caraka, Jakarta Selatan, DKI Jakarta 12950.",
    "kutipan": "Menara Caraka, 1 Jl. Mega Kuningan Barat Blok E.4.7, Kota Administrasi Jakarta Selatan, DKI Jakarta 12950",

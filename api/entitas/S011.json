@@ -6,6 +6,28 @@
  "aplikasi": "Gradana",
  "situs": "gradana.co.id",
  "fakta": {
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"Gradana Indonesia\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 19 karyawan tercantum di LinkedIn.",
+   "kutipan": "Lihat seluruh 19 karyawan ... Ukuran perusahaan 11-50 karyawan",
+   "url": "https://id.linkedin.com/company/gradana-id",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__linkedin_gradana-id.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__linkedin_gradana-id.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__linkedin_gradana-id__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Tahun pendirian 2016 menurut halaman perusahaan LinkedIn \"Gradana Indonesia\" (diisi sendiri oleh perusahaan; diakses 26 Desember 2026).",
+   "kutipan": "Tahun Pendirian 2016",
+   "url": "https://id.linkedin.com/company/gradana-id",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__linkedin_gradana-id.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__linkedin_gradana-id.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__linkedin_gradana-id__teks.pdf"
+   ]
+  },
   "kinerja_penyaluran": {
    "isi": "Halaman Statistik Kinerja Kami (perubahan terakhir 20 Desember 2026) mencatat akumulasi jumlah pinjaman tersalurkan sejak perusahaan berdiri sebesar Rp387.249.287.185.",
    "kutipan": "Rp387.249.287.185 ... Akumulasi Jumlah pinjaman tersalurkan (Sejak perusahaan berdiri)",
@@ -274,13 +296,12 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S011_pt_gradana_teknoruci_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S011_pt_gradana_teknoruci_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__appstore_1480350671.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__linkedin_gradana-id.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__live_03.txt",
@@ -289,6 +310,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_lk_publikasi_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_lk_publikasi_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__linkedin_gradana-id.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__linkedin_gradana-id__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__live_02.pdf",
@@ -314,6 +337,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S011_pt_gradana_teknoruci_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__appstore_1480350671.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__appstore_1480350671_itunes_api.json",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__linkedin_gradana-id.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__p2_board_of_management__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__p2_lk_publikasi_2024.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S011/S011__p2_lk_publikasi_2025.pdf"

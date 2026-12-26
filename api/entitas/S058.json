@@ -6,6 +6,17 @@
  "aplikasi": "DANA SYARIAH",
  "situs": "http://danasyariah.id",
  "fakta": {
+  "pendapatan": {
+   "isi": "FAQ situs resmi Dana Syariah (arsip Wayback 15 Februari 2026): pendana menandatangani E-Akad Wakalah Bil Ujrah dengan Danasyariah.id sebagai perantara (wakil). Wakalah bil ujrah adalah akad perwakilan dengan imbalan jasa (ujrah); besaran ujrah tidak disebut di halaman ini.",
+   "kutipan": "E-Akad Wakalah Bil Ujrah A legal agreement document containing the contract between the Lender and Danasyariah.id as an intermediary (Representative)",
+   "url": "https://web.archive.org/web/20260215004422/https://www.danasyariah.id/en/faq_by_category",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S058__en_faq_by_category.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S058/S058__en_faq_by_category.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S058/S058__en_faq_by_category__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Dana Syariah tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
    "kutipan": "\"platform_name\": \"Dana Syariah\"",
@@ -287,9 +298,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S058_pt_dana_syariah_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S058__en_faq_by_category.txt",

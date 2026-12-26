@@ -6,6 +6,28 @@
  "aplikasi": "DANAMART",
  "situs": "http://danamart.id",
  "fakta": {
+  "wilayah": {
+   "isi": "Halaman Tentang Kami (arsip Wayback 5 Agustus 2020) menyatakan tujuan pemerataan ekonomi secara digital di seluruh Indonesia; ini pernyataan tujuan, bukan batas wilayah layanan tertulis.",
+   "kutipan": "pemerataan ekonomi secara digital di seluruh Indonesia",
+   "url": "https://web.archive.org/web/20200805185607/https://danamart.id/app/tentang_kami",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__p2_wb_20200805_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_wb_20200805_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_wb_20200805_tentang_kami__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Biaya bagi peminjam (arsip Wayback 5 Agustus 2020): imbal hasil penyelenggara berupa persentase pinjaman yang dipotong sebelum dana diterima peminjam, mulai 2,5% dengan bunga 12,00% untuk peringkat A1; denda keterlambatan 0,2% per hari dari bunga dan denda yang terutang, serta 0,2% per hari dari pokok, bunga, dan denda untuk pembayaran pokok saat jatuh tempo.",
+   "kutipan": "Percentage of loan as a reward to the Organizer that is deducted before the Borrower receives a loan within a loan period. ... Danamart applies late penalties whenever the Borrower cannot fulfill its obligations, namely 0,2% per day from Interest and Penalty (if there is) owed. ... namely 0,2% per day from Principal , Interest and Penalty (if there is) owed. ... Credit Rating Sub-rating Profit of the Organizer. Interest A 1 2,5% 12,00%",
+   "url": "https://web.archive.org/web/20200805195231/https://danamart.id/app/biaya_bunga",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__p2_wb_20200805_biaya_bunga.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_wb_20200805_biaya_bunga.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_wb_20200805_biaya_bunga__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Danamart memiliki halaman profil anggota di situs AFPI (afpi.or.id/profilemember/Danamart, arsip Wayback 19 Agustus 2019).",
    "kutipan": "Danamart PT. Dana Aguna Nusantara",
@@ -267,10 +289,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah",
-  "biaya"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G010_pt_dana_aguna_nusantara.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G010__app_kebijakan_privasi.txt",
@@ -324,6 +343,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_09.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_09__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_ojk_izin_urun_dana_2023__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_wb_20200805_biaya_bunga.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_wb_20200805_biaya_bunga__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_wb_20200805_tentang_kami.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_wb_20200805_tentang_kami__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__wb_afpi_profil_20190819.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__wb_afpi_profil_20190819__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",

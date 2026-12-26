@@ -138,6 +138,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"Indodana\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 501-1.000 karyawan; 1.337 karyawan tercantum di LinkedIn. Halaman ini dipakai bersama Indodana Fintech (PT Artha Dana Teknologi) dan Indodana Finance (PT Indodana Multi Finance), yang dipisah per 15 Januari 2024, sehingga angka karyawan mencakup kedua perusahaan.",
+   "kutipan": "Lihat seluruh 1.337 karyawan ... As of January 15, 2024, Indodana is separated into two companies namely Indodana Fintech (PT Artha Dana Teknologi) and Indodana Finance (PT Indodana Multi Finance) ... Ukuran perusahaan 501-1.000 karyawan",
+   "url": "https://id.linkedin.com/company/indodana",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__linkedin_indodana.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__linkedin_indodana.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__linkedin_indodana__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Indodana memiliki halaman profil anggota di situs AFPI (afpi.or.id/profilemember/Indodana, arsip Wayback 4 Februari 2026).",
    "kutipan": "Indodana Berizin dan Diawasi oleh",
@@ -205,13 +216,13 @@
  },
  "masih_kosong": [
   "wilayah",
-  "rencana_gagal_bayar",
-  "rencana_sdm"
+  "rencana_gagal_bayar"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S040_pt_artha_dana_teknologi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S040_pt_artha_dana_teknologi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__appstore_6473518831.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__linkedin_indodana.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_laporan_keuangan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_live_beranda.txt",
@@ -225,6 +236,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__wb_afpi_profil_20260204.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__appstore_6473518831__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__linkedin_indodana.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__linkedin_indodana__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_faq.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_faq__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_laporan_keuangan.pdf",
@@ -249,6 +262,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S040_pt_artha_dana_teknologi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__appstore_6473518831.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__appstore_6473518831_itunes_api.json",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__linkedin_indodana.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_faq.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_laporan_keuangan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_live_beranda.html",

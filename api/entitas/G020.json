@@ -6,6 +6,72 @@
  "aplikasi": "TunaiKita",
  "situs": "https://www.tunaikita.com",
  "fakta": {
+  "biaya": {
+   "isi": "Halaman Cicilan situs resmi (arsip Wayback 17 Agustus 2018): produk Sakti+ (pinjaman 4 hingga 20 juta, tenor 3 hingga 6 bulan) dengan biaya jasa yang tertulis 'harian' 2.75% hingga 7.75%, dan produk Premier+ dengan biaya jasa 3% hingga 8%. Contoh simulasi di halaman yang sama: pinjaman Rp 4,000,000 selama 3 bulan dengan service fee Rp 720,000-960,000 per bulan.",
+   "kutipan": "Ajukan pinjaman 4 hingga 20 juta dengan tenor 3 hingga 6 bulan. Biaya jasa harian: 2.75% hingga 7.75% ... Biaya jasa harian: 3% hingga 8% ... Service Fee of Rp 720,000-960,000",
+   "url": "https://web.archive.org/web/20180817200518/https://www.tunaikita.com/cicilan/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_wb_20180817_cicilan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_cicilan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_cicilan__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Halaman Tentang TK (arsip Wayback 17 Agustus 2018) mencantumkan empat lowongan karier di Greater Jakarta Area: ANDROID DEVELOPER, DESK COLLECTION, CUSTOMER EXECUTIVES, dan FIELD COLLECTION. Jumlah karyawan tidak disebut.",
+   "kutipan": "ANDROID DEVELOPER ... DESK COLLECTION ... CUSTOMER EXECUTIVES ... FIELD COLLECTION",
+   "url": "https://web.archive.org/web/20180817183706/https://www.tunaikita.com/tentang/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_wb_20180817_tentang.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_tentang.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_tentang__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Halaman Tentang TK (arsip Wayback 17 Agustus 2018) menyebut PT Digital Tunai Kita sebagai perusahaan patungan antara WeCash Southeast Asia, JAS Kapital, dan Kresna Usaha Kreatif, tanpa persentase kepemilikan.",
+   "kutipan": "perusahaan patungan antara WeCash Southeast Asia, JAS Kapital dan Kresna Usaha Kreatif",
+   "url": "https://web.archive.org/web/20180817183706/https://www.tunaikita.com/tentang/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_wb_20180817_tentang.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_tentang.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_tentang__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Halaman Layanan Pengaduan (arsip Wayback 18 September 2019): pengaduan lisan melalui telepon 1500782; pengaduan tertulis melalui surat, e-mail cs@tunaikita.com, dan media sosial Facebook dan Twitter @TunaiKitaID.",
+   "kutipan": "melalui telepon 1500782 ... cs@tunaikita.com ... Facebook @TunaiKitaID dan Twitter @TunaiKitaID",
+   "url": "https://web.archive.org/web/20190918053637/https://www.tunaikita.com/layananpengaduan/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_wb_20190918_layananpengaduan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20190918_layananpengaduan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20190918_layananpengaduan__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Halaman Tentang TK (arsip Wayback 17 Agustus 2018) menyebut mitra secara umum: DTK bekerja sama dengan bank dan perusahaan multi-finance untuk menyalurkan kredit tanpa agunan dan pembiayaan pembelian barang. Nama bank atau perusahaan multi-finance tidak disebut.",
+   "kutipan": "DTK bekerja sama dengan bank dan perusahaan multi-finance untuk mempermudah akses bagi konsumen mendapatkan kredit tanpa agunan dan pembiayaan pembeliaan barang",
+   "url": "https://web.archive.org/web/20180817183706/https://www.tunaikita.com/tentang/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_wb_20180817_tentang.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_tentang.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_tentang__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Berita 7 Mei 2019 di situs resmi (arsip Wayback 18 September 2019) menyebut James Chan sebagai CEO & Co-Founder, Andry Huzain sebagai COO & Co-Founder, dan Chisca Mirawati sebagai Direktur Hukum dan Kepatuhan TunaiKita. Susunan direksi dan komisaris menurut akta tidak tersedia di sumber ini.",
+   "kutipan": "CEO & Co-Founder TunaiKita, James Chan ... COO & Co-Founder TunaiKita, Andry Huzain ... Chisca Mirawati, Direktur Hukum dan Kepatuhan TunaiKita",
+   "url": "https://web.archive.org/web/20190918051941/https://www.tunaikita.com/news/tunaikita-utamakan-pengalaman-pelanggan-terbaik-dalam-mengembangkan-produk-keuangan/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_wb_20190918_news_utamakan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20190918_news_utamakan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20190918_news_utamakan__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek TunaiKita tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
    "kutipan": "TunaiKita PT Digital Tunai Kita",
@@ -203,10 +269,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "biaya",
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G020_pt_digital_tunai_kita.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G020__en_about.txt",
@@ -242,6 +305,14 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_newall_dir__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_ojk_batal5.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_ojk_batal5__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_cicilan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_cicilan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_tentang.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20180817_tentang__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20190918_layananpengaduan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20190918_layananpengaduan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20190918_news_utamakan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_wb_20190918_news_utamakan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__wb_afpi_anggota_20210926.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__wb_afpi_anggota_20210926__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",

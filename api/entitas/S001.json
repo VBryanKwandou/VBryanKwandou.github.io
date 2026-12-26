@@ -94,6 +94,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"PT Artha Permata Makmur\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): 13 karyawan tercantum di LinkedIn. Halaman ini memuat situs web cashcepat.id, sesuai aplikasi Cashcepat; ukuran perusahaan tidak diisi.",
+   "kutipan": "Lihat seluruh 13 karyawan ... PT Artha Permata Makmur is a company based out of Jakarta, Jakarta, Indonesia. Website http://cashcepat.id",
+   "url": "https://id.linkedin.com/company/pt-artha-permata-makmur",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__linkedin_pt-artha-permata-makmur.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__linkedin_pt-artha-permata-makmur.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__linkedin_pt-artha-permata-makmur__teks.pdf"
+   ]
+  },
   "tahun_berdiri": {
    "isi": "2016 (tanggal pendirian perusahaan 2016-05-02 menurut basis data anggota AFPI untuk PT Artha Permata Makmur, arsip Wayback 7 November 2023).",
    "kutipan": "\"company_establishment_date\": \"2016-05-02\"",
@@ -306,15 +317,14 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S001_pt_artha_permata_makmur.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__page_privacypolicy_html.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__privacypolicy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S001_pt_artha_permata_makmur.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__appstore_6673896257.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__linkedin_pt-artha-permata-makmur.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_direksi_komisaris_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_faq_tab.txt",
@@ -329,6 +339,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__page_privacypolicy_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__privacypolicy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__wb_afpi_anggota_json_20231107.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__linkedin_pt-artha-permata-makmur.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__linkedin_pt-artha-permata-makmur__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_direksi_komisaris_tab.pdf",
@@ -361,6 +373,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S001__privacypolicy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__appstore_6673896257.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__appstore_6673896257_itunes_api.json",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__linkedin_pt-artha-permata-makmur.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_direksi_komisaris_tab.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_direksi_komisaris_tab__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_faq_tab.html",

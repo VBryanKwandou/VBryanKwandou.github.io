@@ -6,6 +6,39 @@
  "aplikasi": "SolusiKita",
  "situs": "www.jayindo.id",
  "fakta": {
+  "tenor_dan_plafon": {
+   "isi": "Tenor pinjaman perusahaan 3 s.d 12 bulan dan tenor pinjaman individu hingga 91 hari (arsip Wayback 13 Agustus 2020).",
+   "kutipan": "Tenor pinjaman perusahaan mulai dari 3 s.d 12 bulan.Tenor pinjaman individu tersedia hingga 91 hari.",
+   "url": "https://web.archive.org/web/20200813055426/http://jayindo.id/problem.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G025__p2_wb_20200813_problem_id.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_wb_20200813_problem_id.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_wb_20200813_problem_id__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Suku bunga pinjaman 3%/bulan (arsip Wayback 30 September 2020).",
+   "kutipan": "Suku bunga 3%/bulan",
+   "url": "https://web.archive.org/web/20200930060234/https://www.jayindo.id/index.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G025__p2_wb_20200930_index_id.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_wb_20200930_index_id.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_wb_20200930_index_id__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "Halaman FAQ menyebut Alfamart sebagai kanal pembayaran kembali pinjaman, selain mobile banking dan ATM bank-bank besar (arsip Wayback 13 Agustus 2020); disebut sebagai kanal pembayaran, bukan kemitraan tertulis.",
+   "kutipan": "Anda dapat membayar kembali pinjaman melalui Alfamart, mobile banking, dan ATM bank-bank besar.",
+   "url": "https://web.archive.org/web/20200813055426/http://jayindo.id/problem.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G025__p2_wb_20200813_problem_id.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_wb_20200813_problem_id.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_wb_20200813_problem_id__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): SolusiKita memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/SolusiKita, arsip Wayback 26 September 2021).",
    "kutipan": "SolusiKita PT Jayindo Fintek Pratama",
@@ -232,9 +265,7 @@
  },
  "masih_kosong": [
   "wilayah",
-  "pendapatan",
-  "biaya",
-  "tenor_dan_plafon"
+  "pendapatan"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G025_pt_jayindo_fintek_pratama.txt",
@@ -280,6 +311,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_ojk_direktori_20des2019__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_ojk_direktori_27jul2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_ojk_direktori_27jul2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_wb_20200813_problem_id.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_wb_20200813_problem_id__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_wb_20200930_index_id.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_wb_20200930_index_id__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__team_html.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__team_html__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__wb_afpi_profil_20210926.pdf",

@@ -6,6 +6,26 @@
  "aplikasi": "DUMI",
  "situs": "minjem.com",
  "fakta": {
+  "pendapatan": {
+   "isi": "Laporan keuangan auditan PT Fidac Inovasi Teknologi per 31 Desember 2023 (arsip Wayback PDF di minjem.com): pendapatan perusahaan terdiri dari pendapatan provisi (1% dari nilai fasilitas pinjaman), pendapatan administrasi (2% dari nilai fasilitas pinjaman), dan platform fee (selisih bunga yang dibebankan kepada peminjam dengan bunga yang dibayarkan ke pemberi pinjaman). Jumlah pendapatan 2023 sebesar 43.808.037.543 (platform fee 19.822.043.349; administrasi 16.108.583.406; provisi 7.150.740.326; lain-lain 726.670.462), naik dari 14.921.224.214 pada 2022.",
+   "kutipan": "Pendapatan Perusahaan terdiri dari: pendapatan provisi, pendapatan administrasi dan platform fee. Persentase pendapatan provisi sebesar 1% dari nilai fasilitas pinjaman yang disepakati. Persentase pendapatan administrasi sebesar 2% dari nilai fasilitas pinjaman yang disepakati. Pendapatan platform fee merupakan selisih antara bunga yang dibebankan kepada peminjam dengan bunga yang dibayarkan ke pemberi pinjaman ... 19. PENDAPATAN 19. REVENUES 2023 2022 Platform fee 19.822.043.349 8.680.923.591 Platform fee Pendapatan administrasi 16.108.583.406 4.011.891.038 Administrative fee Provisi 7.150.740.326 2.081.452.232 Provision Lain-lain 726.670.462 146.957.353 Others Jumlah 43.808.037.543 14.921.224.214",
+   "url": "https://web.archive.org/web/20240808150037/https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20240808_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20240808_lk_2023__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Menurut kebijakan pengakuan pendapatan dalam laporan keuangan auditan 2023: provisi 1% dan administrasi 2% dari nilai fasilitas pinjaman yang disepakati, ditambah bunga yang dibebankan kepada peminjam (platform fee adalah selisih bunga peminjam dan bunga pemberi pinjaman). Besaran bunga tidak disebut di bagian ini.",
+   "kutipan": "Persentase pendapatan provisi sebesar 1% dari nilai fasilitas pinjaman yang disepakati. Persentase pendapatan administrasi sebesar 2% dari nilai fasilitas pinjaman yang disepakati. Pendapatan platform fee merupakan selisih antara bunga yang dibebankan kepada peminjam dengan bunga yang dibayarkan ke pemberi pinjaman",
+   "url": "https://web.archive.org/web/20240808150037/https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20240808_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20240808_lk_2023__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Dumi tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
    "kutipan": "Dumi PT Fidac Inovasi Teknologi",
@@ -300,10 +320,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan",
-  "biaya"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S068_pt_fidac_inovasi_teknologi.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S068__cara_menyiapkan_dana_darurat.txt",

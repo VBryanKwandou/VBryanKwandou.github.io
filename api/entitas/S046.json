@@ -6,6 +6,17 @@
  "aplikasi": "KREDITO",
  "situs": "https://kredito.id",
  "fakta": {
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"PT Fintek Digital Indonesia\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 51-200 karyawan; 48 karyawan tercantum di LinkedIn.",
+   "kutipan": "Lihat seluruh 48 karyawan ... Ukuran perusahaan 51-200 karyawan",
+   "url": "https://id.linkedin.com/company/pt-fintek-digital-indonesia",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__linkedin_pt-fintek-digital-indonesia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__linkedin_pt-fintek-digital-indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__linkedin_pt-fintek-digital-indonesia__teks.pdf"
+   ]
+  },
   "pemegang_saham": {
    "isi": "Halaman Shareholder kredito.id mencantumkan tiga nama: PT Ytech Lab Indonesia; L.P. Technology; L.P. Technology Holdings Limited. Jumlah saham dan persentase tidak tercantum; tanggal posisi tidak tercantum (halaman diakses 26 Desember 2026).",
    "kutipan": "PT Ytech Lab Indonesia L.P. Technology L.P. Technology Holdings Limited",
@@ -263,8 +274,7 @@
   }
  },
  "masih_kosong": [
-  "wilayah",
-  "rencana_sdm"
+  "wilayah"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S046_pt_fintek_digital_indonesia.txt",
@@ -275,6 +285,7 @@
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S046__wordprosedur_dan_persyaratan_pinjaman_produktif_ya.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S046_pt_fintek_digital_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__appstore_1473092902.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__linkedin_pt-fintek-digital-indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__live_03.txt",
@@ -311,6 +322,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__word_pinjaman_produktif_dengan_tenor_fleksibel_man.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__word_prosedur_dan_persyaratan_pinjaman_produktif_y.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__wordprosedur_dan_persyaratan_pinjaman_produktif_ya.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__linkedin_pt-fintek-digital-indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__linkedin_pt-fintek-digital-indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__live_02.pdf",
@@ -403,6 +416,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S046__wordprosedur_dan_persyaratan_pinjaman_produktif_ya.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__appstore_1473092902.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__appstore_1473092902_itunes_api.json",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__linkedin_pt-fintek-digital-indonesia.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__p2_profil_shareholder.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__p2_profil_shareholder__cetak_tab.pdf"
  ]

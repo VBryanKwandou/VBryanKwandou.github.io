@@ -6,6 +6,28 @@
  "aplikasi": "Finteck Syariah",
  "situs": "www.finteksyariah.co.id",
  "fakta": {
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"PT Berkah Finteck Syariah\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 13 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Lihat seluruh 13 karyawan ... Ukuran perusahaan 11-50 karyawan",
+   "url": "https://id.linkedin.com/company/pt-berkah-finteck-syariah",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__linkedin_pt-berkah-finteck-syariah.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__linkedin_pt-berkah-finteck-syariah.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__linkedin_pt-berkah-finteck-syariah__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Artikel TrenAsia 28 Agustus 2020: BFS dapat menjadi wakil penerima pinjaman melalui akad wakalah bil ujrah (perwakilan dengan imbalan jasa), mempertemukan penerima pendanaan (lembaga keuangan syariah) dengan pemberi pendanaan dalam akad syirkah, dengan keuntungan dibagi melalui nisbah bagi hasil. Besaran ujrah tidak disebut.",
+   "kutipan": "BFS juga dapat menjadi wakil penerima pinjaman melalui kontrak perjanjian (akad) wakalah bi al Ujrah ... Sebagai wakil, Berkah Finteck Syariah akan menghubungkan penerima pendanaan (LKS) kepada pemberi pendanaan ... ada tambahan nisbah (bagi hasil) secara proporsional maupun kesepakatan sebagai keuntungan yang menjadi hak antara kedua belah pihak",
+   "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_media_trenasia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__p2_media_trenasia__teks.pdf"
+   ]
+  },
   "riwayat_perusahaan_lengkap": {
    "isi": "Direktori OJK per 8 September 2021 mencatat 7 pembatalan tanda bukti terdaftar fintech lending karena ketidakmampuan penyelenggara meneruskan kegiatan operasional, termasuk PT Berkah Finteck Syariah. Dataset mencatat tanda terdaftar 2019-10-30 s.d. 2021-09-02.",
    "kutipan": "pembatalan tanda bukti terdaftar fintech lending dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional ... PT Berkah Finteck Syariah;",
@@ -163,17 +185,16 @@
  },
  "masih_kosong": [
   "wilayah",
-  "pendapatan",
   "biaya",
   "tenor_dan_plafon",
   "rencana_gagal_bayar",
-  "rencana_data",
-  "rencana_sdm"
+  "rencana_data"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G009_pt_berkah_finteck_syariah.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G009__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G009_pt_berkah_finteck_syariah.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__linkedin_pt-berkah-finteck-syariah.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__live_03.txt",
@@ -188,6 +209,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_ojk_direktori_8sep2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__p2_tentang_kami.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G009__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__linkedin_pt-berkah-finteck-syariah.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__linkedin_pt-berkah-finteck-syariah__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G009/G009__live_02.pdf",
@@ -226,6 +249,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/G009_live_06.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G009_pt_berkah_finteck_syariah.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G009__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G009/G009__linkedin_pt-berkah-finteck-syariah.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G009/G009__manual_putusan_pengadilan_pt_berkah_finteck_sya_3.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G009/G009__p2_media_trenasia.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G009/G009__p2_ojk_direktori_8sep2021.html",

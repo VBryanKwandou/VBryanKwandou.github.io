@@ -6,6 +6,28 @@
  "aplikasi": "Pinjam Gampang",
  "situs": "http://www.kreditplusteknologi.id",
  "fakta": {
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"PINJAM GAMPANG\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 51-200 karyawan; 31 karyawan tercantum di LinkedIn.",
+   "kutipan": "Lihat seluruh 31 karyawan ... Ukuran perusahaan 51-200 karyawan",
+   "url": "https://id.linkedin.com/company/pt-kredit-plus-teknologi",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__linkedin_pt-kredit-plus-teknologi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__linkedin_pt-kredit-plus-teknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__linkedin_pt-kredit-plus-teknologi__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Didirikan Desember 2017 menurut bagian Tentang kami di halaman perusahaan LinkedIn \"PINJAM GAMPANG\" milik PT Kredit Plus Teknologi (diisi sendiri oleh perusahaan; diakses 26 Desember 2026).",
+   "kutipan": "Kredit Plus Teknologi (KPT) is an peer to peer financial technology lending service, which was established in December 2017",
+   "url": "https://id.linkedin.com/company/pt-kredit-plus-teknologi",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__linkedin_pt-kredit-plus-teknologi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__linkedin_pt-kredit-plus-teknologi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__linkedin_pt-kredit-plus-teknologi__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Pinjam Gampang tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
    "kutipan": "Pinjam Gampang PT Kredit Plus Teknologi",
@@ -204,17 +226,19 @@
  },
  "masih_kosong": [
   "calon_pelanggan_awal",
-  "wilayah",
-  "rencana_sdm"
+  "wilayah"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S050_pt_kredit_plus_teknologi.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S050__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S050_pt_kredit_plus_teknologi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__linkedin_pt-kredit-plus-teknologi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__p2_tab_beranda.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S050__wb_afpi_anggota_20211201.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__linkedin_pt-kredit-plus-teknologi.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__linkedin_pt-kredit-plus-teknologi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S050/S050__tambahan_1.pdf",
@@ -230,6 +254,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S050_live_01.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S050_pt_kredit_plus_teknologi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S050__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S050/S050__linkedin_pt-kredit-plus-teknologi.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S050/S050__p2_tab_beranda.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S050/S050__p2_tab_beranda__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S050/S050__wb_afpi_anggota_20211201.html"

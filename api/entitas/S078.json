@@ -6,6 +6,28 @@
  "aplikasi": "Dompet Kilat",
  "situs": "https://dompetkilat.co.id/",
  "fakta": {
+  "biaya": {
+   "isi": "RIPLAY situs resmi Dompet Kilat (diakses 22 Desember 2026, keadaan saat diakses): suku bunga 1-5% per bulan sesuai kategori risiko, tenor 1-12 bulan, limit pendanaan maksimum Rp2 miliar; biaya administrasi maksimum 0,3% per hari, denda keterlambatan maksimum 0,3% per hari, dan tidak ada biaya pelunasan dipercepat.",
+   "kutipan": "Limit pendanaan Rp2 Miliar Maksimum Suku bunga 1-5% Per bulan Tenor 1-12 Bulan ... Biaya Administrasi Maksimum 0,3% per hari Denda Keterlambatan Maksimum 0,3% per hari Biaya Insidental (Pelunasan Dipercepat) Tidak ada",
+   "url": "https://dompetkilat.co.id/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S078__p2_riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S078/S078__p2_riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S078/S078__p2_riplay__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "RIPLAY situs resmi Dompet Kilat (diakses 22 Desember 2026): biaya yang dikenakan penyelenggara berupa biaya administrasi maksimum 0,3% per hari, yang mengurangi total pendanaan yang diterima peminjam. Pembagian bunga antara pendana dan penyelenggara tidak disebut.",
+   "kutipan": "Total pendanaan yang diterima Menyesuaikan biaya administrasi ... Biaya Administrasi Maksimum 0,3% per hari",
+   "url": "https://dompetkilat.co.id/riplay",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S078__p2_riplay.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S078/S078__p2_riplay.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S078/S078__p2_riplay__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Dompet Kilat tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
    "kutipan": "Dompet Kilat PT Indo Fin Tek",
@@ -251,10 +273,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan",
-  "biaya"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S078_pt_indo_fin_tek.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S078__tambahan_1.txt",

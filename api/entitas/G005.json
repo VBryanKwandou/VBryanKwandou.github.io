@@ -127,6 +127,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__p2_uji_7ced21d0__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"Investree\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 201-500 karyawan; 86 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Lihat seluruh 86 karyawan ... Ukuran perusahaan 201-500 karyawan",
+   "url": "https://id.linkedin.com/company/investree",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__linkedin_investree.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__linkedin_investree.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__linkedin_investree__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Didirikan Oktober 2015 menurut bagian Tentang kami di halaman perusahaan LinkedIn \"Investree\" (diisi sendiri oleh perusahaan; diakses 26 Desember 2026).",
+   "kutipan": "Established in October 2015, Investree focuses on a B2B acquisition model",
+   "url": "https://id.linkedin.com/company/investree",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__linkedin_investree.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__linkedin_investree.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__linkedin_investree__teks.pdf"
+   ]
+  },
   "putusan_pengadilan": {
    "isi": "PT Investree Radhika Jaya sebagai Penggugat dalam perkara wanprestasi Nomor 54/Pdt.G/2019/PN Jkt.Brt, PN Jakarta Barat, dibacakan 6 Agustus 2019, melawan Tergugat Tenu Djaja Tendianto dan Turut Tergugat PT. Arsidi Bumi Pondasi. Amar: eksepsi kompetensi absolut Turut Tergugat dikabulkan; pengadilan negeri menyatakan tidak berwenang memeriksa dan mengadili perkara ini.",
    "kutipan": "Penggugat: PT Investree Radhika Jaya ... Menyatakan Pengadilan Negeri tidak berwenang untuk memeriksa dan mengadili perkara ini",
@@ -266,8 +288,7 @@
   }
  },
  "masih_kosong": [
-  "pendapatan",
-  "rencana_sdm"
+  "pendapatan"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G005_pt_investree_radhika_jaya.txt",
@@ -278,6 +299,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__consumer_loan_pinjaman_personal_faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__en_business_loan_pinjaman_bisnis_faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__id_how_it_works_working_capital_term_loan_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__linkedin_investree.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__manual_putusan_pengadilan_pt_investree_radhika__2_2.txt",
@@ -301,6 +323,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__en_business_loan_pinjaman_bisnis_faq__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__id_how_it_works_working_capital_term_loan_faq.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__id_how_it_works_working_capital_term_loan_faq__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__linkedin_investree.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__linkedin_investree__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__p2_putusan_ma_2363824d.pdf",
@@ -331,6 +355,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G005__consumer_loan_pinjaman_personal_faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G005__en_business_loan_pinjaman_bisnis_faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G005__id_how_it_works_working_capital_term_loan_faq.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G005/G005__linkedin_investree.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G005/G005__manual_putusan_pengadilan_pt_investree_radhika__2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G005/G005__manual_putusan_pengadilan_pt_investree_radhika__2_2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G005/G005__p2_berita_bisnis_bubar_2025.html",

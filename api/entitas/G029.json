@@ -6,6 +6,28 @@
  "aplikasi": "iKredo",
  "situs": "www.ikredo.id",
  "fakta": {
+  "produk": {
+   "isi": "Pinjaman modal kerja dengan agunan fixed asset (arsip Wayback 28 November 2020, blog iKredo).",
+   "kutipan": "Kami, iKredo juga menawarkan pinjaman modal kerja dengan agunan fixed asset",
+   "url": "https://web.archive.org/web/20201128132444/https://blog.ikredo.id/2019/05/mengelola-risiko-investasi-p2p-2/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_wb_20201128_risiko_p2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_wb_20201128_risiko_p2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_wb_20201128_risiko_p2p__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"iKredo\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 2-10 karyawan. Jumlah karyawan tidak ditampilkan; halaman memakai industri Jasa TI dan Konsultan TI. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Ukuran perusahaan 2-10 karyawan ... iKredo adalah layanan Fintech Peer to Peer (P2P) Lending yang mempertemukan Pendana dengan Peminjam dari kalangan UMKM",
+   "url": "https://id.linkedin.com/company/ikredo",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__linkedin_ikredo.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__linkedin_ikredo.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__linkedin_ikredo__teks.pdf"
+   ]
+  },
   "alamat_kantor": {
    "isi": "Direktori alamat pihak ketiga alamatperusahaan.my.id mencantumkan alamat PT Investdana Fintek Nusantara di Kencana Tower, Jl. Meruya Ilir No 88, Kembangan, Jakarta Barat.",
    "kutipan": "KENCANA TOWER LT.7 SUITE F , BUSINESS PARK KEBON JERUK , JL MERUYA ILIR NO 88",
@@ -138,19 +160,18 @@
   }
  },
  "masih_kosong": [
-  "produk",
   "wilayah",
   "pendapatan",
   "biaya",
   "tenor_dan_plafon",
   "rencana_gagal_bayar",
-  "rencana_data",
-  "rencana_sdm"
+  "rencana_data"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G029_pt_investdana_fintek_nusantara.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G029__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/G029_pt_investdana_fintek_nusantara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__linkedin_ikredo.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_alamat_perusahaan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_bareksa_ojk.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_detik_ojk.txt",
@@ -160,12 +181,16 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_wb_20201128_blog_lending.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__p2_wb_20201128_risiko_p2p.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G029__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__linkedin_ikredo.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__linkedin_ikredo__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_alamat_perusahaan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_alamat_perusahaan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_detik_ojk.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_detik_ojk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_wb_20201128_risiko_p2p.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__p2_wb_20201128_risiko_p2p__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__tambahan_1.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G029/G029__tambahan_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G029_pse.pdf",
@@ -173,6 +198,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/G029_pse.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/G029_pt_investdana_fintek_nusantara.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G029__tambahan_1.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G029/G029__linkedin_ikredo.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G029/G029__p2_alamat_perusahaan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G029/G029__p2_bareksa_ojk.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G029/G029__p2_detik_ojk.html",

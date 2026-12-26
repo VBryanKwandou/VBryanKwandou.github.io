@@ -28,6 +28,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__appstore_6444848364__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"PT. KREDITKU TEKNOLOGI INDONESIA\" (keadaan saat diakses 26 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 201-500 karyawan; 53 karyawan tercantum di LinkedIn.",
+   "kutipan": "Lihat seluruh 53 karyawan ... Ukuran perusahaan 201-500 karyawan",
+   "url": "https://id.linkedin.com/company/pt-kreditku-teknologi-indonesia",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__linkedin_pt-kreditku-teknologi-indonesia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__linkedin_pt-kreditku-teknologi-indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__linkedin_pt-kreditku-teknologi-indonesia__teks.pdf"
+   ]
+  },
   "akta_pendirian": {
    "isi": "Kredinesia (PT Kreditku Teknologi Indonesia) didirikan dengan Akta Pendirian Perseroan Nomor 01 tanggal 5 Maret 2018, disahkan Kementerian Hukum dan HAM dengan Nomor AHU-0015288.AH.01.01 Tahun 2018 (sumber: halaman kebijakan privasi/perlindungan data situs resmi).",
    "kutipan": "didirikan berdasarkan Akta Pendirian Perseroan Nomor 01 tanggal 5 Maret 2018 dan telah disahkan Kementerian Hukum dan HAM dengan Nomor AHU-0015288.AH.01.01. Tahun 2018",
@@ -245,13 +256,12 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S070_pt_kreditku_teknologi_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S070_pt_kreditku_teknologi_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__appstore_6444848364.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__linkedin_pt-kreditku-teknologi-indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__live_03.txt",
@@ -259,6 +269,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S070__p2_p8_tentang.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__appstore_6444848364.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__appstore_6444848364__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__linkedin_pt-kreditku-teknologi-indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__linkedin_pt-kreditku-teknologi-indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S070/S070__live_02.pdf",
@@ -280,6 +292,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S070_pt_kreditku_teknologi_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S070/S070__appstore_6444848364.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S070/S070__appstore_6444848364_itunes_api.json",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S070/S070__linkedin_pt-kreditku-teknologi-indonesia.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S070/S070__p2_p8_tentang.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S070/S070__p2_p8_tentang__cetak_tab.pdf"
  ]
