@@ -4075,5 +4075,45 @@
   "cetak_teks": "bukti_pdf/X039/X039_pt_sinergi_mitra_finansial__teks.pdf",
   "sha256_cetak_teks": "3fb5f10897f14dec6961d7babe00f5e4e6bb269066f9a2afdf071348ca355be1",
   "selesai": true
+ },
+ "S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57.txt": {
+  "kode": "S026",
+  "berkas_txt": "sumber_halaman/S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57.txt",
+  "sha256_txt": "0ce89ad7ab6471ec313a2221e23748da9dc3e3f5e251f94fbf353e9e56e0c20f",
+  "url": "https://alamisharia.co.id/financial-statement/financial-statement-2022/",
+  "diakses": "",
+  "pdf_asli": "mentah/S026/S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57.pdf",
+  "sha256_pdf_asli": "83958ffc546fa2a48c6473a134104e97fb142e6f1457f4e963d4922e8afa1ba5",
+  "cetak_teks": "bukti_pdf/S026/S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57__teks.pdf",
+  "sha256_cetak_teks": "89fde63aa9d17024a71b6449c17ef2803597a81090aa7aa04c83e96b372befcc",
+  "selesai": true
+ },
+ "S037__p2_tentang_afg_p11.txt": {
+  "kode": "S037",
+  "berkas_txt": "sumber_halaman/S037__p2_tentang_afg_p11.txt",
+  "sha256_txt": "e390e825b20602a2045a02ee889863d6c5af8587659a8af3c899dbedae6f8cf3",
+  "url": "https://amarthafinancial.id/tentang-kami/",
+  "diakses": "2026-12-26 (html (tab Chrome agen P11_1)); bahan mentah: mentah/S037/S037__p2_tentang_afg_p11.html sha256 26339f723f40f08ebfbf5ce67b3fcb6e5427b7d3eb4e05456d6046d7ae3149fe; cetak halaman: mentah/S037/S037__p2_tentang_afg_p11__cetak_tab.pdf",
+  "cetak_halaman": "bukti_pdf/S037/S037__p2_tentang_afg_p11.pdf",
+  "sha256_cetak": "bbe1796ba5fe0fdc5348b54b259e8888135236da4b114aa4de480e8205edfa56",
+  "cara_cetak": "halaman_langsung",
+  "kemiripan_teks": 0.93,
+  "cetak_teks": "bukti_pdf/S037/S037__p2_tentang_afg_p11__teks.pdf",
+  "sha256_cetak_teks": "f61f9e233caf496edf5b5dc9d5aad5391fe3324e29d486d870bf986d852028c3",
+  "selesai": true
+ },
+ "S064__p2_pemegang_saham_p11.txt": {
+  "kode": "S064",
+  "berkas_txt": "sumber_halaman/S064__p2_pemegang_saham_p11.txt",
+  "sha256_txt": "543641cb3f88d38b858951b39dfeb8fdcf1f50108ef62385ef0dc62f85b8a542",
+  "url": "https://www.adakami.id/about/",
+  "diakses": "2026-12-26 (html (tab Chrome agen P11_1)); bahan mentah: mentah/S064/S064__p2_pemegang_saham_p11.html sha256 a070cc2445b80081c5613b2be86f62e4e0ddc692a76afc5c31554af970b47adc; cetak halaman: mentah/S064/S064__p2_pemegang_saham_p11__cetak_tab.pdf",
+  "cetak_halaman": "bukti_pdf/S064/S064__p2_pemegang_saham_p11.pdf",
+  "sha256_cetak": "e0675a5b88e8fc4b6350a8226d26c78d7fe7f6f9d915e627ff9b759344670111",
+  "cara_cetak": "halaman_langsung",
+  "kemiripan_teks": 0.4,
+  "cetak_teks": "bukti_pdf/S064/S064__p2_pemegang_saham_p11__teks.pdf",
+  "sha256_cetak_teks": "714683967de25df5cea2adddc4b8447c11edf866f7e8dd4253e567d848c3801c",
+  "selesai": true
  }
 }

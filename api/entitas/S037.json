@@ -6,6 +6,39 @@
  "aplikasi": "Amartha",
  "situs": "https://amartha.com/",
  "fakta": {
+  "pemegang_saham": {
+   "isi": "Pemegang saham PT Amartha Mikro Fintek menurut situs resmi Amartha Financial (diakses 2026-12-26): PT Amartha Financial Group dan PT Amartha Starling Ventura. Persentase tidak disebut.",
+   "kutipan": "Pemegang saham PT Amartha Mikro Fintek adalah PT Amartha Financial Group dan PT Amartha Starling Ventura.",
+   "url": "https://amarthafinancial.id/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__p2_tentang_afg_p11.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_tentang_afg_p11.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_tentang_afg_p11__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Key Management pada halaman situs resmi (snapshot 2026-12-26): Aria Widyanto (Komisaris Utama), Budhi Siswoadji (Direktur Utama), Almira Lasty Adindha Haddade (Direktur), Maedyta Annafiandini (Direktur).",
+   "kutipan": "Aria Widyanto Komisaris Utama Budhi Siswoadji Direktur Utama Almira Lasty Adindha Haddade Direktur Maedyta Annafiandini Direktur",
+   "url": "https://amarthafinancial.id/tentang-kami/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__p2_tentang_afg_p11.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_tentang_afg_p11.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_tentang_afg_p11__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 Amartha sebesar 95,61% menurut Kontan (10 Februari 2026), yang mengutip situs resmi perusahaan. Angka di widget situs resmi saat diambil (2026-12-26) tampil 0%, tidak dipakai.",
+   "kutipan": "Berdasarkan situs resmi perusahaan, Amartha mencatatkan Tingkat Keberhasilan Bayar atau TKB90 sebesar 95,61%.",
+   "url": "https://keuangan.kontan.co.id/news/fintech-amartha-nilai-prospek-pembiayaan-ke-sektor-produktif-masih-besar",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__p2_tkb90_kontan_p11.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_tkb90_kontan_p11.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_tkb90_kontan_p11__teks.pdf"
+   ]
+  },
   "tenor_dan_plafon": {
    "isi": "Tenor pendanaan di Amartha terdiri atas 1 tahun, 6, 5, 4, 3, 2, dan 1 bulan (syarat dan ketentuan situs resmi). Plafon pendanaan tidak ditemukan di sumber yang tersimpan.",
    "kutipan": "Tenor pendanaan di Amartha terdiri atas 1 (satu) tahun, 6 (enam) bulan, 5 (lima) bulan, 4 (empat) bulan, 3 (tiga) bulan, 2 (dua) bulan, dan 1 (satu) bulan",
@@ -293,6 +326,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__p2_r2_faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__p2_syarat_dan_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__p2_tentang_afg_p11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__p2_tkb90_kontan_p11.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__r3_dok_tahunan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__r3_dok_tahunan_1_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__r3_dok_tahunan_2.txt",
@@ -326,6 +360,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_pinjaman__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_syarat_dan_ketentuan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_syarat_dan_ketentuan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_tentang_afg_p11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_tentang_afg_p11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_tkb90_kontan_p11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_tkb90_kontan_p11__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__r3_dok_tahunan_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__r3_dok_tahunan_1_ocr__asli.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__r3_dok_tahunan_1_ocr__teks.pdf",
@@ -358,6 +396,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S037/S037__p2_r2_faq.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S037/S037__p2_syarat_dan_ketentuan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S037/S037__p2_tentang_afg_p11.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S037/S037__p2_tentang_afg_p11__cetak_tab.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S037/S037__p2_tentang_afg_p11__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S037/S037__p2_tkb90_kontan_p11.html"
  ]
 }

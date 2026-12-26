@@ -10372,6 +10372,20 @@
    "aplikasi": "Alami",
    "situs": "https://alamisharia.co.id/",
    "fakta": {
+    "laporan_keuangan": {
+     "isi": "Ringkasan laporan keuangan PT Alami Fintek Sharia tahun 2022 di situs resmi (dalam jutaan rupiah): aset lancar 13.618, aset tidak lancar 1.603, total aset 15.221; liabilitas jangka pendek 6.798 dan jangka panjang 1.298; ekuitas 7.125; pendapatan jasa 79.757, pendapatan jasa neto 36.592, laba (rugi) kotor 22.473.",
+     "kutipan": "Laporan Posisi Keuangan 2022 (Dalam Jutaan Rupiah) Aset Aset Lancar 13.618 Aset Tidak Lancar 1.603 Total Aset 15.221 Liabilitas Liabilitas Jangka Pendek 6.798 Liabilitas Jangka Panjang 1.298 ... Pendapatan Jasa 79.757 Diskon (43.165) Pendapatan Jasa - Neto 36.592 Beban Penjualan dan Pemasaran (14.119) Laba (rugi) kotor 22.473 ... Ekuitas 7.125",
+     "url": "https://alamisharia.co.id/financial-statement/financial-statement-2022/",
+     "berkas": "sumber_halaman/S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57.txt",
+     "sha256_txt": "0ce89ad7ab6471ec313a2221e23748da9dc3e3f5e251f94fbf353e9e56e0c20f",
+     "bukti_pdf": "mentah/S026/S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57.pdf",
+     "bukti_pdf_asli": "mentah/S026/S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S026/S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57__teks.pdf"
+    },
     "mitra_kerja_sama": {
      "isi": "FAQ ALAMI (arsip Wayback 5 Desember 2022) menyatakan ALAMI bekerja sama dengan BNI untuk Rekening Dana Funder dan sudah bekerja sama dengan asuransi Jamkrindo Syariah.",
      "kutipan": "ALAMI bekerja sama dengan BNI untuk Rekening Dana Funder ... ALAMI sudah bekerja sama dengan asuransi Jamkrindo Syariah",
@@ -10682,7 +10696,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "11_3: Situs alamisharia.co.id tertahan pemeriksaan Cloudflare saat dibuka di tab P11_3 (26 Des 2026). Tidak diklik. Permintaan unduh manual #57 untuk halaman laporan keuangan dicatat. Kutipan tidak ada yang lolos ke fakta: seluruh isian kosong menunggu berkas manual. Isian yang sudah ada tidak dikerjakan ulang. Artikel 2023 (S026__p2_wb_20230610_berizin_ojk_2023.txt) menyebut ALAMI memiliki izin OJK, tetapi itu bukan isian yang diminta. | 10_8: Laporan keuangan di disk berupa stub tanpa angka. | 9_7: Situs alamisharia.co.id pada berkas live (S026__live_01.txt) tertahan pemeriksaan Cloudflare; tab resmi tidak dibuka karena Chrome bersama tidak merespons (tab.py). | 4_8: Halaman tersimpan tidak memuat direksi, pemegang saham, atau angka biaya. Halaman LK 2021 arsip hanya judul dan formulir. Tidak ada isian yang dapat dikutip. | 3_3: Halaman laporan keuangan 2021 di arsip hanya memuat judul dan menu, tanpa angka. Halaman arsip 2021 untuk \"Laporan Keuangan\" sudah diambil; PDF-nya tidak tercatat di Wayback yang tersimpan. Situs live diblokir Cloudflare saat diambil. | 2_3: Halaman live_01 hanya tantangan keamanan Cloudflare. Berkas lama (live_04, live_06, live_09, live_12) tidak ada di disk; isian dari kutipan lama tidak dipakai. Laporan keuangan 2021 arsip hanya memuat placeholder tanpa angka. Tahun berdiri: situs menulis Desember 2017, sedangkan kutipan lama menyebut April 2019 (terdaftar OJK); keduanya perlu dicek. | : Halaman depan situs di arsip berupa data biner rusak, jadi isian diambil dari artikel dan FAQ situs alamisharia.co.id. Tidak ditemukan rincian biaya platform, pendapatan platform, maupun kebijakan data pribadi. Angka TKB (97,32%) tidak dipakai sebagai isian. | 1: Nama PT dan aplikasi cocok. Kutipan segmen berasal dari halaman tentang ALAMI versi Inggris. Kutipan pendapatan hanya menyebut adanya biaya layanan untuk pendana. Biaya perusahaan, tenor, wilayah, dan SDM tidak ditemukan dalam sumber. | 1_pulih: R4_2: Ringkasan laporan keuangan 2025 di situs memuat ekuitas Rp 15.133 juta tetapi tidak merinci modal disetor, sehingga modal_disetor_aktual dikosongkan. Beban operasional tidak dirinci per pos. Keanggotaan AFPI tidak dinyatakan langsung; hanya penyampaian data ke Fintech Data Center AFPI. | R3_3: Nama PT cocok: beranda 2026 memuat \"PT Alami Fintek Sharia\" dan \"Alami Fintek Sharia telah Berizin dan Diawasi oleh Otoritas Jasa Keuangan (OJK)\". Biaya layanan pada FAQ simulasi adalah biaya untuk pendana (pendapatan platform), bukan biaya perusahaan, sehingga tidak diisi sebagai biaya."
+   "catatan": "11_3: Situs alamisharia.co.id tertahan pemeriksaan Cloudflare saat dibuka di tab P11_3 (26 Des 2026). Tidak diklik. Permintaan unduh manual #57 untuk halaman laporan keuangan dicatat. Kutipan tidak ada yang lolos ke fakta: seluruh isian kosong menunggu berkas manual. Isian yang sudah ada tidak dikerjakan ulang. Artikel 2023 (S026__p2_wb_20230610_berizin_ojk_2023.txt) menyebut ALAMI memiliki izin OJK, tetapi itu bukan isian yang diminta. | 11_K: Koordinator 26 Des 2026: halaman https://alamisharia.co.id/laporan-keuangan (dialihkan ke financial-statement-2022) disimpan setelah pengguna mencentang captcha Cloudflare (#57). | 10_8: Laporan keuangan di disk berupa stub tanpa angka. | 9_7: Situs alamisharia.co.id pada berkas live (S026__live_01.txt) tertahan pemeriksaan Cloudflare; tab resmi tidak dibuka karena Chrome bersama tidak merespons (tab.py). | 4_8: Halaman tersimpan tidak memuat direksi, pemegang saham, atau angka biaya. Halaman LK 2021 arsip hanya judul dan formulir. Tidak ada isian yang dapat dikutip. | 3_3: Halaman laporan keuangan 2021 di arsip hanya memuat judul dan menu, tanpa angka. Halaman arsip 2021 untuk \"Laporan Keuangan\" sudah diambil; PDF-nya tidak tercatat di Wayback yang tersimpan. Situs live diblokir Cloudflare saat diambil. | 2_3: Halaman live_01 hanya tantangan keamanan Cloudflare. Berkas lama (live_04, live_06, live_09, live_12) tidak ada di disk; isian dari kutipan lama tidak dipakai. Laporan keuangan 2021 arsip hanya memuat placeholder tanpa angka. Tahun berdiri: situs menulis Desember 2017, sedangkan kutipan lama menyebut April 2019 (terdaftar OJK); keduanya perlu dicek. | : Halaman depan situs di arsip berupa data biner rusak, jadi isian diambil dari artikel dan FAQ situs alamisharia.co.id. Tidak ditemukan rincian biaya platform, pendapatan platform, maupun kebijakan data pribadi. Angka TKB (97,32%) tidak dipakai sebagai isian. | 1: Nama PT dan aplikasi cocok. Kutipan segmen berasal dari halaman tentang ALAMI versi Inggris. Kutipan pendapatan hanya menyebut adanya biaya layanan untuk pendana. Biaya perusahaan, tenor, wilayah, dan SDM tidak ditemukan dalam sumber. | 1_pulih: R4_2: Ringkasan laporan keuangan 2025 di situs memuat ekuitas Rp 15.133 juta tetapi tidak merinci modal disetor, sehingga modal_disetor_aktual dikosongkan. Beban operasional tidak dirinci per pos. Keanggotaan AFPI tidak dinyatakan langsung; hanya penyampaian data ke Fintech Data Center AFPI. | R3_3: Nama PT cocok: beranda 2026 memuat \"PT Alami Fintek Sharia\" dan \"Alami Fintek Sharia telah Berizin dan Diawasi oleh Otoritas Jasa Keuangan (OJK)\". Biaya layanan pada FAQ simulasi adalah biaya untuk pendana (pendapatan platform), bukan biaya perusahaan, sehingga tidak diisi sebagai biaya."
   },
   {
    "kode": "S027",
@@ -11493,6 +11507,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S029/S029__live_pdf_03_ocr__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Perusahaan memiliki 10 karyawan tetap pada 31 Desember 2022 dan 2021 (tidak diaudit), menurut catatan laporan keuangan audit 2022.",
+     "kutipan": "Pada tanggal 31 Desember 2022 dan 2021, Perusahaan memiliki 10 karyawan tetap (tidak diaudit).",
+     "url": "https://web.archive.org/web/20240706114255/https://samir.co.id/assets/surat/Laporan_Audit_Samir_2022_lengkap.pdf",
+     "berkas": "sumber_halaman/S029__p2_wb_20230606_lk_2022.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S029__p2_wb_20230606_lk_2022.txt",
+     "sha256_txt": "62073c3e751ea9b6ec2cb04a4552304bed0e86564810119da1bb96bc8ee66d01",
+     "bukti_pdf": "mentah/S029/S029__p2_wb_20230606_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/S029/S029__p2_wb_20230606_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S029/S029__p2_wb_20230606_lk_2022__teks.pdf"
+    },
     "akta_pendirian": {
      "isi": "PT Sahabat Mikro Fintek didirikan berdasarkan Akta Notaris No. 08 tanggal 9 September 2019 oleh Notaris Wahyuni Asih, S.H., M.Kn. di Tangerang; disahkan Menteri Hukum dan Hak Asasi Manusia melalui Surat Keputusan No. AHU-0046245.AH.01.01 Tahun 2019 tanggal 12 September 2019 (catatan 1 Umum, laporan keuangan 2020) (teks OCR).",
      "kutipan": "didirikan berdasarkan Akta Notaris No. 08 tanggal 9 September 2019 oleh Wahyuni Asih ... Surat Keputusan No. AHU-0046245.AH.01.01 TAHUN 2019 tanggal 12 September 2019",
@@ -11913,63 +11941,9 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "rencana_sdm"
-   ],
-   "penelusuran_isian_kosong": {
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 30,
-     "daftar_berkas": [
-      "S029__awal_syaratketentuan.txt",
-      "S029__kebijakanprivasi.txt",
-      "S029__live_01.txt",
-      "S029__live_02.txt",
-      "S029__live_03.txt",
-      "S029__live_04.txt",
-      "S029__live_05.txt",
-      "S029__live_06.txt",
-      "S029__live_07.txt",
-      "S029__live_08.txt",
-      "S029__live_09.txt",
-      "S029__live_pdf_01.txt",
-      "S029__live_pdf_02.txt",
-      "S029__live_pdf_03.txt",
-      "S029__live_pdf_03_ocr.txt",
-      "S029__login_borrower_reset_password.txt",
-      "S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt",
-      "S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43_ocr.txt",
-      "S029__p2_lk_2023_pdf_live.txt",
-      "S029__p2_lk_2024_pdf.txt",
-      "S029__p2_tentang_kami_putaran6.txt",
-      "S029__p2_wb_20200918_tentang_kami_2020.txt",
-      "S029__p2_wb_20230606_lk_2022.txt",
-      "S029__p2_wb_20230606_lk_2022_ocr.txt",
-      "S029__p2_wb_20240618_lk_2023.txt",
-      "S029__p2_wb_20240618_lk_2023_ocr.txt",
-      "S029__tambahan_1.txt",
-      "S029__tambahan_2.txt",
-      "S029__tambahan_3.txt",
-      "S029_pt_sahabat_mikro_fintek.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S029__live_03.txt (daftar 'Tim Eksekutif' dan 'Tim Pemegang Saham' tanpa nama tercantum)",
-      "S029__live_04.txt (halaman karir: 'karyawan adalah aset terpenting perusahaan', tanpa rencana atau angka SDM; tidak dikutip)",
-      "S029__live_04.txt (halaman karir: hanya kalimat umum, tanpa jumlah karyawan)",
-      "S029__live_pdf_01.txt (Laporan Keuangan 2023) tersimpan, tahun 2024 dipilih karena lebih baru",
-      "S029__live_pdf_03.txt (PDF 2025 berupa gambar tanpa teks)",
-      "S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt (jumlah karyawan tidak tercantum sebagai angka rencana)",
-      "berkas S029 (19): cari 'Tersertifikasi|AFPI' -> 'Tersertifikasi dengan' tanpa nama sertifikasi, tidak dikutip",
-      "berkas diperiksa: S029__awal_syaratketentuan.txt; S029__kebijakanprivasi.txt; S029__live_01.txt sampai live_09.txt; S029__live_pdf_01.txt, live_pdf_02.txt, live_pdf_03_ocr.txt; S029__tambahan_1.txt sampai tambahan_3.txt; S029__login_borrower_reset_password.txt",
-      "grep \"SDM|karyawan|rekrut|karir\" S029: hanya tautan Karir dan klausul pegawai umum",
-      "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT",
-      "putaran 6: tab.py buka https://www.samir.co.id/tentang-kami dan tautan laporan (Tentang Kami tersimpan, tanpa tahun berdiri, sertifikasi, atau rencana SDM)",
-      "putaran 7: kandidat direksi/akta/tahun berdiri (judul bagian laporan, daftar istilah) ditolak; tidak ada akta atau tahun berdiri PT",
-      "rencana_sdm: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
-     ]
-    }
-   },
-   "catatan": "9_1: Entitas dengan dokumen S&K menyebut PT Sejahtera Sama Kita (merek Samir); nama itu tidak dipakai karena daftar memakai PT Sahabat Mikro Fintek dan belum ada bukti tautan di berkas. | 8_3: Sumber utama: laporan keuangan 2020 dari salinan Wayback (berkas *_43.txt, teks OCR dengan tata letak tabel rusak). Nama pemegang saham hanya dikutip dari catatan Akta 06-01-2020; tidak ada persentase per pemegang yang terbaca pasti. | 4_11: Syarat dan ketentuan (S029__awal_syaratketentuan.txt) memakai nama 'PT Sejahtera Sama Kita' yang dikenal dengan merek 'Samir'. Itu nama PT lain (menurut daftar Tempo, PT Sejahtera Sama Kita adalah SamaKita), sehingga kalimat itu tidak dikutip. Laporan audit 2025 memakai nama PT Sahabat Mikro Fintek dan dipakai untuk direksi. Putaran 2: unduhan lk_2020 gagal (kosong); lk_2022 dan lk_2023 hanya sampul dan daftar isi, tanpa angka atau pengurus. Tentang Kami 2020 dipakai untuk tkb90. | 3_1: Laporan keuangan 2024 dipilih sebagai versi yang lebih kuat dari 2023 (S029__live_pdf_01.txt, total aset 28.565). Label 'Tersertifikasi dengan' di beranda tidak menyebut nama sertifikasi, jadi tidak dikutip. | 2_2: Penugasan menyebut berkas S029__r3_dok_lk_2.txt dan S029__r3_dok_lk_3.txt yang tidak ada di disk; isian pemegang saham, modal disetor, tahun berdiri (akta 2019), dan rencana_sdm (10 karyawan tetap 2022) dari berkas itu tidak bisa diverifikasi dan tidak dipakai. Isian kinerja_penyaluran diperbarui dari beranda (Rp9.024.940.900.778), bukan angka lama Rp8.849.173.179.907. Laporan keuangan diambil dari PDF 2024; PDF 2025 berupa gambar tanpa teks. Pendapatan 2023 dari PDF 2023 tidak dimasukkan. | : Halaman depan arsip berupa data biner rusak. Syarat dan ketentuan serta kebijakan privasi di samir.co.id menyebut PT Sejahtera Sama Kita (merek Samir), bukan PT Sahabat Mikro Fintek, sehingga tidak dipakai (ketentuan pengecekan nama PT). Isian hanya dari FAQ samir.co.id yang menyebut Sahabat Mikro. | 1_pulih: R4_6: Berkas awal_syaratketentuan (arsip 2020) menyebut PT Sejahtera Sama Kita; tidak dipakai. Laporan keuangan 2025 berupa gambar tanpa teks. Kolektibilitas di beranda (Lancar 63.70% dst.) bukan TKB90. Angka dalam LK tahun 2022 diambil dari baris berdekatan (PDF per-token). tkb90 hanya muncul sebagai 'TKB90 : 0 %' (11 karakter) di arsip lama, terlalu pendek untuk kutipan."
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
+   "catatan": "11_K: Koordinator 26 Des 2026: PDF LK audit 2022 sebelumnya terpotong 1 MiB; dipulihkan utuh dari tangkapan Wayback 6 Juli 2024. | 9_1: Entitas dengan dokumen S&K menyebut PT Sejahtera Sama Kita (merek Samir); nama itu tidak dipakai karena daftar memakai PT Sahabat Mikro Fintek dan belum ada bukti tautan di berkas. | 8_3: Sumber utama: laporan keuangan 2020 dari salinan Wayback (berkas *_43.txt, teks OCR dengan tata letak tabel rusak). Nama pemegang saham hanya dikutip dari catatan Akta 06-01-2020; tidak ada persentase per pemegang yang terbaca pasti. | 4_11: Syarat dan ketentuan (S029__awal_syaratketentuan.txt) memakai nama 'PT Sejahtera Sama Kita' yang dikenal dengan merek 'Samir'. Itu nama PT lain (menurut daftar Tempo, PT Sejahtera Sama Kita adalah SamaKita), sehingga kalimat itu tidak dikutip. Laporan audit 2025 memakai nama PT Sahabat Mikro Fintek dan dipakai untuk direksi. Putaran 2: unduhan lk_2020 gagal (kosong); lk_2022 dan lk_2023 hanya sampul dan daftar isi, tanpa angka atau pengurus. Tentang Kami 2020 dipakai untuk tkb90. | 3_1: Laporan keuangan 2024 dipilih sebagai versi yang lebih kuat dari 2023 (S029__live_pdf_01.txt, total aset 28.565). Label 'Tersertifikasi dengan' di beranda tidak menyebut nama sertifikasi, jadi tidak dikutip. | 2_2: Penugasan menyebut berkas S029__r3_dok_lk_2.txt dan S029__r3_dok_lk_3.txt yang tidak ada di disk; isian pemegang saham, modal disetor, tahun berdiri (akta 2019), dan rencana_sdm (10 karyawan tetap 2022) dari berkas itu tidak bisa diverifikasi dan tidak dipakai. Isian kinerja_penyaluran diperbarui dari beranda (Rp9.024.940.900.778), bukan angka lama Rp8.849.173.179.907. Laporan keuangan diambil dari PDF 2024; PDF 2025 berupa gambar tanpa teks. Pendapatan 2023 dari PDF 2023 tidak dimasukkan. | : Halaman depan arsip berupa data biner rusak. Syarat dan ketentuan serta kebijakan privasi di samir.co.id menyebut PT Sejahtera Sama Kita (merek Samir), bukan PT Sahabat Mikro Fintek, sehingga tidak dipakai (ketentuan pengecekan nama PT). Isian hanya dari FAQ samir.co.id yang menyebut Sahabat Mikro. | 1_pulih: R4_6: Berkas awal_syaratketentuan (arsip 2020) menyebut PT Sejahtera Sama Kita; tidak dipakai. Laporan keuangan 2025 berupa gambar tanpa teks. Kolektibilitas di beranda (Lancar 63.70% dst.) bukan TKB90. Angka dalam LK tahun 2022 diambil dari baris berdekatan (PDF per-token). tkb90 hanya muncul sebagai 'TKB90 : 0 %' (11 karakter) di arsip lama, terlalu pendek untuk kutipan."
   },
   {
    "kode": "S030",
@@ -15042,6 +15016,48 @@
    "aplikasi": "Amartha",
    "situs": "https://amartha.com/",
    "fakta": {
+    "pemegang_saham": {
+     "isi": "Pemegang saham PT Amartha Mikro Fintek menurut situs resmi Amartha Financial (diakses 2026-12-26): PT Amartha Financial Group dan PT Amartha Starling Ventura. Persentase tidak disebut.",
+     "kutipan": "Pemegang saham PT Amartha Mikro Fintek adalah PT Amartha Financial Group dan PT Amartha Starling Ventura.",
+     "url": "https://amarthafinancial.id/tentang-kami/",
+     "berkas": "sumber_halaman/S037__p2_tentang_afg_p11.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html (tab Chrome agen P11_1)) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/S037__p2_tentang_afg_p11.txt",
+     "sha256_txt": "e390e825b20602a2045a02ee889863d6c5af8587659a8af3c899dbedae6f8cf3",
+     "bukti_pdf": "bukti_pdf/S037/S037__p2_tentang_afg_p11.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S037/S037__p2_tentang_afg_p11.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S037/S037__p2_tentang_afg_p11__teks.pdf"
+    },
+    "direksi_komisaris": {
+     "isi": "Key Management pada halaman situs resmi (snapshot 2026-12-26): Aria Widyanto (Komisaris Utama), Budhi Siswoadji (Direktur Utama), Almira Lasty Adindha Haddade (Direktur), Maedyta Annafiandini (Direktur).",
+     "kutipan": "Aria Widyanto Komisaris Utama Budhi Siswoadji Direktur Utama Almira Lasty Adindha Haddade Direktur Maedyta Annafiandini Direktur",
+     "url": "https://amarthafinancial.id/tentang-kami/",
+     "berkas": "sumber_halaman/S037__p2_tentang_afg_p11.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html (tab Chrome agen P11_1)) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/S037__p2_tentang_afg_p11.txt",
+     "sha256_txt": "e390e825b20602a2045a02ee889863d6c5af8587659a8af3c899dbedae6f8cf3",
+     "bukti_pdf": "bukti_pdf/S037/S037__p2_tentang_afg_p11.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S037/S037__p2_tentang_afg_p11.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S037/S037__p2_tentang_afg_p11__teks.pdf"
+    },
+    "tkb90": {
+     "isi": "TKB90 Amartha sebesar 95,61% menurut Kontan (10 Februari 2026), yang mengutip situs resmi perusahaan. Angka di widget situs resmi saat diambil (2026-12-26) tampil 0%, tidak dipakai.",
+     "kutipan": "Berdasarkan situs resmi perusahaan, Amartha mencatatkan Tingkat Keberhasilan Bayar atau TKB90 sebesar 95,61%.",
+     "url": "https://keuangan.kontan.co.id/news/fintech-amartha-nilai-prospek-pembiayaan-ke-sektor-produktif-masih-besar",
+     "berkas": "sumber_halaman/S037__p2_tkb90_kontan_p11.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "media",
+     "bukti_txt": "sumber_halaman/S037__p2_tkb90_kontan_p11.txt",
+     "sha256_txt": "7c7b882c74813d46da5f9bb0706fc5a6fd962595880b53ad5af70e6a87681fa4",
+     "bukti_pdf": "bukti_pdf/S037/S037__p2_tkb90_kontan_p11.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S037/S037__p2_tkb90_kontan_p11.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S037/S037__p2_tkb90_kontan_p11__teks.pdf"
+    },
     "tenor_dan_plafon": {
      "isi": "Tenor pendanaan di Amartha terdiri atas 1 tahun, 6, 5, 4, 3, 2, dan 1 bulan (syarat dan ketentuan situs resmi). Plafon pendanaan tidak ditemukan di sumber yang tersimpan.",
      "kutipan": "Tenor pendanaan di Amartha terdiri atas 1 (satu) tahun, 6 (enam) bulan, 5 (lima) bulan, 4 (empat) bulan, 3 (tiga) bulan, 2 (dua) bulan, dan 1 (satu) bulan",
@@ -15385,7 +15401,7 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 22,
+     "berkas_arsip_diperiksa": 23,
      "daftar_berkas": [
       "S037__blog_keuangan_gaya_hidup_cara_balik_nama_rumah_sya.txt",
       "S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan.txt",
@@ -15405,6 +15421,7 @@
       "S037__p2_r2_faq.txt",
       "S037__p2_syarat_dan_ketentuan.txt",
       "S037__p2_tentang_afg_p11.txt",
+      "S037__p2_tkb90_kontan_p11.txt",
       "S037__r3_dok_tahunan_1.txt",
       "S037__r3_dok_tahunan_1_ocr.txt",
       "S037__r3_dok_tahunan_2.txt",
@@ -15437,7 +15454,7 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 22,
+     "berkas_arsip_diperiksa": 23,
      "daftar_berkas": [
       "S037__blog_keuangan_gaya_hidup_cara_balik_nama_rumah_sya.txt",
       "S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan.txt",
@@ -15457,6 +15474,7 @@
       "S037__p2_r2_faq.txt",
       "S037__p2_syarat_dan_ketentuan.txt",
       "S037__p2_tentang_afg_p11.txt",
+      "S037__p2_tkb90_kontan_p11.txt",
       "S037__r3_dok_tahunan_1.txt",
       "S037__r3_dok_tahunan_1_ocr.txt",
       "S037__r3_dok_tahunan_2.txt",
@@ -15487,7 +15505,7 @@
      ]
     }
    },
-   "catatan": "10_7: Berkas S037 yang tersimpan adalah laporan keberlanjutan grup Amartha Financial (bukan PT Amartha Mikro Fintek) dan halaman umum. Tidak ada kalimat yang sah untuk isian yang kosong. Isian lain milik S037 sudah ada. | 9_4: Tidak ada laporan keuangan PT Amartha Mikro Fintek di disk untuk isian modal atau akta. Tab Chrome bersama macet. | 4_12: Berkas resmi Amartha (tentang kami, karir, siaran pers, kebijakan privasi, laporan keberlanjutan) tidak memuat pendapatan atau biaya perusahaan PT Amartha Mikro Fintek. Nama komisaris dalam siaran pers milik grup Amartha Financial, bukan PT ini, sehingga ditolak. | 3_6: Halaman laporan keuangan amartha.com/laporan-keuangan (S037__p2_laporan_keuangan.txt, Chrome 2026-12-19) menampilkan 404, sehingga laporan keuangan audit tidak ditemukan. Sumber laporan_keuangan adalah laporan keberlanjutan 2025 yang diarsipkan Wayback 2026-08-14, bukan laporan keuangan audit. S037__blog_* dan S037__live_* berisi artikel umum, bukan sumber fakta perusahaan. | : Halaman depan arsip berupa data biner rusak. Sumber dipakai dari blog amartha.com (investasi emas dan Amartha Prosper). Klaim bagi hasil 15% flat per tahun adalah untuk investor, tidak dimasukkan. Blog balik nama rumah tidak dipakai karena bukan fakta layanan. | 1: Sumber sebagian besar blog (edukasi emas, balik nama rumah, promo pendana). Blog promo bukan profil perusahaan, jadi hanya beranda dan satu baris aplikasi yang dipakai. Tidak ada angka produk, plafon, tenor, biaya, atau SDM. | 1_pulih: R4_2: S037__r3_hal_6.txt adalah halaman direktori wisata Bali tahun 2009 di domain amartha.com (milik pihak lain, diabaikan). Dua laporan tahunan/keberlanjutan berupa PDF gambar tanpa teks, sehingga modal disetor dan beban usaha tidak terbaca. Halaman live memuat nama Amartha Financial Group; nama manajemen adalah tingkat grup, bukan khusus PT Amartha Mikro Fintek. Halaman 2016 menyatakan Amartha belum diawasi OJK saat itu (usang)."
+   "catatan": "11_1: Halaman amarthafinancial.id menyebut PT Amartha Mikro Fintek sebagai pemegang lisensi P2P dan bagian PT Amartha Financial Group. Dokumen laporan keuangan audit 2025 diberitakan terbit tetapi tidak ada berkas teks yang bisa dikutip. | 10_7: Berkas S037 yang tersimpan adalah laporan keberlanjutan grup Amartha Financial (bukan PT Amartha Mikro Fintek) dan halaman umum. Tidak ada kalimat yang sah untuk isian yang kosong. Isian lain milik S037 sudah ada. | 9_4: Tidak ada laporan keuangan PT Amartha Mikro Fintek di disk untuk isian modal atau akta. Tab Chrome bersama macet. | 4_12: Berkas resmi Amartha (tentang kami, karir, siaran pers, kebijakan privasi, laporan keberlanjutan) tidak memuat pendapatan atau biaya perusahaan PT Amartha Mikro Fintek. Nama komisaris dalam siaran pers milik grup Amartha Financial, bukan PT ini, sehingga ditolak. | 3_6: Halaman laporan keuangan amartha.com/laporan-keuangan (S037__p2_laporan_keuangan.txt, Chrome 2026-12-19) menampilkan 404, sehingga laporan keuangan audit tidak ditemukan. Sumber laporan_keuangan adalah laporan keberlanjutan 2025 yang diarsipkan Wayback 2026-08-14, bukan laporan keuangan audit. S037__blog_* dan S037__live_* berisi artikel umum, bukan sumber fakta perusahaan. | : Halaman depan arsip berupa data biner rusak. Sumber dipakai dari blog amartha.com (investasi emas dan Amartha Prosper). Klaim bagi hasil 15% flat per tahun adalah untuk investor, tidak dimasukkan. Blog balik nama rumah tidak dipakai karena bukan fakta layanan. | 1: Sumber sebagian besar blog (edukasi emas, balik nama rumah, promo pendana). Blog promo bukan profil perusahaan, jadi hanya beranda dan satu baris aplikasi yang dipakai. Tidak ada angka produk, plafon, tenor, biaya, atau SDM. | 1_pulih: R4_2: S037__r3_hal_6.txt adalah halaman direktori wisata Bali tahun 2009 di domain amartha.com (milik pihak lain, diabaikan). Dua laporan tahunan/keberlanjutan berupa PDF gambar tanpa teks, sehingga modal disetor dan beban usaha tidak terbaca. Halaman live memuat nama Amartha Financial Group; nama manajemen adalah tingkat grup, bukan khusus PT Amartha Mikro Fintek. Halaman 2016 menyatakan Amartha belum diawasi OJK saat itu (usang)."
   },
   {
    "kode": "S038",
@@ -25969,6 +25987,34 @@
    "aplikasi": "AdaKami",
    "situs": "https://www.adakami.id/",
    "fakta": {
+    "pemegang_saham": {
+     "isi": "Pemegang saham AdaKami menurut situs resmi (diakses 2026-12-26): PT Kami Bersama Indonesia memiliki 99,999% (12.498.040 saham, nilai nominal Rp124.980.400.000) dan PT Dinamika Investasi Indonesia memiliki 0,001% (100 saham, nilai nominal Rp1.000.000).",
+     "kutipan": "PT KBI memiliki kepemilikan 99,999% dari total saham AdaKami yang terdiri dari 12.498.040 saham dengan nilai nominal Rp124.980.400.000. ... PT DII memiliki kepemilikan 0,001% dari total saham AdaKami yang terdiri dari 100 saham dengan nilai nominal Rp1.000.000.",
+     "url": "https://www.adakami.id/about/",
+     "berkas": "sumber_halaman/S064__p2_pemegang_saham_p11.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html (tab Chrome agen P11_1)) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/S064__p2_pemegang_saham_p11.txt",
+     "sha256_txt": "543641cb3f88d38b858951b39dfeb8fdcf1f50108ef62385ef0dc62f85b8a542",
+     "bukti_pdf": "bukti_pdf/S064/S064__p2_pemegang_saham_p11.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S064/S064__p2_pemegang_saham_p11.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S064/S064__p2_pemegang_saham_p11__teks.pdf"
+    },
+    "tkb90": {
+     "isi": "TKB90 AdaKami sebesar 99,82 persen pada kuartal I 2025 (ANTARA, 22 April 2025), menurut pernyataan Chief of Public Affairs AdaKami.",
+     "kutipan": "tingkat keberhasilan pembayaran (TKB90) yang mencapai 99,82 persen",
+     "url": "https://www.antaranews.com/berita/4786745/adakami-salurkan-pembiayaan-rp394-triliun-pada-kuartal-i-2025",
+     "berkas": "sumber_halaman/S064__p2_tkb90_antara_p11.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "media",
+     "bukti_txt": "sumber_halaman/S064__p2_tkb90_antara_p11.txt",
+     "sha256_txt": "f9fb64703700fe5e90de86b9c2e3fda5f50c0c991ec4e0eba20191fe8a89eaf8",
+     "bukti_pdf": "bukti_pdf/S064/S064__p2_tkb90_antara_p11.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S064/S064__p2_tkb90_antara_p11.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S064/S064__p2_tkb90_antara_p11__teks.pdf"
+    },
     "laporan_keuangan": {
      "isi": "Laporan posisi keuangan PT Pembiayaan Digital Indonesia (aplikasi AdaKami) per 31 Desember 2025, dalam jutaan Rupiah: jumlah aset 1.243.651, jumlah liabilitas 780.273, jumlah ekuitas 463.378; laba bersih tahun berjalan 2025 sebesar 112.007 dan pendapatan 2.058.494 (dokumen PDF financial-report-2025 yang diunduh dari tautan di halaman About AdaKami).",
      "kutipan": "Jumlah Ekuitas 463.378 Jumlah Liabilitas dan Ekuitas 1.243.651 ... Laba Bersih Tahun Berjalan 112.007",
@@ -26335,7 +26381,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "10_4: Entitas sukses. Laporan keuangan 2023-2025 tersedia dalam jutaan dan tidak memuat isian yang kosong ini. Web tidak dibuka pada putaran ini. | 9_7: Tab resmi adakami.id tidak dapat dibuka: tab.py gagal karena Chrome bersama tidak merespons. | 8_6: Berkas 2023 (_1) dan 2024 (_3) memuat angka laporan posisi keuangan dan laba rugi dalam jutaan Rupiah; kutipan dibatasi satu berkas, jadi hanya tahun 2025 (_4) yang dipakai untuk isian laporan_keuangan. Tahun 2024 tercatat rugi bersih (13.132) dan tahun 2023 laba bersih 268.550 (dalam berkas masing-masing). Halaman About menyebut Bernardino M. Vega sebagai Direktur Utama; direksi_komisaris sudah ada dan tidak ditulis ulang. Halaman About menyebut kantor di Cyber 2 Tower, Jl. H.R. Rasuna Sahid Blok X-5 No. 13, Jakarta Selatan (alamat_kantor sudah ada). | 4_13: Direksi dari halaman about situs adakami.id. Pemegang saham hanya judul 'Informasi Pemegang Saham' tanpa data. Nama PT pada halaman tidak diverifikasi; keterkaitan lewat merek AdaKami. | 3_4: Entitas sukses. Laporan keuangan 2023 (S064__live_pdf_01.txt: pendapatan 2.239.580, laba bersih 268.550) dan 2024 (S064__live_pdf_02.txt: pendapatan 1.747.936, laba bersih (13.132)) juga tersedia sebagai teks, tetapi isian laporan_keuangan memakai tahun buku 2025 karena terbaru. Angka dalam jutaan rupiah. Pernyataan keanggotaan AFPI diambil dari RIPLAY, bukan dari blog (blog hanya menyebut saran AFPI). | : Halaman depan dan halaman utama di arsip (berkas S064_pt) berisi data biner; sumber yang dipakai adalah artikel blog adakami.id. Artikel blog bersifat umum dan tidak dikutip sebagai produk AdaKami. Angka Rp3,94 triliun di blog bersumber dari ANTARA, bukan dari perusahaan, sehingga tidak diisi. | 2: Sumber halaman depan AdaKami (arsip) dan blog adakami.id (2025-2026). Tidak ada rincian biaya perusahaan atau jumlah karyawan. Angka penyaluran dari blog yang bersumber ANTARA tidak dikutip. | 1_pulih: R4_5: Laporan keuangan di situs hanya ringkasan (dalam jutaan Rupiah) tanpa rincian beban per pos dan tanpa modal disetor. Tab Pemegang Saham dan Tim Eksekutif di halaman Tentang Kami tidak terisi di berkas (kosong). TKB90 tidak ditampilkan (halaman 'Kualitas Dana' tidak ada di berkas)."
+   "catatan": "11_1: Tab about hanya menampilkan pemegang saham setelah diklik 'Informasi Pemegang Saham'. Kalimat 'Periksa TKB' di blog adalah tombol navigasi tanpa angka. | 10_4: Entitas sukses. Laporan keuangan 2023-2025 tersedia dalam jutaan dan tidak memuat isian yang kosong ini. Web tidak dibuka pada putaran ini. | 9_7: Tab resmi adakami.id tidak dapat dibuka: tab.py gagal karena Chrome bersama tidak merespons. | 8_6: Berkas 2023 (_1) dan 2024 (_3) memuat angka laporan posisi keuangan dan laba rugi dalam jutaan Rupiah; kutipan dibatasi satu berkas, jadi hanya tahun 2025 (_4) yang dipakai untuk isian laporan_keuangan. Tahun 2024 tercatat rugi bersih (13.132) dan tahun 2023 laba bersih 268.550 (dalam berkas masing-masing). Halaman About menyebut Bernardino M. Vega sebagai Direktur Utama; direksi_komisaris sudah ada dan tidak ditulis ulang. Halaman About menyebut kantor di Cyber 2 Tower, Jl. H.R. Rasuna Sahid Blok X-5 No. 13, Jakarta Selatan (alamat_kantor sudah ada). | 4_13: Direksi dari halaman about situs adakami.id. Pemegang saham hanya judul 'Informasi Pemegang Saham' tanpa data. Nama PT pada halaman tidak diverifikasi; keterkaitan lewat merek AdaKami. | 3_4: Entitas sukses. Laporan keuangan 2023 (S064__live_pdf_01.txt: pendapatan 2.239.580, laba bersih 268.550) dan 2024 (S064__live_pdf_02.txt: pendapatan 1.747.936, laba bersih (13.132)) juga tersedia sebagai teks, tetapi isian laporan_keuangan memakai tahun buku 2025 karena terbaru. Angka dalam jutaan rupiah. Pernyataan keanggotaan AFPI diambil dari RIPLAY, bukan dari blog (blog hanya menyebut saran AFPI). | : Halaman depan dan halaman utama di arsip (berkas S064_pt) berisi data biner; sumber yang dipakai adalah artikel blog adakami.id. Artikel blog bersifat umum dan tidak dikutip sebagai produk AdaKami. Angka Rp3,94 triliun di blog bersumber dari ANTARA, bukan dari perusahaan, sehingga tidak diisi. | 2: Sumber halaman depan AdaKami (arsip) dan blog adakami.id (2025-2026). Tidak ada rincian biaya perusahaan atau jumlah karyawan. Angka penyaluran dari blog yang bersumber ANTARA tidak dikutip. | 1_pulih: R4_5: Laporan keuangan di situs hanya ringkasan (dalam jutaan Rupiah) tanpa rincian beban per pos dan tanpa modal disetor. Tab Pemegang Saham dan Tim Eksekutif di halaman Tentang Kami tidak terisi di berkas (kosong). TKB90 tidak ditampilkan (halaman 'Kualitas Dana' tidak ada di berkas)."
   },
   {
    "kode": "S065",
@@ -27544,6 +27590,48 @@
    "aplikasi": "DUMI",
    "situs": "minjem.com",
    "fakta": {
+    "akta_pendirian": {
+     "isi": "PT Fidac Inovasi Teknologi didirikan pada 10 Oktober 2017 berdasarkan Akta Notaris No. 7 dari Notaris Azhar, SH., di Purwakarta; disahkan Menteri Hukum dan Hak Asasi Manusia dengan No. AHU-0051334.AH.01.01 tanggal 14 November 2017 (catatan 1 laporan keuangan audit 2023).",
+     "kutipan": "didirikan pada tanggal 10 Oktober 2017 berdasarkan Akta Notaris No. 7 dari Notaris Azhar, SH., di Purwakarta. Akta pendirian tersebut telah mendapatkan pengesahan dari Menteri Hukum dan Hak Asasi Manusia Republik Indonesia dengan No. AHU-0051334.AH.01.01 tanggal 14 November 2017",
+     "url": "https://web.archive.org/web/20240808150037/https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+     "berkas": "sumber_halaman/S068__p2_wb_20240808_lk_2023.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S068__p2_wb_20240808_lk_2023.txt",
+     "sha256_txt": "a4a746fc3881a7e8a18bb8ee4840d5b5570105a6e1dc7c3d240e12aa728355e5",
+     "bukti_pdf": "mentah/S068/S068__p2_wb_20240808_lk_2023.pdf",
+     "bukti_pdf_asli": "mentah/S068/S068__p2_wb_20240808_lk_2023.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S068/S068__p2_wb_20240808_lk_2023__teks.pdf"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham per 31 Desember 2023 dan 2022: Siska Amalia 49.000 saham (98,00%, Rp4.900.000.000) dan Ade Suhud Riyadi 1.000 saham (2,00%, Rp100.000.000); jumlah 50.000 saham (100,00%, Rp5.000.000.000).",
+     "kutipan": "The composition of the Company’s shareholders as at December 31, 2023 and 2022 is as follows: ... Siska Amalia 49.000 98,00% 4.900.000.000 Ade Suhud Riyadi 1.000 2,00% 100.000.000",
+     "url": "https://web.archive.org/web/20240808150037/https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+     "berkas": "sumber_halaman/S068__p2_wb_20240808_lk_2023.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S068__p2_wb_20240808_lk_2023.txt",
+     "sha256_txt": "a4a746fc3881a7e8a18bb8ee4840d5b5570105a6e1dc7c3d240e12aa728355e5",
+     "bukti_pdf": "mentah/S068/S068__p2_wb_20240808_lk_2023.pdf",
+     "bukti_pdf_asli": "mentah/S068/S068__p2_wb_20240808_lk_2023.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S068/S068__p2_wb_20240808_lk_2023__teks.pdf"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal ditempatkan dan disetor penuh 50.000 lembar saham sebesar Rp5.000.000.000 pada 31 Desember 2023 dan 2022 (laporan posisi keuangan audit 2023).",
+     "kutipan": "Modal ditempatkan dan disetor penuh 50.000 lembar saham pada 31 Desember 2023 dan 2022 16 5.000.000.000 5.000.000.000",
+     "url": "https://web.archive.org/web/20240808150037/https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+     "berkas": "sumber_halaman/S068__p2_wb_20240808_lk_2023.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S068__p2_wb_20240808_lk_2023.txt",
+     "sha256_txt": "a4a746fc3881a7e8a18bb8ee4840d5b5570105a6e1dc7c3d240e12aa728355e5",
+     "bukti_pdf": "mentah/S068/S068__p2_wb_20240808_lk_2023.pdf",
+     "bukti_pdf_asli": "mentah/S068/S068__p2_wb_20240808_lk_2023.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S068/S068__p2_wb_20240808_lk_2023__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tentang Kami DUMI (arsip Wayback 8 Juni 2023) mencantumkan Arief Sugiyo sebagai Presiden Komisaris Independen, Harry Fardan Zaini sebagai Presiden Direktur, dan Bayu Sasongko sebagai Direktur.",
      "kutipan": "Arief Sugiyo Presiden Komisaris Independen ... Harry Fardan Zaini Presiden Direktur ... Bayu Sasongko Direktur",
@@ -27887,7 +27975,7 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "S068__cara_menyiapkan_dana_darurat.txt",
       "S068__id_kebijakan_privasi.txt",
@@ -27895,7 +27983,6 @@
       "S068__kontak_3_2.txt",
       "S068__p2_wb_20230608_tentang_wb.txt",
       "S068__p2_wb_20240808_lk_2023.txt",
-      "S068__p2_wb_20240808_lk_2023_ocr.txt",
       "S068__p2_wb_20250708_wb_beranda_2025.txt",
       "S068__tentang.txt",
       "S068_pt_fidac_inovasi_teknologi.txt"
@@ -27914,7 +28001,7 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
       "S068__cara_menyiapkan_dana_darurat.txt",
       "S068__id_kebijakan_privasi.txt",
@@ -27922,7 +28009,6 @@
       "S068__kontak_3_2.txt",
       "S068__p2_wb_20230608_tentang_wb.txt",
       "S068__p2_wb_20240808_lk_2023.txt",
-      "S068__p2_wb_20240808_lk_2023_ocr.txt",
       "S068__p2_wb_20250708_wb_beranda_2025.txt",
       "S068__tentang.txt",
       "S068_pt_fidac_inovasi_teknologi.txt"
@@ -27939,7 +28025,7 @@
      ]
     }
    },
-   "catatan": "10_5: Laporan keuangan 2023 OCR tidak memuat catatan modal yang bisa dikutip; angka OCR dalam LK tidak dipakai. | 9_8: PDF pindai, perlu OCR: S068__p2_wb_20240808_lk_2023.txt (LK audited 31 Desember 2023 dan 2022; PDF asli di mentah/S068/S068__p2_wb_20240808_lk_2023.pdf, teks tersimpan hanya sampul). Tidak ada isian terisi dari entitas ini. | 4_7: Tab ke minjem.com gagal (chrome-error), tautan laporan tidak terbaca. Berkas sumber dibaca (kebijakan privasi, syarat dan ketentuan, artikel). Tidak ada keterangan biaya atau pendapatan. Angka penyaluran dan TKB90 di beranda hanya ada di berkas dataset_90_30 tanpa baris Sumber. | 3_4: Entitas sukses. Laporan keuangan PDF 2020, 2021, dan 2022 ada di arsip Wayback (wp-content/uploads 2023), tetapi hanya 2023 yang berhasil disimpan sebagai teks; 2022 menghasilkan 0 karakter. Angka laporan tidak bisa dikutip karena halaman angka berupa gambar. Akta pendirian tidak terbaca teksnya. Halaman Tentang Kami (2023) memuat direksi dan komisaris, tetapi itu sudah ada di isian rencana_sdm, sehingga tidak dicatat ulang. | 2_1: Fakta lama tahun_berdiri (Oktober 2017, arsip 2022) dan sertifikasi (ISO 27001, arsip Jan 2022) berasal dari berkas r3_hal yang tidak ada di sumber_halaman, sehingga tidak dipakai. Arsip 2023 menyebut operasional sejak 2019. Entitas tetap berstatus sukses menurut daftar. | : Halaman depan, FAQ, dan halaman Syarat dan Ketentuan di arsip memuat iklan judi daring yang disisipkan (slot, casino, dan sejenisnya). Kalimat judi itu diabaikan dan tidak dikutip. Halaman tentang dan kebijakan privasi dipakai sebagai sumber utama. | 1_pulih: R4_10: S068__r3_lk_1.txt hanya daftar judul laporan (Desember 2020 audited), tanpa angka. Halaman depan di berkas dataset menyisipkan teks judi (spam) yang diabaikan. Angka penyaluran (Rp 3.1T sejak berdiri, 41.327 penerima dana, per Jan 2025) ada di dataset tetapi dipisah baris, tidak dikutip."
+   "catatan": "11_K: Koordinator 26 Des 2026: PDF LK audit 2023 sebelumnya terpotong 1 MiB; dipulihkan utuh dari tangkapan Wayback 31 Agustus 2024 (lihat baris kepala berkas). | 10_5: Laporan keuangan 2023 OCR tidak memuat catatan modal yang bisa dikutip; angka OCR dalam LK tidak dipakai. | 9_8: PDF pindai, perlu OCR: S068__p2_wb_20240808_lk_2023.txt (LK audited 31 Desember 2023 dan 2022; PDF asli di mentah/S068/S068__p2_wb_20240808_lk_2023.pdf, teks tersimpan hanya sampul). Tidak ada isian terisi dari entitas ini. | 4_7: Tab ke minjem.com gagal (chrome-error), tautan laporan tidak terbaca. Berkas sumber dibaca (kebijakan privasi, syarat dan ketentuan, artikel). Tidak ada keterangan biaya atau pendapatan. Angka penyaluran dan TKB90 di beranda hanya ada di berkas dataset_90_30 tanpa baris Sumber. | 3_4: Entitas sukses. Laporan keuangan PDF 2020, 2021, dan 2022 ada di arsip Wayback (wp-content/uploads 2023), tetapi hanya 2023 yang berhasil disimpan sebagai teks; 2022 menghasilkan 0 karakter. Angka laporan tidak bisa dikutip karena halaman angka berupa gambar. Akta pendirian tidak terbaca teksnya. Halaman Tentang Kami (2023) memuat direksi dan komisaris, tetapi itu sudah ada di isian rencana_sdm, sehingga tidak dicatat ulang. | 2_1: Fakta lama tahun_berdiri (Oktober 2017, arsip 2022) dan sertifikasi (ISO 27001, arsip Jan 2022) berasal dari berkas r3_hal yang tidak ada di sumber_halaman, sehingga tidak dipakai. Arsip 2023 menyebut operasional sejak 2019. Entitas tetap berstatus sukses menurut daftar. | : Halaman depan, FAQ, dan halaman Syarat dan Ketentuan di arsip memuat iklan judi daring yang disisipkan (slot, casino, dan sejenisnya). Kalimat judi itu diabaikan dan tidak dikutip. Halaman tentang dan kebijakan privasi dipakai sebagai sumber utama. | 1_pulih: R4_10: S068__r3_lk_1.txt hanya daftar judul laporan (Desember 2020 audited), tanpa angka. Halaman depan di berkas dataset menyisipkan teks judi (spam) yang diabaikan. Angka penyaluran (Rp 3.1T sejak berdiri, 41.327 penerima dana, per Jan 2025) ada di dataset tetapi dipisah baris, tidak dikutip."
   },
   {
    "kode": "S069",

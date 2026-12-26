@@ -6,6 +6,36 @@
  "aplikasi": "DUMI",
  "situs": "minjem.com",
  "fakta": {
+  "akta_pendirian": {
+   "isi": "PT Fidac Inovasi Teknologi didirikan pada 10 Oktober 2017 berdasarkan Akta Notaris No. 7 dari Notaris Azhar, SH., di Purwakarta; disahkan Menteri Hukum dan Hak Asasi Manusia dengan No. AHU-0051334.AH.01.01 tanggal 14 November 2017 (catatan 1 laporan keuangan audit 2023).",
+   "kutipan": "didirikan pada tanggal 10 Oktober 2017 berdasarkan Akta Notaris No. 7 dari Notaris Azhar, SH., di Purwakarta. Akta pendirian tersebut telah mendapatkan pengesahan dari Menteri Hukum dan Hak Asasi Manusia Republik Indonesia dengan No. AHU-0051334.AH.01.01 tanggal 14 November 2017",
+   "url": "https://web.archive.org/web/20240808150037/https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20240808_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20240808_lk_2023__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham per 31 Desember 2023 dan 2022: Siska Amalia 49.000 saham (98,00%, Rp4.900.000.000) dan Ade Suhud Riyadi 1.000 saham (2,00%, Rp100.000.000); jumlah 50.000 saham (100,00%, Rp5.000.000.000).",
+   "kutipan": "The composition of the Company’s shareholders as at December 31, 2023 and 2022 is as follows: ... Siska Amalia 49.000 98,00% 4.900.000.000 Ade Suhud Riyadi 1.000 2,00% 100.000.000",
+   "url": "https://web.archive.org/web/20240808150037/https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20240808_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20240808_lk_2023__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh 50.000 lembar saham sebesar Rp5.000.000.000 pada 31 Desember 2023 dan 2022 (laporan posisi keuangan audit 2023).",
+   "kutipan": "Modal ditempatkan dan disetor penuh 50.000 lembar saham pada 31 Desember 2023 dan 2022 16 5.000.000.000 5.000.000.000",
+   "url": "https://web.archive.org/web/20240808150037/https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20240808_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20240808_lk_2023__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tentang Kami DUMI (arsip Wayback 8 Juni 2023) mencantumkan Arief Sugiyo sebagai Presiden Komisaris Independen, Harry Fardan Zaini sebagai Presiden Direktur, dan Bayu Sasongko sebagai Direktur.",
    "kutipan": "Arief Sugiyo Presiden Komisaris Independen ... Harry Fardan Zaini Presiden Direktur ... Bayu Sasongko Direktur",
@@ -277,7 +307,6 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__kontak_3_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20230608_tentang_wb.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20240808_lk_2023.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20240808_lk_2023_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20250708_wb_beranda_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__tentang.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__cara_menyiapkan_dana_darurat.pdf",

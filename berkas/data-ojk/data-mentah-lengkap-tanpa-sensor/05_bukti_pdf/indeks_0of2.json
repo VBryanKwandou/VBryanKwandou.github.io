@@ -3899,5 +3899,57 @@
   "cetak_teks": "bukti_pdf/X016/X016__p2_sini__teks.pdf",
   "sha256_cetak_teks": "81dec8b74ac610a7f7996231535b6b59f23c4701cb526e553043453360c031b5",
   "selesai": true
+ },
+ "S029__p2_wb_20230606_lk_2022.txt": {
+  "kode": "S029",
+  "berkas_txt": "sumber_halaman/S029__p2_wb_20230606_lk_2022.txt",
+  "sha256_txt": "62073c3e751ea9b6ec2cb04a4552304bed0e86564810119da1bb96bc8ee66d01",
+  "url": "https://web.archive.org/web/20240706114255/https://samir.co.id/assets/surat/Laporan_Audit_Samir_2022_lengkap.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/S029/S029__p2_wb_20230606_lk_2022.pdf",
+  "sha256_pdf_asli": "391e4d1655fc2cab425b3d825cb179b7da7b08fe581e0ab8a9ac24b7860b45af",
+  "cetak_teks": "bukti_pdf/S029/S029__p2_wb_20230606_lk_2022__teks.pdf",
+  "sha256_cetak_teks": "4b5264a8de0ba09cbb22e724e09c2c750a1d48e712b6f2b9e28652bac03c5d36",
+  "selesai": true
+ },
+ "S037__p2_tkb90_kontan_p11.txt": {
+  "kode": "S037",
+  "berkas_txt": "sumber_halaman/S037__p2_tkb90_kontan_p11.txt",
+  "sha256_txt": "7c7b882c74813d46da5f9bb0706fc5a6fd962595880b53ad5af70e6a87681fa4",
+  "url": "https://keuangan.kontan.co.id/news/fintech-amartha-nilai-prospek-pembiayaan-ke-sektor-produktif-masih-besar",
+  "diakses": "2026-12-26 (html); bahan mentah: mentah/S037/S037__p2_tkb90_kontan_p11.html sha256 da8375e053f75af6938714e299ed3243b685f106f646659cdcab9b900a8725e5",
+  "cetak_halaman": "bukti_pdf/S037/S037__p2_tkb90_kontan_p11.pdf",
+  "sha256_cetak": "ab7f0302dc98f1682974286a1b243fb35286e2d184a1ede68b2d0fdb23dd6474",
+  "cara_cetak": "halaman_langsung",
+  "kemiripan_teks": 0.55,
+  "cetak_teks": "bukti_pdf/S037/S037__p2_tkb90_kontan_p11__teks.pdf",
+  "sha256_cetak_teks": "110e9d407ec8061772a0b516777b041a9fe85ac8dcecaaa95e806711173a13c9",
+  "selesai": true
+ },
+ "S064__p2_tkb90_antara_p11.txt": {
+  "kode": "S064",
+  "berkas_txt": "sumber_halaman/S064__p2_tkb90_antara_p11.txt",
+  "sha256_txt": "f9fb64703700fe5e90de86b9c2e3fda5f50c0c991ec4e0eba20191fe8a89eaf8",
+  "url": "https://www.antaranews.com/berita/4786745/adakami-salurkan-pembiayaan-rp394-triliun-pada-kuartal-i-2025",
+  "diakses": "2026-12-26 (html); bahan mentah: mentah/S064/S064__p2_tkb90_antara_p11.html sha256 056ccee07aa87ea1a2e96c05c6bc1a42f867311cee2991b3c467ec897c3fcaed",
+  "cetak_halaman": "bukti_pdf/S064/S064__p2_tkb90_antara_p11.pdf",
+  "sha256_cetak": "da7c15651ffe8e653db445ecf8fa4bbeffc5d2060aa6981cf437d280c9af1ea5",
+  "cara_cetak": "halaman_langsung",
+  "kemiripan_teks": 0.82,
+  "cetak_teks": "bukti_pdf/S064/S064__p2_tkb90_antara_p11__teks.pdf",
+  "sha256_cetak_teks": "556f34447cbab536f18636f3c2a6db94f33422c1f8d81a8818a876ea7f7e8061",
+  "selesai": true
+ },
+ "S068__p2_wb_20240808_lk_2023.txt": {
+  "kode": "S068",
+  "berkas_txt": "sumber_halaman/S068__p2_wb_20240808_lk_2023.txt",
+  "sha256_txt": "d4d57a368e4d4c9a48cddcfc4ee70f17a58dd13b22e59673bb54acc5ba2bb7b9",
+  "url": "https://web.archive.org/web/20240808150037/https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/S068/S068__p2_wb_20240808_lk_2023.pdf",
+  "sha256_pdf_asli": "32340e2e05754e9a0e6ee4ff9020c7a51934783a8b7ff3ba4d7459d6dedb841d",
+  "cetak_teks": "bukti_pdf/S068/S068__p2_wb_20240808_lk_2023__teks.pdf",
+  "sha256_cetak_teks": "bfa77b2ea9aa559475b134cf9bed30afa8256b79f6405c13fcd5939db61c8028",
+  "selesai": true
  }
 }

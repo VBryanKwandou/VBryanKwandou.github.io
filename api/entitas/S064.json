@@ -6,6 +6,28 @@
  "aplikasi": "AdaKami",
  "situs": "https://www.adakami.id/",
  "fakta": {
+  "pemegang_saham": {
+   "isi": "Pemegang saham AdaKami menurut situs resmi (diakses 2026-12-26): PT Kami Bersama Indonesia memiliki 99,999% (12.498.040 saham, nilai nominal Rp124.980.400.000) dan PT Dinamika Investasi Indonesia memiliki 0,001% (100 saham, nilai nominal Rp1.000.000).",
+   "kutipan": "PT KBI memiliki kepemilikan 99,999% dari total saham AdaKami yang terdiri dari 12.498.040 saham dengan nilai nominal Rp124.980.400.000. ... PT DII memiliki kepemilikan 0,001% dari total saham AdaKami yang terdiri dari 100 saham dengan nilai nominal Rp1.000.000.",
+   "url": "https://www.adakami.id/about/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_pemegang_saham_p11.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_pemegang_saham_p11.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_pemegang_saham_p11__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 AdaKami sebesar 99,82 persen pada kuartal I 2025 (ANTARA, 22 April 2025), menurut pernyataan Chief of Public Affairs AdaKami.",
+   "kutipan": "tingkat keberhasilan pembayaran (TKB90) yang mencapai 99,82 persen",
+   "url": "https://www.antaranews.com/berita/4786745/adakami-salurkan-pembiayaan-rp394-triliun-pada-kuartal-i-2025",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_tkb90_antara_p11.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_tkb90_antara_p11.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_tkb90_antara_p11__teks.pdf"
+   ]
+  },
   "laporan_keuangan": {
    "isi": "Laporan posisi keuangan PT Pembiayaan Digital Indonesia (aplikasi AdaKami) per 31 Desember 2025, dalam jutaan Rupiah: jumlah aset 1.243.651, jumlah liabilitas 780.273, jumlah ekuitas 463.378; laba bersih tahun berjalan 2025 sebesar 112.007 dan pendapatan 2.058.494 (dokumen PDF financial-report-2025 yang diunduh dari tautan di halaman About AdaKami).",
    "kutipan": "Jumlah Ekuitas 463.378 Jumlah Liabilitas dan Ekuitas 1.243.651 ... Laba Bersih Tahun Berjalan 112.007",
@@ -335,6 +357,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__live_pdf_03__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_lk_2025__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_pemegang_saham_p11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_pemegang_saham_p11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_tkb90_antara_p11.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_tkb90_antara_p11__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S064/live_01_financial-report-2023.pdf",
