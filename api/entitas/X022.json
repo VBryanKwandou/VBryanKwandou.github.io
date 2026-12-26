@@ -6,6 +6,17 @@
  "aplikasi": "ModalUsaha",
  "situs": "MODALUSAHA.ID",
  "fakta": {
+  "kinerja_penyaluran": {
+   "isi": "Halaman Tentang Kami (arsip Wayback 30 September 2020) mencantumkan total akumulasi pinjaman sejak berdiri sebesar 21.126 Juta.",
+   "kutipan": "21.126 Juta Total Akumulasi Pinjaman sejak berdiri.",
+   "url": "https://web.archive.org/web/20200930052753/http://modalusaha.id/tentang-kami",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__p2_wb_20200930_r3_wb_tentang.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_wb_20200930_r3_wb_tentang.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_wb_20200930_r3_wb_tentang__teks.pdf"
+   ]
+  },
   "akta_pendirian": {
    "isi": "Registri pihak ketiga companyhouse.id mencatat PT. Indo Fintek Digital dengan nomor SK AHU-0044979.AH.01.02.TAHUN 2020, akta nomor 77 tanggal 30 Juni 2020; nama notaris tidak tercantum di halaman ini.",
    "kutipan": "AHU-0044979.AH.01.02.TAHUN 2020 ... Deed Date 30 June 2020",
@@ -220,6 +231,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_companyhouse__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_ojk_10jun2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_ojk_10jun2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_wb_20200930_r3_wb_tentang.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_wb_20200930_r3_wb_tentang__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__privasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__privasi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X022_pse.pdf",

@@ -6,6 +6,16 @@
  "aplikasi": "KrediFazz",
  "situs": "www.kredifazz.id",
  "fakta": {
+  "laporan_keuangan_lengkap": {
+   "isi": "Laporan keuangan tahunan PT Kredifazz Digital Indonesia untuk tahun buku 2025 (per 31 Desember 2025, dalam jutaan rupiah): Total Aset 470.416; Jumlah Pendapatan 1.059.751; Total Ekuitas 115.487; Laba bersih tahun berjalan 26.765. Opini audit 2025 tertera tanpa modifikasi.",
+   "kutipan": "Total Aset 470,416 ... Jumlah Pendapatan 1,059,751 ... Total Ekuitas 115,487 ... Laba bersih tahun berjalan 26,765",
+   "url": "https://www.kredifazz.id/docs/FinancialReporting2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S015__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S015/S015__live_pdf_02__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Direksi PT Kredifazz Digital Indonesia: Anita (Direktur Utama) dan Joelian Samuel (Direktur). Dewan Komisaris: Umang Rustagi (Komisaris Utama) dan Masa Paskalis Lingga (Komisaris). Data halaman disclosure diakses 2026-12-19; tidak memuat tanggal jabatan.",
    "kutipan": "Profil Direksi PT Kredifazz Digital Indonesia\nAnita\nDirektur Utama\nLihat Profil\nJoelian Samuel\nDirektur\nLihat Profil\nProfil Dewan Komisaris PT Kredifazz Digital Indonesia\nUmang Rustagi\nKomisaris Utama\nLihat Profil\nMasa Paskalis Lingga\nKomisaris",

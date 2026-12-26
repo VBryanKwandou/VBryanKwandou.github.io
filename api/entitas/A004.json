@@ -6,6 +6,26 @@
  "aplikasi": "AwanTunai",
  "situs": "https://awantunai.co.id/",
  "fakta": {
+  "modal_disetor_aktual": {
+   "isi": "Laporan keuangan 2025 mencatat modal ditempatkan dan disetor 11.070 saham seri A dan 532 saham seri B, senilai 37.670.000.000 (dinyatakan dalam rupiah).",
+   "kutipan": "Issued and paid-in 11,070 shares ... 37.670.000.000  37.670.000.000 series A and 532 shares series B",
+   "url": "https://awantunai.co.id/wp-content/uploads/2026/11/Laporan-Keuangan-PT-Simplefi-Teknologi-Indonesia-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_lk_2025__teks.pdf"
+   ]
+  },
+  "direksi_komisaris": {
+   "isi": "Tabel susunan Dewan Komisaris dan Direksi di laporan keuangan 2025 (kolom 2025 lalu 2024): Komisaris Dino Setiawan (2025 dan 2024); satu kursi komisaris kosong (-) pada 2025 dan diisi Rico Usthavia Frans pada 2024; Direktur Christian Chandra Gunawan dan Prada Novan Irfani (2025 dan 2024).",
+   "kutipan": "Komisaris : Dino Setiawan Dino Setiawan : Commissioner Komisaris : - Rico Usthavia Frans : Commissioner Direktur : Christian Chandra Gunawan Christian Chandra Gunawan : Director Direktur : Prada Novan Irfani Prada Novan Irfani : Director",
+   "url": "https://awantunai.co.id/wp-content/uploads/2026/11/Laporan-Keuangan-PT-Simplefi-Teknologi-Indonesia-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_lk_2025__teks.pdf"
+   ]
+  },
   "akta_pendirian": {
    "isi": "Catatan a. Pendirian dan informasi umum pada laporan keuangan audited 31 Desember 2025 PT SimpleFi Teknologi Indonesia: didirikan berdasarkan Akta Notaris No. 300 tanggal 22 Juni 2015 dari Yunita Aristina, S.H., M.Kn., Notaris di Jakarta Utara; disahkan Menteri Hukum dan HAM dengan AHU-2444794.AH.01.01 Tahun 2015.",
    "kutipan": "didirikan berdasarkan Akta Notaris No. 300 tanggal ... 22 Juni 2015 dari Yunita Aristina, S.H., M.Kn. Notaris ... No.AHU-2444794.AH.01.01. Tahun 2015 tanggal",
@@ -273,6 +293,7 @@
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A004_pt_simplefi_teknologi_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_lk_2025.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_lk_2025_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_p8_tentang.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_awantempo_en.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_wb_20240525_tentang_kami_en.txt",

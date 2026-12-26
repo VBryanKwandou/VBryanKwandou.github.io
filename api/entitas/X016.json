@@ -6,6 +6,17 @@
  "aplikasi": "",
  "situs": "",
  "fakta": {
+  "alamat_kantor": {
+   "isi": "Kedudukan PT Digital Synergy Technology di Jakarta Barat, menurut direktori sini.id. Direktori hanya memberi tingkat kota, bukan alamat gedung.",
+   "kutipan": "Jakarta Barat location precision: city centroid Jakarta Barat — not a building location",
+   "url": "https://sini.id/en/company/pt-digital-synergy-technology-4acvu8",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X016__p2_sini.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_sini.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_sini__teks.pdf"
+   ]
+  },
   "tahun_berdiri": {
    "isi": "Profil Preqin (direktori pihak ketiga, bukan dokumen resmi) mencantumkan Established 2017 dan lokasi Jakarta untuk PT Digital Synergy Technology.",
    "kutipan": "Established 2017",
@@ -89,6 +100,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_newall_ojk__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_preqin.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_preqin__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_sini.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X016/X016__p2_sini__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X016_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X016_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X016_pse.png",

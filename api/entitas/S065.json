@@ -6,6 +6,56 @@
  "aplikasi": "Modal Nasional",
  "situs": "www.modalnasional.co.id",
  "fakta": {
+  "akta_pendirian": {
+   "isi": "Didirikan berdasarkan Akta Pendirian Perusahaan Nomor 10 tanggal 17 September 2018 yang dibuat di hadapan Notaris Hendra Justin FU, S.H., M.Kn., Notaris di Kabupaten Karawang; pengesahan Menteri dengan Surat Keputusan yang di teks OCR tertulis 'AHU-044908.AH.01 .01 Tahun 20138' tanggal 21 September 2018. Sumber: catatan 1 laporan keuangan tahun buku 2020 (disajikan kembali).",
+   "kutipan": "PT SOLUSI TEKNOLOGI FINANSIAL didirikan berdasarkan Akta Pendirian Perusahaan Nomor 10 pada tanggal 17 September 2018 yang dibuat di hadapan Notaris Hendra Justin FU, S.H. ,M.Kn., Notaris di Kabupaten Karawang ... dengan Surat Keputusan AHU-044908.AH.01 .01 Tahun 20138 tanggal 21 September 2018",
+   "url": "https://drive.google.com/file/d/1xIIbJ0SlE2fkOpmBF-tt0_Byo2togJ9s/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Didirikan pada 17 September 2018 (Akta Pendirian Nomor 10), menurut catatan 1 LK tahun buku 2020 (disajikan kembali).",
+   "kutipan": "PT SOLUSI TEKNOLOGI FINANSIAL didirikan berdasarkan Akta Pendirian Perusahaan Nomor   10 pada ... tanggal 17 September 2018 yang dibuat di hadapan Notaris Hendra Justin FU, S.H. ,M.Kn.",
+   "url": "https://drive.google.com/file/d/1xIIbJ0SlE2fkOpmBF-tt0_Byo2togJ9s/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal dasar Rp10.000.000.000 (10.000 lembar, nilai nominal Rp1.000.000) yang ditempatkan dan disetor penuh, posisi 31 Desember 2020 menurut LK 2020 (disajikan kembali). Angka baris 'Modal Disetor' pada neraca tidak terbaca di OCR.",
+   "kutipan": "Rp10.000.000.000,- terbagi atas 10.000 dengan nilai ... nominal Rp. 1.000.000,- per lembar saham telah ditempak=tkan dan disetor penuh.",
+   "url": "https://drive.google.com/file/d/1xIIbJ0SlE2fkOpmBF-tt0_Byo2togJ9s/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "LK tahun buku 2023 (PT Solusi Teknologi Finansial, auditor Andi Ruswandi Wisnu & Rekan, opini Wajar dengan Pengecualian): per 31 Desember 2023 total aset Rp10.450.927.578, total liabilitas Rp2.489.572.353, total ekuitas Rp7.961.355.225; rugi tahun berjalan (1.405.132.174).",
+   "kutipan": "Laporan Posisi Keuangan Per 31 Desember 2023 (dalam mata uang Rupiah) TOTAL ASET 10.450.927.578 TOTAL LIABILITAS 2.489.572.353 TOTAL EKUITAS 7.961.355.225 ... RUGI TAHUN BERJALAN (1.405.132.174) ... Opini Wajar dengan Pengecualian Kami telah mengaudit laporan keuangan PT Solusi Teknologi Finansial ... Kantor Akuntan Publik Andi Ruswandi Wisnu & Rekan",
+   "url": "https://drive.google.com/file/d/112pJ2YZlLH6SdNNcc77vIPegzjcc3tfw/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2_ocr__teks.pdf"
+   ]
+  },
+  "rencana_sdm": {
+   "isi": "Perusahaan memiliki 42 karyawan tetap per 31 Desember 2022 (LK 2022, tidak diaudit).",
+   "kutipan": "Pada tanggal 31 Desember 2022 dan 2021, Perusahaan memiliki masing-masing 42 karyawan tetap (tidak",
+   "url": "https://drive.google.com/file/d/1_0OtyyzSuBDl0w8x6mGuPHPz93VwzlCB/view?usp=sharing",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tentang Kami Modal Nasional (arsip Wayback 27 Jan 2023) menyebut Even sebagai Direktur Utama PT Solusi Teknologi Finansial dengan saham 72%, dan Frekartini J P. sebagai Direktur dengan saham 25%.",
    "kutipan": "Even seorang Direktur Utama di PT. Solusi Teknologi Finansial sekaligus pemegang saham terbesar 72% ... Frekartini J P. seorang Direktur di PT. Solusi Teknologi Finansial sekaligus pemegang saham sebanyak 25%",
@@ -282,9 +332,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S065_pt_solusi_teknologi_finansial.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S065__riplay.txt",
@@ -295,6 +343,16 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_04.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_05.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__live_06.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_3_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_4.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_4_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__p2_drive_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__p2_wb_20190301_tentang_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__p2_wb_20230127_about_us_2023.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__p2_wb_20230127_faq_2023.txt",
@@ -311,6 +369,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_05__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_06.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__live_06__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__p2_wb_20230127_about_us_2023.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__p2_wb_20230127_about_us_2023__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S065/S065__riplay.pdf",
@@ -329,8 +390,26 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S065_live_06.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S065_pt_solusi_teknologi_finansial.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S065__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_4.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S065/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S065/S065__p2_wb_20190301_tentang_2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S065/S065__p2_wb_20230127_about_us_2023.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S065/S065__p2_wb_20230127_faq_2023.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S065/S065__p2_wb_20230127_faq_2023.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56 (2).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56 (3).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56 (4).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56 (5).pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_3.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_4.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.pdf"
  ]
 }

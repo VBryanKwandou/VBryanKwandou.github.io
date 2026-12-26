@@ -6,6 +6,16 @@
  "aplikasi": "RupiahCepat",
  "situs": "https://www.rupiahcepat.co.id/",
  "fakta": {
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor penuh 15.000 saham dengan nilai nominal Rp1.000.000 per saham (modal dasar 60.000 saham) per 31 Desember 2025, sesuai laporan keuangan 2025 yang diaudit Poltak Piter Henri & Rekan.",
+   "kutipan": "nilai nominal Rp1.000.000 per saham ... Modal ditempatkan dan disetor ... penuh - 15.000 saham",
+   "url": "https://h5.rupiahcepatweb.com/dua2/help/doc/FS20250KUFI.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__p2_lk_2025__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Pengurus pada halaman Tim Kami arsip 14 Oktober 2026: N. Balandina T. Siburian (Direktur Utama) dan Milko Hutabarat (Komisaris Utama) PT Kredit Utama Fintech Indonesia.",
    "kutipan": "N. Balandina T. Siburian DIREKTUR UTAMA PT Kredit Utama Fintech Indonesia ... Milko Hutabarat KOMISARIS UTAMA PT Kredit Utama Fintech Indonesia",
@@ -300,6 +310,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__live_07.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__live_08.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__p2_live_about_ulang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__p2_lk_2024.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__p2_lk_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__p2_wb2024_about.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__p2_wb_20251011_ppp2023_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__p2_wb_20260715_ppp2025.txt",
@@ -329,6 +341,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__live_07__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__live_08.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__live_08__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__p2_lk_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__p2_wb_20260715_ppp2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__privacy.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__privacy__teks.pdf",
@@ -354,6 +367,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S012__privacy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S012__riplay_index_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_live_about_ulang.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_lk_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_lk_2025.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_wb2024_about.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_wb_20251011_ppp2023_2024.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_wb_20260715_ppp2025.pdf"

@@ -17,6 +17,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020__teks.pdf"
    ]
   },
+  "tkb90": {
+   "isi": "Tingkat keberhasilan TKB90 tertulis 19,73% pada halaman FAQ KoinP2P (KoinWorks). Kolom 'TKB diperbaharui pada' pada halaman itu kosong, jadi tanggal posisi data tidak tercantum.",
+   "kutipan": "TKB 90 = 19.73%",
+   "url": "https://koinp2p.com/faq-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_r3_faq_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_r3_faq_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_r3_faq_koinp2p__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "KoinWorks bekerja sama dengan Bank Mega dan Sinarmas sebagai mitra penyedia asuransi jiwa bagi setiap Peminjam sepanjang proses pembayaran pinjaman.",
+   "kutipan": "KoinWorks bekerja sama dengan Bank Mega dan Sinarmas sebagai mitra penyedia asuransi jiwa",
+   "url": "https://koinp2p.com/faq-koinp2p/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_r3_faq_koinp2p.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_r3_faq_koinp2p.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_r3_faq_koinp2p__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tim Kami KoinP2P (arsip 4 Agustus 2020) mencantumkan Benedicto Haryono pada jabatan Direktur; Willy Arifin tercantum sebagai Komisaris pada halaman yang sama.",
    "kutipan": "Benedicto Haryono",
@@ -254,9 +276,13 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A001_pt_lunaria_annua_teknologi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__faq_kategori_koinp2p.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_beranda_p11.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_ojk_pengawasan_2026.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_p8_lk_des2024.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_profil_pemegang_saham_p11.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_r3_faq_koinp2p.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_tentang_kami_p11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_tentang_koinp2p_p11.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20200804_r3_faq_2020.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20200804_r3_syarat_2020.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20200804_r3_tentang_kami_2020.txt",
@@ -273,6 +299,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__kebijakan_privasi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_ojk_pengawasan_2026.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_ojk_pengawasan_2026__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_r3_faq_koinp2p.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_r3_faq_koinp2p__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20241010_lk_2023__teks.pdf",
@@ -291,9 +319,17 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A001_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/A001_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/A001_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_beranda_p11.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_beranda_p11__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_ojk_pengawasan_2026.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_p8_lk_des2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_profil_pemegang_saham_p11.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_profil_pemegang_saham_p11__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_r3_faq_koinp2p.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_tentang_kami_p11.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_tentang_kami_p11__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_tentang_koinp2p_p11.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_tentang_koinp2p_p11__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_wb_20200804_r3_faq_2020.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_wb_20200804_r3_syarat_2020.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020.html",

@@ -6,6 +6,17 @@
  "aplikasi": "KOTAK KOIN",
  "situs": "www.kotakkoin.id",
  "fakta": {
+  "tkb90": {
+   "isi": "Header situs Kotakkoin pada tangkapan arsip 4 Februari 2020 menampilkan TKB90 = 100.00% (tanpa keterangan periode).",
+   "kutipan": "ENGLISH TKB90 = 100.00%",
+   "url": "https://web.archive.org/web/20200204014643/http://kotakkoin.id:80/syarat",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X009__syarat.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X009/X009__syarat.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X009/X009__syarat__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "PT Coco Digital Technology (aplikasi KOTAK KOIN) merupakan badan hukum Indonesia yang menyediakan layanan interfacing penghubung pemberi pinjaman dan pihak yang membutuhkan pinjaman (situs kotakkoin.id, arsip 2020).",
    "kutipan": "PT. Coco Digital Technology merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia",

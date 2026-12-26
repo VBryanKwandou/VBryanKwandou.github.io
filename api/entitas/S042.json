@@ -6,6 +6,16 @@
  "aplikasi": "AdaModal",
  "situs": "www.adamodal.co.id",
  "fakta": {
+  "laporan_keuangan_lengkap": {
+   "isi": "Laporan posisi keuangan dan laporan laba rugi PT Solid Fintek Indonesia per 31 Desember 2024 (opini audit 2024 tercatat Wajar Dengan Pengecualian): total aset Rp9.952.432.273, total ekuitas Rp9.940.121.676, jumlah pendapatan Rp6.550.876.361.",
+   "kutipan": "Total Aset 9.952.432.273 ... Total Ekuitas 9.940.121.676 ... Jumlah Pendapatan 6.550.876.361",
+   "url": "https://drive.usercontent.google.com/download?id=1JPRfAi3Et4gHeNEFV_sFPrtDjqzMgyby&export=download",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S042/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51__teks.pdf"
+   ]
+  },
   "laporan_keuangan": {
    "isi": "Laporan tahunan 2024 PT Solid Fintek Indonesia (posisi keuangan dan laba rugi per 31 Desember 2024, PDF asli): opini audit 2024 'Wajar Dengan Pengecualian'; total aset Rp9.952.432.273; total ekuitas Rp9.940.121.676; jumlah pendapatan Rp6.550.876.361; laba (rugi) tahun berjalan Rp(569.810.372).",
    "kutipan": "Opini Audit 2024 : Wajar Dengan Pengecualian ... Total Aset 9.952.432.273 ... Total Ekuitas 9.940.121.676 ... Jumlah Pendapatan 6.550.876.361 ... Laba (Rugi) Tahun Berjalan (569.810.372)",

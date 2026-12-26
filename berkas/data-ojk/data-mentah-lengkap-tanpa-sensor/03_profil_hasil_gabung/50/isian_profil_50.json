@@ -1,5 +1,5 @@
 {
- "disusun": "2026-12-23",
+ "disusun": "2026-12-26",
  "keterangan": "Isian profil 50 entitas (4 aktif_tambahan, 46 keluar_tambahan). Setiap isian lolos audit otomatis: kutipan ada persis di berkas sumber, dan berkas sumber punya bukti txt + PDF offline.",
  "entitas": [
   {
@@ -22,6 +22,34 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/A001/A001__p2_wb_20200804_r3_tentang_kami_2020__teks.pdf"
+    },
+    "tkb90": {
+     "isi": "Tingkat keberhasilan TKB90 tertulis 19,73% pada halaman FAQ KoinP2P (KoinWorks). Kolom 'TKB diperbaharui pada' pada halaman itu kosong, jadi tanggal posisi data tidak tercantum.",
+     "kutipan": "TKB 90 = 19.73%",
+     "url": "https://koinp2p.com/faq-koinp2p/",
+     "berkas": "sumber_halaman/A001__p2_r3_faq_koinp2p.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/A001__p2_r3_faq_koinp2p.txt",
+     "sha256_txt": "6fb23366f4b7fd07bd32f508d50ab1f4bc135f5c72d001bc69470bc7c854a443",
+     "bukti_pdf": "bukti_pdf/A001/A001__p2_r3_faq_koinp2p.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/A001/A001__p2_r3_faq_koinp2p.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A001/A001__p2_r3_faq_koinp2p__teks.pdf"
+    },
+    "mitra_kerja_sama": {
+     "isi": "KoinWorks bekerja sama dengan Bank Mega dan Sinarmas sebagai mitra penyedia asuransi jiwa bagi setiap Peminjam sepanjang proses pembayaran pinjaman.",
+     "kutipan": "KoinWorks bekerja sama dengan Bank Mega dan Sinarmas sebagai mitra penyedia asuransi jiwa",
+     "url": "https://koinp2p.com/faq-koinp2p/",
+     "berkas": "sumber_halaman/A001__p2_r3_faq_koinp2p.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/A001__p2_r3_faq_koinp2p.txt",
+     "sha256_txt": "6fb23366f4b7fd07bd32f508d50ab1f4bc135f5c72d001bc69470bc7c854a443",
+     "bukti_pdf": "bukti_pdf/A001/A001__p2_r3_faq_koinp2p.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/A001/A001__p2_r3_faq_koinp2p.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A001/A001__p2_r3_faq_koinp2p__teks.pdf"
     },
     "direksi_komisaris": {
      "isi": "Halaman Tim Kami KoinP2P (arsip 4 Agustus 2020) mencantumkan Benedicto Haryono pada jabatan Direktur; Willy Arifin tercantum sebagai Komisaris pada halaman yang sama.",
@@ -333,13 +361,17 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 16,
+     "berkas_arsip_diperiksa": 20,
      "daftar_berkas": [
       "A001__faq_kategori_koinp2p.txt",
       "A001__kebijakan_privasi.txt",
+      "A001__p2_beranda_p11.txt",
       "A001__p2_ojk_pengawasan_2026.txt",
       "A001__p2_p8_lk_des2024.txt",
+      "A001__p2_profil_pemegang_saham_p11.txt",
       "A001__p2_r3_faq_koinp2p.txt",
+      "A001__p2_tentang_kami_p11.txt",
+      "A001__p2_tentang_koinp2p_p11.txt",
       "A001__p2_wb_20200804_r3_faq_2020.txt",
       "A001__p2_wb_20200804_r3_syarat_2020.txt",
       "A001__p2_wb_20200804_r3_tentang_kami_2020.txt",
@@ -362,7 +394,7 @@
      ]
     }
    },
-   "catatan": "4_6: Profil pemegang saham memuat Akta Pernyataan Keputusan Rapat No 02 tanggal 4 Desember 2019, bukan akta pendirian, sehingga tidak diisi. LK 2023 memuat nama Jonathan Bryan sebagai Direktur Utama, namun nama tidak dapat dikutip utuh tanpa baris pemisah. | 3_11: Sumber 2023 dan 2024 memakai OCR pada PDF laporan keuangan; kolom 2023 adalah kolom pertama (cocok dengan saldo laba ditahan 230,4 miliar menjadi 214,6 miliar). Laporan keuangan Juni 2025 dan Februari 2025 (unaudited) ada di berkas A001__r3_dok_lk_1.txt dan A001__r3_dok_lk_2.txt, tidak dipakai karena versi audit 2023 lebih kuat. Kontak di surat pernyataan adalah nomor telepon pribadi direktur dan tidak dicantumkan. Entitas berizin, di luar riwayat keluar. Temuan penting di luar isian: siaran pers OJK tertanggal 8 Mei 2026 (A001__p2_ojk_pengawasan_2026.txt, url https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Langkah-Pengawasan-OJK-Terhadap-PT-Lunaria-Annua-Teknologi-KoinP2P.aspx) menyebut OJK mencermati proses penegakan hukum oleh Kejaksaan Tinggi DKI Jakarta terhadap PT Lunaria Annua Teknologi, serta adanya penahanan terhadap pengurus KoinP2P; OJK memanggil pemegang saham. Kompas (12 Mei 2026, hasil pencarian, belum diunduh) memberitakan penahanan tiga petinggi. Status ini tidak masuk isian karena entitas masih berizin, tetapi perlu diperhatikan pemeriksa."
+   "catatan": "11_4: Tidak ada isian baru yang memenuhi aturan kutipan. Ketiga isian tetap kosong dengan jejak. Halaman live yang dibuka dan disimpan: beranda (A001__p2_beranda_p11.txt), Tentang Kami (A001__p2_tentang_kami_p11.txt), Profil Pemegang Saham (A001__p2_profil_pemegang_saham_p11.txt), dan Tentang KoinP2P (A001__p2_tentang_koinp2p_p11.txt). Isian sudah_ada tidak ditulis ulang. Laporan keuangan 2024 (A001__p2_p8_lk_des2024.txt, 39 baris) tidak diurai untuk isian ini. | 10_9: LK 2023 (wayback 10 Okt 2024) memuat catatan modal saham, tetapi modal_disetor_aktual tidak termasuk isian yang diminta. Web tidak dibuka. | 9_3: Tab situs koinp2p.com tidak dibuka pada putaran ini; isian kosong hanya dari berkas di disk. Kalimat mitra dan TKB90 tercantum di halaman FAQ resmi KoinP2P, dan halaman itu menyebut PT Lunaria Annua Teknologi sebagai Perusahaan. | 4_6: Profil pemegang saham memuat Akta Pernyataan Keputusan Rapat No 02 tanggal 4 Desember 2019, bukan akta pendirian, sehingga tidak diisi. LK 2023 memuat nama Jonathan Bryan sebagai Direktur Utama, namun nama tidak dapat dikutip utuh tanpa baris pemisah. | 3_11: Sumber 2023 dan 2024 memakai OCR pada PDF laporan keuangan; kolom 2023 adalah kolom pertama (cocok dengan saldo laba ditahan 230,4 miliar menjadi 214,6 miliar). Laporan keuangan Juni 2025 dan Februari 2025 (unaudited) ada di berkas A001__r3_dok_lk_1.txt dan A001__r3_dok_lk_2.txt, tidak dipakai karena versi audit 2023 lebih kuat. Kontak di surat pernyataan adalah nomor telepon pribadi direktur dan tidak dicantumkan. Entitas berizin, di luar riwayat keluar. Temuan penting di luar isian: siaran pers OJK tertanggal 8 Mei 2026 (A001__p2_ojk_pengawasan_2026.txt, url https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Langkah-Pengawasan-OJK-Terhadap-PT-Lunaria-Annua-Teknologi-KoinP2P.aspx) menyebut OJK mencermati proses penegakan hukum oleh Kejaksaan Tinggi DKI Jakarta terhadap PT Lunaria Annua Teknologi, serta adanya penahanan terhadap pengurus KoinP2P; OJK memanggil pemegang saham. Kompas (12 Mei 2026, hasil pencarian, belum diunduh) memberitakan penahanan tiga petinggi. Status ini tidak masuk isian karena entitas masih berizin, tetapi perlu diperhatikan pemeriksa."
   },
   {
    "kode": "A002",
@@ -371,6 +403,62 @@
    "aplikasi": "KTA Kilat",
    "situs": "https://www.pendanaan.com/",
    "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 2025 (dengan pembanding 2024) PT Pendanaan Teknologi Nusa: pendapatan Rp58.634.397.900; laba tahun berjalan Rp2.983.470.781; jumlah liabilitas dan ekuitas (total aset) Rp61.732.627.877 per 31 Desember 2025.",
+     "kutipan": "YANG BERAKHIR PADA 31 DESEMBER 2025 DAN 2024 ... PENDAPATAN 58.634.397.900 ... LABA TAHUN BERJALAN 2.983.470.781 ... Jumlah Liabilitas dan Ekuitas 61.732.627.877",
+     "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2025.9a1ba32999dbcce1d8ed.pdf",
+     "berkas": "sumber_halaman/A002__p2_laporan_tahunan_2025.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (pdf); bahan mentah: mentah/A) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A002__p2_laporan_tahunan_2025.txt",
+     "sha256_txt": "a8156772fbc444488c8ed02ab95a1dc5ff944688e798f1ec982e3db569b01dcd",
+     "bukti_pdf": "mentah/A002/A002__p2_laporan_tahunan_2025.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__p2_laporan_tahunan_2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__p2_laporan_tahunan_2025__teks.pdf"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal dasar, ditempatkan dan disetor penuh sebesar Rp15.000.000.000 (nilai nominal Rp10.000 per lembar saham) pada 31 Desember 2025, dengan angka pembanding 31 Desember 2024 yang sama.",
+     "kutipan": "Modal dasar, ditempatkan dan ... Rp 10.000,- per lembar saham 15.000.000.000",
+     "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2025.9a1ba32999dbcce1d8ed.pdf",
+     "berkas": "sumber_halaman/A002__p2_laporan_tahunan_2025.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (pdf); bahan mentah: mentah/A) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A002__p2_laporan_tahunan_2025.txt",
+     "sha256_txt": "a8156772fbc444488c8ed02ab95a1dc5ff944688e798f1ec982e3db569b01dcd",
+     "bukti_pdf": "mentah/A002/A002__p2_laporan_tahunan_2025.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__p2_laporan_tahunan_2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__p2_laporan_tahunan_2025__teks.pdf"
+    },
+    "sertifikasi": {
+     "isi": "Kebijakan privasi KTA Kilat (arsip Wayback 1 Januari 2026) menyatakan bahwa perusahaan bersertifikat dan mematuhi ISO 27001.",
+     "kutipan": "Kami bersertifikat dan mematuhi ISO 27001",
+     "url": "https://web.archive.org/web/20260101200328/https://www.pendanaan.com/privasi",
+     "berkas": "sumber_halaman/A002__p2_wb_20260101_privasi.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/A002__p2_wb_20260101_privasi.txt",
+     "sha256_txt": "df5e2c0a0ef35ac21e363aef4f0ef5ab209b804d625026f741944fde5ec129bc",
+     "bukti_pdf": "bukti_pdf/A002/A002__p2_wb_20260101_privasi.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/A002/A002__p2_wb_20260101_privasi.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__p2_wb_20260101_privasi__teks.pdf"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Beranda pendanaan.com dalam arsip 19 Juni 2021 mencantumkan Total Akumulasi Pinjaman Sejak Berdiri sebesar 4,594 Billion (tanpa mata uang tertulis). Data posisi per tanggal arsip, bukan per akhir tahun buku.",
+     "kutipan": "4,594 Billion Total Akumulasi Pinjaman Sejak Berdiri",
+     "url": "https://web.archive.org/web/20210619123609/https://www.pendanaan.com/index.htm",
+     "berkas": "sumber_halaman/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+     "sha256_txt": "eda751a62161e64e7ee6eac852b6c4a108215798f3b96046296fbfc771126d74",
+     "bukti_pdf": "mentah/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Susunan manajemen menurut beranda pendanaan.com (arsip Wayback 19 Juni 2021): Dino Rari Purantara Aldaka sebagai Direktur Utama, Jasmine sebagai Direktur, dan Luhur Budiyarso sebagai Komisaris Independen.",
      "kutipan": "Manajemen Dino Rari Purantara Aldaka Direktur Utama ... Jasmine Direktur Jasmine, lulus dari Universitas Fudan ... Luhur Budiyarso Komisaris Independen",
@@ -699,10 +787,13 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
       "A002__p2_about_us_r3.txt",
+      "A002__p2_laporan_tahunan_2023.txt",
+      "A002__p2_laporan_tahunan_2024.txt",
+      "A002__p2_laporan_tahunan_2025.txt",
       "A002__p2_riplay_2026.txt",
       "A002__p2_tentang_kami.txt",
       "A002__p2_tentang_kami_tab.txt",
@@ -710,15 +801,19 @@
       "A002_pt_pendanaan_teknologi_nusa.txt"
      ],
      "penelusuran_tambahan": [
+      "A002__p2_laporan_tahunan_2023.txt, _2024.txt, _2025.txt: grep karyawan|pegawai|employees nihil",
       "A002__p2_tentang_kami.txt (tidak ada daftar direksi atau komisaris dalam teks; bagian Jajaran Direksi dan Komisaris hanya tombol tanpa isi)",
+      "A002__p2_tentang_kami.txt: tidak ada jumlah karyawan (catatan putaran lalu)",
       "A002__p2_wb_20260101_privasi.txt (kebijakan privasi, tidak memuat jumlah karyawan atau direksi)",
       "cari.py \"PT Pendanaan Teknologi Nusa KTA Kilat\" (tidak ada hasil mengenai jumlah karyawan)",
+      "grep 'karir|karier|rencana|lowongan' pada A002__*: tidak ada rencana SDM",
       "https://web.archive.org/web/20260810130936/https://www.pendanaan.com/ (arsip beranda: halaman JavaScript tanpa teks, 1451 byte)",
+      "https://www.pendanaan.com/life-at-pendanaan (Karir): dibuka pada tab, tetapi tab kembali memuat beranda sehingga teks karir tidak terbaca",
       "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat rencana_sdm"
      ]
     }
    },
-   "catatan": "8_11: Kalimat \"Kami memulai platform ... sejak Desember 2016, di bawah kendali perusahaan induk Hadoop Fintech (Hong Kong) Limited\" ada di berkas yang sama; isian pemegang_saham sudah ada dari P3_12. | 4_7: Halaman tentang-kami dan RIPLAY 2026 dibaca lewat tab dan ambil.py: judul 'Jajaran Direksi dan Komisaris' tampil tanpa nama; RIPLAY memuat biaya dan tenor tetapi tidak direksi atau angka penyaluran. Berkas sumber dibaca. Tidak ada nama direksi atau komisaris (judul 'Jajaran Direksi dan Komisaris' tanpa nama), tidak ada angka TKB90 atau penyaluran. Kalimat AFPI pada kebijakan privasi hanya menyebut pengelola data, bukan bukti keanggotaan, sehingga tidak dikutip. | 3_12: Dokumen RIPLAY menyebut izin OJK melalui Surat Keputusan Nomor 028/ID/27.VI/2018 tanggal 27 Juni 2018, sedangkan Direktori OJK mencatat izin usaha KEP-82/D.05/2019 2019-09-30; perbedaan ini tidak diselesaikan dan dicatat apa adanya. Halaman beranda dan llms.txt di arsip Wayback Agustus 2026 hanya berisi kerangka JavaScript. Pengumuman laporan keuangan tidak tersedia sebagai berkas. Halaman Wayback 2021 yang memuat laporan tahunan 2020 rusak. Pencarian web menemukan berita Pikiran Rakyat dan toko aplikasi (Google Play dan App Store), tetapi belum diunduh sehingga tidak dipakai sebagai kutipan."
+   "catatan": "10_4: Laporan tahunan 2023-2025 berupa teks PDF asli (bukan OCR). Angka 2025 diambil dari kolom 2025 pada laporan auditor 2025 dan konsisten: liabilitas 11.722.628.887 + ekuitas 50.009.998.990 = 61.732.627.877. Laporan tahunan tidak memuat catatan akta atau jumlah karyawan. | 9_3: Kalimat 'Kami bersertifikat...' berasal dari kebijakan privasi KTA Kilat, merek aplikasi yang dioperasikan PT Pendanaan Teknologi Nusa (halaman tentang kami menyebut merek KTA Kilat). Angka kinerja hanya dari arsip 2021 dan tidak ada tanggal posisi di halaman. Laporan keuangan dan akta menunggu unduh manual #52. | 8_11: Kalimat \"Kami memulai platform ... sejak Desember 2016, di bawah kendali perusahaan induk Hadoop Fintech (Hong Kong) Limited\" ada di berkas yang sama; isian pemegang_saham sudah ada dari P3_12. | 4_7: Halaman tentang-kami dan RIPLAY 2026 dibaca lewat tab dan ambil.py: judul 'Jajaran Direksi dan Komisaris' tampil tanpa nama; RIPLAY memuat biaya dan tenor tetapi tidak direksi atau angka penyaluran. Berkas sumber dibaca. Tidak ada nama direksi atau komisaris (judul 'Jajaran Direksi dan Komisaris' tanpa nama), tidak ada angka TKB90 atau penyaluran. Kalimat AFPI pada kebijakan privasi hanya menyebut pengelola data, bukan bukti keanggotaan, sehingga tidak dikutip. | 3_12: Dokumen RIPLAY menyebut izin OJK melalui Surat Keputusan Nomor 028/ID/27.VI/2018 tanggal 27 Juni 2018, sedangkan Direktori OJK mencatat izin usaha KEP-82/D.05/2019 2019-09-30; perbedaan ini tidak diselesaikan dan dicatat apa adanya. Halaman beranda dan llms.txt di arsip Wayback Agustus 2026 hanya berisi kerangka JavaScript. Pengumuman laporan keuangan tidak tersedia sebagai berkas. Halaman Wayback 2021 yang memuat laporan tahunan 2020 rusak. Pencarian web menemukan berita Pikiran Rakyat dan toko aplikasi (Google Play dan App Store), tetapi belum diunduh sehingga tidak dipakai sebagai kutipan."
   },
   {
    "kode": "A003",
@@ -1035,6 +1130,7 @@
      "penelusuran_tambahan": [
       "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt (tidak ada wilayah layanan spesifik)",
       "A003__blog_mengoptimalkan_cara_berbisnis_online_dengan_i.txt (tidak ada wilayah layanan spesifik; hanya 'seluruh Indonesia' untuk ekosistem supply chain)",
+      "A003__p2_p8_perusahaan.txt baris 81: hanya alamat kantor pusat di Jakarta Pusat, tanpa keterangan wilayah layanan",
       "A003__p2_wb_20190825_tentang_kami_2019.txt (tidak ada wilayah)",
       "arsip.py daftar pintek.id \"tentang|laporan|keuangan|...\" (40 hasil, tidak ada halaman wilayah)",
       "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
@@ -1113,7 +1209,7 @@
      ]
     }
    },
-   "catatan": "4_13: Berkas aktif pintek.id (arsip 2019 tentang kami, kebijakan privasi 2024, blog 2025). Halaman tentang kami 2019 memuat nama Komisaris dan Direksi, tetapi formatnya tidak memberi pasangan nama-jabatan yang bisa dikutip dengan minimal 15 karakter per potongan. Pemegang saham 2019 menulis 'PT Pintek Digital Indonesia', beda dengan nama PT entitas (PT Pinduit Teknologi Indonesia), sehingga ditolak. | 3_13: Sumber utama Pintek adalah blog resmi (arsip 2025) dan halaman Tentang Kami arsip 2019; angka TKB90 dan direksi/komisaris dari 2019 dan mungkin sudah berubah. Halaman beranda 2026 yang direncanakan tidak tersimpan. Halaman kebijakan privasi (arsip 2024) hanya memuat kerangka blog tanpa isi, sehingga tidak dikutip. Jenis usaha konvensional diambil dari kolom daftar OJK, bukan dari kutipan web."
+   "catatan": "9_2: Tidak ada isian baru yang lolos kutipan dari berkas yang ada. | 4_13: Berkas aktif pintek.id (arsip 2019 tentang kami, kebijakan privasi 2024, blog 2025). Halaman tentang kami 2019 memuat nama Komisaris dan Direksi, tetapi formatnya tidak memberi pasangan nama-jabatan yang bisa dikutip dengan minimal 15 karakter per potongan. Pemegang saham 2019 menulis 'PT Pintek Digital Indonesia', beda dengan nama PT entitas (PT Pinduit Teknologi Indonesia), sehingga ditolak. | 3_13: Sumber utama Pintek adalah blog resmi (arsip 2025) dan halaman Tentang Kami arsip 2019; angka TKB90 dan direksi/komisaris dari 2019 dan mungkin sudah berubah. Halaman beranda 2026 yang direncanakan tidak tersimpan. Halaman kebijakan privasi (arsip 2024) hanya memuat kerangka blog tanpa isi, sehingga tidak dikutip. Jenis usaha konvensional diambil dari kolom daftar OJK, bukan dari kutipan web."
   },
   {
    "kode": "A004",
@@ -1122,6 +1218,34 @@
    "aplikasi": "AwanTunai",
    "situs": "https://awantunai.co.id/",
    "fakta": {
+    "modal_disetor_aktual": {
+     "isi": "Laporan keuangan 2025 mencatat modal ditempatkan dan disetor 11.070 saham seri A dan 532 saham seri B, senilai 37.670.000.000 (dinyatakan dalam rupiah).",
+     "kutipan": "Issued and paid-in 11,070 shares ... 37.670.000.000  37.670.000.000 series A and 532 shares series B",
+     "url": "https://awantunai.co.id/wp-content/uploads/2026/11/Laporan-Keuangan-PT-Simplefi-Teknologi-Indonesia-2025.pdf",
+     "berkas": "sumber_halaman/A004__p2_lk_2025.txt",
+     "asal": "halaman diakses langsung (2026-12-23 (pdf); bahan mentah: mentah/A) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A004__p2_lk_2025.txt",
+     "sha256_txt": "514a40ec82c2ec29d0ef557141214435d38cb9d2851e3fa8745426518d78dea2",
+     "bukti_pdf": "mentah/A004/A004__p2_lk_2025.pdf",
+     "bukti_pdf_asli": "mentah/A004/A004__p2_lk_2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A004/A004__p2_lk_2025__teks.pdf"
+    },
+    "direksi_komisaris": {
+     "isi": "Tabel susunan Dewan Komisaris dan Direksi di laporan keuangan 2025 (kolom 2025 lalu 2024): Komisaris Dino Setiawan (2025 dan 2024); satu kursi komisaris kosong (-) pada 2025 dan diisi Rico Usthavia Frans pada 2024; Direktur Christian Chandra Gunawan dan Prada Novan Irfani (2025 dan 2024).",
+     "kutipan": "Komisaris : Dino Setiawan Dino Setiawan : Commissioner Komisaris : - Rico Usthavia Frans : Commissioner Direktur : Christian Chandra Gunawan Christian Chandra Gunawan : Director Direktur : Prada Novan Irfani Prada Novan Irfani : Director",
+     "url": "https://awantunai.co.id/wp-content/uploads/2026/11/Laporan-Keuangan-PT-Simplefi-Teknologi-Indonesia-2025.pdf",
+     "berkas": "sumber_halaman/A004__p2_lk_2025.txt",
+     "asal": "halaman diakses langsung (2026-12-23 (pdf); bahan mentah: mentah/A) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A004__p2_lk_2025.txt",
+     "sha256_txt": "514a40ec82c2ec29d0ef557141214435d38cb9d2851e3fa8745426518d78dea2",
+     "bukti_pdf": "mentah/A004/A004__p2_lk_2025.pdf",
+     "bukti_pdf_asli": "mentah/A004/A004__p2_lk_2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A004/A004__p2_lk_2025__teks.pdf"
+    },
     "akta_pendirian": {
      "isi": "Catatan a. Pendirian dan informasi umum pada laporan keuangan audited 31 Desember 2025 PT SimpleFi Teknologi Indonesia: didirikan berdasarkan Akta Notaris No. 300 tanggal 22 Juni 2015 dari Yunita Aristina, S.H., M.Kn., Notaris di Jakarta Utara; disahkan Menteri Hukum dan HAM dengan AHU-2444794.AH.01.01 Tahun 2015.",
      "kutipan": "didirikan berdasarkan Akta Notaris No. 300 tanggal ... 22 Juni 2015 dari Yunita Aristina, S.H., M.Kn. Notaris ... No.AHU-2444794.AH.01.01. Tahun 2015 tanggal",
@@ -1478,9 +1602,10 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
       "A004__p2_lk_2025.txt",
+      "A004__p2_lk_2025_ocr.txt",
       "A004__p2_p8_tentang.txt",
       "A004__p2_wb_20240525_awantempo_en.txt",
       "A004__p2_wb_20240525_tentang_kami_en.txt",
@@ -1495,7 +1620,7 @@
      ]
     }
    },
-   "catatan": "4_13: Berkas aktif awantunai.co.id (arsip 2024). Halaman tentang kami memuat nama dan bio tim, namun pemetaan nama ke jabatan tidak jelas, sehingga tidak dikutip. Modal dan akta belum ditemukan. | 3_14: Sumber utama arsip Wayback (Tentang Kami 25 Mei 2024, AwanTempo 25 Mei 2024, Supplier Financing 19 Jun 2024) dan berkas Direktori. Pencarian web pertama gagal karena galat browser (tanpa hasil); pencarian ulang lewat salinan cari14.py. Hasil pihak ketiga (Bisalunas, Glints, ZoomInfo) tidak dipakai sebagai isian. Testimoni pengguna dan kisah pilot bunga 2% per bulan di Tentang Kami tidak dipakai sebagai biaya saat ini. Status berizin: izin KEP-22/D.05/2020 dan tanda terdaftar S-2538/NB.111/2017 (dari Direktori OJK, bukan isian)."
+   "catatan": "9_7: Opini audit LK 2024 tertera di halaman tentang (A004__p2_p8_tentang.txt): 'Wajar Tanpa Pengecualian'. | 4_13: Berkas aktif awantunai.co.id (arsip 2024). Halaman tentang kami memuat nama dan bio tim, namun pemetaan nama ke jabatan tidak jelas, sehingga tidak dikutip. Modal dan akta belum ditemukan. | 3_14: Sumber utama arsip Wayback (Tentang Kami 25 Mei 2024, AwanTempo 25 Mei 2024, Supplier Financing 19 Jun 2024) dan berkas Direktori. Pencarian web pertama gagal karena galat browser (tanpa hasil); pencarian ulang lewat salinan cari14.py. Hasil pihak ketiga (Bisalunas, Glints, ZoomInfo) tidak dipakai sebagai isian. Testimoni pengguna dan kisah pilot bunga 2% per bulan di Tentang Kami tidak dipakai sebagai biaya saat ini. Status berizin: izin KEP-22/D.05/2020 dan tanda terdaftar S-2538/NB.111/2017 (dari Direktori OJK, bukan isian)."
   },
   {
    "kode": "X001",
@@ -2954,6 +3079,20 @@
    "aplikasi": "TOLONGKU",
    "situs": "http://tolongku.asia",
    "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami tolongku.asia (arsip Wayback 3 Des 2021) mencantumkan tim: Herman sebagai Direktur Utama, Regend Sia sebagai Direktur, Sheng Jun Feng sebagai Komisaris. Sebagian teks profil di halaman itu masih berupa teks contoh (lorem ipsum).",
+     "kutipan": "Herman Direktur Utama ... Regend Sia Direktur ... Sheng Jun Feng Komisaris",
+     "url": "https://web.archive.org/web/20211203135119/http://tolongku.asia/index_tentang_kami",
+     "berkas": "sumber_halaman/X005__p2_wb_20211203_tentang_kami.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/X005__p2_wb_20211203_tentang_kami.txt",
+     "sha256_txt": "abe28abaffff890dc929b8caf9db6b8f7c72f192a5ae2c5899bc224a978addfa",
+     "bukti_pdf": "bukti_pdf/X005/X005__p2_wb_20211203_tentang_kami.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X005/X005__p2_wb_20211203_tentang_kami.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X005/X005__p2_wb_20211203_tentang_kami__teks.pdf"
+    },
     "deskripsi_singkat": {
      "isi": "PT Asia Ocean Fintek adalah penyedia layanan pinjaman gotong royong online (P2P lending) di Indonesia, menurut halaman beranda Tolongku (arsip 13 Agustus 2020).",
      "kutipan": "PT. Asia Ocean Fintek adalah penyedia layanan pinjaman Gotong Royong Online (P2P Lending) di Indonesia",
@@ -3254,13 +3393,14 @@
      "penelusuran_tambahan": [
       "X005__p2_wb_20200813_beranda.txt (tidak ada daftar direksi, komisaris, atau jumlah karyawan)",
       "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk rencana_sdm)",
+      "berkas diperiksa: tidak ada jumlah karyawan",
       "https://web.archive.org/web/20200813055135/http://tolongku.asia/ (satu-satunya tangkapan yang diunduh; tidak memuat SDM)",
       "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
       "putaran 3: belum diproses"
      ]
     }
    },
-   "catatan": "4_4: Halaman tentang kami arsip 3 Desember 2021 (X005__p2_wb_20211203_tentang_kami.txt) memuat teks placeholder lorem ipsum pada bagian profil, sehingga nama pada halaman itu tidak dikutip. Keputusan OJK 22 Des 2020 sudah tercantum di isian alasan_keluar_resmi_ojk. Putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum). | 3_14: Direktori OJK (data pemberi tugas, berkas ENT X005): tanda terdaftar S -725/NB.213/2019 tanggal 2019-12-20, izin usaha kosong, tercatat di Direktori 2019-12-20 s.d. 2020-12-07. Tangkapan Wayback yang diunduh: beranda 13 Agustus 2020 dan Tentang Kami 3 Desember 2021 (teks contoh, tidak dipakai). FAQ dan Syarat 2021 tercatat di arsip.py daftar tolongku.asia tetapi tidak diunduh. Angka TKB90 100,00% hanya dari beranda 2020."
+   "catatan": "10_9: Halaman Tentang Kami (wayback 2021) berisi teks lorem ipsum sebagai placeholder; nama direksi diambil dari bagian yang bukan placeholder, reliabilitas rendah. | 4_4: Halaman tentang kami arsip 3 Desember 2021 (X005__p2_wb_20211203_tentang_kami.txt) memuat teks placeholder lorem ipsum pada bagian profil, sehingga nama pada halaman itu tidak dikutip. Keputusan OJK 22 Des 2020 sudah tercantum di isian alasan_keluar_resmi_ojk. Putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum). | 3_14: Direktori OJK (data pemberi tugas, berkas ENT X005): tanda terdaftar S -725/NB.213/2019 tanggal 2019-12-20, izin usaha kosong, tercatat di Direktori 2019-12-20 s.d. 2020-12-07. Tangkapan Wayback yang diunduh: beranda 13 Agustus 2020 dan Tentang Kami 3 Desember 2021 (teks contoh, tidak dipakai). FAQ dan Syarat 2021 tercatat di arsip.py daftar tolongku.asia tetapi tidak diunduh. Angka TKB90 100,00% hanya dari beranda 2020."
   },
   {
    "kode": "X006",
@@ -4196,6 +4336,20 @@
    "aplikasi": "KOTAK KOIN",
    "situs": "www.kotakkoin.id",
    "fakta": {
+    "tkb90": {
+     "isi": "Header situs Kotakkoin pada tangkapan arsip 4 Februari 2020 menampilkan TKB90 = 100.00% (tanpa keterangan periode).",
+     "kutipan": "ENGLISH TKB90 = 100.00%",
+     "url": "https://web.archive.org/web/20200204014643/http://kotakkoin.id:80/syarat",
+     "berkas": "sumber_halaman/X009__syarat.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/X009__syarat.txt",
+     "sha256_txt": "da86dc922474d836404b9985c3d1971f36abf0f14f87c650586368d970342f25",
+     "bukti_pdf": "bukti_pdf/X009/X009__syarat.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X009/X009__syarat.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X009/X009__syarat__teks.pdf"
+    },
     "deskripsi_singkat": {
      "isi": "PT Coco Digital Technology (aplikasi KOTAK KOIN) merupakan badan hukum Indonesia yang menyediakan layanan interfacing penghubung pemberi pinjaman dan pihak yang membutuhkan pinjaman (situs kotakkoin.id, arsip 2020).",
      "kutipan": "PT. Coco Digital Technology merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia",
@@ -4454,11 +4608,12 @@
      ],
      "penelusuran_tambahan": [
       "X009__contact.txt, X009__faq_borrower.txt (tidak ada direksi, komisaris, atau jumlah karyawan)",
-      "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+      "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini",
+      "periksa.py grep X009 karyawan|pegawai (hanya disclaimer umum)"
      ]
     }
    },
-   "catatan": "4_13: Berkas arsip kotakkoin.id 2020 (kontak, FAQ, syarat) dan CNBC 2021 tentang pencabutan 5 pinjol. Kontak dan syarat tidak memuat wilayah, rencana gagal bayar, atau rencana SDM. Entitas X: tidak ada putusan atau LK yang dikutip. | 3_13: Situs kotakkoin.id tidak punya tangkapan Wayback pada daftar saring (0 hasil), sehingga halaman yang tersimpan adalah arsip 2020 dari contact dan FAQ. Berita CNBC 7 September 2021 dipakai sebagai satu-satunya sumber riwayat. Cari.py 'PT Coco Digital Technology kotakkoin OJK' menghasilkan situs pemetaan dan dokumen OJK yang tidak memuat pencabutan Coco."
+   "catatan": "10_7: tkb90 diambil dari header situs di syarat.txt (baris 10), bukan dari contact.txt seperti catatan putaran lalu. Nilai tanpa keterangan periode, dan halaman tersimpan berupa arsip 2020. Isian tahun_berdiri ditolak karena kalimat 'didirikan' tidak memuat tanggal atau tahun. | 4_13: Berkas arsip kotakkoin.id 2020 (kontak, FAQ, syarat) dan CNBC 2021 tentang pencabutan 5 pinjol. Kontak dan syarat tidak memuat wilayah, rencana gagal bayar, atau rencana SDM. Entitas X: tidak ada putusan atau LK yang dikutip. | 3_13: Situs kotakkoin.id tidak punya tangkapan Wayback pada daftar saring (0 hasil), sehingga halaman yang tersimpan adalah arsip 2020 dari contact dan FAQ. Berita CNBC 7 September 2021 dipakai sebagai satu-satunya sumber riwayat. Cari.py 'PT Coco Digital Technology kotakkoin OJK' menghasilkan situs pemetaan dan dokumen OJK yang tidak memuat pencabutan Coco."
   },
   {
    "kode": "X010",
@@ -4835,12 +4990,13 @@
       "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
       "isian ini tidak tercantum pada sumber di atas",
       "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok",
+      "seluruh berkas X010: tidak ada jumlah karyawan atau rencana SDM",
       "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
       "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima"
      ]
     }
    },
-   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 8_5: Berkas manual X010 hanya hasil pencarian Direktori Putusan MA yang kosong; hasil nihil ini dicatat di penelusuran, bukan sebagai fakta. Berkas X010__p2_live_beranda.txt berasal dari halaman domain parkir yang dijual dan tidak dipakai. Berkas X010__p2_ojk_tolak_danakita.txt dan X010__p2_cnbc_danakita.txt berada di luar masukan putaran ini dan tidak dikutip. | 4_2: Entitas keluar. Sumber resmi (siaran pers OJK arsip Wayback 2019): OJK menolak perizinan dan membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima karena POJK 77/POJK.01/2016, pemeriksaan 25 Juni 2018 dan verifikasi lapangan 2-4 Juli 2018. Isian ini sudah ada di isian_sudah_ada dan tidak diulang. Isian operasional (produk, layanan, wilayah, dan lainnya) tidak pernah dioperasikan, dan sumber yang ada tidak memuatnya, sehingga dibiarkan kosong. Tidak ada putusan pengadilan yang ditemukan. Dataset tidak memuat arsip situs (danakita.com tidak punya teks arsip). | 3_14: Entitas gagal sebelum berjalan: situs dan aplikasi tidak tercantum di Direktori, arsip situs kosong, sehingga sebagian besar isian produk tidak tersedia dari sumber publik. Rilis OJK tidak memuat profil bisnis. Tanggal tercatat di Direktori 2018-01-25 (ENT X010)."
+   "catatan": "10_10: Entitas keluar (X). Izin ditolak dan tanda terdaftar dibatalkan OJK (berkas X010__p2_ojk_tolak_danakita.txt dan X010__p2_cnbc_danakita.txt). Putusan pengadilan manual sudah tersimpan dan hanya dipakai untuk isian putusan_pengadilan, yang tidak termasuk isian belum ada. | 8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 8_5: Berkas manual X010 hanya hasil pencarian Direktori Putusan MA yang kosong; hasil nihil ini dicatat di penelusuran, bukan sebagai fakta. Berkas X010__p2_live_beranda.txt berasal dari halaman domain parkir yang dijual dan tidak dipakai. Berkas X010__p2_ojk_tolak_danakita.txt dan X010__p2_cnbc_danakita.txt berada di luar masukan putaran ini dan tidak dikutip. | 4_2: Entitas keluar. Sumber resmi (siaran pers OJK arsip Wayback 2019): OJK menolak perizinan dan membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima karena POJK 77/POJK.01/2016, pemeriksaan 25 Juni 2018 dan verifikasi lapangan 2-4 Juli 2018. Isian ini sudah ada di isian_sudah_ada dan tidak diulang. Isian operasional (produk, layanan, wilayah, dan lainnya) tidak pernah dioperasikan, dan sumber yang ada tidak memuatnya, sehingga dibiarkan kosong. Tidak ada putusan pengadilan yang ditemukan. Dataset tidak memuat arsip situs (danakita.com tidak punya teks arsip). | 3_14: Entitas gagal sebelum berjalan: situs dan aplikasi tidak tercantum di Direktori, arsip situs kosong, sehingga sebagian besar isian produk tidak tersedia dari sumber publik. Rilis OJK tidak memuat profil bisnis. Tanggal tercatat di Direktori 2018-01-25 (ENT X010)."
   },
   {
    "kode": "X011",
@@ -5142,11 +5298,12 @@
      "penelusuran_tambahan": [
       "X011__landingpage_kebijakanprivasi.txt (tidak ada daftar direksi)",
       "X011__p2_ch_profil.txt (companyhouse menyebut direktur dan komisaris, tetapi nama tidak tampak pada halaman yang tersimpan)",
-      "periksa grep X011 karyawan|rekrut|karir|lowongan (0 hasil)"
+      "periksa grep X011 karyawan|rekrut|karir|lowongan (0 hasil)",
+      "periksa.py grep X011 'karyawan|rekrut|karir|lowongan': 0 hasil"
      ]
     }
    },
-   "catatan": "4_14: Entitas keluar; isian riwayat dan pendaftaran sudah ada. Syarat pemohon dikutip dari arsip Danakoo 2019 yang berstatus situs resmi perusahaan pada saat itu. Halaman companyhouse.id adalah direktori pihak ketiga, hanya dipakai untuk status. | 3_15: Arsip danakoo.id di Wayback tersimpan sebagai tiga halaman (syarat, kebijakan privasi, aplikasi publik). Beranda 2020 dan halaman tentang kami tidak tersedia pada daftar arsip. Companyhouse dipakai untuk alamat dan status, tetapi kutipan alamat dari halaman resmi lebih kuat. Snippet LinkedIn dan YouTube hanya menyebut layanan pembiayaan syariah dan tidak dikutip. Sumber OJK untuk riwayat belum tersimpan."
+   "catatan": "10_1: Entitas keluar tambahan (tanda terdaftar S-67/NB.213/2019, tercatat di Direktori OJK sampai 2020-11-05). Sumber yang tersimpan hanya situs danakoo.id dan halaman companyhouse yang tidak berisi nama pemegang saham, direksi, atau akta. Tidak ada isian yang dikutip. | 4_14: Entitas keluar; isian riwayat dan pendaftaran sudah ada. Syarat pemohon dikutip dari arsip Danakoo 2019 yang berstatus situs resmi perusahaan pada saat itu. Halaman companyhouse.id adalah direktori pihak ketiga, hanya dipakai untuk status. | 3_15: Arsip danakoo.id di Wayback tersimpan sebagai tiga halaman (syarat, kebijakan privasi, aplikasi publik). Beranda 2020 dan halaman tentang kami tidak tersedia pada daftar arsip. Companyhouse dipakai untuk alamat dan status, tetapi kutipan alamat dari halaman resmi lebih kuat. Snippet LinkedIn dan YouTube hanya menyebut layanan pembiayaan syariah dan tidak dikutip. Sumber OJK untuk riwayat belum tersimpan."
   },
   {
    "kode": "X012",
@@ -6185,11 +6342,12 @@
       "X014_pt_digital_bertahan_indonesia.txt (tidak ada direksi, komisaris, atau jumlah karyawan)",
       "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
       "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)",
-      "cari: periksa.py grep X014 (kata kunci 'rencana_sdm' dan istilah terkait) tanpa hasil yang bisa dikutip"
+      "cari: periksa.py grep X014 (kata kunci 'rencana_sdm' dan istilah terkait) tanpa hasil yang bisa dikutip",
+      "periksa.py grep X014 karyawan|pegawai (hanya kata umum pada syarat, tanpa jumlah)"
      ]
     }
    },
-   "catatan": "4_6: Berkas X014_pt_digital_bertahan_indonesia.txt tidak memiliki baris Sumber, jadi tidak dipakai sebagai kutipan. Angka 'Pendapatan bulanan min. Rp3,5 juta' adalah syarat peminjam, bukan pendapatan perusahaan, ditolak. | 3_13: Tangkapan beranda 2021 (April) dan ketentuan layanan (Februari 2021) adalah sumber utama. Dua nilai TKB90 pada halaman tidak diberi keterangan, sehingga dikutip apa adanya. Daftar OJK menulis tercatat hingga 2021-05-04, dan tanggal itu tidak dikutip. Kata kunci 'Izin 45 pinjol' pada artikel CNBC sama dengan daftar pencabutan OJK per November 2021."
+   "catatan": "10_7: Tidak ada isian yang bisa dikutip. Kalimat 'didirikan' di syarat tidak memuat tanggal atau tahun, dan tanggal 1 Februari 2019 di halaman Tentang Kami adalah tanggal pendaftaran OJK. Tabel TKB90 pada tentang-kami tidak dipakai karena tkb90 sudah ada. | 4_6: Berkas X014_pt_digital_bertahan_indonesia.txt tidak memiliki baris Sumber, jadi tidak dipakai sebagai kutipan. Angka 'Pendapatan bulanan min. Rp3,5 juta' adalah syarat peminjam, bukan pendapatan perusahaan, ditolak. | 3_13: Tangkapan beranda 2021 (April) dan ketentuan layanan (Februari 2021) adalah sumber utama. Dua nilai TKB90 pada halaman tidak diberi keterangan, sehingga dikutip apa adanya. Daftar OJK menulis tercatat hingga 2021-05-04, dan tanggal itu tidak dikutip. Kata kunci 'Izin 45 pinjol' pada artikel CNBC sama dengan daftar pencabutan OJK per November 2021."
   },
   {
    "kode": "X015",
@@ -6532,6 +6690,20 @@
    "aplikasi": "",
    "situs": "",
    "fakta": {
+    "alamat_kantor": {
+     "isi": "Kedudukan PT Digital Synergy Technology di Jakarta Barat, menurut direktori sini.id. Direktori hanya memberi tingkat kota, bukan alamat gedung.",
+     "kutipan": "Jakarta Barat location precision: city centroid Jakarta Barat — not a building location",
+     "url": "https://sini.id/en/company/pt-digital-synergy-technology-4acvu8",
+     "berkas": "sumber_halaman/X016__p2_sini.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X016__p2_sini.txt",
+     "sha256_txt": "33e1ced2eacb0634670061858a27dd8c9b68df31f06c9c238df9953f80e34c96",
+     "bukti_pdf": "bukti_pdf/X016/X016__p2_sini.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X016/X016__p2_sini.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X016/X016__p2_sini__teks.pdf"
+    },
     "tahun_berdiri": {
      "isi": "Profil Preqin (direktori pihak ketiga, bukan dokumen resmi) mencantumkan Established 2017 dan lokasi Jakarta untuk PT Digital Synergy Technology.",
      "kutipan": "Established 2017",
@@ -6845,13 +7017,14 @@
      ],
      "penelusuran_tambahan": [
       "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan). Putaran 3: https://www.rupiahplus.com/ dibuka lewat tab.py gagal (DNS NXDOMAIN). WebSearch Rupiah Plus tentang kami dan direksi: tidak ada hasil untuk PT Digital Synergy Technology.",
+      "X016__p2_preqin.txt (blok 'employee data' tanpa angka yang dapat dikutip)",
       "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "cari: \"PT Digital Synergy Technology\" Rupiah Plus pinjaman (hanya halaman komunitas dan EMIS, tidak dipakai)",
       "tidak ada sumber tersimpan yang memuat direksi atau karyawan (companieshouse tidak terbaca)"
      ]
     }
    },
-   "catatan": "4_3: Hanya Newall (daftar OJK, edisi terakhir 8 April 2019) dan halaman Companies House yang kena verifikasi Cloudflare (tanpa isi). Pencarian web hanya menemukan halaman komunitas pihak ketiga (sikatabis) dan EMIS (berbayar); tidak dipakai karena bukan dokumen resmi. | 3_15: Entitas kode X tanpa situs dan tanpa arsip Wayback. Riwayat diambil dari Newall. Halaman companieshouse.id dibalas verifikasi Cloudflare sehingga tidak ada isi yang bisa dikutip. Deskripsi hanya nama pinjol dari daftar OJK, bukan penjelasan layanan."
+   "catatan": "10_2: Entitas keluar tambahan (X). Alamat hanya tingkat kota dari direktori pihak ketiga, tidak dianggap alamat gedung. Domain di sini (pyxis.world) tidak sama dengan situs produk Rupiahplus; tidak dipakai. Halaman Preqin menyebut Rupiahplus didirikan 2017 di Jakarta, tetapi tidak dikutip karena bukan isian yang dibutuhkan. X016__p2_infobelpro.txt: halaman direktori umum, tidak memuat PT ini; tidak dipakai | 4_3: Hanya Newall (daftar OJK, edisi terakhir 8 April 2019) dan halaman Companies House yang kena verifikasi Cloudflare (tanpa isi). Pencarian web hanya menemukan halaman komunitas pihak ketiga (sikatabis) dan EMIS (berbayar); tidak dipakai karena bukan dokumen resmi. | 3_15: Entitas kode X tanpa situs dan tanpa arsip Wayback. Riwayat diambil dari Newall. Halaman companieshouse.id dibalas verifikasi Cloudflare sehingga tidak ada isi yang bisa dikutip. Deskripsi hanya nama pinjol dari daftar OJK, bukan penjelasan layanan."
   },
   {
    "kode": "X017",
@@ -8161,12 +8334,13 @@
       "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
       "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
       "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+      "grep karyawan|pegawai pada X020: hanya Kode Etik Pegawai OJK (bukan PT ini)",
       "isian ini tidak tercantum pada sumber di atas",
       "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil"
      ]
     }
    },
-   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_14: Domain finsy.co.id yang tersimpan berisi artikel blog keuangan dan beranda tanpa profil layanan pinjaman; artikel bertanda penulis mykredit dan daftar kategori tidak dipakai. Tidak ada isian yang bisa dikutip dari sumber resmi. | 3_14: Profil bisnis finsy minim di arsip yang diunduh. Artikel blog Finsy menyebut pinjaman online dari lembaga keuangan resmi, tetapi tidak merinci produk. Tanda terdaftar S-614/NB.213/2019 tanggal 30 Oktober 2019 (ENT X020). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
+   "catatan": "10_4: Entitas keluar. Satu-satunya fakta terkait PT ini di berkas: OJK (22 Januari 2021) mencatat 'PT Global Kapital Tech' sebagai penyelenggara yang Surat Tanda Bukti Terdaftarnya dibatalkan. Itu bukan isian belum ada, jadi tidak dikutip. Halaman finsy.co.id adalah milik pihak lain dan tidak dipakai. | 8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_14: Domain finsy.co.id yang tersimpan berisi artikel blog keuangan dan beranda tanpa profil layanan pinjaman; artikel bertanda penulis mykredit dan daftar kategori tidak dipakai. Tidak ada isian yang bisa dikutip dari sumber resmi. | 3_14: Profil bisnis finsy minim di arsip yang diunduh. Artikel blog Finsy menyebut pinjaman online dari lembaga keuangan resmi, tetapi tidak merinci produk. Tanda terdaftar S-614/NB.213/2019 tanggal 30 Oktober 2019 (ENT X020). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
   },
   {
    "kode": "X021",
@@ -8586,7 +8760,7 @@
      ]
     }
    },
-   "catatan": "8_6: Salinan Wayback About (2019-12-06) memuat susunan Jajaran Direksi dan Komisaris (Winston Lays Direktur Utama, Kadi Kusuma Direktur dan pemegang saham, Budianto Ali pemegang saham, Yenny Lukito Komisaris), tetapi direksi_komisaris dan pemegang_saham sudah ada dan tidak ditulis ulang. Halaman menyebut 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta. Isian sudah ada yang tidak ditulis ulang: alamat_kantor, tahun_berdiri, dan lainnya. | 4_12: Sumber arsip about, career, FAQ, kebijakan privasi, pinjaman, syarat, dan companyhouse. Pencarian putusan pailit mengembalikan halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan yang tersimpan sebagai berkas. | 3_15: Kutipan OJK primer (pengumuman pencabutan izin) belum tersimpan. Snippet Putusan Mahkamah Agung di hasil pencarian menyebut izin dicabut 7 Des 2020, tetapi halaman tidak diunduh sehingga tidak dikutip. Newall dipakai sebagai direktori pihak ketiga. Glints dan companyhouse.id hanya snippet."
+   "catatan": "10_5: Berkas X021__manual_akta_pendirian_*.txt bernama akta tetapi isinya halaman tentang kami dan tidak memuat akta; tidak dikutip untuk akta_pendirian. Akta dari companyhouse tidak memuat nama notaris. Entitas keluar (tambahan). | 8_6: Salinan Wayback About (2019-12-06) memuat susunan Jajaran Direksi dan Komisaris (Winston Lays Direktur Utama, Kadi Kusuma Direktur dan pemegang saham, Budianto Ali pemegang saham, Yenny Lukito Komisaris), tetapi direksi_komisaris dan pemegang_saham sudah ada dan tidak ditulis ulang. Halaman menyebut 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta. Isian sudah ada yang tidak ditulis ulang: alamat_kantor, tahun_berdiri, dan lainnya. | 4_12: Sumber arsip about, career, FAQ, kebijakan privasi, pinjaman, syarat, dan companyhouse. Pencarian putusan pailit mengembalikan halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan yang tersimpan sebagai berkas. | 3_15: Kutipan OJK primer (pengumuman pencabutan izin) belum tersimpan. Snippet Putusan Mahkamah Agung di hasil pencarian menyebut izin dicabut 7 Des 2020, tetapi halaman tidak diunduh sehingga tidak dikutip. Newall dipakai sebagai direktori pihak ketiga. Glints dan companyhouse.id hanya snippet."
   },
   {
    "kode": "X022",
@@ -8595,6 +8769,20 @@
    "aplikasi": "ModalUsaha",
    "situs": "MODALUSAHA.ID",
    "fakta": {
+    "kinerja_penyaluran": {
+     "isi": "Halaman Tentang Kami (arsip Wayback 30 September 2020) mencantumkan total akumulasi pinjaman sejak berdiri sebesar 21.126 Juta.",
+     "kutipan": "21.126 Juta Total Akumulasi Pinjaman sejak berdiri.",
+     "url": "https://web.archive.org/web/20200930052753/http://modalusaha.id/tentang-kami",
+     "berkas": "sumber_halaman/X022__p2_wb_20200930_r3_wb_tentang.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/X022__p2_wb_20200930_r3_wb_tentang.txt",
+     "sha256_txt": "63a51b984adce100126858b9296a67e4bc55558f388bbc1bb6e8f0311fd67c94",
+     "bukti_pdf": "bukti_pdf/X022/X022__p2_wb_20200930_r3_wb_tentang.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X022/X022__p2_wb_20200930_r3_wb_tentang.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X022/X022__p2_wb_20200930_r3_wb_tentang__teks.pdf"
+    },
     "akta_pendirian": {
      "isi": "Registri pihak ketiga companyhouse.id mencatat PT. Indo Fintek Digital dengan nomor SK AHU-0044979.AH.01.02.TAHUN 2020, akta nomor 77 tanggal 30 Juni 2020; nama notaris tidak tercantum di halaman ini.",
      "kutipan": "AHU-0044979.AH.01.02.TAHUN 2020 ... Deed Date 30 June 2020",
@@ -8935,6 +9123,7 @@
       "X022_pt_indo_fintek_digital.txt"
      ],
      "penelusuran_tambahan": [
+      "X022 (semua berkas): tidak ada jumlah karyawan",
       "X022__faq.txt, X022__kontak.txt, X022__privasi.txt (tidak ada nama direksi atau jumlah karyawan)",
       "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
       "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
@@ -8943,7 +9132,7 @@
      ]
     }
    },
-   "catatan": "4_12: Sumber FAQ, kontak, privasi (arsip Wayback), companyhouse, dan OJK. Tidak ada wilayah, layanan, atau rencana yang bisa dikutip. Pencarian putusan pengadilan dicoba (lihat penelusuran). | 3_11: Halaman ModalUsaha 2019-2020 menyebut brand UangTeman pada teks TKB90 dan TKB90 di halaman Kontak (X022__kontak.txt). Angka TKB90 diambil dari FAQ 2019, sedangkan rumusnya dari kontak 2020; brand UangTeman tidak dipakai sebagai identitas entitas. Entitas keluar; riwayat diisi dari OJK 10 Jun 2021. Tahun berdiri dan pemegang saham tidak ada di sumber yang bisa dikutip. Direktori pihak ketiga companyhouse.id (X022__p2_companyhouse.txt, url https://companyhouse.id/indo-fintek-digital) mencantumkan alamat berbeda (jalan Batu Ceper nomor 65); alamat dari situs ModalUsaha 2020 dipakai karena itu sumber resmi entitas, dan perbedaan ini dicatat."
+   "catatan": "10_3: Kutipan memakai istilah 'pinjaman' sesuai halaman; isian kinerja_penyaluran diisi dengan total akumulasi yang tertulis. Data berasal dari arsip 2020. | 4_12: Sumber FAQ, kontak, privasi (arsip Wayback), companyhouse, dan OJK. Tidak ada wilayah, layanan, atau rencana yang bisa dikutip. Pencarian putusan pengadilan dicoba (lihat penelusuran). | 3_11: Halaman ModalUsaha 2019-2020 menyebut brand UangTeman pada teks TKB90 dan TKB90 di halaman Kontak (X022__kontak.txt). Angka TKB90 diambil dari FAQ 2019, sedangkan rumusnya dari kontak 2020; brand UangTeman tidak dipakai sebagai identitas entitas. Entitas keluar; riwayat diisi dari OJK 10 Jun 2021. Tahun berdiri dan pemegang saham tidak ada di sumber yang bisa dikutip. Direktori pihak ketiga companyhouse.id (X022__p2_companyhouse.txt, url https://companyhouse.id/indo-fintek-digital) mencantumkan alamat berbeda (jalan Batu Ceper nomor 65); alamat dari situs ModalUsaha 2020 dipakai karena itu sumber resmi entitas, dan perbedaan ini dicatat."
   },
   {
    "kode": "X023",
@@ -9262,7 +9451,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "4_3: Identitas PT Kapital Boost Indonesia dari halaman Tentang Kami dan catatan kaki situs 2019 (kata 'PT Kapital Boost Indonesia' ada di berkas X023_pt_kapital_boost_indonesia.txt). Data pengurus arsip 2019. | 3_12: Beranda live kapitalboost.co.id menjawab 503 Service Unavailable saat diambil pada 22 Desember 2026, berkas dibuang. Dossier X023__lp_syarat_dan_ketentuan.txt rusak (data biner, bukan teks), tidak dipakai. Pengumuman penghentian dan pembatalan OJK diambil dari artikel kumparan (8 November 2021, jenis media); riwayat OJK dari newall.network (direktori_pihak_ketiga) hanya sebagai konteks. Halaman beranda 2021 mencatat TKB90 100 persen dan keterangan operasional. Tidak ada pengumuman resmi perusahaan sendiri yang diunduh."
+   "catatan": "10_8: Entitas keluar tambahan. Berkas mayoritas berupa arsip beranda dan FAQ tanpa data perusahaan. | 4_3: Identitas PT Kapital Boost Indonesia dari halaman Tentang Kami dan catatan kaki situs 2019 (kata 'PT Kapital Boost Indonesia' ada di berkas X023_pt_kapital_boost_indonesia.txt). Data pengurus arsip 2019. | 3_12: Beranda live kapitalboost.co.id menjawab 503 Service Unavailable saat diambil pada 22 Desember 2026, berkas dibuang. Dossier X023__lp_syarat_dan_ketentuan.txt rusak (data biner, bukan teks), tidak dipakai. Pengumuman penghentian dan pembatalan OJK diambil dari artikel kumparan (8 November 2021, jenis media); riwayat OJK dari newall.network (direktori_pihak_ketiga) hanya sebagai konteks. Halaman beranda 2021 mencatat TKB90 100 persen dan keterangan operasional. Tidak ada pengumuman resmi perusahaan sendiri yang diunduh."
   },
   {
    "kode": "X024",
@@ -10479,11 +10668,12 @@
       "X027__aboutus_html.txt (tidak ada nama direksi atau jumlah karyawan)",
       "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
       "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini",
+      "grep karyawan|pegawai pada X027: hanya 'Kode Etik Pegawai' OJK (X027__p2_ojk_14okt2020.txt baris 21), bukan jumlah",
       "periksa.py grep X027 \"karyawan|SDM|tenaga kerja\": tidak ada kutipan yang memenuhi isi"
      ]
     }
    },
-   "catatan": "4_15: Berkas situs arsip (aboutus, borrow, kebijakan privasi, syarat ketentuan) tidak memuat angka pendapatan, biaya, atau direksi. Isian dibiarkan kosong. | 3_11: Situs sayamodalin.co.id hanya tersedia sebagai snapshot 2018-2020. Hotline 02122513048 dicatat sebagai layanan pelanggan. Kebijakan privasi dan syarat ketentuan tersedia (2020) tetapi tidak menyebut tahun berdiri atau pemegang saham."
+   "catatan": "10_4: Entitas keluar. OJK (14 Oktober 2020) mencatat PT Minitech Finance Indonesia sebagai salah satu penyelenggara yang Surat Tanda Bukti Terdaftarnya dibatalkan. Itu status, bukan isian belum ada, jadi tidak dikutip. Berkas putusan MA kosong dari hasil. | 4_15: Berkas situs arsip (aboutus, borrow, kebijakan privasi, syarat ketentuan) tidak memuat angka pendapatan, biaya, atau direksi. Isian dibiarkan kosong. | 3_11: Situs sayamodalin.co.id hanya tersedia sebagai snapshot 2018-2020. Hotline 02122513048 dicatat sebagai layanan pelanggan. Kebijakan privasi dan syarat ketentuan tersedia (2020) tetapi tidak menyebut tahun berdiri atau pemegang saham."
   },
   {
    "kode": "X028",
@@ -11437,13 +11627,14 @@
    "penelusuran_isian_kosong": {
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
+     "berkas_arsip_diperiksa": 8,
      "daftar_berkas": [
       "X030__loan_installmentproduct.txt",
       "X030__loan_paydayproduct.txt",
       "X030__p2_ojk_8sep2021.txt",
       "X030__p2_putusan_ma.txt",
       "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf_ocr.txt",
       "X030__p2_wb_20210921_beranda.txt",
       "X030_pt_oke_ptop_indonesia.txt"
      ],
@@ -11462,13 +11653,14 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
+     "berkas_arsip_diperiksa": 8,
      "daftar_berkas": [
       "X030__loan_installmentproduct.txt",
       "X030__loan_paydayproduct.txt",
       "X030__p2_ojk_8sep2021.txt",
       "X030__p2_putusan_ma.txt",
       "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf_ocr.txt",
       "X030__p2_wb_20210921_beranda.txt",
       "X030_pt_oke_ptop_indonesia.txt"
      ],
@@ -11487,13 +11679,14 @@
     },
     "layanan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
+     "berkas_arsip_diperiksa": 8,
      "daftar_berkas": [
       "X030__loan_installmentproduct.txt",
       "X030__loan_paydayproduct.txt",
       "X030__p2_ojk_8sep2021.txt",
       "X030__p2_putusan_ma.txt",
       "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf_ocr.txt",
       "X030__p2_wb_20210921_beranda.txt",
       "X030_pt_oke_ptop_indonesia.txt"
      ],
@@ -11512,13 +11705,14 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
+     "berkas_arsip_diperiksa": 8,
      "daftar_berkas": [
       "X030__loan_installmentproduct.txt",
       "X030__loan_paydayproduct.txt",
       "X030__p2_ojk_8sep2021.txt",
       "X030__p2_putusan_ma.txt",
       "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf_ocr.txt",
       "X030__p2_wb_20210921_beranda.txt",
       "X030_pt_oke_ptop_indonesia.txt"
      ],
@@ -11537,17 +11731,19 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
+     "berkas_arsip_diperiksa": 8,
      "daftar_berkas": [
       "X030__loan_installmentproduct.txt",
       "X030__loan_paydayproduct.txt",
       "X030__p2_ojk_8sep2021.txt",
       "X030__p2_putusan_ma.txt",
       "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf_ocr.txt",
       "X030__p2_wb_20210921_beranda.txt",
       "X030_pt_oke_ptop_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt (LK 2020) catatan 1 Umum: tidak memuat jumlah karyawan; grep karyawan/pegawai hanya imbalan kerja",
       "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
       "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini",
       "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
@@ -11561,7 +11757,7 @@
      ]
     }
    },
-   "catatan": "4_15: Laporan keuangan 2020 (arsip Wayback 2021-07-28) dipakai sebagai sumber utama. Beranda arsip 2021-09-21 tidak memuat wilayah atau segmen yang eksplisit. TKB90 hanya memuat rumus, tanpa angka. | 3_14: Cicilan (PRIBADI CICILAN, plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan) ada di X030__loan_installmentproduct.txt, tidak dikutip karena isian produk memakai berkas payday. Tanda terdaftar S-601/NB.213/2019 tanggal 30 Oktober 2019 (ENT). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
+   "catatan": "10_5: Dokumen LK 2020 memuat akta perubahan (No. 02 tanggal 07 Desember 2020) dan modal saham; isian itu sudah ada di putaran sebelumnya dan tidak diulang. | 4_15: Laporan keuangan 2020 (arsip Wayback 2021-07-28) dipakai sebagai sumber utama. Beranda arsip 2021-09-21 tidak memuat wilayah atau segmen yang eksplisit. TKB90 hanya memuat rumus, tanpa angka. | 3_14: Cicilan (PRIBADI CICILAN, plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan) ada di X030__loan_installmentproduct.txt, tidak dikutip karena isian produk memakai berkas payday. Tanda terdaftar S-601/NB.213/2019 tanggal 30 Oktober 2019 (ENT). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
   },
   {
    "kode": "X031",
@@ -11942,11 +12138,12 @@
       "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
       "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)",
       "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
-      "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka"
+      "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+      "seluruh berkas X031 (tanpa jumlah karyawan)"
      ]
     }
    },
-   "catatan": "4_10: Entitas DANAdidik = PT Pasar Dana Teknologi, BUKAN PT Pasar Dana Pinjaman (S010). Angka TKB90 Katadata 95% dipakai; Bisnis.com menulis 2,95%. | 3_15: Katadata menulis DANAdidik beroperasi terbatas dan tidak lagi terdaftar OJK. Artikel katadata sudah diunduh (X031__p2_katadata_tak_terdaftar.txt) tetapi kutipan riwayat hanya diambil dari Bisnis.com agar satu kutipan berasal dari satu berkas. Wikipedia Indonesia dan companyhouse.id hanya snippet."
+   "catatan": "10_6: Entitas keluar (OJK membatalkan tanda terdaftar, lihat X031__p2_bisnis_ojk_dibatalkan.txt). Tidak ada isian baru yang bisa dikutip persis dari sumber PT entitas. | 4_10: Entitas DANAdidik = PT Pasar Dana Teknologi, BUKAN PT Pasar Dana Pinjaman (S010). Angka TKB90 Katadata 95% dipakai; Bisnis.com menulis 2,95%. | 3_15: Katadata menulis DANAdidik beroperasi terbatas dan tidak lagi terdaftar OJK. Artikel katadata sudah diunduh (X031__p2_katadata_tak_terdaftar.txt) tetapi kutipan riwayat hanya diambil dari Bisnis.com agar satu kutipan berasal dari satu berkas. Wikipedia Indonesia dan companyhouse.id hanya snippet."
   },
   {
    "kode": "X032",
@@ -12997,11 +13194,12 @@
       "X034__p2_wb_20200322_kontak_2020.txt (tidak ada direksi, komisaris, atau karyawan)",
       "berkas diperiksa: X034_pt_pundiku_mitra_sejahtera.txt; X034__faq.txt; X034__p2_cnbc_cabut_2021.txt (media); X034__p2_wb_20200322_kontak_2020.txt; X034__p2_wb_20210918_keuangan_2021.txt; X034__pr_025025_tabel_pinjaman_akulaku.txt; X034__register_pendana.txt",
       "pola/grep: grep 'rencana|sdm|karyawan|rekrut|tim|data|akta|direktur|komisaris|pemegang' di semua berkas X034: hanya klausul data pribadi standar dan tabel pinjaman; tidak ada rencana SDM, pemegang saham, atau pengurus",
-      "putaran 7: kandidat tahun berdiri (kutipan Kominfo nasional) dan data pribadi ditolak"
+      "putaran 7: kandidat tahun berdiri (kutipan Kominfo nasional) dan data pribadi ditolak",
+      "seluruh berkas X034: tidak ada jumlah karyawan"
      ]
     }
    },
-   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_11: FAQ arsip 2020-03-22 menyebut 'PT. KAS Utama Digital (Pundiku)' sebagai penyelenggara, nama PT yang berbeda dari PT Pundiku Mitra Sejahtera. Kutipan produk dan wilayah diambil dari FAQ situs Pundiku (pundiku.net) yang kalimatnya tidak menyebut nama PT tersebut; dicatat di sini supaya penguji bisa menilai. Tidak ada angka pinjaman yang dikutip. Pencabutan izin oleh OJK sudah tercatat di alasan_keluar_resmi_ojk. Putaran 2: about 2020 dan syarat PDF 2020 Pundiku dua unduhan baru: hanya memuat kantor pusat di Bali dan klausul UMKM, tidak ada pengurus, akta, atau laporan keuangan. | 3_13: FAQ Pundiku menyebut 'PT. KAS Utama Digital (Pundiku)' sebagai penyelenggara, sedangkan nama di daftar OJK dan CNBC adalah PT Pundiku Mitra Sejahtera; isi FAQ itu tidak dipakai untuk identitas badan hukum. Halaman pr-025025 (2023) dan lainnya berisi konten Akulaku, sehingga tidak dipakai. Halaman keuangan 2021 tidak memuat angka dan hanya menjadi jejak."
+   "catatan": "10_6: Entitas keluar (izin dicabut, lihat X034__p2_cnbc_cabut_2021.txt). Tidak ada isian baru yang dapat dikutip persis. | 8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_11: FAQ arsip 2020-03-22 menyebut 'PT. KAS Utama Digital (Pundiku)' sebagai penyelenggara, nama PT yang berbeda dari PT Pundiku Mitra Sejahtera. Kutipan produk dan wilayah diambil dari FAQ situs Pundiku (pundiku.net) yang kalimatnya tidak menyebut nama PT tersebut; dicatat di sini supaya penguji bisa menilai. Tidak ada angka pinjaman yang dikutip. Pencabutan izin oleh OJK sudah tercatat di alasan_keluar_resmi_ojk. Putaran 2: about 2020 dan syarat PDF 2020 Pundiku dua unduhan baru: hanya memuat kantor pusat di Bali dan klausul UMKM, tidak ada pengurus, akta, atau laporan keuangan. | 3_13: FAQ Pundiku menyebut 'PT. KAS Utama Digital (Pundiku)' sebagai penyelenggara, sedangkan nama di daftar OJK dan CNBC adalah PT Pundiku Mitra Sejahtera; isi FAQ itu tidak dipakai untuk identitas badan hukum. Halaman pr-025025 (2023) dan lainnya berisi konten Akulaku, sehingga tidak dipakai. Halaman keuangan 2021 tidak memuat angka dan hanya menjadi jejak."
   },
   {
    "kode": "X035",
@@ -13645,6 +13843,20 @@
    "aplikasi": "Dhanapala",
    "situs": "www.dhanapala.id",
    "fakta": {
+    "tahun_berdiri": {
+     "isi": "Layanan pinjol Dhanapala (PT Semangat Gotong Royong, menurut Katadata) didirikan pada Mei 2019 dan mendapat izin OJK pada Agustus 2019.",
+     "kutipan": "Startup fintech lending itu didirikan pada Mei 2019, dan mendapatkan izin dari OJK pada Agustus 2019.",
+     "url": "https://katadata.co.id/digital/fintech/669f55f09b5fd/pinjol-dhanapala-yang-terafiliasi-tokopedia-tutup",
+     "berkas": "sumber_halaman/X037__p2_media_katadata_tutup.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "media",
+     "bukti_txt": "sumber_halaman/X037__p2_media_katadata_tutup.txt",
+     "sha256_txt": "135609046a4814f7d99819a0ceb0362eb846b171ea1f225932802c1c3b7d8c77",
+     "bukti_pdf": "bukti_pdf/X037/X037__p2_media_katadata_tutup.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X037/X037__p2_media_katadata_tutup.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X037/X037__p2_media_katadata_tutup__teks.pdf"
+    },
     "alamat_kantor": {
      "isi": "Menurut siaran pers OJK (12 Juli 2024), Dhanapala (PT Semangat Gotong Royong) beralamat di Ciputra World 2, Lantai 15, Jl. Prof. DR. Satrio Kav 11, Karet Semanggi, Jakarta Selatan.",
      "kutipan": "Dhanapala yang beralamat di Ciputra World 2, Lantai 15, Jl. Prof. DR. Satrio Kav 11, Karet Semanggi, Jakarta Selatan",
@@ -14062,6 +14274,7 @@
      ],
      "penelusuran_tambahan": [
       "X037__kebijakan_privasi.txt (tidak ada nama direksi)",
+      "X037__p2_ojk_pengembalian_2024.txt baris 1397: 'pegawai Jembatan Emas dan Dhanapala' tanpa jumlah karyawan",
       "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
       "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
       "arsip.py daftar dhanapala.id: 0 tangkapan",
@@ -14073,7 +14286,7 @@
      ]
     }
    },
-   "catatan": "4_10: Nama PT pemilik Dhanapala: PT Semangat Gotong Royong (OJK). PT Akur Dana Abadi (Jembatan Emas) adalah entitas lain dan DITOLAK. Halaman spam judi di berkas arsip dhanapala.id tidak dipakai. Tahun berdiri Mei 2019 hanya ada di blurb berita yang tidak jelas keterkaitannya, tidak dipakai. | 3_11: Halaman dhanapala.id tahun 2024-2025 (desktop, mobile, dan slot) berisi situs judi online dan tidak dipakai sama sekali; arsip 2024 dihapus dari batch sebagai judi. Kebijakan privasi (13 Agu 2020) dipakai untuk deskripsi dan rencana data karena merujuk langsung ke PT Semangat Gotong Royong. Izin usaha KEP-23/D.05/2021 tidak ada di sumber yang dikutip, hanya di daftar. Riwayat diambil dari siaran pers OJK 2024 (salinan Wayback 12 Jul 2024). Tambahan dari media yang sudah disimpan: Bisnis.com (14 Agu 2024, X037__p2_media_bisnis_likuidasi.txt, url https://finansial.bisnis.com/read/20240815/563/1791327/pinjol-dhanapala-resmi-bentuk-tim-likuidasi-pembubaran-tenggat-kerja-60-hari) menulis PT Semangat Gotong Royong memulai likuidasi, keputusan pemegang saham 4 Agustus 2024, pengumuman pembubaran 14 Agustus 2024. Katadata (X037__p2_media_katadata_tutup.txt, url https://katadata.co.id/digital/fintech/669f55f09b5fd/pinjol-dhanapala-yang-terafiliasi-tokopedia-tutup) menulis Dhanapala mengembalikan izin usaha ke OJK dan tak lagi melayani pinjaman per awal Juli (5/7), serta situs resmi Dhanapala tidak dapat ditemukan."
+   "catatan": "10_4: Entitas keluar (izin dicabut OJK, Juli 2024). Kalimat tahun berdiri berasal dari Katadata yang menyebut Dhanapala, nama layanan PT Semangat Gotong Royong, dan dicatat sebagai jenis sumber media. Halaman judi online di berkas X037 tidak dipakai. | 4_10: Nama PT pemilik Dhanapala: PT Semangat Gotong Royong (OJK). PT Akur Dana Abadi (Jembatan Emas) adalah entitas lain dan DITOLAK. Halaman spam judi di berkas arsip dhanapala.id tidak dipakai. Tahun berdiri Mei 2019 hanya ada di blurb berita yang tidak jelas keterkaitannya, tidak dipakai. | 3_11: Halaman dhanapala.id tahun 2024-2025 (desktop, mobile, dan slot) berisi situs judi online dan tidak dipakai sama sekali; arsip 2024 dihapus dari batch sebagai judi. Kebijakan privasi (13 Agu 2020) dipakai untuk deskripsi dan rencana data karena merujuk langsung ke PT Semangat Gotong Royong. Izin usaha KEP-23/D.05/2021 tidak ada di sumber yang dikutip, hanya di daftar. Riwayat diambil dari siaran pers OJK 2024 (salinan Wayback 12 Jul 2024). Tambahan dari media yang sudah disimpan: Bisnis.com (14 Agu 2024, X037__p2_media_bisnis_likuidasi.txt, url https://finansial.bisnis.com/read/20240815/563/1791327/pinjol-dhanapala-resmi-bentuk-tim-likuidasi-pembubaran-tenggat-kerja-60-hari) menulis PT Semangat Gotong Royong memulai likuidasi, keputusan pemegang saham 4 Agustus 2024, pengumuman pembubaran 14 Agustus 2024. Katadata (X037__p2_media_katadata_tutup.txt, url https://katadata.co.id/digital/fintech/669f55f09b5fd/pinjol-dhanapala-yang-terafiliasi-tokopedia-tutup) menulis Dhanapala mengembalikan izin usaha ke OJK dan tak lagi melayani pinjaman per awal Juli (5/7), serta situs resmi Dhanapala tidak dapat ditemukan."
   },
   {
    "kode": "X038",
@@ -14439,6 +14652,20 @@
    "aplikasi": "kredible",
    "situs": "www.kredible.co.id",
    "fakta": {
+    "tkb90": {
+     "isi": "Statistik beranda situs Kredible (arsip Wayback 10 Mei 2021) menampilkan TKB 90: 93.68% (tanpa tanggal posisi).",
+     "kutipan": "Statistics TKB 90: 93.68%",
+     "url": "https://web.archive.org/web/20210510174230/https://kredible.co.id/",
+     "berkas": "entitas/X039_pt_sinergi_mitra_finansial.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "dataset_90_30/entitas/X039_pt_sinergi_mitra_finansial.txt",
+     "sha256_txt": "597d6d940c9f7b5aec85daee4320ce5798b1383a041e50ba714a26d34298d99a",
+     "bukti_pdf": "bukti_pdf/X039/X039_pt_sinergi_mitra_finansial.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X039/X039_pt_sinergi_mitra_finansial.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X039/X039_pt_sinergi_mitra_finansial__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tim Kredible (arsip Wayback 6 Agustus 2020) mencantumkan Vincent Tandanu sebagai Co-Founder & CEO, Karman Tandanu sebagai Komisaris Utama, dan Dewi Sentosa sebagai Komisaris. Syarat dan ketentuan arsip yang sama menyebut Kredible adalah PT Sinergi Mitra Finansial.",
      "kutipan": "Vincent Tandanu Co-Founder & CEO ... Karman Tandanu Komisaris Utama ... Dewi Sentosa Komisaris",
@@ -14815,7 +15042,7 @@
      ]
     }
    },
-   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_3: Identitas perusahaan dicek dari syarat dan ketentuan arsip 6 Agustus 2020 (PT Sinergi Mitra Finansial). Data direksi berasal dari halaman tim arsip 2020, bukan data terkini. | 3_13: Situs kredible.co.id memakai nama 'Kredible' untuk PT Sinergi Mitra Finansial. Halaman tim dan syarat tahun 2020 dipakai. Artikel CNBC 2021 mencantumkan PT Sinergi Mitra Finansial dalam daftar pencabutan, tanggal berlaku tidak dicantumkan. Daftar Direktori (tanda terdaftar 2019-04-08) tidak dikutip."
+   "catatan": "10_9: Isian dari dataset entitas (X039_pt_sinergi_mitra_finansial.txt) tanpa baris 'Sumber:'; url diambil dari 'Arsip situs'. Versi Singapura (about_us_2021, TKB 13,22%/93,68%) tidak dipakai. Web belum dibuka (opsional, berkas disk belum habis). | 8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_3: Identitas perusahaan dicek dari syarat dan ketentuan arsip 6 Agustus 2020 (PT Sinergi Mitra Finansial). Data direksi berasal dari halaman tim arsip 2020, bukan data terkini. | 3_13: Situs kredible.co.id memakai nama 'Kredible' untuk PT Sinergi Mitra Finansial. Halaman tim dan syarat tahun 2020 dipakai. Artikel CNBC 2021 mencantumkan PT Sinergi Mitra Finansial dalam daftar pencabutan, tanggal berlaku tidak dicantumkan. Daftar Direktori (tanda terdaftar 2019-04-08) tidak dikutip."
   },
   {
    "kode": "X040",
@@ -16146,7 +16373,7 @@
      ]
     }
    },
-   "catatan": "4_5: Halaman Tim dan Tentang berasal dari arsip Wayback 2019, sehingga susunan pengurus merujuk tanggal itu. Companyhouse.id adalah direktori pihak ketiga, dipakai hanya untuk alamat terdaftar (sudah ada). Tidak ada LK atau dokumen OJK khusus untuk X043 dalam berkas; sumber resmi tidak ditemukan. | 3_12: Alamat kantor dari footer situs arsip 2020 (Sinpasa, Bekasi). Profil companyhouse.id mencantumkan alamat berbeda (Menara MTH Lantai 10, Jl. MT. Haryono Kav. 23), sehingga keduanya dicatat dan belum diselesaikan. Dosir X043 memuat dua halaman arsip 2019 (tentang, tim) dan beranda 2020. Pencarian web menemukan newall.network, companyhouse.id, Jobstreet, dan portal OJK. Halaman Investor 2019 (investor) dipakai sebagai konteks produk dan dewan penasihat syariah, tidak sebagai kutipan isian."
+   "catatan": "10_7: Tidak ada isian yang lolos aturan. Berkas X043 yang tersimpan adalah beranda, tentang, tim, dan investor tahun 2019 tanpa angka keuangan. Label 'Dana Tersalurkan' tidak punya nilai di teks yang tersimpan. | 4_5: Halaman Tim dan Tentang berasal dari arsip Wayback 2019, sehingga susunan pengurus merujuk tanggal itu. Companyhouse.id adalah direktori pihak ketiga, dipakai hanya untuk alamat terdaftar (sudah ada). Tidak ada LK atau dokumen OJK khusus untuk X043 dalam berkas; sumber resmi tidak ditemukan. | 3_12: Alamat kantor dari footer situs arsip 2020 (Sinpasa, Bekasi). Profil companyhouse.id mencantumkan alamat berbeda (Menara MTH Lantai 10, Jl. MT. Haryono Kav. 23), sehingga keduanya dicatat dan belum diselesaikan. Dosir X043 memuat dua halaman arsip 2019 (tentang, tim) dan beranda 2020. Pencarian web menemukan newall.network, companyhouse.id, Jobstreet, dan portal OJK. Halaman Investor 2019 (investor) dipakai sebagai konteks produk dan dewan penasihat syariah, tidak sebagai kutipan isian."
   },
   {
    "kode": "X044",
@@ -17154,12 +17381,13 @@
      ],
      "penelusuran_tambahan": [
       "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+      "grep karyawan|pegawai: nihil",
       "grep kata kunci 'karyawan|karir|SDM|recruit' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
       "tidak ada sumber tersimpan yang memuat direksi atau karyawan"
      ]
     }
    },
-   "catatan": "4_9: Companyhouse.id dan newall.network adalah pihak ketiga dan tidak dipakai sebagai isian. Pembatalan tanda terdaftar OJK (pengumuman 4 Maret 2020) belum disimpan sebagai berkas. Pencarian putusan pailit (cari.py) tidak menemukan putusan untuk PT Unikas Indonesia Pasifik. | 3_15: Arsip situs adakita.co.id di Wayback tidak tersedia pada daftar dengan saring (0 tangkapan); halaman yang dicoba (20191114034352) hasilnya tersimpan sebagai X046__p2_wb_20191114_wb_home.txt (dikutip untuk deskripsi dan tkb90). Dataset pemberi tugas mencatat tercatat di direktori s.d. 20 Des 2019, sedangkan Newall mencatat tidak tercantum sejak 19 Feb 2020; keduanya dicatat apa adanya. Beranda 2019 hanya ada pada berkas pemberi tugas tanpa baris Sumber, sehingga tidak dikutip."
+   "catatan": "10_8: Entitas keluar tambahan. Tidak ada laporan keuangan atau akta di disk. | 4_9: Companyhouse.id dan newall.network adalah pihak ketiga dan tidak dipakai sebagai isian. Pembatalan tanda terdaftar OJK (pengumuman 4 Maret 2020) belum disimpan sebagai berkas. Pencarian putusan pailit (cari.py) tidak menemukan putusan untuk PT Unikas Indonesia Pasifik. | 3_15: Arsip situs adakita.co.id di Wayback tidak tersedia pada daftar dengan saring (0 tangkapan); halaman yang dicoba (20191114034352) hasilnya tersimpan sebagai X046__p2_wb_20191114_wb_home.txt (dikutip untuk deskripsi dan tkb90). Dataset pemberi tugas mencatat tercatat di direktori s.d. 20 Des 2019, sedangkan Newall mencatat tidak tercantum sejak 19 Feb 2020; keduanya dicatat apa adanya. Beranda 2019 hanya ada pada berkas pemberi tugas tanpa baris Sumber, sehingga tidak dikutip."
   }
  ]
 }

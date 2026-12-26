@@ -1,0 +1,135 @@
+Sumber: https://web.archive.org/web/20260307022034/https://www.investree.id/_files/ugd/adaab2_7063c5843f1840179aba23f6a47bd1ac.pdf
+Teks hasil OCR (Windows OCR en-US, 2026-12-26) dari PDF asli: mentah/G005/G005__p2_wb_20260307_pdf_2026_investree.pdf sha256 96215761e39774d63b924a89338c16804e53a41f5589921d0294ca2893e621ff
+
+--- Halaman 1 ---
+Nextcloud Desktop Client, Version 4.0.4 (Windows), server on VPS and managed by Biznetgio Cloud, https://storage.naralaw.co.id
+Naralaw have one IT Officer (a) https://storage.naralaw.co.id/apps/files/files/Goto files (b) wide area network (WAN) using IP dedicated to VPS managed by Biznetgio Cloud
+No
+
+--- Halaman 2 ---
+dalam perusahaan Anda sehubungan dengan kepatuhan terhadap kebutuhan kebijakan keamanan siber? //
+Please choose your response below II
+No
+Governance
+Item #   Description   Score   WA   Actions
+4.1   Is there a formalized information security policy document in place that is used as basis for information
+security implementation? // Apakah ada dokumen kebijakan keamanan informasi yang terformalisasi yang
+digunakan sebagai dasar untuk implementasi keamanan informasi? //
+Please choose your response below II
+No
+Security Awareness
+Item #   Description   Score   WA   Actions
+5.1   Do you have information security and data privacy awareness program for your organization? // Apakah Anda
+memiliki program kesadaran keamanan informasi dan privasi data untuk organisasi Anda? //
+Please choose your response below II
+No
+Human Resource Security
+Item #   Description   Score   NIA   Actions
+6.1   Do human resources practices in partner company cover the following: (a) Background screening, including
+criminal record verification. (b)Responsibilities for information security and data security in terms and
+conditions of employment. (c) Non-disclosure agreement for new joiners. (d) Clearance procedure for
+terminated employee, which include return of company's asset and access revocation. If there is any, please
+provide the formalised document to us (please provide cover, approval page, and table of content only). //
+Apakah praktik sumber daya manusia di perusahaan mitra mencakup hal-hal berikut: (a) Pemeriksaan latar
+belakang, termasuk verifikasi catatan kriminal. (b) Tanggung jawab untuk keamanan informasi dan keamanan
+data dalam syarat dan ketentuan pekerjaan. (c) Perjanjian kerahasiaan untuk penerimaan baru. (d) Prosedur
+klarifikasi untuk karyawan yang dipecat, yang mencakup pengembalian aset perusahaan dan pencabutan
+akses. Jika ada, harap berikan dokumen terformalisasi kepada kami (harap berikan sampul, halaman
+persetujuan, dan daftar isi saja).   (a)
+Please choose your response below II
+No
+Information Handling & Classification
+
+--- Halaman 3 ---
+No
+No
+Create, Configuration, Modify Access Previllage On Server Nextcloud VPS 
+No
+
+--- Halaman 4 ---
+No
+No
+No
+Setting static password on remote access
+Yes
+Using firewall on mikrotik router and to network monitoring using tools torch on mokrotik router to monitor traffic data
+
+--- Halaman 5 ---
+Please choose your response below II
+v   Antivirus Antimalware Bitdefender
+12.4   Do you restrict access to removable media drives and data ports (such as CD-ROM, USB, Firewire etc.) on
+endpoint devices // Apakah Anda membatasi akses ke drive media yang dapat dilepas dan port data (seperti
+CD-ROM, USB, Firewire, dll.) pada perangkat ujung? //
+Q (fiCD-ROMv   Firewire*) fiifilä?
+Please choose your response below II
+No
+12.5   Does your organisation has process in place to remotely locate and/or wipe any devices having Goto data
+that are lost or stolen? // Apakah organisasi Anda memiliki proses untuk secara remote melokalisir dan/atau
+menghapus perangkat apa pun yang memiliki data Goto yang hilang atau dicuri? //
+Please choose your response below l/
+No
+Cloud Security
+Item #   Description   Score   N/A   Actions
+13.1   Does the organization utilize Cloud services to store/process sensitive information? // Apakah organisasi
+menggunakan layanan Cloud untuk menyimpan/memproses informasi sensitif? //
+Please choose your response below II
+No
+13.2   Has the organization identified and implemented additional information security measures to compliment
+those provided by the cloud services provider? // Apakah organisasi telah mengidentifikasi dan menerapkan
+langkah-langkah keamanan informasi tambahan untuk melengkapi yang disediakan Oleh penyedia layanan
+cloud? //
+Please choose your response below II
+No
+Incident Management
+Item #   Description   Score   N/A   Actions
+14.1   Is there a documented incident management / incident response process? // Apakah ada proses manajemen
+insiden / tanggapan insiden yang terdokumentasi? //
+Please choose your response below l/
+No
+14.2   Has a centralized security Information and Events Management (SIEM) tool been implemented to monitor
+security events across information systems used by the organization? // Apakah telah diterapkan alat
+Manajemen Informasi dan Kejadian Keamanan (SIEM) yang terpusat untuk memantau kejadian keamanan di
+seluruh sistem informasi yang digunakan Oleh organisasi? //   (SIEM)
+
+--- Halaman 6 ---
+Please choose your response below II
+No
+Data Breach Incident
+Item #   Description   Score   N/A   Actions
+15.1   Has your organisation suffered any cyber security and/or data breach incident in the last 12 months? //
+Apakah organisasi Anda mengalami insiden keamanan siber dan/atau pelanggaran data dalam 12 bulan
+terakhir? //
+Please choose your response below II
+No
+15.2   Is there a process to notify business partner (GoTo) in the event of a cyber security breach or other adverse
+developments related to business partner's data? // Apakah ada proses untuk memberi tahu mitra bisnis
+(GoTo) dalam kejadian pelanggaran keamanan siber atau pengembangan buruk Iainnya terkait data mitra
+bisnis?
+Please choose your response below l/
+No
+Business Continuity
+Item #   Description   Score   N/A   Actions
+16.1   Does your organization have an established business continuity management framework / programme ? //
+Apakah organisasi Anda memiliki kerangka manajemen kontinuitas bisnis / program yang mapan? //
+Please choose your response below II
+No
+16.2   Do you conduct periodic BCP and DR tests to measure the effectiveness of BCP and DR plan. If Yes, how
+frequently are BCM/DR tests conducted? // Apakah Anda melakukan uji BCP dan DR berkala untuk
+mengukur efektivitas rencana BCP dan DR? Jika Ya, seberapa sering uji BCM/DR dilakukan? //
+BCM/DRiUIJii3Äiä-6—bR?
+Please choose your response below II
+No
+Backup & Restore
+Item #   Description   Score   Actions
+17.1   Do you conduct periodic data backup and restoration tests ? // Apakah Anda melakukan uji pemulihan dan
+restorasi data secara berkala? //
+Please choose your response below l/
+No
+Vulnerability Management & Penetration Test
+Item #   Description   Score   N/A   Actions
+
+--- Halaman 7 ---
+No
+No scanning & penetration testing in scope application
+No vulnerability assessment and penetration test is conducted
+No

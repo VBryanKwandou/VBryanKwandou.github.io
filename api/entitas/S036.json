@@ -6,6 +6,26 @@
  "aplikasi": "ModalRakyat",
  "situs": "http://modalrakyat.id",
  "fakta": {
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor 31.166.500.000 untuk 200.000 saham, tercatat pada laporan keuangan audit tahun buku 31 Desember 2025 (angka kolom pertama, pembanding 2024).",
+   "kutipan": "Modal ditempatkan dan disetor - Issued and fully paid - 200,000 200.000 saham 12a 31.166.500.000",
+   "url": "https://static.modalrakyat.id/laporan/2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__p2_lk_2025__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan audit PT Modal Rakyat Indonesia tahun buku 31 Desember 2025 (pembanding 2024): pendapatan 5.857.655.295; jumlah aset 23.786.302.455; jumlah ekuitas 22.305.794.578; rugi tahun berjalan (7.225.233.695).",
+   "kutipan": "PENDAPATAN 13 5.857.655.295 19.395.524.742 ... JUMLAH ASET 23.786.302.455 ... JUMLAH EKUITAS 22.305.794.578 ... RUGI TAHUN BERJALAN ... (7.225.233.695 )",
+   "url": "https://static.modalrakyat.id/laporan/2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__p2_lk_2025__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tim Kami (diakses 19 Desember 2026) mencantumkan Wafa Taftazani sebagai Komisaris Utama, Christian Hanggra sebagai Direktur Utama, dan Marthin Simanjuntak sebagai Direktur.",
    "kutipan": "Wafa Taftazani Komisaris Utama ... Christian Hanggra Direktur Utama ... Marthin Simanjuntak Direktur",
@@ -336,6 +356,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_pdf_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__p2_iso27001_pdf.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__p2_laporan_keuangan_page.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__p2_lk_2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__p2_lk_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__tambahan_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__tambahan_3.txt",
@@ -371,6 +393,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_10__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_pdf_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__p2_lk_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__tambahan_1.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__tambahan_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__tambahan_2.pdf",
@@ -399,6 +422,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__tambahan_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__tambahan_3.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S036/S036__p2_iso27001_pdf.pdf",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S036/S036__p2_laporan_keuangan_page.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S036/S036__p2_laporan_keuangan_page.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S036/S036__p2_lk_2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S036/S036__p2_lk_2025.pdf"
  ]
 }

@@ -6,6 +6,16 @@
  "aplikasi": "BantuSaku",
  "situs": "bantusaku.id",
  "fakta": {
+  "tahun_berdiri": {
+   "isi": "Didirikan berdasarkan Akta No. 146 tanggal 13 Desember 2018, jadi tahun berdiri 2018 (laporan keuangan 2022 yang diarsipkan Wayback 1 Juni 2023).",
+   "kutipan": "PT Smartec Teknologi Indonesia (“Perusahaan”) didirikan berdasarkan Akta No. 146 tanggal 13 Desember 2018",
+   "url": "https://web.archive.org/web/20230601024953/https://bantusaku.id/arsip/files/Final%20Report%20PT%20Smartec%20Teknologi%20Indonesia_2022.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__p2_wb_20230601_lk_2022.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__p2_wb_20230601_lk_2022__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tentang Kami (arsip 20 Mei 2022): Direktur Utama Dr. Ooi, Direktur Operasional Arnoldyth Rodes Medo, Direktur SDM Satriya Putra.",
    "kutipan": "Dr. Ooi Direktur Utama ... ARNOLDYTH RODES MEDO Direktur Operasional ... SATRIYA PUTRA Direktur SDM",

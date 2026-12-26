@@ -6,6 +6,17 @@
  "aplikasi": "Boost",
  "situs": "https://www.myboost.co.id",
  "fakta": {
+  "kinerja_penyaluran": {
+   "isi": "Beranda Boost (diakses 2026-12-19, tanpa tanggal posisi tertulis) mencantumkan nilai Rp 8.282.574.522.022 dengan label 'Total Akumulasi Pendanaan Sejak Berdiri' (pasangan nilai-label diambil dari urutan teks halaman).",
+   "kutipan": "Rp 8.282.574.522.022 ... Total Akumulasi Pendanaan Sejak Berdiri",
+   "url": "https://myboost.co.id/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S089__live_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__live_01.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__live_01__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Dewan Komisaris Boost (halaman Tentang Kami, tanpa tanggal data): Sheyantha Abeykoon (Komisaris Utama) dan Viperi Limiardi (Komisaris, Boost Indonesia).",
    "kutipan": "Sheyantha Abeykoon\n\nKomisaris Utama ... Viperi Limiardi\n\nKomisaris",

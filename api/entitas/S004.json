@@ -6,6 +6,17 @@
  "aplikasi": "Duha SYARIAH",
  "situs": "www.duhasyariah.com",
  "fakta": {
+  "direksi_komisaris": {
+   "isi": "Chairul Aslam disebut sebagai Komisaris Duha Syariah (pernyataan tertulis dalam berita Republika, tanggal berita tertulis 'Jumat (10/7)', tahun tidak tertulis di teks).",
+   "kutipan": "kata Chairul Aslam selaku Komisaris Duha Syariah melalui keterangan tertulis",
+   "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S004__p2_uji_e999fd67.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__p2_uji_e999fd67.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S004/S004__p2_uji_e999fd67__teks.pdf"
+   ]
+  },
   "pendapatan": {
    "isi": "Halaman Margin/Biaya Duha Syariah (arsip Wayback 23 Des 2018) mencantumkan margin pembiayaan maksimal flat 2% per bulan dan tidak ada biaya administrasi, pendaftaran, atau keterlambatan. Ini margin yang dibebankan kepada penerima pembiayaan; angka pendapatan perusahaan tidak disebut.",
    "kutipan": "Margin Pembiayaan : Flat 2% per bulan (Maksimal)",

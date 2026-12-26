@@ -6,6 +6,28 @@
  "aplikasi": "LAHAN SIKAM",
  "situs": "www.lahansikam.co.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Situs lahansikam.co.id (arsip snapshot 16 Mei 2026) menyatakan terdaftar dan termasuk anggota AFPI",
+   "kutipan": "Terdaftar dan termasuk anggota dari Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+   "url": "https://web.archive.org/web/20260516175805/https://lahansikam.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__p2_wb_beranda_p9.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__p2_wb_beranda_p9.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__p2_wb_beranda_p9__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Situs lahansikam.co.id (arsip snapshot 16 Mei 2026) menyatakan sertifikasi ISO 27001:2022",
+   "kutipan": "Sertifikasi ISO 27001:2022",
+   "url": "https://web.archive.org/web/20260516175805/https://lahansikam.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__p2_wb_beranda_p9.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__p2_wb_beranda_p9.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__p2_wb_beranda_p9__teks.pdf"
+   ]
+  },
   "akta_pendirian_lengkap": {
    "isi": "PT Lampung Berkah Finansial Teknologi didirikan dengan akta Notaris No. 01 dibuat oleh Merlia Diaz Endika, S.H., M.Kn.; akta disahkan Menteri Hukum dan HAM dengan surat keputusan AHU-0029601.AH.OI.11 tahun 2018 tanggal 01 Maret 2018 (teks OCR, laporan keuangan audit 2023).",
    "kutipan": "dengan berdasarkan akta Notaris No. 01 Dibuat Oleh Merlia Diaz Endika, S.H., M.Kn. ... dalam surat keputusan No.AHU-0029601.AH.OI.11. Tahun 2018 Tanggal 01 Maret 2018.",
@@ -347,7 +369,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__informasi_syarat_dan_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__menu_pendana_kebijakan_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__menu_pendana_syarat_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__p2_lk_publikasi_live.txt",
@@ -358,6 +382,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__p2_wb_20241208_blog_perlindungan_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__p2_wb_20250210_blog_kickoff_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__p2_wb_20250621_blog_detox_2025.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__p2_wb_beranda_p9.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S035__pinjaman_tata_cara.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__informasi_syarat_dan_ketentuan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__informasi_syarat_dan_ketentuan__teks.pdf",
@@ -377,6 +402,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__p2_wb_20240412_sejarah__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__p2_wb_20250210_blog_kickoff_2025.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__p2_wb_20250210_blog_kickoff_2025__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__p2_wb_beranda_p9.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__p2_wb_beranda_p9__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__pinjaman_tata_cara.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S035/S035__pinjaman_tata_cara__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S035_pse.pdf",
@@ -400,6 +427,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_wb_20241208_blog_perlindungan_2024.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_wb_20250210_blog_kickoff_2025.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_wb_20250621_blog_detox_2025.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S035/S035__p2_wb_beranda_p9.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.pdf",

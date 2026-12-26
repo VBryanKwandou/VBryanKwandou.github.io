@@ -6,6 +6,17 @@
  "aplikasi": "Kredit Pintar",
  "situs": "https://www.kreditpintar.com/",
  "fakta": {
+  "akta_pendirian": {
+   "isi": "Didirikan dengan Akta Pendirian No.46 tanggal 28 Agustus 2017 di hadapan Notaris Emmyra Fauzia Kariana, S.H., M.Kn., disahkan Menteri Hukum dan HAM dengan SK No. AHU-0038539.AH.01.01.TAHUN 2017 tanggal 4 September 2017.",
+   "kutipan": "Akta Pendirian No.46 tanggal 28 Agustus 2017 yang dibuat dihadapan Notaris Emmyra Fauzia Kariana, S.H., M.Kn. Sebagaimana telah disahkan oleh Menteri Hukum dan Hak Asasi Manusia berdasarkan Surat Keputusan No. AHU-0038539.AH.01.01.TAHUN 2017 tanggal 4 September 2017.",
+   "url": "https://www.kreditpintar.com/about-us",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S075__live_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_03.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S075/S075__live_03__teks.pdf"
+   ]
+  },
   "tkb90": {
    "isi": "Halaman About Us Kredit Pintar mencantumkan TKB90 100%, TKB0 97,11%, TKB30 97,98%, TKB60 98,92% (periode angka tidak tertulis di halaman).",
    "kutipan": "TKB90: 100% TKB0: 97.11% TKB30: 97.98% TKB60: 98.92%",

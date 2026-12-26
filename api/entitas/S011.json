@@ -6,6 +6,28 @@
  "aplikasi": "Gradana",
  "situs": "gradana.co.id",
  "fakta": {
+  "kinerja_penyaluran": {
+   "isi": "Halaman Statistik Kinerja Kami (perubahan terakhir 20 Desember 2026) mencatat akumulasi jumlah pinjaman tersalurkan sejak perusahaan berdiri sebesar Rp387.249.287.185.",
+   "kutipan": "Rp387.249.287.185 ... Akumulasi Jumlah pinjaman tersalurkan (Sejak perusahaan berdiri)",
+   "url": "https://www.gradana.co.id/board-of-management",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_board_of_management.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_board_of_management.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_board_of_management__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Halaman board of management situs resmi mencantumkan di bawah judul Pemegang Saham: Angela Oetama, William Susilo, dan Muljadi Tjandra (tanpa persentase kepemilikan).",
+   "kutipan": "Pemegang Saham ANGELA OETAMA WILLIAM SUSILO MULJADI TJANDRA",
+   "url": "https://www.gradana.co.id/board-of-management",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S011__p2_board_of_management.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_board_of_management.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S011/S011__p2_board_of_management__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Manajemen dan Komisaris situs resmi gradana.co.id (board-of-management, tanpa tanggal data): William Susilo (Direktur), Freenyan Liwang (Komisaris).",
    "kutipan": "WILLIAM SUSILO Direktur ... FREENYAN LIWANG Komisaris",

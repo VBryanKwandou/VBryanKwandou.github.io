@@ -6,6 +6,16 @@
  "aplikasi": "KLIK KAMI",
  "situs": "www.klikkami.co.id",
  "fakta": {
+  "laporan_keuangan_lengkap": {
+   "isi": "Laporan keuangan audit PT Harapan Fintech Indonesia per 31 Desember 2025 (kolom pertama, tahun buku 2025): Jumlah aset Rp38.358.268.630; jumlah liabilitas Rp3.964.291.577; jumlah ekuitas Rp34.393.977.053; pendapatan usaha Rp90.527.111.108; laba tahun berjalan Rp5.064.490.009.",
+   "kutipan": "JUMLAH ASET 38.358.268.630 ... JUMLAH LIABILITAS 3.964.291.577 ... JUMLAH EKUITAS 34.393.977.053 ... PENDAPATAN USAHA 90.527.111.108 ... LABA TAHUN BERJALAN 5.064.490.009",
+   "url": "https://www.klikkami.co.id/assets/img/LapAuditHFIWeb2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S024__live_pdf_03.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S024/S024__live_pdf_03__teks.pdf"
+   ]
+  },
   "kinerja_penyaluran": {
    "isi": "Total akumulasi pencairan sejak didirikan Rp 6.543.705.795.530; pencairan tahun berjalan Rp 169.061.718.135 (statistik situs terakhir diperbarui 14 Desember 2026).",
    "kutipan": "Rp 6.543.705.795.530\nTotal Akumulasi Pencairan Sejak Didirikan",

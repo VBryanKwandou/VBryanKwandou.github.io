@@ -6,6 +6,17 @@
  "aplikasi": "Cairin",
  "situs": "www.cairin.id",
  "fakta": {
+  "direksi_komisaris": {
+   "isi": "Susunan direksi dan komisaris pada arsip situs cairin.id tanggal 27 Januari 2022 antara lain: Syam Agus Chandra (Presiden Komisaris), Charles Chow Chun Hoong (Presiden Direktur), Kent Geoffrey (Direktur), Antonius Gunawan (Direktur). Data ini dari arsip 2022 dan belum diverifikasi ke tanggal terkini.",
+   "kutipan": "Syam Agus Chandra Presiden Komisaris ... Charles Chow Chun Hoong Presiden Direktur ... Kent Geoffrey Direktur ... Antonius Gunawan Direktur",
+   "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf"
+   ]
+  },
   "sertifikasi": {
    "isi": "Situs Cairin mencantumkan ISO Certificate: ISO/IEC 27001:2022 pada blok Regulator, Sertifikasi dan Keanggotaan (halaman beranda, diakses 19 Desember 2026).",
    "kutipan": "ISO Certificate: ISO/IEC 27001:2022",

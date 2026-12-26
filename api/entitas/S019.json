@@ -6,6 +6,37 @@
  "aplikasi": "Indosaku",
  "situs": "indosaku.id",
  "fakta": {
+  "akta_pendirian": {
+   "isi": "Akta pendirian PT Sens Teknologi Indonesia (nama lama PT Indosaku Digital Teknologi; menurut halaman Tentang Kami indosaku.id, nama berubah pada 2024): Akta No. 27 tanggal 23 September 2019, dibuat dengan akta notaris Andhika Mayrizal Amir, S.H., M.Kn., Notaris di Tangerang; disahkan Menteri Hukum dan Hak Asasi Manusia No. AHU-0049295.AH.01.01 tahun 2019 tanggal 27 September 2019. Sumber: catatan 1 laporan keuangan 2023 yang diunggah di indosaku.id (arsip Wayback 19 Mei 2025).",
+   "kutipan": "PT Sens Teknologi Indonesia (\"Perseroan\") adalah Perseroan terbatas yang didirikan berdasarkan akta pendirian Perseroan No. 27 tanggal 23 September 2019 dengan akta notaris Andhika Mayrizal Amir, S.H., M.Kn., Notaris di Tangerang. ... AHU- 0049295.AH.01.01 tahun 2019 tanggal 27 September 2019",
+   "url": "https://web.archive.org/web/20250519173203/https://indosaku.id/assets/laporan%20keuangan/Laporan%20Keuangan%20PT.%20Sens%20Teknologi%20Indonesia%202023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S019__r3_dok_lk_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__r3_dok_lk_2__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham PT Sens Teknologi Indonesia (nama lama PT Indosaku Digital Teknologi) pada 31 Desember 2023 dan 2022 menurut catatan 14 laporan keuangan 2023: Asiasens Investment Holding Company Pte Ltd dan Neldy Lion Zaldy. Persentase per nama tidak dikutip karena teks PDF memisahkan angka dari nama.",
+   "kutipan": "Pada tanggal 31 Desember 2023 dan 2022, rincian pemilikan saham Perseroan sebagai berikut ... Name of shareholders Percentage Asiasens Investment Holding Company Pte Ltd Neldy Lion Zaldy",
+   "url": "https://web.archive.org/web/20250519173203/https://indosaku.id/assets/laporan%20keuangan/Laporan%20Keuangan%20PT.%20Sens%20Teknologi%20Indonesia%202023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S019__r3_dok_lk_2.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__r3_dok_lk_2__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 100% tercantum di halaman RIPLAY situs Indosaku pada tangkapan Wayback 8 Oktober 2024 (angka posisi tanggal arsip).",
+   "kutipan": "Hubungi Kami TKB90 : 100%",
+   "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S019__riplay_html.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__riplay_html.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__riplay_html__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Direktur PT Indosaku Digital Teknologi yang menandatangani surat pernyataan direksi atas laporan keuangan per 31 Desember 2024: Yulvina Maulita Napitupulu (Direktur).",
    "kutipan": "Yulvina Maulita Napitupulu ... Direktur / Director",

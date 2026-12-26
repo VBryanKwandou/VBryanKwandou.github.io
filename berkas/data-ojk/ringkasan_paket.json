@@ -1,7 +1,7 @@
 {
  "data-mentah-lengkap-tanpa-sensor": {
-  "berkas": 10427,
-  "MB": 3237.5,
+  "berkas": 10638,
+  "MB": 3411.3,
   "per_folder": {
    "01_dataset_90_sukses_30_gagal": [
     172,
@@ -13,15 +13,15 @@
    ],
    "03_profil_hasil_gabung": [
     8,
-    5.2
+    5.4
    ],
    "04_sumber_halaman_teks": [
-    2101,
-    31.7
+    2167,
+    35.2
    ],
    "05_bukti_pdf": [
-    3569,
-    904.6
+    3604,
+    908.8
    ],
    "06_dokumen_resmi_pdf": [
     223,
@@ -44,15 +44,15 @@
     21.5
    ],
    "11_isian_agen_mentah_per_batch": [
-    62,
-    3.4
+    85,
+    3.7
    ],
    "12_tugas_dan_instruksi_agen": [
-    59,
-    3.5
+    87,
+    4.1
    ],
    "13_log_perayapan_dan_pencarian": [
-    66,
+    69,
     1.5
    ],
    "14_skrip": [
@@ -72,18 +72,18 @@
     0.0
    ],
    "18_bahan_mentah_asli_html_pdf": [
-    741,
-    430.9
+    785,
+    517.0
    ],
    "19_unduhan_manual_browser_fisik": [
-    208,
-    244.9
+    220,
+    323.8
    ]
   }
  },
  "uji-buta-tersensor": {
   "berkas": 192,
-  "MB": 0.4,
+  "MB": 0.5,
   "per_folder": {
    "data_uji_18_entitas": [
     18,

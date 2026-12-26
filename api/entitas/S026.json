@@ -6,6 +6,17 @@
  "aplikasi": "Alami",
  "situs": "https://alamisharia.co.id/",
  "fakta": {
+  "mitra_kerja_sama": {
+   "isi": "FAQ ALAMI (arsip Wayback 5 Desember 2022) menyatakan ALAMI bekerja sama dengan BNI untuk Rekening Dana Funder dan sudah bekerja sama dengan asuransi Jamkrindo Syariah.",
+   "kutipan": "ALAMI bekerja sama dengan BNI untuk Rekening Dana Funder ... ALAMI sudah bekerja sama dengan asuransi Jamkrindo Syariah",
+   "url": "https://web.archive.org/web/20221205141550/https://alamisharia.co.id/bantuan/frequently-asked-questions/?target=faq-penerima-pembiayaan",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S026__p2_wb_20221205_faq_penerima_2022.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S026/S026__p2_wb_20221205_faq_penerima_2022.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S026/S026__p2_wb_20221205_faq_penerima_2022__teks.pdf"
+   ]
+  },
   "biaya": {
    "isi": "FAQ Apa itu Biaya Layanan (arsip Wayback 16 Januari 2026) di situs ALAMI: biaya layanan dikenakan kepada Pendana atas jasa penggunaan platform untuk memperoleh imbal hasil. Nilai persentase tidak tercantum di teks.",
    "kutipan": "Biaya Layanan adalah biaya yang dikenakan kepada Pendana atas jasa penggunaan platform ALAMI untuk memperoleh imbal hasil",
@@ -261,6 +272,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S026/S026__p2_p2_laporan_keuangan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S026/S026__p2_wb_20220606_lk2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S026/S026__p2_wb_20220606_lk2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S026/S026__p2_wb_20221205_faq_penerima_2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S026/S026__p2_wb_20221205_faq_penerima_2022__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S026/S026__p2_wb_20260116_faq_biaya_layanan_2026.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S026/S026__p2_wb_20260116_faq_biaya_layanan_2026__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S026/S026_pt_alami_fintek_sharia.pdf",

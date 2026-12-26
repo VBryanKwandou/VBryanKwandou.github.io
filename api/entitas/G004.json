@@ -126,6 +126,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G004/G004__p2_wb_20230610_lk_2022__teks.pdf"
    ]
   },
+  "tahun_berdiri": {
+   "isi": "PT Akur Dana Abadi didirikan di Republik Indonesia pada 14 Agustus 2018 (laporan keuangan 2021).",
+   "kutipan": "didirikan di Republik Indonesia pada tanggal 14 Agustus 2018 berdasarkan akta pendirian nomor 04",
+   "url": "https://web.archive.org/web/20220624230203/https://www.jembatanemas.id/wp-content/uploads/2022/04/LK_PT-Akur-Dana-Abadi_2021.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G004__p2_wb_20220624_lk_2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G004/G004__p2_wb_20220624_lk_2021__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tentang Kami (arsip 10 Juni 2023) milik PT Akur Dana Abadi: Komisaris Utama Solijanti Tedja, Komisaris Yulvina Napitupulu, Direktur Utama Robert Rompas.",
    "kutipan": "Jembatan Emas merupakan platform peer to peer lending online milik PT Akur Dana Abadi ... Solijanti Tedja Komisaris Utama Yulvina Napitupulu Komisaris Robert Rompas Direktur Utama",
@@ -291,7 +301,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G004__p2_uji_9c75fc3e.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G004__p2_uji_e83310a7.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G004__p2_wb_20220624_lk_2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G004__p2_wb_20220624_lk_2021_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G004__p2_wb_20230610_lk_2022.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G004__p2_wb_20230610_lk_2022_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G004__privacy_policy_mobile_app.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G004__tentang_kami_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G004/G004__ketentuan_penggunaan_jembatan_emas.pdf",
@@ -312,6 +324,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G004/G004__p2_uji_9c75fc3e__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G004/G004__p2_uji_e83310a7.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G004/G004__p2_uji_e83310a7__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G004/G004__p2_wb_20220624_lk_2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G004/G004__p2_wb_20230610_lk_2022__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G004/G004__privacy_policy_mobile_app.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G004/G004__privacy_policy_mobile_app__teks.pdf",

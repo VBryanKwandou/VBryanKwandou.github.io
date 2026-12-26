@@ -6,6 +6,17 @@
  "aplikasi": "Dhanapala",
  "situs": "www.dhanapala.id",
  "fakta": {
+  "tahun_berdiri": {
+   "isi": "Layanan pinjol Dhanapala (PT Semangat Gotong Royong, menurut Katadata) didirikan pada Mei 2019 dan mendapat izin OJK pada Agustus 2019.",
+   "kutipan": "Startup fintech lending itu didirikan pada Mei 2019, dan mendapatkan izin dari OJK pada Agustus 2019.",
+   "url": "https://katadata.co.id/digital/fintech/669f55f09b5fd/pinjol-dhanapala-yang-terafiliasi-tokopedia-tutup",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X037__p2_media_katadata_tutup.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X037/X037__p2_media_katadata_tutup.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X037/X037__p2_media_katadata_tutup__teks.pdf"
+   ]
+  },
   "alamat_kantor": {
    "isi": "Menurut siaran pers OJK (12 Juli 2024), Dhanapala (PT Semangat Gotong Royong) beralamat di Ciputra World 2, Lantai 15, Jl. Prof. DR. Satrio Kav 11, Karet Semanggi, Jakarta Selatan.",
    "kutipan": "Dhanapala yang beralamat di Ciputra World 2, Lantai 15, Jl. Prof. DR. Satrio Kav 11, Karet Semanggi, Jakarta Selatan",

@@ -6,6 +6,77 @@
  "aplikasi": "Uangme",
  "situs": "https://www.uangme.id/",
  "fakta": {
+  "rencana_sdm": {
+   "isi": "Pada 31 Desember 2025 dan 2024, perusahaan mempunyai karyawan sekitar 234 orang (2025) dan 165 orang (2024), menurut catatan atas laporan keuangan.",
+   "kutipan": "Pada tanggal 31 Desember 2025 dan 2024, Perusahaan mempunyai karyawan sekitar 234 dan 165 orang.",
+   "url": "https://www.uangme.id/report/report-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_lk_2025__teks.pdf"
+   ]
+  },
+  "akta_pendirian": {
+   "isi": "PT Uangme Fintek Indonesia didirikan 10 Januari 2018 berdasarkan akta notaris No. 5 oleh Liestiani Wang, S.H., M.Kn., di Jakarta; pengesahan Menteri Hukum dan HAM dengan surat keputusan No. AHU-0000831.AH.01.01.TAHUN 2018 tertanggal 11 Januari 2018 (Laporan Keuangan 2025 yang diaudit, catatan 1 Umum).",
+   "kutipan": "PT Uangme Fintek Indonesia didirikan pada tanggal 10 Januari 2018 berdasarkan akta notaris No. 5 oleh Liestiani Wang ... telah disahkan oleh Menteri Hukum dan Hak Azasi Manusia ... AHU-0000831.AH.01.01.TAHUN",
+   "url": "https://www.uangme.id/report/report-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_lk_2025__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "TKB90 100,00% tercantum di halaman situs UangMe pada tangkapan Wayback 14 Agustus 2020 (angka posisi tanggal arsip, bukan angka terkini).",
+   "kutipan": "Home Borrow Lender About us TKB90= 100.00%",
+   "url": "https://web.archive.org/web/20200814230754/https://www.uangme.id/aboutus",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_wb_20200814_about.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_wb_20200814_about.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_wb_20200814_about__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Tahun berdiri 2018: PT Uangme Fintek Indonesia didirikan 10 Januari 2018 (Laporan Keuangan 2025, catatan 1 Umum).",
+   "kutipan": "PT Uangme Fintek Indonesia didirikan pada tanggal 10 Januari 2018 berdasarkan akta notaris No. 5",
+   "url": "https://www.uangme.id/report/report-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_lk_2025__teks.pdf"
+   ]
+  },
+  "pemegang_saham": {
+   "isi": "Pemegang saham dan pendiri (Laporan Keuangan 2025, catatan 1 Umum): Pixiu Tehnology Limited dan PT Intidana Wijaya; persentase per pemegang tidak dipastikan dari urutan teks PDF; kepemilikan total 100%.",
+   "kutipan": "1. Pixiu Tehnology Limited ... 2. PT Intidana Wijaya",
+   "url": "https://www.uangme.id/report/report-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_lk_2025__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal ditempatkan dan disetor 100% atau Rp54.272.000.000 yang terbagi atas 542.720 lembar saham biasa dengan nilai nominal Rp100.000 per lembar (Laporan Keuangan 2025, catatan 1 Umum).",
+   "kutipan": "sebesar Rp54.272.000.000 yang terbagi atas 542.720 lembar saham biasa",
+   "url": "https://www.uangme.id/report/report-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_lk_2025__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan tahun buku 2025 (diaudit, tahun berakhir 31 Desember 2025), dalam rupiah: jumlah aset 26.982.188.612; jumlah ekuitas 16.134.408.507; penjualan usaha bersih 148.381.686.198; laba (rugi) tahun berjalan 9.412.064.310.",
+   "kutipan": "JUMLAH ASET 26.982.188.612 ... JUMLAH EKUITAS 16.134.408.507 ... PENJUALAN USAHA - BERSIH 148.381.686.198",
+   "url": "https://www.uangme.id/report/report-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_lk_2025__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tim Eksekutif UangMe (arsip 13 Jan 2026) memuat Go Gunawan Wijaya sebagai Komisaris sejak 20 September 2020 (biodata pada halaman yang sama).",
    "kutipan": "Keahliannya yang luar biasa telah mengantarkannya pada penunjukan sebagai Komisaris PT UangMe Fintek Indonesia, sebuah peran yang dijalankannya dengan dedikasi yang teguh sejak 20 September 2020",
@@ -200,8 +271,7 @@
   }
  },
  "masih_kosong": [
-  "calon_pelanggan_awal",
-  "rencana_sdm"
+  "calon_pelanggan_awal"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S041_pt_uangme_fintek_indonesia.txt",
@@ -219,6 +289,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__live_03.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__live_04.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__live_05.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_lk_2025.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_p9_lapkeu.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_wb_20200814_about.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S041__p2_wb_20260113_exec.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__explore_about_financial_report.pdf",
@@ -239,6 +311,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_04__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_05.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__live_05__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_lk_2025__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_wb_20200814_about.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_wb_20200814_about__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_wb_20260113_exec.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041__p2_wb_20260113_exec__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S041/S041_pt_uangme_fintek_indonesia.pdf",
@@ -257,6 +332,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_about_publication_report.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S041__explore_blog_detail_pertamax_naik_cara_atur_keuang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S041/S041__p2_lk_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S041/S041__p2_p9_lapkeu.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S041/S041__p2_wb_20200814_about.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S041/S041__p2_wb_20260113_exec.html"
  ]

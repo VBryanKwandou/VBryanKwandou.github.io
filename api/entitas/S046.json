@@ -6,6 +6,17 @@
  "aplikasi": "KREDITO",
  "situs": "https://kredito.id",
  "fakta": {
+  "pemegang_saham": {
+   "isi": "Halaman Shareholder kredito.id mencantumkan tiga nama: PT Ytech Lab Indonesia; L.P. Technology; L.P. Technology Holdings Limited. Jumlah saham dan persentase tidak tercantum; tanggal posisi tidak tercantum (halaman diakses 26 Desember 2026).",
+   "kutipan": "PT Ytech Lab Indonesia L.P. Technology L.P. Technology Holdings Limited",
+   "url": "https://kredito.id/profil.html",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__p2_profil_shareholder.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__p2_profil_shareholder.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__p2_profil_shareholder__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Surat pernyataan tanggung jawab laporan keuangan PT Fintek Digital Indonesia (publikasi FS audited 2021) ditandatangani Gomos Benjamin Silitonga sebagai Direktur Utama.",
    "kutipan": "Direktur Utama/ ... Gomos Benjamin Silitonga",
@@ -285,6 +296,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__live_pdf_06_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__live_pdf_07.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__live_pdf_07_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__p2_profil_shareholder.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__r3_dok_lk_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__r3_dok_lk_1_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__r3_dok_lk_2.txt",
@@ -335,6 +347,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__live_pdf_07__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__live_pdf_07_ocr__asli.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__live_pdf_07_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__p2_profil_shareholder.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__p2_profil_shareholder__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__r3_dok_lk_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__r3_dok_lk_1_ocr__asli.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__r3_dok_lk_1_ocr__teks.pdf",
@@ -385,6 +399,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S046__word_bagaimana_proses_pengajuan_pinjaman_produktif.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S046__word_pinjaman_produktif_dengan_tenor_fleksibel_man.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S046__word_prosedur_dan_persyaratan_pinjaman_produktif_y.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S046__wordprosedur_dan_persyaratan_pinjaman_produktif_ya.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S046__wordprosedur_dan_persyaratan_pinjaman_produktif_ya.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__p2_profil_shareholder.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__p2_profil_shareholder__cetak_tab.pdf"
  ]
 }

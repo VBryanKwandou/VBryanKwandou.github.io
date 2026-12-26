@@ -6,6 +6,47 @@
  "aplikasi": "KTA Kilat",
  "situs": "https://www.pendanaan.com/",
  "fakta": {
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan tahun buku 2025 (dengan pembanding 2024) PT Pendanaan Teknologi Nusa: pendapatan Rp58.634.397.900; laba tahun berjalan Rp2.983.470.781; jumlah liabilitas dan ekuitas (total aset) Rp61.732.627.877 per 31 Desember 2025.",
+   "kutipan": "YANG BERAKHIR PADA 31 DESEMBER 2025 DAN 2024 ... PENDAPATAN 58.634.397.900 ... LABA TAHUN BERJALAN 2.983.470.781 ... Jumlah Liabilitas dan Ekuitas 61.732.627.877",
+   "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2025.9a1ba32999dbcce1d8ed.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_laporan_tahunan_2025__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Modal dasar, ditempatkan dan disetor penuh sebesar Rp15.000.000.000 (nilai nominal Rp10.000 per lembar saham) pada 31 Desember 2025, dengan angka pembanding 31 Desember 2024 yang sama.",
+   "kutipan": "Modal dasar, ditempatkan dan ... Rp 10.000,- per lembar saham 15.000.000.000",
+   "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2025.9a1ba32999dbcce1d8ed.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_laporan_tahunan_2025__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Kebijakan privasi KTA Kilat (arsip Wayback 1 Januari 2026) menyatakan bahwa perusahaan bersertifikat dan mematuhi ISO 27001.",
+   "kutipan": "Kami bersertifikat dan mematuhi ISO 27001",
+   "url": "https://web.archive.org/web/20260101200328/https://www.pendanaan.com/privasi",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_wb_20260101_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_wb_20260101_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_wb_20260101_privasi__teks.pdf"
+   ]
+  },
+  "kinerja_penyaluran": {
+   "isi": "Beranda pendanaan.com dalam arsip 19 Juni 2021 mencantumkan Total Akumulasi Pinjaman Sejak Berdiri sebesar 4,594 Billion (tanpa mata uang tertulis). Data posisi per tanggal arsip, bukan per akhir tahun buku.",
+   "kutipan": "4,594 Billion Total Akumulasi Pinjaman Sejak Berdiri",
+   "url": "https://web.archive.org/web/20210619123609/https://www.pendanaan.com/index.htm",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Susunan manajemen menurut beranda pendanaan.com (arsip Wayback 19 Juni 2021): Dino Rari Purantara Aldaka sebagai Direktur Utama, Jasmine sebagai Direktur, dan Luhur Budiyarso sebagai Komisaris Independen.",
    "kutipan": "Manajemen Dino Rari Purantara Aldaka Direktur Utama ... Jasmine Direktur Jasmine, lulus dari Universitas Fudan ... Luhur Budiyarso Komisaris Independen",
@@ -249,11 +290,15 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A002_pt_pendanaan_teknologi_nusa.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_about_us_r3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2024.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_riplay_2026.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_wb_20260101_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_laporan_tahunan_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami__teks.pdf",
@@ -264,6 +309,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/A002_pse.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_about_us_r3.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_laporan_tahunan_2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_laporan_tahunan_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_laporan_tahunan_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_lk_2025__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_riplay_2026.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_tentang_kami.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_tentang_kami_tab.html",

@@ -6,6 +6,28 @@
  "aplikasi": "Mopinjam",
  "situs": "Mopinjam.id",
  "fakta": {
+  "alamat_kantor": {
+   "isi": "Alamat PT Amanah Karyananta Nusantara menurut kontak pemegang sertifikat pada halaman validasi CBQA Global: Puri Indah Financial Tower Lt.5, Puri Indah Raya Blok T no. 8, Kembangan Selatan, Jakarta Barat.",
+   "kutipan": "Puri Indah Financial Tower Lt.5, Puri Indah Raya Blok T no. 8, Kembangan Selatan Jakarta Barat",
+   "url": "https://validation.cbqaglobal.com/verify/ISMS1001114",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G027__p2_cbqa_iso.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__p2_cbqa_iso.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__p2_cbqa_iso__teks.pdf"
+   ]
+  },
+  "sertifikasi": {
+   "isi": "Sertifikat ISO/IEC 27001:2013 (sistem manajemen keamanan informasi) nomor ISMS1001114 dari CBQA Global, lingkup layanan Peer-to-Peer Lending. Status pada halaman validasi: Not Active (tidak aktif).",
+   "kutipan": "Information Security Management Systems – ISO/IEC 27001:2013 ... The Provision of Information Security Management Systems for Peer-to-Peer Lending System Service based on Information Technology",
+   "url": "https://validation.cbqaglobal.com/verify/ISMS1001114",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G027__p2_cbqa_iso.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__p2_cbqa_iso.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__p2_cbqa_iso__teks.pdf"
+   ]
+  },
   "deskripsi_singkat": {
    "isi": "Penyelenggara P2P lending konvensional dengan aplikasi Mopinjam (PT Amanah Karyananta Nusantara), tercantum di daftar penyelenggara berizin/terdaftar OJK dengan nomor 123 pada daftar 7 Desember 2020; tanda terdaftar S-604/NB.213/2019 tanggal 30 Oktober 2019.",
    "kutipan": "123. Mopinjam Mopinjam.id PT Amanah Karyananta Nusantara S-604/NB.213/2019 30 Oktober 2019",
@@ -98,6 +120,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G027__tambahan_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__p2_cbqa_iso.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__p2_cbqa_iso__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__p2_newall_riwayat.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__p2_newall_riwayat__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G027/G027__p2_ojk_daftar_2020__teks.pdf",

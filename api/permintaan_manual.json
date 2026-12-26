@@ -927,5 +927,113 @@
 "berkas_terbit": [
 "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt"
 ]
+},
+{
+"id": 52,
+"waktu": "2026-12-26 03:01:34",
+"agen": "P9_3",
+"kode": "A002",
+"url": "https://www.pendanaan.com/about-us",
+"alasan": "PDF laporan audit tidak bisa diambil: menu Laporan Finansial membuka penampil JavaScript tanpa tautan PDF",
+"dicari": "Laporan Audit Keuangan Pendanaan 2025 dan 2024 (akta pendirian, modal, pemegang saham)",
+"nama_saran": "A002__manual_laporan_audit_keuangan_pendanaan_2025_da_52",
+"status": "selesai",
+"berkas": [
+"A002__p2_laporan_tahunan_2025.txt",
+"A002__p2_laporan_tahunan_2024.txt",
+"A002__p2_laporan_tahunan_2023.txt"
+],
+"catatan_koordinator": "Diselesaikan koordinator 26 Des 2026 tanpa captcha: tautan PDF laporan tahunan 2020-2025 ada di berkas JavaScript situs resmi (static/media/laporan_tahunan_<tahun>.*.pdf); 2023-2025 diunduh dengan alat_agen/ambil.py.",
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2025.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2024.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2023.txt"
+]
+},
+{
+"id": 53,
+"waktu": "2026-12-26 03:07:35",
+"agen": "P9_6",
+"kode": "S008",
+"url": "https://klikcair.com/kinerja-perusahaan",
+"alasan": "tombol Lihat Detail laporan keuangan tidak memberi tautan unduhan yang bisa diambil",
+"dicari": "laporan keuangan audited 2025 dan 2024 (KlikCair)",
+"nama_saran": "S008__manual_laporan_keuangan_audited_2025_dan_2024_k_53",
+"status": "selesai",
+"berkas": [
+"S008__p2_lk_2023.txt"
+],
+"catatan_koordinator": "Diselesaikan sebagian oleh koordinator 26 Des 2026: tautan PDF tersimpan di data halaman (cms.klikcair.id). Laporan keuangan 2023 berhasil diunduh. Berkas 2024 dan 2025 (cms.klikcair.id/api/uploads/financial_reports/...) dijawab 403 Forbidden oleh server situs untuk curl maupun Chrome, dan jalur /uploads/ menjawab 404.",
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S008__p2_lk_2023.txt"
+]
+},
+{
+"id": 54,
+"waktu": "2026-12-26 03:08:54",
+"agen": "P9_10",
+"kode": "S003",
+"url": "https://www.cicil.co.id/about-us",
+"alasan": "diblokir pemeriksaan keamanan (WAF, bukan captcha)",
+"dicari": "direksi dan komisaris, akta pendirian PT Cicil Solusi Mitra Teknologi",
+"nama_saran": "S003__manual_direksi_dan_komisaris_akta_pendirian_pt__54",
+"status": "menunggu",
+"berkas": [],
+"berkas_terbit": []
+},
+{
+"id": 55,
+"waktu": "2026-12-26 03:21:46",
+"agen": "P9_3",
+"kode": "S065",
+"url": "https://drive.google.com/file/d/1xIIbJ0SlE2fkOpmBF-tt0_Byo2togJ9s/view?usp=sharing",
+"alasan": "berkas Google Drive memerlukan login dan hasil ambil.py hanya kerangka penampil",
+"dicari": "Laporan audit PT Solusi Teknologi Finansial 2020 (KAP MSH).pdf: akta, modal disetor, laporan keuangan",
+"nama_saran": "S065__manual_laporan_audit_pt_solusi_teknologi_finans_55",
+"status": "selesai",
+"berkas": [
+"S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt"
+]
+},
+{
+"id": 56,
+"waktu": "2026-12-26 03:21:46",
+"agen": "P9_3",
+"kode": "S065",
+"url": "https://www.modalnasional.co.id/about-us",
+"alasan": "6 tautan Google Drive laporan tanpa teks di halaman Tentang Kami (judul tidak terbaca)",
+"dicari": "laporan audit 2024 atau 2025, akta pendirian, dan catatan modal saham",
+"nama_saran": "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56",
+"status": "selesai",
+"berkas": [
+"S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt",
+"S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2.txt",
+"S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_3.txt",
+"S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_4.txt",
+"S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.txt"
+],
+"berkas_terbit": [
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_3.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_4.txt",
+"data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.txt"
+]
+},
+{
+"id": 57,
+"waktu": "2026-12-26 15:15:51",
+"agen": "P11_3",
+"kode": "S026",
+"url": "https://alamisharia.co.id/laporan-keuangan",
+"alasan": "diblokir pemeriksaan Cloudflare (Saya bukan robot), tidak diklik",
+"dicari": "laporan keuangan tahunan PT Alami Fintek Sharia (catatan Umum: akta pendirian; Modal saham: pemegang saham dan modal disetor), direksi dan komisaris",
+"nama_saran": "S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57",
+"status": "menunggu",
+"berkas": [],
+"berkas_terbit": []
 }
 ]
