@@ -6,6 +6,17 @@
  "aplikasi": "KreditPro",
  "situs": "www.kreditpro.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek KreditPro tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+   "kutipan": "KreditPro PT. TRI DIGI FIN",
+   "url": "https://web.archive.org/web/20211201093929/https://www.afpi.or.id/en/members/page/8",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__wb_afpi_anggota_20211201.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__wb_afpi_anggota_20211201.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__wb_afpi_anggota_20211201__teks.pdf"
+   ]
+  },
   "laporan_keuangan": {
    "isi": "Salinan Wayback profil KreditPro (tangkapan 28 Mei 2023) mencantumkan laporan laba rugi akumulasi tahun yang berakhir 31 Desember 2022 untuk PT Tri Digi Fin: pendapatan Rp14.974.240.000 dan beban operasional Rp2.276.092. Halaman menulis satuan 'dalam jutaan Rupiah', sedangkan angkanya tidak konsisten dengan satuan itu, sehingga angka dicatat apa adanya.",
    "kutipan": "Pendapatan Rp14.974.240.000 Beban Operasional Rp2.276.092",
@@ -295,6 +306,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__p2_wb_20230528_profil.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__pinjaman_working_capital_loan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__risiko_pendanaan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S056__wb_afpi_anggota_20211201.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__en_registration_type_borrower_badan_usaha.pdf",
@@ -314,6 +326,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__pinjaman_working_capital_loan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__risiko_pendanaan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__risiko_pendanaan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__wb_afpi_anggota_20211201.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056__wb_afpi_anggota_20211201__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056_pt_tri_digi_fin.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S056/S056_pt_tri_digi_fin__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S056_pse.pdf",
@@ -338,6 +352,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wb_20180415_about_2018.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wb_20230528_biaya.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__p2_wb_20230528_profil.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S056/S056__wb_afpi_anggota_20211201.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S056__manual_profil_perusahaan_akta_pendirian_susunan_42 (2).pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S056__manual_profil_perusahaan_akta_pendirian_susunan_42.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S056__manual_profil_perusahaan_akta_pendirian_susunan_42.pdf",

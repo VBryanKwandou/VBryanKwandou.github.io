@@ -6,6 +6,17 @@
  "aplikasi": "PAPITUPI SYARIAH",
  "situs": "www.papitupisyariah.com",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Papitupi Syariah tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+   "kutipan": "Papitupi Syariah PT Piranti Alphabet Perkasa",
+   "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__wb_afpi_anggota_20211201.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__wb_afpi_anggota_20211201.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__wb_afpi_anggota_20211201__teks.pdf"
+   ]
+  },
   "laporan_keuangan": {
    "isi": "Laporan keuangan audited PAPITUPI Syariah tahun buku 31 Desember 2025 (versi web, dalam jutaan rupiah): pendapatan 36; beban operasional (341); total aset 2.721 (aset lancar 2.707, aset tidak lancar 14); liabilitas jangka pendek 331 dan jangka panjang 275 (total 606); ekuitas 2.115; rugi komprehensif (300). Opini audit 2025: Wajar Dengan Pengecualian",
    "kutipan": "ASSET Pendapatan 36 ... Asset Lancar 2,707 ... Beban Operational (341) ... Asset Tidak Lancar 14 ... 2,721 Rugi Komprehensif (300) ... Liabilitas Jangka Panjang 275 ... 606 EKUITAS 2,115 ... Opini Audit 2025 Wajar Dengan Pengecualian",
@@ -289,6 +300,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__p2_lk_audited_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__partner_with_lender.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__product_papifund.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__wb_afpi_anggota_20211201.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__layanan_papitupi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__layanan_papitupi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__live_01.pdf",
@@ -317,6 +329,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__partner_with_lender__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__product_papifund.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__product_papifund__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__wb_afpi_anggota_20211201.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__wb_afpi_anggota_20211201__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S013_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S013_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S013_pse.png",
@@ -331,6 +345,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S013__layanan_papitupi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S013__partner_with_lender.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S013__product_papifund.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__p2_lk_audited_2025__cetak_tab.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__p2_lk_audited_2025__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__wb_afpi_anggota_20211201.html"
  ]
 }

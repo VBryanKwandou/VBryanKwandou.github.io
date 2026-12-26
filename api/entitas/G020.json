@@ -6,6 +6,17 @@
  "aplikasi": "TunaiKita",
  "situs": "https://www.tunaikita.com",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek TunaiKita tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+   "kutipan": "TunaiKita PT Digital Tunai Kita",
+   "url": "https://web.archive.org/web/20210926121214/https://www.afpi.or.id/en/members/page/12",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__wb_afpi_anggota_20210926.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__wb_afpi_anggota_20210926.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__wb_afpi_anggota_20210926__teks.pdf"
+   ]
+  },
   "alamat_kantor": {
    "isi": "Alamat pada halaman About TunaiKita (arsip Oktober 2018): Setiabudi Atrium Building lantai 8 Suite 810, Jl. HR. Rasuna Said Kav. 62, Kuningan, Jakarta Selatan 12920.",
    "kutipan": "Setiabudi Atrium Building, 8th Floor Suite 810 Jl. HR. Rasuna Said Kav. 62 Kuningan, Jakarta Selatan DKI Jakarta 12920",
@@ -208,6 +219,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_media_bisnis_2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_newall_dir.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__p2_ojk_batal5.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G020__wb_afpi_anggota_20210926.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__en_about__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__kontak_backup.pdf",
@@ -220,6 +232,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_newall_dir__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_ojk_batal5.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__p2_ojk_batal5__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__wb_afpi_anggota_20210926.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020__wb_afpi_anggota_20210926__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G020/G020_pt_digital_tunai_kita__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G020_pse.pdf",
@@ -231,6 +245,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G020/G020__p2_media_bisnis_2021.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G020/G020__p2_newall_dir.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G020/G020__p2_ojk_batal5.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G020/G020__p2_ojk_batal5.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G020/G020__wb_afpi_anggota_20210926.html"
  ]
 }

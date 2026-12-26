@@ -1,0 +1,50 @@
+Sumber: https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data
+Arsip Wayback 2023-11-07, diambil 2026-12-26; bahan mentah: mentah/S030/S030__wb_afpi_anggota_json_20231107.json sha256 9d9ff67d3040cb32a599bbc4e78dbb160ff87ff81b8a980ae4c48844ee130a58
+Catatan: rekaman anggota ini dipotong dari data members_data situs AFPI; kolom kredensial (kata sandi, kunci rahasia) dan kontak pribadi (telepon, surel) dihapus sebelum disimpan.
+
+{
+ "members": [
+  {
+   "id": "14",
+   "type_of_member": "",
+   "member_company_name": "PT Akseleran Keuangan Inklusif Indonesia",
+   "member_status": "active",
+   "created_at": "2022-12-27 18:32:53",
+   "activated_at": "2019-02-01 00:48:21",
+   "member_domain": "akseleran.co.id",
+   "member_logo": "https://afpi.or.id/fm/Members/LOGO_AKSELERAN_AFPI.png",
+   "member_cover": "",
+   "platform_name": "Akseleran",
+   "OJK_regist_date": "2017-06-21",
+   "OJK_license_date": "1970-01-01",
+   "business_type": "P2P Lending",
+   "business_info": "Akseleran is a P2P Lending Platform that connects SMEs as borrowers with the society as the crowdlenders. Officially licensed and monitored by Otoritas Jasa Keuangan (OJK)",
+   "company_establishment_date": "2016-12-13",
+   "office_address": "",
+   "google_map_link": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.401570287245!2d106.816236114769!3d-6.2106494955040485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f38c4cb70965:0x16d178b93cf61f80!2sAkseleran!5e0!3m2!1sen!2sid!4v1550126460792",
+   "youtube_link": "[\"tSiujyvfytA\",\"https:\\/\\/www.youtube.com\\/watch?v=tSiujyvfytA\"]",
+   "youtube_desc": null,
+   "CEO_name": "Ivan Tambunan",
+   "social_IG": "https://instagram.com/akseleran_id",
+   "social_LN": "https://www.linkedin.com/company/pt.-akseleran-keuangan-inklusif-indonesia",
+   "social_FB": "https://www.facebook.com/akseleran/",
+   "name_shareholders": "",
+   "name_commissioner": "",
+   "name_director": "",
+   "plan_id": "0",
+   "rewards": "[]",
+   "additional_data": "",
+   "fdc": "Y",
+   "member_type": "1",
+   "lpse": "Y",
+   "lpse_title": "Sukseskan Proyek Nasional Dengan Pembiayaan Fleksibel dan Terjangkau Akseleran",
+   "lpse_description": "<p>Akseleran bekerja sama dengan AFPI dan LPSE memberikan kesempatan pembiayaan bagi perusahaan pemenang tender untuk pengadaan modal kerja demi kelancaran pelaksanaan proyek.</p>\r\n\r\n<p>Berdiri sejak 2017, peer-to-peer lending platform Akseleran sudah terdaftar dan diawasi OJK. Akseleran hingga kini telah sukses <strong>membantu lebih dari 2.700 UKM</strong> dari berbagai sektor usaha di Indonesia, dengan <strong>menyediakan akses permodalan dengan suku bunga yang kompetitif dan fleksibel dalam tenor pinjaman, model pembayaran, serta penyertaan agunan.</strong></p>\r\n",
+   "lpse_url": "https://pinjam.akseleran.co.id/lpse/?utm_source=afpi_website&utm_medium=main_banner&utm_campaign=lpse_jabar_2021",
+   "lpse_image": "/fm/uploads/members/1643356761.png",
+   "lpse_list": "[\"Nilai Pembiayaan sampai dengan 90% nilai invoice yang belum dibayarkan atau 70% nilai COGS atau anggaran biaya proyek terkait\",\"Tenor sampai dengan 12 bulan\",\"Tanpa perlu agunan aset tetap (fixed asset) seperti tanah dan bangunan, hanya menggunakan agunan berupa invoice ataupun Purchase Order\\/Surat Perintah Kerja\\/Kontrak Kerja\",\"Proses pencairan lebih cepat dengan penggunaan teknologi terkini\",\"Nilai suku bunga bersaing, mulai dari 10% per tahun\"]",
+   "lpse_title_en": "Sukseskan Proyek Nasional Dengan Pembiayaan Fleksibel dan Terjangkau Akseleran",
+   "lpse_description_en": "<p>Akseleran bekerja sama dengan AFPI dan LPSE memberikan kesempatan pembiayaan bagi perusahaan pemenang tender untuk pengadaan modal kerja demi kelancaran pelaksanaan proyek.</p>\r\n\r\n<p>Berdiri sejak 2017, peer-to-peer lending platform Akseleran sudah terdaftar dan diawasi OJK. Akseleran hingga kini telah sukses <strong>membantu lebih dari 2.700 UKM</strong> dari berbagai sektor usaha di Indonesia, dengan <strong>menyediakan akses permodalan dengan suku bunga yang kompetitif dan fleksibel dalam tenor pinjaman, model pembayaran, serta penyertaan agunan.</strong></p>\r\n",
+   "lpse_list_en": "[\"Funding up to 90% of unpaid invoice or 70% of COGS cost or related project budget\",\"Installment period until 12 months\",\"No fixed asset collateral (such as land and buildings) needed, only invoice or Purchase Order\\/Work Order Letter (SPK)\\/Work Contract\",\"Faster disbursement process using advanced technology\",\"Competitive interest rates, starting from 10% per year\"]"
+  }
+ ]
+}

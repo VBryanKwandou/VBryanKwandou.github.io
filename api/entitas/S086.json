@@ -6,6 +6,17 @@
  "aplikasi": "DanaBagus",
  "situs": "www.danabagus.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek DanaBagus tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+   "kutipan": "\"platform_name\": \"DanaBagus\"",
+   "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__wb_afpi_anggota_json_20261011.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__wb_afpi_anggota_json_20261011.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__wb_afpi_anggota_json_20261011__teks.pdf"
+   ]
+  },
   "akta_pendirian": {
    "isi": "Laporan keuangan PT Dana Bagus Indonesia tahun 2019-2020: perusahaan didirikan berdasarkan Akta No. 118 tanggal 23 November 2017 dari notaris Humberg Lie, S.H., S.E., M.Kn., dengan Surat Keputusan AHU-0055045.AH.01.01 Tahun 2017 tanggal 5 Desember 2017.",
    "kutipan": "berdasarkan Akta No. 118 tanggal 23 November 2017 dari Humberg Lie, S.H., S.E., M.Kn., notaris ... Keputusannya No. AHU-0055045.AH.01.01 Tahun 2017 tanggal 5 Desember 2017",
@@ -310,6 +321,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_05.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__live_pdf_05_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__terms.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S086__wb_afpi_anggota_json_20261011.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_02.pdf",
@@ -343,6 +355,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__live_pdf_05_ocr__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__terms__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__wb_afpi_anggota_json_20261011.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086__wb_afpi_anggota_json_20261011__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S086/S086_pt_dana_bagus_indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S086/live_01_DBI_report_2019_2020.pdf",
@@ -361,6 +375,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S086_live_05.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S086_live_06.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S086_pt_dana_bagus_indonesia.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S086__terms.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S086__terms.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S086/S086__wb_afpi_anggota_json_20261011.json"
  ]
 }

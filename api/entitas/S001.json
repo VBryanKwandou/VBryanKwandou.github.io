@@ -94,6 +94,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_uji_d1636664__teks.pdf"
    ]
   },
+  "tahun_berdiri": {
+   "isi": "2016 (tanggal pendirian perusahaan 2016-05-02 menurut basis data anggota AFPI untuk PT Artha Permata Makmur, arsip Wayback 7 November 2023).",
+   "kutipan": "\"company_establishment_date\": \"2016-05-02\"",
+   "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__wb_afpi_anggota_json_20231107.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__wb_afpi_anggota_json_20231107.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__wb_afpi_anggota_json_20231107__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Profil Direksi dan Komisaris situs resmi cashcepat.id/director (tanpa tanggal data): INDRA JOSEPHA dengan keterangan 'KOMISARIS DAN PEMEGANG SAHAM', ARIBOWO 'DIREKSI', MAOLANA HAKIM 'DIREKSI', LILI DARMAWAN 'PEMEGANG SAHAM'.",
    "kutipan": "INDRA JOSEPHA KOMISARIS DAN PEMEGANG SAHAM ... ARIBOWO DIREKSI ... MAOLANA HAKIM DIREKSI",
@@ -316,6 +327,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__p2_uji_d1636664.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__page_privacypolicy_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__privacypolicy.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S001__wb_afpi_anggota_json_20231107.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__p2_direksi_komisaris_tab.pdf",
@@ -336,6 +348,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__page_privacypolicy_html__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__privacypolicy.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__privacypolicy__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__wb_afpi_anggota_json_20231107.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S001/S001__wb_afpi_anggota_json_20231107__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S001_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S001_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S001_pse.png",
@@ -358,6 +372,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_906d2f8c.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_9ab2a88d.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_b710ca9c.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_d1636664.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__p2_uji_d1636664.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S001/S001__wb_afpi_anggota_json_20231107.json"
  ]
 }

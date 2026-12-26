@@ -6,6 +6,17 @@
  "aplikasi": "Mekar",
  "situs": "https://mekar.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Mekar tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021) dengan nama perusahaan \"PT Mekar Investama Sampoerna\" sebagaimana tertulis di daftar tersebut.",
+   "kutipan": "Mekar PT Mekar Investama Sampoerna",
+   "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__wb_afpi_anggota_20211201.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__wb_afpi_anggota_20211201.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__wb_afpi_anggota_20211201__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tim Kami mekar.id/microlending/about (arsip diunduh 2026-12-22) mencantumkan Ahmad Fuad sebagai Komisaris, Pandu Aditya K. sebagai CEO, dan Mahwi Winarto sebagai COO.",
    "kutipan": "Ahmad Fuad Komisaris Pandu Aditya K. CEO Mahwi Winarto COO",
@@ -313,6 +324,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__p2_lk_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__p2_lk_2025_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__p2_tentang_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S069__wb_afpi_anggota_20211201.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__en_microlending_help_center_about_loans_lending_pa.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__en_microlending_help_center_about_loans_lending_pa__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__en_microlending_service_3.pdf",
@@ -342,6 +354,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__p2_lk_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__p2_tentang_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__p2_tentang_tab__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__wb_afpi_anggota_20211201.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069__wb_afpi_anggota_20211201__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S069/S069_pt_mekar_investamateknologi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S069_pse.pdf",
@@ -360,6 +374,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S069/S069__p2_lk_2024.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S069/S069__p2_lk_2025.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S069/S069__p2_tentang_tab.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S069/S069__p2_tentang_tab__cetak_tab.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S069/S069__p2_tentang_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S069/S069__wb_afpi_anggota_20211201.html"
  ]
 }

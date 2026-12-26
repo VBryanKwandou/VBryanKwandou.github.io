@@ -6,6 +6,17 @@
  "aplikasi": "BantuSaku",
  "situs": "bantusaku.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek BantuSaku tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+   "kutipan": "\"platform_name\": \"BantuSaku\"",
+   "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__wb_afpi_anggota_json_20261011.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__wb_afpi_anggota_json_20261011.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__wb_afpi_anggota_json_20261011__teks.pdf"
+   ]
+  },
   "tahun_berdiri": {
    "isi": "Didirikan berdasarkan Akta No. 146 tanggal 13 Desember 2018, jadi tahun berdiri 2018 (laporan keuangan 2022 yang diarsipkan Wayback 1 Juni 2023).",
    "kutipan": "PT Smartec Teknologi Indonesia (“Perusahaan”) didirikan berdasarkan Akta No. 146 tanggal 13 Desember 2018",
@@ -225,6 +236,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__lender.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__live_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__p2_wb_20230601_lk_2022.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S090__wb_afpi_anggota_json_20261011.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__about.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__about__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__lender.pdf",
@@ -232,6 +244,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__live_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__p2_wb_20230601_lk_2022__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__wb_afpi_anggota_json_20261011.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S090/S090__wb_afpi_anggota_json_20261011__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S090_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S090_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S090_pse.png",
@@ -240,6 +254,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S090_pt_smartec_teknologi_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S090__about.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S090__lender.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S090/S090__p2_wb_20230601_lk_2022.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S090/S090__p2_wb_20230601_lk_2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S090/S090__wb_afpi_anggota_json_20261011.json"
  ]
 }

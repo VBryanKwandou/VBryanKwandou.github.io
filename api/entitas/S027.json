@@ -6,6 +6,17 @@
  "aplikasi": "ETHIS",
  "situs": "ethis.co.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Ethis tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+   "kutipan": "Ethis PT. Ethis Fintek Indonesia",
+   "url": "https://web.archive.org/web/20210926133207/https://www.afpi.or.id/en/members/page/5",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__wb_afpi_anggota_20210926.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__wb_afpi_anggota_20210926.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__wb_afpi_anggota_20210926__teks.pdf"
+   ]
+  },
   "laporan_keuangan": {
    "isi": "Halaman Laporan Keuangan ethis.co.id (diunduh manual, 23 Desember 2026) mencantumkan tautan Laporan Audit Keuangan PT. ETHIS Fintek Indonesia untuk tahun 2019 sampai 2025. Isi angka laporan tidak tersimpan di berkas ini; hanya daftar tautan.",
    "kutipan": "Laporan Audit Keuangan 2025 ... Laporan Audit Keuangan 2019",
@@ -257,6 +268,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__live_10.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__p2_lk_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__wb_afpi_anggota_20210926.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__en_kebijakan_privasi.pdf",
@@ -282,6 +294,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__live_10.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__live_10__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__wb_afpi_anggota_20210926.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__wb_afpi_anggota_20210926__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027_pt_ethis_fintek_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027_pt_ethis_fintek_indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S027_pse.pdf",
@@ -300,6 +314,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__p2_lk_2023.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__p2_lk_2023__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__wb_afpi_anggota_20210926.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.pdf"
  ]

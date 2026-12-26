@@ -6,6 +6,17 @@
  "aplikasi": "Modalku",
  "situs": "https://modalku.co.id/",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Modalku tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+   "kutipan": "Modalku PT Mitrausaha Indonesia Grup",
+   "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__wb_afpi_anggota_20211201.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__wb_afpi_anggota_20211201.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__wb_afpi_anggota_20211201__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tentang Kami (diakses 19 Desember 2026) mencantumkan Arthur Adisusanto sebagai Direktur Utama, Yuddi Yustian sebagai Direktur, dan Steven Gunawan sebagai Komisaris.",
    "kutipan": "Arthur Adisusanto Direktur Utama ... Steven Gunawan Komisaris",
@@ -315,6 +326,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__p2_lk_drive.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__p2_tentang_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S014__wb_afpi_anggota_20211201.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_e_commerce_loan_ketentuan_produk__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__borrow_sme_loan.pdf",
@@ -356,6 +368,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__p2_tentang_tab__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__wb_afpi_anggota_20211201.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014__wb_afpi_anggota_20211201__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014_pt_mitrausaha_indonesia_grup.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S014/S014_pt_mitrausaha_indonesia_grup__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S014_pse.pdf",
@@ -375,6 +389,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S014__pinjamanmodalku_modalkaryawan_990475_terms_conditi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S014/S014__p2_lk_drive.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S014/S014__p2_tentang_tab.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S014/S014__p2_tentang_tab__cetak_tab.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S014/S014__p2_tentang_tab__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S014/S014__wb_afpi_anggota_20211201.html"
  ]
 }

@@ -6,6 +6,17 @@
  "aplikasi": "Danain",
  "situs": "www.danain.co.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek DanaIn tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+   "kutipan": "\"platform_name\": \"DanaIn\"",
+   "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__wb_afpi_anggota_json_20261011.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__wb_afpi_anggota_json_20261011.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__wb_afpi_anggota_json_20261011__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman profil Danain mencantumkan Budiardjo Rustanto dengan jabatan CEO & Co-founder (tanggal data halaman tidak tercantum).",
    "kutipan": "Budiardjo Rustanto",
@@ -348,6 +359,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__p2_live_tentang_kami.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__p2_wb_20190114_r3_tentangkami_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__team.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__wb_afpi_anggota_json_20261011.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__carakerja.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__carakerja__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__faq.pdf",
@@ -366,6 +378,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__p2_live_tentang_kami__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__team.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__team__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__wb_afpi_anggota_json_20261011.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__wb_afpi_anggota_json_20261011__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S032_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S032_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S032_pse.png",
@@ -380,6 +394,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__p2_live_riplay.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__p2_live_syarat_dan_ketentuan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__p2_live_tentang_kami.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__p2_wb_20190114_r3_tentangkami_2019.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__p2_wb_20190114_r3_tentangkami_2019.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__wb_afpi_anggota_json_20261011.json"
  ]
 }

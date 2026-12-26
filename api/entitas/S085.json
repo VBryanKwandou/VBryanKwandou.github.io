@@ -6,6 +6,17 @@
  "aplikasi": "Danamerdeka",
  "situs": "https://danamerdeka.co.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Danamerdeka tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+   "kutipan": "Danamerdeka PT Intekno Raya",
+   "url": "https://web.archive.org/web/20210926123245/https://www.afpi.or.id/en/members/page/4",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__wb_afpi_anggota_20210926.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__wb_afpi_anggota_20210926.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__wb_afpi_anggota_20210926__teks.pdf"
+   ]
+  },
   "akta_pendirian": {
    "isi": "Catatan atas laporan keuangan 2024 PT Intekno Raya menyatakan didirikan pada tanggal 28 September 2005 berdasarkan Akta Notaris No. 20 dari Nilda, S.H., Notaris di Jakarta, dan disahkan Menteri Hukum dan HAM dalam Surat Keputusan No. C-31004 HT.01.01.TH.2005 tanggal 22 November 2005.",
    "kutipan": "PT Intekno Raya (“Perusahaan”) didirikan pada tanggal 28 September 2005 berdasarkan Akta Notaris No. 20 dari Nilda, S.H., Notaris di Jakarta ... Surat Keputusan No. C-31004 HT.01.01.TH.2005 tanggal 22 November 2005",
@@ -298,6 +309,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__r3_dok_lk_1_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__r3_dok_lk_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__r3_dok_lk_2_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S085__wb_afpi_anggota_20210926.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__about_html.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__about_html__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__live_01.pdf",
@@ -311,6 +323,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__r3_dok_lk_2__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__r3_dok_lk_2_ocr__asli.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__r3_dok_lk_2_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__wb_afpi_anggota_20210926.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085__wb_afpi_anggota_20210926__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085_pt_intekno_raya.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S085/S085_pt_intekno_raya__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S085/lk_20250503_LAPORAN_KEUANGAN_DANAMERDEKA_2022.pdf",
@@ -327,6 +341,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S085/S085__p2_about_tab.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S085/S085__p2_about_tab__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S085/S085__p2_beranda_p9__cetak_tab.pdf",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S085/S085__p2_wb_20251214_lk_2024.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S085/S085__p2_wb_20251214_lk_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S085/S085__wb_afpi_anggota_20210926.html"
  ]
 }

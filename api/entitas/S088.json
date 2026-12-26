@@ -6,6 +6,17 @@
  "aplikasi": "Komunal",
  "situs": "www.komunal.co.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Komunal tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+   "kutipan": "Komunal PT. Komunal Finansial Indonesia",
+   "url": "https://web.archive.org/web/20211201093929/https://www.afpi.or.id/en/members/page/8",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__wb_afpi_anggota_20211201.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__wb_afpi_anggota_20211201.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__wb_afpi_anggota_20211201__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman profil situs Komunal (diambil 2026): Direktur Utama Stefanus Randy Gunadi, Direktur R. P Yudi Puspito G, Komisaris Peter Jacobs. Tanggal data tidak tertulis.",
    "kutipan": "Stefanus Randy Gunadi Direktur Utama ... Peter Jacobs Komisaris",
@@ -325,6 +336,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pendanaan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__pinjaman.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__syarat_ketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S088__wb_afpi_anggota_20211201.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__daftar_borrower.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__daftar_borrower__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__daftar_lender.pdf",
@@ -380,6 +392,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__pinjaman__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__syarat_ketentuan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__syarat_ketentuan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__wb_afpi_anggota_20211201.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088__wb_afpi_anggota_20211201__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088_pt_komunal_finansial_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S088/S088_pt_komunal_finansial_indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S088/live_01_laporan-keuangan-2025.pdf",
@@ -405,6 +419,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__pendanaan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__pinjaman.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S088__syarat_ketentuan.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S088/S088__p2_wb_20181005_profil_2018.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S088/S088__p2_wb_20181005_profil_2018.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S088/S088__wb_afpi_anggota_20211201.html"
  ]
 }

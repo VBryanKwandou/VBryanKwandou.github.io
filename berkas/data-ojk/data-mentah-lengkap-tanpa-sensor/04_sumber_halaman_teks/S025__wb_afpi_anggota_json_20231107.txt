@@ -1,0 +1,50 @@
+Sumber: https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data
+Arsip Wayback 2023-11-07, diambil 2026-12-26; bahan mentah: mentah/S025/S025__wb_afpi_anggota_json_20231107.json sha256 290a1a670d233b3befaaea2e4cbaaaa8e672337231e863a90fa60426a7528099
+Catatan: rekaman anggota ini dipotong dari data members_data situs AFPI; kolom kredensial (kata sandi, kunci rahasia) dan kontak pribadi (telepon, surel) dihapus sebelum disimpan.
+
+{
+ "members": [
+  {
+   "id": "43",
+   "type_of_member": "",
+   "member_company_name": "PT. Ammana Fintek Syariah",
+   "member_status": "active",
+   "created_at": "2021-11-09 11:52:02",
+   "activated_at": "2019-02-01 00:44:43",
+   "member_domain": "",
+   "member_logo": "https://afpi.or.id/fm/Members-02/Untitled-1-01.png",
+   "member_cover": "",
+   "platform_name": "Ammana ",
+   "OJK_regist_date": "2017-12-22",
+   "OJK_license_date": "2019-12-13",
+   "business_type": "Bagi Hasil",
+   "business_info": "Financing Technology Services on Sharia Base\r\n",
+   "company_establishment_date": "2017-06-07",
+   "office_address": "",
+   "google_map_link": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.101372545562!2d106.8241257153227!3d-6.250371595475759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3d0fde7831d:0x8318fea69f8a6cf4!2sPT+Ammana+Fintek+Syariah+-+Fintech+P2P+Lending!5e0",
+   "youtube_link": "",
+   "youtube_desc": null,
+   "CEO_name": "Lutfi Adhiansyah",
+   "social_IG": "",
+   "social_LN": "",
+   "social_FB": "",
+   "name_shareholders": "",
+   "name_commissioner": "",
+   "name_director": "",
+   "plan_id": "0",
+   "rewards": "[]",
+   "additional_data": "",
+   "fdc": "Y",
+   "member_type": "1",
+   "lpse": "N",
+   "lpse_title": null,
+   "lpse_description": null,
+   "lpse_url": null,
+   "lpse_image": null,
+   "lpse_list": null,
+   "lpse_title_en": null,
+   "lpse_description_en": null,
+   "lpse_list_en": null
+  }
+ ]
+}

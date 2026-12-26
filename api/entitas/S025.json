@@ -6,6 +6,17 @@
  "aplikasi": "Ammana",
  "situs": "https://ammana.id/",
  "fakta": {
+  "tahun_berdiri": {
+   "isi": "2017 (tanggal pendirian perusahaan 2017-06-07 menurut basis data anggota AFPI untuk PT. Ammana Fintek Syariah, arsip Wayback 7 November 2023).",
+   "kutipan": "\"company_establishment_date\": \"2017-06-07\"",
+   "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__wb_afpi_anggota_json_20231107.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__wb_afpi_anggota_json_20231107.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__wb_afpi_anggota_json_20231107__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman FAQ ammana.id (diambil 2026): Direktur Utama Lutfi Adhiansyah, Direktur Widji Tri Kusuma Adhi, Komisaris Utama Supriyono. Tanggal data tidak tertulis.",
    "kutipan": "Direktur Utama: Lutfi Adhiansyah, Direktur: Widji Tri Kusuma Adhi, Komisaris Utama: Supriyono",
@@ -267,6 +278,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__p2_wb_20231117_profil_2023.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__privacy_policy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__wb_afpi_anggota_json_20231107.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01.pdf",
@@ -275,6 +287,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__privacy_policy__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__wb_afpi_anggota_json_20231107.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__wb_afpi_anggota_json_20231107__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025_pt_ammana_fintek_syariah.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025_pt_ammana_fintek_syariah__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S025_pse.pdf",
@@ -287,6 +301,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__privacy_policy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__riplay.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S025/S025__p2_wb_20210918_laporan_keuangan_2021.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S025/S025__p2_wb_20231117_profil_2023.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S025/S025__p2_wb_20231117_profil_2023.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S025/S025__wb_afpi_anggota_json_20231107.json"
  ]
 }

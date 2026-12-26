@@ -1,0 +1,50 @@
+Sumber: https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data
+Arsip Wayback 2023-11-07, diambil 2026-12-26; bahan mentah: mentah/S089/S089__wb_afpi_anggota_json_20231107.json sha256 7271fbf11c04766e9657dab89946240b2c62e9eff9ea365f22179be6755b1bd7
+Catatan: rekaman anggota ini dipotong dari data members_data situs AFPI; kolom kredensial (kata sandi, kunci rahasia) dan kontak pribadi (telepon, surel) dihapus sebelum disimpan.
+
+{
+ "members": [
+  {
+   "id": "87",
+   "type_of_member": "",
+   "member_company_name": "PT Creative Mobile Adventure",
+   "member_status": "active",
+   "created_at": "2022-03-28 14:20:50",
+   "activated_at": "2019-02-01 00:38:34",
+   "member_domain": "www.myboost.co.id",
+   "member_logo": "https://afpi.or.id/fm/Members/7202_7a94b60b343.png",
+   "member_cover": "",
+   "platform_name": "Boost",
+   "OJK_regist_date": "2017-08-23",
+   "OJK_license_date": "2019-05-13",
+   "business_type": "P2P Lending",
+   "business_info": "PT Creative Mobile Adventure didirikan dengan tujuan untuk membantu pemerintah dalam mendorong inklusi keuangan di Indonesia. Diharapkan produk-produk yang dikeluarkan oleh PT Creative Mobile Adventure dapat meningkatkan pertumbuhan ekonomi di Indonesia khususnya masyarakat yang belum terjangkau oleh perbankan. Dengan menggunakan brand \"Boost\", PT Creative Mobile Adventure meluncurkan produk P2P Lending yaitu menjembatani pembiayaan modal kerja dari pemberi modal kepada penerima modal secara aman, mudah dan cepat.\r\n",
+   "company_establishment_date": "2016-09-01",
+   "office_address": "",
+   "google_map_link": "https://www.google.com/maps/place/Lippo+Kuningan/@-6.2173133,106.8279528,17z/data=!3m1!4b1!4m5!3m4!1s0x2e69f3f7af2be3c1:0xe8339379a38b07b3!8m2!3d-6.2171056!4d106.8302975",
+   "youtube_link": "[\"\",\"\"]",
+   "youtube_desc": null,
+   "CEO_name": "Stefanus Warsito",
+   "social_IG": "",
+   "social_LN": "",
+   "social_FB": "",
+   "name_shareholders": "",
+   "name_commissioner": "",
+   "name_director": "",
+   "plan_id": "0",
+   "rewards": "[]",
+   "additional_data": "",
+   "fdc": "Y",
+   "member_type": "1",
+   "lpse": "N",
+   "lpse_title": "",
+   "lpse_description": "",
+   "lpse_url": "",
+   "lpse_image": null,
+   "lpse_list": "[]",
+   "lpse_title_en": "",
+   "lpse_description_en": "",
+   "lpse_list_en": "[]"
+  }
+ ]
+}

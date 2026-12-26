@@ -1,0 +1,50 @@
+Sumber: https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data
+Arsip Wayback 2023-11-07, diambil 2026-12-26; bahan mentah: mentah/S064/S064__wb_afpi_anggota_json_20231107.json sha256 e375f58a9803828d4922bf114cb51e78499e5e3bb72615a74621089205a14164
+Catatan: rekaman anggota ini dipotong dari data members_data situs AFPI; kolom kredensial (kata sandi, kunci rahasia) dan kontak pribadi (telepon, surel) dihapus sebelum disimpan.
+
+{
+ "members": [
+  {
+   "id": "70",
+   "type_of_member": "",
+   "member_company_name": "PT Pembiayaan Digital Indonesia",
+   "member_status": "active",
+   "created_at": "2021-11-09 10:28:38",
+   "activated_at": "2019-02-01 00:41:38",
+   "member_domain": "www.adakami.id",
+   "member_logo": "https://afpi.or.id/fm/Members/1665_b0316eb8638.png",
+   "member_cover": "",
+   "platform_name": "ADAKAMI",
+   "OJK_regist_date": "2018-12-21",
+   "OJK_license_date": "2019-12-13",
+   "business_type": "P2P Lending",
+   "business_info": "AdaKami adalah platform pinjaman dana tunai online dengan model P2P yang sudah berizin resmi dan di awasi oleh OJK.\r\n\r\nIzin resmi diberikan oleh OJK dengan nomor surat KEP-128 / D.05/ 2019",
+   "company_establishment_date": "2018-06-05",
+   "office_address": "",
+   "google_map_link": "https://maps.google.com/maps?q=cyber 2 tower&t=&z=17&ie=UTF8&iwloc=&output=embed",
+   "youtube_link": "[\"AyhJSbfUdEo\",\"https:\\/\\/youtu.be\\/AyhJSbfUdEo\"]",
+   "youtube_desc": null,
+   "CEO_name": "Bernardino M. Vega",
+   "social_IG": "https://www.instagram.com/adakami.id",
+   "social_LN": "",
+   "social_FB": "https://www.facebook.com/adakami.id",
+   "name_shareholders": "",
+   "name_commissioner": "",
+   "name_director": "",
+   "plan_id": "0",
+   "rewards": "[]",
+   "additional_data": "",
+   "fdc": "Y",
+   "member_type": "1",
+   "lpse": "N",
+   "lpse_title": null,
+   "lpse_description": null,
+   "lpse_url": null,
+   "lpse_image": null,
+   "lpse_list": null,
+   "lpse_title_en": null,
+   "lpse_description_en": null,
+   "lpse_list_en": null
+  }
+ ]
+}

@@ -6,6 +6,17 @@
  "aplikasi": "RupiahCepat",
  "situs": "https://www.rupiahcepat.co.id/",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek RUPIAH CEPAT tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+   "kutipan": "RUPIAH CEPAT PT. KREDIT UTAMA FINTECH INDONESIA",
+   "url": "https://web.archive.org/web/20211016201343/https://www.afpi.or.id/en/members/page/10",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__wb_afpi_anggota_20211016.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__wb_afpi_anggota_20211016.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__wb_afpi_anggota_20211016__teks.pdf"
+   ]
+  },
   "modal_disetor_aktual": {
    "isi": "Modal ditempatkan dan disetor penuh 15.000 saham dengan nilai nominal Rp1.000.000 per saham (modal dasar 60.000 saham) per 31 Desember 2025, sesuai laporan keuangan 2025 yang diaudit Poltak Piter Henri & Rekan.",
    "kutipan": "nilai nominal Rp1.000.000 per saham ... Modal ditempatkan dan disetor ... penuh - 15.000 saham",
@@ -236,17 +247,6 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__live_01__teks.pdf"
    ]
   },
-  "keanggotaan_asosiasi": {
-   "isi": "Terlibat kegiatan bersama AFPI (IG Live RupiahCepat x AFPI, sosialisasi literasi fintech, acara AFPI & HIPMI Bali); status keanggotaan tidak dinyatakan eksplisit.",
-   "kutipan": "IG Live RupiahCepat X AFPI - PinTalks Ramadan Series",
-   "url": "https://web.archive.org/web/20261014022202/https://www.rupiahcepat.co.id/about/",
-   "jenis_sumber": "",
-   "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__about.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__about.pdf",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__about__teks.pdf"
-   ]
-  },
   "kontak_pengaduan": {
    "isi": "Telepon 021 30006000; email cs@rupiahcepat.co.id; tersedia halaman Pengaduan Penipuan dan Publikasi Penanganan Pengaduan.",
    "kutipan": "TEL: 021 30006000 ... EMAIL: cs@rupiahcepat.co.id",
@@ -317,6 +317,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__p2_wb_20260715_ppp2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__privacy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__riplay_index_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S012__wb_afpi_anggota_20211016.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__about.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__about__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__about_index_html.pdf",
@@ -347,6 +348,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__privacy__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__riplay_index_html.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__riplay_index_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__wb_afpi_anggota_20211016.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012__wb_afpi_anggota_20211016__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012_pt_kredit_utama_fintech_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S012/S012_pt_kredit_utama_fintech_indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S012_pse.pdf",
@@ -371,6 +374,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_lk_2025.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_wb2024_about.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_wb_20251011_ppp2023_2024.pdf",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_wb_20260715_ppp2025.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__p2_wb_20260715_ppp2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S012/S012__wb_afpi_anggota_20211016.html"
  ]
 }

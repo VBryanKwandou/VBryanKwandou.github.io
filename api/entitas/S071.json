@@ -6,6 +6,17 @@
  "aplikasi": "Finmas",
  "situs": "www.finmas.co.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek FINMAS tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+   "kutipan": "FINMAS PT Oriente Mas Sejahtera",
+   "url": "https://web.archive.org/web/20210926133207/https://www.afpi.or.id/en/members/page/5",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__wb_afpi_anggota_20210926.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__wb_afpi_anggota_20210926.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__wb_afpi_anggota_20210926__teks.pdf"
+   ]
+  },
   "tkb90": {
    "isi": "Tangkapan arsip situs Finmas tanggal 25 Mei 2019 mencantumkan TKB90 sebesar 88,96% (tanggal posisi data tidak tertulis pada halaman).",
    "kutipan": "Hubungi Finmas - Sahabat Finansial Indonesia ... TKB90=88.96%",
@@ -251,6 +262,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__r3_dok_lk_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__r3_dok_lk_1_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S071__wb_afpi_anggota_20210926.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__kata_kata_tentang_kerjasama_tim_teamwork.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__kata_kata_tentang_kerjasama_tim_teamwork__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__live_01.pdf",
@@ -268,6 +280,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__r3_dok_lk_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__r3_dok_lk_1_ocr__asli.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__r3_dok_lk_1_ocr__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__wb_afpi_anggota_20210926.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S071/S071__wb_afpi_anggota_20210926__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S071/lk_20220121_Laporan_Keuangan_Audited_-_31_Des_2020_-_PT_Oriente_Mas_Sejahtera.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S071_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S071_pse.txt",
@@ -282,6 +296,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S071/S071__p2_tentang_kami_tab.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S071/S071__p2_tentang_kami_tab__cetak_tab.pdf",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S071/S071__p2_wb_20190525_wb_hubungi_kami.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S071/S071__p2_wb_20190525_wb_hubungi_kami.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S071/S071__wb_afpi_anggota_20210926.html"
  ]
 }

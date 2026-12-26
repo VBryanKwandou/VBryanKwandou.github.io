@@ -1,0 +1,50 @@
+Sumber: https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data
+Arsip Wayback 2023-11-07, diambil 2026-12-26; bahan mentah: mentah/S001/S001__wb_afpi_anggota_json_20231107.json sha256 d8bbd2fa21798806372fded49c3f555bfb6436c753b042ec4fd3676927b67cbd
+Catatan: rekaman anggota ini dipotong dari data members_data situs AFPI; kolom kredensial (kata sandi, kunci rahasia) dan kontak pribadi (telepon, surel) dihapus sebelum disimpan.
+
+{
+ "members": [
+  {
+   "id": "92",
+   "type_of_member": "",
+   "member_company_name": "PT Artha Permata Makmur",
+   "member_status": "active",
+   "created_at": "2021-11-09 10:39:15",
+   "activated_at": "2019-02-01 00:38:16",
+   "member_domain": "www.cashcepat.id",
+   "member_logo": "https://afpi.or.id/fm/download-14.jpg",
+   "member_cover": "",
+   "platform_name": "Cashcepat",
+   "OJK_regist_date": "2019-06-08",
+   "OJK_license_date": "2021-02-23",
+   "business_type": "P2P Multiguna",
+   "business_info": "PT Artha Permata Makmur didirikan berdasarkan Hukum Republik Indonesia, sebagai perusahaan yang diatur, terdaftar, diawasi oleh Otoritas Jasa Keuangan (OJK) di Indonesia. Merupakan anggota Asosiasi Fintech Indonesia dan anggota Asosiasi Fintech Pendanaan Indonesia. PT Artha Permata Makmur serta Apps P2P lendingnya Cashcepat telah terregistrasi di OJK sejak 8 Juni 2018, secara resmi telah terdaftar dan diawasi oleh OJK dengan nomor registrasi S-382/NB.213/2018. Menjadi anggota AFTECH sejak bulan Juni 2019 dan menjadi anggota AFPI sejak 8 Maret 2019.\r\n\r\nCashcepat sebagai penyelenggara memberikan solusi dengan mempertemukan antara pemberi dan penerima pinjaman secara langsung dengan sistem online aplikasi yang mempersingkat waktu dan biaya sehingga bisa memberikan hasil yang maksimal bagi semua pihak.\r\n\r\nTransaksi difasilitasi melalui App di perangkat seluler. Calon peminjam dapat mengajukan pinjaman pada ponsel pintar mereka dan akan menerima persetujuan setelah dianalisa tim analis Cashcepat dan disetujui pemberi dana. Pinjaman akan cair melalui Escrow dan Virtual Akun ke rekening bank calon peminjam. \r\n\r\nFasilitas pinjaman yang kami tawarkan mulai dari Rp 500.000 – Rp.1.500.000 dengan jangka waktu 28 Hari untuk konsumen lama dan 61 hari untuk konsumen baru. Kami juga memiliki pendanaan produktif untuk petani dan UMKM yang jangka waktunya mencapai 90 hari. Program Produktif ini bekerja sama dengan Asosiasi maupun Koperasi.\r\n\r\nVisi PT Artha Permata Makmur adalah mewujudkan kehidupan yang lebih baik bagi seluruh bangsa Indonesia. \r\nMisi PT Artha Permata Makmur adalah memberikan sarana dan layanan berupa kemudahan akses dalam memenuhi finansial dan berinvestasi bagi seluruh lapisan masyarakat. \r\nMotto Cashcepat adalah 5C yaitu CashCepat Costumer First and Continue Compliance Effort.\r\n",
+   "company_establishment_date": "2016-05-02",
+   "office_address": "",
+   "google_map_link": "https://maps.app.goo.gl/mx1YeN17SuTFUB8p7",
+   "youtube_link": "[\"UCz4IiEPZNRIvadgUjVpsrow\",\"https:\\/\\/www.youtube.com\\/channel\\/UCz4IiEPZNRIvadgUjVpsrow\"]",
+   "youtube_desc": null,
+   "CEO_name": "Indra Josepha ",
+   "social_IG": "https://www.instagram.com/cashcepat/",
+   "social_LN": "",
+   "social_FB": "https://www.facebook.com/CashcepatApp/",
+   "name_shareholders": "",
+   "name_commissioner": "",
+   "name_director": "",
+   "plan_id": "0",
+   "rewards": "[]",
+   "additional_data": "",
+   "fdc": "Y",
+   "member_type": "1",
+   "lpse": "N",
+   "lpse_title": null,
+   "lpse_description": null,
+   "lpse_url": null,
+   "lpse_image": null,
+   "lpse_list": null,
+   "lpse_title_en": null,
+   "lpse_description_en": null,
+   "lpse_list_en": null
+  }
+ ]
+}

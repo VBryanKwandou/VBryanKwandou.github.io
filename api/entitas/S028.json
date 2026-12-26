@@ -6,6 +6,17 @@
  "aplikasi": "klikUMKM",
  "situs": "www.klikUMKM.co.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek KlikUMKM tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+   "kutipan": "KlikUMKM PT PINJAMAN KEMAKMURAN RAKYAT",
+   "url": "https://web.archive.org/web/20211016203627/https://www.afpi.or.id/en/members/page/7",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S028__wb_afpi_anggota_20211016.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__wb_afpi_anggota_20211016.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__wb_afpi_anggota_20211016__teks.pdf"
+   ]
+  },
   "tkb90": {
    "isi": "tkb90 = 0,9944 (99,44%) pada data beranda situs klikUMKM; tanggal posisi tidak tertulis di data, diambil 22 Des 2026",
    "kutipan": "\"tkb60\":1,\"tkb90\":0.9944,\"tkb30\":0.999",
@@ -321,6 +332,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S028__p2_beranda_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S028__p2_pengaduan_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S028__p2_riplay_pdf.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S028__wb_afpi_anggota_20211016.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__about_us.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__about_us__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__borrower.pdf",
@@ -342,6 +354,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__p2_beranda_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__p2_beranda_tab__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__wb_afpi_anggota_20211016.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__wb_afpi_anggota_20211016__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028_pt_pinjaman_kemakmuran_rakyat.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028_pt_pinjaman_kemakmuran_rakyat__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S028_pse.pdf",
@@ -363,6 +377,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S028/S028__p2_beranda_tab__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S028/S028__p2_pengaduan_2025.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S028/S028__p2_riplay_pdf.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S028/S028__wb_afpi_anggota_20211016.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.pdf"
  ]

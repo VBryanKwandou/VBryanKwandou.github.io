@@ -6,6 +6,17 @@
  "aplikasi": "KawanCicil",
  "situs": "kawancicil.co.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Kawan Cicil tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+   "kutipan": "Kawan Cicil PT Kawan Cicil Teknologi Utama",
+   "url": "https://web.archive.org/web/20211016203627/https://www.afpi.or.id/en/members/page/7",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__wb_afpi_anggota_20211016.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__wb_afpi_anggota_20211016.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__wb_afpi_anggota_20211016__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tentang Kami kawancicil.co.id (diakses 19 Des 2026) mencantumkan Yoel Setiawan Iskandar sebagai Komisaris, serta Wenny Marlina Siahaan dan Nehru Sanjaya sebagai Direktur.",
    "kutipan": "Yoel Setiawan Iskandar Komisaris ... Wenny Marlina Siahaan Direktur ... Nehru Sanjaya Direktur",
@@ -248,6 +259,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__r3_dok_lk_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__syarat_dan_ketentuan_pengguna.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__testimonial_item_invoice_financing.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S084__wb_afpi_anggota_20211016.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__kebijakan_privasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__kebijakan_privasi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__laporan_keuangan.pdf",
@@ -267,6 +279,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__syarat_dan_ketentuan_pengguna__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__testimonial_item_invoice_financing.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__testimonial_item_invoice_financing__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__wb_afpi_anggota_20211016.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S084/S084__wb_afpi_anggota_20211016__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S084/lk_20210623_Laporan-Keuangan-2020.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S084_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S084_pse.txt",
@@ -288,6 +302,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S084/S084__p2_wayback_20210620092043.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S084/S084__p2_wayback_20210620092043__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S084/S084__p2_wayback_20210620092043__teks_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S084/S084__wb_afpi_anggota_20211016.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S084__manual_laporan_keuangan_audit_akta_pendirian_di_48 (2).pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.pdf"
  ]

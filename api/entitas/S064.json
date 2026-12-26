@@ -6,6 +6,17 @@
  "aplikasi": "AdaKami",
  "situs": "https://www.adakami.id/",
  "fakta": {
+  "tahun_berdiri": {
+   "isi": "2018 (tanggal pendirian perusahaan 2018-06-05 menurut basis data anggota AFPI untuk PT Pembiayaan Digital Indonesia, arsip Wayback 7 November 2023).",
+   "kutipan": "\"company_establishment_date\": \"2018-06-05\"",
+   "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__wb_afpi_anggota_json_20231107.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__wb_afpi_anggota_json_20231107.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__wb_afpi_anggota_json_20231107__teks.pdf"
+   ]
+  },
   "pemegang_saham": {
    "isi": "Pemegang saham AdaKami menurut situs resmi (diakses 2026-12-26): PT Kami Bersama Indonesia memiliki 99,999% (12.498.040 saham, nilai nominal Rp124.980.400.000) dan PT Dinamika Investasi Indonesia memiliki 0,001% (100 saham, nilai nominal Rp1.000.000).",
    "kutipan": "PT KBI memiliki kepemilikan 99,999% dari total saham AdaKami yang terdiri dari 12.498.040 saham dengan nilai nominal Rp124.980.400.000. ... PT DII memiliki kepemilikan 0,001% dari total saham AdaKami yang terdiri dari 100 saham dengan nilai nominal Rp1.000.000.",
@@ -332,6 +343,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_lk_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_pemegang_saham_p11.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__p2_tkb90_antara_p11.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S064__wb_afpi_anggota_json_20231107.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_biaya_pernikahan_bujet_dan_cara_mempersiapkan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__blog_pinjaman_produktif_konsumtif.pdf",
@@ -361,6 +373,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_pemegang_saham_p11__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_tkb90_antara_p11.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__p2_tkb90_antara_p11__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__wb_afpi_anggota_json_20231107.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064__wb_afpi_anggota_json_20231107__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S064/S064_pt_pembiayaan_digital_indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S064/live_01_financial-report-2023.pdf",
@@ -391,6 +405,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__p2_pemegang_saham_p11.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__p2_pemegang_saham_p11__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__p2_tkb90_antara_p11.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S064/S064__wb_afpi_anggota_json_20231107.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44 (2).pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44 (3).pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44 (4).pdf",

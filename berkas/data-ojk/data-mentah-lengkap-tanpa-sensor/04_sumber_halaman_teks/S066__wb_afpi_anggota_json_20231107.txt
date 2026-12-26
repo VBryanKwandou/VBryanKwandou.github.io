@@ -1,0 +1,50 @@
+Sumber: https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data
+Arsip Wayback 2023-11-07, diambil 2026-12-26; bahan mentah: mentah/S066/S066__wb_afpi_anggota_json_20231107.json sha256 fc3cb29a86671aa03f1175a358e477c87c2eabcafe808b6d0836aa410e9f0735
+Catatan: rekaman anggota ini dipotong dari data members_data situs AFPI; kolom kredensial (kata sandi, kunci rahasia) dan kontak pribadi (telepon, surel) dihapus sebelum disimpan.
+
+{
+ "members": [
+  {
+   "id": "36",
+   "type_of_member": "",
+   "member_company_name": "PT Dana Kini Indonesia",
+   "member_status": "active",
+   "created_at": "2021-11-09 11:49:30",
+   "activated_at": "2019-02-01 00:47:15",
+   "member_domain": "www.danakini.co.id",
+   "member_logo": "https://afpi.or.id/fm/Logo---danakini---selma--web.jpg",
+   "member_cover": "",
+   "platform_name": "DanaKini",
+   "OJK_regist_date": "2018-02-01",
+   "OJK_license_date": "2020-10-16",
+   "business_type": "P2P Lending",
+   "business_info": "DanaKini bergerak di bidang Consumer Financing P2P dimana membantu setiap kebutuhan pembelian furniture dan mesin yang digroup Kawan Lama.\r\n",
+   "company_establishment_date": "2017-09-15",
+   "office_address": "",
+   "google_map_link": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15866.209354312316!2d106.743644!3d-6.1906041!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x4adc657d0a685038!2sPT.+Dana+Kini+Indonesia+-+Fintech+Lending!5e0!3m2!1sen!2sid!4v1550127441342",
+   "youtube_link": "",
+   "youtube_desc": null,
+   "CEO_name": "Gregory Sugyono Widjaja",
+   "social_IG": "",
+   "social_LN": "",
+   "social_FB": "",
+   "name_shareholders": "",
+   "name_commissioner": "",
+   "name_director": "",
+   "plan_id": "0",
+   "rewards": "[]",
+   "additional_data": "",
+   "fdc": "Y",
+   "member_type": "1",
+   "lpse": "N",
+   "lpse_title": null,
+   "lpse_description": null,
+   "lpse_url": null,
+   "lpse_image": null,
+   "lpse_list": null,
+   "lpse_title_en": null,
+   "lpse_description_en": null,
+   "lpse_list_en": null
+  }
+ ]
+}

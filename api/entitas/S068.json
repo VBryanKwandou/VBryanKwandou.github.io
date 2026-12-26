@@ -6,6 +6,17 @@
  "aplikasi": "DUMI",
  "situs": "minjem.com",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Dumi tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+   "kutipan": "Dumi PT Fidac Inovasi Teknologi",
+   "url": "https://web.archive.org/web/20210926123245/https://www.afpi.or.id/en/members/page/4",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__wb_afpi_anggota_20210926.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__wb_afpi_anggota_20210926.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__wb_afpi_anggota_20210926__teks.pdf"
+   ]
+  },
   "akta_pendirian": {
    "isi": "PT Fidac Inovasi Teknologi didirikan pada 10 Oktober 2017 berdasarkan Akta Notaris No. 7 dari Notaris Azhar, SH., di Purwakarta; disahkan Menteri Hukum dan Hak Asasi Manusia dengan No. AHU-0051334.AH.01.01 tanggal 14 November 2017 (catatan 1 laporan keuangan audit 2023).",
    "kutipan": "didirikan pada tanggal 10 Oktober 2017 berdasarkan Akta Notaris No. 7 dari Notaris Azhar, SH., di Purwakarta. Akta pendirian tersebut telah mendapatkan pengesahan dari Menteri Hukum dan Hak Asasi Manusia Republik Indonesia dengan No. AHU-0051334.AH.01.01 tanggal 14 November 2017",
@@ -309,6 +320,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20240808_lk_2023.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__p2_wb_20250708_wb_beranda_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__tentang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S068__wb_afpi_anggota_20210926.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__cara_menyiapkan_dana_darurat.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__cara_menyiapkan_dana_darurat__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__id_kebijakan_privasi.pdf",
@@ -324,6 +336,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__p2_wb_20250708_wb_beranda_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__tentang.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__tentang__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__wb_afpi_anggota_20210926.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068__wb_afpi_anggota_20210926__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068_pt_fidac_inovasi_teknologi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S068/S068_pt_fidac_inovasi_teknologi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S068_pse.pdf",
@@ -337,6 +351,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S068__tentang.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S068/S068__p2_wb_20230608_tentang_wb.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S068/S068__p2_wb_20240808_lk_2023.pdf",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S068/S068__p2_wb_20250708_wb_beranda_2025.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S068/S068__p2_wb_20250708_wb_beranda_2025.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S068/S068__wb_afpi_anggota_20210926.html"
  ]
 }

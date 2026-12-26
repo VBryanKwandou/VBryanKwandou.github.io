@@ -6,6 +6,17 @@
  "aplikasi": "Boost",
  "situs": "https://www.myboost.co.id",
  "fakta": {
+  "tahun_berdiri": {
+   "isi": "2016 (tanggal pendirian perusahaan 2016-09-01 menurut basis data anggota AFPI untuk PT Creative Mobile Adventure, arsip Wayback 7 November 2023).",
+   "kutipan": "\"company_establishment_date\": \"2016-09-01\"",
+   "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S089__wb_afpi_anggota_json_20231107.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__wb_afpi_anggota_json_20231107.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__wb_afpi_anggota_json_20231107__teks.pdf"
+   ]
+  },
   "kinerja_penyaluran": {
    "isi": "Beranda Boost (diakses 2026-12-19, tanpa tanggal posisi tertulis) mencantumkan nilai Rp 8.282.574.522.022 dengan label 'Total Akumulasi Pendanaan Sejak Berdiri' (pasangan nilai-label diambil dari urutan teks halaman).",
    "kutipan": "Rp 8.282.574.522.022 ... Total Akumulasi Pendanaan Sejak Berdiri",
@@ -297,6 +308,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S089__live_04.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S089__live_pdf_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S089__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S089__wb_afpi_anggota_json_20231107.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__index_php_contact_us.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__index_php_contact_us__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__live_01.pdf",
@@ -309,6 +321,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__live_04__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__live_pdf_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__live_pdf_02__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__wb_afpi_anggota_json_20231107.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089__wb_afpi_anggota_json_20231107__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089_pt_creative_mobile_adventure.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S089/S089_pt_creative_mobile_adventure__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S089/live_01_ABAC-Policy-Statement.pdf",
@@ -322,6 +336,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S089_live_03.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/09_tangkapan_situs_resmi/S089_live_04.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S089_pt_creative_mobile_adventure.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S089__index_php_contact_us.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S089__index_php_contact_us.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S089/S089__wb_afpi_anggota_json_20231107.json"
  ]
 }

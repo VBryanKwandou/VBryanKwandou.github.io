@@ -6,6 +6,17 @@
  "aplikasi": "KreditOK",
  "situs": "kreditok.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek DoeKu tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+   "kutipan": "DoeKu PT Doeku Peduli Indonesia",
+   "url": "https://web.archive.org/web/20210926123245/https://www.afpi.or.id/en/members/page/4",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__wb_afpi_anggota_20210926.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__wb_afpi_anggota_20210926.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__wb_afpi_anggota_20210926__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Direksi: Xie Jiarui (Presient Director, tertulis demikian di situs) dan Martwita Hardi (Director). Dewan Komisaris: Imelda Sari Dewi (Presient Commissioner) dan Edwin Hosan (Commissioner). Halaman About tanpa tanggal data; diakses 2026.",
    "kutipan": "Direksi\nXie Jiarui\nPresient Director\nDireksi\nMartwita Hardi\nDirector\nDewan Komisaris\nImelda Sari Dewi\nPresient Commissioner\nDewan Komisaris\nEdwin Hosan\nCommissioner",
@@ -271,6 +282,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__live_08.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__p2_laporan_keuangan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__p2_laporan_keuangan_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S083__wb_afpi_anggota_20210926.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__faq.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__faq__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__live_01.pdf",
@@ -293,6 +305,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__p2_laporan_keuangan_2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__p2_laporan_keuangan_2__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__p2_laporan_keuangan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__wb_afpi_anggota_20210926.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083__wb_afpi_anggota_20210926__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083_pt_doeku_peduli_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S083/S083_pt_doeku_peduli_indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S083_pse.pdf",
@@ -308,6 +322,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/entitas/S083_pt_doeku_peduli_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S083__faq.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S083/S083__p2_laporan_keuangan.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S083/S083__p2_laporan_keuangan_2.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S083/S083__p2_laporan_keuangan_2.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S083/S083__wb_afpi_anggota_20210926.html"
  ]
 }
