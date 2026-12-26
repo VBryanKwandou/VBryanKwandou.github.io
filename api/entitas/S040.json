@@ -6,6 +6,28 @@
  "aplikasi": "Indodana",
  "situs": "https://www.indodanafintech.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Indodana memiliki halaman profil anggota di situs AFPI (afpi.or.id/profilemember/Indodana, arsip Wayback 4 Februari 2026).",
+   "kutipan": "Indodana Berizin dan Diawasi oleh",
+   "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__wb_afpi_profil_20260204.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "2017 (tanggal pendirian perusahaan 14 November 2017 menurut halaman profil anggota AFPI, arsip Wayback 4 Februari 2026).",
+   "kutipan": "Didirikan 14 November 2017",
+   "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__wb_afpi_profil_20260204.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Artha Dana Teknologi, izin usaha KEP-15/D.05/2020 tanggal 2020-05-19",
    "kutipan": "PT Artha Dana Teknologi\nIndodana\nKEP-15/D.05/2020\n19 Mei 2020\nKonvensional",
@@ -76,6 +98,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_riplay_umum.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_syarat.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__p2_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S040__wb_afpi_profil_20260204.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_faq.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_faq__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_laporan_keuangan.pdf",
@@ -92,6 +115,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_syarat__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_tentang_kami.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__p2_tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S040_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/S040_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/S040_pse.png",
@@ -104,6 +129,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_rakb.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_riplay_umum.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_syarat.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_tentang_kami.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__p2_tentang_kami.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S040/S040__wb_afpi_profil_20260204.html"
  ]
 }

@@ -3983,6 +3983,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S010/S010__p2_uji_5df97de1.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__p2_uji_5df97de1__teks.pdf"
     },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): www.danamas.co.id memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/www.danamas.co.id, arsip Wayback 1 Agustus 2021) dengan nama perusahaan \"PT. Pasar Dana Pinjaman (Danamas)\".",
+     "kutipan": "www.danamas.co.id PT. Pasar Dana Pinjaman (Danamas)",
+     "url": "https://web.archive.org/web/20210801192921/https://www.afpi.or.id/profilemember/www.danamas.co.id",
+     "berkas": "sumber_halaman/S010__wb_afpi_profil_20210801.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S010__wb_afpi_profil_20210801.txt",
+     "sha256_txt": "73e100ccf7c2be9b71534c2aa0923c457126dbef6cc973fbf028457282618ffd",
+     "bukti_pdf": "bukti_pdf/S010/S010__wb_afpi_profil_20210801.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S010/S010__wb_afpi_profil_20210801.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__wb_afpi_profil_20210801__teks.pdf"
+    },
     "laporan_keuangan_lengkap": {
      "isi": "Laporan keuangan PT Pasar Dana Pinjaman (Danamas) untuk tahun buku 2025 (per 31 Desember 2025, dengan pembanding 2024): jumlah aset Rp669.315.870.400 (2024: Rp667.525.886.699); jumlah liabilitas Rp19.997.426.278 (2024: Rp21.098.775.129); jumlah ekuitas Rp649.318.444.122 (2024: Rp646.427.111.570). Pendapatan jasa layanan pinjam meminjam uang dan jasa lainnya tahun 2025 Rp17.074.433.795 (2024: Rp5.272.019.456). Rugi usaha 2025 Rp(16.265.954.515). Laba tahun berjalan 2025 Rp2.893.350.466 (2024: Rp73.343.688.720). Nama KAP dan opini auditor tidak terbaca di teks berkas ini.",
      "kutipan": "JUMLAH ASET 669.315.870.400 ... Jumlah Liabilitas 19.997.426.278 ... Jumlah Ekuitas 649.318.444.122 ... LABA TAHUN BERJALAN 2.893.350.466",
@@ -4248,20 +4262,6 @@
      "bukti_pdf_asli": "dokumen_resmi/S010/tahunan_20250909_Laporan_Tahunan_2021.pdf",
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__r3_dok_tahunan_1__teks.pdf"
-    },
-    "keanggotaan_asosiasi": {
-     "isi": "Danamas anggota LAPS-SJK (sesuai POJK 22/POJK.07/2023); pengaduan juga bisa lewat portal JENDELA AFPI. Keanggotaan AFPI tidak dinyatakan eksplisit di sumber.",
-     "kutipan": "Danamas merupakan Anggota Dari LAPS-SJK",
-     "url": "https://danamas.co.id/",
-     "berkas": "sumber_halaman/S010__live_01.txt",
-     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas; pulihan R4_1 (r4work/e_s010.py), kutipan dicocokkan ulang ke berkas yang sama",
-     "jenis_sumber": "",
-     "bukti_txt": "sumber_halaman/S010__live_01.txt",
-     "sha256_txt": "8e7da1f10564fc65f8e4c41bd5f0b48edb698c65330bae3a367d2cdbd3b1bd1f",
-     "bukti_pdf": "bukti_pdf/S010/S010__live_01.pdf",
-     "bukti_pdf_asli": "",
-     "bukti_pdf_cetak_halaman": "bukti_pdf/S010/S010__live_01.pdf",
-     "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__live_01__teks.pdf"
     },
     "mitra_kerja_sama": {
      "isi": "Bekerja sama dengan Pefindo dan Wiz.Ai untuk meningkatkan kualitas credit analyst (Laporan Tahunan 2021); produk asuransi jiwa bekerja sama dengan perusahaan asuransi; partner: bank/lembaga keuangan, ekosistem platform, agen/referral.",
@@ -7520,6 +7520,20 @@
    "aplikasi": "Indosaku",
    "situs": "indosaku.id",
    "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Indosaku memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/Indosaku, arsip Wayback 1 November 2023).",
+     "kutipan": "Indosaku Berizin dan Diawasi oleh",
+     "url": "https://web.archive.org/web/20231101012049/https://www.afpi.or.id/profilemember/Indosaku",
+     "berkas": "sumber_halaman/S019__wb_afpi_profil_20231101.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S019__wb_afpi_profil_20231101.txt",
+     "sha256_txt": "3684be63679ef5676fd83b7df564af44465916841234fcdd86a7a3310b2dd084",
+     "bukti_pdf": "bukti_pdf/S019/S019__wb_afpi_profil_20231101.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S019/S019__wb_afpi_profil_20231101.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S019/S019__wb_afpi_profil_20231101__teks.pdf"
+    },
     "akta_pendirian": {
      "isi": "Akta pendirian PT Sens Teknologi Indonesia (nama lama PT Indosaku Digital Teknologi; menurut halaman Tentang Kami indosaku.id, nama berubah pada 2024): Akta No. 27 tanggal 23 September 2019, dibuat dengan akta notaris Andhika Mayrizal Amir, S.H., M.Kn., Notaris di Tangerang; disahkan Menteri Hukum dan Hak Asasi Manusia No. AHU-0049295.AH.01.01 tahun 2019 tanggal 27 September 2019. Sumber: catatan 1 laporan keuangan 2023 yang diunggah di indosaku.id (arsip Wayback 19 Mei 2025).",
      "kutipan": "PT Sens Teknologi Indonesia (\"Perseroan\") adalah Perseroan terbatas yang didirikan berdasarkan akta pendirian Perseroan No. 27 tanggal 23 September 2019 dengan akta notaris Andhika Mayrizal Amir, S.H., M.Kn., Notaris di Tangerang. ... AHU- 0049295.AH.01.01 tahun 2019 tanggal 27 September 2019",
@@ -10516,6 +10530,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S026/S026__wb_afpi_anggota_json_20261011.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S026/S026__wb_afpi_anggota_json_20261011__teks.pdf"
     },
+    "direksi_komisaris": {
+     "isi": "Direksi: Dima Audra Djani, Bembi Juniar, Arief Setiabudi; Komisaris: Harza Sandityo (basis data anggota AFPI untuk PT Alami Fintek Sharia, arsip Wayback 7 November 2023).",
+     "kutipan": "\"name_director\": \"Dima Audra Djani, Bembi Juniar, Arief Setiabudi\" ... \"name_commissioner\": \"Harza Sandityo\"",
+     "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+     "berkas": "sumber_halaman/S026__wb_afpi_anggota_json_20231107.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S026__wb_afpi_anggota_json_20231107.txt",
+     "sha256_txt": "7f5dc8589a15b06d54ddffa3bffbc6870b851b41f6a5fccfbb835a8f7d4331e7",
+     "bukti_pdf": "bukti_pdf/S026/S026__wb_afpi_anggota_json_20231107.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S026/S026__wb_afpi_anggota_json_20231107.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S026/S026__wb_afpi_anggota_json_20231107__teks.pdf"
+    },
     "laporan_keuangan": {
      "isi": "Ringkasan laporan keuangan PT Alami Fintek Sharia tahun 2022 di situs resmi (dalam jutaan rupiah): aset lancar 13.618, aset tidak lancar 1.603, total aset 15.221; liabilitas jangka pendek 6.798 dan jangka panjang 1.298; ekuitas 7.125; pendapatan jasa 79.757, pendapatan jasa neto 36.592, laba (rugi) kotor 22.473.",
      "kutipan": "Laporan Posisi Keuangan 2022 (Dalam Jutaan Rupiah) Aset Aset Lancar 13.618 Aset Tidak Lancar 1.603 Total Aset 15.221 Liabilitas Liabilitas Jangka Pendek 6.798 Liabilitas Jangka Panjang 1.298 ... Pendapatan Jasa 79.757 Diskon (43.165) Pendapatan Jasa - Neto 36.592 Beban Penjualan dan Pemasaran (14.119) Laba (rugi) kotor 22.473 ... Ekuitas 7.125",
@@ -11263,6 +11291,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/S028/S028__wb_afpi_anggota_20211016.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S028/S028__wb_afpi_anggota_20211016__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "2018 (tanggal pendirian perusahaan 28 May 2018 menurut halaman profil anggota AFPI, arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 28 May 2018",
+     "url": "https://web.archive.org/web/20211016212855/https://www.afpi.or.id/profilemember/KlikUMKM",
+     "berkas": "sumber_halaman/S028__wb_afpi_profil_20211016.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S028__wb_afpi_profil_20211016.txt",
+     "sha256_txt": "f6d2f950b638ac5f6d50ef48b4e6b133c625fac4e22d1d63b6ab296938f90f1e",
+     "bukti_pdf": "bukti_pdf/S028/S028__wb_afpi_profil_20211016.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S028/S028__wb_afpi_profil_20211016.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S028/S028__wb_afpi_profil_20211016__teks.pdf"
     },
     "tkb90": {
      "isi": "tkb90 = 0,9944 (99,44%) pada data beranda situs klikUMKM; tanggal posisi tidak tertulis di data, diambil 22 Des 2026",
@@ -16540,6 +16582,34 @@
    "aplikasi": "Indodana",
    "situs": "https://www.indodanafintech.id",
    "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Indodana memiliki halaman profil anggota di situs AFPI (afpi.or.id/profilemember/Indodana, arsip Wayback 4 Februari 2026).",
+     "kutipan": "Indodana Berizin dan Diawasi oleh",
+     "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+     "berkas": "sumber_halaman/S040__wb_afpi_profil_20260204.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S040__wb_afpi_profil_20260204.txt",
+     "sha256_txt": "776f94413336afac6c6c44301fc87ebcb725c48f0698e1f6fd5e65caaa8f172f",
+     "bukti_pdf": "bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "2017 (tanggal pendirian perusahaan 14 November 2017 menurut halaman profil anggota AFPI, arsip Wayback 4 Februari 2026).",
+     "kutipan": "Didirikan 14 November 2017",
+     "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+     "berkas": "sumber_halaman/S040__wb_afpi_profil_20260204.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S040__wb_afpi_profil_20260204.txt",
+     "sha256_txt": "776f94413336afac6c6c44301fc87ebcb725c48f0698e1f6fd5e65caaa8f172f",
+     "bukti_pdf": "bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Artha Dana Teknologi, izin usaha KEP-15/D.05/2020 tanggal 2020-05-19",
      "kutipan": "PT Artha Dana Teknologi\nIndodana\nKEP-15/D.05/2020\n19 Mei 2020\nKonvensional",
@@ -16619,7 +16689,7 @@
    "penelusuran_isian_kosong": {
     "deskripsi_singkat": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16631,6 +16701,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16644,7 +16715,7 @@
     },
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16656,6 +16727,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16666,7 +16738,7 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16678,6 +16750,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16688,7 +16761,7 @@
     },
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16700,6 +16773,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16710,7 +16784,7 @@
     },
     "layanan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16722,6 +16796,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16732,7 +16807,7 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16744,6 +16819,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16755,7 +16831,7 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16767,6 +16843,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16777,7 +16854,7 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16789,6 +16866,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16799,7 +16877,7 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16811,6 +16889,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16821,7 +16900,7 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16833,6 +16912,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16843,7 +16923,7 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16855,6 +16935,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -16865,7 +16946,7 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "S040__p2_faq.txt",
       "S040__p2_laporan_keuangan.txt",
@@ -16877,6 +16958,7 @@
       "S040__p2_riplay_umum.txt",
       "S040__p2_syarat.txt",
       "S040__p2_tentang_kami.txt",
+      "S040__wb_afpi_profil_20260204.txt",
       "S040_pt_artha_dana_teknologi.txt"
      ],
      "penelusuran_tambahan": [
@@ -22889,6 +22971,20 @@
    "aplikasi": "UKU",
    "situs": "ukuindo.com",
    "fakta": {
+    "tahun_berdiri": {
+     "isi": "2018 (tanggal pendirian perusahaan 12 November 2018 menurut halaman profil anggota AFPI, arsip Wayback 1 Agustus 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 12 November 2018",
+     "url": "https://web.archive.org/web/20210801205635/https://www.afpi.or.id/profilemember/UKU",
+     "berkas": "sumber_halaman/S055__wb_afpi_profil_20210801.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S055__wb_afpi_profil_20210801.txt",
+     "sha256_txt": "88542eab856ffc9bceb8c7f92bb6f7964adbad78dd68d0a3d66e5a9f46b8ed39",
+     "bukti_pdf": "bukti_pdf/S055/S055__wb_afpi_profil_20210801.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S055/S055__wb_afpi_profil_20210801.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S055/S055__wb_afpi_profil_20210801__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tentang UKU (akses langsung, tanpa tanggal data): Tony sebagai Komisaris Utama dan Kelvin sebagai Direktur Utama.",
      "kutipan": "Kini sebagai Komisaris Utama, Tony mengawasi jalannya perusahaan ... Kini sebagai Direktur Utama, Kelvin",
@@ -23255,7 +23351,7 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 18,
+     "berkas_arsip_diperiksa": 19,
      "daftar_berkas": [
       "S055__aboutus_news_html.txt",
       "S055__kebijakanprivasi.txt",
@@ -23274,6 +23370,7 @@
       "S055__pendanaan.txt",
       "S055__riplay.txt",
       "S055__tentanguku.txt",
+      "S055__wb_afpi_profil_20210801.txt",
       "S055_pt_teknologi_merlin_sejahtera.txt"
      ],
      "penelusuran_tambahan": [
@@ -34693,6 +34790,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S084/S084__wb_afpi_anggota_20211016.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S084/S084__wb_afpi_anggota_20211016__teks.pdf"
     },
+    "tahun_berdiri": {
+     "isi": "2017 (tanggal pendirian perusahaan 06 June 2017 menurut halaman profil anggota AFPI, arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 06 June 2017",
+     "url": "https://web.archive.org/web/20211016214150/https://www.afpi.or.id/profilemember/Kawan-Cicil",
+     "berkas": "sumber_halaman/S084__wb_afpi_profil_20211016.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S084__wb_afpi_profil_20211016.txt",
+     "sha256_txt": "1a30296fe6d308f7324b416a97f2cd108c2f9a4ab1dd024b2fb437f6ab245c88",
+     "bukti_pdf": "bukti_pdf/S084/S084__wb_afpi_profil_20211016.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S084/S084__wb_afpi_profil_20211016.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S084/S084__wb_afpi_profil_20211016__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tentang Kami kawancicil.co.id (diakses 19 Des 2026) mencantumkan Yoel Setiawan Iskandar sebagai Komisaris, serta Wenny Marlina Siahaan dan Nehru Sanjaya sebagai Direktur.",
      "kutipan": "Yoel Setiawan Iskandar Komisaris ... Wenny Marlina Siahaan Direktur ... Nehru Sanjaya Direktur",
@@ -34986,7 +35097,7 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "S084__kebijakan_privasi.txt",
       "S084__laporan_keuangan.txt",
@@ -35001,6 +35112,7 @@
       "S084__syarat_dan_ketentuan_pengguna.txt",
       "S084__testimonial_item_invoice_financing.txt",
       "S084__wb_afpi_anggota_20211016.txt",
+      "S084__wb_afpi_profil_20211016.txt",
       "S084_pt_kawan_cicil_teknologi_utama.txt"
      ],
      "penelusuran_tambahan": [
@@ -35016,7 +35128,7 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "S084__kebijakan_privasi.txt",
       "S084__laporan_keuangan.txt",
@@ -35031,6 +35143,7 @@
       "S084__syarat_dan_ketentuan_pengguna.txt",
       "S084__testimonial_item_invoice_financing.txt",
       "S084__wb_afpi_anggota_20211016.txt",
+      "S084__wb_afpi_profil_20211016.txt",
       "S084_pt_kawan_cicil_teknologi_utama.txt"
      ],
      "penelusuran_tambahan": [
@@ -38512,6 +38625,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G003/G003__wb_afpi_anggota_20211016.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G003/G003__wb_afpi_anggota_20211016__teks.pdf"
     },
+    "tahun_berdiri": {
+     "isi": "2017 (tanggal pendirian perusahaan 18 January 2017 menurut halaman profil anggota AFPI, arsip Wayback 26 September 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 18 January 2017",
+     "url": "https://web.archive.org/web/20210926141936/https://www.afpi.or.id/profilemember/TaniFund",
+     "berkas": "sumber_halaman/G003__wb_afpi_profil_20210926.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G003__wb_afpi_profil_20210926.txt",
+     "sha256_txt": "5455cd4261e8c4ece709b1f3011194b155af8dc054fde000c36f6fac122e7f88",
+     "bukti_pdf": "bukti_pdf/G003/G003__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G003/G003__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G003/G003__wb_afpi_profil_20210926__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tentang Kami TaniFund (arsip Wayback 2020-09-19) mencantumkan Ivan Arie Sustiawan sebagai Direktur dan Pamitra Wineka sebagai Komisaris.",
      "kutipan": "Susunan Direksi Ivan Arie Sustiawan DIREKTUR ... Pamitra Wineka KOMISARIS",
@@ -41269,6 +41396,20 @@
    "aplikasi": "DANAMART",
    "situs": "http://danamart.id",
    "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Danamart memiliki halaman profil anggota di situs AFPI (afpi.or.id/profilemember/Danamart, arsip Wayback 19 Agustus 2019).",
+     "kutipan": "Danamart PT. Dana Aguna Nusantara",
+     "url": "https://web.archive.org/web/20190819162330/https://afpi.or.id/profilemember/Danamart",
+     "berkas": "sumber_halaman/G010__wb_afpi_profil_20190819.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G010__wb_afpi_profil_20190819.txt",
+     "sha256_txt": "ba89613e52b608c52a45fc1e5343d27fa89f4d5883a1d84e87543b7eb331c5d9",
+     "bukti_pdf": "bukti_pdf/G010/G010__wb_afpi_profil_20190819.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G010/G010__wb_afpi_profil_20190819.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G010/G010__wb_afpi_profil_20190819__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tim Danamart mencantumkan Patrick Gunadi sebagai Chief Executive Officer (nama dan jabatan berurutan pada halaman; tanpa tanggal data).",
      "kutipan": "Patrick Gunadi Chief Executive Officer",
@@ -41521,20 +41662,6 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G010/G010__live_08.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G010/G010__live_08__teks.pdf"
     },
-    "keanggotaan_asosiasi": {
-     "isi": "Penyelesaian sengketa dapat difasilitasi/mediasi oleh asosiasi ALUDI (Asosiasi Layanan Urun Dana Indonesia); keanggotaan tidak dinyatakan tegas.",
-     "kutipan": "Fasilitasi/mediasi oleh Asosiasi, yaitu ALUDI (Asosiasi Layanan Urun Dana Indonesia)",
-     "url": "https://danamart.id/prosedur-pengaduan-pengguna.html",
-     "berkas": "sumber_halaman/G010__live_08.txt",
-     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas; pulihan R4_6 (r4w/e_g010.py), kutipan dicocokkan ulang ke berkas yang sama",
-     "jenis_sumber": "",
-     "bukti_txt": "sumber_halaman/G010__live_08.txt",
-     "sha256_txt": "fefb8c264fe84749ca8624f8ca5ad74a09b793f75d9fadd7da7b2958638978b0",
-     "bukti_pdf": "bukti_pdf/G010/G010__live_08.pdf",
-     "bukti_pdf_asli": "",
-     "bukti_pdf_cetak_halaman": "bukti_pdf/G010/G010__live_08.pdf",
-     "bukti_pdf_cetak_teks": "bukti_pdf/G010/G010__live_08__teks.pdf"
-    },
     "mitra_kerja_sama": {
      "isi": "Kebijakan privasi lama menyebut bank mitra penyelenggara untuk prinsip Know Your Customer (nama bank tidak disebut).",
      "kutipan": "The Operator can share User information with the Banks business partner",
@@ -41626,7 +41753,7 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 16,
+     "berkas_arsip_diperiksa": 17,
      "daftar_berkas": [
       "G010__app_kebijakan_privasi.txt",
       "G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt",
@@ -41643,6 +41770,7 @@
       "G010__p2_ojk_izin_urun_dana_2023.txt",
       "G010__p2_wb_20230924_kontak_2023.txt",
       "G010__p2_wb_20260415_tentang_kami_2026.txt",
+      "G010__wb_afpi_profil_20190819.txt",
       "G010_pt_dana_aguna_nusantara.txt"
      ],
      "penelusuran_tambahan": [
@@ -41657,7 +41785,7 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 16,
+     "berkas_arsip_diperiksa": 17,
      "daftar_berkas": [
       "G010__app_kebijakan_privasi.txt",
       "G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt",
@@ -41674,6 +41802,7 @@
       "G010__p2_ojk_izin_urun_dana_2023.txt",
       "G010__p2_wb_20230924_kontak_2023.txt",
       "G010__p2_wb_20260415_tentang_kami_2026.txt",
+      "G010__wb_afpi_profil_20190819.txt",
       "G010_pt_dana_aguna_nusantara.txt"
      ],
      "penelusuran_tambahan": [
@@ -42809,6 +42938,34 @@
    "aplikasi": "Tree+",
    "situs": "www.treeplus.id",
    "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Treeplus memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/Treeplus, arsip Wayback 26 September 2021).",
+     "kutipan": "Treeplus PT Satrio Jaya Persada",
+     "url": "https://web.archive.org/web/20210926133122/https://www.afpi.or.id/profilemember/Treeplus",
+     "berkas": "sumber_halaman/G014__wb_afpi_profil_20210926.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G014__wb_afpi_profil_20210926.txt",
+     "sha256_txt": "d5540af77d94ed38bf2895893587ea7023da32e9441d53f86c4ab9170c0f5f32",
+     "bukti_pdf": "bukti_pdf/G014/G014__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G014/G014__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G014/G014__wb_afpi_profil_20210926__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "2019 (tanggal pendirian perusahaan 07 August 2019 menurut halaman profil anggota AFPI, arsip Wayback 26 September 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 07 August 2019",
+     "url": "https://web.archive.org/web/20210926133122/https://www.afpi.or.id/profilemember/Treeplus",
+     "berkas": "sumber_halaman/G014__wb_afpi_profil_20210926.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G014__wb_afpi_profil_20210926.txt",
+     "sha256_txt": "d5540af77d94ed38bf2895893587ea7023da32e9441d53f86c4ab9170c0f5f32",
+     "bukti_pdf": "bukti_pdf/G014/G014__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G014/G014__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G014/G014__wb_afpi_profil_20210926__teks.pdf"
+    },
     "riwayat_perusahaan_lengkap": {
      "isi": "Newall Network (direktori pihak ketiga) mencatat Tree+ (PT Satrio Jaya Persada) terdaftar dengan surat S-449/NB.213/2019 tanggal 7 Agustus 2019, terakhir tercantum dalam edisi 27 Juli 2021, dan tidak lagi tercantum sejak edisi 25 Agustus 2021. Newall tidak menemukan pengumuman OJK tentang alasannya.",
      "kutipan": "No longer on the OJK list since the edition of 25 August 2021 ... Last listed in the edition of 27 July 2021 ... First listed, registered under letter S-449/NB.213/2019 dated 7 August 2019",
@@ -43065,7 +43222,7 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "G014__about_us.txt",
       "G014__contact.txt",
@@ -43077,6 +43234,7 @@
       "G014__p2_wb_20190902_faq_2019.txt",
       "G014__p2_wb_20190902_index_2019.txt",
       "G014__privacy_policy.txt",
+      "G014__wb_afpi_profil_20210926.txt",
       "G014_pt_satrio_jaya_persada.txt"
      ],
      "penelusuran_tambahan": [
@@ -43095,7 +43253,7 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "G014__about_us.txt",
       "G014__contact.txt",
@@ -43107,6 +43265,7 @@
       "G014__p2_wb_20190902_faq_2019.txt",
       "G014__p2_wb_20190902_index_2019.txt",
       "G014__privacy_policy.txt",
+      "G014__wb_afpi_profil_20210926.txt",
       "G014_pt_satrio_jaya_persada.txt"
      ],
      "penelusuran_tambahan": [
@@ -43125,7 +43284,7 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
+     "berkas_arsip_diperiksa": 12,
      "daftar_berkas": [
       "G014__about_us.txt",
       "G014__contact.txt",
@@ -43137,6 +43296,7 @@
       "G014__p2_wb_20190902_faq_2019.txt",
       "G014__p2_wb_20190902_index_2019.txt",
       "G014__privacy_policy.txt",
+      "G014__wb_afpi_profil_20210926.txt",
       "G014_pt_satrio_jaya_persada.txt"
      ],
      "penelusuran_tambahan": [
@@ -46597,6 +46757,20 @@
    "aplikasi": "SolusiKita",
    "situs": "www.jayindo.id",
    "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): SolusiKita memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/SolusiKita, arsip Wayback 26 September 2021).",
+     "kutipan": "SolusiKita PT Jayindo Fintek Pratama",
+     "url": "https://web.archive.org/web/20210926131446/https://www.afpi.or.id/profilemember/SolusiKita",
+     "berkas": "sumber_halaman/G025__wb_afpi_profil_20210926.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G025__wb_afpi_profil_20210926.txt",
+     "sha256_txt": "b0def66baeafbfa2974c49bc584e7d3759f0d3fbb862636b9efa01284c792ee1",
+     "bukti_pdf": "bukti_pdf/G025/G025__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G025/G025__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G025/G025__wb_afpi_profil_20210926__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman tim jayindo.id (arsip 13 Agustus 2020, versi Indonesia) mencantumkan Komisaris Indra Wibisono Wahyudi, Direktur Yoe Indriyani Rahwati, dan Direktur Tulus Rahardjo. Versi Inggris (arsip 30 September 2020) memuat susunan berbeda (Commissioner Angeline Lim; Director Prabhadi Nusantara Wargatjie); tidak dipakai.",
      "kutipan": "Komisaris Indra Wibisono Wahyudi ... Direktur Yoe Indriyani Rahwati ... Direktur Tulus Rahardjo",
@@ -46886,7 +47060,7 @@
    "penelusuran_isian_kosong": {
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
+     "berkas_arsip_diperiksa": 13,
      "daftar_berkas": [
       "G025__borrow_html.txt",
       "G025__contactus_html.txt",
@@ -46899,6 +47073,7 @@
       "G025__p2_putusan_ma.txt",
       "G025__p2_wb_20191219_team_2019.txt",
       "G025__team_html.txt",
+      "G025__wb_afpi_profil_20210926.txt",
       "G025_pt_jayindo_fintek_pratama.txt"
      ],
      "penelusuran_tambahan": [
@@ -46924,7 +47099,7 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
+     "berkas_arsip_diperiksa": 13,
      "daftar_berkas": [
       "G025__borrow_html.txt",
       "G025__contactus_html.txt",
@@ -46937,6 +47112,7 @@
       "G025__p2_putusan_ma.txt",
       "G025__p2_wb_20191219_team_2019.txt",
       "G025__team_html.txt",
+      "G025__wb_afpi_profil_20210926.txt",
       "G025_pt_jayindo_fintek_pratama.txt"
      ],
      "penelusuran_tambahan": [
@@ -46956,7 +47132,7 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
+     "berkas_arsip_diperiksa": 13,
      "daftar_berkas": [
       "G025__borrow_html.txt",
       "G025__contactus_html.txt",
@@ -46969,6 +47145,7 @@
       "G025__p2_putusan_ma.txt",
       "G025__p2_wb_20191219_team_2019.txt",
       "G025__team_html.txt",
+      "G025__wb_afpi_profil_20210926.txt",
       "G025_pt_jayindo_fintek_pratama.txt"
      ],
      "penelusuran_tambahan": [
@@ -46991,7 +47168,7 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
+     "berkas_arsip_diperiksa": 13,
      "daftar_berkas": [
       "G025__borrow_html.txt",
       "G025__contactus_html.txt",
@@ -47004,6 +47181,7 @@
       "G025__p2_putusan_ma.txt",
       "G025__p2_wb_20191219_team_2019.txt",
       "G025__team_html.txt",
+      "G025__wb_afpi_profil_20210926.txt",
       "G025_pt_jayindo_fintek_pratama.txt"
      ],
      "penelusuran_tambahan": [

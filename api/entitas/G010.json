@@ -6,6 +6,17 @@
  "aplikasi": "DANAMART",
  "situs": "http://danamart.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Danamart memiliki halaman profil anggota di situs AFPI (afpi.or.id/profilemember/Danamart, arsip Wayback 19 Agustus 2019).",
+   "kutipan": "Danamart PT. Dana Aguna Nusantara",
+   "url": "https://web.archive.org/web/20190819162330/https://afpi.or.id/profilemember/Danamart",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__wb_afpi_profil_20190819.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__wb_afpi_profil_20190819.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__wb_afpi_profil_20190819__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman Tim Danamart mencantumkan Patrick Gunadi sebagai Chief Executive Officer (nama dan jabatan berurutan pada halaman; tanpa tanggal data).",
    "kutipan": "Patrick Gunadi Chief Executive Officer",
@@ -194,17 +205,6 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08__teks.pdf"
    ]
   },
-  "keanggotaan_asosiasi": {
-   "isi": "Penyelesaian sengketa dapat difasilitasi/mediasi oleh asosiasi ALUDI (Asosiasi Layanan Urun Dana Indonesia); keanggotaan tidak dinyatakan tegas.",
-   "kutipan": "Fasilitasi/mediasi oleh Asosiasi, yaitu ALUDI (Asosiasi Layanan Urun Dana Indonesia)",
-   "url": "https://danamart.id/prosedur-pengaduan-pengguna.html",
-   "jenis_sumber": "",
-   "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__live_08.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08.pdf",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_08__teks.pdf"
-   ]
-  },
   "mitra_kerja_sama": {
    "isi": "Kebijakan privasi lama menyebut bank mitra penyelenggara untuk prinsip Know Your Customer (nama bank tidak disebut).",
    "kutipan": "The Operator can share User information with the Banks business partner",
@@ -292,6 +292,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__p2_ojk_izin_urun_dana_2023.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__p2_wb_20230924_kontak_2023.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__p2_wb_20260415_tentang_kami_2026.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G010__wb_afpi_profil_20190819.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__app_kebijakan_privasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__app_kebijakan_privasi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.pdf",
@@ -317,6 +318,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_09.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__live_09__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__p2_ojk_izin_urun_dana_2023__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__wb_afpi_profil_20190819.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010__wb_afpi_profil_20190819__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G010/G010_pt_dana_aguna_nusantara__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G010_pse.pdf",
@@ -335,6 +338,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G010/G010__p2_ojk_izin_urun_dana_2023.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G010/G010__p2_wb_20230924_kontak_2023.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G010/G010__p2_wb_20260415_tentang_kami_2026.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G010/G010__p2_wb_20260415_tentang_kami_2026.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G010/G010__wb_afpi_profil_20190819.html"
  ]
 }

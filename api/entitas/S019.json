@@ -6,6 +6,17 @@
  "aplikasi": "Indosaku",
  "situs": "indosaku.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Indosaku memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/Indosaku, arsip Wayback 1 November 2023).",
+   "kutipan": "Indosaku Berizin dan Diawasi oleh",
+   "url": "https://web.archive.org/web/20231101012049/https://www.afpi.or.id/profilemember/Indosaku",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S019__wb_afpi_profil_20231101.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__wb_afpi_profil_20231101.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__wb_afpi_profil_20231101__teks.pdf"
+   ]
+  },
   "akta_pendirian": {
    "isi": "Akta pendirian PT Sens Teknologi Indonesia (nama lama PT Indosaku Digital Teknologi; menurut halaman Tentang Kami indosaku.id, nama berubah pada 2024): Akta No. 27 tanggal 23 September 2019, dibuat dengan akta notaris Andhika Mayrizal Amir, S.H., M.Kn., Notaris di Tangerang; disahkan Menteri Hukum dan Hak Asasi Manusia No. AHU-0049295.AH.01.01 tahun 2019 tanggal 27 September 2019. Sumber: catatan 1 laporan keuangan 2023 yang diunggah di indosaku.id (arsip Wayback 19 Mei 2025).",
    "kutipan": "PT Sens Teknologi Indonesia (\"Perseroan\") adalah Perseroan terbatas yang didirikan berdasarkan akta pendirian Perseroan No. 27 tanggal 23 September 2019 dengan akta notaris Andhika Mayrizal Amir, S.H., M.Kn., Notaris di Tangerang. ... AHU- 0049295.AH.01.01 tahun 2019 tanggal 27 September 2019",
@@ -398,6 +409,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S019__r3_dok_riplay_4.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S019__riplay_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S019__syarat_20dan_20ketentuan_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S019__wb_afpi_profil_20231101.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__ind_view_center_privacy_html.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__ind_view_center_privacy_html__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__live_01.pdf",
@@ -440,6 +452,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__riplay_html__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__syarat_20dan_20ketentuan_html.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__syarat_20dan_20ketentuan_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__wb_afpi_profil_20231101.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019__wb_afpi_profil_20231101__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019_pt_indosaku_digital_teknologi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S019/S019_pt_indosaku_digital_teknologi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S019/live_01_PT_Indosaku_Digital_Teknologi_TB_2024.pdf",
@@ -463,6 +477,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S019__pinjaman_umkm_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S019__protokol_kebijakanprivasi_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S019__riplay_html.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S019__syarat_20dan_20ketentuan_html.txt"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S019__syarat_20dan_20ketentuan_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S019/S019__wb_afpi_profil_20231101.html"
  ]
 }

@@ -1,0 +1,50 @@
+Sumber: https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data
+Arsip Wayback 2023-11-07, diambil 2026-12-26; bahan mentah: mentah/S026/S026__wb_afpi_anggota_json_20231107.json sha256 1a89296f70fb37949029e35eb7566014162a36b5fef76210d885433056568508
+Catatan: rekaman anggota ini dipotong dari data members_data situs AFPI; kolom kredensial (kata sandi, kunci rahasia) dan kontak pribadi (telepon, surel, nama pemegang akun) dihapus sebelum disimpan.
+
+{
+ "members": [
+  {
+   "id": "131",
+   "type_of_member": "",
+   "member_company_name": "PT Alami Fintek Sharia",
+   "member_status": "active",
+   "created_at": "2022-04-06 12:22:55",
+   "activated_at": "2019-07-31 07:56:03",
+   "member_domain": "p2p.alamisharia.co.id",
+   "member_logo": "/fm/uploads/members/1649222576.png",
+   "member_cover": "",
+   "platform_name": "ALAMI",
+   "OJK_regist_date": "2019-04-30",
+   "OJK_license_date": "2020-05-27",
+   "business_type": "P2P Lending",
+   "business_info": "ALAMI adalah peer-to-peer financing syariah di Indonesia yang mempertemukan UKM dengan pemberi pembiayaan. Teknologi kami menganalisa ratusan data untuk menghasilkan pembiayaan yang memiliki kualitas dan kredibilitas yang baik. Menjadikan para pihak lebih efisien, akurat dan transparan dalam proses pembiayaan syariah.",
+   "company_establishment_date": "2018-09-05",
+   "office_address": "",
+   "google_map_link": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15865.405135740275!2d106.831527!3d-6.217321!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0xa2f87cc76eaab104!2sALAMI+Sharia!5e0!3m2!1sid!2sid!4v1564566007928!5m2!1sid!2sid",
+   "youtube_link": "",
+   "youtube_desc": null,
+   "CEO_name": "Dima Audra Djani",
+   "social_IG": "http://www.instagram.com/alamisharia",
+   "social_LN": "https://www.linkedin.com/company/alamisharia",
+   "social_FB": "https://www.facebook.com/alamisharia/",
+   "name_shareholders": "PT Alami Fintek Sharia, Dima Audra Djani",
+   "name_commissioner": "Harza Sandityo",
+   "name_director": "Dima Audra Djani, Bembi Juniar, Arief Setiabudi",
+   "plan_id": "0",
+   "rewards": "[\"Runner-up 35th INSEAD Venture Competition\",\"Runner-up Taqwatech Competition by Gobi Partners\"]",
+   "additional_data": "",
+   "fdc": "Y",
+   "member_type": "1",
+   "lpse": "Y",
+   "lpse_title": "Sukseskan Proyek Tanpa Khawatir Pembiayaan!",
+   "lpse_description": "<p>ALAMI Fintek Sharia (\"ALAMI\") merupakan P2P lending atau fintek pembiayaan berbasis Syariah yang merupakan bagian dari ALAMI Group. Produk Pembiayaan unggulan ALAMI adalah Invoice Financing dan tersedia juga beberapa produk pembiayaan lain yang sesuai dengan kebutuhan Anda.</p>\r\n\r\n<p>Saat ini, ALAMI sudah melakukan pencairan pinjaman lebih dari Rp 2 Triliun dan didukung oleh lebih dari 85.000 pemberi pinjaman (funders) dengan keunggulan:</p>\r\n",
+   "lpse_url": "https://alamisharia.co.id/id/lpse/?utm_source=afpi_website&utm_medium=main_banner&utm_campaign=lpse_jabar_2021",
+   "lpse_image": "/fm/uploads/members/1648541604.png",
+   "lpse_list": "[\"Sesuai dengan ketentuan syariat\",\"Proses cepat dan mudah\",\"Biaya rendah\",\"Pembiayaan s.d. Rp 2 Milliar\",\"Tanpa agunan aset tetap\"]",
+   "lpse_title_en": "Succeed Projects Without Worrying About Financing!",
+   "lpse_description_en": "<p>ALAMI Fintek Sharia (\"ALAMI\") is a P2P lending or Sharia-based financing fintech that is part of the ALAMI Group. ALAMI&#39;s flagship financing product is Invoice Financing and several other financing products are also available to suit your needs.</p>\r\n\r\n<p>Currently, ALAMI has disbursed loans of more than IDR 2 trillion and is supported by more than 85,000 lenders (funders) with the following advantages:</p>\r\n",
+   "lpse_list_en": "[\"Sharia terms and conditions basis\",\"Easy and fast process\",\"Low Administration Fee\",\"Funding up to 2 Bio\",\"Fixed Asset Non Collateral\"]"
+  }
+ ]
+}

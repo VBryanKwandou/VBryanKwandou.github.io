@@ -4371,5 +4371,61 @@
   "cetak_teks": "bukti_pdf/S090/S090__wb_afpi_anggota_json_20261011__teks.pdf",
   "sha256_cetak_teks": "d4224dfa5857c1f04d9ec3e4c42624e6d04ca6976cab70ee8822984a677056e2",
   "selesai": true
+ },
+ "G014__wb_afpi_profil_20210926.txt": {
+  "kode": "G014",
+  "berkas_txt": "sumber_halaman/G014__wb_afpi_profil_20210926.txt",
+  "sha256_txt": "d5540af77d94ed38bf2895893587ea7023da32e9441d53f86c4ab9170c0f5f32",
+  "url": "https://web.archive.org/web/20210926133122/https://www.afpi.or.id/profilemember/Treeplus",
+  "diakses": "",
+  "cetak_halaman": "bukti_pdf/G014/G014__wb_afpi_profil_20210926.pdf",
+  "sha256_cetak": "5ad772e40faf83f15a7ba294668e411f0a9d05632b672f51fa10702f12ce8978",
+  "cara_cetak": "arsip_wayback_id",
+  "kemiripan_teks": 0.81,
+  "cetak_teks": "bukti_pdf/G014/G014__wb_afpi_profil_20210926__teks.pdf",
+  "sha256_cetak_teks": "fda2329ab921e7f12bf217b203e1352d4e2e325a66bacc44835f486bb61ccf47",
+  "selesai": true
+ },
+ "G025__wb_afpi_profil_20210926.txt": {
+  "kode": "G025",
+  "berkas_txt": "sumber_halaman/G025__wb_afpi_profil_20210926.txt",
+  "sha256_txt": "b0def66baeafbfa2974c49bc584e7d3759f0d3fbb862636b9efa01284c792ee1",
+  "url": "https://web.archive.org/web/20210926131446/https://www.afpi.or.id/profilemember/SolusiKita",
+  "diakses": "",
+  "cetak_halaman": "bukti_pdf/G025/G025__wb_afpi_profil_20210926.pdf",
+  "sha256_cetak": "977b841885c7c166298c786ceb0f6a2a97beabaa67e47ae6865099a81a45b57a",
+  "cara_cetak": "arsip_wayback_id",
+  "kemiripan_teks": 0.73,
+  "cetak_teks": "bukti_pdf/G025/G025__wb_afpi_profil_20210926__teks.pdf",
+  "sha256_cetak_teks": "0c508efe3141c60710e4b9ca6af79b810bd2ccb38ab1bc2534daed19a0581d33",
+  "selesai": true
+ },
+ "S040__wb_afpi_profil_20260204.txt": {
+  "kode": "S040",
+  "berkas_txt": "sumber_halaman/S040__wb_afpi_profil_20260204.txt",
+  "sha256_txt": "776f94413336afac6c6c44301fc87ebcb725c48f0698e1f6fd5e65caaa8f172f",
+  "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+  "diakses": "",
+  "cetak_halaman": "bukti_pdf/S040/S040__wb_afpi_profil_20260204.pdf",
+  "sha256_cetak": "aad58cf572f0ca02620de9b856720f1b502f203b59028254b2df58c5d0717a0c",
+  "cara_cetak": "arsip_wayback_id",
+  "kemiripan_teks": 0.86,
+  "cetak_teks": "bukti_pdf/S040/S040__wb_afpi_profil_20260204__teks.pdf",
+  "sha256_cetak_teks": "66ae27cfa87d0efcb10df6d003685cdec03f4469576350945039319044677cc7",
+  "selesai": true
+ },
+ "S055__wb_afpi_profil_20210801.txt": {
+  "kode": "S055",
+  "berkas_txt": "sumber_halaman/S055__wb_afpi_profil_20210801.txt",
+  "sha256_txt": "88542eab856ffc9bceb8c7f92bb6f7964adbad78dd68d0a3d66e5a9f46b8ed39",
+  "url": "https://web.archive.org/web/20210801205635/https://www.afpi.or.id/profilemember/UKU",
+  "diakses": "",
+  "cetak_halaman": "bukti_pdf/S055/S055__wb_afpi_profil_20210801.pdf",
+  "sha256_cetak": "15d42ed1c690fcb8ffb8d8059d906443118e016612a86dec2ad3723e9b93dfd2",
+  "cara_cetak": "arsip_wayback_id",
+  "kemiripan_teks": 0.77,
+  "cetak_teks": "bukti_pdf/S055/S055__wb_afpi_profil_20210801__teks.pdf",
+  "sha256_cetak_teks": "3189284352f44dbe915531f68333d702e0526598d15223ccff57470a3eea7cb1",
+  "selesai": true
  }
 }

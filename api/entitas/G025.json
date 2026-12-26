@@ -6,6 +6,17 @@
  "aplikasi": "SolusiKita",
  "situs": "www.jayindo.id",
  "fakta": {
+  "keanggotaan_asosiasi": {
+   "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): SolusiKita memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/SolusiKita, arsip Wayback 26 September 2021).",
+   "kutipan": "SolusiKita PT Jayindo Fintek Pratama",
+   "url": "https://web.archive.org/web/20210926131446/https://www.afpi.or.id/profilemember/SolusiKita",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G025__wb_afpi_profil_20210926.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__wb_afpi_profil_20210926.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__wb_afpi_profil_20210926__teks.pdf"
+   ]
+  },
   "direksi_komisaris": {
    "isi": "Halaman tim jayindo.id (arsip 13 Agustus 2020, versi Indonesia) mencantumkan Komisaris Indra Wibisono Wahyudi, Direktur Yoe Indriyani Rahwati, dan Direktur Tulus Rahardjo. Versi Inggris (arsip 30 September 2020) memuat susunan berbeda (Commissioner Angeline Lim; Director Prabhadi Nusantara Wargatjie); tidak dipakai.",
    "kutipan": "Komisaris Indra Wibisono Wahyudi ... Direktur Yoe Indriyani Rahwati ... Direktur Tulus Rahardjo",
@@ -244,6 +255,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G025__p2_putusan_ma.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G025__p2_wb_20191219_team_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G025__team_html.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G025__wb_afpi_profil_20210926.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__borrow_html.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__borrow_html__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__contactus_html.pdf",
@@ -262,6 +274,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__p2_ojk_direktori_27jul2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__team_html.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__team_html__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__wb_afpi_profil_20210926.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025__wb_afpi_profil_20210926__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025_pt_jayindo_fintek_pratama.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G025/G025_pt_jayindo_fintek_pratama__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G025_pse.pdf",
@@ -278,6 +292,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G025/G025__p2_ojk_direktori_20des2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G025/G025__p2_ojk_direktori_27jul2021.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G025/G025__p2_putusan_ma.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G025/G025__p2_wb_20191219_team_2019.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G025/G025__p2_wb_20191219_team_2019.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G025/G025__wb_afpi_profil_20210926.html"
  ]
 }
