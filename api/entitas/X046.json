@@ -83,6 +83,50 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_ch_profil__teks.pdf"
    ]
   },
+  "produk": {
+   "isi": "slogan beranda AdaKita 'Aman,Nyaman,Tanpa jaminan' (arsip Wayback 21 September 2019)",
+   "kutipan": "Aman,Nyaman,Tanpa jaminan",
+   "url": "https://web.archive.org/web/20190921113225/https://www.adakita.co.id/Home",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X046__p2_wb_20190921_beranda_home.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20190921_beranda_home.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20190921_beranda_home__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "beranda AdaKita menyatakan perusahaan memfasilitasi penyelesaian hak dan kewajiban antara peminjam dengan pemberi pinjaman (arsip Wayback 21 September 2019)",
+   "kutipan": "memfasilitasi penyelesaian hak dan kewajiban antara peminjam dengan pemberi pinjaman",
+   "url": "https://web.archive.org/web/20190921113225/https://www.adakita.co.id/Home",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X046__p2_wb_20190921_beranda_home.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20190921_beranda_home.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20190921_beranda_home__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "domisili kantor di Ruko Pinangsia Blok M, Lippo Karawaci, Tangerang, Banten (alamat di footer, arsip Wayback 21 September 2019); ini alamat kantor, bukan batas wilayah layanan",
+   "kutipan": "Ruko Pinangsia Blok M No.38-39 Lippo Karawaci ... Tangerang. Banten-Indonesia.15138",
+   "url": "https://web.archive.org/web/20190921113225/https://www.adakita.co.id/Home",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X046__p2_wb_20190921_beranda_home.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20190921_beranda_home.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20190921_beranda_home__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "beranda AdaKita mencantumkan 'Biaya Layanan Pinjaman' sebesar 0.8% per hari (arsip Wayback 21 September 2019); beranda tidak merinci pihak yang membayar",
+   "kutipan": "Biaya Layanan Pinjaman 0.8% Per Hari",
+   "url": "https://web.archive.org/web/20190921113225/https://www.adakita.co.id/Home",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X046__p2_wb_20190921_beranda_home.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20190921_beranda_home.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20190921_beranda_home__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Unikas Indonesia Pasifik, tanda terdaftar S-57/NB.213/2019 tanggal 2019-02-01",
    "kutipan": "PT Unikas Indonesia Pasifik \nS-57/NB.213/2019 \n1 Februari 2019 \nKonvensional",
@@ -129,10 +173,6 @@
  "masih_kosong": [
   "segmen",
   "calon_pelanggan_awal",
-  "produk",
-  "layanan",
-  "wilayah",
-  "pendapatan",
   "tenor_dan_plafon",
   "rencana_gagal_bayar",
   "rencana_data",
@@ -153,6 +193,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_newall_ojk_2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_newall_ojk_2__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_newall_ojk__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20190921_beranda_home.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20190921_beranda_home__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20191114_wb_home.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X046/X046__p2_wb_20191114_wb_home__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X046_pse.pdf",

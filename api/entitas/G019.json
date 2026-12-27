@@ -165,6 +165,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__faq__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Syarat dan ketentuan bsalam (arsip Wayback 12 November 2019) menyebut platform dioperasikan oleh PT Maslahat Indonesia Mandiri yang berdomisili di Jakarta Selatan. Ini domisili perusahaan, bukan batas wilayah layanan; halaman tidak menyebut wilayah layanan.",
+   "kutipan": "dioperasikan oleh PT Maslahat Indonesia Mandiri, sebuah perseroan terbatas yang didirikan dan tunduk berdasarkan hukum negara Kesatuan Republik Indonesia, berdomisili di Jakarta Selatan.",
+   "url": "https://web.archive.org/web/20191112070012/https://www.bsalam.id/terms",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G019__terms.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__terms.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G019/G019__terms__teks.pdf"
+   ]
+  },
   "tahun_berdiri": {
    "isi": "Hak cipta halaman 2018 (arsip 12 Nov 2019); tahun pendirian PT tidak disebut.",
    "kutipan": "Copyright PT Maslahat Indonesia Mandiri",
@@ -238,9 +249,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G019_pt_maslahat_indonesia_mandiri.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G019__contact_us.txt",

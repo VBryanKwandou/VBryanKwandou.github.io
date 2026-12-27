@@ -127,6 +127,39 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_ojk_terdaftar_feb2019__teks.pdf"
    ]
   },
+  "pendapatan": {
+   "isi": "Plaza Pinjaman membebankan biaya administrasi sebesar 2% dari nominal peminjaman, dengan nilai minimum Rp.20.000,00-, yang dibebankan saat proses pengembalian dana oleh peminjam (arsip Wayback 12 November 2019).",
+   "kutipan": "Plaza Pinjaman membebankan biaya administrasi sebesar 2% dari nominal peminjaman dengan nilai minimun sebesar Rp.20.000,00-. Dan akan di bebankan saat proses pengembalian dana dilakukan Borrower.",
+   "url": "https://web.archive.org/web/20191112204632/https://plazapinjaman.id/cara-kerja",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X029__p2_wb_20191112_cara_kerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_wb_20191112_cara_kerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_wb_20191112_cara_kerja__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Bunga per hari minimal 0.2% dan maksimal 0.5%; biaya administrasi 2% dari nominal peminjaman dengan nilai minimum Rp.20.000,00-; dan biaya keterlambatan 1% per hari bila peminjam terlambat membayar (arsip Wayback 12 November 2019).",
+   "kutipan": "Minimal bunga per hari ialah 0.2% dan maksimal 0.5%. ... Plaza Pinjaman membebankan biaya administrasi sebesar 2% dari nominal peminjaman dengan nilai minimun sebesar Rp.20.000,00-. ... Apabila Borrower mengalami keterlambatan dalam membayar pinjamannya, maka Plaza Pinjaman akan membebankan biaya keterlambatan sebesar 1% perharinya.",
+   "url": "https://web.archive.org/web/20191112204632/https://plazapinjaman.id/cara-kerja",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X029__p2_wb_20191112_cara_kerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_wb_20191112_cara_kerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_wb_20191112_cara_kerja__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Halaman tidak menyebut batas wilayah layanan. Yang tercantum hanya domisili kantor di Kota Jakarta Selatan, dan itu bukan batas wilayah layanan (arsip Wayback 12 November 2019).",
+   "kutipan": "Jl. RM. Harsono No.54, RT.2/RW.4, Ragunan, Ps. Minggu, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12550",
+   "url": "https://web.archive.org/web/20191112204632/https://plazapinjaman.id/cara-kerja",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X029__p2_wb_20191112_cara_kerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_wb_20191112_cara_kerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_wb_20191112_cara_kerja__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Nusantara Digital Techno, tanda terdaftar S-1073/NB.213/2018 tanggal 2018-12-07",
    "kutipan": "PT Nusantara Digital Techno \nS-1073/NB.213/2018 \n07 Desember 2018 \nKonvensional",
@@ -165,9 +198,6 @@
  },
  "masih_kosong": [
   "calon_pelanggan_awal",
-  "wilayah",
-  "pendapatan",
-  "biaya",
   "rencana_sdm"
  ],
  "berkas_terkait": [
@@ -184,6 +214,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_ojk_batal_lpmubti.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_ojk_batal_lpmubti__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_ojk_terdaftar_feb2019__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_wb_20191112_cara_kerja.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029__p2_wb_20191112_cara_kerja__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029_pt_nusantara_digital_techno.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X029/X029_pt_nusantara_digital_techno__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X029_pse.pdf",

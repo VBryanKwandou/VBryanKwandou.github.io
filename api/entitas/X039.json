@@ -148,6 +148,50 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_cnbc_45_cabut_2021__teks.pdf"
    ]
   },
+  "calon_pelanggan_awal": {
+   "isi": "Peminjam (UMKM) mengajukan pinjaman usaha lewat aplikasi Kredible pada ponsel android, mengisi data diri, dan melengkapi dokumen yang dibutuhkan (arsip Wayback 20 September 2020).",
+   "kutipan": "UMKM mengajukan pinjaman usaha melalui aplikasi Kredible pada ponsel android ... UMKM mengisi data diri serta melengkapi dokumen-dokumen yang dibutuhkan",
+   "url": "https://web.archive.org/web/20200920230733/https://www.kredible.co.id/cara-kerja/cara-kerja",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X039__p2_wb_20200920_cara_kerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_cara_kerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_cara_kerja__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Untuk peminjam, bunga yang kompetitif mulai dari 14% per tahun, dan biaya hanya muncul saat pinjaman berhasil didanai (arsip Wayback 20 September 2020).",
+   "kutipan": "Bunga yang kompetitif, mulai dari 14% p.a. ... Biaya hanya muncul saat pinjaman berhasil didanai.",
+   "url": "https://web.archive.org/web/20200920230733/https://www.kredible.co.id/cara-kerja/cara-kerja",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X039__p2_wb_20200920_cara_kerja.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_cara_kerja.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_cara_kerja__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Pinjaman modal usaha maksimal sampai dengan 25 juta, dengan tenor sesuai kebutuhan, mingguan atau bulanan (arsip Wayback 20 September 2020).",
+   "kutipan": "Kredible Mendukung Usaha Dengan Pinjaman Modal Usaha Maksimal Sampai Dengan 25 Juta ... Dan Tenor Sesuai Kebutuhan, Mingguan atau Bulanan",
+   "url": "https://web.archive.org/web/20200920234512/https://www.kredible.co.id/pinjaman",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X039__p2_wb_20200920_pinjaman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_pinjaman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_pinjaman__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman, dan halaman menyatakan tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko itu (arsip Wayback 20 September 2020).",
+   "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.",
+   "url": "https://web.archive.org/web/20200920234512/https://www.kredible.co.id/pinjaman",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X039__p2_wb_20200920_pinjaman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_pinjaman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_pinjaman__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Sinergi Mitra finansial, tanda terdaftar S-221/NB.213/2019 tanggal 2019-04-08",
    "kutipan": "PT Sinergi Mitra finansial \nS-221/NB.213/2019 \n8 April 2019 \nKonvensional",
@@ -178,12 +222,8 @@
   }
  },
  "masih_kosong": [
-  "calon_pelanggan_awal",
   "wilayah",
-  "pendapatan",
-  "biaya",
-  "tenor_dan_plafon",
-  "rencana_gagal_bayar"
+  "pendapatan"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X039_pt_sinergi_mitra_finansial.txt",
@@ -219,6 +259,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_cnbc_daftar_2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200806_hubungi_kami.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200806_hubungi_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_cara_kerja.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_cara_kerja__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_pinjaman.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__p2_wb_20200920_pinjaman__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__syarat_dan_ketentuan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__syarat_dan_ketentuan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X039/X039__tentang_kami_blog_140_investasi_di_jaman_now.pdf",

@@ -187,6 +187,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__p2_riwayat_newall__teks.pdf"
    ]
   },
+  "pendapatan": {
+   "isi": "Menurut syarat dan ketentuan (arsip Wayback 20 Oktober 2019), pengguna dana mengajukan Perjanjian Wakalah bil Ujrah, dan setuju membayar pengaturan fasilitas pembiayaan serta biaya lain-lain kepada Syarfi dan/atau pihak terkait untuk pengaturan dan administrasi pembiayaan. Besaran biaya tidak disebut.",
+   "kutipan": "Pengguna Dana harus mengajukan aplikasi Perjanjian Wakalah bil Ujrah ... Pengguna Dana memahami, dan setuju untuk mematuhi untuk membayar setiap pengaturan fasilitas Pembiayaan, biaya lain-lain kepada Syarfi dan/ atau pihak terkait lainnya dalam melakukan pengaturan dan administratif fasilitas Pembiayaan dan Perjanjian terkait.",
+   "url": "https://web.archive.org/web/20191020034222/http://www.syarfi.id:80/p2p/SK.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X043__p2_wb_20191020_p2p_sk.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__p2_wb_20191020_p2p_sk.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__p2_wb_20191020_p2p_sk__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Syarfi Teknologi Finansial, tanda terdaftar S-289/NB.213/2019 tanggal 2019-04-30",
    "kutipan": "PT Syarfi Teknologi Finansial \nS-289/NB.213/2019 \n30 April 2019 \nSyariah",
@@ -223,9 +234,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X043_pt_syarfi_teknologi_finansial.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X043__p2_companyhouse.txt",
@@ -247,6 +256,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__p2_riwayat_newall__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__p2_wb_20191020_investor_2019.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__p2_wb_20191020_investor_2019__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__p2_wb_20191020_p2p_sk.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__p2_wb_20191020_p2p_sk__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__tentang.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__tentang__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X043/X043__tim.pdf",

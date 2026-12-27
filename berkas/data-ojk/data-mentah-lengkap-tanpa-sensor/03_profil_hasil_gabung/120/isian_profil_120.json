@@ -32430,6 +32430,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum__teks.pdf"
     },
+    "wilayah": {
+     "isi": "Halaman FAQ Batumbu (arsip Wayback 10 Agustus 2020) hanya mencantumkan alamat kantor PT Berdayakan Usaha Indonesia di Sopo Del Office, Tower A 20th Floor, Jl. Mega Kuningan Barat III, Jakarta Selatan. Ini domisili kantor, bukan batas wilayah layanan; halaman tidak menyebut wilayah layanan.",
+     "kutipan": "PT Berdayakan Usaha Indonesia Sopo Del Office – Tower A 20th Floor Jl. Mega Kuningan Barat III Jakarta Selatan 12950",
+     "url": "https://web.archive.org/web/20200810061703/https://batumbu.id/faq-items/apa-syarat-pengajuan-pembiayaan-di-batumbu/",
+     "berkas": "sumber_halaman/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+     "sha256_txt": "41957960cc3869abe3f7af025f550e6bf9427e09730a240058cf9f09d177b74a",
+     "bukti_pdf": "bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum__teks.pdf"
+    },
     "alamat_kantor": {
      "isi": "Bursa Efek Indonesia, Tower 1, Lantai 8, Ruangan 803, Jl. Jendral Sudirman Kav. 52-53 Lot. 2, Jakarta Selatan; Senin-Jumat 08.30-17.30 WIB.",
      "kutipan": "Bursa Efek Indonesia, Tower 1, Lantai 8, Ruangan 803",
@@ -32524,53 +32538,9 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "wilayah"
-   ],
-   "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
-     "daftar_berkas": [
-      "S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
-      "S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt",
-      "S080__id_produk_kami_pembiayaan_supplier.txt",
-      "S080__p2_live_tentang_kami.txt",
-      "S080__p2_lk_audit_dec21.txt",
-      "S080__p2_produk_modal_kerja.txt",
-      "S080__r3_dok_lk_1.txt",
-      "S080__r3_dok_lk_2.txt",
-      "S080__r3_dok_lk_3.txt",
-      "S080__r3_dok_riplay_4.txt",
-      "S080__r3_dok_riplay_5.txt",
-      "S080__r3_dok_riplay_5_ocr.txt",
-      "S080__wb_afpi_anggota_json_20261011.txt",
-      "S080_pt_berdayakan_usaha_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "CDX html batumbu.id (2017-2026)",
-      "S080__faq_items_* (FAQ: TKB90 = 100%, tanpa wilayah atau data)",
-      "S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt (tidak ada informasi wilayah)",
-      "S080__id_produk_kami_pembiayaan_supplier.txt (hanya alamat kantor Jakarta Selatan, bukan wilayah layanan)",
-      "S080__p2_live_tentang_kami.txt (profil: visi UMKM, tanpa wilayah layanan)",
-      "S080__p2_live_tentang_kami.txt (tidak ada informasi wilayah layanan)",
-      "S080__p2_live_tentang_kami.txt, S080__p2_produk_modal_kerja.txt, S080__id_produk_kami_pembiayaan_supplier.txt (tidak ada batas wilayah layanan, hanya alamat kantor di Gedung Bursa Efek Indonesia dan jam operasional)",
-      "S080__r3_dok_lk_2.txt (laporan keuangan 2021 ringkas, tanpa isian ini)",
-      "S080__r3_dok_riplay_4.txt dan S080__r3_dok_riplay_5.txt (RIPLAY: grep kata wilayah dan data pribadi tidak menemukan isian ini)",
-      "S080__r3_dok_riplay_5_ocr.txt (RIPLAY 16 Juni 2025, tidak ada kata wilayah atau domisili)",
-      "S080__r3_hal_1.txt",
-      "S080__r3_hal_1.txt (lokasi data center di Indonesia, bukan wilayah layanan)",
-      "S080__r3_hal_2.txt",
-      "S080__r3_hal_5.txt",
-      "arsip.py daftar batumbu.id: 19 tangkapan, tanpa halaman wilayah atau data",
-      "berkas diperiksa: S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt, S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt, S080__id_produk_kami_pembiayaan_supplier.txt, S080__p2_live_tentang_kami.txt, S080__p2_produk_modal_kerja.txt, S080__r3_dok_lk_1.txt, S080__r3_dok_lk_2.txt, S080__r3_dok_lk_3.txt, S080__r3_dok_riplay_4.txt, S080__r3_dok_riplay_5.txt, S080__r3_dok_riplay_5_ocr.txt, S080_pt_berdayakan_usaha_indonesia.txt",
-      "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini",
-      "grep seluruh Indonesia/jangkauan di S080 (hanya 'jangkauan bisnis' pada produk pemasok)",
-      "periksa.py grep S080 \"wilayah|seluruh Indonesia|provinsi|kota\": tidak ada kutipan yang memenuhi isi"
-     ]
-    }
-   },
-   "catatan": "9_10: Tab P9_10 membuka https://www.batumbu.id/tentang-kami: 404 page not found (penelusuran web). Beranda batumbu.id tidak dikutip untuk isian ini. | 4_15: Halaman Tentang Kami dipakai untuk direksi. Wilayah dan rencana data belum ditemukan. | 3_3: Laporan keuangan 2022 diambil dari arsip PDF audited FS yang tersimpan sebagai teks ringkas. Laporan 2021 (S080__r3_dok_lk_2.txt) juga tersedia dengan opini wajar tanpa pengecualian dan pendapatan 21.377 (jutaan rupiah); tidak dipakai sebagai isian utama. | 2_10: Halaman Tentang Kami dan produk diambil langsung pada 19 Des 2026 atau dari arsip Wayback. Berkas sumber lama dari fakta_belum_cocok (S080__r3_hal_1/2/4/5.txt, S080__r3_lk_1.txt) tidak ada di disk, sehingga kutipan lama tidak bisa dicek ulang. Isi lama yang sudah dicocokkan ulang: calon pelanggan, layanan, bunga, pemegang saham, pengurus, kontak. Yang tidak ditemukan sumber barunya dan tidak diisi: rencana ISO 27001 (rencana_data), angka laporan keuangan 2022 (pendapatan, beban, laba, ekuitas), dan riplay resmi (tidak terunduh). Keterangan bunga berasal dari FAQ arsip 2020 dan mungkin tidak berlaku lagi. | : Sumber: FAQ dan halaman produk pembiayaan supplier Batumbu (arsip 2020 dan 2026). Tambahan Wayback tidak diambil karena sumber sudah cukup. Halaman depan entitas (2023) hanya berjudul. Biaya perusahaan, saluran, dan SDM tidak tercantum; masih_kosong. | 14_4: Tidak ada dokumen resmi yang memuat isian yang masih kosong; sumber yang tersedia diperiksa, tidak ada yang dapat dikutip. | 15_4: Kebijakan privasi Batumbu tidak tersimpan di sumber_halaman; rencana_data diambil dari FAQ arsip 2020. | 1_pulih: R4_1: Ringkasan laporan keuangan 2021/2022 hanya memuat ekuitas total, tanpa rincian modal disetor. Sumber arsip, bukan data 2026. | R3_1: Laporan keuangan audit 2022 (S080__r3_lk_1.txt) dalam jutaan rupiah: pendapatan 58.418; beban operasional 36.084; beban umum dan administrasi 11.625. Laporan audit 2021 (S080__r3_lk_2.txt) juga tersimpan."
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
+   "catatan": "9_10: Tab P9_10 membuka https://www.batumbu.id/tentang-kami: 404 page not found (penelusuran web). Beranda batumbu.id tidak dikutip untuk isian ini. | 4_15: Halaman Tentang Kami dipakai untuk direksi. Wilayah dan rencana data belum ditemukan. | 3_3: Laporan keuangan 2022 diambil dari arsip PDF audited FS yang tersimpan sebagai teks ringkas. Laporan 2021 (S080__r3_dok_lk_2.txt) juga tersedia dengan opini wajar tanpa pengecualian dan pendapatan 21.377 (jutaan rupiah); tidak dipakai sebagai isian utama. | 2_10: Halaman Tentang Kami dan produk diambil langsung pada 19 Des 2026 atau dari arsip Wayback. Berkas sumber lama dari fakta_belum_cocok (S080__r3_hal_1/2/4/5.txt, S080__r3_lk_1.txt) tidak ada di disk, sehingga kutipan lama tidak bisa dicek ulang. Isi lama yang sudah dicocokkan ulang: calon pelanggan, layanan, bunga, pemegang saham, pengurus, kontak. Yang tidak ditemukan sumber barunya dan tidak diisi: rencana ISO 27001 (rencana_data), angka laporan keuangan 2022 (pendapatan, beban, laba, ekuitas), dan riplay resmi (tidak terunduh). Keterangan bunga berasal dari FAQ arsip 2020 dan mungkin tidak berlaku lagi. | : Sumber: FAQ dan halaman produk pembiayaan supplier Batumbu (arsip 2020 dan 2026). Tambahan Wayback tidak diambil karena sumber sudah cukup. Halaman depan entitas (2023) hanya berjudul. Biaya perusahaan, saluran, dan SDM tidak tercantum; masih_kosong. | 14_4: Tidak ada dokumen resmi yang memuat isian yang masih kosong; sumber yang tersedia diperiksa, tidak ada yang dapat dikutip. | 15_4: Kebijakan privasi Batumbu tidak tersimpan di sumber_halaman; rencana_data diambil dari FAQ arsip 2020. | 17_k: Koordinator putaran 17: isian dari berkas sumber yang sudah tersimpan. | 1_pulih: R4_1: Ringkasan laporan keuangan 2021/2022 hanya memuat ekuitas total, tanpa rincian modal disetor. Sumber arsip, bukan data 2026. | R3_1: Laporan keuangan audit 2022 (S080__r3_lk_1.txt) dalam jutaan rupiah: pendapatan 58.418; beban operasional 36.084; beban umum dan administrasi 11.625. Laporan audit 2021 (S080__r3_lk_2.txt) juga tersimpan."
   },
   {
    "kode": "S081",
@@ -41152,6 +41122,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G012/G012__menu_page_kebijakan_privasi.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G012/G012__menu_page_kebijakan_privasi__teks.pdf"
     },
+    "wilayah": {
+     "isi": "FAQ Modal Antara (arsip Wayback 19 Juli 2019) menyebut siapapun dapat mengajukan pinjaman, dan pemodal adalah pribadi berstatus WNI atau yang mewakili institusi berbadan hukum Indonesia. Halaman tidak menyebut batas wilayah layanan; yang ada hanya syarat kewarganegaraan pemodal.",
+     "kutipan": "Siapa yang bisa mendapatkan pinjaman? Siapapun dapat mengajukan pinjaman di Modal Antara. ... Pribadi yang berstatus WNI untuk dirinya sendiri atau mewakili institusi yang berbadan hukum Indonesia dapat menjadi Pemodal.",
+     "url": "https://web.archive.org/web/20190719125827/https://modalantara.id/menu/page/faq",
+     "berkas": "sumber_halaman/G012__menu_page_faq.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G012__menu_page_faq.txt",
+     "sha256_txt": "b6558d38be738dd35b213cb785ca6956fb9499dc74bbe0bd0cdf41d87cc211e1",
+     "bukti_pdf": "bukti_pdf/G012/G012__menu_page_faq.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G012/G012__menu_page_faq.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G012/G012__menu_page_faq__teks.pdf"
+    },
     "alamat_kantor": {
      "isi": "Alamat kantor: Darmawangsa Square Lt.3 Unit 356, Jl. Darmawangsa VI, Kebayoran Baru, Jakarta 12160 (arsip situs 2019).",
      "kutipan": "Darmawangsa Square Lt.3 Unit 356",
@@ -41292,45 +41276,9 @@
      "asal": "halaman/pengumuman resmi ojk.go.id (cetak halaman ojk.go.id langsung)"
     }
    },
-   "masih_kosong": [
-    "wilayah"
-   ],
-   "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
-     "daftar_berkas": [
-      "G012__live_01.txt",
-      "G012__menu_page_about.txt",
-      "G012__menu_page_faq.txt",
-      "G012__menu_page_general_terms_condition.txt",
-      "G012__menu_page_kebijakan_privasi.txt",
-      "G012__menu_page_privacy_policy.txt",
-      "G012__p2_newall_dir.txt",
-      "G012__p2_r2_faq.txt",
-      "G012__p2_wb_20190719_career_2019.txt",
-      "G012__p2_wb_20200812_terms_2020.txt",
-      "G012_pt_anantara_digital_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G012__live_01.txt",
-      "G012__menu_page_about.txt",
-      "G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__menu_page_kebijakan_privasi.txt, G012__menu_page_privacy_policy.txt",
-      "G012__menu_page_faq.txt",
-      "G012__menu_page_general_terms_condition.txt",
-      "G012__menu_page_kebijakan_privasi.txt",
-      "G012__menu_page_privacy_policy.txt",
-      "G012__p2_newall_dir.txt",
-      "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
-      "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-      "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
-      "periksa.py grep G012 'wilayah|Wilayah|seluruh Indonesia|provinsi|Provinsi|jangkauan|Jabodetabek' (3 baris, hanya definisi hukum 'wilayah, kotamadya, kabupaten' di G012__menu_page_about.txt, bukan wilayah layanan)",
-      "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian",
-      "tidak ada informasi yang relevan pada berkas di atas"
-     ]
-    }
-   },
-   "catatan": "10_8: Entitas gagal. Berkas G012 berupa halaman S&K dan kebijakan privasi arsip 2019-2020. | 4_12: Arsip about (Wayback 2019) memuat nama direksi dan komisaris. Wilayah tidak ada di berkas. Pencarian putusan pailit tidak menghasilkan apa pun. | 3_7: Entitas gagal. Sumber yang tersimpan hanya halaman menu Wayback 2019-2020 (tentang, FAQ, syarat, privasi), satu laman live, dan satu halaman pihak ketiga Newall (G012__p2_newall_dir.txt, tidak dikutip karena berisi daftar direktori pihak ketiga); tidak ada laporan keuangan atau RIPLAY perusahaan ini. Isian biaya hanya berupa kewajiban membayar biaya lain-lain tanpa nilai. | 2_6: Situs modalantara.id tidak aktif; sumber berasal dari arsip Wayback 2019-2020 dan direktori pihak ketiga. Wilayah layanan dan biaya tidak ditemukan; alamat kantor di Jakarta Selatan tidak dipakai sebagai wilayah. | : Daftar halaman pada arsip 2019 hingga 2020. Biaya yang dibebankan ke peminjam (denda, biaya penagihan) hanya tercantum sebagai kewajiban peminjam, dan biaya perusahaan tidak tercantum. | 1_pulih: R4_4: Situs live www.modalantara.id (7 Des 2026) error Cloudflare 522, tidak ada isi. Arsip 2019-2020 memuat profil. Wilayah layanan, beban usaha, dan modal disetor tidak ditemukan; tidak ada laporan keuangan di berkas. | R3_2: Entitas gagal (label lama). Direksi dan komisaris ada di sumber, tetapi rencana_sdm tidak termasuk isian kosong."
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
+   "catatan": "10_8: Entitas gagal. Berkas G012 berupa halaman S&K dan kebijakan privasi arsip 2019-2020. | 4_12: Arsip about (Wayback 2019) memuat nama direksi dan komisaris. Wilayah tidak ada di berkas. Pencarian putusan pailit tidak menghasilkan apa pun. | 3_7: Entitas gagal. Sumber yang tersimpan hanya halaman menu Wayback 2019-2020 (tentang, FAQ, syarat, privasi), satu laman live, dan satu halaman pihak ketiga Newall (G012__p2_newall_dir.txt, tidak dikutip karena berisi daftar direktori pihak ketiga); tidak ada laporan keuangan atau RIPLAY perusahaan ini. Isian biaya hanya berupa kewajiban membayar biaya lain-lain tanpa nilai. | 2_6: Situs modalantara.id tidak aktif; sumber berasal dari arsip Wayback 2019-2020 dan direktori pihak ketiga. Wilayah layanan dan biaya tidak ditemukan; alamat kantor di Jakarta Selatan tidak dipakai sebagai wilayah. | : Daftar halaman pada arsip 2019 hingga 2020. Biaya yang dibebankan ke peminjam (denda, biaya penagihan) hanya tercantum sebagai kewajiban peminjam, dan biaya perusahaan tidak tercantum. | 17_k: Koordinator putaran 17: isian dari berkas sumber yang sudah tersimpan. | 1_pulih: R4_4: Situs live www.modalantara.id (7 Des 2026) error Cloudflare 522, tidak ada isi. Arsip 2019-2020 memuat profil. Wilayah layanan, beban usaha, dan modal disetor tidak ditemukan; tidak ada laporan keuangan di berkas. | R3_2: Entitas gagal (label lama). Direksi dan komisaris ada di sumber, tetapi rencana_sdm tidak termasuk isian kosong."
   },
   {
    "kode": "G013",
@@ -42948,6 +42896,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G017/G017__team_html.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G017/G017__team_html__teks.pdf"
     },
+    "wilayah": {
+     "isi": "Syarat peminjam menurut FAQ PinjamKAN (arsip Wayback 14 Agustus 2020): Warga Negara Indonesia, berusia minimal 17 tahun, dan memiliki KTP yang masih berlaku. Ini syarat kewarganegaraan, bukan batas wilayah layanan; halaman tidak menyebut kota atau provinsi layanan.",
+     "kutipan": "Apa syarat untuk mengajukan pinjaman di PinjamKAN? Lihat Warga Negara Indonesia, Berusia minimal 17 tahun, Memiliki KTP yang masih berlaku",
+     "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+     "berkas": "sumber_halaman/G017__faq.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G017__faq.txt",
+     "sha256_txt": "a2585b076075669519a61fbe4cb30495a761f2825e24ee046930233906af41ad",
+     "bukti_pdf": "bukti_pdf/G017/G017__faq.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G017/G017__faq.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G017/G017__faq__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Gerakan Digital Akselerasi Indonesia, tanda terdaftar S -726/NB.213/2019 tanggal 2019-12-20",
      "kutipan": "PT Gerakan Digital Akselerasi Indonesia \nS -726/NB.213/2019 \n20 Desember 2019 \nKonvensional",
@@ -42991,49 +42953,9 @@
     }
    },
    "masih_kosong": [
-    "wilayah",
     "rencana_sdm"
    ],
    "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 19,
-     "daftar_berkas": [
-      "G017__contact_html.txt",
-      "G017__faq.txt",
-      "G017__lender.txt",
-      "G017__manual_pt_gerakan_digital_akselerasi_indonesia__16.txt",
-      "G017__p2_ojk_30mar2021.txt",
-      "G017__p2_wb_20191208_team.txt",
-      "G017__p2_wb_20191209_borrower.txt",
-      "G017__p2_wb_20200216_lender.txt",
-      "G017__p2_wb_20200814_hubungi_kami.txt",
-      "G017__p2_wb_20200814_tanah.txt",
-      "G017__p2_wb_20200814_tentang_kami.txt",
-      "G017__p2_wb_20200926_pengajuan.txt",
-      "G017__p2_wb_20201027_calculator_ao.txt",
-      "G017__p2_wb_20201125_index.txt",
-      "G017__p2_wb_20201126_pendanaan_2020.txt",
-      "G017__pendanaan.txt",
-      "G017__team_html.txt",
-      "G017__tentang_kami.txt",
-      "G017_pt_gerakan_digital_akselerasi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G017__contact_html.txt",
-      "G017__faq.txt",
-      "G017__faq.txt (syarat WNI dan KTP, tanpa wilayah layanan)",
-      "G017__faq.txt, G017__tentang_kami.txt, G017__pendanaan.txt, G017__lender.txt, G017__team_html.txt, G017__contact_html.txt (tidak ada cakupan wilayah; hanya alamat kantor Jakarta Selatan)",
-      "G017__lender.txt",
-      "G017__p2_ojk_30mar2021.txt",
-      "G017__pendanaan.txt",
-      "G017__team_html.txt",
-      "G017__tentang_kami.txt",
-      "grep 'wilayah|kota|provinsi|seluruh' di seluruh berkas G017: tidak ada cakupan wilayah",
-      "periksa grep G017 wilayah|provinsi|seluruh Indonesia (0 hasil)",
-      "tidak ada informasi yang relevan pada berkas di atas"
-     ]
-    },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
      "berkas_arsip_diperiksa": 19,
@@ -43073,7 +42995,7 @@
      ]
     }
    },
-   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_14: Testimoni pendanaan di G017__pendanaan.txt tidak dipakai sebagai fakta. Berkas G017__p2_ojk_30mar2021.txt adalah halaman OJK umum, tidak memuat data PT ini. | 3_2: Entitas gagal (kode G). Situs pinjamkan.co.id hanya tersedia sebagai arsip Wayback 2019 sampai 2020. Angka TKB 90 : 100% dan total pinjaman adalah klaim situs arsip, belum diverifikasi. Riwayat pembatalan tanda terdaftar sudah ada di daftar. Sumber bermasalah: situs mati dan tidak ada laporan keuangan. | 2_6: Situs pinjamkan.co.id tidak aktif; sumber yang dipakai arsip Wayback 2019-2020 dan halaman OJK direktori fintech per 30 Maret 2021. Nama direksi dan komisaris serta wilayah layanan tidak ditemukan di arsip. Testimoni dan kutipan pendanaan tidak dipakai sebagai fakta. | : Halaman tim pada arsip hanya memuat label Tim dan Partner tanpa nama. Biaya admin Rp 35.000 dan penalti Rp 50.000 ada di FAQ tetapi tidak dimasukkan ke biaya perusahaan. Plafon tidak tercantum dalam kutipan."
+   "catatan": "8_10: Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini. | 4_14: Testimoni pendanaan di G017__pendanaan.txt tidak dipakai sebagai fakta. Berkas G017__p2_ojk_30mar2021.txt adalah halaman OJK umum, tidak memuat data PT ini. | 3_2: Entitas gagal (kode G). Situs pinjamkan.co.id hanya tersedia sebagai arsip Wayback 2019 sampai 2020. Angka TKB 90 : 100% dan total pinjaman adalah klaim situs arsip, belum diverifikasi. Riwayat pembatalan tanda terdaftar sudah ada di daftar. Sumber bermasalah: situs mati dan tidak ada laporan keuangan. | 2_6: Situs pinjamkan.co.id tidak aktif; sumber yang dipakai arsip Wayback 2019-2020 dan halaman OJK direktori fintech per 30 Maret 2021. Nama direksi dan komisaris serta wilayah layanan tidak ditemukan di arsip. Testimoni dan kutipan pendanaan tidak dipakai sebagai fakta. | : Halaman tim pada arsip hanya memuat label Tim dan Partner tanpa nama. Biaya admin Rp 35.000 dan penalti Rp 50.000 ada di FAQ tetapi tidak dimasukkan ke biaya perusahaan. Plafon tidak tercantum dalam kutipan. | 17_k: Koordinator putaran 17: isian dari berkas sumber yang sudah tersimpan."
   },
   {
    "kode": "G018",
@@ -43622,6 +43544,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G019/G019__faq.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G019/G019__faq__teks.pdf"
     },
+    "wilayah": {
+     "isi": "Syarat dan ketentuan bsalam (arsip Wayback 12 November 2019) menyebut platform dioperasikan oleh PT Maslahat Indonesia Mandiri yang berdomisili di Jakarta Selatan. Ini domisili perusahaan, bukan batas wilayah layanan; halaman tidak menyebut wilayah layanan.",
+     "kutipan": "dioperasikan oleh PT Maslahat Indonesia Mandiri, sebuah perseroan terbatas yang didirikan dan tunduk berdasarkan hukum negara Kesatuan Republik Indonesia, berdomisili di Jakarta Selatan.",
+     "url": "https://web.archive.org/web/20191112070012/https://www.bsalam.id/terms",
+     "berkas": "sumber_halaman/G019__terms.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G019__terms.txt",
+     "sha256_txt": "acde6875bebbf335349ea37810ca062e3e250db271ee4768638583d060611cb6",
+     "bukti_pdf": "bukti_pdf/G019/G019__terms.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G019/G019__terms.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G019/G019__terms__teks.pdf"
+    },
     "tahun_berdiri": {
      "isi": "Hak cipta halaman 2018 (arsip 12 Nov 2019); tahun pendirian PT tidak disebut.",
      "kutipan": "Copyright PT Maslahat Indonesia Mandiri",
@@ -43720,33 +43656,9 @@
      "asal": "halaman/pengumuman resmi ojk.go.id (cetak halaman ojk.go.id langsung)"
     }
    },
-   "masih_kosong": [
-    "wilayah"
-   ],
-   "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 7,
-     "daftar_berkas": [
-      "G019__contact_us.txt",
-      "G019__faq.txt",
-      "G019__how_it_works.txt",
-      "G019__p2_wb_20191112_wb_about_us.txt",
-      "G019__privacy_policy.txt",
-      "G019__terms.txt",
-      "G019_pt_maslahat_indonesia_mandiri.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan",
-      "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
-      "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
-      "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
-      "grep kata kunci 'wilayah|seluruh Indonesia|Jabodetabek|kota' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
-      "periksa.py grep G019 'wilayah|seluruh Indonesia|jangkauan|provinsi|Jabodetabek' pada 6 berkas sumber entitas: tidak ada baris yang memuat wilayah"
-     ]
-    }
-   },
-   "catatan": "10_1: Entitas gagal (tanda terdaftar S-441/NB.213/2019, hilang dari Direktori OJK 2021). Seluruh berkas sumber adalah arsip Wayback 2019. Tidak ada isian yang bisa dikutip dari berkas yang tersimpan. | 4_9: FAQ arsip 12 November 2019 dipakai untuk biaya. Berita Republika (media) menyebut pembatalan PT Maslahat Indonesia Mandiri oleh OJK, namun tidak dipakai karena media. Pencarian putusan (cari.py) tidak menemukan putusan pengadilan. | 3_8: Riwayat hanya berasal dari rekap Direktori OJK yang disiapkan pemberi tugas (berkas G019_pt, url arsip situs). PDF Direktori tidak tersimpan sebagai berkas terpisah. Angka Nilai Pembiayaan Tersalurkan pada arsip beranda (Rp. 6 Miliar dan 635) tidak punya urutan label yang pasti, sehingga tidak dikutip. | : Sumber dari daftar produk dan FAQ arsip 2020 hingga 2021. Pendana minimal Rp 3.000.000 dengan kelipatan Rp 500.000 tercantum di FAQ tetapi bukan isian plafon peminjam, sehingga tidak dimasukkan."
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
+   "catatan": "10_1: Entitas gagal (tanda terdaftar S-441/NB.213/2019, hilang dari Direktori OJK 2021). Seluruh berkas sumber adalah arsip Wayback 2019. Tidak ada isian yang bisa dikutip dari berkas yang tersimpan. | 4_9: FAQ arsip 12 November 2019 dipakai untuk biaya. Berita Republika (media) menyebut pembatalan PT Maslahat Indonesia Mandiri oleh OJK, namun tidak dipakai karena media. Pencarian putusan (cari.py) tidak menemukan putusan pengadilan. | 3_8: Riwayat hanya berasal dari rekap Direktori OJK yang disiapkan pemberi tugas (berkas G019_pt, url arsip situs). PDF Direktori tidak tersimpan sebagai berkas terpisah. Angka Nilai Pembiayaan Tersalurkan pada arsip beranda (Rp. 6 Miliar dan 635) tidak punya urutan label yang pasti, sehingga tidak dikutip. | : Sumber dari daftar produk dan FAQ arsip 2020 hingga 2021. Pendana minimal Rp 3.000.000 dengan kelipatan Rp 500.000 tercantum di FAQ tetapi bukan isian plafon peminjam, sehingga tidak dimasukkan. | 17_k: Koordinator putaran 17: isian dari berkas sumber yang sudah tersimpan."
   },
   {
    "kode": "G020",
@@ -46039,6 +45951,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G026/G026__tambahan_1.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G026/G026__tambahan_1__teks.pdf"
     },
+    "wilayah": {
+     "isi": "Beranda Pinjamindo (arsip Wayback 14 Agustus 2020) hanya mencantumkan alamat kantor di Ruko Alicante Blok C Nomor 08, Paramount, Gading Serpong, Tangerang, Banten. Ini domisili kantor, bukan batas wilayah layanan.",
+     "kutipan": "address : Ruko Alicante Blok C Nomor 08, Paramount, Gading Serpong,Tangerang, Banten, 15143",
+     "url": "https://web.archive.org/web/20200814001828/https://www.pinjamindo.co.id/",
+     "berkas": "sumber_halaman/G026__p2_wb_20200814_wb_20200814_beranda.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G026__p2_wb_20200814_wb_20200814_beranda.txt",
+     "sha256_txt": "f75dffad9ca360d3d1a2e6fcf508451d209fd5153f55eb2ccbcfd372583b628e",
+     "bukti_pdf": "bukti_pdf/G026/G026__p2_wb_20200814_wb_20200814_beranda.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G026/G026__p2_wb_20200814_wb_20200814_beranda.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G026/G026__p2_wb_20200814_wb_20200814_beranda__teks.pdf"
+    },
     "alamat_kantor": {
      "isi": "Ruko Alicante Blok C Nomor 08, Paramount, Gading Serpong, Tangerang, Banten 15143 (versi lain di kebijakan privasi: Ruko Alicante Boulevard Blok C No. 8, Gading Serpong, Tangerang 15810).",
      "kutipan": "address: Ruko Alicante Blok C Nomor 08, Paramount, Gading Serpong,Tangerang, Banten, 15143",
@@ -46134,36 +46060,10 @@
     }
    },
    "masih_kosong": [
-    "wilayah",
     "rencana_gagal_bayar",
     "rencana_sdm"
    ],
    "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "G026__appstore_1576288375.txt",
-      "G026__p2_newall.txt",
-      "G026__p2_wb_20200814_wb_20200814_beranda.txt",
-      "G026__p2_wb_20220626_wb_20220626_privasi_ios.txt",
-      "G026__tambahan_1.txt",
-      "G026_pt_serba_digital_teknologi.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G026__r3_hal_1.txt",
-      "G026__r3_hal_2.txt",
-      "G026__tambahan_1.txt",
-      "G026__tambahan_1.txt (alamat Tangerang, bukan cakupan wilayah layanan)",
-      "G026_pt_serba_digital_teknologi.txt",
-      "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk wilayah)",
-      "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini",
-      "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
-      "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
-      "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
-     ]
-    },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
      "berkas_arsip_diperiksa": 6,
@@ -46215,7 +46115,7 @@
      ]
     }
    },
-   "catatan": "4_4: Situs pinjamindo.co.id tidak lagi tersedia di sesi ini. Hanya arsip beranda 2020 yang tersimpan sebagai sumber; isian lain tidak ditemukan dalam berkas yang ada. Newall (G026__p2_newall.txt) hanya memuat data OJK (S-734/NB.213/2019) yang sudah tercatat. Putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan); cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan); cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi). | 3_9: Situs pinjamindo.co.id: url di isian 'situs' tertulis 'https//' (tanpa titik dua) dan arsip_situs di pemberi tugas (web.archive.org/web/20230606000231/http://www.https/) rusak, sehingga tidak dipakai. Arsip 2020 (G026__tambahan_1.txt) memuat angka 'RP.0' sebagai placeholder dashboard, tidak dipakai sebagai data. Tanggal daftar OJK berasal dari sumber pihak ketiga (Newall), bukan dokumen OJK langsung. | 2_7: Penelusuran: satu pencarian web (cari.py) dan satu unduhan newall (direktori pihak ketiga, bukan OJK). Halaman OJK pengumuman pencabutan belum diunduh. Berkas lama r3_hal_2 tidak ada di sumber_halaman. Sumber riwayat yang ada hanya direktori pihak ketiga; alasan berhenti belum diketahui. Situs pinjamindo.co.id tidak diarsipkan di berkas lain. | : Nama PT tidak tercantum di arsip; kecocokan lewat nama aplikasi pinjamindo dan domain pinjamindo.co.id (beranda 2020, tambahan). Arsip beranda 2023 dari dataset hanya halaman parkir domain dan diabaikan. Tenor, plafon, biaya, dan SDM tidak ada di sumber. | 1_pulih: R4_10: Entitas gagal (tanda terdaftar berakhir 2021). Kebijakan privasi di G026__r3_hal_1.txt memakai templat berbahasa Inggris yang menyebut hukum Filipina (Republic Act 10173), jadi tidak dipakai sebagai bukti rencana data entitas ini. Angka penyaluran di arsip halaman depan semuanya RP.0 (kolom belum terisi). Produk diisi dari label menu saja, rincian tidak ada."
+   "catatan": "4_4: Situs pinjamindo.co.id tidak lagi tersedia di sesi ini. Hanya arsip beranda 2020 yang tersimpan sebagai sumber; isian lain tidak ditemukan dalam berkas yang ada. Newall (G026__p2_newall.txt) hanya memuat data OJK (S-734/NB.213/2019) yang sudah tercatat. Putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan); cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan); cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi). | 3_9: Situs pinjamindo.co.id: url di isian 'situs' tertulis 'https//' (tanpa titik dua) dan arsip_situs di pemberi tugas (web.archive.org/web/20230606000231/http://www.https/) rusak, sehingga tidak dipakai. Arsip 2020 (G026__tambahan_1.txt) memuat angka 'RP.0' sebagai placeholder dashboard, tidak dipakai sebagai data. Tanggal daftar OJK berasal dari sumber pihak ketiga (Newall), bukan dokumen OJK langsung. | 2_7: Penelusuran: satu pencarian web (cari.py) dan satu unduhan newall (direktori pihak ketiga, bukan OJK). Halaman OJK pengumuman pencabutan belum diunduh. Berkas lama r3_hal_2 tidak ada di sumber_halaman. Sumber riwayat yang ada hanya direktori pihak ketiga; alasan berhenti belum diketahui. Situs pinjamindo.co.id tidak diarsipkan di berkas lain. | : Nama PT tidak tercantum di arsip; kecocokan lewat nama aplikasi pinjamindo dan domain pinjamindo.co.id (beranda 2020, tambahan). Arsip beranda 2023 dari dataset hanya halaman parkir domain dan diabaikan. Tenor, plafon, biaya, dan SDM tidak ada di sumber. | 17_k: Koordinator putaran 17: isian dari berkas sumber yang sudah tersimpan. | 1_pulih: R4_10: Entitas gagal (tanda terdaftar berakhir 2021). Kebijakan privasi di G026__r3_hal_1.txt memakai templat berbahasa Inggris yang menyebut hukum Filipina (Republic Act 10173), jadi tidak dipakai sebagai bukti rencana data entitas ini. Angka penyaluran di arsip halaman depan semuanya RP.0 (kolom belum terisi). Produk diisi dari label menu saja, rincian tidak ada."
   },
   {
    "kode": "G027",
@@ -47063,6 +46963,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G029/G029__p2_bareksa_ojk.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G029/G029__p2_bareksa_ojk__teks.pdf"
     },
+    "wilayah": {
+     "isi": "Halaman perusahaan LinkedIn iKredo (keadaan saat diakses 26 Desember 2026; data diisi sendiri oleh perusahaan) mencantumkan lokasi utama di Kencana Tower, Jalan Meruya Ilir Raya No. 88, Jakarta 11620. Ini domisili kantor, bukan batas wilayah layanan. Entitas ini sudah keluar dari daftar OJK, jadi data ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Lokasi Utama Jalan Meruya Ilir Raya No. 88 Kencana Tower 7th Floor Suite F Jakarta, DKI Jakarta 11620, ID",
+     "url": "https://id.linkedin.com/company/ikredo",
+     "berkas": "sumber_halaman/G029__linkedin_ikredo.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/G029__linkedin_ikredo.txt",
+     "sha256_txt": "72bda21589e850fe9ebcd6e728cbf9708fa9983addabf65b7cc4c426485bbfdb",
+     "bukti_pdf": "bukti_pdf/G029/G029__linkedin_ikredo.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G029/G029__linkedin_ikredo.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G029/G029__linkedin_ikredo__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Investdana Fintek Nusantara, tanda terdaftar S-1117/NB.213/2018 tanggal 2018-12-21",
      "kutipan": "PT Investdana Fintek Nusantara \nS-1117/NB.213/2018 \n21 Desember 2018 \nKonvensional",
@@ -47126,7 +47040,6 @@
     }
    },
    "masih_kosong": [
-    "wilayah",
     "pendapatan",
     "biaya",
     "tenor_dan_plafon",
@@ -47134,34 +47047,6 @@
     "rencana_data"
    ],
    "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 11,
-     "daftar_berkas": [
-      "G029__linkedin_ikredo.txt",
-      "G029__p2_alamat_perusahaan.txt",
-      "G029__p2_bareksa_ojk.txt",
-      "G029__p2_detik_ojk.txt",
-      "G029__p2_jobindo.txt",
-      "G029__p2_kontan_154.txt",
-      "G029__p2_newall_investdana.txt",
-      "G029__p2_wb_20201128_blog_lending.txt",
-      "G029__p2_wb_20201128_risiko_p2p.txt",
-      "G029__tambahan_1.txt",
-      "G029_pt_investdana_fintek_nusantara.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G029__p2_bareksa_ojk.txt (tidak ada info wilayah)",
-      "G029__p2_detik_ojk.txt (tidak ada info wilayah)",
-      "G029__p2_wb_20201128_blog_lending.txt (tidak ada wilayah layanan)",
-      "G029__p2_wb_20201128_risiko_p2p.txt (tidak ada wilayah layanan)",
-      "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK.",
-      "ambil.py beranda Wayback 2020-12-04 (0 karakter, gagal)",
-      "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
-      "web.archive.org 20190823045030 ikredo.id/about (0 karakter)",
-      "web.archive.org 20191115070042 ikredo.id/invest (0 karakter)"
-     ]
-    },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
      "berkas_arsip_diperiksa": 11,
@@ -47290,7 +47175,7 @@
      ]
     }
    },
-   "catatan": "13b_1: Putaran P13b_1. Hanya dua blog arsip Wayback 28 Nov 2020 (blog.ikredo.id) yang berhasil diambil; masih dalam batas 30 Nov 2020. Kandidat ikredo.id/invest dan ikredo.id/about kosong (0 karakter). Ikredo.id/borrow sudah gagal pada putaran 2_2. Dashboard dan registerchoice dilewati karena login dan daftar. Berkas tambahan ikredo.id/faqs (arsip 6 Okt 2022) tidak dikutip karena melewati batas tanggal arsip 30 Nov 2020. Isian sumber Bareksa, Detik, Kontan, Jobindo, Newall, dan alamat perusahaan tidak dikutip karena bukan hasil arsip.py pada putaran ini. Blog lending dan risiko P2P memuat contoh angka (plafon, bunga, gagal bayar) yang bersifat ilustrasi, sehingga tidak dijadikan fakta perusahaan. | 13c_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi). | 10_4: Entitas gagal. Sumber di disk hanya direktori dan berita pihak ketiga, tanpa laporan keuangan atau akta. Web tidak dibuka pada putaran ini. | 4_3: Sumber lengkap hanya artikel Bareksa dan Detik (berita) serta arsip FAQ ikredo.id yang kosong (79 byte). Tahun berdiri dan asosiasi sudah ada di isian, tidak ditimpa. | 3_5: Entitas gagal (tanda terdaftar dibatalkan, hilang dari Direktori OJK 2020-10-14). Dua berita 2020 (Bareksa, Detik) memuat pengumuman OJK: pembatalan STTD PT Investdana Fintek Nusantara. Situs ikredo.id tidak bisa diunduh dari Wayback (0 karakter). Halaman Bareksa memuat menu situs Bareksa yang tidak berkaitan; hanya teks artikel yang dipakai. | 2_2: Entitas gagal: situs ikredo.id mati (timeout) dan tangkapan Wayback yang dicoba kosong saat diunduh, sehingga isian profil hampir semua kosong. Riwayat diambil dari berita Bareksa dan detik (25 dan 24 Nov 2020) yang mengutip keterangan OJK. Kutipan dari berita, bukan dari halaman OJK langsung, jadi jenis_sumber media. | : Arsip ikredo.id (beranda, about, borrow, faqs) tidak menghasilkan teks yang bisa dipakai. Semua isian kosong."
+   "catatan": "13b_1: Putaran P13b_1. Hanya dua blog arsip Wayback 28 Nov 2020 (blog.ikredo.id) yang berhasil diambil; masih dalam batas 30 Nov 2020. Kandidat ikredo.id/invest dan ikredo.id/about kosong (0 karakter). Ikredo.id/borrow sudah gagal pada putaran 2_2. Dashboard dan registerchoice dilewati karena login dan daftar. Berkas tambahan ikredo.id/faqs (arsip 6 Okt 2022) tidak dikutip karena melewati batas tanggal arsip 30 Nov 2020. Isian sumber Bareksa, Detik, Kontan, Jobindo, Newall, dan alamat perusahaan tidak dikutip karena bukan hasil arsip.py pada putaran ini. Blog lending dan risiko P2P memuat contoh angka (plafon, bunga, gagal bayar) yang bersifat ilustrasi, sehingga tidak dijadikan fakta perusahaan. | 13c_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi). | 10_4: Entitas gagal. Sumber di disk hanya direktori dan berita pihak ketiga, tanpa laporan keuangan atau akta. Web tidak dibuka pada putaran ini. | 4_3: Sumber lengkap hanya artikel Bareksa dan Detik (berita) serta arsip FAQ ikredo.id yang kosong (79 byte). Tahun berdiri dan asosiasi sudah ada di isian, tidak ditimpa. | 3_5: Entitas gagal (tanda terdaftar dibatalkan, hilang dari Direktori OJK 2020-10-14). Dua berita 2020 (Bareksa, Detik) memuat pengumuman OJK: pembatalan STTD PT Investdana Fintek Nusantara. Situs ikredo.id tidak bisa diunduh dari Wayback (0 karakter). Halaman Bareksa memuat menu situs Bareksa yang tidak berkaitan; hanya teks artikel yang dipakai. | 2_2: Entitas gagal: situs ikredo.id mati (timeout) dan tangkapan Wayback yang dicoba kosong saat diunduh, sehingga isian profil hampir semua kosong. Riwayat diambil dari berita Bareksa dan detik (25 dan 24 Nov 2020) yang mengutip keterangan OJK. Kutipan dari berita, bukan dari halaman OJK langsung, jadi jenis_sumber media. | : Arsip ikredo.id (beranda, about, borrow, faqs) tidak menghasilkan teks yang bisa dipakai. Semua isian kosong. | 17_k: Lokasi dari halaman LinkedIn yang sudah dipakai untuk rencana_sdm putaran 13c."
   },
   {
    "kode": "G030",

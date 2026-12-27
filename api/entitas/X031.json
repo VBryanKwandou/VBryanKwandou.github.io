@@ -182,6 +182,39 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_bisnis_ojk_dibatalkan__teks.pdf"
    ]
   },
+  "biaya": {
+   "isi": "Tingkat bunga pinjaman 12 – 20% flat per tahun (23 – 39% efektif per tahun), tercantum pada halaman statistik (arsip Wayback 18 Agustus 2019).",
+   "kutipan": "Tingkat Bunga 12 – 20% flat /per tahun (23 – 39% eff /per tahun)",
+   "url": "https://web.archive.org/web/20190818200555/https://danadidik.id/stats_pinjamanpendidikan",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_wb_20190818_stats.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190818_stats.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190818_stats__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Tenor pinjaman 2 tahun (arsip Wayback 18 Agustus 2019). Halaman tersebut tidak memuat batas jumlah pinjaman (plafon).",
+   "kutipan": "Tenor 2 tahun Pinjaman Pendidikan terbit (sejak berdiri)",
+   "url": "https://web.archive.org/web/20190818200555/https://danadidik.id/stats_pinjamanpendidikan",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__p2_wb_20190818_stats.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190818_stats.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190818_stats__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penggunaan data personal pengguna dibatasi untuk keamanan dan perlindungan dari pihak lain serta kemudahan sesuai Perjanjian Layanan. Informasi pengguna disediakan kepada pihak ketiga termasuk Koperasi Simpan Pinjam Dana Patungan Indonesia, dan bila diminta institusi pemerintah, pengadilan, atau otoritas pemerintah lainnya (kebijakan privasi arsip Wayback 7 Mei 2019).",
+   "kutipan": "Penggunaan Data Personal yang disediakan atau diminta kepada kami akan dibatasi untuk keamanan dan perlindungan dari pihak lain serta juga untuk kemudahan sesuai dengan Perjanjian Layanan. ... Kami akan menyediakan informasi Anda kepada pihak ketiga, termasuk (i) Koperasi Simpan Pinjam Dana Patungan Indonesia dan (ii) ketika diminta oleh institusi pemerintah, pengadilan atau otoritas pemerintah lainnya.",
+   "url": "https://web.archive.org/web/20190507081431/https://danadidik.id/kebijakan-privasi",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X031__kebijakan_privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__kebijakan_privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__kebijakan_privasi__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Pasar Dana Teknologi, tanda terdaftar S-700/NB.213/2018 tanggal 2018-09-21",
    "kutipan": "PT Pasar Dana Teknologi \nS-700/NB.213/2018 \n21 September 2018 \nKonvensional",
@@ -212,9 +245,6 @@
   }
  },
  "masih_kosong": [
-  "biaya",
-  "tenor_dan_plafon",
-  "rencana_data",
   "rencana_sdm"
  ],
  "berkas_terkait": [
@@ -234,6 +264,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_katadata_tak_terdaftar__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190507_tentang_kami.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190507_tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190818_stats.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__p2_wb_20190818_stats__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X031/X031__syarat_ketentuan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X031_pse.pdf",

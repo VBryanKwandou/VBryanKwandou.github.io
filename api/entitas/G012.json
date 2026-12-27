@@ -160,6 +160,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G012/G012__menu_page_kebijakan_privasi__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "FAQ Modal Antara (arsip Wayback 19 Juli 2019) menyebut siapapun dapat mengajukan pinjaman, dan pemodal adalah pribadi berstatus WNI atau yang mewakili institusi berbadan hukum Indonesia. Halaman tidak menyebut batas wilayah layanan; yang ada hanya syarat kewarganegaraan pemodal.",
+   "kutipan": "Siapa yang bisa mendapatkan pinjaman? Siapapun dapat mengajukan pinjaman di Modal Antara. ... Pribadi yang berstatus WNI untuk dirinya sendiri atau mewakili institusi yang berbadan hukum Indonesia dapat menjadi Pemodal.",
+   "url": "https://web.archive.org/web/20190719125827/https://modalantara.id/menu/page/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G012__menu_page_faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G012/G012__menu_page_faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G012/G012__menu_page_faq__teks.pdf"
+   ]
+  },
   "alamat_kantor": {
    "isi": "Alamat kantor: Darmawangsa Square Lt.3 Unit 356, Jl. Darmawangsa VI, Kebayoran Baru, Jakarta 12160 (arsip situs 2019).",
    "kutipan": "Darmawangsa Square Lt.3 Unit 356",
@@ -266,9 +277,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G012_pt_anantara_digital_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G012__menu_page_about.txt",

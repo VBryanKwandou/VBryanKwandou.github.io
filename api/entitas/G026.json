@@ -149,6 +149,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G026/G026__tambahan_1__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Beranda Pinjamindo (arsip Wayback 14 Agustus 2020) hanya mencantumkan alamat kantor di Ruko Alicante Blok C Nomor 08, Paramount, Gading Serpong, Tangerang, Banten. Ini domisili kantor, bukan batas wilayah layanan.",
+   "kutipan": "address : Ruko Alicante Blok C Nomor 08, Paramount, Gading Serpong,Tangerang, Banten, 15143",
+   "url": "https://web.archive.org/web/20200814001828/https://www.pinjamindo.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G026__p2_wb_20200814_wb_20200814_beranda.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G026/G026__p2_wb_20200814_wb_20200814_beranda.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G026/G026__p2_wb_20200814_wb_20200814_beranda__teks.pdf"
+   ]
+  },
   "alamat_kantor": {
    "isi": "Ruko Alicante Blok C Nomor 08, Paramount, Gading Serpong, Tangerang, Banten 15143 (versi lain di kebijakan privasi: Ruko Alicante Boulevard Blok C No. 8, Gading Serpong, Tangerang 15810).",
    "kutipan": "address: Ruko Alicante Blok C Nomor 08, Paramount, Gading Serpong,Tangerang, Banten, 15143",
@@ -219,7 +230,6 @@
   }
  },
  "masih_kosong": [
-  "wilayah",
   "rencana_gagal_bayar",
   "rencana_sdm"
  ],
@@ -236,6 +246,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G026/G026__appstore_1576288375__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G026/G026__p2_newall.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G026/G026__p2_newall__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G026/G026__p2_wb_20200814_wb_20200814_beranda.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G026/G026__p2_wb_20200814_wb_20200814_beranda__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G026/G026__tambahan_1.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G026/G026__tambahan_1__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G026_pse.pdf",

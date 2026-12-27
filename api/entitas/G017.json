@@ -204,6 +204,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__team_html__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Syarat peminjam menurut FAQ PinjamKAN (arsip Wayback 14 Agustus 2020): Warga Negara Indonesia, berusia minimal 17 tahun, dan memiliki KTP yang masih berlaku. Ini syarat kewarganegaraan, bukan batas wilayah layanan; halaman tidak menyebut kota atau provinsi layanan.",
+   "kutipan": "Apa syarat untuk mengajukan pinjaman di PinjamKAN? Lihat Warga Negara Indonesia, Berusia minimal 17 tahun, Memiliki KTP yang masih berlaku",
+   "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G017__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G017/G017__faq__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Gerakan Digital Akselerasi Indonesia, tanda terdaftar S -726/NB.213/2019 tanggal 2019-12-20",
    "kutipan": "PT Gerakan Digital Akselerasi Indonesia \nS -726/NB.213/2019 \n20 Desember 2019 \nKonvensional",
@@ -234,7 +245,6 @@
   }
  },
  "masih_kosong": [
-  "wilayah",
   "rencana_sdm"
  ],
  "berkas_terkait": [
