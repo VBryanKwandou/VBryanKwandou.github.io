@@ -5490,5 +5490,79 @@
   "cetak_teks": "bukti_pdf/X025/X025__p2_wb_20210417_google_play__teks.pdf",
   "sha256_cetak_teks": "3c32acdc2f68b569cd8f89fc15e395a45cb75d06fa9a8c68bc99df291e2a87ac",
   "selesai": true
+ },
+ "S021__p14_lk_laporan_audit_2025_pt_esta_kapital_fintek.txt": {
+  "kode": "S021",
+  "berkas_txt": "sumber_halaman/S021__p14_lk_laporan_audit_2025_pt_esta_kapital_fintek.txt",
+  "sha256_txt": "3ff42399eef3db81273d74f850c4ef81e4591e5ea4a54c8f80d69f3d3fb5c9c9",
+  "url": "https://www.estakapital.co.id/assets/front2019/Laporan_Audit_2025_PT.Esta_Kapital_Fintek.pdf",
+  "diakses": "2026-12-27 (pdf, 9 halaman); bahan mentah: mentah/S021/S021__p14_lk_laporan_audit_2025_pt_esta_kapital_fintek.pdf sha256 6a4405ea4bef16af73cdf12f09454f0bbb5dbd76c409d5d342e9fb7d00175d15",
+  "pdf_asli": "mentah/S021/S021__p14_lk_laporan_audit_2025_pt_esta_kapital_fintek.pdf",
+  "sha256_pdf_asli": "6a4405ea4bef16af73cdf12f09454f0bbb5dbd76c409d5d342e9fb7d00175d15",
+  "cetak_teks": "bukti_pdf/S021/S021__p14_lk_laporan_audit_2025_pt_esta_kapital_fintek__teks.pdf",
+  "sha256_cetak_teks": "fc2f6238070faca3dc3f7209632d61e8e1424649ef7f7abd4ce5b04b590af319",
+  "selesai": true
+ },
+ "S038__p2_lk_2023_ocr_penuh.txt": {
+  "kode": "S038",
+  "berkas_txt": "sumber_halaman/S038__p2_lk_2023_ocr_penuh.txt",
+  "sha256_txt": "bbd201829229c42ef58e32fe35cce7e1a6241490e7adb9bcae8f768e15a76627",
+  "url": "https://itn-static.360kredi.id/pdf/Pernyataan%20Keuangan%202023.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/S038/S038__p2_lk_2023.pdf",
+  "sha256_pdf_asli": "61d89e3dd28c8e7e727acab3169e558f9727865c8d4c6beafa4318a5a4b1062b",
+  "cetak_teks": "bukti_pdf/S038/S038__p2_lk_2023_ocr_penuh__teks.pdf",
+  "sha256_cetak_teks": "1893c560b9e9d3a8cb9a4fd913de33f8988d11baa78658eb175f174c12eb926f",
+  "selesai": true
+ },
+ "S063__p2_wb_20260812_lkb_2024_ocr_penuh.txt": {
+  "kode": "S063",
+  "berkas_txt": "sumber_halaman/S063__p2_wb_20260812_lkb_2024_ocr_penuh.txt",
+  "sha256_txt": "0f3366e523a95ca83dced8e03c0c9dbe8cbaff37b8baa89f130b16341b026752",
+  "url": "https://web.archive.org/web/20260812231518/https://danakredi.com/wp-content/uploads/2026/05/LKB-Final-Audit-Report-31-Des-2024-upload.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/S063/S063__p2_wb_20260812_lkb_2024.pdf",
+  "sha256_pdf_asli": "2fadb9e2acdc3078b8ba04d0358f0e3f448f24e6aff2297f8f785e4d235e7982",
+  "cetak_teks": "bukti_pdf/S063/S063__p2_wb_20260812_lkb_2024_ocr_penuh__teks.pdf",
+  "sha256_cetak_teks": "125571cfa98732c66ef90e61c730dcba535c4605a99da351798561a640a26400",
+  "selesai": true
+ },
+ "S070__p2_lk_p18.txt": {
+  "kode": "S070",
+  "berkas_txt": "sumber_halaman/S070__p2_lk_p18.txt",
+  "sha256_txt": "12396aa0e45d0cd6de5bde49dfc1db6efedf3f07f866c414e12273fc5e7a90f2",
+  "url": "https://www.kredinesia.id/#/aboutUs",
+  "diakses": "2026-12-27 (html (tab Chrome agen P18_8)); bahan mentah: mentah/S070/S070__p2_lk_p18.html sha256 6627de0c00391e266563d2c14ff4f4c26088c201003eb34a1b286fdf4bbe2c15; cetak halaman: mentah/S070/S070__p2_lk_p18__cetak_tab.pdf",
+  "cetak_halaman": "bukti_pdf/S070/S070__p2_lk_p18.pdf",
+  "sha256_cetak": "7333c5938662cbc43856e4ae52676e493231c9c3f8aba1762b30384bac3c1e98",
+  "cara_cetak": "halaman_langsung",
+  "kemiripan_teks": 0.79,
+  "cetak_teks": "bukti_pdf/S070/S070__p2_lk_p18__teks.pdf",
+  "sha256_cetak_teks": "114bed84809d82d8a573a251e3e5e02be5ddfeb63c942bbd352da84a52c928e6",
+  "selesai": true
+ },
+ "S073__p2_p8_lk_2023_ocr_penuh.txt": {
+  "kode": "S073",
+  "berkas_txt": "sumber_halaman/S073__p2_p8_lk_2023_ocr_penuh.txt",
+  "sha256_txt": "59f6d4d7baf79fc028cc1d1309f515719200d5d7529477c3bd23922aa3f22bf4",
+  "url": "https://www.pinjamango.co.id/laporan/FinacialReport_DPI_2023.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/S073/S073__p2_p8_lk_2023.pdf",
+  "sha256_pdf_asli": "5675d486e02a19944a7ee3ccc1a8bd0dc85d63d09e3b0df4faaa66faf8d57819",
+  "cetak_teks": "bukti_pdf/S073/S073__p2_p8_lk_2023_ocr_penuh__teks.pdf",
+  "sha256_cetak_teks": "e2e3ade2159f1dfb6ef99de83f89ad2e68a692ae783350a693f1618a75400033",
+  "selesai": true
+ },
+ "X045__p2_wb_20200930_lk_2019_pdf_ocr.txt": {
+  "kode": "X045",
+  "berkas_txt": "sumber_halaman/X045__p2_wb_20200930_lk_2019_pdf_ocr.txt",
+  "sha256_txt": "2cb257370cf77b39f7eba4639dcdf58b7cfa552e3d1a23b833b77771ea160b35",
+  "url": "https://web.archive.org/web/20200930065122/https://vestia.co.id/assets/files/Lap_Keu_A2_Report_TMS_31Des19.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/X045/X045__p2_wb_20200930_lk_2019_pdf.pdf",
+  "sha256_pdf_asli": "fc0978596d0afb53e065d95c76c992333c0d9f91f281ffe04d227a79f51e682c",
+  "cetak_teks": "bukti_pdf/X045/X045__p2_wb_20200930_lk_2019_pdf_ocr__teks.pdf",
+  "sha256_cetak_teks": "35681255e89e512b1f2437edac9c76897a045e1cc2e36b6c28cc6e20e97a0341",
+  "selesai": true
  }
 }

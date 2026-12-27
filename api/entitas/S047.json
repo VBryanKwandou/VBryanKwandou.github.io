@@ -206,6 +206,36 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_lk_publikasi_2025__teks.pdf"
    ]
   },
+  "pemegang_saham": {
+   "isi": "Catatan 10 Modal Saham laporan keuangan audit 2025 PT Toko Modal Mitra Usaha (teks OCR): per 31 Desember 2025 pemegang saham PT Bhakti Mitra Usaha 59.525 saham (99,21%) dan PT Capital Financial Technologies 475 saham, jumlah 60.000 saham (100%); per 31 Desember 2024 PT Bhakti Mitra Usaha 47.025 saham (99,00%) dan PT Capital Financial Technologies 475 saham (1,00%), jumlah 47.500 saham.",
+   "kutipan": "Susunan pemegang saham Perusahaan pada tanggal 31 Desember 2025 dan 2024 adalah sebagai ... Pemegang saham Jumlah saham kepemilikan Total kepemilikan ... PT Bhakti Mitra Usaha 59.525 99,210/0 59.525.ooo.ooo PT Capital Financial Technologies 475 475.000 ooo Jumlah 60.000 100,000/0 60.000.ooo.ooo ... PT Bhakti Mitra Usaha 47.025 99,000/0 47.025.000.000 PT Capital Financial Technologies 475 1,000/0 475.000.000 Jumlah 47.500 100,000/0 47.500.ooo.ooo",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/LAPORAN-KEUANGAN-PUBLIKASI-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_lk_publikasi_2025_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_lk_publikasi_2025_ocr__teks.pdf"
+   ]
+  },
+  "modal_disetor_aktual": {
+   "isi": "Catatan 10 Modal Saham laporan keuangan audit 2025 PT Toko Modal Mitra Usaha (teks OCR): jumlah saham milik para pemegang saham per 31 Desember 2025 sebanyak 60.000 saham dengan total kepemilikan Rp60 miliar (teks OCR \"60.000.ooo.ooo\"); per 31 Desember 2024 sebanyak 47.500 saham dengan total kepemilikan Rp47,5 miliar (teks OCR \"47.500.ooo.ooo\").",
+   "kutipan": "Susunan pemegang saham Perusahaan pada tanggal 31 Desember 2025 dan 2024 adalah sebagai ... Jumlah 60.000 100,000/0 60.000.ooo.ooo ... Jumlah 47.500 100,000/0 47.500.ooo.ooo",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/LAPORAN-KEUANGAN-PUBLIKASI-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_lk_publikasi_2025_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_lk_publikasi_2025_ocr__teks.pdf"
+   ]
+  },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan PT Toko Modal Mitra Usaha tahun buku 2025 yang dipublikasikan (catatan atas laporan keuangan dan laporan auditor independen; teks OCR): diaudit KAP Antadaya, Helmiansyah dan Yassirli, laporan auditor bertanggal 27 Maret 2026 dengan opini wajar dalam semua hal yang material; pendapatan usaha Rp356.352.744 (2025) dan Rp223.419.413 (2024), berasal dari komisi dari pemberi dan peminjam modal.",
+   "kutipan": "Antadaya, Helmiansyah dan Yassirli Registered Publik Accountants ... Kami telah mengaudit laporan keuangan PT Toko Modal Mitra Usaha ... Menurut opini kami, laporan keuangan terlampir menyajikan secn wajar, dalam semua hal yang material, posisi keuangan ... Nomor Registrasi Akuntan Publik No. AP. 1530 27 Maret 2026 ... 2025 2024 Pendapatan usaha 356.352.744 223.419.413 ... Pendapatan Perusahaan berasal dari komisi dari pemberi dan peminjam modal.",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/LAPORAN-KEUANGAN-PUBLIKASI-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_lk_publikasi_2025_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_lk_publikasi_2025_ocr__teks.pdf"
+   ]
+  },
   "layanan": {
    "isi": "Pembiayaan Modal Usaha: pinjaman produktif untuk outlet binaan Aksesmu (kerja sama PT Sumber Trijaya Lestari/Aksesmu); pemberi dana memilih debitur sendiri.",
    "kutipan": "PT Toko Modal Mitra Usaha menjalin kerjasama dengan PT Sumber Trijaya ... hal pembiayaan ke Outlet Binaan Aksesmu (OBA) untuk membeli barang",
@@ -396,6 +426,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_direktori_lpbbti_jun2026.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_izin_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_lk_publikasi_2025.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_lk_publikasi_2025_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_riplay_v2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__wb_afpi_anggota_20211016.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_aboutusaction_sitemap_action.pdf",
@@ -412,6 +443,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_izin_2019.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_izin_2019__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_lk_publikasi_2025__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_lk_publikasi_2025_ocr__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__wb_afpi_anggota_20211016.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__wb_afpi_anggota_20211016__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S047/live_01_RIPLAY-Tokomodal-V2.pdf",

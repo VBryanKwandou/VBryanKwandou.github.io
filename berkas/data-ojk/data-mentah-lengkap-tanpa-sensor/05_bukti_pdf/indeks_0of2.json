@@ -5275,5 +5275,103 @@
   "cetak_teks": "bukti_pdf/X038/X038__linkedin_danalaut__teks.pdf",
   "sha256_cetak_teks": "b41208589c77ea3db56d1e339a2a88a0429fa215e5acc8619a3a83ee42efd4f5",
   "selesai": true
+ },
+ "S012__p2_lk_2025_ocr.txt": {
+  "kode": "S012",
+  "berkas_txt": "sumber_halaman/S012__p2_lk_2025_ocr.txt",
+  "sha256_txt": "2364d74631cd18acd693fb639e9f0ba213e08a641723910494abe250f4ce59b4",
+  "url": "https://h5.rupiahcepatweb.com/dua2/help/doc/FS20250KUFI.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/S012/S012__p2_lk_2025.pdf",
+  "sha256_pdf_asli": "ca0f4aad61a565d041d8fc7fcc7d73746ab2d2e5f65777a5de3cee178b368c8a",
+  "cetak_teks": "bukti_pdf/S012/S012__p2_lk_2025_ocr__teks.pdf",
+  "sha256_cetak_teks": "59031f63677cb0c9e17345b75a60e2cd05d9c4be04758583a2f882e18889507a",
+  "selesai": true
+ },
+ "S021__p14_lk_laporan_audit_2024_pt_esta_kapital_fintek_ocr.txt": {
+  "kode": "S021",
+  "berkas_txt": "sumber_halaman/S021__p14_lk_laporan_audit_2024_pt_esta_kapital_fintek_ocr.txt",
+  "sha256_txt": "11f9e9eeb28b6ecbb44d4968b1425ca9a819cc521815f7305b7acf9f15b00151",
+  "url": "https://www.estakapital.co.id/assets/front2019/Laporan_Audit_2024_PT.Esta_Kapital_Fintek.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/S021/S021__p14_lk_laporan_audit_2024_pt_esta_kapital_fintek.pdf",
+  "sha256_pdf_asli": "dfceae1ef1b19c0d0a486b6615bb28692417e267722b9f5d155088386f1e2612",
+  "cetak_teks": "bukti_pdf/S021/S021__p14_lk_laporan_audit_2024_pt_esta_kapital_fintek_ocr__teks.pdf",
+  "sha256_cetak_teks": "74e003b8f6eef514fd8d53dd1de24da2bb95fdb68def6b68d36d23124f926b8d",
+  "selesai": true
+ },
+ "S021__p14_lk_laporan_audit_2025_pt_esta_kapital_fintek_ocr.txt": {
+  "kode": "S021",
+  "berkas_txt": "sumber_halaman/S021__p14_lk_laporan_audit_2025_pt_esta_kapital_fintek_ocr.txt",
+  "sha256_txt": "afdfbc05ede0e9843afd01ccd1f11292506a23817c4071da9321fc4c6a9a77e5",
+  "url": "https://www.estakapital.co.id/assets/front2019/Laporan_Audit_2025_PT.Esta_Kapital_Fintek.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/S021/S021__p14_lk_laporan_audit_2025_pt_esta_kapital_fintek.pdf",
+  "sha256_pdf_asli": "6a4405ea4bef16af73cdf12f09454f0bbb5dbd76c409d5d342e9fb7d00175d15",
+  "cetak_teks": "bukti_pdf/S021/S021__p14_lk_laporan_audit_2025_pt_esta_kapital_fintek_ocr__teks.pdf",
+  "sha256_cetak_teks": "d757589f535720b6876c481ee8d824f3ee5c2d0a5b57060c27e3940736384c61",
+  "selesai": true
+ },
+ "S047__p2_lk_publikasi_2025_ocr.txt": {
+  "kode": "S047",
+  "berkas_txt": "sumber_halaman/S047__p2_lk_publikasi_2025_ocr.txt",
+  "sha256_txt": "f7e7f34270a9efa013dde51def480e7c3fae27345079a54d61c79525bd54169d",
+  "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/LAPORAN-KEUANGAN-PUBLIKASI-2025.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/S047/S047__p2_lk_publikasi_2025.pdf",
+  "sha256_pdf_asli": "372ae5fc4262ba2c966fe04c3379d27e1be686bc306065008c1827c56d489ed5",
+  "cetak_teks": "bukti_pdf/S047/S047__p2_lk_publikasi_2025_ocr__teks.pdf",
+  "sha256_cetak_teks": "bc57481235e96365814629fe008d6811b8bfcce8f36ec021408def6461c29204",
+  "selesai": true
+ },
+ "S069__p2_lk_2024_ocr_penuh.txt": {
+  "kode": "S069",
+  "berkas_txt": "sumber_halaman/S069__p2_lk_2024_ocr_penuh.txt",
+  "sha256_txt": "f281c41482ad2ac25c1762c1fdbb61c7653850c57d96c9567c04e4acce62096d",
+  "url": "https://mekar.id/financial-statements/2024/download/",
+  "diakses": "",
+  "pdf_asli": "mentah/S069/S069__p2_lk_2024.pdf",
+  "sha256_pdf_asli": "15de1133bb0cf42c55f2f605e28653c8c2f5b183d1e3fa10ff52ce2e64b67d96",
+  "cetak_teks": "bukti_pdf/S069/S069__p2_lk_2024_ocr_penuh__teks.pdf",
+  "sha256_cetak_teks": "6b9be355dd0f32c510ceda258f29a7445c34f90abc606d87a2e4fc992b2d7afc",
+  "selesai": true
+ },
+ "S069__p2_lk_2025_ocr_penuh.txt": {
+  "kode": "S069",
+  "berkas_txt": "sumber_halaman/S069__p2_lk_2025_ocr_penuh.txt",
+  "sha256_txt": "8f3805b6128db4501302987c7de0fe6fecc792cc2e50beefb8e81713d3617178",
+  "url": "https://mekar.id/financial-statements/2025/download/",
+  "diakses": "",
+  "pdf_asli": "mentah/S069/S069__p2_lk_2025.pdf",
+  "sha256_pdf_asli": "ffb12153af34ebcf1aac613575a0634a4c3df5aad86d296c5236d94eba95b8fd",
+  "cetak_teks": "bukti_pdf/S069/S069__p2_lk_2025_ocr_penuh__teks.pdf",
+  "sha256_cetak_teks": "c6ff8841b3a3d3a40b2cc5454b1310536e12a89cf5e0fe287e41cb7f6a9cb056",
+  "selesai": true
+ },
+ "S070__p2_tim_kami_p18.txt": {
+  "kode": "S070",
+  "berkas_txt": "sumber_halaman/S070__p2_tim_kami_p18.txt",
+  "sha256_txt": "dcd40b7318fc1acb001ec63e34111058b4eb990d334b6195cd2e268f4414402b",
+  "url": "https://www.kredinesia.id/#/aboutUs",
+  "diakses": "2026-12-27 (html (tab Chrome agen P18_8)); bahan mentah: mentah/S070/S070__p2_tim_kami_p18.html sha256 fe2c27103027878a44a17577da11472bdf7349d39b73c070a661142d618aeea4; cetak halaman: mentah/S070/S070__p2_tim_kami_p18__cetak_tab.pdf",
+  "cetak_halaman": "bukti_pdf/S070/S070__p2_tim_kami_p18.pdf",
+  "sha256_cetak": "1cf6ea1dd9706667a4361317d2f288f0861409a99895e7fc3af87a427102aae2",
+  "cara_cetak": "halaman_langsung",
+  "kemiripan_teks": 0.45,
+  "cetak_teks": "bukti_pdf/S070/S070__p2_tim_kami_p18__teks.pdf",
+  "sha256_cetak_teks": "3a17afdf57507283d3dd032d9d147d459ebcc6907f6a48636de92ce7e78bbc02",
+  "selesai": true
+ },
+ "S073__p2_p8_lk_2024_ocr_penuh.txt": {
+  "kode": "S073",
+  "berkas_txt": "sumber_halaman/S073__p2_p8_lk_2024_ocr_penuh.txt",
+  "sha256_txt": "afb33efaf98fef1d414d39d91713638e8b42d414bd66e344a03b3523fbb6262f",
+  "url": "https://www.pinjamango.co.id/laporan/FinacialReport_DPI_2024.pdf",
+  "diakses": "",
+  "pdf_asli": "mentah/S073/S073__p2_p8_lk_2024.pdf",
+  "sha256_pdf_asli": "18d7b2340089e8cbee291664c438f2faf66eaf971d9ca34c709b5c67e127f584",
+  "cetak_teks": "bukti_pdf/S073/S073__p2_p8_lk_2024_ocr_penuh__teks.pdf",
+  "sha256_cetak_teks": "a03f478ccc1da10063454c296383c94ebe00053e8331713e1df69a1a3f50cc5f",
+  "selesai": true
  }
 }
