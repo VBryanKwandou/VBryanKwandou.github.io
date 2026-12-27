@@ -79,6 +79,14 @@
    "jumlah_entitas": 2
   },
   {
+   "kata": "Tokopedia",
+   "jumlah": 4,
+   "entitas": [
+    "POP-029"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
    "kata": "Barang",
    "jumlah": 3,
    "entitas": [
@@ -93,16 +101,6 @@
     "POP-001",
     "POP-027",
     "POP-046"
-   ],
-   "jumlah_entitas": 3
-  },
-  {
-   "kata": "Besaran",
-   "jumlah": 3,
-   "entitas": [
-    "POP-001",
-    "POP-038",
-    "POP-040"
    ],
    "jumlah_entitas": 3
   },
@@ -210,14 +208,13 @@
    "jumlah_entitas": 3
   },
   {
-   "kata": "Pendana",
+   "kata": "Perjanjian",
    "jumlah": 3,
    "entitas": [
-    "POP-027",
-    "POP-037",
-    "POP-040"
+    "POP-023",
+    "POP-029"
    ],
-   "jumlah_entitas": 3
+   "jumlah_entitas": 2
   },
   {
    "kata": "Mitigasi",
@@ -324,6 +321,15 @@
    "entitas": [
     "POP-013",
     "POP-036"
+   ],
+   "jumlah_entitas": 2
+  },
+  {
+   "kata": "Penggunaan",
+   "jumlah": 2,
+   "entitas": [
+    "POP-014",
+    "POP-018"
    ],
    "jumlah_entitas": 2
   },
@@ -767,14 +773,6 @@
    "jumlah_entitas": 1
   },
   {
-   "kata": "Penggunaan",
-   "jumlah": 1,
-   "entitas": [
-    "POP-018"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
    "kata": "Penyelenggaraan",
    "jumlah": 1,
    "entitas": [
@@ -903,14 +901,6 @@
    "jumlah_entitas": 1
   },
   {
-   "kata": "Perjanjian",
-   "jumlah": 1,
-   "entitas": [
-    "POP-023"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
    "kata": "Artikel",
    "jumlah": 1,
    "entitas": [
@@ -955,6 +945,30 @@
    "jumlah": 1,
    "entitas": [
     "POP-027"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "NPWP",
+   "jumlah": 1,
+   "entitas": [
+    "POP-029"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Permintaan",
+   "jumlah": 1,
+   "entitas": [
+    "POP-029"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Waktu",
+   "jumlah": 1,
+   "entitas": [
+    "POP-029"
    ],
    "jumlah_entitas": 1
   },

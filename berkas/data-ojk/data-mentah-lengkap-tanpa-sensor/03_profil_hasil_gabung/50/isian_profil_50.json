@@ -7313,6 +7313,7 @@
       "X017_pt_digitron_solusi_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "FAQ asakita arsip 28 Oktober 2020 hanya memuat judul pertanyaan (misalnya \"Berapa bunga dan biaya layanan pinjaman di Asakita?\"); jawabannya tidak ikut tersimpan di arsip.",
       "X017__p2_wb_20210613_wb_beranda.txt (kolom biaya dan bunga kosong pada simulasi)",
       "berkas diperiksa (3): X017__p2_ojk_27jul2021.txt, X017__p2_wb_20210613_wb_beranda.txt, X017_pt_digitron_solusi_indonesia.txt",
       "diperiksa: X017__p2_wb_20201028_faq.txt (judul 'Apa itu Biaya Layanan?' tanpa jawaban), X017__p2_wb_20201028_fees_loan_info.txt (label 'Perincian bunga' tanpa angka)",
@@ -7336,6 +7337,7 @@
       "X017_pt_digitron_solusi_indonesia.txt"
      ],
      "penelusuran_tambahan": [
+      "FAQ asakita arsip 28 Oktober 2020 hanya memuat judul pertanyaan tentang biaya layanan; jawabannya tidak ikut tersimpan di arsip.",
       "X017__p2_wb_20210613_wb_beranda.txt (Biaya administrasi dan Biaya dan bunga per hari tanpa angka)",
       "berkas diperiksa (3): X017__p2_ojk_27jul2021.txt, X017__p2_wb_20210613_wb_beranda.txt, X017_pt_digitron_solusi_indonesia.txt",
       "diperiksa: X017__p2_wb_20201028_fees_loan_info.txt (halaman 'Rincian Biaya dan Informasi Pinjaman' hanya memuat label tanpa nilai); X017__p2_wb_20201028_faq.txt hanya judul pertanyaan; X017_pt_digitron_solusi_indonesia.txt (dossier) tidak dipakai karena memuat tangkapan di luar batas",
@@ -8774,6 +8776,7 @@
       "X021_pt_glotech_prima_vista.txt"
      ],
      "penelusuran_tambahan": [
+      "Halaman Google Play Do-It (arsip Wayback 10 Desember 2019, pengembang Glotech Prima Vista) memuat nilai pinjaman, tenor, bunga harian, dan syarat peminjam, tetapi tidak menyebut cara platform memperoleh pendapatan.",
       "X021__about_html.txt (arsip 6 Des 2019), X021__career_html.txt (arsip 9 Feb 2020), X021__pinjaman_html.txt (arsip 6 Des 2019), X021__syaratdan_html.txt dan X021__kebijakanprivasi_html.txt (arsip 2018): tidak ada cara platform memperoleh pendapatan",
       "X021__about_html.txt, X021__pinjaman_html.txt (tidak menyebut pendapatan perusahaan)",
       "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt dan _27_2.txt (halaman About Us 2018 dan About 2019 (do-it.id) tidak memuat pendapatan, modal, laporan keuangan, akta, atau putusan pengadilan; 'Rp 700+ M' hanya dana tersalurkan; kata kunci putusan, pengadilan, pailit, PKPU tidak cocok)",
@@ -9984,6 +9987,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X025/X025__p2_wb_20200112_dev.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X025/X025__p2_wb_20200112_dev__teks.pdf"
     },
+    "wilayah": {
+     "isi": "Deskripsi aplikasi KFUND di Google Play (arsip Wayback 17 April 2021, sebelum keluar dari daftar OJK; pengembang tercantum \"Kinerja Sukses Gemilang PT.\"): pinjaman pengusaha mikro saat itu tersedia untuk daerah Jabodetabek, sedangkan pinjaman karyawan tersedia untuk perusahaan yang sudah bekerja sama dengan KFUND.",
+     "kutipan": "Untuk pinjaman karyawan, saat ini layanan tersedia untuk perusahaan-perusahaan yang sudah bekerjasama dengan kami ... Untuk pinjaman pengusaha mikro, saat ini layanan tersedia untuk daerah Jabodetabek ... Offered By Kinerja Sukses Gemilang PT.",
+     "url": "https://web.archive.org/web/20210417052453/https://play.google.com/store/apps/details?id=ksg.p2p.kfund",
+     "berkas": "sumber_halaman/X025__p2_wb_20210417_google_play.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "toko_aplikasi",
+     "bukti_txt": "sumber_halaman/X025__p2_wb_20210417_google_play.txt",
+     "sha256_txt": "61ec6778d414805385a27d41c471935445775714af1bd29d2098d171cabe17d0",
+     "bukti_pdf": "bukti_pdf/X025/X025__p2_wb_20210417_google_play.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X025/X025__p2_wb_20210417_google_play.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X025/X025__p2_wb_20210417_google_play__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Kinerja Sukses Gemilang, tanda terdaftar S -728/NB.213/2019 tanggal 2019-12-20",
      "kutipan": "PT Kinerja Sukses Gemilang \nS -728/NB.213/2019 \n20 Desember 2019 \nKonvensional",
@@ -10047,42 +10064,12 @@
     }
    },
    "masih_kosong": [
-    "wilayah",
     "pendapatan"
    ],
    "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 9,
-     "daftar_berkas": [
-      "X025__p2_ojk_24mei2021.txt",
-      "X025__p2_wb_20190217_faq.txt",
-      "X025__p2_wb_20190218_peminjam.txt",
-      "X025__p2_wb_20190218_pendanaan.txt",
-      "X025__p2_wb_20200112_dev.txt",
-      "X025__p2_wb_20200216_eng.txt",
-      "X025__p2_wb_20210518_beranda.txt",
-      "X025__tes_page_about_html.txt",
-      "X025_pt_kinerja_sukses_gemilang.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Dihapus koordinator: footer halaman peminjam (arsip 18 Februari 2019) menyebut PT. Kinerja Simpan Pinjam Indonesia, bukan PT Kinerja Sukses Gemilang, sehingga isinya tidak bisa dipastikan milik entitas ini.",
-      "WebSearch \"PT Kinerja Sukses Gemilang\" KFUND pailit/putusan/OJK dicabut (tidak ada hasil)",
-      "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'wilayah'",
-      "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)",
-      "cari: periksa.py grep X025 (kata kunci 'wilayah' dan istilah terkait) tanpa hasil yang bisa dikutip",
-      "diminta unduh manual #26 (kfund.id: unduhan langsung gagal)",
-      "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
-      "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
-      "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
-      "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
-      "isian ini tidak tercantum pada sumber di atas",
-      "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh"
-     ]
-    },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 9,
+     "berkas_arsip_diperiksa": 10,
      "daftar_berkas": [
       "X025__p2_ojk_24mei2021.txt",
       "X025__p2_wb_20190217_faq.txt",
@@ -10090,11 +10077,13 @@
       "X025__p2_wb_20190218_pendanaan.txt",
       "X025__p2_wb_20200112_dev.txt",
       "X025__p2_wb_20200216_eng.txt",
+      "X025__p2_wb_20210417_google_play.txt",
       "X025__p2_wb_20210518_beranda.txt",
       "X025__tes_page_about_html.txt",
       "X025_pt_kinerja_sukses_gemilang.txt"
      ],
      "penelusuran_tambahan": [
+      "FAQ KFUND arsip 17 Februari 2019 menyebut biaya jasa layanan dikenakan ke peminjam dan pendana, tetapi tidak dipakai untuk isian baru karena kaki halaman 2019 mencantumkan PT. Kinerja Simpan Pinjam Indonesia (aturan putaran 16). Halaman 2020-2021 yang mencantumkan PT. Kinerja Sukses Gemilang (dev 12 Januari 2020, eng 16 Februari 2020, beranda 18 Mei 2021) dan halaman Google Play 17 April 2021 tidak menyebut cara platform memperoleh pendapatan.",
       "WebSearch \"PT Kinerja Sukses Gemilang\" KFUND pailit/putusan/OJK dicabut (tidak ada hasil)",
       "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'pendapatan'",
       "belum diambil: http://kfund.id:80/tes/ (20190217014507) dan http://kfund.id:80/tes/index.html (20190218141903), kandidat sisa",
@@ -10113,7 +10102,7 @@
      ]
     }
    },
-   "catatan": "4_6: Tidak ada LK atau dokumen akta pada berkas. Halaman FAQ wb 2019 dan beranda wb 2021 tidak memuat wilayah atau pendapatan. | 3_14: Tanda terdaftar S -728/NB.213/2019 tanggal 20 Desember 2019 (ENT). Angka penyaluran dan tahun berdiri tidak tampil pada arsip yang diunduh. Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt. | 16_5: Footer X025__p2_wb_20190218_peminjam.txt dan X025__p2_wb_20190218_pendanaan.txt menulis 'PT. Kinerja Simpan Pinjam Indonesia', nama PT yang berbeda dari entitas, sehingga ditolak. Footer X025__p2_wb_20200112_dev.txt menulis 'PT. Kinerja Sukses Gemilang' (sesuai), tetapi tidak ada isian kosong yang cocok dengan footer tersebut. Batas arsip 24 Mei 2021."
+   "catatan": "4_6: Tidak ada LK atau dokumen akta pada berkas. Halaman FAQ wb 2019 dan beranda wb 2021 tidak memuat wilayah atau pendapatan. | 3_14: Tanda terdaftar S -728/NB.213/2019 tanggal 20 Desember 2019 (ENT). Angka penyaluran dan tahun berdiri tidak tampil pada arsip yang diunduh. Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt. | 16_5: Footer X025__p2_wb_20190218_peminjam.txt dan X025__p2_wb_20190218_pendanaan.txt menulis 'PT. Kinerja Simpan Pinjam Indonesia', nama PT yang berbeda dari entitas, sehingga ditolak. Footer X025__p2_wb_20200112_dev.txt menulis 'PT. Kinerja Sukses Gemilang' (sesuai), tetapi tidak ada isian kosong yang cocok dengan footer tersebut. Batas arsip 24 Mei 2021. | 17_m: Pemeriksaan koordinator putaran 17d: halaman kfund.id tahun 2019 (folder /tes/) mencantumkan PT. Kinerja Simpan Pinjam Indonesia di kaki halaman, sedangkan halaman 2020-2021 di domain yang sama dan halaman Google Play KFUND (arsip 17 April 2021, Offered By Kinerja Sukses Gemilang PT.) mencantumkan nama entitas ini. Isian lama dari halaman 2019 (deskripsi_singkat, produk, tenor_dan_plafon dari halaman about; calon_pelanggan_awal dan biaya dari FAQ) berasal dari putaran 3 dan tetap tercantum; bacalah dengan catatan perbedaan nama di kaki halaman itu."
   },
   {
    "kode": "X026",
@@ -10610,6 +10599,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X027/X027__p2_wb_20181227_protocol_borrow.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X027/X027__p2_wb_20181227_protocol_borrow__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman Tentang Kami Saya Modalin (arsip Wayback 27 Desember 2018) hanya menyebut layanan mengandalkan analisa mahadata dan pengalaman luas tim di bidang manajemen risiko. Jumlah karyawan, struktur tim, dan rencana perekrutan tidak disebut.",
+     "kutipan": "mengandalkan analisa mahadata dan pengalaman luas tim kami di bidang manajemen risiko",
+     "url": "https://web.archive.org/web/20181227124634/http://sayamodalin.co.id:80/aboutus.html",
+     "berkas": "sumber_halaman/X027__aboutus_html.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/X027__aboutus_html.txt",
+     "sha256_txt": "c16642c885ce8e87c0199b5ec282c6a5f29451a0b4049962a2747761100648bb",
+     "bukti_pdf": "bukti_pdf/X027/X027__aboutus_html.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X027/X027__aboutus_html.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X027/X027__aboutus_html__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Minitech Finance Indonesia, tanda terdaftar S-1061/NB.213/2018 tanggal 2018-11-28",
      "kutipan": "PT Minitech Finance Indonesia \nS-1061/NB.213/2018 \n28 November 2018 \nKonvensional",
@@ -10662,40 +10665,9 @@
      "asal": "halaman/pengumuman resmi ojk.go.id (PDF pengumuman asli)"
     }
    },
-   "masih_kosong": [
-    "rencana_sdm"
-   ],
-   "penelusuran_isian_kosong": {
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
-     "daftar_berkas": [
-      "X027__aboutus_html.txt",
-      "X027__borrow_html.txt",
-      "X027__kebijakan_privasi_html.txt",
-      "X027__p2_ojk_14okt2020.txt",
-      "X027__p2_putusan_ma.txt",
-      "X027__p2_wb_20181227_helpcenter.txt",
-      "X027__p2_wb_20181227_invest.txt",
-      "X027__p2_wb_20181227_protocol_borrow.txt",
-      "X027__p2_wb_20181227_protocol_invest.txt",
-      "X027__p2_wb_20200311_pengaduan.txt",
-      "X027__p2_wb_20200812_home.txt",
-      "X027__syarat_ketentuan_html.txt",
-      "X027_pt_minitech_finance_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X027__aboutus_html.txt (tidak ada nama direksi atau jumlah karyawan)",
-      "X027__p2_ojk_14okt2020.txt (direktori OJK, bukan halaman SDM)",
-      "X027__p2_wb_20200311_pengaduan.txt dan X027__kebijakan_privasi_html.txt (menyebut 'Tim Layanan Konsumen' sebagai tim internal, tanpa jumlah atau susunan tim)",
-      "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
-      "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini",
-      "grep karyawan|pegawai pada X027: hanya 'Kode Etik Pegawai' OJK (X027__p2_ojk_14okt2020.txt baris 21), bukan jumlah",
-      "periksa.py grep X027 \"karyawan|SDM|tenaga kerja\": tidak ada kutipan yang memenuhi isi"
-     ]
-    }
-   },
-   "catatan": "10_4: Entitas keluar. OJK (14 Oktober 2020) mencatat PT Minitech Finance Indonesia sebagai salah satu penyelenggara yang Surat Tanda Bukti Terdaftarnya dibatalkan. Itu status, bukan isian belum ada, jadi tidak dikutip. Berkas putusan MA kosong dari hasil. | 4_15: Berkas situs arsip (aboutus, borrow, kebijakan privasi, syarat ketentuan) tidak memuat angka pendapatan, biaya, atau direksi. Isian dibiarkan kosong. | 3_11: Situs sayamodalin.co.id hanya tersedia sebagai snapshot 2018-2020. Hotline 02122513048 dicatat sebagai layanan pelanggan. Kebijakan privasi dan syarat ketentuan tersedia (2020) tetapi tidak menyebut tahun berdiri atau pemegang saham. | 16_4: Entitas dibatalkan OJK 14 Oktober 2020; arsip yang dikutip hanya dari 27 Desember 2018 (sebelum batas 14 Oktober 2020). Perjanjian arsip 27 Desember 2018 adalah templat dengan kolom kosong (----), jadi hanya klausul yang dikutip. Konflik nama: syarat dan ketentuan (X027__syarat_ketentuan_html.txt, arsip 11 Maret 2020) menyebut SayaModalin sebagai 'PT Mitrausaha Indonesia Grup', sedangkan OJK 14 Oktober 2020 dan perjanjian arsip 27 Desember 2018 menyebut PT Minitech Finance Indonesia. Isian X027 hanya diambil dari perjanjian yang menyebut PT Minitech; halaman tanpa nama PT tidak dikutip."
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
+   "catatan": "10_4: Entitas keluar. OJK (14 Oktober 2020) mencatat PT Minitech Finance Indonesia sebagai salah satu penyelenggara yang Surat Tanda Bukti Terdaftarnya dibatalkan. Itu status, bukan isian belum ada, jadi tidak dikutip. Berkas putusan MA kosong dari hasil. | 4_15: Berkas situs arsip (aboutus, borrow, kebijakan privasi, syarat ketentuan) tidak memuat angka pendapatan, biaya, atau direksi. Isian dibiarkan kosong. | 3_11: Situs sayamodalin.co.id hanya tersedia sebagai snapshot 2018-2020. Hotline 02122513048 dicatat sebagai layanan pelanggan. Kebijakan privasi dan syarat ketentuan tersedia (2020) tetapi tidak menyebut tahun berdiri atau pemegang saham. | 16_4: Entitas dibatalkan OJK 14 Oktober 2020; arsip yang dikutip hanya dari 27 Desember 2018 (sebelum batas 14 Oktober 2020). Perjanjian arsip 27 Desember 2018 adalah templat dengan kolom kosong (----), jadi hanya klausul yang dikutip. Konflik nama: syarat dan ketentuan (X027__syarat_ketentuan_html.txt, arsip 11 Maret 2020) menyebut SayaModalin sebagai 'PT Mitrausaha Indonesia Grup', sedangkan OJK 14 Oktober 2020 dan perjanjian arsip 27 Desember 2018 menyebut PT Minitech Finance Indonesia. Isian X027 hanya diambil dari perjanjian yang menyebut PT Minitech; halaman tanpa nama PT tidak dikutip. | 17_m: Koordinator putaran 17d: isian dari berkas sumber yang sudah tersimpan."
   },
   {
    "kode": "X028",
@@ -11681,6 +11653,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia__teks.pdf"
     },
+    "calon_pelanggan_awal": {
+     "isi": "Ketentuan Penggunaan OK!P2P (arsip Wayback 7 Desember 2019) mensyaratkan pengguna berusia minimal 18 tahun dan memiliki kapasitas hukum untuk menyetujui ketentuan. Syarat ini berlaku untuk semua pengguna situs dan layanan, tidak khusus peminjam; syarat pekerjaan dan penghasilan peminjam tidak disebut di halaman ini.",
+     "kutipan": "Anda berusia minimal 18 tahun dan memiliki kapasitas hukum, hak, kuasa dan otoritas yang diperlukan untuk menyetujui Ketentuan-Ketentuan Penggunaan ini",
+     "url": "https://web.archive.org/web/20191207122841/http://www.okp2p.co.id/company",
+     "berkas": "sumber_halaman/X030__p2_wb_20191207_company.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/X030__p2_wb_20191207_company.txt",
+     "sha256_txt": "614a5be3faba4299d5e450a74c3ea2a72e01d02c7a815404da68383d4b54abd6",
+     "bukti_pdf": "bukti_pdf/X030/X030__p2_wb_20191207_company.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X030/X030__p2_wb_20191207_company.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X030/X030__p2_wb_20191207_company__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Oke Ptop Indonesia, tanda terdaftar S-601/NB.213/2019 tanggal 2019-10-30",
      "kutipan": "PT Oke Ptop Indonesia \nS-601/NB.213/2019 \n30 Oktober 2019 \nKonvensional",
@@ -11733,46 +11719,9 @@
      "asal": "halaman/pengumuman resmi ojk.go.id (PDF pengumuman asli)"
     }
    },
-   "masih_kosong": [
-    "calon_pelanggan_awal"
-   ],
-   "penelusuran_isian_kosong": {
-    "calon_pelanggan_awal": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
-     "daftar_berkas": [
-      "X030__linkedin_pt-oke-ptop-indonesia.txt",
-      "X030__loan_installmentproduct.txt",
-      "X030__loan_paydayproduct.txt",
-      "X030__p2_ojk_8sep2021.txt",
-      "X030__p2_putusan_ma.txt",
-      "X030__p2_wb_20191207_company.txt",
-      "X030__p2_wb_20191207_faq.txt",
-      "X030__p2_wb_20191207_kontak.txt",
-      "X030__p2_wb_20191207_loan.txt",
-      "X030__p2_wb_20191207_pendana.txt",
-      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
-      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf_ocr.txt",
-      "X030__p2_wb_20210921_beranda.txt",
-      "X030_pt_oke_ptop_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X030__p2_wb_20191207_faq.txt (plafon dan tenor saja, tidak ada syarat peminjam)",
-      "X030__p2_wb_20191207_loan.txt (memuat syarat dokumen KTP, selfie, slip gaji, tetapi halaman itu menyebut 'Fintek Digital Indonesia dengan merek OK!P2P', nama PT berbeda dari PT Oke Ptop Indonesia, sehingga tidak dikutip)",
-      "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
-      "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini",
-      "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
-      "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
-      "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
-      "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
-      "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
-      "isian ini tidak tercantum pada sumber di atas",
-      "periksa.py grep X030 \"pelanggan|pengguna|UMKM|mahasiswa\": tidak ada kutipan yang memenuhi isi",
-      "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh"
-     ]
-    }
-   },
-   "catatan": "10_5: Dokumen LK 2020 memuat akta perubahan (No. 02 tanggal 07 Desember 2020) dan modal saham; isian itu sudah ada di putaran sebelumnya dan tidak diulang. | 4_15: Laporan keuangan 2020 (arsip Wayback 2021-07-28) dipakai sebagai sumber utama. Beranda arsip 2021-09-21 tidak memuat wilayah atau segmen yang eksplisit. TKB90 hanya memuat rumus, tanpa angka. | 3_14: Cicilan (PRIBADI CICILAN, plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan) ada di X030__loan_installmentproduct.txt, tidak dikutip karena isian produk memakai berkas payday. Tanda terdaftar S-601/NB.213/2019 tanggal 30 Oktober 2019 (ENT). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt. | 16_4: Halaman Tentang Kami arsip 7 Desember 2019 dipakai untuk segmen, layanan, TKB90, dan mitra. Batas arsip 8 September 2021 dipatuhi. Kutipan dari halaman pinjaman dan pendana tidak dipakai karena menyebut 'Fintek Digital Indonesia dengan merek OK!P2P', nama PT berbeda. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
+   "catatan": "10_5: Dokumen LK 2020 memuat akta perubahan (No. 02 tanggal 07 Desember 2020) dan modal saham; isian itu sudah ada di putaran sebelumnya dan tidak diulang. | 4_15: Laporan keuangan 2020 (arsip Wayback 2021-07-28) dipakai sebagai sumber utama. Beranda arsip 2021-09-21 tidak memuat wilayah atau segmen yang eksplisit. TKB90 hanya memuat rumus, tanpa angka. | 3_14: Cicilan (PRIBADI CICILAN, plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan) ada di X030__loan_installmentproduct.txt, tidak dikutip karena isian produk memakai berkas payday. Tanda terdaftar S-601/NB.213/2019 tanggal 30 Oktober 2019 (ENT). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt. | 16_4: Halaman Tentang Kami arsip 7 Desember 2019 dipakai untuk segmen, layanan, TKB90, dan mitra. Batas arsip 8 September 2021 dipatuhi. Kutipan dari halaman pinjaman dan pendana tidak dipakai karena menyebut 'Fintek Digital Indonesia dengan merek OK!P2P', nama PT berbeda. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi). | 17_m: Koordinator putaran 17d: isian dari berkas sumber yang sudah tersimpan."
   },
   {
    "kode": "X031",
@@ -13947,6 +13896,104 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X037/X037__p2_ojk_pengembalian_2024.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X037/X037__p2_ojk_pengembalian_2024__teks.pdf"
     },
+    "calon_pelanggan_awal": {
+     "isi": "Syarat dan Ketentuan Dhanapala (arsip Wayback 19 Januari 2022): calon peminjam wajib melampirkan KTP, swafoto bersama KTP, NPWP, nama bank dan nomor rekening, serta data penghasilan minimal 3 (tiga) bulan terakhir; Dhanapala berwenang menentukan kelayakan kredit peminjam. Bagian Kelayakan Peminjam tidak menyebut batas usia atau jenis pekerjaan.",
+     "kutipan": "Pengguna yang ingin mengajukan sebagai Peminjam pada Situs/Aplikasi harus mencantumkan dokumen yang dipersyaratkan, termasuk namun tidak terbatas pada: Kartu Tanda Penduduk ... Swafoto/selfie calon Peminjam bersama dengan KTP; Nomor Pokok Wajib Pajak (NPWP); Nama bank penerbit dan nomor rekening bank; dan Penghasilan, minimal 3 (tiga) bulan terakhir. ... Dhanapala berwenang untuk menentukan kelayakan kredit (creditworthiness) dari Peminjam atas penerimaan suatu Pinjaman.",
+     "url": "https://web.archive.org/web/20220119200324/https://www.dhanapala.id/syarat-dan-ketentuan/",
+     "berkas": "sumber_halaman/X037__syarat_dan_ketentuan.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/X037__syarat_dan_ketentuan.txt",
+     "sha256_txt": "ec90c66ac967d7d4e1858eed1cef82b6e17cda8eef119c982d75c924d9df7d28",
+     "bukti_pdf": "bukti_pdf/X037/X037__syarat_dan_ketentuan.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X037/X037__syarat_dan_ketentuan.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X037/X037__syarat_dan_ketentuan__teks.pdf"
+    },
+    "biaya": {
+     "isi": "Syarat dan Ketentuan Dhanapala (arsip Wayback 19 Januari 2022): tagihan peminjam dapat memuat pokok pinjaman, bunga, denda keterlambatan, biaya awal, biaya fasilitas, biaya admin, biaya penagihan, dan biaya lain sesuai Perjanjian Pinjaman; Dhanapala tidak memungut biaya pendaftaran. Besaran tiap biaya tidak disebut di halaman ini (suku bunga per bulan menurut Katadata ada di isian tenor_dan_plafon).",
+     "kutipan": "Dhanapala tidak memungut biaya pendaftaran kepada Pengguna. ... Pembayaran kembali Pinjaman berdasarkan Tagihan yang diterima oleh Peminjam termasuk namun tidak terbatas pada pokok Pinjaman, bunga, denda keterlambatan, biaya awal, biaya fasilitas, biaya admin, biaya penagihan, dan biaya lain-lain (apabila ada sebagaimana disepakati dalam Perjanjian Pinjaman)",
+     "url": "https://web.archive.org/web/20220119200324/https://www.dhanapala.id/syarat-dan-ketentuan/",
+     "berkas": "sumber_halaman/X037__syarat_dan_ketentuan.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/X037__syarat_dan_ketentuan.txt",
+     "sha256_txt": "ec90c66ac967d7d4e1858eed1cef82b6e17cda8eef119c982d75c924d9df7d28",
+     "bukti_pdf": "bukti_pdf/X037/X037__syarat_dan_ketentuan.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X037/X037__syarat_dan_ketentuan.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X037/X037__syarat_dan_ketentuan__teks.pdf"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Syarat dan Ketentuan Dhanapala (arsip Wayback 19 Januari 2022): bila peminjam tidak membayar pada tanggal jatuh tempo, Dhanapala memberi peringatan; bila setelah peringatan tetap tidak membayar, peminjam dinyatakan wanprestasi, lalu Pendana sendiri atau melalui Dhanapala dapat melakukan penjadwalan ulang, persyaratan kembali, dan/atau restrukturisasi skema pelunasan, termasuk tindakan hukum.",
+     "kutipan": "Apabila Peminjam tidak melakukan pembayaran kembali atau pelunasan atas Pinjaman berdasarkan Tagihan pada tanggal jatuh tempo, maka Dhanapala akan memberikan peringatan kepada Peminjam. Dalam hal Peminjam tidak melakukan pembayaran kembali atau pelunasan atas Tagihan setelah diberikannya peringatan, maka Peminjam dinyatakan wanprestasi. Atas dasar wanprestasi, maka Pendana sendiri maupun melalui Dhanapala dapat melakukan penjadwalan ulang (rescheduling), persyaratan kembali (reconditioning) dan/atau restrukturisasi (restructuring) skema pembayaran kembali atau pelunasan atas Pinjaman, termasuk namun tidak terbatas pada melakukan tindakan hukum dalam proses penyelesaian pembayaran Pinjaman.",
+     "url": "https://web.archive.org/web/20220119200324/https://www.dhanapala.id/syarat-dan-ketentuan/",
+     "berkas": "sumber_halaman/X037__syarat_dan_ketentuan.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/X037__syarat_dan_ketentuan.txt",
+     "sha256_txt": "ec90c66ac967d7d4e1858eed1cef82b6e17cda8eef119c982d75c924d9df7d28",
+     "bukti_pdf": "bukti_pdf/X037/X037__syarat_dan_ketentuan.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X037/X037__syarat_dan_ketentuan.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X037/X037__syarat_dan_ketentuan__teks.pdf"
+    },
+    "layanan": {
+     "isi": "Syarat dan Ketentuan Dhanapala (arsip Wayback 19 Januari 2022): layanan berupa penyaluran fasilitas pinjaman oleh Pendana kepada Peminjam. Peminjam mengajukan Permintaan Pinjaman dengan menentukan nominal dan jangka waktu pelunasan; Dhanapala menganalisis dan menilai peminjam, sendiri atau bersama pihak ketiga; setelah disetujui, peminjam mengikatkan diri dalam Perjanjian Pinjaman.",
+     "kutipan": "layanan yang disediakan oleh Dhanapala melalui Situs/Aplikasi dapat termasuk namun tidak terbatas pada penyaluran fasilitas Pinjaman oleh Pendana kepada Peminjam ... Apabila terdapat Permintaan Pinjaman, maka Dhanapala akan melakukan analisis dan penilaian yang dapat dilakukan sendiri atau bersama-sama dengan pihak ketiga (apabila diperlukan) atas Peminjam tersebut. ... Peminjam harus menentukan besaran nominal Pinjaman dan jangka waktu untuk pembayaran kembali atau pelunasan atas Pinjaman. ... Setelah pengajuan Permintaan Pinjaman disetujui, maka Peminjam setuju dan sepakat untuk mengikatkan diri dalam Perjanjian Pinjaman",
+     "url": "https://web.archive.org/web/20220119200324/https://www.dhanapala.id/syarat-dan-ketentuan/",
+     "berkas": "sumber_halaman/X037__syarat_dan_ketentuan.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/X037__syarat_dan_ketentuan.txt",
+     "sha256_txt": "ec90c66ac967d7d4e1858eed1cef82b6e17cda8eef119c982d75c924d9df7d28",
+     "bukti_pdf": "bukti_pdf/X037/X037__syarat_dan_ketentuan.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X037/X037__syarat_dan_ketentuan.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X037/X037__syarat_dan_ketentuan__teks.pdf"
+    },
+    "produk": {
+     "isi": "Menurut Katadata (23 Juli 2024, mengutip laman resmi Tokopedia), Dhanapala menawarkan pinjaman online tanpa agunan, dan melalui infrastruktur Dhanapala para pegiat usaha di Tokopedia, termasuk UMKM lokal, dapat mengajukan pinjaman modal usaha lewat fitur Modal Toko. Waktu berlakunya ketentuan produk ini tidak disebut.",
+     "kutipan": "Melalui infrastruktur Dhanapala, para pegiat usaha di Tokopedia, termasuk UMKM lokal dapat mengajukan pinjaman modal usaha melalui Modal Toko dengan syarat dan ketentuan berlaku. ... Dikutip dari laman resmi Tokopedia, Dhanapala menawarkan pinjaman online tanpa agunan",
+     "url": "https://katadata.co.id/digital/fintech/669f55f09b5fd/pinjol-dhanapala-yang-terafiliasi-tokopedia-tutup",
+     "berkas": "sumber_halaman/X037__p2_media_katadata_tutup.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "media",
+     "bukti_txt": "sumber_halaman/X037__p2_media_katadata_tutup.txt",
+     "sha256_txt": "135609046a4814f7d99819a0ceb0362eb846b171ea1f225932802c1c3b7d8c77",
+     "bukti_pdf": "bukti_pdf/X037/X037__p2_media_katadata_tutup.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X037/X037__p2_media_katadata_tutup.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X037/X037__p2_media_katadata_tutup__teks.pdf"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Menurut Katadata (23 Juli 2024, mengutip laman resmi Tokopedia): nominal pinjaman \"minimal Rp 2 juta - Rp 5 juta\", tenor 3-6 bulan dengan suku bunga 2.99% per bulan, dan pelaku usaha dapat mengajukan pinjaman modal usaha hingga Rp 200 juta. Waktu berlakunya angka ini tidak disebut.",
+     "kutipan": "Dhanapala menawarkan pinjaman online tanpa agunan dengan nominal pinjaman minimal Rp 2 juta - Rp 5 juta. Tenor pinjaman 3- 6 bulan dengan suku bunga 2.99% per bulan. Pelaku usaha juga bisa mengajukan pinjaman modal usaha hingga Rp 200 juta.",
+     "url": "https://katadata.co.id/digital/fintech/669f55f09b5fd/pinjol-dhanapala-yang-terafiliasi-tokopedia-tutup",
+     "berkas": "sumber_halaman/X037__p2_media_katadata_tutup.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "media",
+     "bukti_txt": "sumber_halaman/X037__p2_media_katadata_tutup.txt",
+     "sha256_txt": "135609046a4814f7d99819a0ceb0362eb846b171ea1f225932802c1c3b7d8c77",
+     "bukti_pdf": "bukti_pdf/X037/X037__p2_media_katadata_tutup.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X037/X037__p2_media_katadata_tutup.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X037/X037__p2_media_katadata_tutup__teks.pdf"
+    },
+    "segmen": {
+     "isi": "Sasaran yang disebut: pegiat usaha di Tokopedia, termasuk UMKM lokal, yang mengajukan pinjaman modal usaha melalui Modal Toko (Katadata, 23 Juli 2024).",
+     "kutipan": "Melalui infrastruktur Dhanapala, para pegiat usaha di Tokopedia, termasuk UMKM lokal dapat mengajukan pinjaman modal usaha melalui Modal Toko",
+     "url": "https://katadata.co.id/digital/fintech/669f55f09b5fd/pinjol-dhanapala-yang-terafiliasi-tokopedia-tutup",
+     "berkas": "sumber_halaman/X037__p2_media_katadata_tutup.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "media",
+     "bukti_txt": "sumber_halaman/X037__p2_media_katadata_tutup.txt",
+     "sha256_txt": "135609046a4814f7d99819a0ceb0362eb846b171ea1f225932802c1c3b7d8c77",
+     "bukti_pdf": "bukti_pdf/X037/X037__p2_media_katadata_tutup.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X037/X037__p2_media_katadata_tutup.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X037/X037__p2_media_katadata_tutup__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Semangat Gotong Royong, izin usaha KEP-23/D.05/2021 tanggal 2021-04-14",
      "kutipan": "PT Semangat Gotong Royong \nKEP-23/D.05/2021 \n14 April 2021 \nKonvensional",
@@ -14020,144 +14067,11 @@
     }
    },
    "masih_kosong": [
-    "segmen",
-    "calon_pelanggan_awal",
-    "produk",
-    "layanan",
     "wilayah",
     "pendapatan",
-    "biaya",
-    "tenor_dan_plafon",
-    "rencana_gagal_bayar",
     "rencana_sdm"
    ],
    "penelusuran_isian_kosong": {
-    "segmen": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "X037__desktop_slots_big_time_gaming.txt",
-      "X037__desktop_terms_of_use.txt",
-      "X037__kebijakan_privasi.txt",
-      "X037__mobile_casino_sexy_baccarat.txt",
-      "X037__p2_media_bisnis_likuidasi.txt",
-      "X037__p2_media_katadata_tutup.txt",
-      "X037__p2_ojk_pengembalian_2024.txt",
-      "X037__p2_putusan_ma.txt",
-      "X037__p2_wb_20190921_beranda.txt",
-      "X037__p2_wb_20220119_hubungi_kami.txt",
-      "X037__syarat_dan_ketentuan.txt",
-      "X037_pt_semangat_gotong_royong.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X037__kebijakan_privasi.txt (tidak ada sasaran pasar)",
-      "X037__p2_wb_20190921_beranda.txt (dhanapala.id 21 Sep 2019): halaman pemeliharaan 155 karakter, tidak ada segmen",
-      "X037__p2_wb_20220119_hubungi_kami.txt (19 Jan 2022): hanya email bantuan dan alamat, tidak ada segmen",
-      "X037__syarat_dan_ketentuan.txt (syarat umum tanpa sasaran pasar fintech; halaman judi tidak dipakai)",
-      "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
-      "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
-      "arsip.py daftar dhanapala.id: 0 tangkapan",
-      "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
-      "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
-      "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)",
-      "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
-      "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai"
-     ]
-    },
-    "calon_pelanggan_awal": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "X037__desktop_slots_big_time_gaming.txt",
-      "X037__desktop_terms_of_use.txt",
-      "X037__kebijakan_privasi.txt",
-      "X037__mobile_casino_sexy_baccarat.txt",
-      "X037__p2_media_bisnis_likuidasi.txt",
-      "X037__p2_media_katadata_tutup.txt",
-      "X037__p2_ojk_pengembalian_2024.txt",
-      "X037__p2_putusan_ma.txt",
-      "X037__p2_wb_20190921_beranda.txt",
-      "X037__p2_wb_20220119_hubungi_kami.txt",
-      "X037__syarat_dan_ketentuan.txt",
-      "X037_pt_semangat_gotong_royong.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X037__kebijakan_privasi.txt (tidak ada syarat peminjam)",
-      "X037__p2_wb_20190921_beranda.txt: pemeliharaan, tidak ada isi",
-      "X037__p2_wb_20220119_hubungi_kami.txt: tidak ada syarat peminjam",
-      "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
-      "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
-      "arsip.py daftar dhanapala.id: 0 tangkapan",
-      "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
-      "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
-      "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)",
-      "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
-      "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai"
-     ]
-    },
-    "produk": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "X037__desktop_slots_big_time_gaming.txt",
-      "X037__desktop_terms_of_use.txt",
-      "X037__kebijakan_privasi.txt",
-      "X037__mobile_casino_sexy_baccarat.txt",
-      "X037__p2_media_bisnis_likuidasi.txt",
-      "X037__p2_media_katadata_tutup.txt",
-      "X037__p2_ojk_pengembalian_2024.txt",
-      "X037__p2_putusan_ma.txt",
-      "X037__p2_wb_20190921_beranda.txt",
-      "X037__p2_wb_20220119_hubungi_kami.txt",
-      "X037__syarat_dan_ketentuan.txt",
-      "X037_pt_semangat_gotong_royong.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X037__desktop_slots_big_time_gaming.txt, X037__desktop_terms_of_use.txt, X037__mobile_casino_sexy_baccarat.txt (konten judi online, halaman dihapus dari batch dan tidak dipakai)",
-      "X037__kebijakan_privasi.txt (tidak ada produk pinjaman)",
-      "X037__p2_wb_20190921_beranda.txt: pemeliharaan",
-      "X037__p2_wb_20220119_hubungi_kami.txt: tidak ada produk",
-      "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
-      "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
-      "arsip.py daftar dhanapala.id: 0 tangkapan",
-      "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
-      "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
-      "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)",
-      "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
-      "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai"
-     ]
-    },
-    "layanan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "X037__desktop_slots_big_time_gaming.txt",
-      "X037__desktop_terms_of_use.txt",
-      "X037__kebijakan_privasi.txt",
-      "X037__mobile_casino_sexy_baccarat.txt",
-      "X037__p2_media_bisnis_likuidasi.txt",
-      "X037__p2_media_katadata_tutup.txt",
-      "X037__p2_ojk_pengembalian_2024.txt",
-      "X037__p2_putusan_ma.txt",
-      "X037__p2_wb_20190921_beranda.txt",
-      "X037__p2_wb_20220119_hubungi_kami.txt",
-      "X037__syarat_dan_ketentuan.txt",
-      "X037_pt_semangat_gotong_royong.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X037__desktop_terms_of_use.txt (konten judi online, tidak dipakai)",
-      "X037__p2_wb_20190921_beranda.txt: pemeliharaan",
-      "X037__p2_wb_20220119_hubungi_kami.txt: hanya menyebut FAQ dan email, tidak menjelaskan cara kerja layanan",
-      "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
-      "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
-      "arsip.py daftar dhanapala.id: 0 tangkapan",
-      "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
-      "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
-      "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)",
-      "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
-      "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai"
-     ]
-    },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
      "berkas_arsip_diperiksa": 12,
@@ -14218,96 +14132,6 @@
       "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai"
      ]
     },
-    "biaya": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "X037__desktop_slots_big_time_gaming.txt",
-      "X037__desktop_terms_of_use.txt",
-      "X037__kebijakan_privasi.txt",
-      "X037__mobile_casino_sexy_baccarat.txt",
-      "X037__p2_media_bisnis_likuidasi.txt",
-      "X037__p2_media_katadata_tutup.txt",
-      "X037__p2_ojk_pengembalian_2024.txt",
-      "X037__p2_putusan_ma.txt",
-      "X037__p2_wb_20190921_beranda.txt",
-      "X037__p2_wb_20220119_hubungi_kami.txt",
-      "X037__syarat_dan_ketentuan.txt",
-      "X037_pt_semangat_gotong_royong.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X037 dua arsip: tidak ada informasi biaya",
-      "X037__syarat_dan_ketentuan.txt (tidak ada biaya pinjaman)",
-      "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
-      "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
-      "arsip.py daftar dhanapala.id: 0 tangkapan",
-      "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
-      "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
-      "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)",
-      "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
-      "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai"
-     ]
-    },
-    "tenor_dan_plafon": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "X037__desktop_slots_big_time_gaming.txt",
-      "X037__desktop_terms_of_use.txt",
-      "X037__kebijakan_privasi.txt",
-      "X037__mobile_casino_sexy_baccarat.txt",
-      "X037__p2_media_bisnis_likuidasi.txt",
-      "X037__p2_media_katadata_tutup.txt",
-      "X037__p2_ojk_pengembalian_2024.txt",
-      "X037__p2_putusan_ma.txt",
-      "X037__p2_wb_20190921_beranda.txt",
-      "X037__p2_wb_20220119_hubungi_kami.txt",
-      "X037__syarat_dan_ketentuan.txt",
-      "X037_pt_semangat_gotong_royong.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X037 dua arsip: tidak ada informasi tenor atau plafon",
-      "X037__syarat_dan_ketentuan.txt (tidak ada tenor atau plafon pinjaman)",
-      "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
-      "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
-      "arsip.py daftar dhanapala.id: 0 tangkapan",
-      "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
-      "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
-      "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)",
-      "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
-      "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai"
-     ]
-    },
-    "rencana_gagal_bayar": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "X037__desktop_slots_big_time_gaming.txt",
-      "X037__desktop_terms_of_use.txt",
-      "X037__kebijakan_privasi.txt",
-      "X037__mobile_casino_sexy_baccarat.txt",
-      "X037__p2_media_bisnis_likuidasi.txt",
-      "X037__p2_media_katadata_tutup.txt",
-      "X037__p2_ojk_pengembalian_2024.txt",
-      "X037__p2_putusan_ma.txt",
-      "X037__p2_wb_20190921_beranda.txt",
-      "X037__p2_wb_20220119_hubungi_kami.txt",
-      "X037__syarat_dan_ketentuan.txt",
-      "X037_pt_semangat_gotong_royong.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X037 dua arsip: tidak ada informasi penagihan atau gagal bayar",
-      "X037__syarat_dan_ketentuan.txt (tidak ada rencana gagal bayar)",
-      "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
-      "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
-      "arsip.py daftar dhanapala.id: 0 tangkapan",
-      "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
-      "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
-      "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)",
-      "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
-      "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai"
-     ]
-    },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
      "berkas_arsip_diperiksa": 12,
@@ -14340,7 +14164,7 @@
      ]
     }
    },
-   "catatan": "10_4: Entitas keluar (izin dicabut OJK, Juli 2024). Kalimat tahun berdiri berasal dari Katadata yang menyebut Dhanapala, nama layanan PT Semangat Gotong Royong, dan dicatat sebagai jenis sumber media. Halaman judi online di berkas X037 tidak dipakai. | 4_10: Nama PT pemilik Dhanapala: PT Semangat Gotong Royong (OJK). PT Akur Dana Abadi (Jembatan Emas) adalah entitas lain dan DITOLAK. Halaman spam judi di berkas arsip dhanapala.id tidak dipakai. Tahun berdiri Mei 2019 hanya ada di blurb berita yang tidak jelas keterkaitannya, tidak dipakai. | 3_11: Halaman dhanapala.id tahun 2024-2025 (desktop, mobile, dan slot) berisi situs judi online dan tidak dipakai sama sekali; arsip 2024 dihapus dari batch sebagai judi. Kebijakan privasi (13 Agu 2020) dipakai untuk deskripsi dan rencana data karena merujuk langsung ke PT Semangat Gotong Royong. Izin usaha KEP-23/D.05/2021 tidak ada di sumber yang dikutip, hanya di daftar. Riwayat diambil dari siaran pers OJK 2024 (salinan Wayback 12 Jul 2024). Tambahan dari media yang sudah disimpan: Bisnis.com (14 Agu 2024, X037__p2_media_bisnis_likuidasi.txt, url https://finansial.bisnis.com/read/20240815/563/1791327/pinjol-dhanapala-resmi-bentuk-tim-likuidasi-pembubaran-tenggat-kerja-60-hari) menulis PT Semangat Gotong Royong memulai likuidasi, keputusan pemegang saham 4 Agustus 2024, pengumuman pembubaran 14 Agustus 2024. Katadata (X037__p2_media_katadata_tutup.txt, url https://katadata.co.id/digital/fintech/669f55f09b5fd/pinjol-dhanapala-yang-terafiliasi-tokopedia-tutup) menulis Dhanapala mengembalikan izin usaha ke OJK dan tak lagi melayani pinjaman per awal Juli (5/7), serta situs resmi Dhanapala tidak dapat ditemukan. | 16_8: Dua calon URL (dhanapala.id/ 2019 dan dhanapala.id/hubungi-kami/ 2022). Beranda 2019 berisi halaman pemeliharaan; halaman hubungi kami hanya memuat email bantuan@dhanapala.id dan alamat kantor. Tidak ada PT lain yang disebut di kedua arsip. Tidak ada isian baru yang bisa dikutip dari arsip dalam batas tanggal 5 Juli 2024."
+   "catatan": "10_4: Entitas keluar (izin dicabut OJK, Juli 2024). Kalimat tahun berdiri berasal dari Katadata yang menyebut Dhanapala, nama layanan PT Semangat Gotong Royong, dan dicatat sebagai jenis sumber media. Halaman judi online di berkas X037 tidak dipakai. | 4_10: Nama PT pemilik Dhanapala: PT Semangat Gotong Royong (OJK). PT Akur Dana Abadi (Jembatan Emas) adalah entitas lain dan DITOLAK. Halaman spam judi di berkas arsip dhanapala.id tidak dipakai. Tahun berdiri Mei 2019 hanya ada di blurb berita yang tidak jelas keterkaitannya, tidak dipakai. | 3_11: Halaman dhanapala.id tahun 2024-2025 (desktop, mobile, dan slot) berisi situs judi online dan tidak dipakai sama sekali; arsip 2024 dihapus dari batch sebagai judi. Kebijakan privasi (13 Agu 2020) dipakai untuk deskripsi dan rencana data karena merujuk langsung ke PT Semangat Gotong Royong. Izin usaha KEP-23/D.05/2021 tidak ada di sumber yang dikutip, hanya di daftar. Riwayat diambil dari siaran pers OJK 2024 (salinan Wayback 12 Jul 2024). Tambahan dari media yang sudah disimpan: Bisnis.com (14 Agu 2024, X037__p2_media_bisnis_likuidasi.txt, url https://finansial.bisnis.com/read/20240815/563/1791327/pinjol-dhanapala-resmi-bentuk-tim-likuidasi-pembubaran-tenggat-kerja-60-hari) menulis PT Semangat Gotong Royong memulai likuidasi, keputusan pemegang saham 4 Agustus 2024, pengumuman pembubaran 14 Agustus 2024. Katadata (X037__p2_media_katadata_tutup.txt, url https://katadata.co.id/digital/fintech/669f55f09b5fd/pinjol-dhanapala-yang-terafiliasi-tokopedia-tutup) menulis Dhanapala mengembalikan izin usaha ke OJK dan tak lagi melayani pinjaman per awal Juli (5/7), serta situs resmi Dhanapala tidak dapat ditemukan. | 16_8: Dua calon URL (dhanapala.id/ 2019 dan dhanapala.id/hubungi-kami/ 2022). Beranda 2019 berisi halaman pemeliharaan; halaman hubungi kami hanya memuat email bantuan@dhanapala.id dan alamat kantor. Tidak ada PT lain yang disebut di kedua arsip. Tidak ada isian baru yang bisa dikutip dari arsip dalam batas tanggal 5 Juli 2024. | 17_m: Koordinator putaran 17d. Dhanapala termasuk 9 penyelenggara yang izin usahanya dicabut (KEP-35/D.06/2024, 5 Juli 2024). Isian dari Syarat dan Ketentuan arsip 19 Januari 2022 (sebelum pencabutan) dan berita Katadata 23 Juli 2024 yang mengutip laman resmi Tokopedia."
   },
   {
    "kode": "X038",

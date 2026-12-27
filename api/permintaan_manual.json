@@ -974,10 +974,10 @@
 "agen": "P9_10",
 "kode": "S003",
 "url": "https://www.cicil.co.id/about-us",
-"alasan": "diblokir pemeriksaan keamanan (WAF, bukan captcha)",
+"alasan": "diblokir pemeriksaan keamanan (WAF, bukan captcha) | ditutup koordinator 27 Desember 2026: halaman yang sama sudah tersimpan dari unduhan langsung (sumber_halaman/S003__live_02.txt, https://www.cicil.co.id/about-us) dan dipakai untuk isian pemegang_saham; halaman itu tidak memuat akta pendirian. Direksi sudah terisi dari laporan keuangan audit 2024 (S003__live_pdf_07_ocr.txt).",
 "dicari": "direksi dan komisaris, akta pendirian PT Cicil Solusi Mitra Teknologi",
 "nama_saran": "S003__manual_direksi_dan_komisaris_akta_pendirian_pt__54",
-"status": "menunggu",
+"status": "ditolak",
 "berkas": [],
 "berkas_terbit": []
 },

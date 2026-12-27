@@ -252,6 +252,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia__teks.pdf"
    ]
   },
+  "calon_pelanggan_awal": {
+   "isi": "Ketentuan Penggunaan OK!P2P (arsip Wayback 7 Desember 2019) mensyaratkan pengguna berusia minimal 18 tahun dan memiliki kapasitas hukum untuk menyetujui ketentuan. Syarat ini berlaku untuk semua pengguna situs dan layanan, tidak khusus peminjam; syarat pekerjaan dan penghasilan peminjam tidak disebut di halaman ini.",
+   "kutipan": "Anda berusia minimal 18 tahun dan memiliki kapasitas hukum, hak, kuasa dan otoritas yang diperlukan untuk menyetujui Ketentuan-Ketentuan Penggunaan ini",
+   "url": "https://web.archive.org/web/20191207122841/http://www.okp2p.co.id/company",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__p2_wb_20191207_company.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__p2_wb_20191207_company.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__p2_wb_20191207_company__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Oke Ptop Indonesia, tanda terdaftar S-601/NB.213/2019 tanggal 2019-10-30",
    "kutipan": "PT Oke Ptop Indonesia \nS-601/NB.213/2019 \n30 Oktober 2019 \nKonvensional",
@@ -288,9 +299,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "calon_pelanggan_awal"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X030_pt_oke_ptop_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__linkedin_pt-oke-ptop-indonesia.txt",

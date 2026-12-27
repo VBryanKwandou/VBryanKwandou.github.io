@@ -45057,6 +45057,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G024/G024__p2_wb_20200117_r3_team_2020.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G024/G024__p2_wb_20200117_r3_team_2020__teks.pdf"
     },
+    "wilayah": {
+     "isi": "Profil PinBee di Gust (direktori startup pihak ketiga, diakses 27 Desember 2026; tanggal profil tidak tertulis) menyebut aplikasi dikembangkan untuk beroperasi di Indonesia, dengan lokasi perusahaan Jakarta. Tidak ada rincian kota atau provinsi layanan; tahap produk di profil itu tercatat Product In Development.",
+     "kutipan": "PinBee, a Fintech application (social finance) which is developed to be operational in Indonesia ... Stage Product In Development ... Location Jakarta, Indonesia",
+     "url": "https://gust.com/companies/pinbee",
+     "berkas": "sumber_halaman/G024__p2_gust_pinbee.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/G024__p2_gust_pinbee.txt",
+     "sha256_txt": "0225a2f0b66d7c2457557475851c3d1b21b53e8e3c2f2d61ca29175f03e80f7c",
+     "bukti_pdf": "bukti_pdf/G024/G024__p2_gust_pinbee.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G024/G024__p2_gust_pinbee.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G024/G024__p2_gust_pinbee__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Teknologi Finansial Asia, tanda terdaftar S -727/NB.213/2019 tanggal 2019-12-20",
      "kutipan": "PT Teknologi Finansial Asia \nS -727/NB.213/2019 \n20 Desember 2019 \nKonvensional",
@@ -45124,7 +45138,6 @@
     "calon_pelanggan_awal",
     "produk",
     "layanan",
-    "wilayah",
     "pendapatan",
     "biaya",
     "tenor_dan_plafon",
@@ -45218,28 +45231,6 @@
       "cari: periksa.py grep G024 (kata kunci 'layanan' dan istilah terkait) tanpa hasil yang bisa dikutip",
       "layanan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
       "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok"
-     ]
-    },
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 5,
-     "daftar_berkas": [
-      "G024__about_us_html.txt",
-      "G024__p2_direktori_newall.txt",
-      "G024__p2_gust_pinbee.txt",
-      "G024__p2_wb_20200117_r3_team_2020.txt",
-      "G024_pt_teknologi_finansial_asia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'wilayah'",
-      "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
-      "WebSearch \"PT Teknologi Finansial Asia\" PiNBee (tidak ada hasil identitas PT)",
-      "arsip.py daftar tfa.co.id (tidak ada tangkapan)",
-      "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
-      "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
-      "cari: periksa.py grep G024 (kata kunci 'wilayah' dan istilah terkait) tanpa hasil yang bisa dikutip",
-      "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
-      "wilayah: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
      ]
     },
     "pendapatan": {
@@ -45353,7 +45344,7 @@
      ]
     }
    },
-   "catatan": "10_2: Entitas gagal. Berkas G024__about_us_html.txt (arsip 2011) ditolak karena profil PT Teleforindo Asia. Halaman tim arsip 2020 dipakai untuk direksi dengan catatan: halaman tidak menyebut nama PT atau aplikasi, dan domain tfa.co.id dipakai PiNBee menurut daftar OJK di G024__p2_direktori_newall.txt. Penguji perlu memastikan keterkaitannya. | 4_6: about_us_html memuat profil PT. TELEFORINDO ASIA (perusahaan lain), ditolak. Direktori Newall hanya memuat status OJK, tanpa profil bisnis. | 3_1: Halaman about_us (arsip 2011, tfa.co.id) berisi profil PT Teleforindo Asia yang bergerak di VSAT, bukan PiNBee. Halaman itu ditolak sebagai sumber. Domain tfa.co.id kemungkinan dimiliki pihak lain. Situs resmi PiNBee tidak ditemukan di berkas yang tersimpan. | : Arsip tfa.co.id (about_us 2011 dan beranda 2020) menggambarkan PT Teleforindo Asia, perusahaan layanan VSAT satelit, dan beranda berupa halaman domain tidak aktif. Sumber tidak cocok dengan nama PT maupun aplikasi PiNBee, sehingga diabaikan sesuai aturan 4. Semua isian kosong. | 14g: Situs tfa.co.id dipakai dua perusahaan berbeda: arsip 2011 milik PT Teleforindo Asia (VSAT, G024__about_us_html.txt, tidak dipakai), arsip 2020 milik penyelenggara PiNBee (halaman Tim). Profil Gust dihubungkan ke PiNBee melalui nama Gerald Hutagalung yang tercantum di keduanya."
+   "catatan": "10_2: Entitas gagal. Berkas G024__about_us_html.txt (arsip 2011) ditolak karena profil PT Teleforindo Asia. Halaman tim arsip 2020 dipakai untuk direksi dengan catatan: halaman tidak menyebut nama PT atau aplikasi, dan domain tfa.co.id dipakai PiNBee menurut daftar OJK di G024__p2_direktori_newall.txt. Penguji perlu memastikan keterkaitannya. | 4_6: about_us_html memuat profil PT. TELEFORINDO ASIA (perusahaan lain), ditolak. Direktori Newall hanya memuat status OJK, tanpa profil bisnis. | 3_1: Halaman about_us (arsip 2011, tfa.co.id) berisi profil PT Teleforindo Asia yang bergerak di VSAT, bukan PiNBee. Halaman itu ditolak sebagai sumber. Domain tfa.co.id kemungkinan dimiliki pihak lain. Situs resmi PiNBee tidak ditemukan di berkas yang tersimpan. | : Arsip tfa.co.id (about_us 2011 dan beranda 2020) menggambarkan PT Teleforindo Asia, perusahaan layanan VSAT satelit, dan beranda berupa halaman domain tidak aktif. Sumber tidak cocok dengan nama PT maupun aplikasi PiNBee, sehingga diabaikan sesuai aturan 4. Semua isian kosong. | 14g: Situs tfa.co.id dipakai dua perusahaan berbeda: arsip 2011 milik PT Teleforindo Asia (VSAT, G024__about_us_html.txt, tidak dipakai), arsip 2020 milik penyelenggara PiNBee (halaman Tim). Profil Gust dihubungkan ke PiNBee melalui nama Gerald Hutagalung yang tercantum di keduanya. | 17_m: Koordinator putaran 17d: isian dari berkas sumber yang sudah tersimpan."
   },
   {
    "kode": "G025",

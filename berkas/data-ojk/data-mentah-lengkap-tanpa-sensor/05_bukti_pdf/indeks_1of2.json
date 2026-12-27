@@ -5476,5 +5476,19 @@
   "cetak_teks": "bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf",
   "sha256_cetak_teks": "55932e52077d6dfa0f66553dc5c63fef14558a75d52b8fe4120b275626f259dc",
   "selesai": true
+ },
+ "X025__p2_wb_20210417_google_play.txt": {
+  "kode": "X025",
+  "berkas_txt": "sumber_halaman/X025__p2_wb_20210417_google_play.txt",
+  "sha256_txt": "61ec6778d414805385a27d41c471935445775714af1bd29d2098d171cabe17d0",
+  "url": "https://web.archive.org/web/20210417052453/https://play.google.com/store/apps/details?id=ksg.p2p.kfund",
+  "diakses": "",
+  "cetak_halaman": "bukti_pdf/X025/X025__p2_wb_20210417_google_play.pdf",
+  "sha256_cetak": "8b6b56cf2ae0908ef4115021d8f2d075ff60bb738ae5e521d0097d798d38af66",
+  "cara_cetak": "arsip_wayback_id",
+  "kemiripan_teks": 0.55,
+  "cetak_teks": "bukti_pdf/X025/X025__p2_wb_20210417_google_play__teks.pdf",
+  "sha256_cetak_teks": "3c32acdc2f68b569cd8f89fc15e395a45cb75d06fa9a8c68bc99df291e2a87ac",
+  "selesai": true
  }
 }
