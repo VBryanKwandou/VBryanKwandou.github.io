@@ -159,6 +159,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_putusan_ma_zaed397d__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"ALFA FINTECH INDONESIA\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 201-500 karyawan; 12 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Lihat seluruh 12 karyawan ... Ukuran perusahaan 201-500 karyawan",
+   "url": "https://id.linkedin.com/company/alfa-fintech-indonesia",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__linkedin_alfa-fintech-indonesia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Tahun pendirian 2018 menurut halaman perusahaan LinkedIn \"ALFA FINTECH INDONESIA\" (diisi sendiri oleh perusahaan; diakses 27 Desember 2026).",
+   "kutipan": "Tahun Pendirian 2018",
+   "url": "https://id.linkedin.com/company/alfa-fintech-indonesia",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__linkedin_alfa-fintech-indonesia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Alfa Fintech Indonesia, tanda terdaftar S-389/NB.213/2018 tanggal 2018-06-08",
    "kutipan": "PT Alfa Fintech Indonesia \nS-389/NB.213/2018 \n08 Juni 2018 \nKonvensional",
@@ -204,8 +226,7 @@
  },
  "masih_kosong": [
   "pendapatan",
-  "rencana_data",
-  "rencana_sdm"
+  "rencana_data"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X001_pt_alfa_fintech_indonesia.txt",
@@ -214,6 +235,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__linkedin_alfa-fintech-indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
@@ -237,6 +259,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__cara_memilih_produk_investasi_yang_memiliki_risiko__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__cara_menghindari_biaya_tersembunyi_dalam_investasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_finaton_profil.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X001/X001__p2_finaton_profil__teks.pdf",
@@ -249,6 +273,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X001_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X001_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X001_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__linkedin_alfa-fintech-indonesia.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X001/X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.pdf",

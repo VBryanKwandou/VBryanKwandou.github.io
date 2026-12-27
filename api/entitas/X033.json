@@ -47,6 +47,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_daftar_ojk_10jan2021__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"PT. Prima Fintech Indonesia (Teman Prima)\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 51-200 karyawan; 3 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Lihat seluruh 3 karyawan ... Ukuran perusahaan 51-200 karyawan",
+   "url": "https://id.linkedin.com/company/teman-prima",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__linkedin_teman-prima.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__linkedin_teman-prima.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__linkedin_teman-prima__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Prima Fintech Indonesia, tanda terdaftar S-615/NB.213/2019 tanggal 2019-10-30",
    "kutipan": "PT Prima Fintech Indonesia \nS-615/NB.213/2019 \n30 Oktober 2019 \nKonvensional",
@@ -87,16 +98,18 @@
   "biaya",
   "tenor_dan_plafon",
   "rencana_gagal_bayar",
-  "rencana_data",
-  "rencana_sdm"
+  "rencana_data"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X033_pt_prima_fintech_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__linkedin_teman-prima.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_bisnis_daftar_2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_daftar_ojk_10jan2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_ojk_8sep2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_riwayat_newall.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X033__p2_wb_20221203_privacy_policy_2022.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__linkedin_teman-prima.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__linkedin_teman-prima__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_daftar_ojk_10jan2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_ojk_8sep2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X033/X033__p2_ojk_8sep2021__teks.pdf",
@@ -107,6 +120,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X033_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X033_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X033_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X033/X033__linkedin_teman-prima.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X033/X033__p2_bisnis_daftar_2021.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X033/X033__p2_daftar_ojk_10jan2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X033/X033__p2_ojk_8sep2021.html",

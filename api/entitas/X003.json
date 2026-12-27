@@ -180,6 +180,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X003/X003__p2_wb_20190718_fax_index_2019__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"PT ARTHA SIMO INDONESIA\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 4 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Lihat seluruh 4 karyawan ... Ukuran perusahaan 11-50 karyawan",
+   "url": "https://id.linkedin.com/company/pt-artha-simo-indonesia",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X003__linkedin_pt-artha-simo-indonesia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X003/X003__linkedin_pt-artha-simo-indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X003/X003__linkedin_pt-artha-simo-indonesia__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Artha Simo Indonesia, tanda terdaftar S -724/NB.213/2019 tanggal 2019-12-20",
    "kutipan": "PT Artha Simo Indonesia \nS -724/NB.213/2019 \n20 Desember 2019 \nKonvensional",
@@ -210,11 +221,11 @@
   }
  },
  "masih_kosong": [
-  "tenor_dan_plafon",
-  "rencana_sdm"
+  "tenor_dan_plafon"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X003_pt_artha_simo_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X003__linkedin_pt-artha-simo-indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X003__p2_daftar_ojk_10jan2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X003__p2_riwayat_newall.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X003__p2_wb_20110128_beranda_2011.txt",
@@ -222,6 +233,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X003__p2_wb_20190628_fax_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X003__p2_wb_20190717_fax_disclaimer_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X003__p2_wb_20190718_fax_index_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X003/X003__linkedin_pt-artha-simo-indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X003/X003__linkedin_pt-artha-simo-indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X003/X003__p2_daftar_ojk_10jan2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X003/X003__p2_riwayat_newall.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X003/X003__p2_riwayat_newall__teks.pdf",
@@ -234,6 +247,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X003_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X003_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X003_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X003/X003__linkedin_pt-artha-simo-indonesia.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X003/X003__p2_daftar_ojk_10jan2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X003/X003__p2_riwayat_newall.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X003/X003__p2_wb_20110128_beranda_2011.html",

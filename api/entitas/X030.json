@@ -230,6 +230,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__p2_wb_20191207_company__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"PT OKE PTOP INDONESIA\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 9 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Lihat seluruh 9 karyawan ... Ukuran perusahaan 11-50 karyawan",
+   "url": "https://id.linkedin.com/company/pt-oke-ptop-indonesia",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__linkedin_pt-oke-ptop-indonesia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Deskripsi LinkedIn menyebut sasaran masyarakat Indonesia, tanpa rincian kota atau provinsi. Kantor pusat di 88 Office Tower, Casablanca Kav.88, Menteng Dalam, Tebet, Jakarta Selatan (domisili kantor, bukan batas wilayah layanan; alamat ini sama dengan arsip Wayback 2019). (Halaman LinkedIn diakses 27 Desember 2026.)",
+   "kutipan": "permodalan usaha untuk masyarakat Indonesia yang lebih baik ... Casablanca Kav.88, RT.16/RW.5, Menteng Dalam, Tebet ... 88 Office Tower",
+   "url": "https://id.linkedin.com/company/pt-oke-ptop-indonesia",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__linkedin_pt-oke-ptop-indonesia.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Oke Ptop Indonesia, tanda terdaftar S-601/NB.213/2019 tanggal 2019-10-30",
    "kutipan": "PT Oke Ptop Indonesia \nS-601/NB.213/2019 \n30 Oktober 2019 \nKonvensional",
@@ -267,12 +289,11 @@
   }
  },
  "masih_kosong": [
-  "calon_pelanggan_awal",
-  "wilayah",
-  "rencana_sdm"
+  "calon_pelanggan_awal"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X030_pt_oke_ptop_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__linkedin_pt-oke-ptop-indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__loan_installmentproduct.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__loan_paydayproduct.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__p2_ojk_8sep2021.txt",
@@ -285,6 +306,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__p2_wb_20210728_laporan_keuangan_2020_pdf_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X030__p2_wb_20210921_beranda.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__loan_installmentproduct.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__loan_installmentproduct__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X030/X030__loan_paydayproduct.pdf",
@@ -299,6 +322,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X030_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X030_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X030_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X030/X030__p2_ojk_8sep2021.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X030/X030__p2_putusan_ma.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X030/X030__p2_wb_20191207_company.html",

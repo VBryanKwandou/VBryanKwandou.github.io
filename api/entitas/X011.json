@@ -193,6 +193,26 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_faq_2020__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"Danakoo Syariah\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan. Deskripsi LinkedIn juga menyebut Danakoo berbekal pengalaman tim pengelolanya, tanpa rincian jumlah atau nama. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Ukuran perusahaan 11-50 karyawan ... Dengan berbekal pengalaman tim pengelolanya",
+   "url": "https://id.linkedin.com/company/danakoo-mitra-artha",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__linkedin_danakoo-mitra-artha.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__linkedin_danakoo-mitra-artha__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Tahun pendirian 2017 menurut halaman perusahaan LinkedIn \"Danakoo Syariah\" (diisi sendiri oleh perusahaan; diakses 27 Desember 2026).",
+   "kutipan": "Tahun Pendirian 2017",
+   "url": "https://id.linkedin.com/company/danakoo-mitra-artha",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__linkedin_danakoo-mitra-artha.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__linkedin_danakoo-mitra-artha__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Danakoo Mitra Artha, tanda terdaftar S-67/NB.213/2019 tanggal 2019-02-01",
    "kutipan": "PT Danakoo Mitra Artha \nS-67/NB.213/2019 \n1 Februari 2019 \nSyariah",
@@ -222,14 +242,13 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X011_pt_danakoo_mitra_artha.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__application_public_landingpage_syaratketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__landingpage_kebijakanprivasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__landingpage_syaratketentuan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__linkedin_danakoo-mitra-artha.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_ch_profil.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_cara_kerja_2020.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_disclaimer_2020.txt",
@@ -244,6 +263,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__landingpage_kebijakanprivasi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__landingpage_syaratketentuan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__landingpage_syaratketentuan__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__linkedin_danakoo-mitra-artha__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_ch_profil.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_ch_profil__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_faq_2020.pdf",
@@ -253,6 +273,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X011_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X011_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X011_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__linkedin_danakoo-mitra-artha.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_ch_profil.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_wb_20200804_cara_kerja_2020.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_wb_20200804_disclaimer_2020.html",

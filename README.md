@@ -4,4 +4,4 @@ Cadangan statis data penelitian tugas akhir 2361021 (LPBBTI), bagian 0 dari 5.
 
 Penampil dan API JSON: https://vbryankwandou.github.io/ (daftar semua berkas: `api/berkas.json`, SHA-256: `api/sha256sums.txt`).
 
-Isi folder `berkas/` adalah salinan byte demi byte dari commit `f4562bbcb14d` repo privat. Berkas HTML mentah diberi akhiran `.txt`. Bagian ini: 5950 berkas, 840 MB.
+Isi folder `berkas/` adalah salinan byte demi byte dari commit `5e38a43b834b` repo privat. Berkas HTML mentah diberi akhiran `.txt`. Bagian ini: 5963 berkas, 840 MB.

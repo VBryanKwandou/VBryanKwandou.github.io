@@ -160,6 +160,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X017/X017__p2_wb_20201028_company_profile__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"asakita\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 6 karyawan tercantum di LinkedIn. Industri yang dicantumkan di LinkedIn adalah Jasa TI dan Konsultan TI. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Lihat seluruh 6 karyawan ... Ukuran perusahaan 11-50 karyawan ... Industri Jasa TI dan Konsultan TI",
+   "url": "https://id.linkedin.com/company/asakita",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X017__linkedin_asakita.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X017/X017__linkedin_asakita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X017/X017__linkedin_asakita__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Yang tercantum hanya kantor pusat di Tangerang (LinkedIn); ini domisili kantor, bukan batas wilayah layanan, dan wilayah layanan tidak disebut. Berkas data entitas juga mencatat alamat di Jl. BSD Raya Barat, Cisauk, Tangerang. (Halaman LinkedIn diakses 27 Desember 2026.)",
+   "kutipan": "Kantor Pusat Tangerang",
+   "url": "https://id.linkedin.com/company/asakita",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X017__linkedin_asakita.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X017/X017__linkedin_asakita.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X017/X017__linkedin_asakita__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Digitron Solusi Indonesia, tanda terdaftar S-291/NB.213/2019 tanggal 2019-04-30",
    "kutipan": "PT Digitron Solusi Indonesia \nS-291/NB.213/2019 \n30 April 2019 \nKonvensional",
@@ -197,14 +219,13 @@
   }
  },
  "masih_kosong": [
-  "wilayah",
   "pendapatan",
   "biaya",
-  "rencana_gagal_bayar",
-  "rencana_sdm"
+  "rencana_gagal_bayar"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X017_pt_digitron_solusi_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X017__linkedin_asakita.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X017__p2_ojk_27jul2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X017__p2_wb_20191226_privacy_policy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X017__p2_wb_20201028_company_profile.txt",
@@ -214,6 +235,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X017__p2_wb_20201028_profile_loans.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X017__p2_wb_20201028_tentang.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X017__p2_wb_20210613_wb_beranda.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X017/X017__linkedin_asakita.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X017/X017__linkedin_asakita__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X017/X017__p2_ojk_27jul2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X017/X017__p2_ojk_27jul2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X017/X017__p2_wb_20201028_company_profile.pdf",
@@ -223,6 +246,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X017_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X017_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X017_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X017/X017__linkedin_asakita.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X017/X017__p2_ojk_27jul2021.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X017/X017__p2_wb_20191226_privacy_policy.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X017/X017__p2_wb_20201028_company_profile.html",

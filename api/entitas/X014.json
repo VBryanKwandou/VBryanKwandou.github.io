@@ -163,6 +163,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"PasarPinjam\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Ukuran perusahaan 11-50 karyawan",
+   "url": "https://id.linkedin.com/company/pasarpinjam",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__linkedin_pasarpinjam.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__linkedin_pasarpinjam.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__linkedin_pasarpinjam__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Tahun pendirian 2018 menurut halaman perusahaan LinkedIn \"PasarPinjam\" (diisi sendiri oleh perusahaan; diakses 27 Desember 2026).",
+   "kutipan": "Tahun Pendirian 2018",
+   "url": "https://id.linkedin.com/company/pasarpinjam",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__linkedin_pasarpinjam.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__linkedin_pasarpinjam.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__linkedin_pasarpinjam__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Digital Bertahan Indonesia, tanda terdaftar S-60/NB.213/2019 tanggal 2019-02-01",
    "kutipan": "PT Digital Bertahan Indonesia \nS-60/NB.213/2019 \n1 Februari 2019 \nKonvensional",
@@ -200,11 +222,11 @@
   }
  },
  "masih_kosong": [
-  "pendapatan",
-  "rencana_sdm"
+  "pendapatan"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X014_pt_digital_bertahan_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__linkedin_pasarpinjam.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_cnbc_45_cabut_2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20191018_kebijakan_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20191018_syarat.txt",
@@ -214,6 +236,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20200804_download.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20200804_hello_world.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20210228_ketentuan_layanan_2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__linkedin_pasarpinjam.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__linkedin_pasarpinjam__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_cnbc_45_cabut_2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_cnbc_45_cabut_2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191018_tentang.pdf",
@@ -227,6 +251,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X014_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X014_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X014_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__linkedin_pasarpinjam.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_cnbc_45_cabut_2021.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_wb_20191018_kebijakan_privasi.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_wb_20191018_syarat.html",

@@ -50,6 +50,26 @@
    "jumlah_entitas": 2
   },
   {
+   "kata": "Tangerang",
+   "jumlah": 4,
+   "entitas": [
+    "POP-008",
+    "POP-020",
+    "POP-046"
+   ],
+   "jumlah_entitas": 3
+  },
+  {
+   "kata": "Deskripsi",
+   "jumlah": 4,
+   "entitas": [
+    "POP-009",
+    "POP-014",
+    "POP-037"
+   ],
+   "jumlah_entitas": 3
+  },
+  {
    "kata": "Februari",
    "jumlah": 4,
    "entitas": [
@@ -65,6 +85,16 @@
     "POP-001"
    ],
    "jumlah_entitas": 1
+  },
+  {
+   "kata": "Jasa",
+   "jumlah": 3,
+   "entitas": [
+    "POP-001",
+    "POP-027",
+    "POP-046"
+   ],
+   "jumlah_entitas": 3
   },
   {
    "kata": "Besaran",
@@ -93,6 +123,25 @@
     "POP-004",
     "POP-033",
     "POP-037"
+   ],
+   "jumlah_entitas": 3
+  },
+  {
+   "kata": "Asia",
+   "jumlah": 3,
+   "entitas": [
+    "POP-006",
+    "POP-009"
+   ],
+   "jumlah_entitas": 2
+  },
+  {
+   "kata": "Blok",
+   "jumlah": 3,
+   "entitas": [
+    "POP-006",
+    "POP-008",
+    "POP-020"
    ],
    "jumlah_entitas": 3
   },
@@ -209,20 +258,37 @@
    "jumlah_entitas": 2
   },
   {
-   "kata": "Jasa",
-   "jumlah": 2,
-   "entitas": [
-    "POP-001",
-    "POP-027"
-   ],
-   "jumlah_entitas": 2
-  },
-  {
    "kata": "Personal",
    "jumlah": 2,
    "entitas": [
     "POP-005",
     "POP-049"
+   ],
+   "jumlah_entitas": 2
+  },
+  {
+   "kata": "Eropa",
+   "jumlah": 2,
+   "entitas": [
+    "POP-006"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Park",
+   "jumlah": 2,
+   "entitas": [
+    "POP-006",
+    "POP-008"
+   ],
+   "jumlah_entitas": 2
+  },
+  {
+   "kata": "Ruko",
+   "jumlah": 2,
+   "entitas": [
+    "POP-008",
+    "POP-020"
    ],
    "jumlah_entitas": 2
   },
@@ -533,6 +599,78 @@
    "jumlah_entitas": 1
   },
   {
+   "kata": "Pihak",
+   "jumlah": 1,
+   "entitas": [
+    "POP-006"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Thamrin",
+   "jumlah": 1,
+   "entitas": [
+    "POP-006"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Office",
+   "jumlah": 1,
+   "entitas": [
+    "POP-006"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Spesialisasi",
+   "jumlah": 1,
+   "entitas": [
+    "POP-008"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Rincian",
+   "jumlah": 1,
+   "entitas": [
+    "POP-008"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Nama",
+   "jumlah": 1,
+   "entitas": [
+    "POP-008"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Premier",
+   "jumlah": 1,
+   "entitas": [
+    "POP-008"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Modernland",
+   "jumlah": 1,
+   "entitas": [
+    "POP-008"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Peer",
+   "jumlah": 1,
+   "entitas": [
+    "POP-009"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
    "kata": "Mengajukan",
    "jumlah": 1,
    "entitas": [
@@ -550,6 +688,38 @@
   },
   {
    "kata": "Individu",
+   "jumlah": 1,
+   "entitas": [
+    "POP-014"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Casablanca",
+   "jumlah": 1,
+   "entitas": [
+    "POP-014"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Menteng",
+   "jumlah": 1,
+   "entitas": [
+    "POP-014"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Dalam",
+   "jumlah": 1,
+   "entitas": [
+    "POP-014"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Tebet",
    "jumlah": 1,
    "entitas": [
     "POP-014"
@@ -645,23 +815,7 @@
    "jumlah_entitas": 1
   },
   {
-   "kata": "Ruko",
-   "jumlah": 1,
-   "entitas": [
-    "POP-020"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
    "kata": "Pinangsia",
-   "jumlah": 1,
-   "entitas": [
-    "POP-020"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
-   "kata": "Blok",
    "jumlah": 1,
    "entitas": [
     "POP-020"
@@ -678,14 +832,6 @@
   },
   {
    "kata": "Karawaci",
-   "jumlah": 1,
-   "entitas": [
-    "POP-020"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
-   "kata": "Tangerang",
    "jumlah": 1,
    "entitas": [
     "POP-020"
@@ -1237,6 +1383,46 @@
    "jumlah_entitas": 1
   },
   {
+   "kata": "Berkas",
+   "jumlah": 1,
+   "entitas": [
+    "POP-046"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Raya",
+   "jumlah": 1,
+   "entitas": [
+    "POP-046"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Cisauk",
+   "jumlah": 1,
+   "entitas": [
+    "POP-046"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Industri",
+   "jumlah": 1,
+   "entitas": [
+    "POP-046"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
+   "kata": "Konsultan",
+   "jumlah": 1,
+   "entitas": [
+    "POP-046"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
    "kata": "Jabodetabek",
    "jumlah": 1,
    "entitas": [
@@ -1281,14 +1467,6 @@
    "jumlah": 1,
    "entitas": [
     "POP-047"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
-   "kata": "Yang",
-   "jumlah": 1,
-   "entitas": [
-    "POP-048"
    ],
    "jumlah_entitas": 1
   },

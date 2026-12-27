@@ -1743,6 +1743,34 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X001/X001__p2_putusan_ma_zaed397d.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X001/X001__p2_putusan_ma_zaed397d__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"ALFA FINTECH INDONESIA\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 201-500 karyawan; 12 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Lihat seluruh 12 karyawan ... Ukuran perusahaan 201-500 karyawan",
+     "url": "https://id.linkedin.com/company/alfa-fintech-indonesia",
+     "berkas": "sumber_halaman/X001__linkedin_alfa-fintech-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X001__linkedin_alfa-fintech-indonesia.txt",
+     "sha256_txt": "81e54da630281515814f1f9cb34961a4ef1d28e7416a337aa563bfb8cc123730",
+     "bukti_pdf": "bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "Tahun pendirian 2018 menurut halaman perusahaan LinkedIn \"ALFA FINTECH INDONESIA\" (diisi sendiri oleh perusahaan; diakses 27 Desember 2026).",
+     "kutipan": "Tahun Pendirian 2018",
+     "url": "https://id.linkedin.com/company/alfa-fintech-indonesia",
+     "berkas": "sumber_halaman/X001__linkedin_alfa-fintech-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X001__linkedin_alfa-fintech-indonesia.txt",
+     "sha256_txt": "81e54da630281515814f1f9cb34961a4ef1d28e7416a337aa563bfb8cc123730",
+     "bukti_pdf": "bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X001/X001__linkedin_alfa-fintech-indonesia__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Alfa Fintech Indonesia, tanda terdaftar S-389/NB.213/2018 tanggal 2018-06-08",
      "kutipan": "PT Alfa Fintech Indonesia \nS-389/NB.213/2018 \n08 Juni 2018 \nKonvensional",
@@ -1807,19 +1835,19 @@
    },
    "masih_kosong": [
     "pendapatan",
-    "rencana_data",
-    "rencana_sdm"
+    "rencana_data"
    ],
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 19,
+     "berkas_arsip_diperiksa": 20,
      "daftar_berkas": [
       "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
       "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
       "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
       "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
       "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+      "X001__linkedin_alfa-fintech-indonesia.txt",
       "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
       "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
       "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
@@ -1849,13 +1877,14 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 19,
+     "berkas_arsip_diperiksa": 20,
      "daftar_berkas": [
       "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
       "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
       "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
       "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
       "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
+      "X001__linkedin_alfa-fintech-indonesia.txt",
       "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
       "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
       "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
@@ -1882,44 +1911,9 @@
       "putaran 2: arsip.py ambil kebijakan_privasi 2025 dan pinjaman_pribadi 2025 (artikel edukasi, tanpa layanan/wilayah/alamat PT)",
       "putaran 7: kandidat segmen (artikel edukasi investasi syariah) ditolak"
      ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 19,
-     "daftar_berkas": [
-      "X001__cara_berinvestasi_dalam_produk_investasi_alternati.txt",
-      "X001__cara_berinvestasi_dalam_produk_keuangan_syariah.txt",
-      "X001__cara_memahami_risiko_investasi_jangka_pendek.txt",
-      "X001__cara_memilih_produk_investasi_yang_memiliki_risiko.txt",
-      "X001__cara_menghindari_biaya_tersembunyi_dalam_investasi.txt",
-      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
-      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
-      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
-      "X001__p2_finaton_profil.txt",
-      "X001__p2_putusan_ma_zaebf924.txt",
-      "X001__p2_putusan_ma_zaed397d.txt",
-      "X001__p2_tempo_hapus.txt",
-      "X001__p2_wb_20161106_beranda_2016.txt",
-      "X001__p2_wb_20161106_pertanyaan_2016.txt",
-      "X001__p2_wb_20161106_step2_2016.txt",
-      "X001__p2_wb_20161106_step3_2016.txt",
-      "X001__p2_wb_20250209_pinjaman_pribadi.txt",
-      "X001__p2_wb_20250216_kebijakan_privasi.txt",
-      "X001_pt_alfa_fintech_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X001 artikel blog 2025 (tidak relevan)",
-      "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat rencana sdm)",
-      "berkas X001 arsip 2016 (beranda, pertanyaan, step3): hanya jam kerja dan nomor kontak, tidak ada jumlah atau susunan tim; tidak dikutip",
-      "berkas diperiksa: X001_pt_alfa_fintech_indonesia.txt; enam arsip artikel kreditcepat.co.id (edukasi investasi, tidak memuat profil); X001__p2_tempo_hapus.txt (berita pembatalan OJK 17 Okt 2021)",
-      "pola/grep: grep 'segmen|pinjaman|wilayah|biaya|tenor|plafon|pendapatan|karyawan|direktur|akta|pemegang' di semua berkas X001: hanya artikel edukasi dan berita Tempo; tidak ada data segmen, biaya, tenor, pendapatan, atau pengurus",
-      "putaran 2: arsip.py ambil kebijakan_privasi 2025 dan pinjaman_pribadi 2025 (artikel edukasi, tanpa layanan/wilayah/alamat PT)",
-      "putaran 7: kandidat segmen (artikel edukasi investasi syariah) ditolak",
-      "tidak ada direksi atau komisaris di sumber tersimpan"
-     ]
     }
    },
-   "catatan": "8_5: Penetapan (bukan putusan pokok): perkara dicabut sebelum jawab-menjawab. Berkas X001__manual_..._2.txt dan _3.txt hanya berisi kepala tautan dan catatan pengunduhan tanpa teks putusan, sehingga tidak dikutip. Kuasa hukum PT dalam penetapan adalah Kantor Hukum Hutauruk Mirdiyan Roem & Partners, bukan pihak perkara. | 8_9: Penetapan dan putusan kepailitan X001 (X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36*) tidak dikerjakan di batch ini karena sudah menjadi isian putusan_pengadilan dari batch lain. | 4_11: Penjelasan OJK (Tempo, 17 Okt 2021) soal pembatalan tanda terdaftar sudah ada di isian alasan_keluar_resmi_ojk dan tidak diubah. finaton.com adalah situs perbandingan dengan kepentingan komisi, jadi jenis sumbernya dicatat sebagai direktori_pihak_ketiga. Halaman kreditcepat.co.id tidak tersedia sebagai profil, hanya artikel edukasi arsip 2025. Putaran 2: arsip kreditcepat.co.id 2025 (kebijakan privasi, pinjaman pribadi) hanya artikel edukasi tanpa profil PT, sehingga isian finaton.com dipertahankan dengan catatan sumber pembanding. Daftar Wayback: 95 tangkapan, tidak ada tentang kami. | 3_15: Lima artikel kreditcepat.co.id (arsip 2025, X001__cara_*.txt) berisi konten investasi generik dan tidak memuat profil perusahaan; domain tampaknya sudah berganti isi, sehingga tidak dipakai. Deskripsi dan produk diambil dari Finaton (direktori pihak ketiga, halaman diunduh). Tempo menyebut situs resmi tetapi nomor telepon tidak ikut dikutip. riwayat_perusahaan terisi dari Tempo. | 16_3: Entitas dibatalkan OJK 6 Oktober 2021. Hanya tangkapan Wayback 2016 yang dikutip karena batas arsip 6 Oktober 2021. Berkas 2025 (kebijakan privasi, pinjaman pribadi, artikel cara_*) melewati batas dan tidak dipakai. Halaman tangkapan 2016 berstatus situs kreditcepat.co.id milik PT ini; landing 2019 KOSONG. | 17_k: Koordinator putaran 17: isian dari berkas sumber yang sudah tersimpan."
+   "catatan": "8_5: Penetapan (bukan putusan pokok): perkara dicabut sebelum jawab-menjawab. Berkas X001__manual_..._2.txt dan _3.txt hanya berisi kepala tautan dan catatan pengunduhan tanpa teks putusan, sehingga tidak dikutip. Kuasa hukum PT dalam penetapan adalah Kantor Hukum Hutauruk Mirdiyan Roem & Partners, bukan pihak perkara. | 8_9: Penetapan dan putusan kepailitan X001 (X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36*) tidak dikerjakan di batch ini karena sudah menjadi isian putusan_pengadilan dari batch lain. | 4_11: Penjelasan OJK (Tempo, 17 Okt 2021) soal pembatalan tanda terdaftar sudah ada di isian alasan_keluar_resmi_ojk dan tidak diubah. finaton.com adalah situs perbandingan dengan kepentingan komisi, jadi jenis sumbernya dicatat sebagai direktori_pihak_ketiga. Halaman kreditcepat.co.id tidak tersedia sebagai profil, hanya artikel edukasi arsip 2025. Putaran 2: arsip kreditcepat.co.id 2025 (kebijakan privasi, pinjaman pribadi) hanya artikel edukasi tanpa profil PT, sehingga isian finaton.com dipertahankan dengan catatan sumber pembanding. Daftar Wayback: 95 tangkapan, tidak ada tentang kami. | 3_15: Lima artikel kreditcepat.co.id (arsip 2025, X001__cara_*.txt) berisi konten investasi generik dan tidak memuat profil perusahaan; domain tampaknya sudah berganti isi, sehingga tidak dipakai. Deskripsi dan produk diambil dari Finaton (direktori pihak ketiga, halaman diunduh). Tempo menyebut situs resmi tetapi nomor telepon tidak ikut dikutip. riwayat_perusahaan terisi dari Tempo. | 16_3: Entitas dibatalkan OJK 6 Oktober 2021. Hanya tangkapan Wayback 2016 yang dikutip karena batas arsip 6 Oktober 2021. Berkas 2025 (kebijakan privasi, pinjaman pribadi, artikel cara_*) melewati batas dan tidak dipakai. Halaman tangkapan 2016 berstatus situs kreditcepat.co.id milik PT ini; landing 2019 KOSONG. | 17_k: Koordinator putaran 17: isian dari berkas sumber yang sudah tersimpan. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X002",
@@ -2574,6 +2568,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X003/X003__p2_wb_20190718_fax_index_2019.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X003/X003__p2_wb_20190718_fax_index_2019__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"PT ARTHA SIMO INDONESIA\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 4 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Lihat seluruh 4 karyawan ... Ukuran perusahaan 11-50 karyawan",
+     "url": "https://id.linkedin.com/company/pt-artha-simo-indonesia",
+     "berkas": "sumber_halaman/X003__linkedin_pt-artha-simo-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X003__linkedin_pt-artha-simo-indonesia.txt",
+     "sha256_txt": "fa625ddbef37147ae9ae4c3d76b4845b16dee157cea865c7aeda4aef83c988c2",
+     "bukti_pdf": "bukti_pdf/X003/X003__linkedin_pt-artha-simo-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X003/X003__linkedin_pt-artha-simo-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X003/X003__linkedin_pt-artha-simo-indonesia__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Artha Simo Indonesia, tanda terdaftar S -724/NB.213/2019 tanggal 2019-12-20",
      "kutipan": "PT Artha Simo Indonesia \nS -724/NB.213/2019 \n20 Desember 2019 \nKonvensional",
@@ -2617,14 +2625,14 @@
     }
    },
    "masih_kosong": [
-    "tenor_dan_plafon",
-    "rencana_sdm"
+    "tenor_dan_plafon"
    ],
    "penelusuran_isian_kosong": {
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
+     "berkas_arsip_diperiksa": 9,
      "daftar_berkas": [
+      "X003__linkedin_pt-artha-simo-indonesia.txt",
       "X003__p2_daftar_ojk_10jan2021.txt",
       "X003__p2_riwayat_newall.txt",
       "X003__p2_wb_20110128_beranda_2011.txt",
@@ -2642,30 +2650,9 @@
       "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
       "http://cankul.com:80/index.html (arsip 2019, tidak memuat angka plafon)"
      ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 8,
-     "daftar_berkas": [
-      "X003__p2_daftar_ojk_10jan2021.txt",
-      "X003__p2_riwayat_newall.txt",
-      "X003__p2_wb_20110128_beranda_2011.txt",
-      "X003__p2_wb_20190131_beranda_2019.txt",
-      "X003__p2_wb_20190628_fax_2019.txt",
-      "X003__p2_wb_20190717_fax_disclaimer_2019.txt",
-      "X003__p2_wb_20190718_fax_index_2019.txt",
-      "X003_pt_artha_simo_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu). Putaran 3: ambil.py https://www.cankul.com/ dan https://cankul.co.id/ gagal (DNS NXDOMAIN). WebSearch 'PT Artha Simo Indonesia' laporan keuangan dan pailit: tidak ada hasil untuk perusahaan ini.",
-      "X003__p2_wb_20190718_fax_index_2019.txt (hanya agen 'Kak Dana' yang merupakan agen pendanaan, bukan susunan karyawan atau tim; tidak dikutip)",
-      "X003_pt_artha_simo_indonesia.txt (tidak ada direksi, komisaris, atau jumlah karyawan)",
-      "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
-      "grep X003 \"direktur|komisaris|karyawan|pemegang|saham\" (tidak ada baris cocok)"
-     ]
     }
    },
-   "catatan": "4_3: Berkas sumber (daftar OJK 10 Jan 2021, riwayat Newall, beranda Wayback 2019) tidak memuat tenor, plafon, atau pengurus. | 3_12: Situs cankul.com di arsip Wayback hanya memiliki tangkapan 2011 sampai Juli 2019; tangkapan 2021 dari berkas dossier dipakai sebagai sumber beranda. Riwayat OJK diambil dari halaman pihak ketiga newall.network yang membaca daftar OJK (direktori_pihak_ketiga), bukan dari dokumen OJK langsung; dokumen daftar OJK 24 Mei 2021 tidak diunduh. Beberapa kutipan dari berkas dossier X003_pt_artha_simo_indonesia.txt diambil dari arsip Wayback 2021 yang disimpan di dataset_90_30. Pencarian web untuk nama PT dan OJK (\"PT Artha Simo Indonesia CANKUL OJK dicabut\") menghasilkan newall.network, LinkedIn, dan portal OJK umum tanpa pengumuman pencabutan. Riwayat diperbarui memakai daftar OJK resmi 10 Januari 2021; tanggal penghapusan tetap dari newall.network. | 16_1: Entitas dibatalkan OJK per 10 Juni 2021 (sudah ada di alasan_keluar_resmi_ojk). Halaman yang dipakai dari arsip Wayback Juli 2019 (Fax/index dan disclaimer) adalah situs layanan CANKUL milik PT Artha Simo Indonesia; arsip 2011 di domain yang sama tidak terkait. Berkas daftar OJK 2021 dan riwayat pihak ketiga tidak dipakai untuk isian ini. Entitas ini hanya punya sedikit arsip Wayback sebelum batas, sehingga sebagian besar isian tetap kosong."
+   "catatan": "4_3: Berkas sumber (daftar OJK 10 Jan 2021, riwayat Newall, beranda Wayback 2019) tidak memuat tenor, plafon, atau pengurus. | 3_12: Situs cankul.com di arsip Wayback hanya memiliki tangkapan 2011 sampai Juli 2019; tangkapan 2021 dari berkas dossier dipakai sebagai sumber beranda. Riwayat OJK diambil dari halaman pihak ketiga newall.network yang membaca daftar OJK (direktori_pihak_ketiga), bukan dari dokumen OJK langsung; dokumen daftar OJK 24 Mei 2021 tidak diunduh. Beberapa kutipan dari berkas dossier X003_pt_artha_simo_indonesia.txt diambil dari arsip Wayback 2021 yang disimpan di dataset_90_30. Pencarian web untuk nama PT dan OJK (\"PT Artha Simo Indonesia CANKUL OJK dicabut\") menghasilkan newall.network, LinkedIn, dan portal OJK umum tanpa pengumuman pencabutan. Riwayat diperbarui memakai daftar OJK resmi 10 Januari 2021; tanggal penghapusan tetap dari newall.network. | 16_1: Entitas dibatalkan OJK per 10 Juni 2021 (sudah ada di alasan_keluar_resmi_ojk). Halaman yang dipakai dari arsip Wayback Juli 2019 (Fax/index dan disclaimer) adalah situs layanan CANKUL milik PT Artha Simo Indonesia; arsip 2011 di domain yang sama tidak terkait. Berkas daftar OJK 2021 dan riwayat pihak ketiga tidak dipakai untuk isian ini. Entitas ini hanya punya sedikit arsip Wayback sebelum batas, sehingga sebagian besar isian tetap kosong. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X004",
@@ -3880,6 +3867,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X007/X007__p2_wb_20200814_tentang_kami.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X007/X007__p2_wb_20200814_tentang_kami__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"Kaspia\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 2 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Lihat seluruh 2 karyawan ... Ukuran perusahaan 11-50 karyawan",
+     "url": "https://id.linkedin.com/company/kaspia-id",
+     "berkas": "sumber_halaman/X007__linkedin_kaspia-id.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X007__linkedin_kaspia-id.txt",
+     "sha256_txt": "365e91cd3a18836c2eac5e8acc14bc21ea1d3d491361e6688eead06b00eb83e5",
+     "bukti_pdf": "bukti_pdf/X007/X007__linkedin_kaspia-id.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X007/X007__linkedin_kaspia-id.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X007/X007__linkedin_kaspia-id__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Berkah Kelola Dana, tanda terdaftar S-62/NB.213/2019 tanggal 2019-02-01",
      "kutipan": "PT Berkah Kelola Dana \nS-62/NB.213/2019 \n1 Februari 2019 \nKonvensional",
@@ -3943,17 +3944,17 @@
     }
    },
    "masih_kosong": [
-    "pendapatan",
-    "rencana_sdm"
+    "pendapatan"
    ],
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "X007__aplikasi_cara_menghapus_data_pinjaman_online_dijam.txt",
       "X007__aplikasi_cara_untuk_mengajukan_pinjaman_ucan_indos.txt",
       "X007__kebijakan_privasi.txt",
+      "X007__linkedin_kaspia-id.txt",
       "X007__p2_ojk_4mei2021.txt",
       "X007__p2_wb_20200814_berkah_untuk_semua.txt",
       "X007__p2_wb_20200814_home.txt",
@@ -3971,34 +3972,9 @@
       "X007__p2_wb_20200814_tentang_kami.txt, _home.txt, _pendanaan.txt, _pinjaman.txt, _hubungi_kami.txt, _berkah_untuk_semua.txt (tidak ada keterangan cara platform memperoleh pendapatan; 'Total Biaya per Hari 0.05% - 0.25%' tidak diberi keterangan)",
       "periksa.py grep X007 atas 8 berkas sumber: tidak ada baris yang memuat pendapatan"
      ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
-     "daftar_berkas": [
-      "X007__aplikasi_cara_menghapus_data_pinjaman_online_dijam.txt",
-      "X007__aplikasi_cara_untuk_mengajukan_pinjaman_ucan_indos.txt",
-      "X007__kebijakan_privasi.txt",
-      "X007__p2_ojk_4mei2021.txt",
-      "X007__p2_wb_20200814_berkah_untuk_semua.txt",
-      "X007__p2_wb_20200814_home.txt",
-      "X007__p2_wb_20200814_hubungi_kami.txt",
-      "X007__p2_wb_20200814_pendanaan.txt",
-      "X007__p2_wb_20200814_pinjaman.txt",
-      "X007__p2_wb_20200814_tentang_kami.txt",
-      "X007__p2_wb_20210417_wb_beranda.txt",
-      "X007__peristiwa_syarat_kur_bri_telah_dibuka_simak_syarat.txt",
-      "X007__tips_trik_cara_transfer_pulsa_indosat_ke_operator_.txt",
-      "X007_pt_berkah_kelola_dana.txt"
-     ],
-     "penelusuran_tambahan": [
-      "Dihapus koordinator: halaman Tentang Kami (arsip 14 Agustus 2020) hanya menyebut satu nama di bagian tim layanan, tidak memuat jumlah atau susunan karyawan.",
-      "X007__kebijakan_privasi.txt (tidak ada nama direksi atau jumlah karyawan)",
-      "periksa.py grep X007 atas 8 berkas sumber: tidak ada baris yang memuat rencana_sdm"
-     ]
     }
    },
-   "catatan": "4_7: Isian diambil dari arsip beranda Kaspia Wayback 17 April 2021 (X007__p2_wb_20210417_wb_beranda.txt), bukan dari berkas dataset_90_30. Situs kaspia.id langsung tidak terjangkau (ERR_NAME_NOT_RESOLVED pada tentang-kami; FAQ gagal koneksi). Arsip Wayback lain untuk kaspia.id tidak ditemukan lewat arsip.py daftar. Pencarian putusan 'PT Berkah Kelola Dana putusan' tanpa hasil. Dari beranda arsip, nama tim (Stacey Hardjadinata, dll.) tidak disertai jabatan sehingga tidak dikutip sebagai direksi. | 3_11: Halaman kaspia.id yang berisi artikel UCan Indosat, KUR BRI, dan transfer pulsa (snapshot 2023) tidak terkait produk Kaspia dan tidak dipakai. Hanya kebijakan privasi (snapshot 2022) yang menyebut PT Berkah Kelola Dana. Nomor kantor +62 21 5098 6168 bukan kanal pengaduan khusus. Arsip kaspia.id 17 Apr 2021 (arsip_situs) belum diunduh. | 16_1: Sumber dipilih dari tangkapan Wayback Agustus 2020 yang diambil ulang (tentang-kami, pendanaan, pinjaman, hubungi-kami, berkah-untuk-semua, home) dan beranda 17 April 2021. Berkas 2022 dan 2023 (kebijakan privasi, artikel aplikasi, peristiwa) tidak dipakai karena melewati batas 4 Mei 2021. Kontak pengaduan 021-50986168 diambil dari halaman Hubungi Kami 2020 yang memuat label Layanan Pengaduan. Alamat email di situs tersamar ([email protected]) dan tidak dikutip. Halaman tim tidak mencantumkan jabatan untuk sebagian nama."
+   "catatan": "4_7: Isian diambil dari arsip beranda Kaspia Wayback 17 April 2021 (X007__p2_wb_20210417_wb_beranda.txt), bukan dari berkas dataset_90_30. Situs kaspia.id langsung tidak terjangkau (ERR_NAME_NOT_RESOLVED pada tentang-kami; FAQ gagal koneksi). Arsip Wayback lain untuk kaspia.id tidak ditemukan lewat arsip.py daftar. Pencarian putusan 'PT Berkah Kelola Dana putusan' tanpa hasil. Dari beranda arsip, nama tim (Stacey Hardjadinata, dll.) tidak disertai jabatan sehingga tidak dikutip sebagai direksi. | 3_11: Halaman kaspia.id yang berisi artikel UCan Indosat, KUR BRI, dan transfer pulsa (snapshot 2023) tidak terkait produk Kaspia dan tidak dipakai. Hanya kebijakan privasi (snapshot 2022) yang menyebut PT Berkah Kelola Dana. Nomor kantor +62 21 5098 6168 bukan kanal pengaduan khusus. Arsip kaspia.id 17 Apr 2021 (arsip_situs) belum diunduh. | 16_1: Sumber dipilih dari tangkapan Wayback Agustus 2020 yang diambil ulang (tentang-kami, pendanaan, pinjaman, hubungi-kami, berkah-untuk-semua, home) dan beranda 17 April 2021. Berkas 2022 dan 2023 (kebijakan privasi, artikel aplikasi, peristiwa) tidak dipakai karena melewati batas 4 Mei 2021. Kontak pengaduan 021-50986168 diambil dari halaman Hubungi Kami 2020 yang memuat label Layanan Pengaduan. Alamat email di situs tersamar ([email protected]) dan tidak dikutip. Halaman tim tidak mencantumkan jabatan untuk sebagian nama. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X008",
@@ -5220,6 +5196,34 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X011/X011__p2_wb_20200804_faq_2020.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X011/X011__p2_wb_20200804_faq_2020__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"Danakoo Syariah\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan. Deskripsi LinkedIn juga menyebut Danakoo berbekal pengalaman tim pengelolanya, tanpa rincian jumlah atau nama. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Ukuran perusahaan 11-50 karyawan ... Dengan berbekal pengalaman tim pengelolanya",
+     "url": "https://id.linkedin.com/company/danakoo-mitra-artha",
+     "berkas": "sumber_halaman/X011__linkedin_danakoo-mitra-artha.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X011__linkedin_danakoo-mitra-artha.txt",
+     "sha256_txt": "15d952db4b49ffd2ea4c2887c9aaca16028090ca96d8fe5859c6cbea2a85bd7e",
+     "bukti_pdf": "bukti_pdf/X011/X011__linkedin_danakoo-mitra-artha__teks.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X011/X011__linkedin_danakoo-mitra-artha__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "Tahun pendirian 2017 menurut halaman perusahaan LinkedIn \"Danakoo Syariah\" (diisi sendiri oleh perusahaan; diakses 27 Desember 2026).",
+     "kutipan": "Tahun Pendirian 2017",
+     "url": "https://id.linkedin.com/company/danakoo-mitra-artha",
+     "berkas": "sumber_halaman/X011__linkedin_danakoo-mitra-artha.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X011__linkedin_danakoo-mitra-artha.txt",
+     "sha256_txt": "15d952db4b49ffd2ea4c2887c9aaca16028090ca96d8fe5859c6cbea2a85bd7e",
+     "bukti_pdf": "bukti_pdf/X011/X011__linkedin_danakoo-mitra-artha__teks.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X011/X011__linkedin_danakoo-mitra-artha__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Danakoo Mitra Artha, tanda terdaftar S-67/NB.213/2019 tanggal 2019-02-01",
      "kutipan": "PT Danakoo Mitra Artha \nS-67/NB.213/2019 \n1 Februari 2019 \nSyariah",
@@ -5262,37 +5266,9 @@
      "asal": "halaman/pengumuman resmi ojk.go.id (cetak halaman ojk.go.id langsung)"
     }
    },
-   "masih_kosong": [
-    "rencana_sdm"
-   ],
-   "penelusuran_isian_kosong": {
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 12,
-     "daftar_berkas": [
-      "X011__application_public_landingpage_syaratketentuan.txt",
-      "X011__landingpage_kebijakanprivasi.txt",
-      "X011__landingpage_syaratketentuan.txt",
-      "X011__p2_ch_profil.txt",
-      "X011__p2_wb_20200804_cara_kerja_2020.txt",
-      "X011__p2_wb_20200804_disclaimer_2020.txt",
-      "X011__p2_wb_20200804_faq_2020.txt",
-      "X011__p2_wb_20200804_hubungi_kami_2020.txt",
-      "X011__p2_wb_20200804_simulasi_2020.txt",
-      "X011__p2_wb_20200804_tentang_kami_2020.txt",
-      "X011__p2_wb_20230127_about.txt",
-      "X011_pt_danakoo_mitra_artha.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X011__landingpage_kebijakanprivasi.txt (tidak ada daftar direksi)",
-      "X011__p2_ch_profil.txt (companyhouse menyebut direktur dan komisaris, tetapi nama tidak tampak pada halaman yang tersimpan)",
-      "X011__p2_wb_20200804_tentang_kami_2020.txt (hanya 'pengalaman tim pengelolanya' tanpa jumlah atau susunan tim); X011__p2_wb_20200804_cara_kerja_2020.txt (tanpa tim)",
-      "periksa grep X011 karyawan|rekrut|karir|lowongan (0 hasil)",
-      "periksa.py grep X011 'karyawan|rekrut|karir|lowongan': 0 hasil"
-     ]
-    }
-   },
-   "catatan": "10_1: Entitas keluar tambahan (tanda terdaftar S-67/NB.213/2019, tercatat di Direktori OJK sampai 2020-11-05). Sumber yang tersimpan hanya situs danakoo.id dan halaman companyhouse yang tidak berisi nama pemegang saham, direksi, atau akta. Tidak ada isian yang dikutip. | 4_14: Entitas keluar; isian riwayat dan pendaftaran sudah ada. Syarat pemohon dikutip dari arsip Danakoo 2019 yang berstatus situs resmi perusahaan pada saat itu. Halaman companyhouse.id adalah direktori pihak ketiga, hanya dipakai untuk status. | 3_15: Arsip danakoo.id di Wayback tersimpan sebagai tiga halaman (syarat, kebijakan privasi, aplikasi publik). Beranda 2020 dan halaman tentang kami tidak tersedia pada daftar arsip. Companyhouse dipakai untuk alamat dan status, tetapi kutipan alamat dari halaman resmi lebih kuat. Snippet LinkedIn dan YouTube hanya menyebut layanan pembiayaan syariah dan tidak dikutip. Sumber OJK untuk riwayat belum tersimpan. | 16_1: Entitas keluar: tanda terdaftar OJK tidak lagi tercantum per 7 Desember 2020 (sudah ada di alasan_keluar_resmi_ojk). Semua kutipan dari arsip Wayback 4 Agustus 2020, masih sebelum batas 7 Desember 2020. Arsip 2023 (about) melewati batas dan tidak dipakai. Pada Hubungi Kami dan FAQ, alamat kantor Sovereign Plaza sama dengan alamat_kantor yang sudah ada."
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
+   "catatan": "10_1: Entitas keluar tambahan (tanda terdaftar S-67/NB.213/2019, tercatat di Direktori OJK sampai 2020-11-05). Sumber yang tersimpan hanya situs danakoo.id dan halaman companyhouse yang tidak berisi nama pemegang saham, direksi, atau akta. Tidak ada isian yang dikutip. | 4_14: Entitas keluar; isian riwayat dan pendaftaran sudah ada. Syarat pemohon dikutip dari arsip Danakoo 2019 yang berstatus situs resmi perusahaan pada saat itu. Halaman companyhouse.id adalah direktori pihak ketiga, hanya dipakai untuk status. | 3_15: Arsip danakoo.id di Wayback tersimpan sebagai tiga halaman (syarat, kebijakan privasi, aplikasi publik). Beranda 2020 dan halaman tentang kami tidak tersedia pada daftar arsip. Companyhouse dipakai untuk alamat dan status, tetapi kutipan alamat dari halaman resmi lebih kuat. Snippet LinkedIn dan YouTube hanya menyebut layanan pembiayaan syariah dan tidak dikutip. Sumber OJK untuk riwayat belum tersimpan. | 16_1: Entitas keluar: tanda terdaftar OJK tidak lagi tercantum per 7 Desember 2020 (sudah ada di alasan_keluar_resmi_ojk). Semua kutipan dari arsip Wayback 4 Agustus 2020, masih sebelum batas 7 Desember 2020. Arsip 2023 (about) melewati batas dan tidak dipakai. Pada Hubungi Kami dan FAQ, alamat kantor Sovereign Plaza sama dengan alamat_kantor yang sudah ada. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X012",
@@ -6229,6 +6205,34 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"PasarPinjam\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Ukuran perusahaan 11-50 karyawan",
+     "url": "https://id.linkedin.com/company/pasarpinjam",
+     "berkas": "sumber_halaman/X014__linkedin_pasarpinjam.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X014__linkedin_pasarpinjam.txt",
+     "sha256_txt": "a0a36146249cd439251e5f0795f346d0e568cbaf10a96218188e457be982d43e",
+     "bukti_pdf": "bukti_pdf/X014/X014__linkedin_pasarpinjam.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X014/X014__linkedin_pasarpinjam.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X014/X014__linkedin_pasarpinjam__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "Tahun pendirian 2018 menurut halaman perusahaan LinkedIn \"PasarPinjam\" (diisi sendiri oleh perusahaan; diakses 27 Desember 2026).",
+     "kutipan": "Tahun Pendirian 2018",
+     "url": "https://id.linkedin.com/company/pasarpinjam",
+     "berkas": "sumber_halaman/X014__linkedin_pasarpinjam.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X014__linkedin_pasarpinjam.txt",
+     "sha256_txt": "a0a36146249cd439251e5f0795f346d0e568cbaf10a96218188e457be982d43e",
+     "bukti_pdf": "bukti_pdf/X014/X014__linkedin_pasarpinjam.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X014/X014__linkedin_pasarpinjam.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X014/X014__linkedin_pasarpinjam__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Digital Bertahan Indonesia, tanda terdaftar S-60/NB.213/2019 tanggal 2019-02-01",
      "kutipan": "PT Digital Bertahan Indonesia \nS-60/NB.213/2019 \n1 Februari 2019 \nKonvensional",
@@ -6282,14 +6286,14 @@
     }
    },
    "masih_kosong": [
-    "pendapatan",
-    "rencana_sdm"
+    "pendapatan"
    ],
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 11,
      "daftar_berkas": [
+      "X014__linkedin_pasarpinjam.txt",
       "X014__p2_cnbc_45_cabut_2021.txt",
       "X014__p2_wb_20191018_kebijakan_privasi.txt",
       "X014__p2_wb_20191018_syarat.txt",
@@ -6311,36 +6315,9 @@
       "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)",
       "cari: periksa.py grep X014 (kata kunci 'pendapatan' dan istilah terkait) tanpa hasil yang bisa dikutip"
      ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
-     "daftar_berkas": [
-      "X014__p2_cnbc_45_cabut_2021.txt",
-      "X014__p2_wb_20191018_kebijakan_privasi.txt",
-      "X014__p2_wb_20191018_syarat.txt",
-      "X014__p2_wb_20191018_tentang.txt",
-      "X014__p2_wb_20191019_tanya_jawab.txt",
-      "X014__p2_wb_20200804_arsip_2019_09.txt",
-      "X014__p2_wb_20200804_download.txt",
-      "X014__p2_wb_20200804_hello_world.txt",
-      "X014__p2_wb_20210228_ketentuan_layanan_2021.txt",
-      "X014_pt_digital_bertahan_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "WebSearch \"PT Digital Bertahan Indonesia\" PasarPinjam putusan/pailit/PKPU (tidak ada hasil)",
-      "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'rencana_sdm'",
-      "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
-      "X014__p2_wb_20210228_ketentuan_layanan_2021.txt (hanya layanan Customer Service dan jam operasional, tanpa jumlah atau susunan tim)",
-      "X014_pt_digital_bertahan_indonesia.txt (tidak ada direksi, komisaris, atau jumlah karyawan)",
-      "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
-      "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)",
-      "cari: periksa.py grep X014 (kata kunci 'rencana_sdm' dan istilah terkait) tanpa hasil yang bisa dikutip",
-      "periksa.py grep X014 karyawan|pegawai (hanya kata umum pada syarat, tanpa jumlah)"
-     ]
     }
    },
-   "catatan": "10_7: Tidak ada isian yang bisa dikutip. Kalimat 'didirikan' di syarat tidak memuat tanggal atau tahun, dan tanggal 1 Februari 2019 di halaman Tentang Kami adalah tanggal pendaftaran OJK. Tabel TKB90 pada tentang-kami tidak dipakai karena tkb90 sudah ada. | 4_6: Berkas X014_pt_digital_bertahan_indonesia.txt tidak memiliki baris Sumber, jadi tidak dipakai sebagai kutipan. Angka 'Pendapatan bulanan min. Rp3,5 juta' adalah syarat peminjam, bukan pendapatan perusahaan, ditolak. | 3_13: Tangkapan beranda 2021 (April) dan ketentuan layanan (Februari 2021) adalah sumber utama. Dua nilai TKB90 pada halaman tidak diberi keterangan, sehingga dikutip apa adanya. Daftar OJK menulis tercatat hingga 2021-05-04, dan tanggal itu tidak dikutip. Kata kunci 'Izin 45 pinjol' pada artikel CNBC sama dengan daftar pencabutan OJK per November 2021. | 16_1: Entitas keluar: tanda terdaftar dikembalikan, OJK per 24 Mei 2021 (sudah ada di alasan_keluar_resmi_ojk). Sumber yang dipakai: FAQ arsip 19 Oktober 2019 (biaya, tenor, plafon, jatuh tempo). Berkas 2021 (ketentuan layanan) hanya untuk Customer Service. Angka 'Pendapatan bulanan min. Rp3,5 juta' di berkas lama adalah syarat peminjam, bukan isian entitas ini. Artikel CNBC November 2021 melewati batas_tanggal_arsip dan tidak dikutip. Kebijakan privasi 2019 sudah ada sebagai rencana_data dan tidak ditulis ulang."
+   "catatan": "10_7: Tidak ada isian yang bisa dikutip. Kalimat 'didirikan' di syarat tidak memuat tanggal atau tahun, dan tanggal 1 Februari 2019 di halaman Tentang Kami adalah tanggal pendaftaran OJK. Tabel TKB90 pada tentang-kami tidak dipakai karena tkb90 sudah ada. | 4_6: Berkas X014_pt_digital_bertahan_indonesia.txt tidak memiliki baris Sumber, jadi tidak dipakai sebagai kutipan. Angka 'Pendapatan bulanan min. Rp3,5 juta' adalah syarat peminjam, bukan pendapatan perusahaan, ditolak. | 3_13: Tangkapan beranda 2021 (April) dan ketentuan layanan (Februari 2021) adalah sumber utama. Dua nilai TKB90 pada halaman tidak diberi keterangan, sehingga dikutip apa adanya. Daftar OJK menulis tercatat hingga 2021-05-04, dan tanggal itu tidak dikutip. Kata kunci 'Izin 45 pinjol' pada artikel CNBC sama dengan daftar pencabutan OJK per November 2021. | 16_1: Entitas keluar: tanda terdaftar dikembalikan, OJK per 24 Mei 2021 (sudah ada di alasan_keluar_resmi_ojk). Sumber yang dipakai: FAQ arsip 19 Oktober 2019 (biaya, tenor, plafon, jatuh tempo). Berkas 2021 (ketentuan layanan) hanya untuk Customer Service. Angka 'Pendapatan bulanan min. Rp3,5 juta' di berkas lama adalah syarat peminjam, bukan isian entitas ini. Artikel CNBC November 2021 melewati batas_tanggal_arsip dan tidak dikutip. Kebijakan privasi 2019 sudah ada sebagai rencana_data dan tidak ditulis ulang. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X015",
@@ -7233,6 +7210,34 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X017/X017__p2_wb_20201028_company_profile.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X017/X017__p2_wb_20201028_company_profile__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"asakita\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 6 karyawan tercantum di LinkedIn. Industri yang dicantumkan di LinkedIn adalah Jasa TI dan Konsultan TI. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Lihat seluruh 6 karyawan ... Ukuran perusahaan 11-50 karyawan ... Industri Jasa TI dan Konsultan TI",
+     "url": "https://id.linkedin.com/company/asakita",
+     "berkas": "sumber_halaman/X017__linkedin_asakita.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X017__linkedin_asakita.txt",
+     "sha256_txt": "2a8889f3c757c9ad3f394a8218f43530c834450f686c4307e4b234ab44b175dc",
+     "bukti_pdf": "bukti_pdf/X017/X017__linkedin_asakita.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X017/X017__linkedin_asakita.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X017/X017__linkedin_asakita__teks.pdf"
+    },
+    "wilayah": {
+     "isi": "Yang tercantum hanya kantor pusat di Tangerang (LinkedIn); ini domisili kantor, bukan batas wilayah layanan, dan wilayah layanan tidak disebut. Berkas data entitas juga mencatat alamat di Jl. BSD Raya Barat, Cisauk, Tangerang. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "Kantor Pusat Tangerang",
+     "url": "https://id.linkedin.com/company/asakita",
+     "berkas": "sumber_halaman/X017__linkedin_asakita.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X017__linkedin_asakita.txt",
+     "sha256_txt": "2a8889f3c757c9ad3f394a8218f43530c834450f686c4307e4b234ab44b175dc",
+     "bukti_pdf": "bukti_pdf/X017/X017__linkedin_asakita.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X017/X017__linkedin_asakita.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X017/X017__linkedin_asakita__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Digitron Solusi Indonesia, tanda terdaftar S-291/NB.213/2019 tanggal 2019-04-30",
      "kutipan": "PT Digitron Solusi Indonesia \nS-291/NB.213/2019 \n30 April 2019 \nKonvensional",
@@ -7286,40 +7291,16 @@
     }
    },
    "masih_kosong": [
-    "wilayah",
     "pendapatan",
     "biaya",
-    "rencana_gagal_bayar",
-    "rencana_sdm"
+    "rencana_gagal_bayar"
    ],
    "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
-     "daftar_berkas": [
-      "X017__p2_ojk_27jul2021.txt",
-      "X017__p2_wb_20191226_privacy_policy.txt",
-      "X017__p2_wb_20201028_company_profile.txt",
-      "X017__p2_wb_20201028_faq.txt",
-      "X017__p2_wb_20201028_fees_loan_info.txt",
-      "X017__p2_wb_20201028_pendanaan.txt",
-      "X017__p2_wb_20201028_profile_loans.txt",
-      "X017__p2_wb_20201028_tentang.txt",
-      "X017__p2_wb_20210613_wb_beranda.txt",
-      "X017_pt_digitron_solusi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X017__p2_wb_20210613_wb_beranda.txt (tidak ada wilayah layanan)",
-      "X017_pt_digitron_solusi_indonesia.txt (ringkas tanpa URL sumber, tidak dipakai)",
-      "berkas diperiksa (3): X017__p2_ojk_27jul2021.txt, X017__p2_wb_20210613_wb_beranda.txt, X017_pt_digitron_solusi_indonesia.txt",
-      "diperiksa: X017__p2_wb_20201028_faq.txt (hanya judul 'Apakah asakita suda melayani seluruh wilayah di Indonesia?' tanpa jawaban); X017__p2_wb_20201028_tentang.txt dan X017__p2_wb_20201028_profile_loans.txt hanya memuat alamat kantor di Tangerang",
-      "grep kata kunci 'wilayah|seluruh Indonesia|Jabodetabek|kota' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
-     ]
-    },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 11,
      "daftar_berkas": [
+      "X017__linkedin_asakita.txt",
       "X017__p2_ojk_27jul2021.txt",
       "X017__p2_wb_20191226_privacy_policy.txt",
       "X017__p2_wb_20201028_company_profile.txt",
@@ -7340,8 +7321,9 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 11,
      "daftar_berkas": [
+      "X017__linkedin_asakita.txt",
       "X017__p2_ojk_27jul2021.txt",
       "X017__p2_wb_20191226_privacy_policy.txt",
       "X017__p2_wb_20201028_company_profile.txt",
@@ -7362,8 +7344,9 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 11,
      "daftar_berkas": [
+      "X017__linkedin_asakita.txt",
       "X017__p2_ojk_27jul2021.txt",
       "X017__p2_wb_20191226_privacy_policy.txt",
       "X017__p2_wb_20201028_company_profile.txt",
@@ -7382,31 +7365,9 @@
       "diperiksa: X017__p2_wb_20201028_faq.txt (judul 'Bagaimana menghitung denda di asakita?' tanpa jawaban); X017__p2_wb_20201028_fees_loan_info.txt (label 'Proses penagihan' tanpa isi)",
       "grep kata kunci 'gagal bayar|wanprestasi|denda' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
      ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
-     "daftar_berkas": [
-      "X017__p2_ojk_27jul2021.txt",
-      "X017__p2_wb_20191226_privacy_policy.txt",
-      "X017__p2_wb_20201028_company_profile.txt",
-      "X017__p2_wb_20201028_faq.txt",
-      "X017__p2_wb_20201028_fees_loan_info.txt",
-      "X017__p2_wb_20201028_pendanaan.txt",
-      "X017__p2_wb_20201028_profile_loans.txt",
-      "X017__p2_wb_20201028_tentang.txt",
-      "X017__p2_wb_20210613_wb_beranda.txt",
-      "X017_pt_digitron_solusi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X017__p2_wb_20210613_wb_beranda.txt (tidak ada nama direksi atau jumlah karyawan)",
-      "berkas diperiksa (3): X017__p2_ojk_27jul2021.txt, X017__p2_wb_20210613_wb_beranda.txt, X017_pt_digitron_solusi_indonesia.txt",
-      "diperiksa: X017__p2_wb_20201028_company_profile.txt (hanya susunan manajemen dua orang, bukan jumlah karyawan); grep 'karyawan|lowongan' tidak menemukan. Halaman karier tidak ada di calon_url_arsip.",
-      "grep kata kunci 'karyawan|karir|SDM|recruit' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
-     ]
     }
    },
-   "catatan": "4_9: Arsip situs 2021 tidak menyebut nama PT. Pengaitan asakita.id ke PT Digitron Solusi Indonesia berasal dari data entitas dan OJK 27 Juli 2021 (pembatalan PT Digitron Solusi Indonesia), tidak dari arsip situs. Pencarian putusan (cari.py) tidak menemukan putusan pengadilan. | 3_11: Beranda asakita.id snapshot 13 Jun 2021 adalah satu-satunya sumber situs. Situs sudah tidak aktif sesudah 2021. Angka Rp 9.569,5 mio dicatat apa adanya; satuan mio tidak dijelaskan di salinan. Simulasi tenor dan plafon dibaca dari label penggeser tanpa keterangan tertulis. Tahun berdiri tidak tersedia. | 16_2: Entitas dibatalkan OJK 27 Juli 2021. Semua kutipan dari arsip Wayback 2019 atau 2020, sebelum batas 27 Juli 2021. Halaman FAQ dan fees-loan-info hanya berisi judul dan label, sehingga tidak ada jawaban yang bisa dikutip. Diambil: fees-loan-info, faq, tentang, company-profile, profile/loans, pendanaan, privacy_policy.pdf (arsip 26 Desember 2019). Gagal: https://www.asakita.id/terms (arsip 3 Agustus 2020), hasil KOSONG/terlalu pendek (40 karakter), tidak diulang. Dossier entitas (X017_pt_digitron_solusi_indonesia.txt) tidak dikutip karena bukan arsip situs."
+   "catatan": "4_9: Arsip situs 2021 tidak menyebut nama PT. Pengaitan asakita.id ke PT Digitron Solusi Indonesia berasal dari data entitas dan OJK 27 Juli 2021 (pembatalan PT Digitron Solusi Indonesia), tidak dari arsip situs. Pencarian putusan (cari.py) tidak menemukan putusan pengadilan. | 3_11: Beranda asakita.id snapshot 13 Jun 2021 adalah satu-satunya sumber situs. Situs sudah tidak aktif sesudah 2021. Angka Rp 9.569,5 mio dicatat apa adanya; satuan mio tidak dijelaskan di salinan. Simulasi tenor dan plafon dibaca dari label penggeser tanpa keterangan tertulis. Tahun berdiri tidak tersedia. | 16_2: Entitas dibatalkan OJK 27 Juli 2021. Semua kutipan dari arsip Wayback 2019 atau 2020, sebelum batas 27 Juli 2021. Halaman FAQ dan fees-loan-info hanya berisi judul dan label, sehingga tidak ada jawaban yang bisa dikutip. Diambil: fees-loan-info, faq, tentang, company-profile, profile/loans, pendanaan, privacy_policy.pdf (arsip 26 Desember 2019). Gagal: https://www.asakita.id/terms (arsip 3 Agustus 2020), hasil KOSONG/terlalu pendek (40 karakter), tidak diulang. Dossier entitas (X017_pt_digitron_solusi_indonesia.txt) tidak dikutip karena bukan arsip situs. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X018",
@@ -7667,6 +7628,34 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X018/X018_pt_empat_kali_indonesia.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X018/X018_pt_empat_kali_indonesia__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"EmpatKali\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 9 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Lihat seluruh 9 karyawan ... Ukuran perusahaan 11-50 karyawan",
+     "url": "https://id.linkedin.com/company/empatkali",
+     "berkas": "sumber_halaman/X018__linkedin_empatkali.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X018__linkedin_empatkali.txt",
+     "sha256_txt": "07a2ad707812572971418d0f74ff7e825b2b4f6aa4b04002370ba1ccacd6b193",
+     "bukti_pdf": "bukti_pdf/X018/X018__linkedin_empatkali.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X018/X018__linkedin_empatkali.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X018/X018__linkedin_empatkali__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "Tahun pendirian 2018 menurut halaman perusahaan LinkedIn \"EmpatKali\" (diisi sendiri oleh perusahaan; diakses 27 Desember 2026).",
+     "kutipan": "Tahun Pendirian 2018",
+     "url": "https://id.linkedin.com/company/empatkali",
+     "berkas": "sumber_halaman/X018__linkedin_empatkali.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X018__linkedin_empatkali.txt",
+     "sha256_txt": "07a2ad707812572971418d0f74ff7e825b2b4f6aa4b04002370ba1ccacd6b193",
+     "bukti_pdf": "bukti_pdf/X018/X018__linkedin_empatkali.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X018/X018__linkedin_empatkali.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X018/X018__linkedin_empatkali__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Empat Kali Indonesia, tanda terdaftar S-218/NB.213/2019 tanggal 2019-04-08",
      "kutipan": "PT Empat Kali Indonesia \nS-218/NB.213/2019 \n8 April 2019 \nKonvensional",
@@ -7709,34 +7698,9 @@
      "asal": "halaman/pengumuman resmi ojk.go.id (PDF pengumuman asli)"
     }
    },
-   "masih_kosong": [
-    "rencana_sdm"
-   ],
-   "penelusuran_isian_kosong": {
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "X018__p2_putusan_ma.txt",
-      "X018__p2_riwayat_newall.txt",
-      "X018__p2_wb_20210118_about.txt",
-      "X018__p2_wb_20210118_contact_us.txt",
-      "X018__p2_wb_20210118_faq.txt",
-      "X018_pt_empat_kali_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X018__p2_wb_20210118_about.txt (tidak ada nama direksi atau komisaris)",
-      "X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_faq.txt, X018__p2_wb_20210118_contact_us.txt (arsip 18 Jan 2021): tidak memuat jumlah atau susunan tim; halaman karier tidak ada di calon_url_arsip",
-      "X018__p2_wb_20210118_contact_us.txt (tidak ada jumlah karyawan)",
-      "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
-      "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
-      "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)",
-      "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
-      "grep X018 \"direktur|komisaris|karyawan\" (tidak ada baris cocok)"
-     ]
-    }
-   },
-   "catatan": "4_10: Tidak ada isian yang dapat dikutip. Berkas arsip situs 2021 hanya memuat TKB90 dan FAQ umum. | 3_12: Perusahaan ini tidak lagi berizin sejak 8 Mei 2021 menurut pengumuman di situs arsip 18 Mei 2021 (jenis_sumber situs_resmi). Daftar OJK diringkas pihak ketiga newall.network (direktori_pihak_ketiga) dan hanya dipakai sebagai konteks dalam isi riwayat_perusahaan. Halaman FAQ dan Tentang Kami 2021 dipakai untuk produk dan biaya. Angka TKB90 98,73 persen dari beranda Mei 2021; halaman 2021 Januari mencantumkan 95,2 persen. Pencarian web untuk X018 belum dilakukan dan dapat ditambah jika perlu. | 16_3: Entitas keluar per 8 Mei 2021 (pengumuman di situs). Isian inti yang masih kosong hanya rencana_sdm. Kandidat Wayback 2021 (about, faq, kontak) sudah dibaca dan tidak memuat susunan tim. Fakta gagal bayar dan TKB90 sudah ada dan tidak ditulis ulang."
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
+   "catatan": "4_10: Tidak ada isian yang dapat dikutip. Berkas arsip situs 2021 hanya memuat TKB90 dan FAQ umum. | 3_12: Perusahaan ini tidak lagi berizin sejak 8 Mei 2021 menurut pengumuman di situs arsip 18 Mei 2021 (jenis_sumber situs_resmi). Daftar OJK diringkas pihak ketiga newall.network (direktori_pihak_ketiga) dan hanya dipakai sebagai konteks dalam isi riwayat_perusahaan. Halaman FAQ dan Tentang Kami 2021 dipakai untuk produk dan biaya. Angka TKB90 98,73 persen dari beranda Mei 2021; halaman 2021 Januari mencantumkan 95,2 persen. Pencarian web untuk X018 belum dilakukan dan dapat ditambah jika perlu. | 16_3: Entitas keluar per 8 Mei 2021 (pengumuman di situs). Isian inti yang masih kosong hanya rencana_sdm. Kandidat Wayback 2021 (about, faq, kontak) sudah dibaca dan tidak memuat susunan tim. Fakta gagal bayar dan TKB90 sudah ada dan tidak ditulis ulang. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X019",
@@ -10172,6 +10136,76 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X026/X026__p2_newall_ojk.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X026/X026__p2_newall_ojk__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"PT Mikro Kapital Indonesia\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 2-10 karyawan; 1 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Lihat seluruh 1 karyawan ... Ukuran perusahaan 2-10 karyawan",
+     "url": "https://id.linkedin.com/company/pt-mikro-kapital-indonesia",
+     "berkas": "sumber_halaman/X026__linkedin_pt-mikro-kapital-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X026__linkedin_pt-mikro-kapital-indonesia.txt",
+     "sha256_txt": "27444423657ddcf400d3afcd56f3f5e3f1f916e9482a59bb38cceea996352d66",
+     "bukti_pdf": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia__teks.pdf"
+    },
+    "deskripsi_singkat": {
+     "isi": "Menurut deskripsi perusahaan di LinkedIn, PT Mikro Kapital Indonesia menghubungkan bisnis mikro, kecil, dan menengah, petani, koperasi, dan individu di Indonesia melalui platform P2P dengan pasar modal di Eropa dan Asia. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "Menghubungkan bisnis mikro, kecil, dan menengah, petani, koperasi, individu di Indonesia via platform P2P dengan pasar modal di Eropa dan Asia.",
+     "url": "https://id.linkedin.com/company/pt-mikro-kapital-indonesia",
+     "berkas": "sumber_halaman/X026__linkedin_pt-mikro-kapital-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X026__linkedin_pt-mikro-kapital-indonesia.txt",
+     "sha256_txt": "27444423657ddcf400d3afcd56f3f5e3f1f916e9482a59bb38cceea996352d66",
+     "bukti_pdf": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia__teks.pdf"
+    },
+    "segmen": {
+     "isi": "Sasaran: bisnis mikro, kecil, dan menengah, petani, koperasi, dan individu di Indonesia (deskripsi perusahaan di LinkedIn). (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "Menghubungkan bisnis mikro, kecil, dan menengah, petani, koperasi, individu di Indonesia via platform P2P",
+     "url": "https://id.linkedin.com/company/pt-mikro-kapital-indonesia",
+     "berkas": "sumber_halaman/X026__linkedin_pt-mikro-kapital-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X026__linkedin_pt-mikro-kapital-indonesia.txt",
+     "sha256_txt": "27444423657ddcf400d3afcd56f3f5e3f1f916e9482a59bb38cceea996352d66",
+     "bukti_pdf": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia__teks.pdf"
+    },
+    "layanan": {
+     "isi": "Platform P2P yang menghubungkan bisnis mikro, kecil, dan menengah, petani, koperasi, dan individu di Indonesia dengan pasar modal di Eropa dan Asia (deskripsi perusahaan di LinkedIn); alur layanan tidak dirinci. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "Menghubungkan bisnis mikro, kecil, dan menengah, petani, koperasi, individu di Indonesia via platform P2P dengan pasar modal di Eropa dan Asia.",
+     "url": "https://id.linkedin.com/company/pt-mikro-kapital-indonesia",
+     "berkas": "sumber_halaman/X026__linkedin_pt-mikro-kapital-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X026__linkedin_pt-mikro-kapital-indonesia.txt",
+     "sha256_txt": "27444423657ddcf400d3afcd56f3f5e3f1f916e9482a59bb38cceea996352d66",
+     "bukti_pdf": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia__teks.pdf"
+    },
+    "wilayah": {
+     "isi": "Pihak yang dilayani disebut berada di Indonesia, tanpa rincian kota atau provinsi. Kantor pusat di Thamrin Office Park Blok AB - 07, Jakarta Pusat (domisili kantor menurut LinkedIn, bukan batas wilayah layanan). (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "individu di Indonesia via platform P2P ... Thamrin Office Park Blok AB - 07",
+     "url": "https://id.linkedin.com/company/pt-mikro-kapital-indonesia",
+     "berkas": "sumber_halaman/X026__linkedin_pt-mikro-kapital-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X026__linkedin_pt-mikro-kapital-indonesia.txt",
+     "sha256_txt": "27444423657ddcf400d3afcd56f3f5e3f1f916e9482a59bb38cceea996352d66",
+     "bukti_pdf": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X026/X026__linkedin_pt-mikro-kapital-indonesia__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Mikro Kapital Indonesia, tanda terdaftar S -718/NB.213/2019 tanggal 2019-12-20",
      "kutipan": "120. Mikro Kapital Indonesia \nwww.mikrokapital.id \nPT Mikro Kapital Indonesia \nS -718/NB.213/2019",
@@ -10235,52 +10269,20 @@
     }
    },
    "masih_kosong": [
-    "deskripsi_singkat",
-    "segmen",
     "calon_pelanggan_awal",
     "produk",
-    "layanan",
-    "wilayah",
     "pendapatan",
     "biaya",
     "tenor_dan_plafon",
     "rencana_gagal_bayar",
-    "rencana_data",
-    "rencana_sdm"
+    "rencana_data"
    ],
    "penelusuran_isian_kosong": {
-    "deskripsi_singkat": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "X026__p2_newall_ojk.txt",
-      "X026__p2_wb_20210928_wb_home.txt",
-      "X026_pt_mikro_kapital_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X026__p2_wb_20210928_wb_home.txt (arsip 28 Sep 2021 hanya bertuliskan Under Construction, tanpa profil layanan)",
-      "arsip.py daftar mikrokapital.id (0 tangkapan dengan saring)",
-      "cari: \"PT Mikro Kapital Indonesia\" OJK (newall dan OJK portal, tanpa profil layanan)",
-      "periksa.py grep X026 atas 3 berkas sumber: tidak ada baris yang memuat deskripsi_singkat"
-     ]
-    },
-    "segmen": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "X026__p2_newall_ojk.txt",
-      "X026__p2_wb_20210928_wb_home.txt",
-      "X026_pt_mikro_kapital_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X026__p2_wb_20210928_wb_home.txt (tidak ada sasaran pasar)",
-      "periksa.py grep X026 atas 3 berkas sumber: tidak ada baris yang memuat segmen"
-     ]
-    },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X026__linkedin_pt-mikro-kapital-indonesia.txt",
       "X026__p2_newall_ojk.txt",
       "X026__p2_wb_20210928_wb_home.txt",
       "X026_pt_mikro_kapital_indonesia.txt"
@@ -10292,8 +10294,9 @@
     },
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X026__linkedin_pt-mikro-kapital-indonesia.txt",
       "X026__p2_newall_ojk.txt",
       "X026__p2_wb_20210928_wb_home.txt",
       "X026_pt_mikro_kapital_indonesia.txt"
@@ -10303,36 +10306,11 @@
       "periksa.py grep X026 atas 3 berkas sumber: tidak ada baris yang memuat produk"
      ]
     },
-    "layanan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "X026__p2_newall_ojk.txt",
-      "X026__p2_wb_20210928_wb_home.txt",
-      "X026_pt_mikro_kapital_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X026__p2_wb_20210928_wb_home.txt (tidak ada layanan)",
-      "periksa.py grep X026 atas 3 berkas sumber: tidak ada baris yang memuat layanan"
-     ]
-    },
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "X026__p2_newall_ojk.txt",
-      "X026__p2_wb_20210928_wb_home.txt",
-      "X026_pt_mikro_kapital_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X026__p2_wb_20210928_wb_home.txt (tidak ada info wilayah)",
-      "periksa.py grep X026 atas 3 berkas sumber: tidak ada baris yang memuat wilayah"
-     ]
-    },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X026__linkedin_pt-mikro-kapital-indonesia.txt",
       "X026__p2_newall_ojk.txt",
       "X026__p2_wb_20210928_wb_home.txt",
       "X026_pt_mikro_kapital_indonesia.txt"
@@ -10344,8 +10322,9 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X026__linkedin_pt-mikro-kapital-indonesia.txt",
       "X026__p2_newall_ojk.txt",
       "X026__p2_wb_20210928_wb_home.txt",
       "X026_pt_mikro_kapital_indonesia.txt"
@@ -10357,8 +10336,9 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X026__linkedin_pt-mikro-kapital-indonesia.txt",
       "X026__p2_newall_ojk.txt",
       "X026__p2_wb_20210928_wb_home.txt",
       "X026_pt_mikro_kapital_indonesia.txt"
@@ -10370,8 +10350,9 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X026__linkedin_pt-mikro-kapital-indonesia.txt",
       "X026__p2_newall_ojk.txt",
       "X026__p2_wb_20210928_wb_home.txt",
       "X026_pt_mikro_kapital_indonesia.txt"
@@ -10383,8 +10364,9 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X026__linkedin_pt-mikro-kapital-indonesia.txt",
       "X026__p2_newall_ojk.txt",
       "X026__p2_wb_20210928_wb_home.txt",
       "X026_pt_mikro_kapital_indonesia.txt"
@@ -10393,22 +10375,9 @@
       "periksa.py grep X026 atas 3 berkas sumber: tidak ada baris yang memuat rencana_data",
       "tidak ada kebijakan privasi tersimpan untuk X026"
      ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "X026__p2_newall_ojk.txt",
-      "X026__p2_wb_20210928_wb_home.txt",
-      "X026_pt_mikro_kapital_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "periksa.py grep X026 atas 3 berkas sumber: tidak ada baris yang memuat rencana_sdm",
-      "tidak ada sumber tersimpan yang memuat direksi atau karyawan"
-     ]
     }
    },
-   "catatan": "4_7: Berkas: 3 (newall.network pihak ketiga, arsip Wayback 2021-09-28, berkas teks entitas). Arsip Wayback 2021-09-28 hanya berisi halaman 'Under Construction' dengan email info@beesfunding.id, milik pihak lain, sehingga tidak dikutip. Pencarian putusan 'PT Mikro Kapital Indonesia putusan' tanpa hasil. Tidak ada isian yang dapat dikutip dari sumber resmi. | 3_15: Arsip mikrokapital.id (28 Sep 2021) hanya halaman Under Construction. Email di halaman itu menunjuk merek lain (beesfunding), sehingga tidak dipakai sebagai kontak. Riwayat diambil dari Newall."
+   "catatan": "4_7: Berkas: 3 (newall.network pihak ketiga, arsip Wayback 2021-09-28, berkas teks entitas). Arsip Wayback 2021-09-28 hanya berisi halaman 'Under Construction' dengan email info@beesfunding.id, milik pihak lain, sehingga tidak dikutip. Pencarian putusan 'PT Mikro Kapital Indonesia putusan' tanpa hasil. Tidak ada isian yang dapat dikutip dari sumber resmi. | 3_15: Arsip mikrokapital.id (28 Sep 2021) hanya halaman Under Construction. Email di halaman itu menunjuk merek lain (beesfunding), sehingga tidak dipakai sebagai kontak. Riwayat diambil dari Newall. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X027",
@@ -11684,6 +11653,34 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X030/X030__p2_wb_20191207_company.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X030/X030__p2_wb_20191207_company__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"PT OKE PTOP INDONESIA\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 9 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Lihat seluruh 9 karyawan ... Ukuran perusahaan 11-50 karyawan",
+     "url": "https://id.linkedin.com/company/pt-oke-ptop-indonesia",
+     "berkas": "sumber_halaman/X030__linkedin_pt-oke-ptop-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X030__linkedin_pt-oke-ptop-indonesia.txt",
+     "sha256_txt": "a5f416650440cce56a2f5eb7ad0b9ee0212fbd5bae28a809f21aaf98ddaeab4b",
+     "bukti_pdf": "bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia__teks.pdf"
+    },
+    "wilayah": {
+     "isi": "Deskripsi LinkedIn menyebut sasaran masyarakat Indonesia, tanpa rincian kota atau provinsi. Kantor pusat di 88 Office Tower, Casablanca Kav.88, Menteng Dalam, Tebet, Jakarta Selatan (domisili kantor, bukan batas wilayah layanan; alamat ini sama dengan arsip Wayback 2019). (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "permodalan usaha untuk masyarakat Indonesia yang lebih baik ... Casablanca Kav.88, RT.16/RW.5, Menteng Dalam, Tebet ... 88 Office Tower",
+     "url": "https://id.linkedin.com/company/pt-oke-ptop-indonesia",
+     "berkas": "sumber_halaman/X030__linkedin_pt-oke-ptop-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X030__linkedin_pt-oke-ptop-indonesia.txt",
+     "sha256_txt": "a5f416650440cce56a2f5eb7ad0b9ee0212fbd5bae28a809f21aaf98ddaeab4b",
+     "bukti_pdf": "bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X030/X030__linkedin_pt-oke-ptop-indonesia__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Oke Ptop Indonesia, tanda terdaftar S-601/NB.213/2019 tanggal 2019-10-30",
      "kutipan": "PT Oke Ptop Indonesia \nS-601/NB.213/2019 \n30 Oktober 2019 \nKonvensional",
@@ -11737,15 +11734,14 @@
     }
    },
    "masih_kosong": [
-    "calon_pelanggan_awal",
-    "wilayah",
-    "rencana_sdm"
+    "calon_pelanggan_awal"
    ],
    "penelusuran_isian_kosong": {
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
+     "berkas_arsip_diperiksa": 14,
      "daftar_berkas": [
+      "X030__linkedin_pt-oke-ptop-indonesia.txt",
       "X030__loan_installmentproduct.txt",
       "X030__loan_paydayproduct.txt",
       "X030__p2_ojk_8sep2021.txt",
@@ -11774,76 +11770,9 @@
       "periksa.py grep X030 \"pelanggan|pengguna|UMKM|mahasiswa\": tidak ada kutipan yang memenuhi isi",
       "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh"
      ]
-    },
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
-     "daftar_berkas": [
-      "X030__loan_installmentproduct.txt",
-      "X030__loan_paydayproduct.txt",
-      "X030__p2_ojk_8sep2021.txt",
-      "X030__p2_putusan_ma.txt",
-      "X030__p2_wb_20191207_company.txt",
-      "X030__p2_wb_20191207_faq.txt",
-      "X030__p2_wb_20191207_kontak.txt",
-      "X030__p2_wb_20191207_loan.txt",
-      "X030__p2_wb_20191207_pendana.txt",
-      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
-      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf_ocr.txt",
-      "X030__p2_wb_20210921_beranda.txt",
-      "X030_pt_oke_ptop_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X030__p2_wb_20191207_loan.txt (alamat kantor Jakarta Selatan saja, tidak ada batas wilayah layanan)",
-      "X030__p2_wb_20210921_beranda.txt (kalimat 'Tergantung lokasi Anda mengakses situs ini' tidak menyebut wilayah layanan)",
-      "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
-      "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini",
-      "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
-      "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
-      "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
-      "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
-      "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
-      "isian ini tidak tercantum pada sumber di atas",
-      "periksa.py grep X030 \"wilayah|seluruh Indonesia|provinsi|kota\": tidak ada kutipan yang memenuhi isi",
-      "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh"
-     ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
-     "daftar_berkas": [
-      "X030__loan_installmentproduct.txt",
-      "X030__loan_paydayproduct.txt",
-      "X030__p2_ojk_8sep2021.txt",
-      "X030__p2_putusan_ma.txt",
-      "X030__p2_wb_20191207_company.txt",
-      "X030__p2_wb_20191207_faq.txt",
-      "X030__p2_wb_20191207_kontak.txt",
-      "X030__p2_wb_20191207_loan.txt",
-      "X030__p2_wb_20191207_pendana.txt",
-      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
-      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf_ocr.txt",
-      "X030__p2_wb_20210921_beranda.txt",
-      "X030_pt_oke_ptop_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X030__p2_wb_20191207_company.txt (hanya susunan dewan direksi dan komisaris, tanpa jumlah atau susunan tim karyawan; nama di blok itu tidak tersusun jelas, tidak dikutip)",
-      "X030__p2_wb_20191207_faq.txt, _pendana.txt, _kontak.txt (tidak memuat data SDM atau lowongan)",
-      "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt (LK 2020) catatan 1 Umum: tidak memuat jumlah karyawan; grep karyawan/pegawai hanya imbalan kerja",
-      "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
-      "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini",
-      "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
-      "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
-      "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
-      "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
-      "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
-      "isian ini tidak tercantum pada sumber di atas",
-      "periksa.py grep X030 \"karyawan|SDM|tenaga kerja\": tidak ada kutipan yang memenuhi isi",
-      "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh"
-     ]
     }
    },
-   "catatan": "10_5: Dokumen LK 2020 memuat akta perubahan (No. 02 tanggal 07 Desember 2020) dan modal saham; isian itu sudah ada di putaran sebelumnya dan tidak diulang. | 4_15: Laporan keuangan 2020 (arsip Wayback 2021-07-28) dipakai sebagai sumber utama. Beranda arsip 2021-09-21 tidak memuat wilayah atau segmen yang eksplisit. TKB90 hanya memuat rumus, tanpa angka. | 3_14: Cicilan (PRIBADI CICILAN, plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan) ada di X030__loan_installmentproduct.txt, tidak dikutip karena isian produk memakai berkas payday. Tanda terdaftar S-601/NB.213/2019 tanggal 30 Oktober 2019 (ENT). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt. | 16_4: Halaman Tentang Kami arsip 7 Desember 2019 dipakai untuk segmen, layanan, TKB90, dan mitra. Batas arsip 8 September 2021 dipatuhi. Kutipan dari halaman pinjaman dan pendana tidak dipakai karena menyebut 'Fintek Digital Indonesia dengan merek OK!P2P', nama PT berbeda."
+   "catatan": "10_5: Dokumen LK 2020 memuat akta perubahan (No. 02 tanggal 07 Desember 2020) dan modal saham; isian itu sudah ada di putaran sebelumnya dan tidak diulang. | 4_15: Laporan keuangan 2020 (arsip Wayback 2021-07-28) dipakai sebagai sumber utama. Beranda arsip 2021-09-21 tidak memuat wilayah atau segmen yang eksplisit. TKB90 hanya memuat rumus, tanpa angka. | 3_14: Cicilan (PRIBADI CICILAN, plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan) ada di X030__loan_installmentproduct.txt, tidak dikutip karena isian produk memakai berkas payday. Tanda terdaftar S-601/NB.213/2019 tanggal 30 Oktober 2019 (ENT). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt. | 16_4: Halaman Tentang Kami arsip 7 Desember 2019 dipakai untuk segmen, layanan, TKB90, dan mitra. Batas arsip 8 September 2021 dipatuhi. Kutipan dari halaman pinjaman dan pendana tidak dipakai karena menyebut 'Fintek Digital Indonesia dengan merek OK!P2P', nama PT berbeda. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X031",
@@ -12613,6 +12542,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/X033/X033__p2_daftar_ojk_10jan2021__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"PT. Prima Fintech Indonesia (Teman Prima)\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 51-200 karyawan; 3 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Lihat seluruh 3 karyawan ... Ukuran perusahaan 51-200 karyawan",
+     "url": "https://id.linkedin.com/company/teman-prima",
+     "berkas": "sumber_halaman/X033__linkedin_teman-prima.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X033__linkedin_teman-prima.txt",
+     "sha256_txt": "91fb5181abaa77bf344a26649db4ea2e1ddb409eeb02179ead4849e39e219f47",
+     "bukti_pdf": "bukti_pdf/X033/X033__linkedin_teman-prima.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X033/X033__linkedin_teman-prima.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X033/X033__linkedin_teman-prima__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Prima Fintech Indonesia, tanda terdaftar S-615/NB.213/2019 tanggal 2019-10-30",
      "kutipan": "PT Prima Fintech Indonesia \nS-615/NB.213/2019 \n30 Oktober 2019 \nKonvensional",
@@ -12666,14 +12609,14 @@
     "biaya",
     "tenor_dan_plafon",
     "rencana_gagal_bayar",
-    "rencana_data",
-    "rencana_sdm"
+    "rencana_data"
    ],
    "penelusuran_isian_kosong": {
     "deskripsi_singkat": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12702,8 +12645,9 @@
     },
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12727,8 +12671,9 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12752,8 +12697,9 @@
     },
     "produk": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12777,8 +12723,9 @@
     },
     "layanan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12802,8 +12749,9 @@
     },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12827,8 +12775,9 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12852,8 +12801,9 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12877,8 +12827,9 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12902,8 +12853,9 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12927,8 +12879,9 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X033__linkedin_teman-prima.txt",
       "X033__p2_bisnis_daftar_2021.txt",
       "X033__p2_daftar_ojk_10jan2021.txt",
       "X033__p2_ojk_8sep2021.txt",
@@ -12949,34 +12902,9 @@
       "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)",
       "tidak ada kebijakan data yang dapat diakses; halaman privasi 2022 bukan milik perusahaan"
      ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "X033__p2_bisnis_daftar_2021.txt",
-      "X033__p2_daftar_ojk_10jan2021.txt",
-      "X033__p2_ojk_8sep2021.txt",
-      "X033__p2_riwayat_newall.txt",
-      "X033__p2_wb_20221203_privacy_policy_2022.txt",
-      "X033_pt_prima_fintech_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "ambil.py finansial.bisnis.com daftar OJK 1 Sep 2021: tersimpan (X033__p2_bisnis_daftar_2021.txt), memuat \"101. TEMAN PRIMA\" / \"PT Prima Fintech Indonesia\" tanpa info produk",
-      "ambil.py live temanprima.co.id beranda, faq, tentang-kami: gagal navigasi",
-      "arsip.py daftar temanprima.co.id: 1 tangkapan, halaman spam (tidak dipakai)",
-      "arsip.py daftar temanprima.co.id: 58 tangkapan, setelah 2022 berisi situs APK milik pihak lain (ditolak); arsip.py ambil 20191207095456 kosong",
-      "cari.py \"PT Prima Fintech Indonesia\" pinjaman/putusan: tidak ada hasil relevan (cari.py error saat menutup browser)",
-      "diperiksa: X033__p2_daftar_ojk_10jan2021.txt, X033__p2_bisnis_daftar_2021.txt, X033__p2_ojk_8sep2021.txt, X033__p2_riwayat_newall.txt (hanya daftar platform dan nomor surat, atau ringkasan pihak ketiga; tidak memuat isian ini)",
-      "diperiksa: X033__p2_wb_20221203_privacy_policy_2022.txt (arsip 3 Desember 2022, melewati batas 8 September 2021, tidak dipakai)",
-      "gagal: https://web.archive.org/web/20191207095456/https://www.temanprima.co.id/ (arsip 7 Desember 2019, kosong 11 karakter saat diambil)",
-      "periksa grep X033 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
-      "tab.py buka https://www.temanprima.co.id/: DNS_PROBE_FINISHED_NXDOMAIN (domain tidak bisa diakses)",
-      "tidak ada data pengurus yang dapat diakses"
-     ]
     }
    },
-   "catatan": "4_8: Arsip situs 2021 (web.archive.org/web/20210922085755) kosong saat diambil. Berkas yang ada (daftar OJK 10 Jan 2021, riwayat newall, privacy policy arsip 2022) tidak memuat informasi bisnis, sehingga seluruh isian tetap kosong. | 3_12: Dosir X033 memuat hanya judul TEMAN PRIMA. Domain temanprima.co.id sejak 2022 dipakai situs APK dan game pihak lain (Temanprima.co.id Menu Apk Game Panduan), sehingga seluruh arsip 2022 sampai 2024 tidak dipakai sebagai sumber perusahaan. Isian kosong hampir seluruhnya karena tidak ada halaman perusahaan yang dapat diakses; hanya daftar OJK resmi dan ringkasan newall.network yang dipakai. Riwayat ditopang daftar OJK resmi 10 Januari 2021. | 16_5: Batas arsip 8 September 2021. Satu-satunya tangkapan beranda sebelum batas (7 Desember 2019) kosong saat diambil. Arsip privacy policy 2022 melewati batas dan domain temanprima.co.id dipakai situs pihak lain sejak 2022 (lihat catatan_putaran_lalu), sehingga tidak dipakai. Daftar OJK hanya memuat nama PT dan platform, tanpa isi usaha. Seluruh isian belum ada tetap kosong."
+   "catatan": "4_8: Arsip situs 2021 (web.archive.org/web/20210922085755) kosong saat diambil. Berkas yang ada (daftar OJK 10 Jan 2021, riwayat newall, privacy policy arsip 2022) tidak memuat informasi bisnis, sehingga seluruh isian tetap kosong. | 3_12: Dosir X033 memuat hanya judul TEMAN PRIMA. Domain temanprima.co.id sejak 2022 dipakai situs APK dan game pihak lain (Temanprima.co.id Menu Apk Game Panduan), sehingga seluruh arsip 2022 sampai 2024 tidak dipakai sebagai sumber perusahaan. Isian kosong hampir seluruhnya karena tidak ada halaman perusahaan yang dapat diakses; hanya daftar OJK resmi dan ringkasan newall.network yang dipakai. Riwayat ditopang daftar OJK resmi 10 Januari 2021. | 16_5: Batas arsip 8 September 2021. Satu-satunya tangkapan beranda sebelum batas (7 Desember 2019) kosong saat diambil. Arsip privacy policy 2022 melewati batas dan domain temanprima.co.id dipakai situs pihak lain sejak 2022 (lihat catatan_putaran_lalu), sehingga tidak dipakai. Daftar OJK hanya memuat nama PT dan platform, tanpa isi usaha. Seluruh isian belum ada tetap kosong. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X034",
@@ -13660,6 +13588,90 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X036/X036__p2_newall_ojk.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X036/X036__p2_newall_ojk__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"PT Relasi Perdana Indonesia\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 2-10 karyawan. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Ukuran perusahaan 2-10 karyawan",
+     "url": "https://id.linkedin.com/company/relasi-perdana-indonesia",
+     "berkas": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "sha256_txt": "875d81f7b26e7e558e5d19dfe54867e2d1c7b14826bcd0ae213596afc44c588e",
+     "bukti_pdf": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia__teks.pdf"
+    },
+    "layanan": {
+     "isi": "Menurut deskripsi perusahaan di LinkedIn, RPI adalah platform marketplace peer to peer lending yang menjembatani Pemberi Dana dengan Peminjam Dana untuk perjanjian pinjam meminjam dalam mata uang rupiah secara langsung melalui sistem elektronik dengan jaringan internet. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "RPI adalah sebuah platform marketplace Peer to Peer Lending yaitu suatu platform yang menjembatani pihak yang ingin memberikan pinjaman (Pemberi Dana) kepada pihak yang membutuhkan pinjaman (Peminjam Dana) dalam rangka melakukan suatu perjanjian pinjam meminjam dalam mata uang rupiah secara langsung melalui sistem elektronik dengan menggunakan jaringan internet.",
+     "url": "https://id.linkedin.com/company/relasi-perdana-indonesia",
+     "berkas": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "sha256_txt": "875d81f7b26e7e558e5d19dfe54867e2d1c7b14826bcd0ae213596afc44c588e",
+     "bukti_pdf": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia__teks.pdf"
+    },
+    "saluran": {
+     "isi": "Layanan berjalan melalui sistem elektronik dengan jaringan internet; situs yang dicantumkan di LinkedIn adalah https://www.relasi.co.id. Nama aplikasi tidak disebut. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "secara langsung melalui sistem elektronik dengan menggunakan jaringan internet ... Website https://www.relasi.co.id",
+     "url": "https://id.linkedin.com/company/relasi-perdana-indonesia",
+     "berkas": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "sha256_txt": "875d81f7b26e7e558e5d19dfe54867e2d1c7b14826bcd0ae213596afc44c588e",
+     "bukti_pdf": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia__teks.pdf"
+    },
+    "produk": {
+     "isi": "Spesialisasi yang dicantumkan perusahaan di LinkedIn: investasi, pinjaman modal, pinjaman modal usaha, dan peer to peer lending. Rincian produk (plafon, tenor, bunga) tidak disebut. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "Spesialisasi investasi, pinjaman modal, pinjaman modal usaha, peer to peer lending",
+     "url": "https://id.linkedin.com/company/relasi-perdana-indonesia",
+     "berkas": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "sha256_txt": "875d81f7b26e7e558e5d19dfe54867e2d1c7b14826bcd0ae213596afc44c588e",
+     "bukti_pdf": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia__teks.pdf"
+    },
+    "wilayah": {
+     "isi": "Yang tercantum hanya domisili kantor pusat di Tangerang (Ruko Premier Park II Blok AA No. 17, Modernland) menurut LinkedIn; ini bukan batas wilayah layanan, dan wilayah layanan tidak disebut. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "Kantor Pusat Tangerang, Indonesia ... Ruko Premier Park II Blok AA No. 17, Modernland",
+     "url": "https://id.linkedin.com/company/relasi-perdana-indonesia",
+     "berkas": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "sha256_txt": "875d81f7b26e7e558e5d19dfe54867e2d1c7b14826bcd0ae213596afc44c588e",
+     "bukti_pdf": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "Menurut deskripsi perusahaan di LinkedIn, PT Relasi Perdana Indonesia adalah badan hukum yang didirikan berdasarkan hukum Republik Indonesia pada 5 April 2017, lalu terdaftar di OJK dengan surat tanda bukti terdaftar S-4193/NB.111/2017 pada 5 September 2017 (nomor dan tanggal surat ini sama dengan arsip Newall daftar OJK). (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia pada tanggal 5 April 2017 ... RPI telah terdaftar dan dalam pengawasan Otoritas Jasa Keuangan (OJK) di Indonesia dengan nomor surat tanda bukti terdaftar S-4193/NB.111/2017 pada 5 September 2017.",
+     "url": "https://id.linkedin.com/company/relasi-perdana-indonesia",
+     "berkas": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X036__linkedin_relasi-perdana-indonesia.txt",
+     "sha256_txt": "875d81f7b26e7e558e5d19dfe54867e2d1c7b14826bcd0ae213596afc44c588e",
+     "bukti_pdf": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X036/X036__linkedin_relasi-perdana-indonesia__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Relasi Perdana Indonesia, tanda terdaftar  tanggal",
      "kutipan": "PT Relasi Perdana Indonesia\nhttps://www.relasi.co.id/\nS-4193/NB.111/2017\n05 September 2017\nRelasi",
@@ -13705,23 +13717,19 @@
    "masih_kosong": [
     "segmen",
     "calon_pelanggan_awal",
-    "produk",
-    "layanan",
-    "saluran",
-    "wilayah",
     "jenis_pendanaan",
     "pendapatan",
     "biaya",
     "tenor_dan_plafon",
     "rencana_gagal_bayar",
-    "rencana_data",
-    "rencana_sdm"
+    "rencana_data"
    ],
    "penelusuran_isian_kosong": {
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X036__linkedin_relasi-perdana-indonesia.txt",
       "X036__p2_newall_ojk.txt",
       "X036__p2_ojk_pemberian.txt",
       "X036_pt_relasi_perdana_indonesia.txt"
@@ -13735,8 +13743,9 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X036__linkedin_relasi-perdana-indonesia.txt",
       "X036__p2_newall_ojk.txt",
       "X036__p2_ojk_pemberian.txt",
       "X036_pt_relasi_perdana_indonesia.txt"
@@ -13748,71 +13757,11 @@
       "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)"
      ]
     },
-    "produk": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "X036__p2_newall_ojk.txt",
-      "X036__p2_ojk_pemberian.txt",
-      "X036_pt_relasi_perdana_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X036__p2_newall_ojk.txt (hanya nama pinjol Relasi)",
-      "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk produk)",
-      "cari: \"PT Relasi Perdana Indonesia\" OJK (hasil kosong, tidak ada sumber tersimpan)",
-      "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)",
-      "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)"
-     ]
-    },
-    "layanan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "X036__p2_newall_ojk.txt",
-      "X036__p2_ojk_pemberian.txt",
-      "X036_pt_relasi_perdana_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X036__p2_newall_ojk.txt (tidak ada layanan yang dijelaskan)",
-      "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk layanan)",
-      "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)",
-      "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)"
-     ]
-    },
-    "saluran": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "X036__p2_newall_ojk.txt",
-      "X036__p2_ojk_pemberian.txt",
-      "X036_pt_relasi_perdana_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X036 tidak memiliki situs (kolom situs kosong pada data pemberi tugas)",
-      "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk saluran)",
-      "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)",
-      "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)"
-     ]
-    },
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "X036__p2_newall_ojk.txt",
-      "X036__p2_ojk_pemberian.txt",
-      "X036_pt_relasi_perdana_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk wilayah)",
-      "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)",
-      "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
-      "tidak ada sumber tersimpan yang memuat wilayah"
-     ]
-    },
     "jenis_pendanaan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X036__linkedin_relasi-perdana-indonesia.txt",
       "X036__p2_newall_ojk.txt",
       "X036__p2_ojk_pemberian.txt",
       "X036_pt_relasi_perdana_indonesia.txt"
@@ -13826,8 +13775,9 @@
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X036__linkedin_relasi-perdana-indonesia.txt",
       "X036__p2_newall_ojk.txt",
       "X036__p2_ojk_pemberian.txt",
       "X036_pt_relasi_perdana_indonesia.txt"
@@ -13841,8 +13791,9 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X036__linkedin_relasi-perdana-indonesia.txt",
       "X036__p2_newall_ojk.txt",
       "X036__p2_ojk_pemberian.txt",
       "X036_pt_relasi_perdana_indonesia.txt"
@@ -13856,8 +13807,9 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X036__linkedin_relasi-perdana-indonesia.txt",
       "X036__p2_newall_ojk.txt",
       "X036__p2_ojk_pemberian.txt",
       "X036_pt_relasi_perdana_indonesia.txt"
@@ -13871,8 +13823,9 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X036__linkedin_relasi-perdana-indonesia.txt",
       "X036__p2_newall_ojk.txt",
       "X036__p2_ojk_pemberian.txt",
       "X036_pt_relasi_perdana_indonesia.txt"
@@ -13886,8 +13839,9 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
+     "berkas_arsip_diperiksa": 4,
      "daftar_berkas": [
+      "X036__linkedin_relasi-perdana-indonesia.txt",
       "X036__p2_newall_ojk.txt",
       "X036__p2_ojk_pemberian.txt",
       "X036_pt_relasi_perdana_indonesia.txt"
@@ -13898,24 +13852,9 @@
       "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
       "tidak ada kebijakan privasi tersimpan untuk X036"
      ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 3,
-     "daftar_berkas": [
-      "X036__p2_newall_ojk.txt",
-      "X036__p2_ojk_pemberian.txt",
-      "X036_pt_relasi_perdana_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk rencana_sdm)",
-      "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)",
-      "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
-      "tidak ada sumber tersimpan yang memuat direksi atau karyawan"
-     ]
     }
    },
-   "catatan": "4_4: Kode dari daftar keluar_tambahan; kedua berkas (entitas dan newall) hanya memuat riwayat Direktori OJK 2018 (tercantum 25 Jan 2018 s.d. 8 Jun 2018 menurut newall). Belum ada isian profil yang memenuhi syarat kutipan; berkas situs (arsip) kosong. Putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain); ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt). | 3_15: Entitas kode X tanpa situs dan tanpa arsip Wayback. Pencarian web untuk nama PT menghasilkan nol hasil. Riwayat diambil dari Newall, sedangkan tanggal tercatat pada data pemberi tugas tidak cocok dengan Newall."
+   "catatan": "4_4: Kode dari daftar keluar_tambahan; kedua berkas (entitas dan newall) hanya memuat riwayat Direktori OJK 2018 (tercantum 25 Jan 2018 s.d. 8 Jun 2018 menurut newall). Belum ada isian profil yang memenuhi syarat kutipan; berkas situs (arsip) kosong. Putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain); ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt). | 3_15: Entitas kode X tanpa situs dan tanpa arsip Wayback. Pencarian web untuk nama PT menghasilkan nol hasil. Riwayat diambil dari Newall, sedangkan tanggal tercatat pada data pemberi tugas tidak cocok dengan Newall. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X037",
@@ -14564,6 +14503,34 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X038/X038__p2_riwayat_newall.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X038/X038__p2_riwayat_newall__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"DanaLaut\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Ukuran perusahaan 11-50 karyawan",
+     "url": "https://id.linkedin.com/company/danalaut",
+     "berkas": "sumber_halaman/X038__linkedin_danalaut.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X038__linkedin_danalaut.txt",
+     "sha256_txt": "64a45ee58d34ea6a02ef996ce1d2f682b87da8609a717cacb67914a96705f241",
+     "bukti_pdf": "bukti_pdf/X038/X038__linkedin_danalaut.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X038/X038__linkedin_danalaut.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X038/X038__linkedin_danalaut__teks.pdf"
+    },
+    "produk": {
+     "isi": "Pembiayaan peer to peer lending untuk usaha sektor kelautan; DanaLaut menyebut telah memfasilitasi pembiayaan pertanian garam dan budidaya rumput laut sebesar Rp1 milyar sepanjang 2018, serta menghubungkan mitra atau peminjam dengan akses pemasaran seperti koperasi atau industri olahan (deskripsi perusahaan di LinkedIn). Plafon dan tenor tidak disebut. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "DanaLaut merupakan perusahaan teknologi finansial peer to peer lending untuk usaha sektor kelautan. ... telah memfasilitasi pembiayaan pada pertanian garam dan budidaya rumput laut sebesar Rp1 milyar sepanjang 2018. DanaLaut juga memfasilitasi mitra atau peminjamnya untuk terhubung dengan akses pemasaran, seperti koperasi ataupun industri olahan",
+     "url": "https://id.linkedin.com/company/danalaut",
+     "berkas": "sumber_halaman/X038__linkedin_danalaut.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X038__linkedin_danalaut.txt",
+     "sha256_txt": "64a45ee58d34ea6a02ef996ce1d2f682b87da8609a717cacb67914a96705f241",
+     "bukti_pdf": "bukti_pdf/X038/X038__linkedin_danalaut.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X038/X038__linkedin_danalaut.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X038/X038__linkedin_danalaut__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Seva Kreasi Digital, tanda terdaftar S-383/NB.213/2018 tanggal 2018-06-08",
      "kutipan": "PT Seva Kreasi Digital \nS-383/NB.213/2018 \n08 Juni 2018 \nKonvensional",
@@ -14627,41 +14594,17 @@
     }
    },
    "masih_kosong": [
-    "produk",
     "pendapatan",
     "biaya",
     "rencana_gagal_bayar",
-    "rencana_data",
-    "rencana_sdm"
+    "rencana_data"
    ],
    "penelusuran_isian_kosong": {
-    "produk": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "X038__p2_companyhouse.txt",
-      "X038__p2_kontan_penyaluran.txt",
-      "X038__p2_merdeka_batal.txt",
-      "X038__p2_ojk_batal.txt",
-      "X038__p2_riwayat_newall.txt",
-      "X038_pt_seva_kreasi_digital.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'produk'",
-      "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)",
-      "X038_pt_seva_kreasi_digital.txt (tidak ada produk)",
-      "arsip danalaut.id (arsip.py daftar, 115 tangkapan; halaman 2022 sampai 2025 berupa blog artikel umum dan tidak dipakai sebagai sumber perusahaan)",
-      "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
-      "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
-      "cari: periksa.py grep X038 (kata kunci 'produk' dan istilah terkait) tanpa hasil yang bisa dikutip",
-      "diperiksa: arsip beranda danalaut.id (timestamp 20191118164123): KOSONG/terlalu pendek (84 karakter); tidak ada teks yang bisa dikutip",
-      "https://web.archive.org/web/20191118164123/https://danalaut.id/ (arsip beranda 2019, unduhan gagal: 84 karakter)"
-     ]
-    },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X038__linkedin_danalaut.txt",
       "X038__p2_companyhouse.txt",
       "X038__p2_kontan_penyaluran.txt",
       "X038__p2_merdeka_batal.txt",
@@ -14681,8 +14624,9 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X038__linkedin_danalaut.txt",
       "X038__p2_companyhouse.txt",
       "X038__p2_kontan_penyaluran.txt",
       "X038__p2_merdeka_batal.txt",
@@ -14702,8 +14646,9 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X038__linkedin_danalaut.txt",
       "X038__p2_companyhouse.txt",
       "X038__p2_kontan_penyaluran.txt",
       "X038__p2_merdeka_batal.txt",
@@ -14723,8 +14668,9 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
+     "berkas_arsip_diperiksa": 7,
      "daftar_berkas": [
+      "X038__linkedin_danalaut.txt",
       "X038__p2_companyhouse.txt",
       "X038__p2_kontan_penyaluran.txt",
       "X038__p2_merdeka_batal.txt",
@@ -14741,30 +14687,9 @@
       "cari: periksa.py grep X038 (kata kunci 'rencana_data' dan istilah terkait) tanpa hasil yang bisa dikutip",
       "diperiksa: arsip beranda danalaut.id (timestamp 20191118164123): KOSONG/terlalu pendek (84 karakter); tidak ada teks yang bisa dikutip"
      ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 6,
-     "daftar_berkas": [
-      "X038__p2_companyhouse.txt",
-      "X038__p2_kontan_penyaluran.txt",
-      "X038__p2_merdeka_batal.txt",
-      "X038__p2_ojk_batal.txt",
-      "X038__p2_riwayat_newall.txt",
-      "X038_pt_seva_kreasi_digital.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'rencana_sdm'",
-      "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)",
-      "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
-      "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
-      "cari: periksa.py grep X038 (kata kunci 'rencana_sdm' dan istilah terkait) tanpa hasil yang bisa dikutip",
-      "diperiksa: arsip beranda danalaut.id (timestamp 20191118164123): KOSONG/terlalu pendek (84 karakter); tidak ada teks yang bisa dikutip",
-      "tidak ada nama pengurus di sumber yang dapat diakses"
-     ]
     }
    },
-   "catatan": "4_6: Laporan berbayar companyhouse (direksi, pemegang saham, modal) tidak terbaca di berkas. Tidak ada LK. | 3_12: Dosir X038 memuat hanya judul beranda 2020. Arsip beranda danalaut.id 2019 gagal diunduh. Berita Kontan (4 Maret 2019) dipakai untuk penyaluran dan tahun operasi, berita tersebut bukan dokumen resmi. Alamat diambil dari companyhouse.id (pihak ketiga). Daftar OJK per 10 Januari 2021 tidak memuat DanaLaut, konsisten dengan delisting 22 Desember 2020. Pencarian web menemukan newall.network, Kontan, dan companyhouse.id. | 16_6: Satu-satunya calon URL (beranda, arsip 18 November 2019) gagal diambil: KOSONG (84 karakter). Tidak ada isian yang dikutip. Berkas lama (Kontan, companyhouse.id, OJK, Merdeka) tidak dipakai karena di luar calon_url_arsip putaran ini."
+   "catatan": "4_6: Laporan berbayar companyhouse (direksi, pemegang saham, modal) tidak terbaca di berkas. Tidak ada LK. | 3_12: Dosir X038 memuat hanya judul beranda 2020. Arsip beranda danalaut.id 2019 gagal diunduh. Berita Kontan (4 Maret 2019) dipakai untuk penyaluran dan tahun operasi, berita tersebut bukan dokumen resmi. Alamat diambil dari companyhouse.id (pihak ketiga). Daftar OJK per 10 Januari 2021 tidak memuat DanaLaut, konsisten dengan delisting 22 Desember 2020. Pencarian web menemukan newall.network, Kontan, dan companyhouse.id. | 16_6: Satu-satunya calon URL (beranda, arsip 18 November 2019) gagal diambil: KOSONG (84 karakter). Tidak ada isian yang dikutip. Berkas lama (Kontan, companyhouse.id, OJK, Merdeka) tidak dipakai karena di luar calon_url_arsip putaran ini. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X039",
@@ -15546,6 +15471,76 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/X041/X041__p2_newall_ojk.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/X041/X041__p2_newall_ojk__teks.pdf"
     },
+    "rencana_sdm": {
+     "isi": "Halaman perusahaan LinkedIn \"Saku Ceria\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 201-500 karyawan; 1 karyawan tercantum di LinkedIn. Deskripsi LinkedIn juga menyebut Saku Ceria membuka peluang bagi talent yang ingin berkontribusi. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+     "kutipan": "Lihat seluruh 1 karyawan ... Ukuran perusahaan 201-500 karyawan ... Saku Ceria membuka peluang bagi talent yang ingin berkontribusi.",
+     "url": "https://id.linkedin.com/company/saku-ceria",
+     "berkas": "sumber_halaman/X041__linkedin_saku-ceria.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X041__linkedin_saku-ceria.txt",
+     "sha256_txt": "16fb9d428cbc11c5d8bb179caa05abc40d1d74c78e72678b4f974b0c80ba5ac0",
+     "bukti_pdf": "bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf"
+    },
+    "layanan": {
+     "isi": "Menurut deskripsi perusahaan di LinkedIn, Saku Ceria adalah platform yang memberi kemudahan akses kepada pengguna untuk melakukan pinjaman dana secara online; alur layanan tidak dirinci. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "Saku Ceria adalah salah satu platform yang memberikan kemudahan akses kepada pengguna dalam melakukan pinjaman dana secara online.",
+     "url": "https://id.linkedin.com/company/saku-ceria",
+     "berkas": "sumber_halaman/X041__linkedin_saku-ceria.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X041__linkedin_saku-ceria.txt",
+     "sha256_txt": "16fb9d428cbc11c5d8bb179caa05abc40d1d74c78e72678b4f974b0c80ba5ac0",
+     "bukti_pdf": "bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf"
+    },
+    "produk": {
+     "isi": "Pinjaman dana secara online yang disebut perusahaan sebagai alternatif kredit yang aman; spesialisasi yang dicantumkan: Peer to Peer Lending, Fintech, Loan. Rincian jenis pinjaman, plafon, dan tenor tidak disebut. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "Kami memberikan alternatif kredit yang aman. ... Spesialisasi Peer to Peer Lending, Fintech, Loan",
+     "url": "https://id.linkedin.com/company/saku-ceria",
+     "berkas": "sumber_halaman/X041__linkedin_saku-ceria.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X041__linkedin_saku-ceria.txt",
+     "sha256_txt": "16fb9d428cbc11c5d8bb179caa05abc40d1d74c78e72678b4f974b0c80ba5ac0",
+     "bukti_pdf": "bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf"
+    },
+    "wilayah": {
+     "isi": "Yang tercantum hanya kantor pusat di Jakarta (LinkedIn); ini domisili kantor, bukan batas wilayah layanan. Deskripsi juga menyebut tujuan memajukan inklusi keuangan di Asia Tenggara, tanpa rincian wilayah layanan. (Halaman LinkedIn diakses 27 Desember 2026.)",
+     "kutipan": "Bergabunglah bersama kami untuk memajukan inklusi keuangan di Asia Tenggara! ... Kantor Pusat Jakarta",
+     "url": "https://id.linkedin.com/company/saku-ceria",
+     "berkas": "sumber_halaman/X041__linkedin_saku-ceria.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X041__linkedin_saku-ceria.txt",
+     "sha256_txt": "16fb9d428cbc11c5d8bb179caa05abc40d1d74c78e72678b4f974b0c80ba5ac0",
+     "bukti_pdf": "bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "Tahun pendirian 2018 menurut halaman perusahaan LinkedIn \"Saku Ceria\" (diisi sendiri oleh perusahaan; diakses 27 Desember 2026).",
+     "kutipan": "Tahun Pendirian 2018",
+     "url": "https://id.linkedin.com/company/saku-ceria",
+     "berkas": "sumber_halaman/X041__linkedin_saku-ceria.txt",
+     "asal": "halaman diakses langsung (2026-12-27 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "direktori_pihak_ketiga",
+     "bukti_txt": "sumber_halaman/X041__linkedin_saku-ceria.txt",
+     "sha256_txt": "16fb9d428cbc11c5d8bb179caa05abc40d1d74c78e72678b4f974b0c80ba5ac0",
+     "bukti_pdf": "bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Solusi Bijak Indonesia, tanda terdaftar S -730/NB.213/2019 tanggal 2019-12-20",
      "kutipan": "PT Solusi Bijak Indonesia \nS-730/NB.213/2019 \n20 Desember 2019 \nKonvensional",
@@ -15611,21 +15606,18 @@
    "masih_kosong": [
     "segmen",
     "calon_pelanggan_awal",
-    "produk",
-    "layanan",
-    "wilayah",
     "pendapatan",
     "biaya",
     "tenor_dan_plafon",
     "rencana_gagal_bayar",
-    "rencana_data",
-    "rencana_sdm"
+    "rencana_data"
    ],
    "penelusuran_isian_kosong": {
     "segmen": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X041__linkedin_saku-ceria.txt",
       "X041__p2_ch_profil.txt",
       "X041__p2_jobstreet_profil.txt",
       "X041__p2_newall_ojk.txt",
@@ -15644,8 +15636,9 @@
     },
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X041__linkedin_saku-ceria.txt",
       "X041__p2_ch_profil.txt",
       "X041__p2_jobstreet_profil.txt",
       "X041__p2_newall_ojk.txt",
@@ -15662,69 +15655,11 @@
       "sakuceria.id/ 20201127221606: KOSONG"
      ]
     },
-    "produk": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
-     "daftar_berkas": [
-      "X041__p2_ch_profil.txt",
-      "X041__p2_jobstreet_profil.txt",
-      "X041__p2_newall_ojk.txt",
-      "X041_pt_solusi_bijak_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X041__p2_jobstreet_profil.txt (tidak ada produk)",
-      "X041__p2_newall_ojk.txt (hanya nama pinjol Saku Ceria)",
-      "arsip.py ambil sakuceria.id 20210921114010 (kosong)",
-      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
-      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
-      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29",
-      "sakuceria.id/ 20201127221606: KOSONG"
-     ]
-    },
-    "layanan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
-     "daftar_berkas": [
-      "X041__p2_ch_profil.txt",
-      "X041__p2_jobstreet_profil.txt",
-      "X041__p2_newall_ojk.txt",
-      "X041_pt_solusi_bijak_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "arsip.py ambil sakuceria.id 20210921114010 (kosong)",
-      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
-      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
-      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29",
-      "sakuceria.id/ 20201127221606: KOSONG"
-     ]
-    },
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
-     "daftar_berkas": [
-      "X041__p2_ch_profil.txt",
-      "X041__p2_jobstreet_profil.txt",
-      "X041__p2_newall_ojk.txt",
-      "X041_pt_solusi_bijak_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
-      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
-      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29",
-      "sakuceria.id/ 20201127221606: KOSONG",
-      "tidak ada sumber tersimpan yang memuat wilayah"
-     ]
-    },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X041__linkedin_saku-ceria.txt",
       "X041__p2_ch_profil.txt",
       "X041__p2_jobstreet_profil.txt",
       "X041__p2_newall_ojk.txt",
@@ -15742,8 +15677,9 @@
     },
     "biaya": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X041__linkedin_saku-ceria.txt",
       "X041__p2_ch_profil.txt",
       "X041__p2_jobstreet_profil.txt",
       "X041__p2_newall_ojk.txt",
@@ -15761,8 +15697,9 @@
     },
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X041__linkedin_saku-ceria.txt",
       "X041__p2_ch_profil.txt",
       "X041__p2_jobstreet_profil.txt",
       "X041__p2_newall_ojk.txt",
@@ -15780,8 +15717,9 @@
     },
     "rencana_gagal_bayar": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X041__linkedin_saku-ceria.txt",
       "X041__p2_ch_profil.txt",
       "X041__p2_jobstreet_profil.txt",
       "X041__p2_newall_ojk.txt",
@@ -15799,8 +15737,9 @@
     },
     "rencana_data": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
+     "berkas_arsip_diperiksa": 5,
      "daftar_berkas": [
+      "X041__linkedin_saku-ceria.txt",
       "X041__p2_ch_profil.txt",
       "X041__p2_jobstreet_profil.txt",
       "X041__p2_newall_ojk.txt",
@@ -15815,28 +15754,9 @@
       "sakuceria.id/ 20201127221606: KOSONG",
       "tidak ada kebijakan privasi tersimpan untuk X041"
      ]
-    },
-    "rencana_sdm": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 4,
-     "daftar_berkas": [
-      "X041__p2_ch_profil.txt",
-      "X041__p2_jobstreet_profil.txt",
-      "X041__p2_newall_ojk.txt",
-      "X041_pt_solusi_bijak_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "X041__p2_jobstreet_profil.txt (halaman Jobstreet memuat info karyawan lowongan, tidak dikutip karena tidak ada angka jumlah karyawan)",
-      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
-      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
-      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
-      "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29",
-      "sakuceria.id/ 20201127221606: KOSONG"
-     ]
     }
    },
-   "catatan": "4_12: Sumber terbatas: companyhouse, jobstreet (profil pencari kerja), newall (direktori pihak ketiga). Tidak ada profil bisnis, direksi, atau wilayah yang bisa dikutip. | 3_15: Arsip sakuceria.id (21 Sep 2021) yang diminta ambil tidak menghasilkan teks, dan daftar arsip sakuceria.id kosong, sehingga profil layanan tidak bisa diisi dari situs. Deskripsi dan alamat diambil dari Jobstreet dan registri pihak ketiga. | 16_8: Hanya satu calon URL (sakuceria.id/, arsip 27 November 2020) dan hasil pengambilan KOSONG (14 karakter). Tidak ada isian baru yang bisa dikutip. Berkas lama X041__p2_jobstreet_profil.txt dan X041__p2_newall_ojk.txt tidak dipakai karena bukan arsip Wayback dari putaran ini."
+   "catatan": "4_12: Sumber terbatas: companyhouse, jobstreet (profil pencari kerja), newall (direktori pihak ketiga). Tidak ada profil bisnis, direksi, atau wilayah yang bisa dikutip. | 3_15: Arsip sakuceria.id (21 Sep 2021) yang diminta ambil tidak menghasilkan teks, dan daftar arsip sakuceria.id kosong, sehingga profil layanan tidak bisa diisi dari situs. Deskripsi dan alamat diambil dari Jobstreet dan registri pihak ketiga. | 16_8: Hanya satu calon URL (sakuceria.id/, arsip 27 November 2020) dan hasil pengambilan KOSONG (14 karakter). Tidak ada isian baru yang bisa dikutip. Berkas lama X041__p2_jobstreet_profil.txt dan X041__p2_newall_ojk.txt tidak dipakai karena bukan arsip Wayback dari putaran ini. | 17_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi)."
   },
   {
    "kode": "X042",

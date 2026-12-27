@@ -39,6 +39,61 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__p2_newall_ojk__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"Saku Ceria\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 201-500 karyawan; 1 karyawan tercantum di LinkedIn. Deskripsi LinkedIn juga menyebut Saku Ceria membuka peluang bagi talent yang ingin berkontribusi. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Lihat seluruh 1 karyawan ... Ukuran perusahaan 201-500 karyawan ... Saku Ceria membuka peluang bagi talent yang ingin berkontribusi.",
+   "url": "https://id.linkedin.com/company/saku-ceria",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X041__linkedin_saku-ceria.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf"
+   ]
+  },
+  "layanan": {
+   "isi": "Menurut deskripsi perusahaan di LinkedIn, Saku Ceria adalah platform yang memberi kemudahan akses kepada pengguna untuk melakukan pinjaman dana secara online; alur layanan tidak dirinci. (Halaman LinkedIn diakses 27 Desember 2026.)",
+   "kutipan": "Saku Ceria adalah salah satu platform yang memberikan kemudahan akses kepada pengguna dalam melakukan pinjaman dana secara online.",
+   "url": "https://id.linkedin.com/company/saku-ceria",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X041__linkedin_saku-ceria.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pinjaman dana secara online yang disebut perusahaan sebagai alternatif kredit yang aman; spesialisasi yang dicantumkan: Peer to Peer Lending, Fintech, Loan. Rincian jenis pinjaman, plafon, dan tenor tidak disebut. (Halaman LinkedIn diakses 27 Desember 2026.)",
+   "kutipan": "Kami memberikan alternatif kredit yang aman. ... Spesialisasi Peer to Peer Lending, Fintech, Loan",
+   "url": "https://id.linkedin.com/company/saku-ceria",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X041__linkedin_saku-ceria.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf"
+   ]
+  },
+  "wilayah": {
+   "isi": "Yang tercantum hanya kantor pusat di Jakarta (LinkedIn); ini domisili kantor, bukan batas wilayah layanan. Deskripsi juga menyebut tujuan memajukan inklusi keuangan di Asia Tenggara, tanpa rincian wilayah layanan. (Halaman LinkedIn diakses 27 Desember 2026.)",
+   "kutipan": "Bergabunglah bersama kami untuk memajukan inklusi keuangan di Asia Tenggara! ... Kantor Pusat Jakarta",
+   "url": "https://id.linkedin.com/company/saku-ceria",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X041__linkedin_saku-ceria.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf"
+   ]
+  },
+  "tahun_berdiri": {
+   "isi": "Tahun pendirian 2018 menurut halaman perusahaan LinkedIn \"Saku Ceria\" (diisi sendiri oleh perusahaan; diakses 27 Desember 2026).",
+   "kutipan": "Tahun Pendirian 2018",
+   "url": "https://id.linkedin.com/company/saku-ceria",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X041__linkedin_saku-ceria.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Solusi Bijak Indonesia, tanda terdaftar S -730/NB.213/2019 tanggal 2019-12-20",
    "kutipan": "PT Solusi Bijak Indonesia \nS-730/NB.213/2019 \n20 Desember 2019 \nKonvensional",
@@ -85,21 +140,20 @@
  "masih_kosong": [
   "segmen",
   "calon_pelanggan_awal",
-  "produk",
-  "layanan",
-  "wilayah",
   "pendapatan",
   "biaya",
   "tenor_dan_plafon",
   "rencana_gagal_bayar",
-  "rencana_data",
-  "rencana_sdm"
+  "rencana_data"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X041_pt_solusi_bijak_indonesia.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X041__linkedin_saku-ceria.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X041__p2_ch_profil.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X041__p2_jobstreet_profil.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X041__p2_newall_ojk.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__linkedin_saku-ceria__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__p2_ch_profil.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__p2_ch_profil__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X041/X041__p2_jobstreet_profil.pdf",
@@ -109,6 +163,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X041_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X041_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X041_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X041/X041__linkedin_saku-ceria.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X041/X041__p2_ch_profil.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X041/X041__p2_jobstreet_profil.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X041/X041__p2_newall_ojk.html"

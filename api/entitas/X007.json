@@ -193,6 +193,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__p2_wb_20200814_tentang_kami__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"Kaspia\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan; 2 karyawan tercantum di LinkedIn. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Lihat seluruh 2 karyawan ... Ukuran perusahaan 11-50 karyawan",
+   "url": "https://id.linkedin.com/company/kaspia-id",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X007__linkedin_kaspia-id.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__linkedin_kaspia-id.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__linkedin_kaspia-id__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Berkah Kelola Dana, tanda terdaftar S-62/NB.213/2019 tanggal 2019-02-01",
    "kutipan": "PT Berkah Kelola Dana \nS-62/NB.213/2019 \n1 Februari 2019 \nKonvensional",
@@ -237,14 +248,14 @@
   }
  },
  "masih_kosong": [
-  "pendapatan",
-  "rencana_sdm"
+  "pendapatan"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X007_pt_berkah_kelola_dana.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X007__aplikasi_cara_menghapus_data_pinjaman_online_dijam.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X007__aplikasi_cara_untuk_mengajukan_pinjaman_ucan_indos.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X007__kebijakan_privasi.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X007__linkedin_kaspia-id.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X007__p2_ojk_4mei2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X007__p2_wb_20200814_berkah_untuk_semua.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X007__p2_wb_20200814_home.txt",
@@ -261,6 +272,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__aplikasi_cara_untuk_mengajukan_pinjaman_ucan_indos__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__kebijakan_privasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__kebijakan_privasi__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__linkedin_kaspia-id.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__linkedin_kaspia-id__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__p2_ojk_4mei2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__p2_ojk_4mei2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X007/X007__p2_wb_20200814_hubungi_kami.pdf",
@@ -276,6 +289,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X007_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X007_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X007_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X007/X007__linkedin_kaspia-id.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X007/X007__p2_ojk_4mei2021.html"
  ]
 }

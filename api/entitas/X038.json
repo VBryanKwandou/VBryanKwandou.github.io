@@ -125,6 +125,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X038/X038__p2_riwayat_newall__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman perusahaan LinkedIn \"DanaLaut\" (keadaan saat diakses 27 Desember 2026, bukan rencana awal; data diisi sendiri oleh perusahaan di LinkedIn): ukuran perusahaan 11-50 karyawan. Entitas ini sudah keluar dari daftar OJK, jadi angka ini menggambarkan keadaan setelah keluar.",
+   "kutipan": "Ukuran perusahaan 11-50 karyawan",
+   "url": "https://id.linkedin.com/company/danalaut",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X038__linkedin_danalaut.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X038/X038__linkedin_danalaut.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X038/X038__linkedin_danalaut__teks.pdf"
+   ]
+  },
+  "produk": {
+   "isi": "Pembiayaan peer to peer lending untuk usaha sektor kelautan; DanaLaut menyebut telah memfasilitasi pembiayaan pertanian garam dan budidaya rumput laut sebesar Rp1 milyar sepanjang 2018, serta menghubungkan mitra atau peminjam dengan akses pemasaran seperti koperasi atau industri olahan (deskripsi perusahaan di LinkedIn). Plafon dan tenor tidak disebut. (Halaman LinkedIn diakses 27 Desember 2026.)",
+   "kutipan": "DanaLaut merupakan perusahaan teknologi finansial peer to peer lending untuk usaha sektor kelautan. ... telah memfasilitasi pembiayaan pada pertanian garam dan budidaya rumput laut sebesar Rp1 milyar sepanjang 2018. DanaLaut juga memfasilitasi mitra atau peminjamnya untuk terhubung dengan akses pemasaran, seperti koperasi ataupun industri olahan",
+   "url": "https://id.linkedin.com/company/danalaut",
+   "jenis_sumber": "direktori_pihak_ketiga",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X038__linkedin_danalaut.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X038/X038__linkedin_danalaut.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X038/X038__linkedin_danalaut__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Seva Kreasi Digital, tanda terdaftar S-383/NB.213/2018 tanggal 2018-06-08",
    "kutipan": "PT Seva Kreasi Digital \nS-383/NB.213/2018 \n08 Juni 2018 \nKonvensional",
@@ -169,20 +191,21 @@
   }
  },
  "masih_kosong": [
-  "produk",
   "pendapatan",
   "biaya",
   "rencana_gagal_bayar",
-  "rencana_data",
-  "rencana_sdm"
+  "rencana_data"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X038_pt_seva_kreasi_digital.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X038__linkedin_danalaut.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X038__p2_companyhouse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X038__p2_kontan_penyaluran.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X038__p2_merdeka_batal.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X038__p2_ojk_batal.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X038__p2_riwayat_newall.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X038/X038__linkedin_danalaut.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X038/X038__linkedin_danalaut__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X038/X038__p2_companyhouse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X038/X038__p2_companyhouse__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X038/X038__p2_kontan_penyaluran.pdf",
@@ -194,6 +217,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X038_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X038_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X038_pse.png",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X038/X038__linkedin_danalaut.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X038/X038__p2_companyhouse.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X038/X038__p2_kontan_penyaluran.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X038/X038__p2_merdeka_batal.html",
