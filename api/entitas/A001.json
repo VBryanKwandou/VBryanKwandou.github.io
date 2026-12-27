@@ -233,6 +233,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20241010_lk_2023__teks.pdf"
    ]
   },
+  "pendapatan": {
+   "isi": "Pendapatan usaha Rp160.571.066.410 pada tahun 2023 dan Rp130.287.038.045 pada tahun 2022, dalam Rupiah, menurut laporan keuangan 2023 yang memuat laporan auditor independen (arsip Wayback 10 Oktober 2024)",
+   "kutipan": "Pendapatan usaha ... 160.571.066.410 ... 130.287.038.045",
+   "url": "https://web.archive.org/web/20241010011903/https://koinp2p.com/wp-content/uploads/2024/07/Laporan-Keuangan-2023.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__p2_wb_20241010_lk_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A001/A001__p2_wb_20241010_lk_2023__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Lunaria Annua Teknologi, izin usaha KEP-125/D.05/2019 tanggal 2019-12-13",
    "kutipan": "PT Lunaria Annua Teknologi\nKoinP2P\nKEP-125/D.05/2019\n13 Desember\n  2019",
@@ -269,9 +279,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A001_pt_lunaria_annua_teknologi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A001__faq_kategori_koinp2p.txt",

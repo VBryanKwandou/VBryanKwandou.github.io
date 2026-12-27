@@ -167,6 +167,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__blog_keuangan_gaya_hidup_investasi_emas_risiko_dan__teks.pdf"
    ]
   },
+  "pendapatan": {
+   "isi": "Amartha mencatat pendapatan IDR 2.2 trillion pada 2025, naik 19% dari 2024 (Sustainability Report 2025, arsip Wayback 14 Agustus 2026). Ini laporan keberlanjutan, bukan laporan keuangan audit.",
+   "kutipan": "In 2025, Amartha has booked IDR 2.2 trillion in revenue, a 19% increase from 2024.",
+   "url": "https://web.archive.org/web/20260814092155/https://content-hub.amartha.com/uploads/Amartha_Sustainability_Report_2025_63e9ed42c7.pdf",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__r3_dok_tahunan_1_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__r3_dok_tahunan_1_ocr__asli.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__r3_dok_tahunan_1_ocr__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Bagi hasil yang akan didapatkan Pemberi Dana atas pendanaan pada mitra Amartha berkisar 11% hingga 15% per tahun, ditentukan skor kredit A hingga E (syarat dan ketentuan resmi, diakses 19 Desember 2026). Ini bagi hasil bagi pendana, bukan biaya platform.",
+   "kutipan": "rentang bagi hasil yang akan didapatkan oleh Pemberi Dana atas pendanaan yang dilakukan pada mitra Amartha ialah mulai dari bagi hasil 11% hingga 15% per tahun.",
+   "url": "https://amartha.com/syarat-dan-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S037__p2_syarat_dan_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_syarat_dan_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S037/S037__p2_syarat_dan_ketentuan__teks.pdf"
+   ]
+  },
   "layanan": {
    "isi": "Layanan grup Amartha Financial: pendanaan produktif untuk UMKM, layanan uang elektronik (dompet digital), layanan multifinance untuk UMKM, serta penyaluran zakat, keagenan, dan PPOB lewat mitra strategis.",
    "kutipan": "Pendanaan produktif untuk UMKM...Layanan uang elektronik (atau biasa dikenal dompet digital)...Layanan multifinance untuk UMKM",
@@ -295,10 +317,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan",
-  "biaya"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S037_pt_amartha_mikro_fintek.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S037__blog_keuangan_gaya_hidup_cara_balik_nama_rumah_sya.txt",

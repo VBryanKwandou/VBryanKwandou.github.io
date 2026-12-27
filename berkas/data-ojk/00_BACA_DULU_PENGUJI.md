@@ -1,6 +1,6 @@
 # Baca dulu: peta data penelitian LPBBTI (untuk penguji)
 
-Disusun otomatis pada 2026-12-27 00:53 dari isi folder ini. Semua angka di bawah dihitung skrip `14_skrip/alat/tulis_baca_dulu.py`, bukan diketik tangan.
+Disusun otomatis pada 2026-12-27 17:38 dari isi folder ini. Semua angka di bawah dihitung skrip `14_skrip/alat/tulis_baca_dulu.py`, bukan diketik tangan.
 
 ## Dua versi data
 
@@ -25,28 +25,28 @@ Catatan angka 237: angka ini adalah jumlah pasal POJK 40/2024 (237 pasal, `15_at
 
 ## Profil 120 entitas (`03_profil_hasil_gabung/120/isian_profil_120.json`)
 
-Jumlah isian berbukti: 3252. Yang punya PDF bukti: 3252. Isian yang tidak ditemukan di sumber publik dibiarkan kosong dan dicatat jejak penelusurannya (`penelusuran_isian_kosong`). Isian tidak pernah ditebak.
+Jumlah isian berbukti: 3305. Yang punya PDF bukti: 3305. Isian yang tidak ditemukan di sumber publik dibiarkan kosong dan dicatat jejak penelusurannya (`penelusuran_isian_kosong`). Isian tidak pernah ditebak.
 
 | Isian | gagal (n=30) | sukses (n=90) |
 |---|---|---|
-| deskripsi_singkat | 29 | 90 |
-| segmen | 25 | 89 |
-| calon_pelanggan_awal | 24 | 86 |
-| produk | 26 | 90 |
-| layanan | 26 | 90 |
+| deskripsi_singkat | 30 | 90 |
+| segmen | 27 | 90 |
+| calon_pelanggan_awal | 27 | 90 |
+| produk | 27 | 90 |
+| layanan | 27 | 90 |
 | saluran | 30 | 90 |
-| wilayah | 15 | 73 |
+| wilayah | 19 | 88 |
 | jenis_pendanaan | 30 | 90 |
-| pendapatan | 18 | 83 |
-| biaya | 19 | 87 |
+| pendapatan | 19 | 87 |
+| biaya | 21 | 90 |
 | tenor_dan_plafon | 23 | 88 |
-| rencana_gagal_bayar | 22 | 88 |
-| rencana_data | 24 | 88 |
-| rencana_sdm | 19 | 86 |
+| rencana_gagal_bayar | 24 | 90 |
+| rencana_data | 24 | 90 |
+| rencana_sdm | 20 | 89 |
 | tahun_berdiri | 15 | 73 |
 | alamat_kantor | 24 | 90 |
 | pemegang_saham | 6 | 67 |
-| modal_disetor_aktual | 1 | 46 |
+| modal_disetor_aktual | 1 | 47 |
 | kinerja_penyaluran | 11 | 68 |
 | tkb90 | 16 | 59 |
 | sertifikasi | 5 | 52 |
@@ -66,37 +66,37 @@ Jumlah isian berbukti: 3252. Yang punya PDF bukti: 3252. Isian yang tidak ditemu
 
 ## Profil 50 entitas (`03_profil_hasil_gabung/50/isian_profil_50.json`)
 
-Jumlah isian berbukti: 822. Yang punya PDF bukti: 822. Isian yang tidak ditemukan di sumber publik dibiarkan kosong dan dicatat jejak penelusurannya (`penelusuran_isian_kosong`). Isian tidak pernah ditebak.
+Jumlah isian berbukti: 879. Yang punya PDF bukti: 879. Isian yang tidak ditemukan di sumber publik dibiarkan kosong dan dicatat jejak penelusurannya (`penelusuran_isian_kosong`). Isian tidak pernah ditebak.
 
 | Isian | aktif_tambahan (n=4) | keluar_tambahan (n=46) |
 |---|---|---|
 | deskripsi_singkat | 4 | 41 |
-| segmen | 4 | 28 |
-| calon_pelanggan_awal | 3 | 24 |
-| produk | 4 | 30 |
-| layanan | 4 | 29 |
+| segmen | 4 | 30 |
+| calon_pelanggan_awal | 4 | 26 |
+| produk | 4 | 31 |
+| layanan | 4 | 32 |
 | saluran | 4 | 42 |
-| wilayah | 3 | 18 |
+| wilayah | 4 | 22 |
 | jenis_pendanaan | 4 | 42 |
-| pendapatan | 1 | 14 |
-| biaya | 3 | 21 |
-| tenor_dan_plafon | 4 | 22 |
-| rencana_gagal_bayar | 3 | 18 |
-| rencana_data | 3 | 23 |
-| rencana_sdm | 3 | 9 |
-| tahun_berdiri | 4 | 8 |
-| alamat_kantor | 4 | 34 |
+| pendapatan | 4 | 17 |
+| biaya | 4 | 26 |
+| tenor_dan_plafon | 4 | 26 |
+| rencana_gagal_bayar | 4 | 24 |
+| rencana_data | 4 | 25 |
+| rencana_sdm | 4 | 9 |
+| tahun_berdiri | 4 | 9 |
+| alamat_kantor | 4 | 35 |
 | pemegang_saham | 4 | 3 |
 | modal_disetor_aktual | 3 | 2 |
 | kinerja_penyaluran | 4 | 9 |
-| tkb90 | 4 | 16 |
+| tkb90 | 4 | 19 |
 | sertifikasi | 2 | 3 |
 | keanggotaan_asosiasi | 0 | 3 |
-| mitra_kerja_sama | 4 | 6 |
-| kontak_pengaduan | 2 | 26 |
+| mitra_kerja_sama | 4 | 9 |
+| kontak_pengaduan | 2 | 31 |
 | laporan_keuangan | 3 | 2 |
 | riwayat_perusahaan | 0 | 46 |
-| direksi_komisaris | 4 | 9 |
+| direksi_komisaris | 4 | 12 |
 | akta_pendirian | 1 | 3 |
 | putusan_pengadilan | 0 | 1 |
 | badan_hukum | 4 | 46 |
@@ -107,12 +107,12 @@ Jumlah isian berbukti: 822. Yang punya PDF bukti: 822. Isian yang tidak ditemuka
 
 ## Bukti offline
 
-- Berkas sumber teks (txt; baris pertama = URL sumber): **2343**
-- PDF bukti per berkas sumber (`05_bukti_pdf/<KODE>/`): **3840**, terdiri atas PDF asli, cetakan halaman web (kepala halaman memuat URL dan tanggal cetak), dan cetakan teks unduhan yang memuat SHA-256 berkas txt
+- Berkas sumber teks (txt; baris pertama = URL sumber): **2537**
+- PDF bukti per berkas sumber (`05_bukti_pdf/<KODE>/`): **3925**, terdiri atas PDF asli, cetakan halaman web (kepala halaman memuat URL dan tanggal cetak), dan cetakan teks unduhan yang memuat SHA-256 berkas txt
 - Dokumen resmi penyelenggara (laporan keuangan, RIPLAY, laporan tahunan): **223** PDF
 - Direktori OJK 2018-2026 (PDF + txt) dan halaman/pengumuman ojk.go.id: `07_ojk_go_id/`
 - PSE Lingkup Privat Komdigi (tangkapan layar + txt + PDF) untuk 170 entitas: `08_pse_komdigi/`
-- Bahan mentah asli (HTML/PDF persis seperti diterima browser agen, sebelum diubah ke txt): **1011** berkas di `18_bahan_mentah_asli_html_pdf/<KODE>/`
+- Bahan mentah asli (HTML/PDF persis seperti diterima browser agen, sebelum diubah ke txt): **1216** berkas di `18_bahan_mentah_asli_html_pdf/<KODE>/`
 - Situs yang memblokir otomatisasi (captcha, blokir referer, Error 522) diminta ke pengguna untuk diunduh manual dengan browser fisik. Antrean permintaan, status, dan salinan asli unduhannya ada di `19_unduhan_manual_browser_fisik/` (`permintaan.json`, `serapan.json`, folder `asli/`). Hasil yang berhasil diserap menjadi berkas `<KODE>__manual_*.txt` di `04_sumber_halaman_teks/`.
 
 ## Cara memeriksa satu isian

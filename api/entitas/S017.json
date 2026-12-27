@@ -136,6 +136,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S017/S017__agar_pendanaan_aman_terapkan_5_cara_kelola_risiko___teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman karier Singa Fintech (situs resmi, diakses 19 Desember 2026): calon karyawan diarahkan melihat lowongan lewat job portal dan mengirim CV ke recruitment@singa.id. Halaman tidak mencantumkan jumlah karyawan atau daftar posisi.",
+   "kutipan": "recruitment@singa.id ... Anda bisa memilih salah satu job portal untuk melihat lowongan pekerjaan di perusahaan Singa Fintech. ... Kirimkan CV Anda ke Singa Fintech dan bergabung bersama kami!",
+   "url": "https://www.singa.id/career/",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S017__live_05.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S017/S017__live_05.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S017/S017__live_05__teks.pdf"
+   ]
+  },
   "pendapatan": {
    "isi": "Pendapatan dari peminjam: bunga maksimal 0,3% per hari (POJK 40/2024), biaya administrasi dipotong di muka saat pencairan, denda keterlambatan maksimal 0,3% per hari, biaya insidental pelunasan dipercepat 12%-20% (diskon tersedia). Total manfaat ekonomi tidak melebihi 100% dari nominal pencairan (SEOJK 19/SEOJK.06/2025). Contoh simulasi: pokok Rp1.100.000, biaya administrasi Rp32.967, tenor 180 hari.",
    "kutipan": "0,3% per hari (maksimal, sesuai POJK No. 40/2024) ... Dipotong di muka pada saat pencairan pendanaan (Pokok Pinjaman - Biaya Jasa + Pajak) ... Maksimal 0,3% per hari dari jumlah tertunggak ... 12% s.d 20%. Tersedia diskon pelunasan sebelum waktu jatuh tempo, bukan biaya tambahan ... Rp32.967",
@@ -261,9 +272,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S017_pt_abadi_sejahtera_finansindo.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S017__7_cara_bijak_gunakan_dana_pinjaman_fokus_produktif.txt",

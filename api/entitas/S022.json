@@ -212,6 +212,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022_pt_lentera_dana_nusantara__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Syarat dan ketentuan layanan SPinjam (PT Lentera Dana Nusantara sebagai penyelenggara; situs resmi, diakses 19 Desember 2026): penerima dana adalah orang perseorangan warga negara Indonesia yang mendaftarkan diri pada Platform Shopee (shopee.co.id). Ini syarat kewarganegaraan peminjam; halaman tidak menyebut batas provinsi atau kota.",
+   "kutipan": "Selamat datang di layanan SPinjam yang disediakan oleh PT Lentera Dana Nusantara ... adalah setiap orang perseorangan warga negara Indonesia yang mendaftarkan diri pada Platform Shopee untuk tujuan mendapatkan Fasilitas Pendanaan melalui Layanan",
+   "url": "https://www.lenteradana.co.id/borrower/tnc",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S022__live_14.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_14.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S022/S022__live_14__teks.pdf"
+   ]
+  },
   "modal_disetor_aktual": {
    "isi": "Modal ditempatkan dan disetor penuh 25.000.000 saham (nilai nominal Rp100 per saham) senilai 2.500 juta rupiah (Rp2,5 miliar) pada 31 Desember 2025 dan 2024; laporan disajikan dalam jutaan rupiah.",
    "kutipan": "Modal ditempatkan dan disetor ... penuh –  25.000.000 saham pada ... tanggal 31 Desember 2025 ... 2.500",
@@ -294,9 +305,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S022_pt_lentera_dana_nusantara.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S022__blog_cara_bayar_spinjam_lewat_alfamart.txt",

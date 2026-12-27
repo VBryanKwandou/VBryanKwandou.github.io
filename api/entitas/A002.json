@@ -254,6 +254,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Perusahaan mengakui pegawainya sebagai aset paling berharga; halaman karir memuat jabatan tim Head of Legal & Compliance dan tautan Lihat Semua Posisi (situs resmi, diakses 27 Desember 2026)",
+   "kutipan": "dan kami mengakui pegawai kami sebagai aset paling berharga dari Perusahaan. ... Head of Legal & Compliance ... Lihat Semua Posisi",
+   "url": "https://www.pendanaan.com/life-at-pendanaan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_karir_life_at_pendanaan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_karir_life_at_pendanaan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_karir_life_at_pendanaan__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Pendanaan Teknologi Nusa, izin usaha KEP-82/D.05/2019 tanggal 2019-09-30",
    "kutipan": "PT Pendanaan Teknologi Nusa\nKTA Kilat\nKEP-82/D.05/2019\n30 September 2019\nKonvensional",
@@ -283,14 +294,13 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A002_pt_pendanaan_teknologi_nusa.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__appstore_6472646842.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_about_us_r3.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_karir_life_at_pendanaan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2023.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_laporan_tahunan_2025.txt",
@@ -299,6 +309,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_tentang_kami_tab.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A002__p2_wb_20260101_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_karir_life_at_pendanaan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_karir_life_at_pendanaan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_laporan_tahunan_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_riplay_2026__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A002/A002__p2_tentang_kami.pdf",
@@ -312,6 +324,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__appstore_6472646842_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_about_us_r3.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_karir_life_at_pendanaan.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_karir_life_at_pendanaan__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_laporan_tahunan_2023.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_laporan_tahunan_2024.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/A002/A002__p2_laporan_tahunan_2025.pdf",

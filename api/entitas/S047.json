@@ -196,6 +196,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_aboutusaction_sitemap_action__teks.pdf"
    ]
   },
+  "pendapatan": {
+   "isi": "Catatan 11 laporan keuangan publikasi 2025 (tahun berakhir 31 Desember 2025 dan 2024): pendapatan perusahaan berasal dari komisi dari pemberi dan peminjam modal. Catatan ini tidak mencantumkan angka nominal.",
+   "kutipan": "Pendapatan Perusahaan berasal dari komisi dari pemberi dan peminjam modal.",
+   "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/LAPORAN-KEUANGAN-PUBLIKASI-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_lk_publikasi_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_lk_publikasi_2025__teks.pdf"
+   ]
+  },
   "layanan": {
    "isi": "Pembiayaan Modal Usaha: pinjaman produktif untuk outlet binaan Aksesmu (kerja sama PT Sumber Trijaya Lestari/Aksesmu); pemberi dana memilih debitur sendiri.",
    "kutipan": "PT Toko Modal Mitra Usaha menjalin kerjasama dengan PT Sumber Trijaya ... hal pembiayaan ke Outlet Binaan Aksesmu (OBA) untuk membeli barang",
@@ -370,9 +380,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S047_pt_toko_modal_mitra_usaha.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S047__cms_aboutusaction_sitemap_action.txt",
@@ -387,6 +395,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__live_pdf_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_direktori_lpbbti_jun2026.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_izin_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_lk_publikasi_2025.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__p2_riplay_v2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S047__wb_afpi_anggota_20211016.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_aboutusaction_sitemap_action.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__cms_aboutusaction_sitemap_action__teks.pdf",
@@ -401,6 +411,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__live_pdf_01__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_izin_2019.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_izin_2019__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__p2_lk_publikasi_2025__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__wb_afpi_anggota_20211016.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S047/S047__wb_afpi_anggota_20211016__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/06_dokumen_resmi_pdf/S047/live_01_RIPLAY-Tokomodal-V2.pdf",
@@ -416,6 +427,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S047/S047__linkedin_tokomodal.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S047/S047__p2_direktori_lpbbti_jun2026.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S047/S047__p2_izin_2019.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S047/S047__p2_lk_publikasi_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S047/S047__p2_riplay_v2.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S047/S047__wb_afpi_anggota_20211016.html"
  ]
 }

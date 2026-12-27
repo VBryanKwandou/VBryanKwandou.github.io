@@ -160,6 +160,39 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__landingpage_syaratketentuan__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Domisili kantor di Sovereign Plaza, Kota Jakarta Selatan (arsip Wayback 4 Agustus 2020). Alamat ini bukan batas wilayah layanan.",
+   "kutipan": "Sovereign Plaza Lt. MF Jl. TB Simatupang No. Kav. 36 Cilandak Barat Kota Jakarta Selatan DKI Jakarta, 12430",
+   "url": "https://web.archive.org/web/20200804030337/https://danakoo.id/FAQPage",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_faq_2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_faq_2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_faq_2020__teks.pdf"
+   ]
+  },
+  "biaya": {
+   "isi": "Simulasi pembiayaan memakai asumsi margin/imbal jasa 12% per tahun, dan hasilnya menampilkan ujrah/margin kewajiban pemohon per bulan (arsip Wayback 4 Agustus 2020).",
+   "kutipan": "Margin/Imbal Jasa (asumsi 12% per Tahun) ... Ujrah/margin kewajiban pemohon(per bulan)",
+   "url": "https://web.archive.org/web/20200804014925/https://danakoo.id/SimulasiPembiayaan",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_simulasi_2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_simulasi_2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_simulasi_2020__teks.pdf"
+   ]
+  },
+  "mitra_kerja_sama": {
+   "isi": "FAQ menyebut pemohon mendapat scoring lebih baik apabila perusahaan tempat bekerja telah bekerja sama dengan Danakoo sebagai Mitra (arsip Wayback 4 Agustus 2020). Nama perusahaan mitra tidak disebut.",
+   "kutipan": "apabila perusahaan tempat Anda bekerja telah bekerjasama dengan Danakoo sebagai Mitra",
+   "url": "https://web.archive.org/web/20200804030337/https://danakoo.id/FAQPage",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_faq_2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_faq_2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_faq_2020__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Danakoo Mitra Artha, tanda terdaftar S-67/NB.213/2019 tanggal 2019-02-01",
    "kutipan": "PT Danakoo Mitra Artha \nS-67/NB.213/2019 \n1 Februari 2019 \nSyariah",
@@ -190,8 +223,6 @@
   }
  },
  "masih_kosong": [
-  "wilayah",
-  "biaya",
   "rencana_sdm"
  ],
  "berkas_terkait": [
@@ -200,6 +231,12 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__landingpage_kebijakanprivasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__landingpage_syaratketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_ch_profil.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_cara_kerja_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_disclaimer_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_faq_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_hubungi_kami_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_simulasi_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20200804_tentang_kami_2020.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X011__p2_wb_20230127_about.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__application_public_landingpage_syaratketentuan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__application_public_landingpage_syaratketentuan__teks.pdf",
@@ -209,10 +246,20 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__landingpage_syaratketentuan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_ch_profil.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_ch_profil__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_faq_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_faq_2020__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_simulasi_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X011/X011__p2_wb_20200804_simulasi_2020__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X011_pse.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X011_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X011_pse.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_ch_profil.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_wb_20200804_cara_kerja_2020.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_wb_20200804_disclaimer_2020.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_wb_20200804_faq_2020.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_wb_20200804_hubungi_kami_2020.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_wb_20200804_simulasi_2020.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_wb_20200804_tentang_kami_2020.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X011/X011__p2_wb_20230127_about.html"
  ]
 }

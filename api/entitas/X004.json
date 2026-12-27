@@ -96,6 +96,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X004/X004__p2_ojk_terdaftar_jun2020__teks.pdf"
    ]
   },
+  "rencana_data": {
+   "isi": "Platform menggunakan teknologi enkripsi yang aman dan up-to-date untuk data pengguna, dan data yang diberikan melalui website dinyatakan aman dari pihak ketiga yang tidak berkepentingan (arsip Wayback 12 November 2019).",
+   "kutipan": "Platform Kaching! menggunakan teknologi enkripsi yang aman dan up-to-date . Data yang Anda berikan melalui website Kaching! pasti aman dari pihak ketiga yang tidak berkepentingan.",
+   "url": "https://web.archive.org/web/20191112104130/https://kaching.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X004__p2_wb_20191112_beranda_2019.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X004/X004__p2_wb_20191112_beranda_2019.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X004/X004__p2_wb_20191112_beranda_2019__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Simulasi pinjaman di beranda Kaching! (arsip Wayback 12 November 2019): dana yang ditransfer ke peminjam sama dengan jumlah pinjaman dikurangi biaya layanan, yang dirinci menjadi biaya manajemen akun Rp10.000, biaya risiko hukum Rp5.000, biaya assessmen risiko Rp10.000, biaya penagihan Rp15.000, dan biaya mitigasi risiko Rp10.000 (contoh dana ditransfer Rp950.000). Halaman tidak menyatakan tegas bagian mana yang menjadi pendapatan perusahaan.",
+   "kutipan": "Rp 950.000 (Jumlah pinjaman - Biaya layanan) Biaya manajemen akun Rp 10.000 Biaya risiko hukum Rp 5.000 Biaya assessmen risiko Rp 10.000 Biaya penagihan Rp 15.000 Biaya mitigasi risiko Rp 10.000",
+   "url": "https://web.archive.org/web/20191112104130/https://kaching.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X004__p2_wb_20191112_beranda_2019.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X004/X004__p2_wb_20191112_beranda_2019.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X004/X004__p2_wb_20191112_beranda_2019__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Arthatech Internasional Manajemen, tanda terdaftar  tanggal",
    "kutipan": "PT Arthatech Internasional Manajemen \nS-286/N B.213/2019 \n30 April 2019 \nKonvensional",
@@ -129,16 +151,17 @@
   "segmen",
   "calon_pelanggan_awal",
   "wilayah",
-  "pendapatan",
   "tenor_dan_plafon",
-  "rencana_data",
   "rencana_sdm"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X004_pt_arthatech_internasional_manajemen.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X004__p2_ojk_terdaftar_jun2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X004__p2_wb_20191112_beranda_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X004/X004__p2_ojk_terdaftar_jun2020__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X004/X004__p2_wb_20191112_beranda_2019.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X004/X004__p2_wb_20191112_beranda_2019__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X004/X004_pt_arthatech_internasional_manajemen.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X004/X004_pt_arthatech_internasional_manajemen__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X004_pse.pdf",
@@ -146,6 +169,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X004_pse.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X004/X004__manual_putusan_pengadilan_pt_arthatech_internas_5.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X004/X004__p2_ojk_terdaftar_jun2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X004/X004__p2_wb_20191112_beranda_2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/X004__manual_putusan_pengadilan_pt_arthatech_internas_5.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/X004__manual_putusan_pengadilan_pt_arthatech_internas_5.pdf"
  ]

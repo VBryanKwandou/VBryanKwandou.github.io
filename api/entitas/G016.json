@@ -163,6 +163,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016_pt_newline_fintech_indonesia__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Pusat Bantuan situs resmi ProsperiTree (arsip Wayback 4 Maret 2021): syarat pengajuan pinjaman antara lain calon pemohon Warga Negara Indonesia yang tinggal dan menetap di wilayah seluruh Indonesia.",
+   "kutipan": "1. Calon pemohon adalah Warga Negara Indonesia. ... 4. Calon pemohon tinggal dan menetap di wilayah seluruh Indonesia.",
+   "url": "https://web.archive.org/web/20210304035115/http://www.prosperitree.co.id/pusatbantuan.html",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G016__p2_wb_20210304_pusatbantuan_2021.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__p2_wb_20210304_pusatbantuan_2021.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__p2_wb_20210304_pusatbantuan_2021__teks.pdf"
+   ]
+  },
   "rencana_sdm_lengkap": {
    "isi": "Komisaris Yusuf Saputra (S1 Keuangan Universitas Gunadarma 2008, S2 Akuntansi Universitas Trisakti 2019) dan Direktur Sebastian Teguh (S1 Universitas Pelita Harapan, lulus 2006).",
    "kutipan": "Yusuf Saputra...Komisaris...Sebastian Teguh...Direktur",
@@ -224,9 +235,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G016_pt_newline_fintech_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G016__aboutus_html.txt",
@@ -237,6 +246,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G016__aboutus_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G016__investasi_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G016__p2_newall.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G016__p2_wb_20190412_helpcenter_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G016__p2_wb_20190413_borrow_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G016__p2_wb_20210304_pusatbantuan_2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G016__pinjaman_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G016__tentang_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__aboutus_html.pdf",
@@ -245,6 +257,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__investasi_html__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__p2_newall.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__p2_newall__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__p2_wb_20210304_pusatbantuan_2021.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__p2_wb_20210304_pusatbantuan_2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__pinjaman_html.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__pinjaman_html__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G016/G016__tentang_html.pdf",
@@ -259,6 +273,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G016__investasi_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G016__pinjaman_html.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G016__tentang_html.txt",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G016/G016__p2_newall.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G016/G016__p2_newall.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G016/G016__p2_wb_20190412_helpcenter_2019.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G016/G016__p2_wb_20190413_borrow_2019.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G016/G016__p2_wb_20210304_pusatbantuan_2021.html"
  ]
 }

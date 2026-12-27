@@ -215,6 +215,39 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_ojk_4mei2021__teks.pdf"
    ]
   },
+  "biaya": {
+   "isi": "FAQ ArgaPro (arsip Wayback 15 Agustus 2020) hanya mengutip ketentuan kode etik AFPI: jumlah total biaya pinjaman tidak melebihi suku bunga rata 0,8% per hari. Besaran bunga atau biaya ArgaPro sendiri tidak disebut di FAQ ini.",
+   "kutipan": "Asosiasi Fintek Pendanaan Bersama Indonesia (AFPI) telah mengatur dalam kode etik AFPI bahwa jumlah total biaya pinjaman tidak melebihi suku bunga rata 0,8% per hari.",
+   "url": "https://web.archive.org/web/20200815051707/https://argapro.id/question",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__p2_wb_20200815_faq_2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20200815_faq_2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20200815_faq_2020__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "FAQ ArgaPro (arsip Wayback 15 Agustus 2020): jumlah yang dapat diberikan pemberi pinjaman untuk sekali pemberian pinjaman berkisar Rp600.000 sampai Rp3.000.000, dan pemberi pinjaman boleh memberi pinjaman lebih dari satu kali. Ini batas dari sisi pemberi pinjaman; tenor tidak disebut di jawaban ini.",
+   "kutipan": "Berapa jumlah minimum dan maksimum dalam memberikan pinjaman di ArgaPro? untuk sekali pemberian pinjaman, kisarannya adalah Rp 600.000 - Rp 3.000.000. Dan Pemberi Pinjaman diperbolehkan melakukan lebih dari 1 kali pemberian pinjaman.",
+   "url": "https://web.archive.org/web/20200815051707/https://argapro.id/question",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__p2_wb_20200815_faq_2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20200815_faq_2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20200815_faq_2020__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Kontak perusahaan: telepon (021) 2598 1196, surel cs@argapro.id, Senin - Jumat 09.00 - 17.00 WIB (arsip Wayback 15 Agustus 2020).",
+   "kutipan": "Telepon: (021) 2598 1196 ... Surel: cs@argapro.id ... Senin - Jumat 09.00 - 17.00 WIB",
+   "url": "https://web.archive.org/web/20200815052649/https://argapro.id/hubungi-kami",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__p2_wb_20200815_hubungi_2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20200815_hubungi_2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20200815_hubungi_2020__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Arga Berkah Sejahtera, tanda terdaftar S -720/NB.213/2019 tanggal 2019-12-20",
    "kutipan": "PT Arga Berkah Sejahtera \nS -720/NB.213/2019 \n20 Desember 2019 \nKonvensional",
@@ -259,9 +292,7 @@
   }
  },
  "masih_kosong": [
-  "pendapatan",
-  "biaya",
-  "tenor_dan_plafon"
+  "pendapatan"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X002_pt_arga_berkah_sejahtera.txt",
@@ -270,6 +301,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__kebijakan_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__p2_companyhouse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__p2_ojk_4mei2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__p2_wb_20200815_faq_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__p2_wb_20200815_hubungi_2020.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__p2_wb_20210417_wb_beranda_2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__post_yuk_belajar_investasi_dari_6_film_hollywood_i.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X002__syarat_ketentuan.txt",
@@ -283,6 +316,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_companyhouse__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_ojk_4mei2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_ojk_4mei2021__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20200815_faq_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20200815_faq_2020__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20200815_hubungi_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20200815_hubungi_2020__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20210417_wb_beranda_2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__p2_wb_20210417_wb_beranda_2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X002/X002__post_yuk_belajar_investasi_dari_6_film_hollywood_i.pdf",
@@ -294,6 +331,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X002_pse.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X002/X002__p2_companyhouse.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X002/X002__p2_ojk_4mei2021.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X002/X002__p2_wb_20200815_faq_2020.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X002/X002__p2_wb_20200815_hubungi_2020.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X002/X002__p2_wb_20210417_wb_beranda_2021.html"
  ]
 }

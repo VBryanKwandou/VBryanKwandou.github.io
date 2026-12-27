@@ -255,6 +255,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_media_cnn__teks.pdf"
    ]
   },
+  "calon_pelanggan_awal": {
+   "isi": "FAQ situs resmi UangTeman (arsip Wayback 23 Juli 2019): permohonan pinjaman dapat diajukan untuk kebutuhan konsumtif, kesehatan, pendidikan, berlibur, membeli perabotan baru, tambahan membeli kendaraan, dan kebutuhan lainnya, jadi peminjam yang dituju adalah perorangan dengan kebutuhan dana pribadi. Halaman ini tidak menyebut syarat usia, pekerjaan, atau penghasilan.",
+   "kutipan": "Permohonan dapat diajukan untuk memenuhi segala macam kebutuhan konsumtif, kesehatan, pendidikan, berlibur, membeli perabotan baru atau sebagai tambahan membeli kendaraan, dan kebutuhan lainnya.",
+   "url": "https://web.archive.org/web/20190723052943/https://uangteman.com/faq/permohonan-apa-saja-yang-dapat-diajukan-untuk-meminjam-di-uang-teman",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_wb_20190723_faq_permohonan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_wb_20190723_faq_permohonan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_wb_20190723_faq_permohonan__teks.pdf"
+   ]
+  },
   "kontak_pengaduan": {
    "isi": "Telepon +622180623000; email cs@uangteman.com.",
    "kutipan": "+622180623000 ... cs@uangteman.com",
@@ -401,9 +412,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "calon_pelanggan_awal"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G001_pt_digital_alpha_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G001__faq_apa_itu_biaya_layanan.txt",
@@ -437,6 +446,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_27f6ce35.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_91508621.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_uji_e9edfe0f.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_wb_20190723_faq_permohonan.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__p2_wb_20190723_faq_syarat_cicilan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G001__wb_afpi_anggota_20210926.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_apa_itu_biaya_layanan.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__faq_apa_itu_biaya_layanan__teks.pdf",
@@ -473,6 +484,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_91508621__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_wb_20190723_faq_permohonan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__p2_wb_20190723_faq_permohonan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__wb_afpi_anggota_20210926.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G001/G001__wb_afpi_anggota_20210926__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G001_pse.pdf",
@@ -502,6 +515,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G001/G001__p2_media_rcti.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G001/G001__p2_uji_27f6ce35.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G001/G001__p2_uji_91508621.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G001/G001__p2_wb_20190723_faq_permohonan.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G001/G001__p2_wb_20190723_faq_syarat_cicilan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G001/G001__wb_afpi_anggota_20210926.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8 (2).pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8 (3).pdf",

@@ -188,6 +188,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051_pt_sol_mitra_fintec__teks.pdf"
    ]
   },
+  "rencana_sdm": {
+   "isi": "Halaman Tentang Kami Invoila (situs resmi, diakses 27 Desember 2026; tanggal data tidak tertulis) mencantumkan susunan pengurus: Stephen Liestyo (Komisaris Utama), Jenny Chandra (Komisaris), James Christian Hamdani (Direktur Utama), dan Wiria Widodo (Direktur). Jumlah karyawan tidak disebut.",
+   "kutipan": "Stephen Liestyo Komisaris Utama Jenny Chandra Komisaris James Christian Hamdani Direktur Utama Wiria Widodo Direktur",
+   "url": "https://invoila.co.id/About",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__p2_tentang_kami.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__p2_tentang_kami.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S051/S051__p2_tentang_kami__teks.pdf"
+   ]
+  },
   "calon_pelanggan_awal": {
    "isi": "Pelaku usaha/UKM yang membutuhkan modal usaha (pinjaman bisnis); plafon mulai Rp. 10 juta.",
    "kutipan": "Plafon pinjaman dapat disesuai dengan kebutuhan Anda mulai dari Rp. 10 juta",
@@ -272,9 +283,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "rencana_sdm"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S051_pt_sol_mitra_fintec.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__about.txt",
@@ -298,7 +307,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_pdf_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__live_pdf_02.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__p2_lk_2025_pdf.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__p2_lk_audit_2025.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__p2_p14_lk_audit_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__p2_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__p2_tentang_kami_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__persyaratan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__persyaratan_kebijakan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S051__r3_dok_lk_1.txt",
@@ -365,6 +377,10 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__persyaratan_kebijakan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S051__registermember_indexpendana.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S051/S051__p2_lk_2025_pdf.pdf",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S051/S051__p2_tentang_kami.html"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S051/S051__p2_lk_audit_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S051/S051__p2_p14_lk_audit_2025.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S051/S051__p2_tentang_kami.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S051/S051__p2_tentang_kami_2.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S051/S051__p2_tentang_kami_2__cetak_tab.pdf"
  ]
 }

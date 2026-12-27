@@ -1,0 +1,19 @@
+Sumber: https://web.archive.org/web/20190412231617/http://www.prosperitree.co.id:80/helpcenter.html
+Arsip Wayback 2019-04-12, diambil 2026-12-27; bahan mentah: mentah/G016/G016__p2_wb_20190412_helpcenter_2019.html sha256 68f778081f0bfdf421787e44af9d04f4fdc11c28d671e489da0089d3ed25360b
+
+Captcha 
+ tags
+Modify this file to add javascript or css files for your page from customize/static folder
+Jinja2 (which is index.html template engine) is not allowed to use here.
+Please, restart captcha server after your changes.
+service imunify360-captcha restart
+service imunify360-captchaserver-nginx restart
+Example:
+Add your custom css from customize/static/ folder
+-->
+ Powered by Imunify360
+ English
+ www.prosperitree.co.id
+ is protected by Imunify360
+ We have noticed an unusual activity from your IP 34.207.98.73 and blocked access to this website.
+ Please confirm that you are not a robot

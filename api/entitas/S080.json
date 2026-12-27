@@ -203,6 +203,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum__teks.pdf"
    ]
   },
+  "rencana_data": {
+   "isi": "FAQ Batumbu (arsip Wayback 10 Agustus 2020): penyelenggara mengakses, menyimpan, mengelola, atau menggunakan data pribadi pengguna (pemberi dana dan Wira UKM) dengan persetujuan masing-masing pengguna, dan memberitahukan tujuan, batasan, serta mekanisme pemanfaatan data itu sebelum persetujuan diperoleh.",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Penyedia Dana dan/atau Wira UKM) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna ... dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.",
+   "url": "https://web.archive.org/web/20200810061703/https://batumbu.id/faq-items/apa-syarat-pengajuan-pembiayaan-di-batumbu/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S080/S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum__teks.pdf"
+   ]
+  },
   "alamat_kantor": {
    "isi": "Bursa Efek Indonesia, Tower 1, Lantai 8, Ruangan 803, Jl. Jendral Sudirman Kav. 52-53 Lot. 2, Jakarta Selatan; Senin-Jumat 08.30-17.30 WIB.",
    "kutipan": "Bursa Efek Indonesia, Tower 1, Lantai 8, Ruangan 803",
@@ -273,8 +284,7 @@
   }
  },
  "masih_kosong": [
-  "wilayah",
-  "rencana_data"
+  "wilayah"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S080_pt_berdayakan_usaha_indonesia.txt",
@@ -286,6 +296,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__id_produk_kami_pembiayaan_supplier.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_live_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_lk_audit_dec21.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__p2_produk_modal_kerja.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__r3_dok_lk_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S080__r3_dok_lk_2.txt",
@@ -327,6 +338,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S080__id_produk_kami_pembiayaan_supplier.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S080/S080__p2_live_tentang_kami.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S080/S080__p2_lk_audit_dec21.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S080/S080__p2_produk_modal_kerja.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S080/S080__wb_afpi_anggota_json_20261011.json"
  ]

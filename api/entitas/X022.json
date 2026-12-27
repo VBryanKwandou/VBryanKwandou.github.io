@@ -171,6 +171,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__p2_ojk_10jun2021__teks.pdf"
    ]
   },
+  "layanan": {
+   "isi": "Layanan pinjam meminjam berbasis teknologi informasi untuk mempertemukan pemberi pinjaman dengan penerima pinjaman, dengan fasilitas pinjaman dalam mata uang rupiah melalui sistem elektronik (arsip Wayback 29 November 2020).",
+   "kutipan": "adalah layanan jasa keuangan untuk mempertemukan pemberi pinjaman dengan penerima pinjaman dalam rangka penyediaan fasilitas pinjaman dalam mata uang rupiah secara langsung melalui sistem elektronik",
+   "url": "https://web.archive.org/web/20201129083302/http://modalusaha.id/privasi",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__privasi.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__privasi.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__privasi__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Halaman menyatakan risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman (arsip Wayback 18 Agustus 2019).",
+   "kutipan": "Resiko Kredit atau Gagal Bayar dan seluruh kerugian dari atau terkait dengan kesepakatan pinjam meminjam ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+   "url": "https://web.archive.org/web/20190818012837/http://modalusaha.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X022__faq.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X022/X022__faq__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Indo Fintek Digital, tanda terdaftar S-1109/NB.213/2018 tanggal 2018-12-21",
    "kutipan": "PT Indo Fintek Digital \nS-1109/NB.213/2018 \n21 Desember 2018 \nKonvensional",
@@ -208,9 +230,7 @@
   }
  },
  "masih_kosong": [
-  "layanan",
   "wilayah",
-  "rencana_gagal_bayar",
   "rencana_sdm"
  ],
  "berkas_terkait": [

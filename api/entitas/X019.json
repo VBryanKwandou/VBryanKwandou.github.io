@@ -87,6 +87,61 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_econopost_optima__teks.pdf"
    ]
   },
+  "tenor_dan_plafon": {
+   "isi": "Pinjaman sejumlah RP 600,000 atau Rp2,000,000 dengan lama pinjaman 7 hari, 14 hari, atau 28 hari (arsip Wayback 12 Agustus 2020).",
+   "kutipan": "Anda dapat meminjam sejumlah RP 600,000 atau Rp2,000,000 dengan lama pinjaman 7 hari,14 hari atau 28 hari dengan",
+   "url": "https://web.archive.org/web/20200812151217/https://www.optimaapp.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X019__p2_wb_20200812_beranda.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman, dan tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar itu (arsip Wayback 12 Agustus 2020).",
+   "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini",
+   "url": "https://web.archive.org/web/20200812151217/https://www.optimaapp.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X019__p2_wb_20200812_beranda.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda__teks.pdf"
+   ]
+  },
+  "rencana_data": {
+   "isi": "Penyelenggara mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi pengguna dengan persetujuan masing-masing pengguna (arsip Wayback 12 Agustus 2020).",
+   "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+   "url": "https://web.archive.org/web/20200812151217/https://www.optimaapp.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X019__p2_wb_20200812_beranda.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda__teks.pdf"
+   ]
+  },
+  "kontak_pengaduan": {
+   "isi": "Alamat email layanan pelanggan cs@optimaapp.co.id (arsip Wayback 12 Agustus 2020).",
+   "kutipan": "cs@optimaapp.co.id",
+   "url": "https://web.archive.org/web/20200812151217/https://www.optimaapp.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X019__p2_wb_20200812_beranda.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda__teks.pdf"
+   ]
+  },
+  "tkb90": {
+   "isi": "Situs menampilkan TKB90=100.00% (arsip Wayback 12 Agustus 2020).",
+   "kutipan": "Home TKB90=100.00% Halaman Utama Tentang Kami",
+   "url": "https://web.archive.org/web/20200812151217/https://www.optimaapp.co.id/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X019__p2_wb_20200812_beranda.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Evian Teknologi Indonesia, tanda terdaftar S -719/NB.213/2019 tanggal 2019-12-20",
    "kutipan": "PT Evian Teknologi Indonesia \nS -719/NB.213/2019 \n20 Desember 2019 \nKonvensional",
@@ -120,9 +175,6 @@
   "calon_pelanggan_awal",
   "wilayah",
   "pendapatan",
-  "tenor_dan_plafon",
-  "rencana_gagal_bayar",
-  "rencana_data",
   "rencana_sdm"
  ],
  "berkas_terkait": [
@@ -130,8 +182,11 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X019__p2_econopost_optima.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X019__p2_putusan_ma.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X019__p2_wb_20200812_beranda.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_econopost_optima.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_econopost_optima__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019__p2_wb_20200812_beranda__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019_pt_evian_teknologi_indonesia.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X019/X019_pt_evian_teknologi_indonesia__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X019_pse.pdf",
@@ -140,6 +195,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X019/X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X019/X019__p2_econopost_optima.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X019/X019__p2_putusan_ma.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X019/X019__p2_wb_20200812_beranda.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.pdf"
  ]

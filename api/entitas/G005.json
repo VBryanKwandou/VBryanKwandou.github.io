@@ -229,6 +229,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__p2_uji_2eedfaa3__teks.pdf"
    ]
   },
+  "pendapatan": {
+   "isi": "Menurut Investor.id (12 April 2023) yang mengacu pada laporan keuangan Investree, pada 2021 perusahaan membukukan pendapatan Rp138,28 miliar dengan beban operasional Rp158,38 miliar dan rugi komprehensif Rp27,8 miliar. Artikel tidak merinci sumber pendapatan (misalnya biaya platform atau bunga).",
+   "kutipan": "Mengacu laporan keuangan Investree, perusahaan masih membukukan rugi komprehensif sebesar Rp 27,8 miliar pada 2021. Pendapatan perusahaan mencapai Rp 138,28 miliar, sedangkan beban operasional Rp 158,38 miliar.",
+   "url": "https://investor.id/finance/327033/2023-investree-yakin-mulai-untung",
+   "jenis_sumber": "media",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G005__p2_uji_2eedfaa3.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__p2_uji_2eedfaa3.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G005/G005__p2_uji_2eedfaa3__teks.pdf"
+   ]
+  },
   "status_likuidasi": {
    "isi": "Situs resmi kini berisi pengumuman likuidasi: PT Investree Radhika Jaya (Dalam Likuidasi), periode pengajuan tagihan 9 April sampai 8 Juni 2025, 1.717 tagihan diterima, 1.708 terverifikasi dan 9 tidak terverifikasi sementara.",
    "kutipan": "1.708 (seribu tujuh ratus delapan) tagihan dinyatakan sebagai Tagihan Terverifikasi dan",
@@ -287,9 +298,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G005_pt_investree_radhika_jaya.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G005__consumer_loan_pinjaman_personal_faq.txt",

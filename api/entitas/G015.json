@@ -186,6 +186,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__about_us__teks.pdf"
    ]
   },
+  "biaya": {
+   "isi": "FAQ situs resmi Kontanku (arsip Wayback 6 Agustus 2020): pengajuan pinjaman tidak dikenakan biaya; biaya administrasi 5% dari jumlah pinjaman dibebankan di muka; suku bunga yang diberikan 5% (FAQ tidak menyebut periodenya). Suku bunga ditentukan dari hasil survei dan evaluasi usaha di lapangan yang diolah dalam Credit Risk Rating Sheet untuk tiap pemilik usaha.",
+   "kutipan": "Untuk mengajukan pinjaman, tidak dikenakan biaya sama sekali. Berapakah biaya administrasi yang dikenakan? Biaya administrasi dikenakan sebesar 5% dari jumlah pinjaman dibebankan di muka. Berapa suku bunga pinjaman yang ditawarkan? Suku Bunga yang diberikan adalah 5% ... Suku Bunga yang diberikan ditentukan dari hasil survei dan evaluasi usaha di lapangan yang akan dituangkan serta diolah ke dalam perhitungan Credit Risk Rating Sheet bagi masing-masing pemilik usaha.",
+   "url": "https://web.archive.org/web/20200806074514/https://kontanku.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G015__p2_wb_20200806_faq_2020.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__p2_wb_20200806_faq_2020.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__p2_wb_20200806_faq_2020__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT PAM Finansial Teknologi, tanda terdaftar S-613/NB.213/2019 tanggal 2019-10-30",
    "kutipan": "PT PAM Finansial Teknologi \nS-613/NB.213/2019 \n30 Oktober 2019 \nKonvensional",
@@ -222,9 +233,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "biaya"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/G015_pt_pam_finansial_teknologi.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/G015__about_us.txt",
@@ -243,6 +252,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G015__p2_newall_riwayat.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G015__p2_newall_riwayat_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G015__p2_ojk_daftar_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G015__p2_wb_20200806_aboutus_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G015__p2_wb_20200806_borrower_start_2020.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/G015__p2_wb_20200806_faq_2020.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__about_us.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__about_us__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__blog_keuangan_pinjaman_online_pengembangan_usaha.pdf",
@@ -260,6 +272,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__p2_newall_riwayat_2__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__p2_newall_riwayat__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__p2_ojk_daftar_2020__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__p2_wb_20200806_faq_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015__p2_wb_20200806_faq_2020__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015_pt_pam_finansial_teknologi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/G015/G015_pt_pam_finansial_teknologi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/G015_pse.pdf",
@@ -274,6 +288,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/G015__lender_start.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G015/G015__p2_newall_riwayat.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G015/G015__p2_newall_riwayat_2.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G015/G015__p2_ojk_daftar_2020.pdf"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G015/G015__p2_ojk_daftar_2020.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G015/G015__p2_wb_20200806_aboutus_2020.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G015/G015__p2_wb_20200806_borrower_start_2020.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/G015/G015__p2_wb_20200806_faq_2020.html"
  ]
 }

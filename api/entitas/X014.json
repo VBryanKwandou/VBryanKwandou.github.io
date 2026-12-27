@@ -130,6 +130,39 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_cnbc_45_cabut_2021__teks.pdf"
    ]
   },
+  "biaya": {
+   "isi": "Peminjam yang belum membayar setelah masa tenggang 3 hari dikenakan biaya keterlambatan, tanpa nominal yang disebut (arsip Wayback 19 Oktober 2019).",
+   "kutipan": "Anda akan diberikan masa tenggang selama 3 hari dan jika belum melakukan pembayaran maka akan dikenakan biaya keterlambatan.",
+   "url": "https://web.archive.org/web/20191019102101/https://www.pasarpinjam.co.id/tanya-jawab/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20191019_tanya_jawab.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab__teks.pdf"
+   ]
+  },
+  "tenor_dan_plafon": {
+   "isi": "Lama pinjaman minimum 14 hari dan maksimum 30 hari; pinjaman yang dapat diajukan sebesar Rp 1.000.000 (arsip Wayback 19 Oktober 2019).",
+   "kutipan": "Lama pinjaman yang diberlakukan oleh PasarPinjam adalah minimum 14 hari dan maksimum 30 hari. ... Pinjaman yang dapat diajukan adalah sebesar Rp 1.000.000.",
+   "url": "https://web.archive.org/web/20191019102101/https://www.pasarpinjam.co.id/tanya-jawab/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20191019_tanya_jawab.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab__teks.pdf"
+   ]
+  },
+  "rencana_gagal_bayar": {
+   "isi": "Peminjam yang melewati jatuh tempo diberi masa tenggang 3 hari; jatuh tempo tidak dapat diperpanjang dan pembayaran harus sesuai tanggal jatuh tempo (arsip Wayback 19 Oktober 2019).",
+   "kutipan": "Anda akan diberikan masa tenggang selama 3 hari ... Tidak. Anda harus melakukan pembayaran pinjaman sesuai dengan tanggal jatuh tempo.",
+   "url": "https://web.archive.org/web/20191019102101/https://www.pasarpinjam.co.id/tanya-jawab/",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20191019_tanya_jawab.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Digital Bertahan Indonesia, tanda terdaftar S-60/NB.213/2019 tanggal 2019-02-01",
    "kutipan": "PT Digital Bertahan Indonesia \nS-60/NB.213/2019 \n1 Februari 2019 \nKonvensional",
@@ -168,21 +201,25 @@
  },
  "masih_kosong": [
   "pendapatan",
-  "biaya",
-  "tenor_dan_plafon",
-  "rencana_gagal_bayar",
   "rencana_sdm"
  ],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/X014_pt_digital_bertahan_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_cnbc_45_cabut_2021.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20191018_kebijakan_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20191018_syarat.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20191018_tentang.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20191019_tanya_jawab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20200804_arsip_2019_09.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20200804_download.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20200804_hello_world.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/X014__p2_wb_20210228_ketentuan_layanan_2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_cnbc_45_cabut_2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_cnbc_45_cabut_2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191018_tentang.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191018_tentang__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20191019_tanya_jawab__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20210228_ketentuan_layanan_2021.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014__p2_wb_20210228_ketentuan_layanan_2021__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/X014/X014_pt_digital_bertahan_indonesia.pdf",
@@ -191,8 +228,13 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/bukti/X014_pse.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/08_pse_komdigi/tangkapan/X014_pse.png",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_cnbc_45_cabut_2021.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_wb_20191018_kebijakan_privasi.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_wb_20191018_syarat.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_wb_20191018_tentang.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_wb_20191019_tanya_jawab.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_wb_20200804_arsip_2019_09.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_wb_20200804_download.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_wb_20200804_hello_world.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/X014/X014__p2_wb_20210228_ketentuan_layanan_2021.html"
  ]
 }

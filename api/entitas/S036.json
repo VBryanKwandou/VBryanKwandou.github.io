@@ -114,6 +114,27 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__blog_cara_membuat_laporan_keuangan_sederhana__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Syarat umum pinjaman ModalRakyat: peminjam Warga Negara Indonesia, usia di atas 18 tahun saat pengajuan (situs resmi, diakses 19 Desember 2026). Ini syarat kewarganegaraan peminjam, bukan daftar wilayah layanan.",
+   "kutipan": "Warga Negara Indonesia, usia diatas 18 tahun saat pengajuan.",
+   "url": "https://www.modalrakyat.id/fpinjam",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_04.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_04.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_04__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Pos PENDAPATAN pada laporan keuangan per 31 Desember 2025: 5.857.655.295 (kolom 2025) dan 19.395.524.742 (kolom 2024), dalam rupiah.",
+   "kutipan": "PENDAPATAN 13 5.857.655.295 19.395.524.742",
+   "url": "https://static.modalrakyat.id/laporan/2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__p2_lk_2025__teks.pdf"
+   ]
+  },
   "produk": {
    "isi": "Pinjaman produktif (modal kerja UMKM, Modal Invoice berbasis tagihan pembelian), dan pinjaman tunai tanpa agunan multiguna lewat aplikasi Fazza.",
    "kutipan": "Pembiayaan dalam bentuk tagihan pembelian barang/jasa pengerjaan dari pihak pembeli... Layanan pinjaman dana tunai kepada pengguna aplikasi Fazza",
@@ -122,17 +143,6 @@
    "bukti": [
     "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_pdf_01.txt",
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_pdf_01__teks.pdf"
-   ]
-  },
-  "pendapatan": {
-   "isi": "Biaya ke peminjam: bunga 15-20% per tahun, provisi, administrasi (plus PPN), biaya akad, denda keterlambatan; contoh pinjaman tunai 30 hari: biaya pencairan 2,5% dan bunga 6,5% dari pokok.",
-   "kutipan": "Bunga (Interest berkisar 15-20% per tahun)... Provisi (dapat berupa Potongan Pencairan, ditentukan saat penilaian Risiko)... Biaya akad (Pengikatan perjanjian kredit, pengikatan agunan)",
-   "url": "https://www.modalrakyat.id/borrow",
-   "jenis_sumber": "",
-   "bukti": [
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S036__live_03.txt",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03.pdf",
-    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S036/S036__live_03__teks.pdf"
    ]
   },
   "tenor_dan_plafon": {
@@ -323,9 +333,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S036_pt_modal_rakyat_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S036__blog_cara_cepat_dapat_uang_dan_kaya_raya_dengan_be.txt",

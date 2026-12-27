@@ -170,6 +170,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046_pt_fintek_digital_indonesia__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "RIPLAY Kredito 2026 (situs resmi, diakses 19 Desember 2026): syarat pengajuan pendanaan multiguna bagi individu adalah berstatus WNI dan tinggal di Indonesia, sehingga layanan ditujukan bagi peminjam yang berdomisili di Indonesia; RIPLAY tidak menyebut pembatasan kota atau provinsi.",
+   "kutipan": "Syarat Pengajuan Pendanaan Multiguna bagi Individu Berstatus sebagai Warga Negara Indonesia (WNI) Tinggal di Indonesia",
+   "url": "https://kredito.id/official-web/xls/Riplay%20Kredito%202026%20(2-05-26).pdf",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S046/S046__live_pdf_01__teks.pdf"
+   ]
+  },
   "biaya": {
    "isi": "Beban usaha 2025 Rp135.597.944.639 (2024: Rp50.900.457.079) terhadap pendapatan usaha (imbal hasil) 2025 Rp139.879.319.185; laba usaha 2025 Rp4.281.374.546. Rincian per pos tidak tersedia di berkas.",
    "kutipan": "Jumlah Pendapatan Usaha... 139.879.319.185... Beban Usaha... 135.597.944.639",
@@ -273,9 +283,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S046_pt_fintek_digital_indonesia.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S046__word_bagaimana_cara_mendapatkan_pinjaman_produktif.txt",
@@ -308,6 +316,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__live_pdf_06_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__live_pdf_07.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__live_pdf_07_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__p14_lk_2023_publikasi_fs_audited_pt_fintek_digital_indone.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__p14_lk_2024_publikasi_fs_audited_pt_fintek_digital_indone.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__p14_lk_2025_publikasi_fs_audited_pt_fintek_digital_indone.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__p2_profil_shareholder.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__r3_dok_lk_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S046__r3_dok_lk_1_ocr.txt",
@@ -417,6 +428,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__appstore_1473092902.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__appstore_1473092902_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__linkedin_pt-fintek-digital-indonesia.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__p14_lk_2023_publikasi_fs_audited_pt_fintek_digital_indone.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__p14_lk_2024_publikasi_fs_audited_pt_fintek_digital_indone.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__p14_lk_2025_publikasi_fs_audited_pt_fintek_digital_indone.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__p2_profil_shareholder.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S046/S046__p2_profil_shareholder__cetak_tab.pdf"
  ]

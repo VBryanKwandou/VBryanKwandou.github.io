@@ -258,6 +258,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_wb_20240525_tentang_kami_en__teks.pdf"
    ]
   },
+  "pendapatan": {
+   "isi": "Pendapatan komisi platform sebesar 36.079.294.547 dan pendapatan denda keterlambatan sebesar 5.567.935.933 pada tahun 2025, dinyatakan dalam Rupiah; pendapatan jasa pinjam meminjam diakui saat terjadi pencairan dana (laporan keuangan 2025)",
+   "kutipan": "Pendapatan komisi platform 36.079.294.547 ... Pendapatan denda keterlambatan 5.567.935.933 ... Pendapatan atas jasa layanan pinjam meminjam uang diakui pada saat terjadi pencairan dana",
+   "url": "https://awantunai.co.id/wp-content/uploads/2026/11/Laporan-Keuangan-PT-Simplefi-Teknologi-Indonesia-2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_lk_2025.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/A004/A004__p2_lk_2025__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Simplefi Teknologi Indonesia, izin usaha KEP-22/D.05/2020 tanggal 2020-05-27",
    "kutipan": "PT Simplefi Teknologi Indonesia\nAwanTunai\nKEP-22/D.05/2020\n27 Mei 2020\nKonvensional",
@@ -287,9 +297,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/A004_pt_simplefi_teknologi_indonesia.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/A004__p2_lk_2025.txt",

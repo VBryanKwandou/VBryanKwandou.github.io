@@ -172,6 +172,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__en_kebijakan_privasi__teks.pdf"
    ]
   },
+  "biaya": {
+   "isi": "Syarat dan ketentuan ETHIS menyebut biaya yang harus dipertimbangkan penerima pendanaan: tingkat bagi hasil, margin, ujroh, dan biaya-biaya lainnya. Halaman tidak mencantumkan angka (situs resmi, Syarat & Ketentuan, diakses 27 Desember 2026).",
+   "kutipan": "Penerima pendanaan wajib mempertimbangkan tingkat bagi hasil / margin / ujroh serta biaya – biaya lainnya sesuai dengan kemampuan dalam melunasi pendanaan.",
+   "url": "https://ethis.co.id/syarat-dan-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__p2_syarat_biaya.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__p2_syarat_biaya.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__p2_syarat_biaya__teks.pdf"
+   ]
+  },
   "calon_pelanggan_awal": {
    "isi": "Penerima modal: UKM (proyek produktif dan properti), usia minimal 21 tahun; pemodal usia di atas 17 tahun; pembiayaan berbasis PO hingga Rp2 miliar; melayani proyek di seluruh wilayah Indonesia.",
    "kutipan": "Penyelenggara Peer-to-Peer Financing syariah yang bertujuan untuk mendanai proyek UKM dan juga Properti.",
@@ -257,8 +268,7 @@
   }
  },
  "masih_kosong": [
-  "pendapatan",
-  "biaya"
+  "pendapatan"
  ],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S027_pt_ethis_fintek_indonesia.txt",
@@ -279,7 +289,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__live_09.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__live_10.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__p2_faq_biaya.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__p2_lk_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__p2_syarat_biaya.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S027__wb_afpi_anggota_20210926.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__appstore_1607459739.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__appstore_1607459739__teks.pdf",
@@ -308,6 +320,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__live_10.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__live_10__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__p2_syarat_biaya.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__p2_syarat_biaya__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__wb_afpi_anggota_20210926.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027__wb_afpi_anggota_20210926__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S027/S027_pt_ethis_fintek_indonesia.pdf",
@@ -328,8 +342,12 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__appstore_1607459739.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__appstore_1607459739_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__p2_faq_biaya.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__p2_faq_biaya__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__p2_lk_2023.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__p2_lk_2023__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__p2_syarat_biaya.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__p2_syarat_biaya__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S027/S027__wb_afpi_anggota_20210926.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/19_unduhan_manual_browser_fisik/asli/S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.pdf"

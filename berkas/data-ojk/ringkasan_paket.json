@@ -1,7 +1,7 @@
 {
  "data-mentah-lengkap-tanpa-sensor": {
-  "berkas": 11340,
-  "MB": 3491.7,
+  "berkas": 11866,
+  "MB": 3619.8,
   "per_folder": {
    "01_dataset_90_sukses_30_gagal": [
     172,
@@ -13,15 +13,15 @@
    ],
    "03_profil_hasil_gabung": [
     8,
-    5.5
+    5.6
    ],
    "04_sumber_halaman_teks": [
-    2343,
-    36.8
+    2537,
+    38.9
    ],
    "05_bukti_pdf": [
-    3846,
-    935.6
+    3931,
+    944.9
    ],
    "06_dokumen_resmi_pdf": [
     223,
@@ -44,16 +44,16 @@
     21.5
    ],
    "11_isian_agen_mentah_per_batch": [
-    101,
-    3.8
+    116,
+    4.0
    ],
    "12_tugas_dan_instruksi_agen": [
-    99,
-    4.3
+    120,
+    4.5
    ],
    "13_log_perayapan_dan_pencarian": [
-    96,
-    1.6
+    102,
+    1.7
    ],
    "14_skrip": [
     75,
@@ -72,8 +72,8 @@
     0.0
    ],
    "18_bahan_mentah_asli_html_pdf": [
-    1011,
-    565.1
+    1216,
+    681.4
    ],
    "19_unduhan_manual_browser_fisik": [
     223,

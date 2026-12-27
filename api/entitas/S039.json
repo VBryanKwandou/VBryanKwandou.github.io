@@ -202,6 +202,28 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039_pt_grha_dana_bersama__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Syarat pemberi pinjaman Avantee: perorangan maupun institusi yang berdomisili di Indonesia (arsip Wayback 17 Agustus 2019). Ini syarat domisili pemberi pinjaman, bukan batas wilayah layanan.",
+   "kutipan": "Boleh siapa saja, baik perorangan maupun institusi yang berdomisili di Indonesia.",
+   "url": "https://web.archive.org/web/20190817213509/https://avantee.co.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__p2_wb_20190817_faq_2019.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__p2_wb_20190817_faq_2019.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__p2_wb_20190817_faq_2019__teks.pdf"
+   ]
+  },
+  "pendapatan": {
+   "isi": "Avantee hanya mengambil komisi (market placement fee) dari nasabah peminjam, dengan komisi marketplace berkisar 1%-7% tergantung jangka waktu pinjaman (arsip Wayback 17 Agustus 2019).",
+   "kutipan": "Avantee pada dasarnya hanya mengambil Komisi ( Market Placement Fee ) dari nasabah peminjam. ... Tergantung jangka waktu pinjaman. Saat ini berkisar antara 1%-7%.",
+   "url": "https://web.archive.org/web/20190817213509/https://avantee.co.id/faq",
+   "jenis_sumber": "arsip_wayback",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__p2_wb_20190817_faq_2019.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__p2_wb_20190817_faq_2019.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__p2_wb_20190817_faq_2019__teks.pdf"
+   ]
+  },
   "kontak_pengaduan": {
    "isi": "Email info@avantee.co.id; Customer Service WhatsApp 0812 1781 0077 (arsip 2023).",
    "kutipan": "info@avantee.co.id",
@@ -241,10 +263,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah",
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S039_pt_grha_dana_bersama.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S039__blog_detail_cara_mengatasi_utang_dan_meningkatkan_.txt",
@@ -254,6 +273,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__blog_detail_memahami_risiko_dan_manfaat_investasi_.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__p2_wb_20190817_faq_2019.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__p2_wb_20190817_syarat_ketentuan_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__p2_wb_20190817_tentang_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__p2_wb_20210919_lap_2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S039__wb_afpi_anggota_json_20231107.txt",
@@ -262,6 +283,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__blog_detail_cara_mengatasi_utang_dan_meningkatkan___teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__blog_detail_memahami_risiko_dan_manfaat_investasi_.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__blog_detail_memahami_risiko_dan_manfaat_investasi___teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__p2_wb_20190817_faq_2019.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__p2_wb_20190817_faq_2019__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__p2_wb_20190817_tentang_2019.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__p2_wb_20190817_tentang_2019__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S039/S039__p2_wb_20210919_lap_2021.pdf",
@@ -286,6 +309,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S039/S039__p2_wayback_20210919224233.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S039/S039__p2_wayback_20210919224233__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S039/S039__p2_wayback_20210919224233__teks_tab.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S039/S039__p2_wb_20190817_faq_2019.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S039/S039__p2_wb_20190817_syarat_ketentuan_2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S039/S039__p2_wb_20190817_tentang_2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S039/S039__p2_wb_20210919_lap_2021.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S039/S039__wb_afpi_anggota_json_20231107.json",

@@ -171,6 +171,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__faq__teks.pdf"
    ]
   },
+  "pendapatan": {
+   "isi": "Fee jasa platform DANAIN berkisar 0.75% p.a hingga 5% p.a, tergantung produk pinjaman yang dipilih peminjam (indikasi biaya platform dalam syarat dan ketentuan resmi, diakses 27 Desember 2026).",
+   "kutipan": "Fee jasa platform berkisar 0.75% p.a hingga 5% p.a tergantung produk pinjaman yang dipilih peminjam",
+   "url": "https://www.danain.co.id/syaratketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__p2_syarat_ketentuan_danain.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__p2_syarat_ketentuan_danain.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__p2_syarat_ketentuan_danain__teks.pdf"
+   ]
+  },
   "wilayah": {
    "isi": "Mitra gadai Danain tersebar di 7 provinsi di seluruh Indonesia.",
    "kutipan": "Mitra-mitra gadai terpercaya Danain tersebar di 7 provinsi di seluruh Indonesia untuk membantu kebutuhan pinjaman Anda",
@@ -339,9 +350,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "pendapatan"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S032_pt_mulia_inovasi_digital.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S032__carakerja.txt",
@@ -357,6 +366,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__p2_live_riplay.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__p2_live_syarat_dan_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__p2_live_tentang_kami.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__p2_syarat_ketentuan_danain.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__p2_wb_20190114_r3_tentangkami_2019.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__team.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S032__wb_afpi_anggota_json_20261011.txt",
@@ -376,6 +386,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__p2_live_syarat_dan_ketentuan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__p2_live_tentang_kami.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__p2_live_tentang_kami__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__p2_syarat_ketentuan_danain.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__p2_syarat_ketentuan_danain__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__team.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__team__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S032/S032__wb_afpi_anggota_json_20261011.pdf",
@@ -394,6 +406,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__p2_live_riplay.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__p2_live_syarat_dan_ketentuan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__p2_live_tentang_kami.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__p2_syarat_ketentuan_danain.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__p2_wb_20190114_r3_tentangkami_2019.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S032/S032__wb_afpi_anggota_json_20261011.json"
  ]

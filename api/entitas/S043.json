@@ -225,6 +225,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__tambahan_1__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Syarat dan ketentuan KlikA2C: pengguna merupakan Warga Negara Indonesia dan berdomisili di Indonesia. Ini syarat kewarganegaraan dan domisili, bukan batas wilayah layanan tertentu (situs resmi, diakses 27 Desember 2026).",
+   "kutipan": "Pengguna merupakan Warga Negara Indonesia dan berdomisili di Indonesia;",
+   "url": "https://klika2c.co.id/syarat-ketentuan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_syarat_ketentuan.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_syarat_ketentuan.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_syarat_ketentuan__teks.pdf"
+   ]
+  },
   "segmen": {
    "isi": "UMKM yang membutuhkan modal kerja cepat dengan bunga bersaing, dan pemberi pinjaman yang ingin mendanai UMKM.",
    "kutipan": "Butuh modal kerja untuk keperluan usaha dengan cepat dan bunga bersaing?",
@@ -287,9 +298,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S043_pt_aman_cermat_cepat.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S043__tambahan_1.txt",
@@ -302,6 +311,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_laporan_keuangan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_privasi.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_riplay_2026.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_syarat_ketentuan.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S043__p2_tentang_kami_laporan_keuangan_2025.txt",
@@ -318,6 +329,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_privasi.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_privasi__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_riplay__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_syarat_ketentuan.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_syarat_ketentuan__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024.pdf",
@@ -346,6 +359,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_laporan_keuangan.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_privasi.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_riplay.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_riplay_2026.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_syarat_ketentuan.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_syarat_ketentuan__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_tentang_kami.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024__cetak_tab.pdf",

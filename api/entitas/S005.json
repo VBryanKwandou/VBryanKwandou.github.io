@@ -179,6 +179,17 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__live_07__teks.pdf"
    ]
   },
+  "wilayah": {
+   "isi": "Syarat kewarganegaraan peminjam: pinjaman tunai Easycash ditujukan untuk Warga Negara Indonesia (situs resmi, FAQ Pinjaman, diakses 27 Desember 2026). Halaman tidak menyebut batas provinsi atau kota.",
+   "kutipan": "Warga Negara Indonesia yang ingin mengajukan pinjaman tunai hanya perlu memenuhi syarat berikut:",
+   "url": "https://www.easycash.id/about/faq/generalQuestion?tab=loan",
+   "jenis_sumber": "situs_resmi",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_syarat_pinjaman.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_syarat_pinjaman.pdf",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_syarat_pinjaman__teks.pdf"
+   ]
+  },
   "alamat_kantor": {
    "isi": "DEA Tower 2 lantai 18-20, Kawasan Mega Kuningan, Jl. Mega Kuningan Barat Kav. E4 No. 1-2, Kuningan Timur, Setiabudi, Jakarta Selatan 12950.",
    "kutipan": "Kec. Setiabudi, Kota Adm. Jakarta Selatan, Provinsi DKl Jakarta, Kode Pos: 12950",
@@ -298,9 +309,7 @@
    "bukti": []
   }
  },
- "masih_kosong": [
-  "wilayah"
- ],
+ "masih_kosong": [],
  "berkas_terkait": [
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/entitas/S005_pt_indonesia_fintopia_technology.txt",
   "data-ojk/daftar-induk-lpbbti/04_dataset_90_sukses_30_gagal/sumber_halaman/S005__about_faq_borrow.txt",
@@ -316,7 +325,11 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__live_07.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_borrow_wilayah.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_faq_wilayah.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_laba_2024_suara.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_legalitas.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_syarat_pinjaman.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_uji_411f04fd.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_uji_b020978e.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S005__p2_wb_20230131_lk_halaman.txt",
@@ -341,6 +354,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_laba_2024_suara.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_laba_2024_suara__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_syarat_pinjaman.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_syarat_pinjaman__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_411f04fd__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S005/S005__p2_uji_b020978e.pdf",
@@ -365,6 +380,14 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__appstore_1435044790_itunes_api.json",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_borrow_wilayah.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_borrow_wilayah__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_faq_wilayah.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_faq_wilayah__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_legalitas.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_legalitas__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_syarat_pinjaman.html",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_syarat_pinjaman__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_uji_411f04fd.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_uji_b020978e.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S005/S005__p2_wayback_20230131062620.html",
