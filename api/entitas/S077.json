@@ -279,6 +279,26 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__tambahan_1__teks.pdf"
    ]
   },
+  "laporan_keuangan_opini_auditor_2024": {
+   "isi": "Opini wajar (tanpa modifikasian) atas laporan keuangan PT Idana Solusi Sejahtera per 31 Desember 2024, menurut Opini Audit 2024 pada ringkasan satu halaman yang diterbitkan PT. Laporan ini disajikan berdasarkan hasil Laporan Auditor Independen KAP KANAKA PURADIREDJA, SUHARTONO. Nomor dan tanggal laporan auditor tidak tertulis.",
+   "kutipan": "Opini Audit 2024: ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material ... Laporan Auditor Independen KAP KANAKA PURADIREDJA, SUHARTONO.",
+   "url": "https://www.cairin.id/cairin/files/reports/LaporanKeuanganTahunanAudited2024.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_pdf_01.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_pdf_01__teks.pdf"
+   ]
+  },
+  "laporan_keuangan_opini_auditor_2025": {
+   "isi": "Opini wajar (tanpa modifikasian) atas laporan keuangan PT Idana Solusi Sejahtera per 31 Desember 2025, menurut Opini Audit 2025 pada ringkasan satu halaman yang diterbitkan PT. Laporan ini disajikan berdasarkan hasil Laporan Auditor Independen KAP KANAKA PURADIREDJA, SUHARTONO. Nomor dan tanggal laporan auditor tidak tertulis.",
+   "kutipan": "Opini Audit 2025: ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material ... Laporan Auditor Independen KAP KANAKA PURADIREDJA, SUHARTONO.",
+   "url": "https://www.cairin.id/cairin/files/reports/LaporanKeuanganTahunanAudited2025.pdf",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_pdf_02.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S077/S077__live_pdf_02__teks.pdf"
+   ]
+  },
   "badan_hukum": {
    "isi": "PT Idana Solusi Sejahtera, izin usaha KEP-29/D.05/2021 tanggal 2021-04-21",
    "kutipan": "PT Idana Solusi Sejahtera\n  \n  Cairin\n  \n  KEP-29/D.05/2021",
@@ -327,6 +347,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_09.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_pdf_01.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__live_pdf_02.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__p2_lk_audited_2024.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__p2_lk_audited_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_1.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S077__tambahan_3.txt",
@@ -375,6 +397,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_2.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S077__tambahan_3.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S077/S077__appstore_6447351335.html",
-  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S077/S077__appstore_6447351335_itunes_api.json"
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S077/S077__appstore_6447351335_itunes_api.json",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S077/S077__p2_lk_audited_2024.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S077/S077__p2_lk_audited_2025.pdf"
  ]
 }

@@ -331,6 +331,34 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/A001/A001__p2_wb_20241010_lk_2023_ocr__teks.pdf"
     },
+    "laporan_keuangan_2022": {
+     "isi": "Tahun buku 2022 (31 Desember 2022), PT Lunaria Annua Teknologi: jumlah aset Rp50.543.378.301; jumlah liabilitas Rp42.114.668.274; jumlah ekuitas Rp8.428.710.027; pendapatan usaha Rp130.287.038.045; rugi tahun berjalan (Rp47.328.685.100). Sumber: laporan keuangan tanggal 31 Desember 2022 (teks OCR).",
+     "kutipan": "Tanggal 31 Desember 2022 ... TOTAL ASET   50.543.378.301   43.026.048.777   TOTAL ASSETS ... TOTAL LIABILITAS   42.114.668.274   32.836.881.550   TOTAL LIABILITIES ... TOTAL EKUITAS   8.428.710.027   10.189.167.227   TOTAL EQUITY ... Pendapatan usaha   130.287.038.045   16   81.506.699.695   Operating income ... (47.328.685.100)   (24.459.177.335)   LOSS FOR THE YEAR",
+     "url": "https://koinp2p.com/wp-content/uploads/2024/07/Laporan-Keuangan-2022.pdf",
+     "berkas": "sumber_halaman/A001__p2_lk_2022_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A001__p2_lk_2022_ocr.txt",
+     "sha256_txt": "c15f46d3c0f37cc4016e8e417758946dded4c05c0d5e2a8a1e77320c0626f6b5",
+     "bukti_pdf": "mentah/A001/A001__p2_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/A001/A001__p2_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A001/A001__p2_lk_2022_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2022": {
+     "isi": "Laporan auditor independen No. 01286/2.1032/AU.1/09/0242-2/1/1V/2023 (nomor dan huruf \"1V\" ditulis apa adanya dari teks OCR), tanggal 28 April 2023, KAP Purwantono, Sungkoro & Surja (Registrasi Akuntan Publik No. AP.0242). Jenis opini: wajar tanpa modifikasi, dengan kalimat \"menyajikan secara wajar, dalam semua hal yang material\" tanpa kata \"kecuali\".",
+     "kutipan": "Laporan No. 01286/2.1032/AU.1/09/0242- ... 28 April 2023/Apri/ 28, 2023 ... KAP Purwantono, Sungkoro & Surja ... Registrasi Akuntan Publik No. AP.0242/Pub ... Menurut opini kami, laporan keuangan terlampir ... menyajikan secara wajar, dalam semua hal yang ... material, posisi keuangan Perusahaan tanggal",
+     "url": "https://koinp2p.com/wp-content/uploads/2024/07/Laporan-Keuangan-2022.pdf",
+     "berkas": "sumber_halaman/A001__p2_lk_2022_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A001__p2_lk_2022_ocr.txt",
+     "sha256_txt": "c15f46d3c0f37cc4016e8e417758946dded4c05c0d5e2a8a1e77320c0626f6b5",
+     "bukti_pdf": "mentah/A001/A001__p2_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/A001/A001__p2_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A001/A001__p2_lk_2022_ocr__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Lunaria Annua Teknologi, izin usaha KEP-125/D.05/2019 tanggal 2019-12-13",
      "kutipan": "PT Lunaria Annua Teknologi\nKoinP2P\nKEP-125/D.05/2019\n13 Desember\n  2019",
@@ -385,7 +413,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "11_4: Tidak ada isian baru yang memenuhi aturan kutipan. Ketiga isian tetap kosong dengan jejak. Halaman live yang dibuka dan disimpan: beranda (A001__p2_beranda_p11.txt), Tentang Kami (A001__p2_tentang_kami_p11.txt), Profil Pemegang Saham (A001__p2_profil_pemegang_saham_p11.txt), dan Tentang KoinP2P (A001__p2_tentang_koinp2p_p11.txt). Isian sudah_ada tidak ditulis ulang. Laporan keuangan 2024 (A001__p2_p8_lk_des2024.txt, 39 baris) tidak diurai untuk isian ini. | 10_9: LK 2023 (wayback 10 Okt 2024) memuat catatan modal saham, tetapi modal_disetor_aktual tidak termasuk isian yang diminta. Web tidak dibuka. | 9_3: Tab situs koinp2p.com tidak dibuka pada putaran ini; isian kosong hanya dari berkas di disk. Kalimat mitra dan TKB90 tercantum di halaman FAQ resmi KoinP2P, dan halaman itu menyebut PT Lunaria Annua Teknologi sebagai Perusahaan. | 4_6: Profil pemegang saham memuat Akta Pernyataan Keputusan Rapat No 02 tanggal 4 Desember 2019, bukan akta pendirian, sehingga tidak diisi. LK 2023 memuat nama Jonathan Bryan sebagai Direktur Utama, namun nama tidak dapat dikutip utuh tanpa baris pemisah. | 3_11: Sumber 2023 dan 2024 memakai OCR pada PDF laporan keuangan; kolom 2023 adalah kolom pertama (cocok dengan saldo laba ditahan 230,4 miliar menjadi 214,6 miliar). Laporan keuangan Juni 2025 dan Februari 2025 (unaudited) ada di berkas A001__r3_dok_lk_1.txt dan A001__r3_dok_lk_2.txt, tidak dipakai karena versi audit 2023 lebih kuat. Kontak di surat pernyataan adalah nomor telepon pribadi direktur dan tidak dicantumkan. Entitas berizin, di luar riwayat keluar. Temuan penting di luar isian: siaran pers OJK tertanggal 8 Mei 2026 (A001__p2_ojk_pengawasan_2026.txt, url https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Langkah-Pengawasan-OJK-Terhadap-PT-Lunaria-Annua-Teknologi-KoinP2P.aspx) menyebut OJK mencermati proses penegakan hukum oleh Kejaksaan Tinggi DKI Jakarta terhadap PT Lunaria Annua Teknologi, serta adanya penahanan terhadap pengurus KoinP2P; OJK memanggil pemegang saham. Kompas (12 Mei 2026, hasil pencarian, belum diunduh) memberitakan penahanan tiga petinggi. Status ini tidak masuk isian karena entitas masih berizin, tetapi perlu diperhatikan pemeriksa. | 15_5: Hanya pendapatan yang dikerjakan. Angka diambil dari laporan keuangan 2023 (PDF di arsip Wayback) dengan baris angka tahun 2023 dan 2022. Kutipan disusun dari tiga baris berkas yang sama. Mekanisme pemotongan biaya platform dari syarat dan ketentuan (arsip 2020) tidak dipakai karena berkas itu berbeda dan tidak memuat angka pendapatan. | 18_1: Tidak ada akta pendirian PT Lunaria Annua Teknologi yang dapat dikutip dari berkas tersimpan. | 18b_2: P18b_2: A001 satu laporan (LK 31 Des 2023). Petunjuk pindai 'ketidakpastian material' tidak dibuat fakta karena kalimat itu bagian baku tanggung jawab auditor. | 18c_1: P18c_1: tidak ada akta pendirian; akta yang ada adalah akta perubahan"
+   "catatan": "11_4: Tidak ada isian baru yang memenuhi aturan kutipan. Ketiga isian tetap kosong dengan jejak. Halaman live yang dibuka dan disimpan: beranda (A001__p2_beranda_p11.txt), Tentang Kami (A001__p2_tentang_kami_p11.txt), Profil Pemegang Saham (A001__p2_profil_pemegang_saham_p11.txt), dan Tentang KoinP2P (A001__p2_tentang_koinp2p_p11.txt). Isian sudah_ada tidak ditulis ulang. Laporan keuangan 2024 (A001__p2_p8_lk_des2024.txt, 39 baris) tidak diurai untuk isian ini. | 10_9: LK 2023 (wayback 10 Okt 2024) memuat catatan modal saham, tetapi modal_disetor_aktual tidak termasuk isian yang diminta. Web tidak dibuka. | 9_3: Tab situs koinp2p.com tidak dibuka pada putaran ini; isian kosong hanya dari berkas di disk. Kalimat mitra dan TKB90 tercantum di halaman FAQ resmi KoinP2P, dan halaman itu menyebut PT Lunaria Annua Teknologi sebagai Perusahaan. | 4_6: Profil pemegang saham memuat Akta Pernyataan Keputusan Rapat No 02 tanggal 4 Desember 2019, bukan akta pendirian, sehingga tidak diisi. LK 2023 memuat nama Jonathan Bryan sebagai Direktur Utama, namun nama tidak dapat dikutip utuh tanpa baris pemisah. | 3_11: Sumber 2023 dan 2024 memakai OCR pada PDF laporan keuangan; kolom 2023 adalah kolom pertama (cocok dengan saldo laba ditahan 230,4 miliar menjadi 214,6 miliar). Laporan keuangan Juni 2025 dan Februari 2025 (unaudited) ada di berkas A001__r3_dok_lk_1.txt dan A001__r3_dok_lk_2.txt, tidak dipakai karena versi audit 2023 lebih kuat. Kontak di surat pernyataan adalah nomor telepon pribadi direktur dan tidak dicantumkan. Entitas berizin, di luar riwayat keluar. Temuan penting di luar isian: siaran pers OJK tertanggal 8 Mei 2026 (A001__p2_ojk_pengawasan_2026.txt, url https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Langkah-Pengawasan-OJK-Terhadap-PT-Lunaria-Annua-Teknologi-KoinP2P.aspx) menyebut OJK mencermati proses penegakan hukum oleh Kejaksaan Tinggi DKI Jakarta terhadap PT Lunaria Annua Teknologi, serta adanya penahanan terhadap pengurus KoinP2P; OJK memanggil pemegang saham. Kompas (12 Mei 2026, hasil pencarian, belum diunduh) memberitakan penahanan tiga petinggi. Status ini tidak masuk isian karena entitas masih berizin, tetapi perlu diperhatikan pemeriksa. | 15_5: Hanya pendapatan yang dikerjakan. Angka diambil dari laporan keuangan 2023 (PDF di arsip Wayback) dengan baris angka tahun 2023 dan 2022. Kutipan disusun dari tiga baris berkas yang sama. Mekanisme pemotongan biaya platform dari syarat dan ketentuan (arsip 2020) tidak dipakai karena berkas itu berbeda dan tidak memuat angka pendapatan. | 18_1: Tidak ada akta pendirian PT Lunaria Annua Teknologi yang dapat dikutip dari berkas tersimpan. | 18b_2: P18b_2: A001 satu laporan (LK 31 Des 2023). Petunjuk pindai 'ketidakpastian material' tidak dibuat fakta karena kalimat itu bagian baku tanggung jawab auditor. | 18c_1: P18c_1: tidak ada akta pendirian; akta yang ada adalah akta perubahan | 18f_6: P18f_6: fakta 2022 diambil dari laporan keuangan dan laporan auditor 31 Desember 2022 (teks OCR). Laporan auditor tidak memuat paragraf Penekanan atau Hal Lain yang bisa dikutip."
   },
   {
    "kode": "A002",
@@ -786,6 +814,90 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__p2_laporan_tahunan_2025_ocr__teks.pdf"
     },
+    "laporan_keuangan_2020": {
+     "isi": "Tahun buku 2020 (31 Desember 2020, audited): jumlah aset Rp 180.343.493.415; jumlah liabilitas Rp 165.947.968.994; jumlah ekuitas Rp 14.395.524.421; pendapatan jasa layanan Rp 46.120.253.323; laba bersih tahun berjalan Rp 3.592.176.218.",
+     "kutipan": "JUMLAH ASET 180.343.493.415 ... JUMLAH LIABILITAS 165.947.968.994 ... JUMLAH EKUITAS 14.395.524.421 ... PENDAPATAN JASA LAYANAN 2,16 46.120.253.323 ... LABA BERSIH 3.592.176.218",
+     "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2020.f36b833e403a9353e143.pdf",
+     "berkas": "sumber_halaman/A002__p2_laporan_tahunan_2020.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/A) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A002__p2_laporan_tahunan_2020.txt",
+     "sha256_txt": "3d6780e2684e157b53705db9c9b44f899359807ea87a5569a35e26fb677991d6",
+     "bukti_pdf": "mentah/A002/A002__p2_laporan_tahunan_2020.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__p2_laporan_tahunan_2020.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__p2_laporan_tahunan_2020__teks.pdf"
+    },
+    "laporan_keuangan_2021": {
+     "isi": "Tahun buku 2021 (31 Desember 2021): jumlah aset Rp 98.727.970.118; jumlah liabilitas Rp 76.248.235.886; jumlah ekuitas Rp 22.479.734.232; pendapatan jasa layanan Rp 75.009.551.140; laba bersih tahun berjalan Rp 8.084.209.811.",
+     "kutipan": "JUMLAH ASET 98.727.970.118 ... JUMLAH LIABILITAS 76.248.235.886 ... JUMLAH EKUITAS 22.479.734.232 ... PENDAPATAN JASA LAYANAN 2,16 75.009.551.140 ... LABA BERSIH 8.084.209.811",
+     "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2021.537f314dd2d6f6ca632f.pdf",
+     "berkas": "sumber_halaman/A002__p2_laporan_tahunan_2021.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/A) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A002__p2_laporan_tahunan_2021.txt",
+     "sha256_txt": "2f8dcd2cccdd2ccbac4a9e54e8f42037650c39446d591edf4b80aa59fd33681f",
+     "bukti_pdf": "mentah/A002/A002__p2_laporan_tahunan_2021.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__p2_laporan_tahunan_2021.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__p2_laporan_tahunan_2021__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2020": {
+     "isi": "Laporan auditor independen tanggal 29 April 2021 dari Drs.. Ferdinand & Rekan (KAP) untuk laporan keuangan 31 Desember 2020: opini wajar, dalam semua hal yang material (tanpa kata kecuali), dengan paragraf Penekanan suatu hal mengenai liabilitas dan beban imbalan kerja sebesar Rp 823.452.407 (PSAK 24 disebut dalam paragraf tersebut).",
+     "kutipan": "Menurut opini kami, laporan keuangan menyajikan ... secara wajar ,dalam semua hal yang material ... Penekanan suatu hal ... sebesar Rp 823.452.407 ... 29 April 2021/ Aptil 29, 2021 ... Drs.. Ferdinand & Rekan ... Berdasarkan pSAK 24 seharusnya perhitungan atas imbalan kerja yang",
+     "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2020.f36b833e403a9353e143.pdf",
+     "berkas": "sumber_halaman/A002__p2_laporan_tahunan_2020.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/A) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A002__p2_laporan_tahunan_2020.txt",
+     "sha256_txt": "3d6780e2684e157b53705db9c9b44f899359807ea87a5569a35e26fb677991d6",
+     "bukti_pdf": "mentah/A002/A002__p2_laporan_tahunan_2020.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__p2_laporan_tahunan_2020.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__p2_laporan_tahunan_2020__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2021": {
+     "isi": "Laporan auditor independen tanggal 27 April 2022, Laporan No. 00033/2.1106!AU.1109/0363-2/1/lV/2022, dari Drs. Ferdinand & Rekan (Nomor Izin AP. 0363) untuk laporan keuangan 31 Desember 2021: opini wajar, dalam semua hal yang material (tanpa kata kecuali), dengan paragraf Penekanan suatu hal mengenai liabilitas dan beban imbalan kerja (PSAK 24). Sumber: teks OCR laporan tahunan.",
+     "kutipan": "Laporan No. 00033/2.1106!AU.1109/0363-2/1/lV/2022 ... Menurut opini kami, laporan keuangan menyajikan ... secara wajar dalam semue hal yang material, posisi ... Penekanan suatu hal ... Berdasarkan PSAK 24 seharusnya perhitungan atas ... Nomor Izin AP. 0363/ Public Accountant License No. AP. 0363 ... 27 April 2022/ April 27, 2022 ... Drs. Ferdinand & Rekan",
+     "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2021.537f314dd2d6f6ca632f.pdf",
+     "berkas": "sumber_halaman/A002__p2_laporan_tahunan_2021_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A002__p2_laporan_tahunan_2021_ocr.txt",
+     "sha256_txt": "c68a3b5f3427aaf4a0f24de60f4c7b370281ab9bcf07d196f5c027fe19c85f7d",
+     "bukti_pdf": "mentah/A002/A002__p2_laporan_tahunan_2021.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__p2_laporan_tahunan_2021.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__p2_laporan_tahunan_2021_ocr__teks.pdf"
+    },
+    "laporan_keuangan_2022": {
+     "isi": "Tahun buku 2022 (31 Desember 2022), PT Pendanaan Teknologi Nusa: jumlah aset Rp55.696.581.555; jumlah liabilitas Rp16.145.579.558; jumlah ekuitas Rp39.551.001.997; laba bersih tahun berjalan Rp8.071.267.765. Sumber: laporan keuangan dalam laporan tahunan 2022 (teks OCR). Pendapatan tidak diisi karena angka pendapatan jasa layanan pada teks OCR rusak.",
+     "kutipan": "31 Desember 2022   December 31, 2022 ... JUMLAH ASET   55.696.581.555   35.280.623.912   TOTAL ASSETS ... JUMLAH LIABILITAS   16.145.579.558   12.800.889.680   TOTAL LIABILITIES ... JUMLAH EKUITAS   39.551.001.997   22.479.734.232   TOTAL EQUITY ... LABA BERSIH   8.071.267.765   8.084.209.811   NET INCOME",
+     "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2022.9add6bda19f25625d8dd.pdf",
+     "berkas": "sumber_halaman/A002__p2_laporan_tahunan_2022_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A002__p2_laporan_tahunan_2022_ocr.txt",
+     "sha256_txt": "fe5316ace3a7ff491c1d2dd63aae9d87729cf4ca05c5057017700715d9fd8d08",
+     "bukti_pdf": "mentah/A002/A002__p2_laporan_tahunan_2022.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__p2_laporan_tahunan_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__p2_laporan_tahunan_2022_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2022": {
+     "isi": "Laporan auditor independen No. 00028/2.1106/AU.1/09/0363-3 (sisa nomor pada teks OCR rusak, tidak dibetulkan), tanggal 28 April 2023, KAP Drs. Ferdinand & Rekan, Public Accountant License No. AP. 0363. Jenis opini: wajar dengan pengecualian (Qualified Opinion), dengan kalimat \"kecuali untuk dampak hal yang dijelaskan dalam paragraf Basis Untuk Opini Wajar Dengan Pengecualian\". Basis pengecualian (Catatan 2.0): liabilitas dan beban imbalan kerja per 31 Desember 2022 dihitung oleh PT Pendanaan Teknologi Nusa, padahal berdasarkan PSAK 24 perhitungan imbalan kerja jangka panjang seharusnya dilakukan oleh orang yang memiliki kualifikasi aktuaria independen dengan metode penilaian aktuarial.",
+     "kutipan": "Laporan No. 00028/2.1106/AU.1/09/0363-3 ... Drs. Ferdinand & Rekan ... Public Accountant License No. AP. 0363 ... 28 April 2023/ April 28, 2023 ... Menurut opini kami, kecuali untuk dampak hal yang ... ... Basis Untuk Opini Wajar Dengan Pengecualian ... Seperti dijelaskan pada Catatan 2.0 dan tercatat di ... Nusa telah menghitung liabilitas dan beban imbalan ... kerja pada tanggal 31 Desember 2022 masing- ... Berdasarkan PSAK 24 seharusnya perhitungan atas ... kualifikasi Aktuaria Independen dengan menggunakan ... metode penilaian aktuarial,",
+     "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2022.9add6bda19f25625d8dd.pdf",
+     "berkas": "sumber_halaman/A002__p2_laporan_tahunan_2022_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A002__p2_laporan_tahunan_2022_ocr.txt",
+     "sha256_txt": "fe5316ace3a7ff491c1d2dd63aae9d87729cf4ca05c5057017700715d9fd8d08",
+     "bukti_pdf": "mentah/A002/A002__p2_laporan_tahunan_2022.pdf",
+     "bukti_pdf_asli": "mentah/A002/A002__p2_laporan_tahunan_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A002/A002__p2_laporan_tahunan_2022_ocr__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Pendanaan Teknologi Nusa, izin usaha KEP-82/D.05/2019 tanggal 2019-09-30",
      "kutipan": "PT Pendanaan Teknologi Nusa\nKTA Kilat\nKEP-82/D.05/2019\n30 September 2019\nKonvensional",
@@ -830,7 +942,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "10_4: Laporan tahunan 2023-2025 berupa teks PDF asli (bukan OCR). Angka 2025 diambil dari kolom 2025 pada laporan auditor 2025 dan konsisten: liabilitas 11.722.628.887 + ekuitas 50.009.998.990 = 61.732.627.877. Laporan tahunan tidak memuat catatan akta atau jumlah karyawan. | 9_3: Kalimat 'Kami bersertifikat...' berasal dari kebijakan privasi KTA Kilat, merek aplikasi yang dioperasikan PT Pendanaan Teknologi Nusa (halaman tentang kami menyebut merek KTA Kilat). Angka kinerja hanya dari arsip 2021 dan tidak ada tanggal posisi di halaman. Laporan keuangan dan akta menunggu unduh manual #52. | 8_11: Kalimat \"Kami memulai platform ... sejak Desember 2016, di bawah kendali perusahaan induk Hadoop Fintech (Hong Kong) Limited\" ada di berkas yang sama; isian pemegang_saham sudah ada dari P3_12. | 4_7: Halaman tentang-kami dan RIPLAY 2026 dibaca lewat tab dan ambil.py: judul 'Jajaran Direksi dan Komisaris' tampil tanpa nama; RIPLAY memuat biaya dan tenor tetapi tidak direksi atau angka penyaluran. Berkas sumber dibaca. Tidak ada nama direksi atau komisaris (judul 'Jajaran Direksi dan Komisaris' tanpa nama), tidak ada angka TKB90 atau penyaluran. Kalimat AFPI pada kebijakan privasi hanya menyebut pengelola data, bukan bukti keanggotaan, sehingga tidak dikutip. | 3_12: Dokumen RIPLAY menyebut izin OJK melalui Surat Keputusan Nomor 028/ID/27.VI/2018 tanggal 27 Juni 2018, sedangkan Direktori OJK mencatat izin usaha KEP-82/D.05/2019 2019-09-30; perbedaan ini tidak diselesaikan dan dicatat apa adanya. Halaman beranda dan llms.txt di arsip Wayback Agustus 2026 hanya berisi kerangka JavaScript. Pengumuman laporan keuangan tidak tersedia sebagai berkas. Halaman Wayback 2021 yang memuat laporan tahunan 2020 rusak. Pencarian web menemukan berita Pikiran Rakyat dan toko aplikasi (Google Play dan App Store), tetapi belum diunduh sehingga tidak dipakai sebagai kutipan. | 15_5: Halaman karir (life-at-pendanaan) tidak memuat jumlah karyawan. Isian diisi dengan pernyataan pegawai dan susunan tim yang tampil di halaman itu, bukan angka jumlah karyawan. Berkas lama tidak memuat isian ini. | 18_2: PDF laporan tahunan 2023-2025 sudah di daftar; tidak memuat akta. Perlu OCR tidak diperlukan untuk isian ini. | 18b_4: P18b_4: tiga laporan auditor (2023, 2024, 2025) dibaca dari teks OCR; nama akuntan publik pada tanda tangan tidak terbaca jelas dan tidak ditulis. Koordinator putaran 18b: potongan kutipan tanggal laporan auditor tahun lalu disalin ulang sesuai teks OCR (laporan_keuangan_opini_auditor_2025). | 18c_2: P18c_2: akta pendirian tidak ada di berkas lokal; tidak diisi"
+   "catatan": "10_4: Laporan tahunan 2023-2025 berupa teks PDF asli (bukan OCR). Angka 2025 diambil dari kolom 2025 pada laporan auditor 2025 dan konsisten: liabilitas 11.722.628.887 + ekuitas 50.009.998.990 = 61.732.627.877. Laporan tahunan tidak memuat catatan akta atau jumlah karyawan. | 9_3: Kalimat 'Kami bersertifikat...' berasal dari kebijakan privasi KTA Kilat, merek aplikasi yang dioperasikan PT Pendanaan Teknologi Nusa (halaman tentang kami menyebut merek KTA Kilat). Angka kinerja hanya dari arsip 2021 dan tidak ada tanggal posisi di halaman. Laporan keuangan dan akta menunggu unduh manual #52. | 8_11: Kalimat \"Kami memulai platform ... sejak Desember 2016, di bawah kendali perusahaan induk Hadoop Fintech (Hong Kong) Limited\" ada di berkas yang sama; isian pemegang_saham sudah ada dari P3_12. | 4_7: Halaman tentang-kami dan RIPLAY 2026 dibaca lewat tab dan ambil.py: judul 'Jajaran Direksi dan Komisaris' tampil tanpa nama; RIPLAY memuat biaya dan tenor tetapi tidak direksi atau angka penyaluran. Berkas sumber dibaca. Tidak ada nama direksi atau komisaris (judul 'Jajaran Direksi dan Komisaris' tanpa nama), tidak ada angka TKB90 atau penyaluran. Kalimat AFPI pada kebijakan privasi hanya menyebut pengelola data, bukan bukti keanggotaan, sehingga tidak dikutip. | 3_12: Dokumen RIPLAY menyebut izin OJK melalui Surat Keputusan Nomor 028/ID/27.VI/2018 tanggal 27 Juni 2018, sedangkan Direktori OJK mencatat izin usaha KEP-82/D.05/2019 2019-09-30; perbedaan ini tidak diselesaikan dan dicatat apa adanya. Halaman beranda dan llms.txt di arsip Wayback Agustus 2026 hanya berisi kerangka JavaScript. Pengumuman laporan keuangan tidak tersedia sebagai berkas. Halaman Wayback 2021 yang memuat laporan tahunan 2020 rusak. Pencarian web menemukan berita Pikiran Rakyat dan toko aplikasi (Google Play dan App Store), tetapi belum diunduh sehingga tidak dipakai sebagai kutipan. | 15_5: Halaman karir (life-at-pendanaan) tidak memuat jumlah karyawan. Isian diisi dengan pernyataan pegawai dan susunan tim yang tampil di halaman itu, bukan angka jumlah karyawan. Berkas lama tidak memuat isian ini. | 18_2: PDF laporan tahunan 2023-2025 sudah di daftar; tidak memuat akta. Perlu OCR tidak diperlukan untuk isian ini. | 18b_4: P18b_4: tiga laporan auditor (2023, 2024, 2025) dibaca dari teks OCR; nama akuntan publik pada tanda tangan tidak terbaca jelas dan tidak ditulis. Koordinator putaran 18b: potongan kutipan tanggal laporan auditor tahun lalu disalin ulang sesuai teks OCR (laporan_keuangan_opini_auditor_2025). | 18c_2: P18c_2: akta pendirian tidak ada di berkas lokal; tidak diisi | 18f_5: P18f_5: LK 2020 (pembanding 2019 dilewati) dan LK 2021 dari laporan tahunan; opini 2020 dari teks asli, opini 2021 dari teks OCR. Nama PT di dokumen sama dengan nama_pt. Koordinator putaran 18f: kutipan ditambah kalimat PSAK 24 dari paragraf Penekanan suatu hal yang disebut di isi (laporan_keuangan_opini_auditor_2020). | 18f_6: P18f_6: fakta 2022 diambil dari laporan keuangan dan laporan auditor dalam laporan tahunan 2022 (teks OCR). Pendapatan 2022 tidak diisi karena angka OCR pada baris pendapatan jasa layanan rusak. Koordinator putaran 18f: isi ditambah dasar pengecualian (PSAK 24, aktuaria independen) beserta kutipannya (laporan_keuangan_opini_auditor_2022)."
   },
   {
    "kode": "A003",
@@ -1564,6 +1676,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/A004/A004__p2_lk_2025__teks.pdf"
     },
+    "laporan_keuangan_2025": {
+     "isi": "Laporan keuangan tahun buku 31 Desember 2025 (Rupiah): jumlah aset 25.867.362.594; jumlah liabilitas 8.465.080.739; jumlah ekuitas 17.402.281.855 (aset = liabilitas + ekuitas); pendapatan 41.647.230.480; rugi tahun berjalan (14.340.323.911).",
+     "kutipan": "JUMLAH ASET 25.867.362.594 44.037.956.338 TOTAL ASSETS ... JUMLAH LIABILITAS 8.465.080.739 12.426.873.901 TOTAL LIABILITIES ... JUMLAH EKUITAS 17.402.281.855 31.611.082.437 TOTAL EQUITY ... PENDAPATAN 19 41.647.230.480 76.626.539.452 REVENUES ... (RUGI) LABA TAHUN BERJALAN ( 14.340.323.911 )",
+     "url": "https://awantunai.co.id/wp-content/uploads/2026/11/Laporan-Keuangan-PT-Simplefi-Teknologi-Indonesia-2025.pdf",
+     "berkas": "sumber_halaman/A004__p2_lk_2025.txt",
+     "asal": "halaman diakses langsung (2026-12-23 (pdf); bahan mentah: mentah/A) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/A004__p2_lk_2025.txt",
+     "sha256_txt": "514a40ec82c2ec29d0ef557141214435d38cb9d2851e3fa8745426518d78dea2",
+     "bukti_pdf": "mentah/A004/A004__p2_lk_2025.pdf",
+     "bukti_pdf_asli": "mentah/A004/A004__p2_lk_2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/A004/A004__p2_lk_2025__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Simplefi Teknologi Indonesia, izin usaha KEP-22/D.05/2020 tanggal 2020-05-27",
      "kutipan": "PT Simplefi Teknologi Indonesia\nAwanTunai\nKEP-22/D.05/2020\n27 Mei 2020\nKonvensional",
@@ -1608,7 +1734,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "9_7: Opini audit LK 2024 tertera di halaman tentang (A004__p2_p8_tentang.txt): 'Wajar Tanpa Pengecualian'. | 4_13: Berkas aktif awantunai.co.id (arsip 2024). Halaman tentang kami memuat nama dan bio tim, namun pemetaan nama ke jabatan tidak jelas, sehingga tidak dikutip. Modal dan akta belum ditemukan. | 3_14: Sumber utama arsip Wayback (Tentang Kami 25 Mei 2024, AwanTempo 25 Mei 2024, Supplier Financing 19 Jun 2024) dan berkas Direktori. Pencarian web pertama gagal karena galat browser (tanpa hasil); pencarian ulang lewat salinan cari14.py. Hasil pihak ketiga (Bisalunas, Glints, ZoomInfo) tidak dipakai sebagai isian. Testimoni pengguna dan kisah pilot bunga 2% per bulan di Tentang Kami tidak dipakai sebagai biaya saat ini. Status berizin: izin KEP-22/D.05/2020 dan tanda terdaftar S-2538/NB.111/2017 (dari Direktori OJK, bukan isian). | 15_5: Hanya pendapatan yang dikerjakan. Angka diambil dari laporan keuangan 2025 (PDF dari situs awantunai.co.id), kolom 2025 yang tercetak pertama. Angka tahun 2024 (komisi platform 76.052.309.536) tidak dikutip agar isi tetap sesuai dengan kutipan tahun 2025. | 18b_3: P18b_3: satu laporan auditor (berkas A004__p2_lk_2025.txt), tahun buku 2025."
+   "catatan": "9_7: Opini audit LK 2024 tertera di halaman tentang (A004__p2_p8_tentang.txt): 'Wajar Tanpa Pengecualian'. | 4_13: Berkas aktif awantunai.co.id (arsip 2024). Halaman tentang kami memuat nama dan bio tim, namun pemetaan nama ke jabatan tidak jelas, sehingga tidak dikutip. Modal dan akta belum ditemukan. | 3_14: Sumber utama arsip Wayback (Tentang Kami 25 Mei 2024, AwanTempo 25 Mei 2024, Supplier Financing 19 Jun 2024) dan berkas Direktori. Pencarian web pertama gagal karena galat browser (tanpa hasil); pencarian ulang lewat salinan cari14.py. Hasil pihak ketiga (Bisalunas, Glints, ZoomInfo) tidak dipakai sebagai isian. Testimoni pengguna dan kisah pilot bunga 2% per bulan di Tentang Kami tidak dipakai sebagai biaya saat ini. Status berizin: izin KEP-22/D.05/2020 dan tanda terdaftar S-2538/NB.111/2017 (dari Direktori OJK, bukan isian). | 15_5: Hanya pendapatan yang dikerjakan. Angka diambil dari laporan keuangan 2025 (PDF dari situs awantunai.co.id), kolom 2025 yang tercetak pertama. Angka tahun 2024 (komisi platform 76.052.309.536) tidak dikutip agar isi tetap sesuai dengan kutipan tahun 2025. | 18b_3: P18b_3: satu laporan auditor (berkas A004__p2_lk_2025.txt), tahun buku 2025. | 18f_10: P18f_10: isian laporan_keuangan_2025 saja (sesuai tugas). Angka tahun pembanding 2024 tidak diisi. Label dan angka pada teks lapisan berada di baris terpisah, angka dipasangkan berdasarkan urutan kolom. Koordinator putaran 18f: pasangan label-angka dicek koordinator lewat koordinat kata di PDF asli (tugas/skrip_agen/P18/cek_baris_pdf.py): setiap angka berada sebaris dengan labelnya dan pada kolom tahun buku yang benar, walau lapisan teks memisahkan label dari angka (laporan_keuangan_2025)."
   },
   {
    "kode": "X001",

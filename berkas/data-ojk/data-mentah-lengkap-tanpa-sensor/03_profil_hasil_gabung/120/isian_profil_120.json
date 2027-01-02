@@ -3567,6 +3567,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_2_ocr__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2025": {
+     "isi": "Tidak menyatakan opini (disclaimer of opinion) atas laporan keuangan PT Mediator Komunitas Indonesia tanggal 31 Desember 2025 dan untuk tahun yang berakhir pada tanggal tersebut, karena signifikansi hal dalam paragraf Basis Opini Tidak Menyatakan Pendapat: perusahaan dikenakan sanksi pembatasan kegiatan usaha dari OJK nomor S-56/PL.12/2025 tanggal 26 Februari 2025, sehingga perusahaan dilarang melakukan kegiatan usaha layanan pinjam meminjam uang berbasis teknologi (P2P Lending) baru; menurut paragraf itu kondisi tersebut mempengaruhi kelangsungan usaha perusahaan (ejaan OCR \"ketangsungan\"). Laporan No. 00012/2.0892/AU.1/09/1033-4/1/iV/2026, tanggal 28 April 2026, Weddie Andriyanto & Muhaemin.",
+     "kutipan": "Kami telah mengaudit laporan keuengan PT.Mediator ... kami tidak menyatakan suatu opini atas laporan keuangan ... Basis Opini Tidak Menyatakan Pendapat ... dikenakan sanksi berupa pembatasan kegiatan usaha dari ... Otortas Jasa Keuangan (OJK) nomor S-56/PL.12/2025 ... tanggal 26 Februari 2025. Sehingga perusahaan ... untuk melakukan kegiatan usaha layanan pinjam ... meminjam uang berbasis teknologi (P2P Lending) baru. ... Kondisi tersebut mempengaruhi ketangsungan usaha ... Laporan No. 00012/2.0892/AU.1/09/1033-4/1/iV/2026 ... Jakarta, 28   ril 2026/ April 28, 2026 ... Weddie Andriyanto & Muhaemin ... Jakarta, 28 April 2026 /",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "berkas": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3_ocr.txt",
+     "sha256_txt": "a96ea93fd4228bfa35ef8c007a97994c97134f325ef7184141e98eff58ffe8d0",
+     "bukti_pdf": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_asli": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3_ocr__teks.pdf"
+    },
     "tahun_berdiri": {
      "isi": "Izin OJK No KEP-133/D.05/2019; induk Crowdo Holdings Pte Ltd berdiri 14 Februari 2017 (tahun pendirian PT tidak disebut).",
      "kutipan": "Crowdo adalah Fintech P2P Lending berizin OJK dengan No KEP-133/D.05/2019",
@@ -3765,7 +3779,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_2: Tiga isian belum ada terisi dari laporan keuangan teraudit 2025 (berkas _3). Dua isian sudah ada (direksi_komisaris, pemegang_saham) ditambah versi _lengkap dari laporan tahun buku 2025. Teks OCR, angka kolom 2025 dibaca dari urutan kolom laporan. Laporan 2022/2021 (berkas _46) menyebut pemegang saham 85% dan 15% pada tahun 2022 dan 2021, tidak dipakai karena sudah tergantikan. | 4_9: Biaya dari tabel riplay Crowdo (live_05, tanpa tanggal). Angka 0,80% per hari di FAQ adalah ketentuan AFPI, bukan biaya Crowdo, sehingga tidak dipakai. Direksi dari FAQ arsip 16 Maret 2023. | 3_9: Situs crowdo.co.id dipakai untuk isian deskripsi dan segmen. Tidak ada angka keuangan terbaca. | 18b_9: P18b_9: S009 berkas 46_2 (LK 2024). Berkas 46_3 (LK 2025) dicatat terpisah. Koordinator putaran 18b: isi diberi keterangan bahwa tahun pada blok tanda tangan (2024) berbeda dengan nomor laporan (/IV/2025) dan surat direksi (25 April 2025) (laporan_keuangan_opini_auditor_2024). | 1_pulih: R4_1: Halaman Laporan Keuangan 2020-2025 hanya berisi tautan 'Lihat dokumen' (PDF tidak ada di berkas), maka modal disetor tidak dapat diambil. Beranda live menampilkan TKB 0.00% (placeholder), sedangkan halaman lain 96.03%."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_2: Tiga isian belum ada terisi dari laporan keuangan teraudit 2025 (berkas _3). Dua isian sudah ada (direksi_komisaris, pemegang_saham) ditambah versi _lengkap dari laporan tahun buku 2025. Teks OCR, angka kolom 2025 dibaca dari urutan kolom laporan. Laporan 2022/2021 (berkas _46) menyebut pemegang saham 85% dan 15% pada tahun 2022 dan 2021, tidak dipakai karena sudah tergantikan. | 4_9: Biaya dari tabel riplay Crowdo (live_05, tanpa tanggal). Angka 0,80% per hari di FAQ adalah ketentuan AFPI, bukan biaya Crowdo, sehingga tidak dipakai. Direksi dari FAQ arsip 16 Maret 2023. | 3_9: Situs crowdo.co.id dipakai untuk isian deskripsi dan segmen. Tidak ada angka keuangan terbaca. | 18b_9: P18b_9: S009 berkas 46_2 (LK 2024). Berkas 46_3 (LK 2025) dicatat terpisah. Koordinator putaran 18b: isi diberi keterangan bahwa tahun pada blok tanda tangan (2024) berbeda dengan nomor laporan (/IV/2025) dan surat direksi (25 April 2025) (laporan_keuangan_opini_auditor_2024). | 18f_9: P18f_9: berkas bernama 2020_2021_2022 tetapi isinya laporan tahun buku 2025; opini tidak menyatakan pendapat. Koordinator putaran 18f: kutipan ditambah nomor dan tanggal surat sanksi OJK, isi larangan kegiatan usaha baru, dan tanggal laporan auditor (laporan_keuangan_opini_auditor_2025). | 1_pulih: R4_1: Halaman Laporan Keuangan 2020-2025 hanya berisi tautan 'Lihat dokumen' (PDF tidak ada di berkas), maka modal disetor tidak dapat diambil. Beranda live menampilkan TKB 0.00% (placeholder), sedangkan halaman lain 96.03%."
   },
   {
    "kode": "S010",
@@ -5020,6 +5034,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S012/S012__p2_lk_2024__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2025": {
+     "isi": "Opini wajar tanpa modifikasi: laporan keuangan PT Kredit Utama Fintech Indonesia tanggal 31 Desember 2025 dan untuk tahun yang berakhir pada tanggal tersebut menyajikan secara wajar, dalam semua hal yang material, sesuai Standar Akuntansi Keuangan di Indonesia. Laporan auditor independen No:00037/2.1519/AU.1/09/0380-1/1/IV/2026, tanggal 6 April 2026, KAP Poltak Piter Henri & Rekan (AP.0380). Paragraf Penekanan Suatu Hal: Catatan 30, KPPU memutuskan sanksi denda administratif sebesar Rp25.600.000.000 pada 27 Maret 2026; opini tidak dimodifikasi. Paragraf Hal Lain: laporan keuangan 2024 diaudit KAP Joachim Adhi Piter Poltak & Rekan, opini tanpa modifikasi tanggal 27 Maret 2025.",
+     "kutipan": "Menurut  opini   kami,   laporan   keuangan  terlampir  menyajikan ... Kami menarik perhatian pada Catatan 30 atas laporan keuangan ... bahwa pada tanggal 27 Maret 2026 Komisi Pengawas Persaingan Usaha (KPPU) memutuskan ... sanksi denda administratif sebesar Rp25.600.000.000 ... No:00037/2.1519/AU.1/09/0380-1/1/IV/2026 ... Nomor Registrasi Akuntan Publik/Regi.straton of pub/i.a Accounfanl No. AP.0380 ... 6 April 2026 ... diaudit oleh  KAP Joachim Adhi  Piter Poltak & Rekan ... tanggal tersebut, yang disajikan ... keuangan tersebut pada tanggal 27 Maret 2025.",
+     "url": "https://h5.rupiahcepatweb.com/dua2/help/doc/FS20250KUFI.pdf",
+     "berkas": "sumber_halaman/S012__p2_lk_2025.txt",
+     "asal": "halaman diakses langsung (2026-12-26 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S012__p2_lk_2025.txt",
+     "sha256_txt": "c9a513f565bf2c4e7f5e8640e8198c8260f1714686cf87eacc38067838c3edb6",
+     "bukti_pdf": "mentah/S012/S012__p2_lk_2025.pdf",
+     "bukti_pdf_asli": "mentah/S012/S012__p2_lk_2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S012/S012__p2_lk_2025__teks.pdf"
+    },
     "alamat_kantor": {
      "isi": "Kantor Pusat: Springhill Office Tower Unit 8H, Jl. Benyamin Suaeb Blok D7, Pademangan, Jakarta Utara; Kantor Operasional dan Layanan Nasabah: Wisma BSG Lantai 6, Jl. Abdul Muis No 40, Gambir, Jakarta Pusat.",
      "kutipan": "Springhill Office Tower Unit 8H ... Jalan Benyamin Suaeb Blok D7, Pademangan, ... Wisma BSG Lantai 6 ... Jalan Abdul Muis No 40,Petojo Selatan, Gambir",
@@ -5134,7 +5162,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "10_10: Isian sudah_ada tidak dikerjakan. Laporan keuangan 2025 memuat angka tetapi tata letak kolomnya tidak bisa dipetakan dengan pasti, sehingga tidak ada kutipan. Perlu berkas LK 2025 versi lain (tabel tidak rusak) untuk melengkapi isian laporan_keuangan. | 9_8: Permintaan unduh manual tidak diajukan. PDF LK 2024 (S012__p2_lk_2024.txt) dan LK 2025 (S012__p2_lk_2025.txt) hasil ekstraksi teks buruk: perlu OCR ulang untuk angka pokok. Laporan tahunan 2023 ke bawah belum diunduh. | 4_5: Halaman Tim Kami arsip 14 Oktober 2026 dipakai untuk direksi dan komisaris. Unduhan baru: PDF pengaduan PPP 2023-2024 (arsip), halaman about live dan arsip 2024, halaman live tkb90 dan faq. PDF pengaduan tidak dipakai untuk isian karena bukan data penyaluran. | 3_10: Entitas sukses (berizin OJK, KEP-132/D.05/2019). Halaman RIPLAY tersimpan (S012__live_08.txt, S012__riplay_index_html.txt). Laporan keuangan tidak ditemukan di arsip; PDF ppp2023-2024 belum diunduh (polanya sama dengan ppp2023-2025, yang berisi rekap pengaduan, tetapi isinya belum diperiksa). | : Beranda arsip berisi data biner. Isian diambil dari halaman about, FAQ, RIPLAY (2025), dan kebijakan privasi. Biaya perusahaan dan jumlah karyawan tidak ditemukan. Komisaris Utama Milko Hutabarat tercantum di halaman about namun tidak dimasukkan karena isian tidak memuat jabatannya di kutipan. | 1: Plafon bertentangan: beranda menulis limit hingga 200 juta, sedangkan FAQ menulis Rp 600.000 hingga Rp 5.000.000. Isi memakai FAQ dan perbedaan ini perlu dicek. Tenor belum dipastikan dari kutipan (simulasi beranda menampilkan 1 sampai 17 bulan). Halaman tim juga memuat Komisaris Utama, tetapi tidak dikutip. Wilayah dan biaya perusahaan tidak ditemukan. | 14_5: Modal disetor 15.000 saham x Rp1.000.000 (LK 2025) dan pemegang saham (arsip situs) tidak diisikan karena tidak diminta pada daftar. | 18_3: Laporan keuangan 2025 (PDF FS20250KUFI.pdf, sudah tersimpan) dipakai. Angka diambil dari baris berlabel di teks OCR; tahun 2024 tidak dikutip. Laba pada baris OCR tertulis 'LABA BERSIH TAI-IUN BERJALAN' (salah eja OCR, dikutip apa adanya). Akta pendirian tidak ditemukan di berkas yang ada. | 18_k: Koordinator putaran 18: laporan_keuangan dan laporan_keuangan_penekanan_auditor dari teks OCR luring PDF laporan keuangan audit 2025 (mentah/S012/S012__p2_lk_2025.pdf); lapisan teks PDF memisahkan angka dari labelnya, sedangkan OCR menyusun baris tabel sesuai posisi sehingga angka melekat pada labelnya. | 18b_3: P18b_3: berkas S012__p2_lk_2024.txt dipakai (teks bersih); S012__p2_lk_2024_ocr.txt adalah salinan OCR laporan yang sama. Tidak ada paragraf khusus pada laporan 2024 (istilah ketidakpastian material di berkas hanya bagian tanggung jawab auditor baku). | 18c_1: P18c_1: tidak ada akta pendirian | 1_pulih: R4_7: Tautan Laporan keuangan/tahunan di situs hanya judul, tanpa teks isi; r3_lk_1 adalah laporan jumlah pengaduan 2023-2025. Nilai TKB di arsip about_index_html kosong (\"TKB90 =\"). | R5_1: Berkas lk2 hanya publikasi penanganan pengaduan 2023-2025; bukan laporan keuangan."
+   "catatan": "10_10: Isian sudah_ada tidak dikerjakan. Laporan keuangan 2025 memuat angka tetapi tata letak kolomnya tidak bisa dipetakan dengan pasti, sehingga tidak ada kutipan. Perlu berkas LK 2025 versi lain (tabel tidak rusak) untuk melengkapi isian laporan_keuangan. | 9_8: Permintaan unduh manual tidak diajukan. PDF LK 2024 (S012__p2_lk_2024.txt) dan LK 2025 (S012__p2_lk_2025.txt) hasil ekstraksi teks buruk: perlu OCR ulang untuk angka pokok. Laporan tahunan 2023 ke bawah belum diunduh. | 4_5: Halaman Tim Kami arsip 14 Oktober 2026 dipakai untuk direksi dan komisaris. Unduhan baru: PDF pengaduan PPP 2023-2024 (arsip), halaman about live dan arsip 2024, halaman live tkb90 dan faq. PDF pengaduan tidak dipakai untuk isian karena bukan data penyaluran. | 3_10: Entitas sukses (berizin OJK, KEP-132/D.05/2019). Halaman RIPLAY tersimpan (S012__live_08.txt, S012__riplay_index_html.txt). Laporan keuangan tidak ditemukan di arsip; PDF ppp2023-2024 belum diunduh (polanya sama dengan ppp2023-2025, yang berisi rekap pengaduan, tetapi isinya belum diperiksa). | : Beranda arsip berisi data biner. Isian diambil dari halaman about, FAQ, RIPLAY (2025), dan kebijakan privasi. Biaya perusahaan dan jumlah karyawan tidak ditemukan. Komisaris Utama Milko Hutabarat tercantum di halaman about namun tidak dimasukkan karena isian tidak memuat jabatannya di kutipan. | 1: Plafon bertentangan: beranda menulis limit hingga 200 juta, sedangkan FAQ menulis Rp 600.000 hingga Rp 5.000.000. Isi memakai FAQ dan perbedaan ini perlu dicek. Tenor belum dipastikan dari kutipan (simulasi beranda menampilkan 1 sampai 17 bulan). Halaman tim juga memuat Komisaris Utama, tetapi tidak dikutip. Wilayah dan biaya perusahaan tidak ditemukan. | 14_5: Modal disetor 15.000 saham x Rp1.000.000 (LK 2025) dan pemegang saham (arsip situs) tidak diisikan karena tidak diminta pada daftar. | 18_3: Laporan keuangan 2025 (PDF FS20250KUFI.pdf, sudah tersimpan) dipakai. Angka diambil dari baris berlabel di teks OCR; tahun 2024 tidak dikutip. Laba pada baris OCR tertulis 'LABA BERSIH TAI-IUN BERJALAN' (salah eja OCR, dikutip apa adanya). Akta pendirian tidak ditemukan di berkas yang ada. | 18_k: Koordinator putaran 18: laporan_keuangan dan laporan_keuangan_penekanan_auditor dari teks OCR luring PDF laporan keuangan audit 2025 (mentah/S012/S012__p2_lk_2025.pdf); lapisan teks PDF memisahkan angka dari labelnya, sedangkan OCR menyusun baris tabel sesuai posisi sehingga angka melekat pada labelnya. | 18b_3: P18b_3: berkas S012__p2_lk_2024.txt dipakai (teks bersih); S012__p2_lk_2024_ocr.txt adalah salinan OCR laporan yang sama. Tidak ada paragraf khusus pada laporan 2024 (istilah ketidakpastian material di berkas hanya bagian tanggung jawab auditor baku). | 18c_1: P18c_1: tidak ada akta pendirian | 18f_9: P18f_9: berkas laporan keuangan 2025 (teks non-OCR) dipakai; nama PT sama dengan daftar. Koordinator putaran 18f: kutipan ditambah kalimat Catatan 30 dan tanggal putusan KPPU, serta tanggal opini auditor tahun lalu yang disebut di isi (laporan_keuangan_opini_auditor_2025). | 1_pulih: R4_7: Tautan Laporan keuangan/tahunan di situs hanya judul, tanpa teks isi; r3_lk_1 adalah laporan jumlah pengaduan 2023-2025. Nilai TKB di arsip about_index_html kosong (\"TKB90 =\"). | R5_1: Berkas lk2 hanya publikasi penanganan pengaduan 2023-2025; bukan laporan keuangan."
   },
   {
    "kode": "S013",
@@ -7767,6 +7795,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S019/S019__r3_dok_lk_1_ocr__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2023": {
+     "isi": "Opini wajar dengan pengecualian (kecuali untuk dampak hal yang dijelaskan dalam paragraf basis untuk opini wajar dengan pengecualian) atas laporan keuangan PT Indosaku Digital Teknologi tanggal 31 Desember 2023 dan untuk tahun yang berakhir pada tanggal tersebut. Dokumen ini memakai nama lama PT Sens Teknologi Indonesia. Basis pengecualian (catatan penjelasan 2.1): Perseroan belum menerapkan Standar Akuntansi Keuangan 24 tentang Imbalan Kerja (ejaan OCR \"Akuntasi\" dan \"Imbalan Keria\"). Paragraf Hal Lain: laporan keuangan 2022 diaudit auditor independen lain dengan opini wajar tanpa pengecualian, Nomor 00167/2.0979/AU.1/09/1682-1/1/XII/2023 tanggal 29 Desember 2023. Laporan No. 00134/2.1455/AU.1/09/1577-1/1/1V/2024 (tertulis seperti teks OCR), KAP IRFAN WALUYO & REKAN (akuntan publik Irfan Alim Waluyo H, AP: 1577), Depok, 26 April 2024.",
+     "kutipan": "Opini wajar dengan pengecualian ... Kami telah mengaudit laporan keuangan PT Sens Teknologi ... Indonesia, yang terdiri dari laporan posisi keuangan tanggal 31 ... Menurut opini kami, kecuali untuk dampak hal yang dijelaskan ... Nomor / Number : 00134/2.1455/AU.1/09/1577-1/1/1V/2024 ... IRFAN WALUYO & REKAN ... Irfan Alim Waluyo H, SE., CPA., CPI AP: 1577 ... Depok, 26 April 2024 / Depok, April 26, 2024 ... dengan opini wajar ... tanpa pengecualian atas laporan keuangan tersebut ... Sebagaimana telah dijelaskan pada catatan penjelasan 2.1 ... Perseroan belum menerapkan Standar ... Akuntasi Keuangan 24 tentang \"Imbalan Keria\". ... independen lain dengan Nomor 00167/2.0979/AU.1/09/1682- ... 1/1/XII/2023 tanggal 29 Desember 2023, dengan opini wajar",
+     "url": "https://web.archive.org/web/20241127014743/https://www.indosaku.id/assets/laporan%20keuangan/Laporan%20Keuangan%20PT.%20Sens%20Teknologi%20Indonesia%202023.pdf",
+     "berkas": "sumber_halaman/S019__r3_dok_lk_3_ocr.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S019__r3_dok_lk_3_ocr.txt",
+     "sha256_txt": "cffb304e42b43625c629d0dfd05cf83484908a9d0caea4fb72af5cca3bb5384e",
+     "bukti_pdf": "bukti_pdf/S019/S019__r3_dok_lk_3_ocr__asli.pdf",
+     "bukti_pdf_asli": "bukti_pdf/S019/S019__r3_dok_lk_3_ocr__asli.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S019/S019__r3_dok_lk_3_ocr__teks.pdf"
+    },
     "biaya": {
      "isi": "Beban usaha 2025 vs 2024: beban pemasaran Rp18.089.307.097 (2025) dan Rp35.441.026.034 (2024); beban administrasi dan umum Rp14.189.176.438 (2025) dan Rp23.842.266.702 (2024).",
      "kutipan": "Beban pemasaran...(18.089.307.097)...(35.441.026.034)...(14.189.176.438)...(23.842.266.702)",
@@ -7979,7 +8021,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "10_6: QA koordinator 26 Des 2026: halaman resmi S019__live_03.txt (https://indosaku.id/Tentang%20Kami.html) menulis 'Pada tahun 2024, PT Sens Teknologi Indonesia berubah nama menjadi PT Indosaku Digital Teknologi', dan laporan keuangan 2023 atas nama PT Sens Teknologi Indonesia diunggah di indosaku.id. Jadi akta dan pemegang saham di LK itu milik entitas yang sama dan dikutip. Keanggotaan asosiasi tetap kosong: 'Asosiasi Fintech Pendanaan Bersama Indonesia' di LK 2023 hanya muncul sebagai pihak piutang, bukan pernyataan keanggotaan. | 9_4: Nama PT berubah dari PT Sens Teknologi Indonesia (2024) menjadi PT Indosaku Digital Teknologi (S019__live_03.txt). Tab Chrome bersama macet. | 4_1: Nama PT Indosaku Digital Teknologi dipakai dari LK 2024 (OCR). Akta dan LK milik PT Sens Teknologi Indonesia (nama lama) ditolak sesuai aturan nama PT berbeda. Nama Komisaris pada LK tidak terbaca dari OCR. | 3_2: Isian lain pada entitas ini sudah ada di daftar dan tidak dikerjakan ulang. Laporan keuangan 2025 dibaca dari PDF (kolom 31 Desember 2025 berada di posisi pertama). Modal ditempatkan dan disetor 10 miliar dari laporan keuangan, bukan syarat aturan. Pemegang saham tidak terbaca di berkas. | : Nama direktori PT Indosaku Digital Teknologi; sumber memakai nama PT Sens Teknologi Indonesia yang tercatat sebagai nama lain di Direktori. Tenor produk cash loan pada RIPLAY (arsip 2024) adalah 120 hari, berbeda dengan produk Pinjaman UMKM (61-360 hari); keduanya dicatat sesuai sumbernya. Biaya perusahaan tidak ditemukan. | 18b_10: P18b_10: S019 berkas r3_dok_lk_2 dan r3_dok_lk_3 memuat laporan PT Sens Teknologi Indonesia 2023, bukan PT Indosaku Digital Teknologi, jadi tidak difakta. Berkas 1 memuat nomor laporan yang rusak OCR (dicatat apa adanya). Hal audit utama (asumsi kelangsungan usaha) tidak diringkas karena teksnya rusak OCR."
+   "catatan": "10_6: QA koordinator 26 Des 2026: halaman resmi S019__live_03.txt (https://indosaku.id/Tentang%20Kami.html) menulis 'Pada tahun 2024, PT Sens Teknologi Indonesia berubah nama menjadi PT Indosaku Digital Teknologi', dan laporan keuangan 2023 atas nama PT Sens Teknologi Indonesia diunggah di indosaku.id. Jadi akta dan pemegang saham di LK itu milik entitas yang sama dan dikutip. Keanggotaan asosiasi tetap kosong: 'Asosiasi Fintech Pendanaan Bersama Indonesia' di LK 2023 hanya muncul sebagai pihak piutang, bukan pernyataan keanggotaan. | 9_4: Nama PT berubah dari PT Sens Teknologi Indonesia (2024) menjadi PT Indosaku Digital Teknologi (S019__live_03.txt). Tab Chrome bersama macet. | 4_1: Nama PT Indosaku Digital Teknologi dipakai dari LK 2024 (OCR). Akta dan LK milik PT Sens Teknologi Indonesia (nama lama) ditolak sesuai aturan nama PT berbeda. Nama Komisaris pada LK tidak terbaca dari OCR. | 3_2: Isian lain pada entitas ini sudah ada di daftar dan tidak dikerjakan ulang. Laporan keuangan 2025 dibaca dari PDF (kolom 31 Desember 2025 berada di posisi pertama). Modal ditempatkan dan disetor 10 miliar dari laporan keuangan, bukan syarat aturan. Pemegang saham tidak terbaca di berkas. | : Nama direktori PT Indosaku Digital Teknologi; sumber memakai nama PT Sens Teknologi Indonesia yang tercatat sebagai nama lain di Direktori. Tenor produk cash loan pada RIPLAY (arsip 2024) adalah 120 hari, berbeda dengan produk Pinjaman UMKM (61-360 hari); keduanya dicatat sesuai sumbernya. Biaya perusahaan tidak ditemukan. | 18b_10: P18b_10: S019 berkas r3_dok_lk_2 dan r3_dok_lk_3 memuat laporan PT Sens Teknologi Indonesia 2023, bukan PT Indosaku Digital Teknologi, jadi tidak difakta. Berkas 1 memuat nomor laporan yang rusak OCR (dicatat apa adanya). Hal audit utama (asumsi kelangsungan usaha) tidak diringkas karena teksnya rusak OCR. | 18f_9: P18f_9: dokumen memakai nama lama PT Sens Teknologi Indonesia (varian_nama di benih_sp/paket_induk/semua_170.csv), sesuai koreksi koordinator. Neraca dan laba rugi pada OCR tidak berpasangan baris, jadi angka tidak diisi. Koordinator putaran 18f: kutipan ditambah paragraf basis pengecualian, nomor dan tanggal laporan auditor lain (Hal Lain), dan nomor AP; nomor laporan di isi dikembalikan ke ejaan OCR (\"1V\") (laporan_keuangan_opini_auditor_2023)."
   },
   {
    "kode": "S020",
@@ -12231,6 +12273,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S029/S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43_ocr__teks.pdf"
     },
+    "laporan_keuangan_2022": {
+     "isi": "Laporan keuangan tahun buku 31 Desember 2022 (Rupiah): jumlah aset 3.060.831.313; jumlah liabilitas 1.921.315.613; jumlah ekuitas 1.139.515.700 (aset = liabilitas + ekuitas); pendapatan bersih 2.298.512.537; rugi bersih tahun berjalan (2.107.860.266).",
+     "kutipan": "JUMLAH ASET 3.060.831.313 3.360.560.034 TOTAL ASSETS ... JUMLAH LIABILITAS 1.921.315.613 115.341.364 TOTAL LIABILITIES ... JUMLAH EKUITAS 1.139.515.700 3.245.218.669 ... PENDAPATAN BERSIH 2,15 2.298.512.537 568.707.727 ... RUGI BERSIH TAHUN BERJALAN (2.107.860.266) (1.112.445.712)",
+     "url": "https://web.archive.org/web/20240706114255/https://samir.co.id/assets/surat/Laporan_Audit_Samir_2022_lengkap.pdf",
+     "berkas": "sumber_halaman/S029__p2_wb_20230606_lk_2022.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S029__p2_wb_20230606_lk_2022.txt",
+     "sha256_txt": "62073c3e751ea9b6ec2cb04a4552304bed0e86564810119da1bb96bc8ee66d01",
+     "bukti_pdf": "mentah/S029/S029__p2_wb_20230606_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/S029/S029__p2_wb_20230606_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S029/S029__p2_wb_20230606_lk_2022__teks.pdf"
+    },
     "alamat_kantor": {
      "isi": "Kantor Pusat: Mayapada Tower 1 Lt.20 Jl. Jend. Sudirman Kav. 28, Karet Kuningan, Setiabudi, Jakarta Selatan 12920; kantor operasional di Jakarta (Jl. Kemang Timur Raya No. 15) dan Yogyakarta (Banguntapan, Bantul).",
      "kutipan": "Mayapada Tower 1 Lt.20 Jl. Jend. Sudirman Kav. 28. Kelurahan Karet Kuningan, kecamatan Setiabudi, Kota Jakarta Selatan Provinsi DKI Jakarta 12920...Jl. Raya Berbah No.RT 26, Karang Bendo, Banguntapan",
@@ -12387,7 +12443,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "11_K: Koordinator 26 Des 2026: PDF LK audit 2022 sebelumnya terpotong 1 MiB; dipulihkan utuh dari tangkapan Wayback 6 Juli 2024. | 9_1: Entitas dengan dokumen S&K menyebut PT Sejahtera Sama Kita (merek Samir); nama itu tidak dipakai karena daftar memakai PT Sahabat Mikro Fintek dan belum ada bukti tautan di berkas. | 8_3: Sumber utama: laporan keuangan 2020 dari salinan Wayback (berkas *_43.txt, teks OCR dengan tata letak tabel rusak). Nama pemegang saham hanya dikutip dari catatan Akta 06-01-2020; tidak ada persentase per pemegang yang terbaca pasti. | 4_11: Syarat dan ketentuan (S029__awal_syaratketentuan.txt) memakai nama 'PT Sejahtera Sama Kita' yang dikenal dengan merek 'Samir'. Itu nama PT lain (menurut daftar Tempo, PT Sejahtera Sama Kita adalah SamaKita), sehingga kalimat itu tidak dikutip. Laporan audit 2025 memakai nama PT Sahabat Mikro Fintek dan dipakai untuk direksi. Putaran 2: unduhan lk_2020 gagal (kosong); lk_2022 dan lk_2023 hanya sampul dan daftar isi, tanpa angka atau pengurus. Tentang Kami 2020 dipakai untuk tkb90. | 3_1: Laporan keuangan 2024 dipilih sebagai versi yang lebih kuat dari 2023 (S029__live_pdf_01.txt, total aset 28.565). Label 'Tersertifikasi dengan' di beranda tidak menyebut nama sertifikasi, jadi tidak dikutip. | 2_2: Penugasan menyebut berkas S029__r3_dok_lk_2.txt dan S029__r3_dok_lk_3.txt yang tidak ada di disk; isian pemegang saham, modal disetor, tahun berdiri (akta 2019), dan rencana_sdm (10 karyawan tetap 2022) dari berkas itu tidak bisa diverifikasi dan tidak dipakai. Isian kinerja_penyaluran diperbarui dari beranda (Rp9.024.940.900.778), bukan angka lama Rp8.849.173.179.907. Laporan keuangan diambil dari PDF 2024; PDF 2025 berupa gambar tanpa teks. Pendapatan 2023 dari PDF 2023 tidak dimasukkan. | : Halaman depan arsip berupa data biner rusak. Syarat dan ketentuan serta kebijakan privasi di samir.co.id menyebut PT Sejahtera Sama Kita (merek Samir), bukan PT Sahabat Mikro Fintek, sehingga tidak dipakai (ketentuan pengecekan nama PT). Isian hanya dari FAQ samir.co.id yang menyebut Sahabat Mikro. | 18b_7: P18b_7: satu berkas laporan auditor (LK per 31 Desember 2020). Nomor laporan terbaca rusak OCR (t09, 1V) dan ditulis apa adanya. Isian laporan_keuangan_opini_auditor_2020 sebelumnya belum ada. | 18d_1: PDF terpotong mentah/S029/S029__p2_wb_20240618_lk_2023.pdf (Wayback 1 MiB). Salinan utuh sudah ada: dokumen_resmi/S029/live_01_Laporan_Audit_Samir_2023_lengkap.pdf (128.626 byte, teks di sumber_halaman/S029__p2_lk_2023_pdf_live.txt). Tidak diunduh ulang. Tidak ada isian yang diminta untuk entitas ini (isian_belum_ada kosong). | 1_pulih: R4_6: Berkas awal_syaratketentuan (arsip 2020) menyebut PT Sejahtera Sama Kita; tidak dipakai. Laporan keuangan 2025 berupa gambar tanpa teks. Kolektibilitas di beranda (Lancar 63.70% dst.) bukan TKB90. Angka dalam LK tahun 2022 diambil dari baris berdekatan (PDF per-token). tkb90 hanya muncul sebagai 'TKB90 : 0 %' (11 karakter) di arsip lama, terlalu pendek untuk kutipan."
+   "catatan": "11_K: Koordinator 26 Des 2026: PDF LK audit 2022 sebelumnya terpotong 1 MiB; dipulihkan utuh dari tangkapan Wayback 6 Juli 2024. | 9_1: Entitas dengan dokumen S&K menyebut PT Sejahtera Sama Kita (merek Samir); nama itu tidak dipakai karena daftar memakai PT Sahabat Mikro Fintek dan belum ada bukti tautan di berkas. | 8_3: Sumber utama: laporan keuangan 2020 dari salinan Wayback (berkas *_43.txt, teks OCR dengan tata letak tabel rusak). Nama pemegang saham hanya dikutip dari catatan Akta 06-01-2020; tidak ada persentase per pemegang yang terbaca pasti. | 4_11: Syarat dan ketentuan (S029__awal_syaratketentuan.txt) memakai nama 'PT Sejahtera Sama Kita' yang dikenal dengan merek 'Samir'. Itu nama PT lain (menurut daftar Tempo, PT Sejahtera Sama Kita adalah SamaKita), sehingga kalimat itu tidak dikutip. Laporan audit 2025 memakai nama PT Sahabat Mikro Fintek dan dipakai untuk direksi. Putaran 2: unduhan lk_2020 gagal (kosong); lk_2022 dan lk_2023 hanya sampul dan daftar isi, tanpa angka atau pengurus. Tentang Kami 2020 dipakai untuk tkb90. | 3_1: Laporan keuangan 2024 dipilih sebagai versi yang lebih kuat dari 2023 (S029__live_pdf_01.txt, total aset 28.565). Label 'Tersertifikasi dengan' di beranda tidak menyebut nama sertifikasi, jadi tidak dikutip. | 2_2: Penugasan menyebut berkas S029__r3_dok_lk_2.txt dan S029__r3_dok_lk_3.txt yang tidak ada di disk; isian pemegang saham, modal disetor, tahun berdiri (akta 2019), dan rencana_sdm (10 karyawan tetap 2022) dari berkas itu tidak bisa diverifikasi dan tidak dipakai. Isian kinerja_penyaluran diperbarui dari beranda (Rp9.024.940.900.778), bukan angka lama Rp8.849.173.179.907. Laporan keuangan diambil dari PDF 2024; PDF 2025 berupa gambar tanpa teks. Pendapatan 2023 dari PDF 2023 tidak dimasukkan. | : Halaman depan arsip berupa data biner rusak. Syarat dan ketentuan serta kebijakan privasi di samir.co.id menyebut PT Sejahtera Sama Kita (merek Samir), bukan PT Sahabat Mikro Fintek, sehingga tidak dipakai (ketentuan pengecekan nama PT). Isian hanya dari FAQ samir.co.id yang menyebut Sahabat Mikro. | 18b_7: P18b_7: satu berkas laporan auditor (LK per 31 Desember 2020). Nomor laporan terbaca rusak OCR (t09, 1V) dan ditulis apa adanya. Isian laporan_keuangan_opini_auditor_2020 sebelumnya belum ada. | 18d_1: PDF terpotong mentah/S029/S029__p2_wb_20240618_lk_2023.pdf (Wayback 1 MiB). Salinan utuh sudah ada: dokumen_resmi/S029/live_01_Laporan_Audit_Samir_2023_lengkap.pdf (128.626 byte, teks di sumber_halaman/S029__p2_lk_2023_pdf_live.txt). Tidak diunduh ulang. Tidak ada isian yang diminta untuk entitas ini (isian_belum_ada kosong). | 18f_10: P18f_10: isian laporan_keuangan_2022 diisi; laporan_keuangan_opini_auditor_2022 kosong karena teks berkas tidak memuat opini. Nama PT pada dokumen cocok. Koordinator putaran 18f: pasangan label-angka dicek koordinator lewat koordinat kata di PDF asli (tugas/skrip_agen/P18/cek_baris_pdf.py): setiap angka berada sebaris dengan labelnya dan pada kolom tahun buku yang benar, walau lapisan teks memisahkan label dari angka (laporan_keuangan_2022). | 1_pulih: R4_6: Berkas awal_syaratketentuan (arsip 2020) menyebut PT Sejahtera Sama Kita; tidak dipakai. Laporan keuangan 2025 berupa gambar tanpa teks. Kolektibilitas di beranda (Lancar 63.70% dst.) bukan TKB90. Angka dalam LK tahun 2022 diambil dari baris berdekatan (PDF per-token). tkb90 hanya muncul sebagai 'TKB90 : 0 %' (11 karakter) di arsip lama, terlalu pendek untuk kutipan."
   },
   {
    "kode": "S030",
@@ -13432,6 +13488,62 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S032/S032__p2_syarat_ketentuan_danain.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S032/S032__p2_syarat_ketentuan_danain__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2025": {
+     "isi": "Laporan auditor independen No. 00321/2.1133/AU.1/10/1778-5/1/11/2026 (nomor sesuai teks OCR; angka bulan kemungkinan \"II\") dari KAP Paul Hadiwinata, Hidajat, Arsono, Retno, Palilingan & Rekan (anggota PKF Global; akuntan publik Marlina, CPA, izin AP.1778), bertanggal 27 Februari 2026, atas laporan keuangan PT Mulia Inovasi Digital per 31 Desember 2025: opini wajar dalam semua hal yang material. Ada paragraf \"Ketidakpastian Material yang Terkait dengan Kelangsungan Usaha\": merujuk Catatan 16, rugi tahun berjalan Rp3.394.205.532 dan akumulasi rugi Rp22.071.111.561 per 31 Desember 2025 mengindikasikan ketidakpastian material yang dapat menimbulkan keraguan signifikan atas kelangsungan usaha; opini tidak dimodifikasi untuk hal tersebut.",
+     "kutipan": "Laporan Auditor Independen Independent Auditor's Report Laporan No.: 00321/2.1133/AU.1/10/1778- ... PT Mulia Inovasi Digital PT Mulia Inovasi Digital Opini Opinion ... Menurut opini kami, laporan keuangan terlampir ... menyajikan secara wajar, dalam semua hal yang ... material, posisi keuangan Perusahaan tanggal ... Ketidakpastian Material yang Terkait dengan ... Sebagaimana yang diungkapkan dalam Catatan 16 ... rugi masing-masing sebesar Rp3.394.205.532 ... dan Rp22.071.111.561 pada tanggal ... kami tidak dimodifikasi sehubungan dengan hal ... Paul Hadiwinata, Hidajat, Arsono, Retno, Palilingan & Rekan ... Marlina, CPA ... Izin Akuntan Publik/License of Public Accountant No. AP.1778 ... 27 Februari/February 2026",
+     "url": "https://nos.jkt-1.neo.id/webdanain/tentangkami/LK_Audited_2020-Mulia_Inovasi_Digital.pdf",
+     "berkas": "sumber_halaman/S032__p2_lk_2020_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S032__p2_lk_2020_ocr.txt",
+     "sha256_txt": "1275d08cbd2953d81193564243e024a31f353aa8184322c4a2f647937e33ddfd",
+     "bukti_pdf": "mentah/S032/S032__p2_lk_2020.pdf",
+     "bukti_pdf_asli": "mentah/S032/S032__p2_lk_2020.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S032/S032__p2_lk_2020_ocr__teks.pdf"
+    },
+    "laporan_keuangan_2025": {
+     "isi": "Laporan keuangan auditan PT Mulia Inovasi Digital per 31 Desember 2025 dan 2024 (berkas bernama \"LK_Audited_2020-Mulia_Inovasi_Digital.pdf\" di situs resmi, tetapi isinya LK 2025; angka dari OCR halaman 9-10): jumlah aset Rp13.382.367.483 (2024: Rp12.328.465.897), termasuk kas dan setara kas Rp10.464.173.556 (2024: Rp7.948.019.710); jumlah liabilitas Rp387.020.295 (2024: Rp912.129.287); jumlah ekuitas Rp12.995.347.188 (2024: Rp11.416.336.610); modal ditempatkan dan disetor penuh 35.000 saham bernilai nominal Rp1 juta per saham (OCR \"RPI .000.000\"), yaitu Rp35 miliar (OCR \"35.000.ooo.ooo\"; 2024: 22.500 saham); akumulasi rugi (Rp22.071.111.561) (2024: (Rp18.676.906.029)); pendapatan Rp12.078.287 (2024: Rp1.235.089.513); beban usaha (Rp3.766.497.813) (2024: (Rp5.287.725.083)); rugi tahun berjalan (Rp3.394.205.532) (2024: (Rp3.897.419.165)).",
+     "kutipan": "PT MULIA INOVASI DIGITAL PT MULIA INOVASI DIGITAL LAPORAN POSISI KEUANGAN STATEMENTS OF FINANCIAL POSITION 31 DESEMBER 2025 DAN 2024 31 DECEMBER 2025 AND 2024 ... Kas dan setara kas 4 10.464.173.556 7.948.019.710 Cash and cash equivalents ... JUMLAH ASET 13.382.367.483 12.328.465.897 TOTAL ASSETS ... JUMLAH LIABILITAS 387.020.295 912.129.287 TOTAL LIABILITIES ... disetor penuh 35.000 saham 35,000 shares ... RPI .000.000 per saham ... penuh 22.500 saham) 10 35.000.ooo.ooo 22.500.ooo.ooo ... Akumulasi rugi (22.071.111.561) (18.676.906.029) Accumulated losses ... JUMLAH EKUITAS 12.995.347.188 11.416.336.610 TOTAL EQUITY ... Pendapatan 11 12.078.287 1.235.089.513 Revenues ... Beban usaha 12 (3.766.497.813) (5.287.725.083) Operating expenses ... Rugi tahun berjalan (3.394.205.532) (3.897.419.165) Loss for the year",
+     "url": "https://nos.jkt-1.neo.id/webdanain/tentangkami/LK_Audited_2020-Mulia_Inovasi_Digital.pdf",
+     "berkas": "sumber_halaman/S032__p2_lk_2020_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S032__p2_lk_2020_ocr.txt",
+     "sha256_txt": "1275d08cbd2953d81193564243e024a31f353aa8184322c4a2f647937e33ddfd",
+     "bukti_pdf": "mentah/S032/S032__p2_lk_2020.pdf",
+     "bukti_pdf_asli": "mentah/S032/S032__p2_lk_2020.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S032/S032__p2_lk_2020_ocr__teks.pdf"
+    },
+    "akta_pendirian": {
+     "isi": "Akta pendirian PT Mulia Inovasi Digital: Akta Notaris No. 17 oleh Dra. Rr. Hariyanti Poerbiantari, Mkn, tanggal 6 Oktober 2017. Pengesahan Menteri Hukum dan Hak Asasi Manusia: SK No. AHU-0045658.AH.01.01.TAHUN 2017 tanggal 13 Oktober 2017. Sumber: laporan keuangan 31 Desember 2025 dan 2024, catatan 1a.",
+     "kutipan": "didirikan berdasarkan Akta ... Notaris No. 17 Oleh Dra. Rr. Hariyanti ... Poerbiantari, Mkn, tanggal ... 6 Oktober 2017. Akta pendirian tersebut ... telah mendapat pengesahan dari Menteri ... No. AHU-0045658.AH.01.01.TAHUN 2017 ... tanggal 13 Oktober 2017",
+     "url": "https://nos.jkt-1.neo.id/webdanain/tentangkami/LK_Audited_2020-Mulia_Inovasi_Digital.pdf",
+     "berkas": "sumber_halaman/S032__p2_lk_2020_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S032__p2_lk_2020_ocr.txt",
+     "sha256_txt": "1275d08cbd2953d81193564243e024a31f353aa8184322c4a2f647937e33ddfd",
+     "bukti_pdf": "mentah/S032/S032__p2_lk_2020.pdf",
+     "bukti_pdf_asli": "mentah/S032/S032__p2_lk_2020.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S032/S032__p2_lk_2020_ocr__teks.pdf"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal ditempatkan dan disetor penuh 35.000 saham per 31 Desember 2025 (nilai rupiah tertulis 35.000.ooo.ooo pada teks OCR, tidak dibetulkan).",
+     "kutipan": "disetor penuh 35.000 saham ... 10   35.000.ooo.ooo   22.500.ooo.ooo ... 31 DESEMBER 2025 DAN 2024",
+     "url": "https://nos.jkt-1.neo.id/webdanain/tentangkami/LK_Audited_2020-Mulia_Inovasi_Digital.pdf",
+     "berkas": "sumber_halaman/S032__p2_lk_2020_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S032__p2_lk_2020_ocr.txt",
+     "sha256_txt": "1275d08cbd2953d81193564243e024a31f353aa8184322c4a2f647937e33ddfd",
+     "bukti_pdf": "mentah/S032/S032__p2_lk_2020.pdf",
+     "bukti_pdf_asli": "mentah/S032/S032__p2_lk_2020.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S032/S032__p2_lk_2020_ocr__teks.pdf"
+    },
     "wilayah": {
      "isi": "Mitra gadai Danain tersebar di 7 provinsi di seluruh Indonesia.",
      "kutipan": "Mitra-mitra gadai terpercaya Danain tersebar di 7 provinsi di seluruh Indonesia untuk membantu kebutuhan pinjaman Anda",
@@ -13654,7 +13766,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "9_2: Tidak ada isian baru yang lolos kutipan dari berkas yang ada. | 4_6: Profil pemegang saham memuat Sutanto Adi Lunarso, Alif Ajus Priyono, Pranajaya; pemetaan jabatan tidak jelas dari teks, hanya Budiardjo yang dikutip. | 3_4: RIPLAY tidak tersedia: https://www.danain.co.id/riplay mengembalikan 404 (S032__p2_live_riplay.txt), sehingga biaya dan tenor resmi dari RIPLAY tidak bisa dikutip. Isian biaya memakai pernyataan umum situs. Hasil pencarian untuk laporan keuangan menampilkan muliabogaraya.com dan muliaindustrindo.com, yaitu perusahaan lain, sehingga tidak dipakai. | 2_10: Riplay (danain.co.id/riplay) dan laporan keuangan (danain.co.id/laporan-keuangan) mengembalikan halaman 404 saat diakses 19 Des 2026, sehingga biaya dan pendapatan dibiarkan kosong. Dokumen fakta lama (asuransi_agunan, tenor 120 hari, plafon) berasal dari arsip 2019 dan 2020 yang tidak ada lagi di disk dan tidak dicocokkan ulang. Tanggal izin OJK diambil dari berkas dataset (S-280/NB.213/2018), bukan dari halaman live. | : Sumber berasal dari arsip 2019 (danain.co.id). Halaman pendanaan hanya berisi daftar nomor sertifikat dan nominal, tidak dipakai. Halaman depan arsip berupa data biner rusak. | 1: Beranda sumber hanya bertuliskan Website Danain. Isi diambil dari halaman FAQ, kontak, dan tim. Tidak ada angka karyawan, pendapatan, plafon, atau wilayah. Sumber jelas milik Danain (domain danain.co.id). | 14_4: Situs laporan keuangan 404; tidak ada dokumen untuk diunduh lagi. | 15_2: Isian pendapatan dikutip dari bagian bunga dan biaya platform pada syarat dan ketentuan resmi, yang disebut sebagai indikasi. Laporan keuangan di situs resmi tidak tersedia (404). | 18_8: Tidak ada PDF baru yang layak diunduh. Dua PDF arsip Wayback yang tersedia (kebijakan privasi, syarat dan ketentuan) tidak memuat isian yang diminta dan tidak diunduh. | 18d_2: Tidak ada PDF terpotong atau unduhan baru; tidak ada sumber dokumen resmi baru. | 1_pulih: R4_7: Imbal hasil pendana 8-9% p.a bukan pendapatan perusahaan. Tidak ada laporan keuangan di berkas. Arsip r3 berasal dari 2019-2020. | R4_9: Laporan Keuangan hanya berupa menu tautan, teks laporan tidak ada di berkas. Angka yang kutipannya <15 karakter atau berada di baris terpisah dari labelnya (tidak dimasukkan sebagai isian): TKB90 100% (live_01, 7 Des 2026); total penyaluran pendanaan Rp 2.13 T per 6 Des 2026; pemberi dana sejak awal berdiri 3765; penerima dana sejak awal berdiri 131633; pendanaan tertinggi Rp 720 jt, terendah Rp 500 rb; imbal hasil pendanaan 8-9% p.a (kutipan 'potensi imbal hasil yang menjanjikan antara 8-9% p.a' ada di live_01). Arsip 2020: tenor 120 hari, imbal hasil min 8% p.a, sejak beroperasi 2018 (baris berulang, tidak unik). Tanda terdaftar OJK S-280/NB.213/2018 tgl 20 April 2018; izin KEP-84DD.05/2021 tgl 24 Agustus 2021 (live_01). | R3_1: Arsip beranda 2020 (S032__r3_hal_1.txt) dipakai untuk tenor dan data; sebagian sumber lama (2017-2019). Plafon pinjaman tidak ditemukan di sumber."
+   "catatan": "9_2: Tidak ada isian baru yang lolos kutipan dari berkas yang ada. | 4_6: Profil pemegang saham memuat Sutanto Adi Lunarso, Alif Ajus Priyono, Pranajaya; pemetaan jabatan tidak jelas dari teks, hanya Budiardjo yang dikutip. | 3_4: RIPLAY tidak tersedia: https://www.danain.co.id/riplay mengembalikan 404 (S032__p2_live_riplay.txt), sehingga biaya dan tenor resmi dari RIPLAY tidak bisa dikutip. Isian biaya memakai pernyataan umum situs. Hasil pencarian untuk laporan keuangan menampilkan muliabogaraya.com dan muliaindustrindo.com, yaitu perusahaan lain, sehingga tidak dipakai. | 2_10: Riplay (danain.co.id/riplay) dan laporan keuangan (danain.co.id/laporan-keuangan) mengembalikan halaman 404 saat diakses 19 Des 2026, sehingga biaya dan pendapatan dibiarkan kosong. Dokumen fakta lama (asuransi_agunan, tenor 120 hari, plafon) berasal dari arsip 2019 dan 2020 yang tidak ada lagi di disk dan tidak dicocokkan ulang. Tanggal izin OJK diambil dari berkas dataset (S-280/NB.213/2018), bukan dari halaman live. | : Sumber berasal dari arsip 2019 (danain.co.id). Halaman pendanaan hanya berisi daftar nomor sertifikat dan nominal, tidak dipakai. Halaman depan arsip berupa data biner rusak. | 1: Beranda sumber hanya bertuliskan Website Danain. Isi diambil dari halaman FAQ, kontak, dan tim. Tidak ada angka karyawan, pendapatan, plafon, atau wilayah. Sumber jelas milik Danain (domain danain.co.id). | 14_4: Situs laporan keuangan 404; tidak ada dokumen untuk diunduh lagi. | 15_2: Isian pendapatan dikutip dari bagian bunga dan biaya platform pada syarat dan ketentuan resmi, yang disebut sebagai indikasi. Laporan keuangan di situs resmi tidak tersedia (404). | 18_8: Tidak ada PDF baru yang layak diunduh. Dua PDF arsip Wayback yang tersedia (kebijakan privasi, syarat dan ketentuan) tidak memuat isian yang diminta dan tidak diunduh. | 18b_k: Koordinator putaran 18e: PDF \"LK_Audited_2020-Mulia_Inovasi_Digital.pdf\" yang ditautkan di halaman Tentang Kami danain.co.id (penyimpanan nos.jkt-1.neo.id) ternyata berisi laporan keuangan 31 Desember 2025 dan 2024, bukan 2020; diunduh utuh (43 halaman pindaian, mentah/S032/S032__p2_lk_2020.pdf) dan di-OCR luring semua halaman (sumber_halaman/S032__p2_lk_2020_ocr.txt). Dicek: aset = liabilitas + ekuitas untuk 2025 dan 2024; rugi tahun berjalan cocok dengan penjumlahan baris laba rugi. Surat pernyataan direksi memuat alamat dan telepon pribadi, jadi bagian itu tidak dikutip. | 18d_2: Tidak ada PDF terpotong atau unduhan baru; tidak ada sumber dokumen resmi baru. | 18e_4: P18e_4: berkas diberi nama 2020 tetapi isinya laporan keuangan 31 Desember 2025 dan 2024. Isian tahun 2020 dibiarkan kosong. Akta perubahan (Akta No. 11, 25 Agustus 2025) tidak dipakai sebagai akta pendirian. Koordinator putaran 18e: kutipan ditambah baris lanjutan nama notaris (Poerbiantari) yang disebut di isi (akta_pendirian). | 1_pulih: R4_7: Imbal hasil pendana 8-9% p.a bukan pendapatan perusahaan. Tidak ada laporan keuangan di berkas. Arsip r3 berasal dari 2019-2020. | R4_9: Laporan Keuangan hanya berupa menu tautan, teks laporan tidak ada di berkas. Angka yang kutipannya <15 karakter atau berada di baris terpisah dari labelnya (tidak dimasukkan sebagai isian): TKB90 100% (live_01, 7 Des 2026); total penyaluran pendanaan Rp 2.13 T per 6 Des 2026; pemberi dana sejak awal berdiri 3765; penerima dana sejak awal berdiri 131633; pendanaan tertinggi Rp 720 jt, terendah Rp 500 rb; imbal hasil pendanaan 8-9% p.a (kutipan 'potensi imbal hasil yang menjanjikan antara 8-9% p.a' ada di live_01). Arsip 2020: tenor 120 hari, imbal hasil min 8% p.a, sejak beroperasi 2018 (baris berulang, tidak unik). Tanda terdaftar OJK S-280/NB.213/2018 tgl 20 April 2018; izin KEP-84DD.05/2021 tgl 24 Agustus 2021 (live_01). | R3_1: Arsip beranda 2020 (S032__r3_hal_1.txt) dipakai untuk tenor dan data; sebagian sumber lama (2017-2019). Plafon pinjaman tidak ditemukan di sumber."
   },
   {
    "kode": "S033",
@@ -16034,6 +16146,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S038/S038__p2_lk_2023_ocr_penuh__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2023": {
+     "isi": "Opini wajar (tanpa modifikasian) atas laporan keuangan PT Inovasi Terdepan Nusantara per 31 Desember 2023 dan untuk tahun yang berakhir pada tanggal tersebut. Nomor laporan auditor 00027/3.0268/AU.1/09/0394-1/1/lV/2024 (teks OCR, ejaan berkas dipertahankan), KAP Doli, Bambang, Sulistiyanto, Dadang & Ali, tanggal 19 April 2024. Paragraf Hal lain: laporan keuangan 31 Desember 2022 diaudit auditor lain dengan Nomor 00667/2.1051/AU.",
+     "kutipan": "Menurut opini kami, laporan keuangan terlampir ... menyajikan secara wajar dalam semua hal yang ... posisi keuangan PT Inovasi Terdepan ... Nusantara tanggal 31 Desember 2023 ... No : 00027/3.0268/AU.1/09/0394-1/1/lV/2024 ... Doli, Bambang, Sulistiyanto, Dadang & Ali ... Jakarta. 19 April 2024 ... lain yang menyatakan opini wajar dengan Nomor: ... 00667/2.1051/AU",
+     "url": "https://itn-static.360kredi.id/pdf/Pernyataan%20Keuangan%202023.pdf",
+     "berkas": "sumber_halaman/S038__p2_lk_2023_ocr_penuh.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S038__p2_lk_2023_ocr_penuh.txt",
+     "sha256_txt": "bbd201829229c42ef58e32fe35cce7e1a6241490e7adb9bcae8f768e15a76627",
+     "bukti_pdf": "mentah/S038/S038__p2_lk_2023.pdf",
+     "bukti_pdf_asli": "mentah/S038/S038__p2_lk_2023.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S038/S038__p2_lk_2023_ocr_penuh__teks.pdf"
+    },
     "segmen": {
      "isi": "Segmen: generasi muda yang produktif (misi perusahaan), pinjaman tanpa agunan lewat aplikasi.",
      "kutipan": "Menyediakan layanan keuangan yang mendukung produktivitas dan kesuksesan generasi muda",
@@ -16298,7 +16424,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "9_1: Pemegang saham utama (XINFEI DIGITAL PTE. LTD, 85%) sudah ada di isian. Laporan keuangan 2023 sudah ada di isian. | 4_9: Direksi dari halaman tentang kami (live_02, hak cipta 2026). Akta Pendirian No. 11 tanggal 25 Juli 2019 di halaman yang sama milik PT Solusi Perkasa Manajemen (pihak lain) dan ditolak. Laporan keuangan 2023 dipakai untuk isian laporan_keuangan. | 3_6: Laporan keuangan 2023 hasil cari.py (itn-static.360kredi.id) tersimpan sebagai S038__p2_lk_2023.txt. Opini auditor yang muncul di hasil pencarian tidak ada di teks yang tersimpan, sehingga tidak dikutip. Pemegang saham (XINFEI DIGITAL PTE. LTD 85%, PT Solusi Perkasa Manajemen 15%) sudah ada di isian_sudah_ada dan tidak dikerjakan ulang. Ada isian laporan_keuangan yang tidak diisi karena angka PDF tidak terbaca dengan pasti (lihat penelusuran). | 2_7: Halaman FAQ dan beranda menampilkan judul topik biaya tanpa isinya, jadi tidak ada kutipan yang bisa dipakai. Gateway privacy dari Wayback (S038__gateway_idn_app_server_agreement_privacy_ios.txt) tidak dipakai karena bukan halaman produk. | : Sumber utama adalah kebijakan privasi aplikasi iOS 360Kredi (arsip 2024). Halaman depan arsip hanya memuat slogan \"P2P Lending Cepat Cair Bunga Rendah dan Inklusif\" tanpa rincian. Upaya ambil halaman tambahan dari Wayback (360kredi.id) gagal atau tidak menghasilkan halaman yang bisa dipakai. | 14_4: Modal 2023 (10.000 saham x Rp1.000.000) ada di S038__p2_lk_2023.txt tetapi modal bukan isian_belum_ada untuk entitas ini, jadi tidak dikutip. | 15_2: Isian wilayah hanya dari syarat KTP pada toko aplikasi. Alamat kantor tidak dipakai sebagai wilayah layanan. | 18_3: Akta pendirian PT Inovasi Terdepan Nusantara tidak ditemukan. Akta yang tertulis di berkas adalah milik PT lain (PT Solusi Perkasa Manajemen). | 18_k: Koordinator putaran 18: laporan_keuangan_lengkap dari teks OCR luring semua halaman PDF Pernyataan Keuangan 2023 (mentah/S038/S038__p2_lk_2023.pdf); isian laporan_keuangan lama mencatat tabel tidak sejajar, OCR penuh menyusun angka sejajar dengan labelnya (kolom 2023 lalu 2022). Jumlah aset sama dengan jumlah liabilitas dan ekuitas pada kedua tahun. Tahun laporan auditor lain atas LK 2022 terbaca \"202.2\" pada teks Indonesia dan \"2023\" pada teks Inggris. | 18c_6: P18c_6: modal disetor diambil dari laporan keuangan 2023 milik PT itu sendiri; angka 10.000.000.000 tidak dipakai karena kutipan terlalu pendek. | 1_pulih: R4_4: Situs kredione.id adalah nama baru 360Kredi (PT Inovasi Terdepan Nusantara), cocok dengan entitas. Statistik halaman muka tampil 0/'Invalid Date' (tidak dipakai). Angka Lancar/DPK/KL/Macet tidak diberi label TKB90. Wilayah, pendapatan, biaya, modal disetor tidak ditemukan."
+   "catatan": "9_1: Pemegang saham utama (XINFEI DIGITAL PTE. LTD, 85%) sudah ada di isian. Laporan keuangan 2023 sudah ada di isian. | 4_9: Direksi dari halaman tentang kami (live_02, hak cipta 2026). Akta Pendirian No. 11 tanggal 25 Juli 2019 di halaman yang sama milik PT Solusi Perkasa Manajemen (pihak lain) dan ditolak. Laporan keuangan 2023 dipakai untuk isian laporan_keuangan. | 3_6: Laporan keuangan 2023 hasil cari.py (itn-static.360kredi.id) tersimpan sebagai S038__p2_lk_2023.txt. Opini auditor yang muncul di hasil pencarian tidak ada di teks yang tersimpan, sehingga tidak dikutip. Pemegang saham (XINFEI DIGITAL PTE. LTD 85%, PT Solusi Perkasa Manajemen 15%) sudah ada di isian_sudah_ada dan tidak dikerjakan ulang. Ada isian laporan_keuangan yang tidak diisi karena angka PDF tidak terbaca dengan pasti (lihat penelusuran). | 2_7: Halaman FAQ dan beranda menampilkan judul topik biaya tanpa isinya, jadi tidak ada kutipan yang bisa dipakai. Gateway privacy dari Wayback (S038__gateway_idn_app_server_agreement_privacy_ios.txt) tidak dipakai karena bukan halaman produk. | : Sumber utama adalah kebijakan privasi aplikasi iOS 360Kredi (arsip 2024). Halaman depan arsip hanya memuat slogan \"P2P Lending Cepat Cair Bunga Rendah dan Inklusif\" tanpa rincian. Upaya ambil halaman tambahan dari Wayback (360kredi.id) gagal atau tidak menghasilkan halaman yang bisa dipakai. | 14_4: Modal 2023 (10.000 saham x Rp1.000.000) ada di S038__p2_lk_2023.txt tetapi modal bukan isian_belum_ada untuk entitas ini, jadi tidak dikutip. | 15_2: Isian wilayah hanya dari syarat KTP pada toko aplikasi. Alamat kantor tidak dipakai sebagai wilayah layanan. | 18_3: Akta pendirian PT Inovasi Terdepan Nusantara tidak ditemukan. Akta yang tertulis di berkas adalah milik PT lain (PT Solusi Perkasa Manajemen). | 18_k: Koordinator putaran 18: laporan_keuangan_lengkap dari teks OCR luring semua halaman PDF Pernyataan Keuangan 2023 (mentah/S038/S038__p2_lk_2023.pdf); isian laporan_keuangan lama mencatat tabel tidak sejajar, OCR penuh menyusun angka sejajar dengan labelnya (kolom 2023 lalu 2022). Jumlah aset sama dengan jumlah liabilitas dan ekuitas pada kedua tahun. Tahun laporan auditor lain atas LK 2022 terbaca \"202.2\" pada teks Indonesia dan \"2023\" pada teks Inggris. | 18c_6: P18c_6: modal disetor diambil dari laporan keuangan 2023 milik PT itu sendiri; angka 10.000.000.000 tidak dipakai karena kutipan terlalu pendek. | 18f_4: P18f_4: S038 LK 2023 (OCR penuh, semua halaman). Nama PT di laporan auditor sama dengan nama_pt (PT INOVASI TERDEPAN NUSANTARA). Nomor laporan memakai ejaan OCR 'lV' seperti di berkas. Nama KAP dari kop laporan auditor; nomor AP tidak dipakai karena teks OCR rusak. | 1_pulih: R4_4: Situs kredione.id adalah nama baru 360Kredi (PT Inovasi Terdepan Nusantara), cocok dengan entitas. Statistik halaman muka tampil 0/'Invalid Date' (tidak dipakai). Angka Lancar/DPK/KL/Macet tidak diberi label TKB90. Wilayah, pendapatan, biaya, modal disetor tidak ditemukan."
   },
   {
    "kode": "S039",
@@ -18159,6 +18285,34 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S043/S043__p2_syarat_ketentuan.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S043/S043__p2_syarat_ketentuan__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2024": {
+     "isi": "Opini wajar (tanpa modifikasian) atas laporan keuangan PT Aman Cermat Cepat per 31 Desember 2024, menurut Opini Audit 2024 pada ringkasan yang diterbitkan PT (halaman Tentang Kami). Nomor laporan auditor, tanggal, dan nama KAP tidak tertulis pada ringkasan ini.",
+     "kutipan": "Opini Audit 2024 ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "berkas": "sumber_halaman/S043__p2_tentang_kami_laporan_keuangan_2024.txt",
+     "asal": "halaman diakses langsung (2026-12-23 (html (tab Chrome agen KOORD_) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S043__p2_tentang_kami_laporan_keuangan_2024.txt",
+     "sha256_txt": "6b3f347d03746ebc6c2a3e82c7d8c40a18a65dc061eb3b3072779c0b0a181f7f",
+     "bukti_pdf": "bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2024__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2025": {
+     "isi": "Opini wajar (tanpa modifikasian) atas laporan keuangan PT Aman Cermat Cepat per 31 Desember 2025, menurut Opini Audit 2025 pada ringkasan yang diterbitkan PT (halaman Tentang Kami). Nomor laporan auditor, tanggal, dan nama KAP tidak tertulis pada ringkasan ini.",
+     "kutipan": "Opini Audit 2025 ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "berkas": "sumber_halaman/S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+     "asal": "halaman diakses langsung (2026-12-23 (html (tab Chrome agen KOORD_) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+     "sha256_txt": "b9a1b074098f37d3da756b978848e9e3dd7429489755afce95c4f70b6a4666cd",
+     "bukti_pdf": "bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S043/S043__p2_tentang_kami_laporan_keuangan_2025__teks.pdf"
+    },
     "segmen": {
      "isi": "UMKM yang membutuhkan modal kerja cepat dengan bunga bersaing, dan pemberi pinjaman yang ingin mendanai UMKM.",
      "kutipan": "Butuh modal kerja untuk keperluan usaha dengan cepat dan bunga bersaing?",
@@ -18245,7 +18399,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "9_5: Laporan keuangan 2025 dan 2024 sudah ada (lengkap). Tidak ada isian baru yang bisa dikutip dari berkas yang tersimpan. | 8_13: Halaman https://klika2c.co.id/tentang-kami (diakses 2026-12-23) dipakai untuk dua berkas tahun 2025 dan 2024; keduanya berasal dari halaman yang sama dengan tab tahun berbeda. Tanggal data statistik di halaman adalah 22 Desember 2026, sedangkan isian kinerja_penyaluran sebelumnya menulis 19 Desember 2026; yang benar mengikuti halaman. Isi pemegang_saham, direksi_komisaris, alamat_kantor, dan kontak_pengaduan sudah ada dan setara dengan halaman ini, sehingga tidak ditulis ulang. Kontak di halaman hanya email support@klika2c.com tanpa label pengaduan khusus. | 4_14: Halaman KlikA2C dibuka lewat tab.py P4_14 (Chrome bersama desktop 2), tanpa captcha. Halaman laporan-keuangan masih terblokir pemeriksaan keamanan pada percobaan ambil.py; belum ada LK publikasi yang bisa diunduh. | 3_10: Entitas sukses (berizin OJK, KEP-87/D.05/2019). Sumber utama situs resmi klika2c.co.id (tentang-kami, kebijakan privasi, beranda). Halaman RIPLAY dan syarat-dan-ketentuan tidak tersimpan (unduhan kosong), sehingga biaya, tenor, dan plafon belum bisa dikutip dari RIPLAY. Tangkapan Wayback 20260814145403 tercatat di profil tetapi tidak diunduh. | : Sumber sangat tipis: halaman depan arsip hanya memuat nama dan kata kunci, dan tiga halaman tambahan (borrower, kebijakan privasi, pendaftaran) di arsip Wayback hanya berisi kerangka aplikasi tanpa teks (situs berbasis JavaScript). Entitas ini hanya terisi 2 dari 14 isian; sisanya tidak ada di sumber. Berkas tambahan S043__tambahan_2.txt dan S043__tambahan_3.txt tidak memuat isi. | 14_2: Tidak ditelusuri ulang lewat browser pada putaran ini karena batas waktu; sumber lama tidak memuat data. | 15_3: RIPLAY hanya menyebut alamat kantor, sehingga tidak dijadikan batas wilayah. Hanya syarat kewarganegaraan dan domisili yang dikutip. | 18_7: Berkas PDF tersimpan: RIPLAY.pdf (sudah ada di pdf_sudah_tersimpan). Browser tidak merespons sehingga tidak ada halaman baru yang dibuka. | 18c_8: P18c_8: S043__p2_syarat_ketentuan.txt menyebut 'KlikA2C didirikan oleh PT Aman Cermat Cepat' tanpa tahun atau tanggal. | 18d_4: P18d_4: klika2c.co.id diblokir proteksi Cloudflare; perlu unduh manual lewat browser fisik: https://klika2c.co.id/ (permintaan #68). | 1_pulih: R4_10: Halaman /lender dan /borrower hanya menampilkan verifikasi Cloudflare; arsip kebijakan privasi dan borrower kosong (hanya judul KlikA2C). Arsip 2021 hanya berisi kata kunci meta (pinjaman karyawan, pinjaman invoice)."
+   "catatan": "9_5: Laporan keuangan 2025 dan 2024 sudah ada (lengkap). Tidak ada isian baru yang bisa dikutip dari berkas yang tersimpan. | 8_13: Halaman https://klika2c.co.id/tentang-kami (diakses 2026-12-23) dipakai untuk dua berkas tahun 2025 dan 2024; keduanya berasal dari halaman yang sama dengan tab tahun berbeda. Tanggal data statistik di halaman adalah 22 Desember 2026, sedangkan isian kinerja_penyaluran sebelumnya menulis 19 Desember 2026; yang benar mengikuti halaman. Isi pemegang_saham, direksi_komisaris, alamat_kantor, dan kontak_pengaduan sudah ada dan setara dengan halaman ini, sehingga tidak ditulis ulang. Kontak di halaman hanya email support@klika2c.com tanpa label pengaduan khusus. | 4_14: Halaman KlikA2C dibuka lewat tab.py P4_14 (Chrome bersama desktop 2), tanpa captcha. Halaman laporan-keuangan masih terblokir pemeriksaan keamanan pada percobaan ambil.py; belum ada LK publikasi yang bisa diunduh. | 3_10: Entitas sukses (berizin OJK, KEP-87/D.05/2019). Sumber utama situs resmi klika2c.co.id (tentang-kami, kebijakan privasi, beranda). Halaman RIPLAY dan syarat-dan-ketentuan tidak tersimpan (unduhan kosong), sehingga biaya, tenor, dan plafon belum bisa dikutip dari RIPLAY. Tangkapan Wayback 20260814145403 tercatat di profil tetapi tidak diunduh. | : Sumber sangat tipis: halaman depan arsip hanya memuat nama dan kata kunci, dan tiga halaman tambahan (borrower, kebijakan privasi, pendaftaran) di arsip Wayback hanya berisi kerangka aplikasi tanpa teks (situs berbasis JavaScript). Entitas ini hanya terisi 2 dari 14 isian; sisanya tidak ada di sumber. Berkas tambahan S043__tambahan_2.txt dan S043__tambahan_3.txt tidak memuat isi. | 14_2: Tidak ditelusuri ulang lewat browser pada putaran ini karena batas waktu; sumber lama tidak memuat data. | 15_3: RIPLAY hanya menyebut alamat kantor, sehingga tidak dijadikan batas wilayah. Hanya syarat kewarganegaraan dan domisili yang dikutip. | 18_7: Berkas PDF tersimpan: RIPLAY.pdf (sudah ada di pdf_sudah_tersimpan). Browser tidak merespons sehingga tidak ada halaman baru yang dibuka. | 18c_8: P18c_8: S043__p2_syarat_ketentuan.txt menyebut 'KlikA2C didirikan oleh PT Aman Cermat Cepat' tanpa tahun atau tanggal. | 18d_4: P18d_4: klika2c.co.id diblokir proteksi Cloudflare; perlu unduh manual lewat browser fisik: https://klika2c.co.id/ (permintaan #68). | 18f_4: P18f_4: S043 dua berkas ringkasan satu halaman dari situs PT (tentang-kami). Nama PT di ringkasan sama dengan nama_pt. Tidak ada nomor laporan, tanggal laporan, atau nama KAP tertulis, jadi tidak diisi. | 1_pulih: R4_10: Halaman /lender dan /borrower hanya menampilkan verifikasi Cloudflare; arsip kebijakan privasi dan borrower kosong (hanya judul KlikA2C). Arsip 2021 hanya berisi kata kunci meta (pinjaman karyawan, pinjaman invoice)."
   },
   {
    "kode": "S044",
@@ -19809,6 +19963,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S047/S047__p2_lk_publikasi_2025_ocr__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2025": {
+     "isi": "Opini wajar (tanpa modifikasian) atas laporan keuangan PT Toko Modal Mitra Usaha tahun buku 2025. Laporan auditor independen oleh KAP Antadaya, Helmiansyah dan Yassirli, Nomor Registrasi Akuntan Publik No. AP. 1530, tanggal 27 Maret 2026. Nomor laporan auditor tidak tertulis pada berkas ini.",
+     "kutipan": "Kami telah mengaudit laporan keuangan PT Toko Modal Mitra Usaha ... wajar, dalam semua hal yang material ... Antadaya, Helmiansyah dan Yassirli ... Nomor Registrasi Akuntan Publik No. AP. 1530 ... 27 Maret 2026",
+     "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/LAPORAN-KEUANGAN-PUBLIKASI-2025.pdf",
+     "berkas": "sumber_halaman/S047__p2_lk_publikasi_2025_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S047__p2_lk_publikasi_2025_ocr.txt",
+     "sha256_txt": "f7e7f34270a9efa013dde51def480e7c3fae27345079a54d61c79525bd54169d",
+     "bukti_pdf": "mentah/S047/S047__p2_lk_publikasi_2025.pdf",
+     "bukti_pdf_asli": "mentah/S047/S047__p2_lk_publikasi_2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S047/S047__p2_lk_publikasi_2025_ocr__teks.pdf"
+    },
     "layanan": {
      "isi": "Pembiayaan Modal Usaha: pinjaman produktif untuk outlet binaan Aksesmu (kerja sama PT Sumber Trijaya Lestari/Aksesmu); pemberi dana memilih debitur sendiri.",
      "kutipan": "PT Toko Modal Mitra Usaha menjalin kerjasama dengan PT Sumber Trijaya ... hal pembiayaan ke Outlet Binaan Aksesmu (OBA) untuk membeli barang",
@@ -20045,7 +20213,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "13c_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi). | 13d_biaya: Diambil dari sumber yang sudah tersimpan offline; bidang yang sudah terisi tidak ditimpa. | 9_2: Tidak ada isian baru yang lolos kutipan dari berkas yang ada. | 4_10: Tidak ada isian yang dapat dikutip dari berkas yang tersedia. Kantor pusat dan tahun berdiri sudah ada di isian_sudah_ada. | 3_9: RIPLAY (S047__live_pdf_01) menyebut izin KEP-49/D.05/2019 tanggal 24 Mei 2019 dan berdiri 23 Oktober 2017; tahun berdiri ini tidak ditambahkan karena isian tahun_berdiri sudah ada. | 2_3: Berkas lama lk2_06, r3_hal_6, dan cms lama tidak lengkap di disk. Tahun berdiri dan pemegang saham belum ditemukan. Isian rencana_gagal_bayar belum dicari ulang karena arsip 2017 (r3_hal_6) tidak ada di disk. | : Sumber hanya halaman CMS Tokomodal arsip 2017, dan halaman depan entitas tidak terbaca (karakter biner). Halaman arsip 2017 menyebut perusahaan masih dalam proses pendaftaran ke OJK, sedangkan Direktori OJK mencatat izin KEP-49/D.05/2019; fakta lama tidak dipakai sebagai status sekarang. Sebagian besar isian tidak ada di sumber. | 1: Sumber sangat tipis: beranda arsip hanya berisi kata Tokomodal, halaman cms (about, kontak, pendaftaran lender) tidak memuat isi selain kata Pendanaan. Percobaan mengambil halaman dari arsip Wayback (index.jsp 2024) juga hanya menghasilkan kata Tokomodal. Tidak ada isian yang bisa diisi dengan kutipan. | 14_5: Tidak ada laporan keuangan atau akta PT yang tersimpan. | 15_3: Laporan keuangan publikasi 2025 dipakai. Laporan 2024 dan 2023 belum diunduh karena isian ini sudah terisi. | 18_1: Kolom persentase dan nilai rupiah di tabel modal saham rusak OCR; hanya jumlah saham yang dikutip. Angka rupiah modal disetor belum diisi. Perlu OCR. | 18_k: Koordinator putaran 18: tabel pemegang saham, pendapatan, dan laporan auditor pada PDF LK publikasi 2025 digambar sebagai vektor/gambar sehingga hanya terbaca lewat OCR luring (sumber_halaman/S047__p2_lk_publikasi_2025_ocr.txt). OCR membaca \"%\" sebagai \"0/0\" dan angka 0 sebagai huruf \"o\" pada beberapa sel; isi memakai bacaan yang sama dengan PDF asli mentah/S047/S047__p2_lk_publikasi_2025.pdf halaman 5. | 18c_3: P18c_3: tabel pemegang saham ada di S047__p2_lk_publikasi_2025_ocr.txt (31 Des 2025) tetapi pemegang_saham tidak termasuk isian_belum_ada, tidak diisi. | 1_pulih: R4_7: lk2_06 hanya memuat teks catatan (tabel angka tidak terbaca): catatan 10 Modal Saham dan susunan pemegang saham tanpa angka; lk2_01..05 hasil pindai tidak dikutip. Alamat Menara Jamsostek dari RIPLAY. | R4_9: TKB90 98,24% (TKB0 73,02%, TKB30 90,04%, TKB60 94,81%) tertera di live_01 pada 7 Des 2026 (diperbarui 30 Nov 2026), tetapi kutipan angka <15 karakter dan di baris terpisah dari label, sehingga tidak dimasukkan sebagai isian. Imbal hasil pemberi dana 10% p.a dan lender mendapat 100% denda keterlambatan (RIPLAY) adalah sisi pemberi dana, bukan pendapatan platform. Izin OJK KEP-49/D.05/2019 tgl 24 Mei 2019 (RIPLAY). Laporan keuangan 2025 diotorisasi Direksi 27 Maret 2026; total pembiayaan disalurkan per 31 Des 2025 Rp142.148.176.787 (kutipan ada di lk2_06 baris 268-269). Arsip 2017 (r3_hal_*) kantor lama Sonatopas Tower; isi form pendaftaran diabaikan."
+   "catatan": "13c_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi). | 13d_biaya: Diambil dari sumber yang sudah tersimpan offline; bidang yang sudah terisi tidak ditimpa. | 9_2: Tidak ada isian baru yang lolos kutipan dari berkas yang ada. | 4_10: Tidak ada isian yang dapat dikutip dari berkas yang tersedia. Kantor pusat dan tahun berdiri sudah ada di isian_sudah_ada. | 3_9: RIPLAY (S047__live_pdf_01) menyebut izin KEP-49/D.05/2019 tanggal 24 Mei 2019 dan berdiri 23 Oktober 2017; tahun berdiri ini tidak ditambahkan karena isian tahun_berdiri sudah ada. | 2_3: Berkas lama lk2_06, r3_hal_6, dan cms lama tidak lengkap di disk. Tahun berdiri dan pemegang saham belum ditemukan. Isian rencana_gagal_bayar belum dicari ulang karena arsip 2017 (r3_hal_6) tidak ada di disk. | : Sumber hanya halaman CMS Tokomodal arsip 2017, dan halaman depan entitas tidak terbaca (karakter biner). Halaman arsip 2017 menyebut perusahaan masih dalam proses pendaftaran ke OJK, sedangkan Direktori OJK mencatat izin KEP-49/D.05/2019; fakta lama tidak dipakai sebagai status sekarang. Sebagian besar isian tidak ada di sumber. | 1: Sumber sangat tipis: beranda arsip hanya berisi kata Tokomodal, halaman cms (about, kontak, pendaftaran lender) tidak memuat isi selain kata Pendanaan. Percobaan mengambil halaman dari arsip Wayback (index.jsp 2024) juga hanya menghasilkan kata Tokomodal. Tidak ada isian yang bisa diisi dengan kutipan. | 14_5: Tidak ada laporan keuangan atau akta PT yang tersimpan. | 15_3: Laporan keuangan publikasi 2025 dipakai. Laporan 2024 dan 2023 belum diunduh karena isian ini sudah terisi. | 18_1: Kolom persentase dan nilai rupiah di tabel modal saham rusak OCR; hanya jumlah saham yang dikutip. Angka rupiah modal disetor belum diisi. Perlu OCR. | 18_k: Koordinator putaran 18: tabel pemegang saham, pendapatan, dan laporan auditor pada PDF LK publikasi 2025 digambar sebagai vektor/gambar sehingga hanya terbaca lewat OCR luring (sumber_halaman/S047__p2_lk_publikasi_2025_ocr.txt). OCR membaca \"%\" sebagai \"0/0\" dan angka 0 sebagai huruf \"o\" pada beberapa sel; isi memakai bacaan yang sama dengan PDF asli mentah/S047/S047__p2_lk_publikasi_2025.pdf halaman 5. | 18c_3: P18c_3: tabel pemegang saham ada di S047__p2_lk_publikasi_2025_ocr.txt (31 Des 2025) tetapi pemegang_saham tidak termasuk isian_belum_ada, tidak diisi. | 18f_4: P18f_4: S047 teks OCR dari PDF publikasi LK 2025 (bagian laporan auditor). Nama PT di dokumen sama dengan nama_pt. Nomor laporan auditor tidak ditemukan di berkas. | 1_pulih: R4_7: lk2_06 hanya memuat teks catatan (tabel angka tidak terbaca): catatan 10 Modal Saham dan susunan pemegang saham tanpa angka; lk2_01..05 hasil pindai tidak dikutip. Alamat Menara Jamsostek dari RIPLAY. | R4_9: TKB90 98,24% (TKB0 73,02%, TKB30 90,04%, TKB60 94,81%) tertera di live_01 pada 7 Des 2026 (diperbarui 30 Nov 2026), tetapi kutipan angka <15 karakter dan di baris terpisah dari label, sehingga tidak dimasukkan sebagai isian. Imbal hasil pemberi dana 10% p.a dan lender mendapat 100% denda keterlambatan (RIPLAY) adalah sisi pemberi dana, bukan pendapatan platform. Izin OJK KEP-49/D.05/2019 tgl 24 Mei 2019 (RIPLAY). Laporan keuangan 2025 diotorisasi Direksi 27 Maret 2026; total pembiayaan disalurkan per 31 Des 2025 Rp142.148.176.787 (kutipan ada di lk2_06 baris 268-269). Arsip 2017 (r3_hal_*) kantor lama Sonatopas Tower; isi form pendaftaran diabaikan."
   },
   {
    "kode": "S048",
@@ -20250,6 +20418,146 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S048/S048_pt_kreasi_anak_indonesia.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048_pt_kreasi_anak_indonesia__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2020": {
+     "isi": "Laporan auditor independen nomor \"Laporan Nomor. 00010/2.1182/AU.1/09/1520-2/1/lll/2021\" (tulis apa adanya dari OCR), tanggal 16 Maret 2021. Nama KAP: Heru Satria Rukmana (Kantor Akuntan Publik); akuntan publik Dr. Heru Satria Rukmana, Registrasi Akuntan Publik No. AP. 1520. Jenis opini: wajar tanpa modifikasi (menyajikan secara wajar, dalam semua hal yang material, laporan keuangan PT Kreasi Anak Indonesia per 31 Desember 2020). Tidak ada paragraf kelangsungan usaha, penekanan suatu hal, atau hal lain.",
+     "kutipan": "Laporan Nomor. 00010/2.1182/AU.1/09/1520-2/1/lll/2021 ... HERU SATRIA RUKMANA ... Dr. Heru Satria Rukmana. ... Registrasi Akuntan Pubik No. AP. 1520 ... Menurut opini kami ... menyajikan secara wajar, dalam semua hal yang material, ... sesuai dengan Standar Akuntansi Keuangan di Indonesia. ... Jakarta, 16 Maret 2021/March 16, 2021",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2020.pdf",
+     "berkas": "sumber_halaman/S048__p2_lk_oss_2020_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S048__p2_lk_oss_2020_ocr.txt",
+     "sha256_txt": "70686eb1302955c987e1e1ced8a933ffb310d0c9c79024b3185d098bcfa8514a",
+     "bukti_pdf": "mentah/S048/S048__p2_lk_oss_2020.pdf",
+     "bukti_pdf_asli": "mentah/S048/S048__p2_lk_oss_2020.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048__p2_lk_oss_2020_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2021": {
+     "isi": "Laporan auditor independen nomor \"No. 00011/2.1352/AU.1/09/1520-3/1/111/2022\" (tulis apa adanya dari OCR), tanggal 16 Maret 2022. Nama KAP: Heru Satria Rukmana & Rekan; akuntan publik berizin Ijin Akuntan Publik No. AP. 1520. Jenis opini: wajar tanpa modifikasi (menyajikan secara wajar, dalam semua hal yang material, laporan keuangan PT Kreasi Anak Indonesia per 31 Desember 2021). Tidak ada paragraf kelangsungan usaha, penekanan suatu hal, atau hal lain.",
+     "kutipan": "No. 00011/2.1352/AU.1/09/1520-3/1/111/2022 ... 16 Maret 2022 ... HERU SATRIA RUKMANA & REKAN ... Ijin Ak-untan Publik No. AP. 1520 ... Menurut opini kami ... menyajikan secara wajar, dalam semua hal yang ... sesuai dengan Standar Akuntansi Keuangan",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2021.pdf",
+     "berkas": "sumber_halaman/S048__p2_lk_oss_2021_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S048__p2_lk_oss_2021_ocr.txt",
+     "sha256_txt": "62ffd29dbf6dd1a2e282ec8d97052f8f18ed635f7be79267ae0ff7d8a66b7a32",
+     "bukti_pdf": "mentah/S048/S048__p2_lk_oss_2021.pdf",
+     "bukti_pdf_asli": "mentah/S048/S048__p2_lk_oss_2021.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048__p2_lk_oss_2021_ocr__teks.pdf"
+    },
+    "laporan_keuangan_2020": {
+     "isi": "Per 31 Desember 2020 (Rupiah, tertulis di laporan): jumlah aset 2.067.329.250; jumlah liabilitas 435.762.892; jumlah ekuitas 1.631.566.358. Pendapatan tahun 2020: 78.345.094. Laba (rugi) bersih tahun berjalan 2020: (1.795.979.124).",
+     "kutipan": "JUMLAH ASET 2.067.329.250 1.494.784.208 TOTAL ASSETS ... JUMLAH LIABILITAS 435.762.892 567.219.846 TOTAL LIABILITIES ... JUMLAH EKUITAS 1.631.566.358 927.564.362 TOTAL EQUITY ... Pendapatan 78.345.094 ... Laba (rugi) bersih tahun berjalan (1.795.979.124)",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2020.pdf",
+     "berkas": "sumber_halaman/S048__p2_lk_oss_2020_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S048__p2_lk_oss_2020_ocr.txt",
+     "sha256_txt": "70686eb1302955c987e1e1ced8a933ffb310d0c9c79024b3185d098bcfa8514a",
+     "bukti_pdf": "mentah/S048/S048__p2_lk_oss_2020.pdf",
+     "bukti_pdf_asli": "mentah/S048/S048__p2_lk_oss_2020.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048__p2_lk_oss_2020_ocr__teks.pdf"
+    },
+    "laporan_keuangan_2021": {
+     "isi": "Per 31 Desember 2021 (Rupiah, tertulis di laporan): jumlah aset 2.448.660.046; jumlah liabilitas 815.778.428; jumlah ekuitas 1.632.881.618. Pendapatan tahun 2021: 330.083.040. Laba (rugi) bersih tahun berjalan 2021: 1.315.260.",
+     "kutipan": "JUMLAH ASET 2.448.660.046 2.067.329.250 TOTAL ASSETS ... JUMLAH LIABILITAS 815.778.428 435.762.892 TOTAL LIABILITIES ... JUMLAH EKUITAS 1.632.881.618 1.631.566.358 TOTAL EQUITY ... Pendapatan 330.083.040 ... Laba (rugi) bersih tahun berjalan 1.315.260",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2021.pdf",
+     "berkas": "sumber_halaman/S048__p2_lk_oss_2021_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S048__p2_lk_oss_2021_ocr.txt",
+     "sha256_txt": "62ffd29dbf6dd1a2e282ec8d97052f8f18ed635f7be79267ae0ff7d8a66b7a32",
+     "bukti_pdf": "mentah/S048/S048__p2_lk_oss_2021.pdf",
+     "bukti_pdf_asli": "mentah/S048/S048__p2_lk_oss_2021.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048__p2_lk_oss_2021_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2022": {
+     "isi": "Opini wajar tanpa modifikasi atas laporan keuangan 31 Desember 2022 PT Kreasi Anak Indonesia: paragraf opini menyatakan secara wajar, dalam semua hal yang material, posisi keuangan Perusahaan tanggal 31 Desember 2022, dan paragraf opini tidak memuat kata kecuali. Nomor laporan auditor independen No. 01359/2.1131/AU.1/09/1382-1/1/III/2023, tanggal 27 Maret 2023. Kantor Akuntan Publik UMARYADI, Ak., CPA; akuntan Umaryadi, Ak, CPA., CLI, Reg.AP.1382. Sumber: laporan auditor independen di berkas laporan keuangan 2022.",
+     "kutipan": "Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material, posisi keuangan Perusahaan tanggal 31 Desember 2022 ... Laporan Auditor Independen No. 01359/2.1131/AU.1/09/1382-1/1/III/2023 ... 27 Maret 2023 / March 27, 2023 ... Umaryadi, Ak, CPA., CLI Reg.AP.1382",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2022.pdf",
+     "berkas": "sumber_halaman/S048__p2_lk_oss_2022.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S048__p2_lk_oss_2022.txt",
+     "sha256_txt": "0cd85ec0121a481f0bc34c75177eaf129c04e3853e3b86eb74a66659bce6d07a",
+     "bukti_pdf": "mentah/S048/S048__p2_lk_oss_2022.pdf",
+     "bukti_pdf_asli": "mentah/S048/S048__p2_lk_oss_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048__p2_lk_oss_2022__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2023": {
+     "isi": "Opini wajar tanpa modifikasi atas laporan keuangan 31 Desember 2023 PT Kreasi Anak Indonesia: paragraf opini menyatakan secara wajar, dalam semua hal yang material, dan tidak memuat kata kecuali. KAP HERU SATRIA RUKMANA & REKAN, Ijin Akuntan Publik No. AP. 1520, nomor laporan 00021/2.1352/AU.1/09/1520-1/1/1V/2024 (tertulis seperti hasil OCR), tanggal 22 April 2024. Paragraf Hal Lain: laporan keuangan 31 Desember 2022 (angka pembanding) diaudit oleh auditor independen lain pada tanggal 27 Maret 2023; teks bahasa Indonesia paragraf itu menulis auditor lain \"menyatakan opini wajar dengan modifikasian\", sedangkan teks bahasa Inggris di kolom sebelahnya menulis \"unqualified\" (kedua versi tidak sejalan di dokumen aslinya; dikutip apa adanya, tidak ditafsirkan). Sumber: teks OCR berkas laporan keuangan 2023.",
+     "kutipan": "Menurut opini kami, laporan keuangan terlampir ... menyajikan secara wajar, dalam semua hal yang ... 00021/2.1352/AU.1/09/1520-1/1/1V/2024 ... HERU SATRIA RUKMANA & REKAN ... of PublicAccwmIantNo. AP. 1520 ... 22 April 2024 ApH122, 2024 ... diaudit Oleh auditor independen lain ... yang menyatakan opini wajar dengan modifikasian atas ... auditors who exprssed unqualified ... laporan keuangan tersebut pada tanggal 27 Maret 2023.",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2023.pdf",
+     "berkas": "sumber_halaman/S048__p2_lk_oss_2023_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S048__p2_lk_oss_2023_ocr.txt",
+     "sha256_txt": "ea24c2555e2a468ee6203d358f100c0cb3b425d94252c17d49a4c7a335998342",
+     "bukti_pdf": "mentah/S048/S048__p2_lk_oss_2023.pdf",
+     "bukti_pdf_asli": "mentah/S048/S048__p2_lk_oss_2023.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048__p2_lk_oss_2023_ocr__teks.pdf"
+    },
+    "laporan_keuangan_2022": {
+     "isi": "Per 31 Desember 2022 (Rupiah): jumlah aset 3.971.302.324; jumlah liabilitas 999.931.189; jumlah ekuitas 2.971.371.135; pendapatan 3.158.184.991; laba tahun berjalan 1.338.489.516. Angka tahun 2021 tidak diisi.",
+     "kutipan": "JUMLAH ASET 3.971.302.324 ... JUMLAH LIABILITAS 999.931.189 ... Jumlah Ekuitas 2.971.371.135 ... PENDAPATAN 11 3.158.184.991 ... LABA TAHUN BERJALAN 1.338.489.516",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2022.pdf",
+     "berkas": "sumber_halaman/S048__p2_lk_oss_2022.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S048__p2_lk_oss_2022.txt",
+     "sha256_txt": "0cd85ec0121a481f0bc34c75177eaf129c04e3853e3b86eb74a66659bce6d07a",
+     "bukti_pdf": "mentah/S048/S048__p2_lk_oss_2022.pdf",
+     "bukti_pdf_asli": "mentah/S048/S048__p2_lk_oss_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048__p2_lk_oss_2022__teks.pdf"
+    },
+    "laporan_keuangan_2023": {
+     "isi": "Tahun 2023 (Rupiah): pendapatan 4.165.078.271; laba bersih tahun berjalan 1.325.268.212.",
+     "kutipan": "Pendapatan 4.165.078.271 ... Laba Bersih Tahun Berjalan 1.325.268.212",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2023.pdf",
+     "berkas": "sumber_halaman/S048__p2_lk_oss_2023.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S048__p2_lk_oss_2023.txt",
+     "sha256_txt": "cad7d327a067ab64acdbf04b63e6a4ec000d67331a4629ff3ecdb32362524584",
+     "bukti_pdf": "mentah/S048/S048__p2_lk_oss_2023.pdf",
+     "bukti_pdf_asli": "mentah/S048/S048__p2_lk_oss_2023.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048__p2_lk_oss_2023__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2024": {
+     "isi": "Opini wajar tanpa modifikasi (tanpa kata 'kecuali') atas laporan keuangan PT Kreasi Anak Indonesia tahun buku 2024: menyajikan secara wajar, dalam semua hal yang material. Nomor laporan 00036/2.1352/AU.1/09/1520-2/1/1V/2025, tanggal 21 April 2025, KAP HERU SATRIA RUKMANA & REKAN, Public Accountant No. AP. 1520.",
+     "kutipan": "00036/2.1352/AU.1/09/1520-2/1/1V/2025 ... menyajikan secara wajar, dalam semua hal yang ... dengan Standar Akuntansi Keuangan di Indonesia. ... HERU SATRIA RUKMANA & REKAN ... Public Accountant No. AP. 1520 ... 21 April 2025   Api/21, 2025",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2024.pdf",
+     "berkas": "sumber_halaman/S048__p2_lk_oss_2024_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S048__p2_lk_oss_2024_ocr.txt",
+     "sha256_txt": "18cb84e6efb31c3f66994a87550980aff39274d4507f8f474670599d0eaa8c5a",
+     "bukti_pdf": "mentah/S048/S048__p2_lk_oss_2024.pdf",
+     "bukti_pdf_asli": "mentah/S048/S048__p2_lk_oss_2024.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048__p2_lk_oss_2024_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2025": {
+     "isi": "Opini wajar tanpa modifikasi (tanpa kata 'kecuali') atas laporan keuangan PT Kreasi Anak Indonesia: menyajikan secara wajar, dalam semua hal yang material. Laporan No. 00145/3.0428/Au.1/09/1691-1/1W/2026, tanggal 27 April 2026, KAP HLB HADORI SUGIARTO ADI & REKAN, Henri Martha, Nomor Registrasi Akuntan Publik AP. 1691. Paragraf Hal Lain: laporan keuangan 2024 diaudit auditor independen lain dengan opini wajar tanpa modifikasian.",
+     "kutipan": "Laporan No. 00145/3.0428/Au.1/09/1691-1/1W/2026 ... Menurut opini kami, laporan keuangan terlampir menyajikan ... secara wajar, dalam semua hal yang material, posisi keuangan ... HLB HADORI SUGIARTO ADI & REKAN ... Henri Martha Nomor Registrasi Akuntan Publik AP. 1691/Public Accountant Registered Number AP. 1691 ... 27 April 2026/Apri127, 2026 ... auditor independen yang lain yang menyatakan opini wajar tanpa ... modifikasian atas laporan keuangan tersebut pada tanggal",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2025.pdf",
+     "berkas": "sumber_halaman/S048__live_pdf_02_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S048__live_pdf_02_ocr.txt",
+     "sha256_txt": "77418a4620f2ea0fe44c5428948753d977077326a814766da9316303c8b26694",
+     "bukti_pdf": "bukti_pdf/S048/S048__live_pdf_02_ocr__asli.pdf",
+     "bukti_pdf_asli": "bukti_pdf/S048/S048__live_pdf_02_ocr__asli.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S048/S048__live_pdf_02_ocr__teks.pdf"
+    },
     "tahun_berdiri": {
      "isi": "Tahun 2015 disebut sebagai awal mula perjalanan GandengTangan; badan hukum PT Kreasi Anak Indonesia terdaftar dengan akta nomor 34 Notaris Muhammad Indra Sentosa, SH, MKn, 11 September 2014; izin OJK KEP-89/D.05/2021.",
      "kutipan": "Tahun 2015 menjadi awal mula perjalanan GandengTangan.",
@@ -20444,7 +20752,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "9_6: Situs gandengtangan.co.id/id/tentang-kami dibuka tab P9_6 (judul Pemegang Saham dan Komisaris tanpa daftar isi). Angka ekuitas dan modal disetor dikutip dari LK audited 2025 di disk. | 4_10: Entitas GandengTangan = PT Kreasi Anak Indonesia. Nomor akta pendirian dari halaman ketentuan situs, bukan dari akta asli. | 3_7: Halaman S048__live_04.txt menyebut tambahan modal disetor Rp21,5 miliar dan total ekuitas Rp24,48 miliar, konsisten dengan laporan keuangan 2025. Isian modal_disetor_aktual dan lainnya sudah ada dan tidak diulang. RIPLAY Umum (S048__live_pdf_01.txt) memuat plafon Rp3.000.000 - Rp100.000.000, tenor 30 hari, dan biaya administrasi 2% dari pokok, tetapi isian tersebut sudah ada (tenor_dan_plafon_lengkap, biaya) sehingga tidak diulang. | : Sumber entitas berupa halaman depan arsip 2024 yang memuat layanan dan kebijakan. Tidak ada informasi biaya perusahaan, struktur pendapatan platform, saluran, wilayah, atau jumlah karyawan. Tenor tidak disebut di sumber. | 14_1: Halaman Tentang Kami tidak memuat daftar pemegang saham dengan nama dan persentase. | 18_2: Entitas ini tidak termasuk daftar isian_belum_ada kecuali pemegang_saham; tidak ada sumber baru di putaran ini. | 18c_4: P18c_4: S048 tidak memuat nama atau jumlah saham per pemegang saham yang jelas. | 18d_2: PDF lk_20210805_laporan_keuangan_2020.pdf terpotong (URL asli 403, Wayback terpotong). Permintaan manual #65 dicatat (asset.gandengtangan.co.id/documents/laporan_keuangan_2020.pdf). | 1_pulih: R4_6: Statistik beranda berisi NaN/0; TKB90 hanya disebut 'aman dan terkendali' tanpa angka. Kutipan beban/modal berupa label, angka dari baris berdekatan (PDF per-token). Pemegang saham tidak tertulis (tab kosong). | R3_1: Halaman about (2019) memuat daftar tim dan komisaris. Jumlah karyawan tidak ditemukan. CDX pdf gandengtangan.co.id gagal diambil (timeout) sehingga laporan keuangan belum diperiksa."
+   "catatan": "9_6: Situs gandengtangan.co.id/id/tentang-kami dibuka tab P9_6 (judul Pemegang Saham dan Komisaris tanpa daftar isi). Angka ekuitas dan modal disetor dikutip dari LK audited 2025 di disk. | 4_10: Entitas GandengTangan = PT Kreasi Anak Indonesia. Nomor akta pendirian dari halaman ketentuan situs, bukan dari akta asli. | 3_7: Halaman S048__live_04.txt menyebut tambahan modal disetor Rp21,5 miliar dan total ekuitas Rp24,48 miliar, konsisten dengan laporan keuangan 2025. Isian modal_disetor_aktual dan lainnya sudah ada dan tidak diulang. RIPLAY Umum (S048__live_pdf_01.txt) memuat plafon Rp3.000.000 - Rp100.000.000, tenor 30 hari, dan biaya administrasi 2% dari pokok, tetapi isian tersebut sudah ada (tenor_dan_plafon_lengkap, biaya) sehingga tidak diulang. | : Sumber entitas berupa halaman depan arsip 2024 yang memuat layanan dan kebijakan. Tidak ada informasi biaya perusahaan, struktur pendapatan platform, saluran, wilayah, atau jumlah karyawan. Tenor tidak disebut di sumber. | 14_1: Halaman Tentang Kami tidak memuat daftar pemegang saham dengan nama dan persentase. | 18_2: Entitas ini tidak termasuk daftar isian_belum_ada kecuali pemegang_saham; tidak ada sumber baru di putaran ini. | 18c_4: P18c_4: S048 tidak memuat nama atau jumlah saham per pemegang saham yang jelas. | 18d_2: PDF lk_20210805_laporan_keuangan_2020.pdf terpotong (URL asli 403, Wayback terpotong). Permintaan manual #65 dicatat (asset.gandengtangan.co.id/documents/laporan_keuangan_2020.pdf). | 18f_1: P18f_1: nama PT di dokumen sama dengan nama_pt. Sumber: ringkasan OCR (_ocr.txt) karena baris label dan angka tertulis sebaris; angka cocok dengan teks lapisan asli (sumber_halaman/S048__p2_lk_oss_2020.txt dan _2021.txt) dan aset = liabilitas + ekuitas pada kedua tahun. Nomor laporan pada OCR 2020 tertulis 'lll' (dibiarkan apa adanya). Koordinator putaran 18f: kutipan ditambah baris tanggal laporan auditor yang disebut di isi (laporan_keuangan_opini_auditor_2020). | 18f_2: P18f_2: 4 isian dikerjakan. Laba bersih 2023 tertulis 1.325.268.212; laba sebelum pajak 1.335.231.587 dengan pajak (37.125.990) dan tangguhan 27.162.614 menghasilkan selisih Rp1. Koordinator putaran 18f: isi paragraf Hal Lain diperjelas: versi Indonesia (\"dengan modifikasian\") dan Inggris (\"unqualified\") tidak sejalan (laporan_keuangan_opini_auditor_2023). | 18f_3: P18f_3: opini auditor 2024 dan 2025 dari laporan keuangan auditan (berkas OCR). Nama PT di dokumen sama dengan nama_pt. Tahun 2025 berkas juga memuat pembanding 2024, hanya opini yang diambil. | 1_pulih: R4_6: Statistik beranda berisi NaN/0; TKB90 hanya disebut 'aman dan terkendali' tanpa angka. Kutipan beban/modal berupa label, angka dari baris berdekatan (PDF per-token). Pemegang saham tidak tertulis (tab kosong). | R3_1: Halaman about (2019) memuat daftar tim dan komisaris. Jumlah karyawan tidak ditemukan. CDX pdf gandengtangan.co.id gagal diambil (timeout) sehingga laporan keuangan belum diperiksa."
   },
   {
    "kode": "S049",
@@ -23819,6 +24127,160 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S057/S057_pt_anugerah_digital_indonesia.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057_pt_anugerah_digital_indonesia__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2020": {
+     "isi": "Laporan auditor independen No.00016/2.1279/AU.1/0174-1/1/V/2021 tanggal 17 Mei 2021 dari KAP Utoyo dan Rekan (izin usaha KEP-597/KM.1/2019; izin akuntan publik AP.0174; nama penanda tangan terbaca rusak oleh OCR) atas laporan keuangan PT Anugerah Digital Indonesia per 31 Desember 2020: opini wajar dalam semua hal yang material (format laporan lama, paragraf Opini sesudah Tanggung jawab auditor). Sesudah paragraf Opini hanya ada paragraf Hal Lain: laporan keuangan tahun 2019 diaudit auditor independen lain dengan laporan No.00076/2.0565/AU.1/09/1168-1/1/VI/2020 (OCR membaca \"1Nl\") tanggal 2 Juni 2020 yang menyatakan opini wajar tanpa pengecualian; tidak ada paragraf kelangsungan usaha maupun penekanan suatu hal.",
+     "kutipan": "UTOYO DAN REKAN REGISTERED PUBLIC ACCOUNTANTS License No : KEP-597/KM.1/2019 ... No.00016/2.1279/AU.1/0174-1/1/V/2021 Pemegang Saham, Komisaris dan Direksi ... Kami telah mengaudit laporan keuangan PT ANUGERAH ... Menurut opini kami. laporan keuangan teriampir menyajikan ... secara wajar, dalam semua hal yang matenal, posisi ... keuangan PT ANUGERAH DIGITAL INDONESIA tanggal 31 ... Desember 2020, serta kineoa keuangan dan arus kasnya ... Hal Lain Other Matter ... No.00076/2.0565/AU.1/09/1168-1/1Nl/2020 pada tanggal 2 ... Juni 2020 yang menyatakan opini wajar tanpa pengecualian ... Izin Akuntan Publik/License Public Accou AP.0174 ... 17 Mei 2021/ Mei 17, 2021",
+     "url": "https://www.solusi-ku.id/assets/LAPORAN-KEUANGAN-PT.Anugerah-Digital-Indonesia-2020.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2020_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2020_ocr.txt",
+     "sha256_txt": "c3a1502eb812b6f3066105b53d213946b0b0fa029b71a3d573f33cac05ffb515",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2020.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2020.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2020_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2021": {
+     "isi": "Laporan auditor independen No.: 00163/2.1127/AU.1/09/0336-1/1/IV/2022 (OCR membaca \"1V\") tanggal 27 April 2022 dari KAP Hendrawinata Hanny Erwin & Sumargo (anggota Kreston International; izin usaha 678/KM.1/2017; akuntan publik Iskariman Supardjo, CPA, nomor izin terbaca OCR \"AP. 0036\") atas laporan keuangan PT Anugerah Digital Indonesia per 31 Desember 2021: opini wajar dalam semua hal yang material. Sesudah paragraf Opini hanya ada paragraf Hal lain: laporan keuangan 31 Desember 2020 diaudit auditor independen lain dengan laporan No. 00016/2.1279/AU.1/0174-1/1/V/2021 bertanggal 17 Mei 2021 yang menyatakan opini tanpa modifikasian; tidak ada paragraf kelangsungan usaha maupun penekanan suatu hal.",
+     "kutipan": "No.: 00163/2.1127/AU.1/09/0336-1/1/1V/2022 ... PT ANUGERAH DIGITAL INDONESIA PT ANUGERAH DIGITAL INDONESIA ... Registered Public Accountants I License No. 678/KM.1 /2017 ... Menurut opini kami, laporan keuangan terlampir menyajikan ... secara wajar, dalam semua hal yang material, posisi keuangan ... PT Anugerah Digital Indonesia tanggal 31 Desember 2021, ... Hal lain Other matter ... laporannya No. 00016/2.1279/AU.1/0174-1/1/V/2021 ... bertanggal 17 Mei 2021, yang menyatakan opini tanpa ... modifikasian atas laporan keuangan tersebut. ... HENDRAWINATA HANNY ERWIN & SUMARGO ... Iskariman Supardjo, CPA ... Izin Akuntan Publik No. (Public Accountant License No. AP. 0036 ... 27 April 2022/Apri127, 2022",
+     "url": "https://www.solusi-ku.id/assets/LAPORAN-KEUANGAN-PT.Anugerah-Digital-Indonesia-2021.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2021_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2021_ocr.txt",
+     "sha256_txt": "907021089f66a28481251c41b1d02da30e2e58068822965bd6bc15e88c52ffd8",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2021.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2021.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2021_ocr__teks.pdf"
+    },
+    "akta_pendirian": {
+     "isi": "Akta Pendirian No. 55 dari Notaris Nurlisa Uke Desy SH., M.Kn., didirikan 8 Mei 2019; diterima dan dicatat Kemenkumham dengan Surat Keputusan No. AHU-0024050.AH.01.01 Tahun 2019 tanggal 14 Mei 2019. Akta No. 3 tanggal 17 Juni 2022 (Notaris Derry Tandoyo) adalah akta perubahan, bukan akta pendirian.",
+     "kutipan": "didirikan di Indonesia pada tanggal 8 Mei 2019 berdasarkan akta No. 55 dari Notaris Nurlisa Uke Desy SH., M.Kn. ... Keputusan No. AHU-0024050.AH.01.01 Tahun 2019 tanggal 14 Mei 2019 ... Akta No. 3 tanggal 17 Juni 2022 dari Notaris Derry ... Tandoyo, S.H, M.Kn., tentang perubahan modal dasar",
+     "url": "https://www.solusi-ku.id/assets/LK-Audited-ADI-2022.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2022.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2022.txt",
+     "sha256_txt": "1dde33e6e35dfca4bd2403db5e9d8fa7b074169f070e40c91872491091d13071",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2022__teks.pdf"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal ditempatkan dan disetor Rp 12.500.000.000 atau 125.000 saham, berdasarkan Akta No. 03 tanggal 17 Juni 2022 (Notaris Derry Tandoyo); modal saham pada laporan posisi keuangan 31 Desember 2022 sebesar 12,500,000,000.",
+     "kutipan": "Berdasarkan Akta Notaris Derry Tandoyo, S.H, M.Kn., No. 03 tanggal 17 Juni 2022. Perubahan modal dasar ditempatkan dan disetor semula Rp 10.000.000.000 dengan 100.000 saham menjadi Rp 12.500.000.000 atau 125.000 saham ... Modal saham 13 12,500,000,000 10,000,000,000",
+     "url": "https://www.solusi-ku.id/assets/LK-Audited-ADI-2022.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2022.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2022.txt",
+     "sha256_txt": "1dde33e6e35dfca4bd2403db5e9d8fa7b074169f070e40c91872491091d13071",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2022__teks.pdf"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham per 31 Desember 2022: Pandacash (SG) Pte. Ltd. 106.250 saham (85%), Rp 10.625.000.000; Agustian Lie 18.750 saham (15%), Rp 1.875.000.000; total 125.000 saham (Rp12.500.000.000). Tabel pertama (125.000 saham) adalah posisi 2022, sesuai kenaikan modal menjadi 125.000 saham pada 17 Juni 2022.",
+     "kutipan": "Pemegang saham Perusahaan dan kepemilikannya pada tanggal 31 Desember 2022 dan 2021 adalah sebagai berikut ... Pandacash (SG) Pte. Ltd., 106.250 85% 10.625.000.000 ... Agustian Lie 18.750 15% 1.875.000.000 ... Jumlah/Total 125.000 100% 12.500.000.000 ... Akta No. 3 tanggal 17 Juni 2022 dari Notaris Derry ... Tandoyo, S.H, M.Kn., tentang perubahan modal dasar",
+     "url": "https://www.solusi-ku.id/assets/LK-Audited-ADI-2022.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2022.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2022.txt",
+     "sha256_txt": "1dde33e6e35dfca4bd2403db5e9d8fa7b074169f070e40c91872491091d13071",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2022__teks.pdf"
+    },
+    "direksi_komisaris": {
+     "isi": "Susunan pengurus menurut catatan umum LK 2022 (kolom 2022; susunan Dewan Komisaris berubah berdasarkan Akta No. 02 tanggal 11 Oktober 2022 dari Notaris Derry Tandoyo): Komisaris Sri Rahayu; Direktur Utama Lutfi Battung; Direktur Moh. Fajar Ramadhani; jabatan Komisaris Utama tertulis '-' pada kolom 2022, sedangkan pada kolom 2021 dijabat Steven Soesanto.",
+     "kutipan": "Berdasarkan Akta No. 02 tanggal 11 Oktober 2022 dari Notaris Derry Tandoyo, S.H, M.Kn., susunan Dewan Komisaris mengalami perubahan ... Dewan Komisaris 2022 2021 Board of Commisioners Komisaris Utama - Steven Soesanto President Commisioner Komisaris Sri Rahayu Sri Rahayu Commisioner ... Direktur Utama Lutfi Battung Lutfi Battung President Director ... Direktur Moh. Fajar Ramadhani Moh. Fajar Ramadhani Director",
+     "url": "https://www.solusi-ku.id/assets/LK-Audited-ADI-2022.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2022.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2022.txt",
+     "sha256_txt": "1dde33e6e35dfca4bd2403db5e9d8fa7b074169f070e40c91872491091d13071",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2022__teks.pdf"
+    },
+    "laporan_keuangan_2022": {
+     "isi": "Tahun buku 2022 (31 Desember 2022), pembanding 2021, dalam Rupiah: jumlah aset 1,205,949,227 (2021: 5,445,694,949); jumlah liabilitas 1,196,220,607 (2021: 4,793,145,092); jumlah ekuitas 9,728,620 (2021: 652,549,857); pendapatan komisi bersih 336,593,599 (2021: 36,138,898); rugi tahun berjalan (3,123,209,885) (2021: (5,279,516,670)). Pemeriksaan: aset = liabilitas + ekuitas pada 2022 dan 2021.",
+     "kutipan": "JUMLAH ASET 1,205,949,227 5,445,694,949 ... JUMLAH LIABILITAS 1,196,220,607 4,793,145,092 ... JUMLAH EKUITAS 9,728,620 652,549,857 ... PENDAPATAN KOMISI - BERSIH 14 336,593,599 36,138,898 ... RUGI TAHUN BERJALAN (3,123,209,885) (5,279,516,670)",
+     "url": "https://www.solusi-ku.id/assets/LK-Audited-ADI-2022.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2022.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2022.txt",
+     "sha256_txt": "1dde33e6e35dfca4bd2403db5e9d8fa7b074169f070e40c91872491091d13071",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2022__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2022": {
+     "isi": "Laporan auditor independen No. 00153/2.1127/AU.1/09/1085-1/1/IV/2023 tanggal 28 April 2023, KAP Hendrawinata Hanny Erwin & Sumargo, akuntan publik Ronady Surya Sembiring, CPA (izin AP. 1085). Jenis opini: wajar dalam semua hal yang material, tanpa kata kecuali (opini wajar tanpa modifikasi).",
+     "kutipan": "No. : 00153/2.1127/AU.1/09/1085-1/1/IV/2023 ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material ... HENDRAWINATA HANNY ERWIN & SUMARGO ... Ronady Surya Sembiring, CPA ... Izin Akuntan Publik/Public Accountant License No. AP. 1085 ... 28 April 2023/April 28, 2023",
+     "url": "https://www.solusi-ku.id/assets/LK-Audited-ADI-2022.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2022.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2022.txt",
+     "sha256_txt": "1dde33e6e35dfca4bd2403db5e9d8fa7b074169f070e40c91872491091d13071",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2022__teks.pdf"
+    },
+    "laporan_keuangan_2021": {
+     "isi": "Laporan keuangan tahun buku 31 Desember 2021 (dalam Rupiah): jumlah aset 5.445.694.949; jumlah liabilitas 4.793.145.092; jumlah ekuitas 652.549.857; pendapatan komisi neto 36.138.898; jumlah rugi tahun berjalan (5.279.516.670). Tahun pembanding 31 Desember 2020: jumlah aset 13.471.174.405; jumlah liabilitas 7.542.155.113; jumlah ekuitas 5.929.019.292; pendapatan komisi neto 503.851.572; jumlah rugi tahun berjalan (4.032.531.684). Pemeriksaan: aset = liabilitas + ekuitas pada kedua tahun (cocok).",
+     "kutipan": "JUMLAH ASET 5.445.694.949 13.471.174.405 ... JUMLAH LIABILITAS 4.793.145.092 7.542.155.113 ... JUMLAH EKUITAS 652.549.857 5.929.019.292 ... PENDAPATAN KOMISI - NETO 14 36.138.898 503.851.572 ... TOTAL LOSS TAHUN BERJALAN (5.279.516.670) (4.032.531.684)",
+     "url": "https://www.solusi-ku.id/assets/LAPORAN-KEUANGAN-PT.Anugerah-Digital-Indonesia-2021.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2021.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2021.txt",
+     "sha256_txt": "5245cd6d684f048bd22a563101f9fa355715684450e60350f1ff5cb836eb9412",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2021.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2021.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2021__teks.pdf"
+    },
+    "laporan_keuangan_2019": {
+     "isi": "Laporan keuangan tahun buku 31 Desember 2019 (teks OCR, ejaan bisa rusak): jumlah aset Rp2.537.129.328; jumlah liabilitas Rp75.578.352; jumlah ekuitas Rp2.461.550.976; penjualan (label tertulis \"Penjualan\") Rp833.205.263; laba tahun berjalan Rp(38.449.024). Pemeriksaan: jumlah liabilitas + ekuitas = jumlah aset.",
+     "kutipan": "JUMLAH ASET   2.537.129.328   TOTAL ASSETS ... Jumlah Liabilitas   75.578.352   Total Liabilities ... Jumlah Ekuitas   2.461.550.976   Total Equity ... Penjualan   833.205.263   Sales ... Laba Tahun Berjalan   (38.449.024)   Current Year Income",
+     "url": "https://www.solusi-ku.id/assets/LAPORAN-KEUANGAN-PT.Anugerah-Digital-Indonesia-2019.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2019_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2019_ocr.txt",
+     "sha256_txt": "5f7df72bac47cd0c245c80e50177f85b3e4f4230f4772f81ca38c293b6f23926",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2019.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2019.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2019_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2019": {
+     "isi": "Laporan auditor independen No: 00076/2.0565/A U. 1/09/1 168-1/1 tertanggal 2 Juni 2020, KAP ISHAK, SALEH, SOEWONDO & Rekan, akuntan publik dengan Nomor Izin Akuntan Publik AP. 1168. Jenis opini: wajar dalam semua hal yang material (tanpa kata \"kecuali\", tanpa modifikasi). Ada paragraf Hal lain: perusahaan baru didirikan pada tanggal 8 Mei 2019. Tidak ada paragraf ketidakpastian kelangsungan usaha atau penekanan suatu hal.",
+     "kutipan": "No: 00076/2.0565/A U. 1/09/1 168-1/1 ... 2 Juni 2020 / June 2, 2020 ... ISHAK, SALEH, SOEWONDO & Rekan ... Nomor Izin Akuntan Publik / Public Accountant Licence No : AP. 1168 ... secara wajar, dalam semua hal yang material, posisi keuangan ... Perusahaan baru didirikan pada tanggal 8 Mei 2019 sesuai",
+     "url": "https://www.solusi-ku.id/assets/LAPORAN-KEUANGAN-PT.Anugerah-Digital-Indonesia-2019.pdf",
+     "berkas": "sumber_halaman/S057__p2_lk_2019_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S057__p2_lk_2019_ocr.txt",
+     "sha256_txt": "5f7df72bac47cd0c245c80e50177f85b3e4f4230f4772f81ca38c293b6f23926",
+     "bukti_pdf": "mentah/S057/S057__p2_lk_2019.pdf",
+     "bukti_pdf_asli": "mentah/S057/S057__p2_lk_2019.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S057/S057__p2_lk_2019_ocr__teks.pdf"
+    },
     "segmen": {
      "isi": "Pinjaman tunai konsumtif untuk perorangan (RIPLAY).",
      "kutipan": "Pinjaman Tunai Konsumtif",
@@ -24065,7 +24527,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "13c_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi). | 9_10: Beranda https://www.solusi-ku.id/halamandepan dibuka di tab P9_10 (teks terbaca: TKB90 97,33% sudah ada di disk; tidak ada akta, direksi, atau LK). https://www.solusi-ku.id/tentang-kami kosong (ambil). S057__live_01.txt memuat pengumuman penutupan kantor operasional Gedung Menara Prima per 30 September 2026 (bukan isian yang diminta). Tautan halaman profil tidak terbaca di tab. | 4_4: Berkas Solusiku (beranda, pinjaman, RIPLAY) memuat kantor operasional yang sudah ditutup; alamat tersebut tidak dipakai sebagai alamat_kantor. Tidak ada direksi, akta, atau laporan keuangan di berkas yang tersimpan. Putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019); arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong). | 3_6: Riwayat penting tidak masuk isian karena riwayat_perusahaan tidak termasuk isian tambahan untuk entitas ini: S057__live_01.txt memuat pengumuman penutupan kantor operasional Gedung Menara Prima berlaku sejak 30 September 2026 (penyesuaian lokasi). Siaran pers OJK tentang pemanggilan Solusiku terkait dugaan pelanggaran proses penagihan muncul di hasil cari.py (ojk.go.id), belum diunduh. Sumber S057 bersifat minim: hanya 4 berkas. | 2_1: Halaman situs live_01 memuat pengumuman penutupan Kantor Operasional di Jakarta Selatan berlaku 30 September 2026 ('penyesuaian lokasi operasional'); pengumuman ini tidak dikutip sebagai isian karena tidak masuk daftar isian inti, namun perlu diperhatikan penguji. Sertifikasi ISO 27001 dan keanggotaan AFPI (nomor 0121/REG/AFPI/2019) sudah ada di isian_sudah_ada dan tidak diubah. | : Arsip Wayback halaman depan (solusi-ku.id) tidak terbaca (biner atau kosong); halaman tambahan tidak tersedia. Hanya metadata Direktori OJK yang bisa dikutip. | 2: Situs SOLUSIKU (solusi-ku.id) di arsip Wayback hanya berisi kerangka aplikasi (SPA) tanpa teks. Tiga halaman tambahan yang diunduh (pinjaman, tentang kami, pinjaman karyawan) juga kosong sehingga dibuang. Tidak ada isian yang bisa dikutip. | 14_2: Tidak ada sumber legalitas di folder entitas. | 18_9: Entitas belum dibuka ulang di browser pada putaran ini. | 18d_5: P18d_5: S057__* tidak memuat akta, pemegang saham, modal, direksi, atau LK; RIPLAY.pdf sudah tersimpan | P18d_5 buka https://www.solusi-ku.id/ (hanya Kebijakan Perlindungan Konsumen, Mekanisme Pengaduan, RIPLAY; RIPLAY sudah tersimpan, dua lainnya bukan LK/perjanjian)"
+   "catatan": "13c_linkedin: Sumber direktori pihak ketiga (LinkedIn, tanpa login). Salinan teks memotong daftar nama karyawan perorangan dan unggahan (data orang pribadi). | 9_10: Beranda https://www.solusi-ku.id/halamandepan dibuka di tab P9_10 (teks terbaca: TKB90 97,33% sudah ada di disk; tidak ada akta, direksi, atau LK). https://www.solusi-ku.id/tentang-kami kosong (ambil). S057__live_01.txt memuat pengumuman penutupan kantor operasional Gedung Menara Prima per 30 September 2026 (bukan isian yang diminta). Tautan halaman profil tidak terbaca di tab. | 4_4: Berkas Solusiku (beranda, pinjaman, RIPLAY) memuat kantor operasional yang sudah ditutup; alamat tersebut tidak dipakai sebagai alamat_kantor. Tidak ada direksi, akta, atau laporan keuangan di berkas yang tersimpan. Putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019); arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong). | 3_6: Riwayat penting tidak masuk isian karena riwayat_perusahaan tidak termasuk isian tambahan untuk entitas ini: S057__live_01.txt memuat pengumuman penutupan kantor operasional Gedung Menara Prima berlaku sejak 30 September 2026 (penyesuaian lokasi). Siaran pers OJK tentang pemanggilan Solusiku terkait dugaan pelanggaran proses penagihan muncul di hasil cari.py (ojk.go.id), belum diunduh. Sumber S057 bersifat minim: hanya 4 berkas. | 2_1: Halaman situs live_01 memuat pengumuman penutupan Kantor Operasional di Jakarta Selatan berlaku 30 September 2026 ('penyesuaian lokasi operasional'); pengumuman ini tidak dikutip sebagai isian karena tidak masuk daftar isian inti, namun perlu diperhatikan penguji. Sertifikasi ISO 27001 dan keanggotaan AFPI (nomor 0121/REG/AFPI/2019) sudah ada di isian_sudah_ada dan tidak diubah. | : Arsip Wayback halaman depan (solusi-ku.id) tidak terbaca (biner atau kosong); halaman tambahan tidak tersedia. Hanya metadata Direktori OJK yang bisa dikutip. | 2: Situs SOLUSIKU (solusi-ku.id) di arsip Wayback hanya berisi kerangka aplikasi (SPA) tanpa teks. Tiga halaman tambahan yang diunduh (pinjaman, tentang kami, pinjaman karyawan) juga kosong sehingga dibuang. Tidak ada isian yang bisa dikutip. | 14_2: Tidak ada sumber legalitas di folder entitas. | 18_9: Entitas belum dibuka ulang di browser pada putaran ini. | 18d_5: P18d_5: S057__* tidak memuat akta, pemegang saham, modal, direksi, atau LK; RIPLAY.pdf sudah tersimpan | P18d_5 buka https://www.solusi-ku.id/ (hanya Kebijakan Perlindungan Konsumen, Mekanisme Pengaduan, RIPLAY; RIPLAY sudah tersimpan, dua lainnya bukan LK/perjanjian) | 18e_1: P18e_1: dari LK 2022 (auditan, teks lapisan, bukan OCR). Tidak ada paragraf Penekanan atau Hal Lain pada laporan auditor (judul dicari di berkas). Isian tahun_berdiri tidak termasuk tugas ini. Koordinator putaran 18e: kutipan ditambah kalimat akta perubahan No. 3 tanggal 17 Juni 2022 yang disebut di isi (akta perubahan, bukan pendirian) (akta_pendirian). Koordinator putaran 18e: kutipan ditambah kalimat akta perubahan modal (No. 03, 17 Juni 2022) yang disebut di isi (modal_disetor_aktual). Koordinator putaran 18e: kutipan ditambah judul tabel (tanggal posisi) dan baris jumlah (pemegang_saham). Koordinator putaran 18e: kutipan ditambah kalimat akta perubahan susunan pengurus dan baris Komisaris Utama; isi diperjelas per kolom tahun (direksi_komisaris). | 18e_2: P18e_2: laporan keuangan 2021 dibaca dari berkas lapisan teks; angka label-angka dipasangkan dan dicek dengan persamaan aset = liabilitas + ekuitas (cocok untuk 2021 dan 2020). | 18e_3: P18e_3: 2 isian 2019 terisi dari teks OCR (label dan angka sebaris, saldo cocok). 2 isian 2020 kosong (lihat penelusuran). Tidak ada data pribadi dalam isi atau kutipan."
   },
   {
    "kode": "S058",
@@ -25577,6 +26039,34 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S061/S061__p2_lk_2024_ocr__teks.pdf"
     },
+    "laporan_keuangan_2025": {
+     "isi": "Laporan keuangan auditan PT Progo Puncak Group per 31 Desember 2025 dan 2024 (lk2025.pdf di situs resmi pinjamin.com; angka dibaca dari OCR halaman 13-14): jumlah aset Rp82.603.754.381 (2024: Rp67.172.735.754), termasuk aset lancar Rp75.740.833.114 (2024: Rp57.561.807.842); jumlah liabilitas Rp53.756.022.098 (2024: Rp55.867.710.075), termasuk liabilitas lancar Rp53.408.634.272 (2024: Rp55.724.701.890); jumlah ekuitas Rp28.847.732.282 (2024: Rp11.305.025.679); modal ditempatkan dan disetor penuh 275.000 saham bernilai nominal Rp100.000, yaitu Rp27,5 miliar (OCR \"27.500.ooo.ooo\"; 2024: 125.000 saham, Rp12,5 miliar); saldo laba ditahan (Rp1.194.974.321) (2024: (Rp1.275.665.436)); pendapatan Rp254.294.691.007 (2024: Rp301.077.786.438); laba kotor Rp88.563.320.573 (2024: Rp98.269.824.755); laba usaha Rp2.730.283.527 (2024: Rp1.029.594.947); laba setelah pajak Rp2.534.277.143 (2024: Rp80.691.115); laba komprehensif Rp2.542.706.603 (2024: Rp80.691.115).",
+     "kutipan": "PT PROGO PUNCAK GROUP PT PROGO PUNCAK GROUP Laporan Posisi Keuangan Statements of Financial Position Per 31 Desember 2025 dan 2024 ... Jumlah Aset Lancar 75.740.833.114 57.561.807.842 Total Current Assets ... JUMLAH ASET 82.603.754.381 67.172.735.754 TOTAL ASSETS ... Jumlah Liabilitas Lancar 53.408.634.272 55.724.701.890 Total Current Liabilities ... JUMLAH LIABILITAS 53.756.022.098 55.867.710.075 TOTAL LIABILITIES ... Rp. 100.000,- per share ... 27.500.ooo.ooo ... Modal dasar ditempatkan Issued and fully paid capital 275.000 shares ... Modal saham - Nilai nominal 12.500.ooo.ooo Share capital ... dan disetor penuh 125.000 saham ... Laba ditahan (1.194.974.321 ) (1.275.665.436) Retained earning ... Jumlah Ekuitas 28.847.732.282 11.305.025.679 Total Equity ... Pendapatan 254.294.691.007 3], 15 301.077.786.438 Revenue ... Laba Kotor 88.563.320.573 98.269.824.755 Gross Profit ... Laba Usaha 2.730.283.527 1.029.594.947 Operating Profit ... MANFAAT PAJAK 2.534.277.143 80.691.115 PROFIT AFTER INCOME TAX ... Laba (Rugi) Komprehensif 2.542.706.603 80.691.115 Profit (Loss) Comprehensif",
+     "url": "https://pinjamin.com/lk2025.pdf",
+     "berkas": "sumber_halaman/S061__p2_lk_2025_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S061__p2_lk_2025_ocr.txt",
+     "sha256_txt": "ac7df2ec899e3c7ac36269b87b8ddcef627c2b98fe031f1eaeac7bc92f02d859",
+     "bukti_pdf": "mentah/S061/S061__p2_lk_2025.pdf",
+     "bukti_pdf_asli": "mentah/S061/S061__p2_lk_2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S061/S061__p2_lk_2025_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2025": {
+     "isi": "Laporan auditor independen No. 00035/3.0268/AU.1/09/0394-2/1/IV/2026 tanggal 24 April 2026 dari KAP Doli, Bambang, Sulistiyanto, Dadang & Ali (Cabang Jakarta Selatan; akuntan publik Dadang Mulyana, No. AP. 0394) atas laporan keuangan PT Progo Puncak Group per 31 Desember 2025: opini wajar dalam semua hal yang material (paragraf basis opini menyebut \"opini wajar tanpa pengecualian\"); tidak ada paragraf ketidakpastian material terkait kelangsungan usaha, penekanan suatu hal, maupun hal lain. Hal audit utama: (1) pengakuan pendapatan dari transaksi platform sebesar Rp254.294.691.007 untuk 2025; (2) pengelolaan bank escrow dan transaksi dana lender/borrower sesuai POJK No. 40 Tahun 2024; (3) estimasi pajak tangguhan (aset pajak tangguhan Rp380.539.452 menurut paragraf hal audit utama) dan kepatuhan perpajakan.",
+     "kutipan": "No. 00035/3.0268/AU.1/09/0394-2/1/IV/2026 ... Kepada Yth. Pemegang Saham, Dewan Komisaris, dan Direksi PT PROGO PUNCAK GROUP ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material, posisi keuangan Perusahaan tanggal 31 Desember 2025 ... basis bagi opini wajar tanpa pengecualian atas audit kami ... 1. Pengakuan Pendapatan dari Transaksi Platform ... informasi sebesar Rp254.294.691.007 untuk tahun 2025 ... 2. Pengelolaan Bank Escrow dan Transaksi Dana Lender/Borrower ... Sesuai POJK No. 40 Tahun 2024, Perusahaan wajib menggunakan escrow account ... 3. Estimasi Pajak Tangguhan dan Kepatuhan Perpajakan ... Perusahaan mencatat Aset Pajak Tangguhan sebesar Rp380.539.452 ... KANTOR AKUNTAN PUBLIK / PUBLIC ACCOUNTING FIRM DOLI, BAMBANG, SULISTIYANTO, DADANG & ALI ... Dadang Mulyana, CA., CFI., CPA., ASEAN CPA ... Nomor Register Akuntan Publik / Accountant Register Number No. AP. 0394 ... Jakarta, 24 April 2026 / April 24, 2026",
+     "url": "https://pinjamin.com/lk2025.pdf",
+     "berkas": "sumber_halaman/S061__p2_lk_2025.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S061__p2_lk_2025.txt",
+     "sha256_txt": "6bffce8478641c71341b4af6f24d49dda3f639523cc74194f9050e624513d876",
+     "bukti_pdf": "mentah/S061/S061__p2_lk_2025.pdf",
+     "bukti_pdf_asli": "mentah/S061/S061__p2_lk_2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S061/S061__p2_lk_2025__teks.pdf"
+    },
     "rencana_gagal_bayar": {
      "isi": "Keterlambatan dikenai denda; tindakan penagihan: online (telepon, WhatsApp, email), kunjungan tim, data dapat diberikan ke pihak ketiga penagih; biaya penagihan dibebankan ke pinjaman dengan total maksimal 100% pokok.",
      "kutipan": "dikenakan biaya tambahan berupa denda keterlambatan... Melakukan penagihan secara online baik melalui telepon,",
@@ -25705,7 +26195,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "13d_lk: Teks PDF hasil OCR; angka modal dicocokkan dengan gambar halaman 7 PDF asli (mentah/S061/S061__p2_lk_2024.pdf). | 10_3: Tidak ada kutipan yang memenuhi syarat. Modal disetor tidak dikutip karena angka OCR tidak terbaca pasti: S061__p2_lk_2024.txt baris 463-471 dan 553-555. | 9_7: Laporan keuangan audit (S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt) dicek sebagian; tidak ada catatan akta atau pemegang saham yang terbaca. | 8_6: Berkas bernama laporan keuangan audit ternyata halaman Tentang Pinjamin (pinjamin.com/tentang-kami, dicetak 23-12-2026 13:31 WITA); isinya tidak memuat angka laporan keuangan. Halaman menyebut Radityo Utomo Suhud sebagai Komisaris PT Progo Puncak Group; direksi_komisaris sudah ada dan tidak ditulis ulang. Nama dan persentase pemegang saham tidak tercantum. | 4_4: Laporan keuangan 2024 (S061__p2_lk_2024.txt) belum dikutip karena pencarian kata akta/direksi tidak menemukan baris yang cocok pada pemeriksaan ini. Pemegang saham dan alamat hanya ada di berkas entitas tanpa baris Sumber, sehingga tidak dipakai. Putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan). | 3_6: Laporan keuangan audit 2024 (pinjamin.com/lk2024.pdf) didapat dari hasil pencarian cari.py lalu diunduh dengan ambil.py. Dua PDF audit 2022 dan 2023 di arsip Wayback berupa gambar tanpa teks, sehingga tidak bisa dikutip. Angka laporan 2024 tidak bisa dipetakan dengan aman dari teks PDF. Pinjamin (PT Progo Puncak Group) tercantum sebagai anggota AFPI di hasil pencarian (pinjamin.com/tentang-kami), tetapi belum dipakai sebagai isian karena isian keanggotaan_asosiasi sudah ada. | : Nama di Direktori 'Pinjamin', nama di situs 'Pinjamwinwin' (pinjamwinwin.com). Halaman Kebijakan Privasi dan Syarat dan Ketentuan di arsip tidak terbaca. Arsip laporan keuangan hanya berisi judul statistik tanpa angka. | 14_5: Modal disetor dalam LK 2024 tercatat dua kelas nilai nominal (Rp100.000 dan Rp1.000.000) dengan kolom tahun tidak jelas, sehingga tidak diisikan. | 18_2: Entitas dengan dua jenis saham di LK 2024 belum jelas hubungannya dengan pemegang saham; tidak dipakai. | 18b_3: P18b_3: laporan auditor berkas S061__p2_lk_2024_ocr.txt (teks OCR; nama akuntan publik dan nomor izin AP tidak terbaca, sehingga tidak ditulis). | 18d_2: PDF terpotong: lk_20231211_audited2022.pdf dan lk_20231211_audited2023.pdf tidak bisa diunduh utuh (URL asli 200 4055 byte, Wayback terpotong 1 MiB). Permintaan manual #62 dan #63 dicatat (pinjamwinwin.com/assets/audited2022.pdf dan audited2023.pdf). Berkas lama tidak diubah. | 1_pulih: R4_8: Pinjamin (pinjamin.com; pendahulu pinjamwinwin.com). Footer situs bertuliskan PT Progo Puncak Group sehingga milik entitas. Halaman Laporan Keuangan hanya judul tautan tanpa isi PDF."
+   "catatan": "13d_lk: Teks PDF hasil OCR; angka modal dicocokkan dengan gambar halaman 7 PDF asli (mentah/S061/S061__p2_lk_2024.pdf). | 10_3: Tidak ada kutipan yang memenuhi syarat. Modal disetor tidak dikutip karena angka OCR tidak terbaca pasti: S061__p2_lk_2024.txt baris 463-471 dan 553-555. | 9_7: Laporan keuangan audit (S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt) dicek sebagian; tidak ada catatan akta atau pemegang saham yang terbaca. | 8_6: Berkas bernama laporan keuangan audit ternyata halaman Tentang Pinjamin (pinjamin.com/tentang-kami, dicetak 23-12-2026 13:31 WITA); isinya tidak memuat angka laporan keuangan. Halaman menyebut Radityo Utomo Suhud sebagai Komisaris PT Progo Puncak Group; direksi_komisaris sudah ada dan tidak ditulis ulang. Nama dan persentase pemegang saham tidak tercantum. | 4_4: Laporan keuangan 2024 (S061__p2_lk_2024.txt) belum dikutip karena pencarian kata akta/direksi tidak menemukan baris yang cocok pada pemeriksaan ini. Pemegang saham dan alamat hanya ada di berkas entitas tanpa baris Sumber, sehingga tidak dipakai. Putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan). | 3_6: Laporan keuangan audit 2024 (pinjamin.com/lk2024.pdf) didapat dari hasil pencarian cari.py lalu diunduh dengan ambil.py. Dua PDF audit 2022 dan 2023 di arsip Wayback berupa gambar tanpa teks, sehingga tidak bisa dikutip. Angka laporan 2024 tidak bisa dipetakan dengan aman dari teks PDF. Pinjamin (PT Progo Puncak Group) tercantum sebagai anggota AFPI di hasil pencarian (pinjamin.com/tentang-kami), tetapi belum dipakai sebagai isian karena isian keanggotaan_asosiasi sudah ada. | : Nama di Direktori 'Pinjamin', nama di situs 'Pinjamwinwin' (pinjamwinwin.com). Halaman Kebijakan Privasi dan Syarat dan Ketentuan di arsip tidak terbaca. Arsip laporan keuangan hanya berisi judul statistik tanpa angka. | 14_5: Modal disetor dalam LK 2024 tercatat dua kelas nilai nominal (Rp100.000 dan Rp1.000.000) dengan kolom tahun tidak jelas, sehingga tidak diisikan. | 18_2: Entitas dengan dua jenis saham di LK 2024 belum jelas hubungannya dengan pemegang saham; tidak dipakai. | 18b_3: P18b_3: laporan auditor berkas S061__p2_lk_2024_ocr.txt (teks OCR; nama akuntan publik dan nomor izin AP tidak terbaca, sehingga tidak ditulis). | 18b_k: Koordinator putaran 18e: domain lama pinjamwinwin.com kini dialihkan ke pinjamin.com. Tombol \"Laporan Keuangan yang telah diaudit\" di halaman Tentang Kami (tersimpan: sumber_halaman/S061__p2_p18e_pinjamin_tentang_kami.txt) membuka /lk2025.pdf dan /lk2024.pdf (terbaca di kode halaman: window.open). LK 2025 diunduh utuh sesuai Content-Length (mentah/S061/S061__p2_lk_2025.pdf, 14 halaman; tanpa catatan atas laporan keuangan). Opini dikutip dari lapisan teks; angka neraca dan laba rugi dikutip dari OCR luring halaman 13-14 karena lapisan teks mengacak urutan kolom (dicek: aset = liabilitas + ekuitas untuk 2025 dan 2024). Surat pernyataan direksi memuat alamat tempat tinggal pribadi, jadi bagian itu tidak dikutip. LK 2022 dan 2023 tidak lagi diterbitkan di domain baru (semua jalur mengembalikan halaman aplikasi). | 18d_2: PDF terpotong: lk_20231211_audited2022.pdf dan lk_20231211_audited2023.pdf tidak bisa diunduh utuh (URL asli 200 4055 byte, Wayback terpotong 1 MiB). Permintaan manual #62 dan #63 dicatat (pinjamwinwin.com/assets/audited2022.pdf dan audited2023.pdf). Berkas lama tidak diubah. | 1_pulih: R4_8: Pinjamin (pinjamin.com; pendahulu pinjamwinwin.com). Footer situs bertuliskan PT Progo Puncak Group sehingga milik entitas. Halaman Laporan Keuangan hanya judul tautan tanpa isi PDF."
   },
   {
    "kode": "S062",
@@ -27330,6 +27820,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_4_ocr__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2023": {
+     "isi": "Opini wajar dengan pengecualian (kecuali untuk dampak hal yang dijelaskan dalam paragraf basis untuk Opini Wajar dengan Pengecualian) atas laporan keuangan PT Solusi Teknologi Finansial tanggal 31 Desember 2023 dan untuk tahun yang berakhir pada tanggal tersebut. Kantor Akuntan Publik Andi Ruswandi Wisnu & Rekan; tanggal laporan 23 April 2024. Sumber: ringkasan satu halaman opini audit tahun 2023 yang diterbitkan PT.",
+     "kutipan": "Opini Wajar dengan Pengecualian ... Kami telah mengaudit laporan keuangan PT Solusi Teknologi Finansial ... Menurut opini kami, kecuali untuk dampak hal yang dijelaskan dalam paragraf basis ... Kantor Akuntan Publik Andi Ruswandi Wisnu & Rekan ... Nomor Izin Akuntan Publik: AP. 1425   00090 ... 23 April 2024",
+     "url": "https://drive.google.com/file/d/112pJ2YZlLH6SdNNcc77vIPegzjcc3tfw/view?usp=sharing",
+     "berkas": "sumber_halaman/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2_ocr.txt",
+     "sha256_txt": "46e632da326127626d190755b71f3fb409a89a0d75185f04fe345579980058b5",
+     "bukti_pdf": "mentah/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2.pdf",
+     "bukti_pdf_asli": "mentah/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S065/S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2_ocr__teks.pdf"
+    },
     "tenor_dan_plafon_lengkap": {
      "isi": "Limit pinjaman hingga Rp. 100.000.000 (RIPLAY situs) dan tanpa jaminan; peminjam dapat menentukan jangka waktu dan nominal.",
      "kutipan": "Limit Pinjaman : Hingga Rp. 100.000.000",
@@ -27458,7 +27962,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "10_2: LK yang dikutip: 2020 (_55), 2021 dan 2022 (_56_5, _56), 2023 (_56_2_ocr). LK 2024 (_56_3_ocr): total aset 8.479.695.769 dan pendapatan 8.068.857.271 terbaca, tetapi liabilitas dan ekuitas rusak, tidak dikutip. LK 2025 (_56_4_ocr): angka rusak, tidak dikutip. Modal dasar pada catatan 12 LK 2022 tertulis Rp.2.500.OOO.000 (OCR rusak), tidak dikutip. Nomor AHU pada OCR tertulis 'AHU-044908.AH.01 .01 Tahun 20138' (digit rusak), tidak dikutip. | 9_3: Berkas S065 di disk tidak memuat akta, modal, atau laporan keuangan. Permintaan unduh manual #55 (laporan audit 2020 di Google Drive) dan #56 (tentang kami, 6 tautan Drive) sudah dicatat. Pemegang saham dan direksi S065 sudah ada di isian lama dan tidak ditulis ulang. | 4_3: Pengumuman Direksi (27 Okt 2023) memuat perubahan pemegang saham tetapi tidak menyebut nama direksi maupun rencana SDM. | 3_5: Situs www.modalnasional.co.id memuat pengumuman OJK 2023 tentang perubahan pemegang saham (77,38% dan 22,62%); itu sudah tercakup pada isian pemegang_saham yang ada, sehingga tidak diulang. Tidak ada angka keuangan atau profil SDM yang tersimpan. | 2_4: Fakta lama (Google Play, tenor 21 tahun ke atas, dan produk lengkap) berkas sumbernya tidak ada di disk, dan halaman Google Play tidak dibuka ulang di sesi ini, jadi dihapus. Bunga di RIPLAY 2025 (0,3% per hari) berbeda dengan RIPLAY situs terbaru (0,1%-0,3% per hari); isian biaya memakai yang terbaru. Pemegang saham sudah terisi sebelumnya dan tidak diubah. | : Biaya tanda tangan elektronik Rp10.000 dan denda keterlambatan 0,3% dibebankan kepada peminjam, sehingga tidak masuk isian biaya perusahaan; isian pendapatan hanya memuat bunga. Direksi tidak tercantum di sumber. | 18b_1: P18b_1: S065 lima laporan auditor (LK 2020, 2021, 2022, 2024, 2025). Tidak ada laporan untuk 2023. | 1_pulih: R4_2: Situs hidup 7 Des 2026. Copyright 2018-2026 menandai tahun mulai operasi situs, bukan akta pendirian, sehingga tahun_berdiri tidak diisi. Angka plafon berbeda antara RIPLAY situs (Rp100 juta) dan Google Play (Rp20 juta); keduanya dicatat apa adanya."
+   "catatan": "10_2: LK yang dikutip: 2020 (_55), 2021 dan 2022 (_56_5, _56), 2023 (_56_2_ocr). LK 2024 (_56_3_ocr): total aset 8.479.695.769 dan pendapatan 8.068.857.271 terbaca, tetapi liabilitas dan ekuitas rusak, tidak dikutip. LK 2025 (_56_4_ocr): angka rusak, tidak dikutip. Modal dasar pada catatan 12 LK 2022 tertulis Rp.2.500.OOO.000 (OCR rusak), tidak dikutip. Nomor AHU pada OCR tertulis 'AHU-044908.AH.01 .01 Tahun 20138' (digit rusak), tidak dikutip. | 9_3: Berkas S065 di disk tidak memuat akta, modal, atau laporan keuangan. Permintaan unduh manual #55 (laporan audit 2020 di Google Drive) dan #56 (tentang kami, 6 tautan Drive) sudah dicatat. Pemegang saham dan direksi S065 sudah ada di isian lama dan tidak ditulis ulang. | 4_3: Pengumuman Direksi (27 Okt 2023) memuat perubahan pemegang saham tetapi tidak menyebut nama direksi maupun rencana SDM. | 3_5: Situs www.modalnasional.co.id memuat pengumuman OJK 2023 tentang perubahan pemegang saham (77,38% dan 22,62%); itu sudah tercakup pada isian pemegang_saham yang ada, sehingga tidak diulang. Tidak ada angka keuangan atau profil SDM yang tersimpan. | 2_4: Fakta lama (Google Play, tenor 21 tahun ke atas, dan produk lengkap) berkas sumbernya tidak ada di disk, dan halaman Google Play tidak dibuka ulang di sesi ini, jadi dihapus. Bunga di RIPLAY 2025 (0,3% per hari) berbeda dengan RIPLAY situs terbaru (0,1%-0,3% per hari); isian biaya memakai yang terbaru. Pemegang saham sudah terisi sebelumnya dan tidak diubah. | : Biaya tanda tangan elektronik Rp10.000 dan denda keterlambatan 0,3% dibebankan kepada peminjam, sehingga tidak masuk isian biaya perusahaan; isian pendapatan hanya memuat bunga. Direksi tidak tercantum di sumber. | 18b_1: P18b_1: S065 lima laporan auditor (LK 2020, 2021, 2022, 2024, 2025). Tidak ada laporan untuk 2023. | 18f_9: P18f_9: nama berkas menyebut 2024 atau 2025, tetapi isi opini adalah tahun buku 2023. | 1_pulih: R4_2: Situs hidup 7 Des 2026. Copyright 2018-2026 menandai tahun mulai operasi situs, bukan akta pendirian, sehingga tahun_berdiri tidak diisi. Angka plafon berbeda antara RIPLAY situs (Rp100 juta) dan Google Play (Rp20 juta); keduanya dicatat apa adanya."
   },
   {
    "kode": "S066",
@@ -28955,6 +29459,104 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S069/S069__p2_lk_2024_ocr_penuh__teks.pdf"
     },
+    "laporan_keuangan_2021": {
+     "isi": "Tahun buku 31 Desember 2021: total liabilitas Rp1.367.946.404; total ekuitas Rp10.070.146.018; pendapatan Rp2.910.570.741; rugi neto (Rp6.363.584.039).",
+     "kutipan": "TOTAL LIABILITAS   1.367.946.404 ... TOTAL EKUITAS   10.070.146.018 ... PENDAPATAN   2.910.570.741 ... RUGI NETO   (6.363.584.039 )",
+     "url": "https://storage.googleapis.com/static-funderportal-production/financial-document/2021/Laporan_Keuangan_Audited_2021_-_PT_Mekar_Investama_Sampoerna.pdf",
+     "berkas": "sumber_halaman/S069__p2_lk_audited_2021_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S069__p2_lk_audited_2021_ocr.txt",
+     "sha256_txt": "961c4c5fdc3920fc0ecb946f87ef3b7784e5e47eda7da870467db4bfdc26b890",
+     "bukti_pdf": "mentah/S069/S069__p2_lk_audited_2021.pdf",
+     "bukti_pdf_asli": "mentah/S069/S069__p2_lk_audited_2021.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S069/S069__p2_lk_audited_2021_ocr__teks.pdf"
+    },
+    "laporan_keuangan_2022": {
+     "isi": "Tahun buku 31 Desember 2022: jumlah aset Rp9.859.073.968; jumlah liabilitas Rp1.623.936.088; jumlah ekuitas Rp8.235.137.880; pendapatan Rp9.505.701.616; rugi bersih (Rp1.941.549.618).",
+     "kutipan": "JUMLAH ASET   9.859.073.968 ... JUMLAH LIABILITAS   1.623.936.088 ... JUMLAH EKUITAS   8.235.137.880 ... PENDAPATAN   9.505.701.616 ... RUGI BERSIH   (1.941.549.618)",
+     "url": "https://storage.googleapis.com/static-funderportal-production/financial-document/2022/Laporan_Keuangan_Audited_2022_-_PT_Mekar_Investama_Sampoerna.pdf",
+     "berkas": "sumber_halaman/S069__p2_lk_audited_2022_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S069__p2_lk_audited_2022_ocr.txt",
+     "sha256_txt": "e49d0a1de8d2a5b0a3269abe1710973dc16b0e18482d326ef1dbf8bae350d95b",
+     "bukti_pdf": "mentah/S069/S069__p2_lk_audited_2022.pdf",
+     "bukti_pdf_asli": "mentah/S069/S069__p2_lk_audited_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S069/S069__p2_lk_audited_2022_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2021": {
+     "isi": "Laporan auditor independen No. 00663/2.1051/AU.1/09/0269-4/1/V/2022 tanggal 17 Mei 2022 dari KAP Kosasih, Nurdiyaman, Mulyadi, Tjahjo & Rekan, ditandatangani Drs. Nunu Nurdiyaman, CPA (AP. 0269). Jenis opini: wajar, dalam semua hal yang material, tanpa kata kecuali. Sumber: teks OCR laporan keuangan 2021.",
+     "kutipan": "Laporan No. 00663/2.1051/AU.1/09/0269-4/1/V/2022 ... KOSASIH, NURDIYAMAN, MULYADI, TJAHJO & REKAN ... Drs. Nunu Nurdiyaman, CPA ... Izin Akuntan Publik No./ Public Accountant License No. AP. 0269 ... 17 Mei 2022/ May 17, 2022 ... Menurut opini kami, laporan keuangan terlampir menyajikan ... secara wajar, dalam semua hal yang material, posisi keuangan",
+     "url": "https://storage.googleapis.com/static-funderportal-production/financial-document/2021/Laporan_Keuangan_Audited_2021_-_PT_Mekar_Investama_Sampoerna.pdf",
+     "berkas": "sumber_halaman/S069__p2_lk_audited_2021_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S069__p2_lk_audited_2021_ocr.txt",
+     "sha256_txt": "961c4c5fdc3920fc0ecb946f87ef3b7784e5e47eda7da870467db4bfdc26b890",
+     "bukti_pdf": "mentah/S069/S069__p2_lk_audited_2021.pdf",
+     "bukti_pdf_asli": "mentah/S069/S069__p2_lk_audited_2021.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S069/S069__p2_lk_audited_2021_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2022": {
+     "isi": "Laporan auditor independen No. 00021/2.0904/AU.1/09/0275-1/1/IV/2023 tanggal 26 April 2023 dari KAP Teguh Heru & Rekan (Teguh Heru Irianto, CA, CPA; AP.0275). Jenis opini: wajar, dalam semua hal yang material. Sumber: teks laporan keuangan 2022.",
+     "kutipan": "Report No.: 00021/2.0904/AU.1/09/0275-1/1/IV/2023 ... KAP TEGUH HERU & REKAN ... Teguh Heru Irianto, CA, CPA ... Nomor Registrasi Akuntan Publik/ Public Accountant Registration AP.0275 ... 26 April 2023/ April 26, 2023 ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material",
+     "url": "https://storage.googleapis.com/static-funderportal-production/financial-document/2022/Laporan_Keuangan_Audited_2022_-_PT_Mekar_Investama_Sampoerna.pdf",
+     "berkas": "sumber_halaman/S069__p2_lk_audited_2022.txt",
+     "asal": "halaman diakses langsung (2027-01-02 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S069__p2_lk_audited_2022.txt",
+     "sha256_txt": "984df6eed2d3eb49b68b4ace467208e9d2004fb53fddb67c60cf9e2ec12277dc",
+     "bukti_pdf": "mentah/S069/S069__p2_lk_audited_2022.pdf",
+     "bukti_pdf_asli": "mentah/S069/S069__p2_lk_audited_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S069/S069__p2_lk_audited_2022__teks.pdf"
+    },
+    "laporan_keuangan_2023": {
+     "isi": "Laporan posisi keuangan dan laba rugi PT Mekar Investama Teknologi (d/h PT Mekar Investama Sampoerna) per 31 Desember 2023: jumlah aset 8.314.534.148; jumlah liabilitas 931.626.625; jumlah ekuitas 7.382.907.523. Pendapatan tahun 2023 14.997.358.151; rugi neto tahun berjalan (947.629.577).",
+     "kutipan": "TOTAL ASET   8.314.534.148   9.859.073.968   TOTAL ASSETS ... TOTAL LIABILITAS   931.626.625   1.623.936.088   TOTAL LIABILITIES ... EKUITAS NETO   7.382.907.523   8.235.137.880   NET EQUITY ... PENDAPATAN   14.997.358.151   3 14   9.505.701.616   REVENUES ... RUGI NETO   (947.629.577)   (1.941.549.618)   NET LOSS",
+     "url": "https://storage.googleapis.com/static-funderportal-production/financial-document/2023/Laporan_Keuangan_Audited_2023_-_PT_Mekar_Investama_Teknologi_dh_PT_Mekar_Investama_Sampoerna.pdf",
+     "berkas": "sumber_halaman/S069__p2_lk_audited_2023_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S069__p2_lk_audited_2023_ocr.txt",
+     "sha256_txt": "f34af29c90c9faa01fb7a56cad75cda425f132a7889977b7521950c53389304e",
+     "bukti_pdf": "mentah/S069/S069__p2_lk_audited_2023.pdf",
+     "bukti_pdf_asli": "mentah/S069/S069__p2_lk_audited_2023.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S069/S069__p2_lk_audited_2023_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2023": {
+     "isi": "Laporan auditor independen No. 00997/2.1133/Au.1/09/1692-1/1/N/2024, ditandatangani 29 April 2024 oleh KAP Paul Hadiwinata, Hidajat, Arsono, Retno, Palilingan & Rekan; akuntan publik Riva Utama Winata, CPA, Izin Akuntan Publik AP. 1692. Opini: menyajikan secara wajar dalam semua hal yang material (opini wajar, tanpa kata kecuali). Paragraf Hal Lain: LK 31 Desember 2022 diaudit auditor independen lain dengan opini tanpa modifikasian pada tanggal 26 April 2023.",
+     "kutipan": "Laporan No. 00997/2.1133/Au.1/09/1692-1/1/N/2024 ... Menurut opini kami, laporan keuangan terlampir ... menyajikan secara wajar dalam semua hal yang material, ... Paul Hadiwinata, Hidajat, Arsono, Retno, Palilingan & Rekan ... Riva Utama Winata, CPA   00997 ... Izin Akuntan Publik/Public Accountant License No. AP. 1692 ... 29 April 2024/ April 29, 2024 ... menyatakan opini tanpa modifikasian atas laporan ... keuangan tersebut pada tanggal 26 April 2023.",
+     "url": "https://storage.googleapis.com/static-funderportal-production/financial-document/2023/Laporan_Keuangan_Audited_2023_-_PT_Mekar_Investama_Teknologi_dh_PT_Mekar_Investama_Sampoerna.pdf",
+     "berkas": "sumber_halaman/S069__p2_lk_audited_2023_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S069__p2_lk_audited_2023_ocr.txt",
+     "sha256_txt": "f34af29c90c9faa01fb7a56cad75cda425f132a7889977b7521950c53389304e",
+     "bukti_pdf": "mentah/S069/S069__p2_lk_audited_2023.pdf",
+     "bukti_pdf_asli": "mentah/S069/S069__p2_lk_audited_2023.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S069/S069__p2_lk_audited_2023_ocr__teks.pdf"
+    },
+    "laporan_keuangan_2024": {
+     "isi": "Laporan posisi keuangan dan laba rugi PT Mekar Investama Teknologi per 31 Desember 2024: jumlah aset 14.360.294.365; jumlah liabilitas 7.186.724.677; jumlah ekuitas 7.173.569.688. Pendapatan tahun 2024 10.379.127.839; rugi neto tahun berjalan (9.701.837.835).",
+     "kutipan": "TOTAL ASET   14.360.294.365   8.314.534.148   TOTAL ASSETS ... TOTAL LIABILITAS   7.186.724.677   931.626.625   TOTAL LIABILITIES ... EKUITAS NETO   7.173.569.688   7.382.907.523   NET EQUITY ... PENDAPATAN   10.379.127.839   3,16   14.997.358.151   REVENUES ... RUGI NETO   (9.701.837.835)   (947.629.577)   NET LOSS",
+     "url": "https://mekar.id/financial-statements/2024/download/",
+     "berkas": "sumber_halaman/S069__p2_lk_2024_ocr_penuh.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S069__p2_lk_2024_ocr_penuh.txt",
+     "sha256_txt": "f281c41482ad2ac25c1762c1fdbb61c7653850c57d96c9567c04e4acce62096d",
+     "bukti_pdf": "mentah/S069/S069__p2_lk_2024.pdf",
+     "bukti_pdf_asli": "mentah/S069/S069__p2_lk_2024.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S069/S069__p2_lk_2024_ocr_penuh__teks.pdf"
+    },
     "rencana_data": {
      "isi": "Mekar menerapkan langkah teknis dan organisatoris untuk melindungi data pribadi (pengendalian akses, autentikasi, enkripsi, pencatatan aktivitas, monitoring); pemrosesan identitas/tanda tangan elektronik melibatkan Privy; berita Maret 2026 menyebut pembaruan sertifikasi ISO 27001.",
      "kutipan": "Mekar menerapkan langkah teknis dan organisatoris yang diperlukan untuk melindungi Data Pribadi dari akses, penggunaan, perubahan, pengungkapan, kehilangan, kerusakan, atau pemrosesan yang tidak sah. ... Langkah tersebut dapat mencakup pengendalian akses, autentikasi, enkripsi, pencatatan aktivitas, monitoring, pengamanan infrastruktur, pengelolaan hak akses, pengelolaan risiko, serta pengendalian keamanan lainnya sesuai dengan kebutuhan dan tingkat risiko.",
@@ -29111,7 +29713,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "13d_biaya: Diambil dari sumber yang sudah tersimpan offline; bidang yang sudah terisi tidak ditimpa. | 9_5: Tidak ada isian baru yang dapat dikutip. | 4_14: Laporan keuangan audit 2025 dan 2024 diunduh dari tautan mekar.id/financial-statements. Angka pendapatan diambil dari baris berlabel PENDAPATAN pada tahun 2025 dan 2024. Kolom laba dan total aset pada hasil OCR tidak dipastikan urutan tahunnya, sehingga tidak dikutip. | 3_6: Halaman mekar.id yang tersimpan dipakai sebagai situs resmi. Angka penyaluran dan TKB90 berasal dari halaman web yang dapat berubah, tanggal ambil tidak sama dengan tanggal pembaruan halaman. Isian biaya belum ada rincian yang bisa dikutip. | : Halaman depan menyebut aplikasi mekar.id di Play Store bukan aplikasi resmi. Biaya layanan dan imbal hasil diambil dari halaman depan (diperbarui 29 Des 2023). Tidak ada rencana data atau direksi di sumber. | 14_3: LK 2025 hanya memuat modal, bukan akta pendirian. | 18_7: Entitas ini punya LK 2024 dan 2025 di sumber_halaman; tidak ada akta pendirian di dalamnya. | 18_k: Koordinator putaran 18: laporan_keuangan_opini_auditor (LK 2025) dan laporan_keuangan_opini_auditor_2024 (LK 2024) dari teks OCR luring semua halaman PDF LK audit di situs mekar.id (mentah/S069/S069__p2_lk_2025.pdf dan S069__p2_lk_2024.pdf). Angka romawi bulan nomor laporan 2025 terbaca \"1V\" (teks Indonesia) dan \"111\" (teks Inggris); tanggal laporan 24 April 2026. | 18d_4: P18d_4: halaman Tentang Kami (S069__p2_p18d_tentang_about.txt) memuat daftar pemegang saham (Linkki Singapore, Pte. Ltd; PT Sejahtera Mekar Investama) tanpa persentase dan tanggal, sehingga tidak dikutip. | 1_pulih: R4_7: Tautan \"Laporan Keuangan\" di situs tanpa isi teks laporan. r3_hal_1-8 arsip 2015-2019 (tidak memuat laporan). Jumlah karyawan tidak disebut."
+   "catatan": "13d_biaya: Diambil dari sumber yang sudah tersimpan offline; bidang yang sudah terisi tidak ditimpa. | 9_5: Tidak ada isian baru yang dapat dikutip. | 4_14: Laporan keuangan audit 2025 dan 2024 diunduh dari tautan mekar.id/financial-statements. Angka pendapatan diambil dari baris berlabel PENDAPATAN pada tahun 2025 dan 2024. Kolom laba dan total aset pada hasil OCR tidak dipastikan urutan tahunnya, sehingga tidak dikutip. | 3_6: Halaman mekar.id yang tersimpan dipakai sebagai situs resmi. Angka penyaluran dan TKB90 berasal dari halaman web yang dapat berubah, tanggal ambil tidak sama dengan tanggal pembaruan halaman. Isian biaya belum ada rincian yang bisa dikutip. | : Halaman depan menyebut aplikasi mekar.id di Play Store bukan aplikasi resmi. Biaya layanan dan imbal hasil diambil dari halaman depan (diperbarui 29 Des 2023). Tidak ada rencana data atau direksi di sumber. | 14_3: LK 2025 hanya memuat modal, bukan akta pendirian. | 18_7: Entitas ini punya LK 2024 dan 2025 di sumber_halaman; tidak ada akta pendirian di dalamnya. | 18_k: Koordinator putaran 18: laporan_keuangan_opini_auditor (LK 2025) dan laporan_keuangan_opini_auditor_2024 (LK 2024) dari teks OCR luring semua halaman PDF LK audit di situs mekar.id (mentah/S069/S069__p2_lk_2025.pdf dan S069__p2_lk_2024.pdf). Angka romawi bulan nomor laporan 2025 terbaca \"1V\" (teks Indonesia) dan \"111\" (teks Inggris); tanggal laporan 24 April 2026. | 18d_4: P18d_4: halaman Tentang Kami (S069__p2_p18d_tentang_about.txt) memuat daftar pemegang saham (Linkki Singapore, Pte. Ltd; PT Sejahtera Mekar Investama) tanpa persentase dan tanggal, sehingga tidak dikutip. | 18f_7: P18f_7: dokumen memakai nama lama PT Mekar Investama Sampoerna (entitas sama). Nama di daftar PT Mekar InvestamaTeknologi. LK 2022 memuat pembanding 2021 yang tidak diisi; hanya tahun buku 2021 dan 2022 dari berkas tugas. | 18f_8: P18f_8: nama di dokumen PT MEKAR INVESTAMA TEKNOLOGI (d/h PT MEKAR INVESTAMA SAMPOERNA), sama dengan nama_pt daftar. Sumber LK 2023 dan opini 2023 dari berkas OCR audit 2023 (opini tidak ada di teks lapisan). LK 2024 dari berkas OCR penuh 2024; opini 2024 tidak termasuk tugas P18f_8. | 1_pulih: R4_7: Tautan \"Laporan Keuangan\" di situs tanpa isi teks laporan. r3_hal_1-8 arsip 2015-2019 (tidak memuat laporan). Jumlah karyawan tidak disebut."
   },
   {
    "kode": "S070",
@@ -32385,6 +32987,34 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S077/S077__tambahan_1.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S077/S077__tambahan_1__teks.pdf"
     },
+    "laporan_keuangan_opini_auditor_2024": {
+     "isi": "Opini wajar (tanpa modifikasian) atas laporan keuangan PT Idana Solusi Sejahtera per 31 Desember 2024, menurut Opini Audit 2024 pada ringkasan satu halaman yang diterbitkan PT. Laporan ini disajikan berdasarkan hasil Laporan Auditor Independen KAP KANAKA PURADIREDJA, SUHARTONO. Nomor dan tanggal laporan auditor tidak tertulis.",
+     "kutipan": "Opini Audit 2024: ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material ... Laporan Auditor Independen KAP KANAKA PURADIREDJA, SUHARTONO.",
+     "url": "https://www.cairin.id/cairin/files/reports/LaporanKeuanganTahunanAudited2024.pdf",
+     "berkas": "sumber_halaman/S077__live_pdf_01.txt",
+     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S077__live_pdf_01.txt",
+     "sha256_txt": "efe2e379a20edc9b9ac1b005856e334be99bd3764ecfe24fbf1a01546c30c160",
+     "bukti_pdf": "dokumen_resmi/S077/live_01_LaporanKeuanganTahunanAudited2024.pdf",
+     "bukti_pdf_asli": "dokumen_resmi/S077/live_01_LaporanKeuanganTahunanAudited2024.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S077/S077__live_pdf_01__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2025": {
+     "isi": "Opini wajar (tanpa modifikasian) atas laporan keuangan PT Idana Solusi Sejahtera per 31 Desember 2025, menurut Opini Audit 2025 pada ringkasan satu halaman yang diterbitkan PT. Laporan ini disajikan berdasarkan hasil Laporan Auditor Independen KAP KANAKA PURADIREDJA, SUHARTONO. Nomor dan tanggal laporan auditor tidak tertulis.",
+     "kutipan": "Opini Audit 2025: ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material ... Laporan Auditor Independen KAP KANAKA PURADIREDJA, SUHARTONO.",
+     "url": "https://www.cairin.id/cairin/files/reports/LaporanKeuanganTahunanAudited2025.pdf",
+     "berkas": "sumber_halaman/S077__live_pdf_02.txt",
+     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S077__live_pdf_02.txt",
+     "sha256_txt": "feb5968b716733f13dd0695f4f78e6d0457461d749fc2329de9c2b8a6695c751",
+     "bukti_pdf": "dokumen_resmi/S077/live_02_LaporanKeuanganTahunanAudited2025.pdf",
+     "bukti_pdf_asli": "dokumen_resmi/S077/live_02_LaporanKeuanganTahunanAudited2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S077/S077__live_pdf_02__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Idana Solusi Sejahtera, izin usaha KEP-29/D.05/2021 tanggal 2021-04-21",
      "kutipan": "PT Idana Solusi Sejahtera\n  \n  Cairin\n  \n  KEP-29/D.05/2021",
@@ -32429,7 +33059,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "10_6: Tidak ada isian baru. Label TKB90 pada arsip 2022 kosong dan tidak dikutip. Cairin menyebut keanggotaan AFPI pada S077__live_04.txt, tetapi isian itu sudah ada dan tidak ditulis ulang. | 9_4: LK 2024 audited (S077__live_pdf_01.txt, KAP Kanaka Puradiredja Suhartono) hanya memuat posisi keuangan dan laba rugi. Direksi diambil dari arsip 2022 karena halaman live tidak memuatnya sebagai teks. Tab Chrome bersama macet. | 4_15: Halaman situs Cairin dan LK 2024/2025 (PDF) tersimpan; wilayah belum ditemukan kutipan persis. | 3_4: Entitas sukses. Laporan keuangan 2025 ada di S077__live_pdf_02.txt (pendapatan 275.344.533.007; jumlah aset 67.534.949.584; ekuitas 28.370.184.199, dalam rupiah). Isian laporan_keuangan sudah ada dan tidak diubah. Nilai TKB90 pada arsip Wayback tidak tercantum, sehingga tkb90 tetap kosong. | 2_5: Syarat usia bertentangan antara halaman RIPLAY 2026 (18-60 tahun) dan arsip 2022 (minimal 21 tahun pada syarat dan ketentuan). Kutipan 2026 dipakai. Daftar direksi dan pemegang saham hanya dari arsip 2022 dan mungkin sudah berubah. Angka 'Lain-lain' di laporan keuangan dicatat seperti tertulis pada PDF. Isian sertifikasi dan mitra kerja sama tidak ditemukan. | : Sumber: halaman about dan cost situs cairin.id (arsip 2022). Tambahan_3 (halaman kontak) tidak dipakai karena tidak memuat fakta yang dibutuhkan. Halaman depan entitas hanya berisi judul. Bunga 0,3% per hari dan contoh pinjaman Rp 2.000.000 dengan tenor 2 bulan ada di halaman biaya, tetapi isian tenor hanya memakai contoh pertama. Pendapatan: sumber tidak menyatakan secara eksplisit bagian pendapatan platform, hanya komponen biaya pada simulasi. | 2: Sumber arsip cairin.id (2022): halaman tentang, biaya, dan kontak. Halaman tambahan memuat teks serupa. Jumlah karyawan tidak tersedia. Contoh biaya di sumber dipakai sebagai pendapatan, bukan biaya perusahaan. | 14_2: Hanya kalimat umum tentang pendirian; nomor akta tidak ditemukan. | 18_2: Laporan keuangan audited 2024 dan 2025 sudah di daftar; isinya belum memuat modal disetor pada hasil pencarian. | 18c_5: P18c_5: tidak ada fakta yang lolos; 'Informasi Pemegang Saham' di tambahan_1 tidak dipakai karena bukan isian yang dikerjakan"
+   "catatan": "10_6: Tidak ada isian baru. Label TKB90 pada arsip 2022 kosong dan tidak dikutip. Cairin menyebut keanggotaan AFPI pada S077__live_04.txt, tetapi isian itu sudah ada dan tidak ditulis ulang. | 9_4: LK 2024 audited (S077__live_pdf_01.txt, KAP Kanaka Puradiredja Suhartono) hanya memuat posisi keuangan dan laba rugi. Direksi diambil dari arsip 2022 karena halaman live tidak memuatnya sebagai teks. Tab Chrome bersama macet. | 4_15: Halaman situs Cairin dan LK 2024/2025 (PDF) tersimpan; wilayah belum ditemukan kutipan persis. | 3_4: Entitas sukses. Laporan keuangan 2025 ada di S077__live_pdf_02.txt (pendapatan 275.344.533.007; jumlah aset 67.534.949.584; ekuitas 28.370.184.199, dalam rupiah). Isian laporan_keuangan sudah ada dan tidak diubah. Nilai TKB90 pada arsip Wayback tidak tercantum, sehingga tkb90 tetap kosong. | 2_5: Syarat usia bertentangan antara halaman RIPLAY 2026 (18-60 tahun) dan arsip 2022 (minimal 21 tahun pada syarat dan ketentuan). Kutipan 2026 dipakai. Daftar direksi dan pemegang saham hanya dari arsip 2022 dan mungkin sudah berubah. Angka 'Lain-lain' di laporan keuangan dicatat seperti tertulis pada PDF. Isian sertifikasi dan mitra kerja sama tidak ditemukan. | : Sumber: halaman about dan cost situs cairin.id (arsip 2022). Tambahan_3 (halaman kontak) tidak dipakai karena tidak memuat fakta yang dibutuhkan. Halaman depan entitas hanya berisi judul. Bunga 0,3% per hari dan contoh pinjaman Rp 2.000.000 dengan tenor 2 bulan ada di halaman biaya, tetapi isian tenor hanya memakai contoh pertama. Pendapatan: sumber tidak menyatakan secara eksplisit bagian pendapatan platform, hanya komponen biaya pada simulasi. | 2: Sumber arsip cairin.id (2022): halaman tentang, biaya, dan kontak. Halaman tambahan memuat teks serupa. Jumlah karyawan tidak tersedia. Contoh biaya di sumber dipakai sebagai pendapatan, bukan biaya perusahaan. | 14_2: Hanya kalimat umum tentang pendirian; nomor akta tidak ditemukan. | 18_2: Laporan keuangan audited 2024 dan 2025 sudah di daftar; isinya belum memuat modal disetor pada hasil pencarian. | 18c_5: P18c_5: tidak ada fakta yang lolos; 'Informasi Pemegang Saham' di tambahan_1 tidak dipakai karena bukan isian yang dikerjakan | 18f_4: P18f_4: S077 berkas ringkasan satu halaman terbitan PT (PDF keuangan tahunan di situs PT). Nama PT sama dengan nama_pt. Nama KAP tertulis di ringkasan; nomor dan tanggal laporan tidak tertulis."
   },
   {
    "kode": "S078",
@@ -35410,6 +36040,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S085/S085__r3_dok_lk_2_ocr__teks.pdf"
     },
+    "laporan_keuangan_2024": {
+     "isi": "Laporan keuangan tahun buku 31 Desember 2024 (Rupiah): jumlah aset 6.352.596.663; jumlah liabilitas 6.711.911.435; jumlah ekuitas (defisiensi modal) (359.314.772) (aset = liabilitas + ekuitas); pendapatan neto 54.700.000; rugi tahun berjalan (4.850.593.204).",
+     "kutipan": "JUMLAH ASET 6.352.596.663 8.089.387.774 9.210.296.444 TOTAL ASSETS ... JUMLAH LIABILITAS 6.711.911.435 3.606.856.896 72.711.811 TOTAL LIABILITIES ... (DEFISIENSI MODAL) ( 359.314.772 ) ... Pendapatan neto 54.700.000 ... RUGI TAHUN BERJALAN ( 4.850.593.204 )",
+     "url": "https://web.archive.org/web/20251214050054/https://danamerdeka.co.id/downloads/LAPORAN_KEUANGAN_DANAMERDEKA_2024.pdf",
+     "berkas": "sumber_halaman/S085__p2_wb_20251214_lk_2024.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S085__p2_wb_20251214_lk_2024.txt",
+     "sha256_txt": "71b9ef13ffb86639d470c5f48a51ab84b615737534ad6e85162bcda8cfb2bde2",
+     "bukti_pdf": "mentah/S085/S085__p2_wb_20251214_lk_2024.pdf",
+     "bukti_pdf_asli": "mentah/S085/S085__p2_wb_20251214_lk_2024.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S085/S085__p2_wb_20251214_lk_2024__teks.pdf"
+    },
     "layanan": {
      "isi": "Layanan peminjaman dana secara online (P2P lending) dengan analisa kredit menyeluruh, mitigasi risiko, dan transparansi profil UMKM; pencairan hari yang sama bila persyaratan terpenuhi.",
      "kutipan": "Adalah layanan peminjaman dana secara online.",
@@ -35562,7 +36206,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "9_9: Halaman tentang kami memuat pemegang saham dan laporan keuangan audit 2020-2025 yang sudah tercatat di isian sebelumnya. Profil AFPI tidak tersedia (404). | 4_14: Diperoleh dari LK 2024 arsip Wayback (ambil.py/arsip.py, 2026-12-22). Akta dan pengesahan Menteri ditulis sesuai catatan LK; nomor AHU perubahan 2024 tercatat di sumber yang sama dan tidak dipakai karena bukan akta pendirian. Halaman Tentang Kami Danamerdeka dibuka lewat tab.py P4_14; halaman ini juga memuat tautan laporan keuangan audit 2020 sampai 2022 yang belum diunduh karena LK 2023 dan 2024 sudah ada di sumber. | 3_10: Entitas sukses (berizin OJK, KEP-48/D.05/2020). Laporan keuangan 2022 dan 2023 berupa PDF yang disimpan sebagai hasil OCR (Windows OCR), jadi beberapa angka mungkin salah baca, dan kutipan diambil apa adanya dari teks OCR. Laporan 2022 memakai opini wajar dengan pengecualian; laporan 2023 memakai opini wajar dengan paragraf ketidakpastian material. Angka pendapatan 2023 dan 2022 tidak sebanding, dan tercatat seperti itu. | 2_1: Fakta lama tenor_dan_plafon_lengkap (FAQ 2018), pendapatan (FAQ 2018), tkb90 (2019), mitra_kerja_sama (FAQ 2018) bersumber dari halaman r3_hal yang tidak ada di sumber_halaman, sehingga tidak dipakai. Halaman live_01 (danamerdeka.co.id, diakses 19 Des 2026) memuat plafon Rp500.000 sampai Rp15.000.000 dan pencairan di hari yang sama. Halaman arsip about.html (2018) memuat klausul risiko kredit yang sama. Berkas dataset S085_pt_intekno_raya.txt dibaca untuk konteks namun tidak dikutip karena tidak berawalan Sumber. | : Sumber: halaman about Danamerdeka (arsip 2018). Homepage arsip 2026 berupa data biner tidak terbaca. Tidak ada angka plafon, tenor, atau biaya di sumber. Sumber tahun 2018 dipakai apa adanya. | 2: Sumber halaman tentang Danamerdeka (arsip 2018) dan halaman depan (arsip 2026). Biaya administrasi dan tenor tidak dirinci di sumber yang terbaca. | 18b_8: P18b_8: nama penandatangan KAP 2022 terbaca rusak OCR ('Dr. Budi nd'), tidak ditulis. Sinyal pindai 'ketidakpastian material' untuk laporan 2022 tidak terbukti (hanya kalimat baku). | 1_pulih: R4_1: Tidak ada laporan keuangan di berkas. Halaman arsip 2018-2019 (r3_hal_*) memuat data lama. Beban karyawan/pemasaran tidak tersedia."
+   "catatan": "9_9: Halaman tentang kami memuat pemegang saham dan laporan keuangan audit 2020-2025 yang sudah tercatat di isian sebelumnya. Profil AFPI tidak tersedia (404). | 4_14: Diperoleh dari LK 2024 arsip Wayback (ambil.py/arsip.py, 2026-12-22). Akta dan pengesahan Menteri ditulis sesuai catatan LK; nomor AHU perubahan 2024 tercatat di sumber yang sama dan tidak dipakai karena bukan akta pendirian. Halaman Tentang Kami Danamerdeka dibuka lewat tab.py P4_14; halaman ini juga memuat tautan laporan keuangan audit 2020 sampai 2022 yang belum diunduh karena LK 2023 dan 2024 sudah ada di sumber. | 3_10: Entitas sukses (berizin OJK, KEP-48/D.05/2020). Laporan keuangan 2022 dan 2023 berupa PDF yang disimpan sebagai hasil OCR (Windows OCR), jadi beberapa angka mungkin salah baca, dan kutipan diambil apa adanya dari teks OCR. Laporan 2022 memakai opini wajar dengan pengecualian; laporan 2023 memakai opini wajar dengan paragraf ketidakpastian material. Angka pendapatan 2023 dan 2022 tidak sebanding, dan tercatat seperti itu. | 2_1: Fakta lama tenor_dan_plafon_lengkap (FAQ 2018), pendapatan (FAQ 2018), tkb90 (2019), mitra_kerja_sama (FAQ 2018) bersumber dari halaman r3_hal yang tidak ada di sumber_halaman, sehingga tidak dipakai. Halaman live_01 (danamerdeka.co.id, diakses 19 Des 2026) memuat plafon Rp500.000 sampai Rp15.000.000 dan pencairan di hari yang sama. Halaman arsip about.html (2018) memuat klausul risiko kredit yang sama. Berkas dataset S085_pt_intekno_raya.txt dibaca untuk konteks namun tidak dikutip karena tidak berawalan Sumber. | : Sumber: halaman about Danamerdeka (arsip 2018). Homepage arsip 2026 berupa data biner tidak terbaca. Tidak ada angka plafon, tenor, atau biaya di sumber. Sumber tahun 2018 dipakai apa adanya. | 2: Sumber halaman tentang Danamerdeka (arsip 2018) dan halaman depan (arsip 2026). Biaya administrasi dan tenor tidak dirinci di sumber yang terbaca. | 18b_8: P18b_8: nama penandatangan KAP 2022 terbaca rusak OCR ('Dr. Budi nd'), tidak ditulis. Sinyal pindai 'ketidakpastian material' untuk laporan 2022 tidak terbukti (hanya kalimat baku). | 18f_10: P18f_10: isian laporan_keuangan_2024 saja (sesuai tugas). Kolom 2023 dan 1 Januari 2023 tidak diisi. Sumber arsip Wayback 2025-12-14; nama PT pada dokumen cocok. Koordinator putaran 18f: pasangan label-angka dicek koordinator lewat koordinat kata di PDF asli (tugas/skrip_agen/P18/cek_baris_pdf.py): setiap angka berada sebaris dengan labelnya dan pada kolom tahun buku yang benar, walau lapisan teks memisahkan label dari angka (laporan_keuangan_2024). | 1_pulih: R4_1: Tidak ada laporan keuangan di berkas. Halaman arsip 2018-2019 (r3_hal_*) memuat data lama. Beban karyawan/pemasaran tidak tersedia."
   },
   {
    "kode": "S086",
@@ -36254,6 +36898,34 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S087/S087__p2_lk_2025_ocr__teks.pdf"
     },
+    "laporan_keuangan_2024": {
+     "isi": "Laporan posisi keuangan dan laba rugi PT Digital Micro Indonesia per 31 Desember 2024: jumlah aset 10.532.154.182; jumlah liabilitas 1.868.929.986; jumlah ekuitas 8.663.224.196. Pendapatan tahun 2024 16.358.096.744; laba tahun berjalan 932.123.086.",
+     "kutipan": "JUMLAH ASET   10.532.154.182   5.827.784.421   6.246.074.361   TOTAL ASSETS ... JUMLAH LIABILITAS   1.868.929.986   3.224.218.727   3.849.089.519 ... JUMLAH EKUITAS   8.663.224.196   2.603.565.694   2.396.984.842 ... Pendapatan   15   16.358.096.744   16.378.817.648 ... 932.123.086   272.307.964   Profit for the year",
+     "url": "https://danabijak-cms-prod.s3.ap-southeast-3.amazonaws.com/Final%20Report%20PT%20Digital%20Micro%20Indonesia%20%2B%20BOD%20%2B%20opini.pdf",
+     "berkas": "sumber_halaman/S087__p2_lk_final_report_bod_opini_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S087__p2_lk_final_report_bod_opini_ocr.txt",
+     "sha256_txt": "5b161cbe4abf2e1e2857acd54ba21b30ef404bef6c1f292f51987e9eed86b565",
+     "bukti_pdf": "mentah/S087/S087__p2_lk_final_report_bod_opini.pdf",
+     "bukti_pdf_asli": "mentah/S087/S087__p2_lk_final_report_bod_opini.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S087/S087__p2_lk_final_report_bod_opini_ocr__teks.pdf"
+    },
+    "laporan_keuangan_opini_auditor_2024": {
+     "isi": "Laporan auditor independen No/Ref. 00013/2.1127/AU.1/09/0060-2/1/11/2025 (nomor ditulis sesuai teks OCR), tanggal 4 Februari 2025, KAP HENDRAWINATA HANNY ERWIN & SUMARGO, akuntan publik dengan nomor AP. 0060. Opini: menyajikan secara wajar dalam semua hal yang material. Paragraf Penekanan Suatu Hal: reklasifikasi akun tanggal 31 Desember 2023 dan 31 Desember 2022 sesuai Catatan 27; opini tidak dimodifikasi.",
+     "kutipan": "No/Ref. : 00013/2.1127/AU.1/09/0060-2/1/11/2025 ... Jakarta, 4 Februari/ February 4, 2025 ... menyajikan secara wajar, dalam semua hal yang material, ... Penekanan Suatu Hal   Emphasis of Matter ... Sebagaimana diungkapkan dalam Catatan 27 atas laporan ... HENDRAWINATA HANNY ERWIN & SUMARGO ... ublic Accountant License Number: AP. 0060",
+     "url": "https://danabijak-cms-prod.s3.ap-southeast-3.amazonaws.com/Final%20Report%20PT%20Digital%20Micro%20Indonesia%20%2B%20BOD%20%2B%20opini.pdf",
+     "berkas": "sumber_halaman/S087__p2_lk_final_report_bod_opini_ocr.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S087__p2_lk_final_report_bod_opini_ocr.txt",
+     "sha256_txt": "5b161cbe4abf2e1e2857acd54ba21b30ef404bef6c1f292f51987e9eed86b565",
+     "bukti_pdf": "mentah/S087/S087__p2_lk_final_report_bod_opini.pdf",
+     "bukti_pdf_asli": "mentah/S087/S087__p2_lk_final_report_bod_opini.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S087/S087__p2_lk_final_report_bod_opini_ocr__teks.pdf"
+    },
     "rencana_sdm": {
      "isi": "Komisaris Andar Perdana Widiastono; Direktur Utama Markus Prommik; Direktur Kemal Fadhil Armansyah.",
      "kutipan": "Andar Perdana Widiastono...Komisaris...Markus Prommik...Kemal Fadhil Armansyah",
@@ -36410,7 +37082,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "13d_biaya: Diambil dari sumber yang sudah tersimpan offline; bidang yang sudah terisi tidak ditimpa. | 9_10: Laporan keuangan 2025 (S087__p2_lk_2025.txt) tidak memuat TKB90. | 4_8: LK audit 2025 diambil dari host pihak ketiga (getincome.com) dan dipakai sebagai laporan keuangan audit perusahaan. Angka pendapatan dan biaya tidak diisi karena tidak tampil sebagai teks bersih. Informasi Biaya di halaman RIPLAY tidak memuat angka biaya. | 3_6: Laporan keuangan 2025 diunduh dari getincome.com (blog pihak ketiga yang menyimpan PDF audit, bukan situs resmi danabijak.com) dengan ambil.py, dan dipakai sebagai laporan keuangan karena situs resmi hanya memuat tautan laporan 2020 sampai 2024 tanpa angka. Halaman danabijak.com/about-us (S087__live_04.txt) memuat daftar tautan laporan keuangan 2020 sampai 2024 dan pemegang saham. Pemegang saham dan sertifikasi ISO/AFPI sudah ada di isian_sudah_ada. Laporan audit 2023 dan 2022 hasil pencarian belum diunduh. | 2_1: Halaman situs sekarang menampilkan klaim teknologi/pinjaman di berbagai platform. Isian kinerja_penyaluran memakai klaim tingkat platform dan tidak dapat dipastikan sebagai penyaluran PT Digital Micro Indonesia saja. Fakta lama 'Rp 1 Triliun+' di live_01 tidak dipakai sebagai isian tunggal. | : Sumber: halaman tanya jawab, biaya, dan kebijakan privasi danabijak.com (tambahan_1 sampai tambahan_3, arsip 2018). Homepage arsip 2026 pada entitas berupa data biner tidak terbaca. Tautan blog di situs diabaikan. Biaya perpanjangan Rp 150.000 adalah biaya peminjam dan tidak dipakai sebagai biaya perusahaan. Segmen, tenor, dan SDM tidak tercantum. | 2: Sumber arsip danabijak.com (2018): FAQ, biaya, dan kebijakan privasi. Sumber berusia 2018 sehingga belum tentu mencerminkan kondisi terbaru. Rincian biaya perusahaan tidak tersedia. | 18b_10: P18b_10: S087 berkas OCR. Kalimat Tanggung Jawab Auditor tentang ketidakpastian material tidak difakta. Nama akuntan publik tidak terbaca jelas di OCR, jadi tidak ditulis. | 1_pulih: R4_4: Laporan keuangan 2020-2025 di situs hanya kartu tautan tanpa isi PDF di berkas, sehingga modal disetor dan biaya perusahaan tidak ditemukan. 'LANCAR 81.99%' di RIPLAY bukan TKB90."
+   "catatan": "13d_biaya: Diambil dari sumber yang sudah tersimpan offline; bidang yang sudah terisi tidak ditimpa. | 9_10: Laporan keuangan 2025 (S087__p2_lk_2025.txt) tidak memuat TKB90. | 4_8: LK audit 2025 diambil dari host pihak ketiga (getincome.com) dan dipakai sebagai laporan keuangan audit perusahaan. Angka pendapatan dan biaya tidak diisi karena tidak tampil sebagai teks bersih. Informasi Biaya di halaman RIPLAY tidak memuat angka biaya. | 3_6: Laporan keuangan 2025 diunduh dari getincome.com (blog pihak ketiga yang menyimpan PDF audit, bukan situs resmi danabijak.com) dengan ambil.py, dan dipakai sebagai laporan keuangan karena situs resmi hanya memuat tautan laporan 2020 sampai 2024 tanpa angka. Halaman danabijak.com/about-us (S087__live_04.txt) memuat daftar tautan laporan keuangan 2020 sampai 2024 dan pemegang saham. Pemegang saham dan sertifikasi ISO/AFPI sudah ada di isian_sudah_ada. Laporan audit 2023 dan 2022 hasil pencarian belum diunduh. | 2_1: Halaman situs sekarang menampilkan klaim teknologi/pinjaman di berbagai platform. Isian kinerja_penyaluran memakai klaim tingkat platform dan tidak dapat dipastikan sebagai penyaluran PT Digital Micro Indonesia saja. Fakta lama 'Rp 1 Triliun+' di live_01 tidak dipakai sebagai isian tunggal. | : Sumber: halaman tanya jawab, biaya, dan kebijakan privasi danabijak.com (tambahan_1 sampai tambahan_3, arsip 2018). Homepage arsip 2026 pada entitas berupa data biner tidak terbaca. Tautan blog di situs diabaikan. Biaya perpanjangan Rp 150.000 adalah biaya peminjam dan tidak dipakai sebagai biaya perusahaan. Segmen, tenor, dan SDM tidak tercantum. | 2: Sumber arsip danabijak.com (2018): FAQ, biaya, dan kebijakan privasi. Sumber berusia 2018 sehingga belum tentu mencerminkan kondisi terbaru. Rincian biaya perusahaan tidak tersedia. | 18b_10: P18b_10: S087 berkas OCR. Kalimat Tanggung Jawab Auditor tentang ketidakpastian material tidak difakta. Nama akuntan publik tidak terbaca jelas di OCR, jadi tidak ditulis. | 18f_8: P18f_8: nama di dokumen PT Digital Micro Indonesia, sama dengan nama_pt daftar. Sumber dari berkas OCR final report (LK 31 Desember 2024 dengan pembanding 2023 restated). Nomor laporan auditor diambil dari teks OCR dan tidak dikoreksi. | 1_pulih: R4_4: Laporan keuangan 2020-2025 di situs hanya kartu tautan tanpa isi PDF di berkas, sehingga modal disetor dan biaya perusahaan tidak ditemukan. 'LANCAR 81.99%' di RIPLAY bukan TKB90."
   },
   {
    "kode": "S088",
@@ -39287,6 +39959,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/G004/G004__p2_wb_20220624_lk_2021_ocr__teks.pdf"
     },
+    "laporan_keuangan_2021": {
+     "isi": "Laporan keuangan tahun buku 31 Desember 2021 (Rupiah): jumlah aset (TOTAL ASET) 4.676.995.959; total liabilitas 924.731.480; total ekuitas 3.752.264.479 (liabilitas + ekuitas = aset); pendapatan 203.025.800; rugi tahun berjalan (2.673.536.052).",
+     "kutipan": "TOTAL ASET 4.676.995.959 1.802.859.547 ... Total liabilitas 924.731.480 ... Total ekuitas 3.752.264.479 1.406.173.630 ... Pendapatan 12 203.025.800 861.997.861 ... Rugi tahun berjalan (2.673.536.052) (2.537.766.489)",
+     "url": "https://web.archive.org/web/20220624230203/https://www.jembatanemas.id/wp-content/uploads/2022/04/LK_PT-Akur-Dana-Abadi_2021.pdf",
+     "berkas": "sumber_halaman/G004__p2_wb_20220624_lk_2021.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/G004__p2_wb_20220624_lk_2021.txt",
+     "sha256_txt": "1d73f71e2b910e42fcae4fa056a760f22500e15eb96d86e894738dd23aea5ed6",
+     "bukti_pdf": "mentah/G004/G004__p2_wb_20220624_lk_2021.pdf",
+     "bukti_pdf_asli": "mentah/G004/G004__p2_wb_20220624_lk_2021.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G004/G004__p2_wb_20220624_lk_2021__teks.pdf"
+    },
     "badan_hukum": {
      "isi": "PT Akur Dana Abadi, izin usaha KEP-87/D.05/2021 tanggal 2021-08-31",
      "kutipan": "PT Akur Dana Abadi \nKEP-87/D.05/2021 \n31 Agustus 2021 \nKonvensional",
@@ -39341,7 +40027,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 13b_3: Arsip Wayback yang dipakai semuanya berada di bawah batas 30 September 2023. Tangkapan tentang-kami-2 (20230610) sempat diambil dua kali; berkas kedua G004__p2_wb_20230610_x.txt identik dan tidak dipakai. Calon URL lain yang diambil: peminjaman (2019), pendanaan (2019), ketentuan-penggunaan (2019), informasi-angsuran (2022), tentang-kami-2 (2023). Isian pendapatan, biaya, dan tenor_dan_plafon berasal dari FAQ 2019 yang mencantumkan angka bunga dan komisi; bila ada kenaikan tarif setelah 2019, arsip ini tidak memuatnya. | 10_9: Akta pendirian nomor 04 (Notaris Herlina Latief) ada di LK 2021 tetapi akta_pendirian sudah ada, jadi tidak ditulis ulang. | 4_4: Berkas OJK pencabutan dan berita sudah dipakai di isian yang ada (alasan_keluar_resmi_ojk, riwayat_perusahaan). Tidak ditemukan akta, laporan keuangan angka, atau putusan pengadilan di berkas yang tersimpan. Halaman tentang kami arsip 2023 dipakai untuk direksi. Putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan); arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt); arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt). | 3_2: Entitas gagal (kode G): situs jembatanemas.id tidak aktif, sehingga sumber utama adalah arsip Wayback 2020 dan 2023. TKB90 dari dua arsip berbeda (95,71% pada 2020; 90,05% pada 2023). Berhenti beroperasi 30 September 2023 dan izin dikembalikan (riwayat sudah ada di daftar, tidak dikerjakan ulang). Alamat dan telepon dari arsip 2020. Sumber bermasalah: situs mati dan tidak ada laporan keuangan. | 2_1: Pengumuman OJK tentang pencabutan izin PT Akur Dana Abadi (G004__p2_ojk_pengumuman_cabut.txt) menyatakan pencabutan dikarenakan permohonan pengembalian izin dengan alasan belum dapat memenuhi ketentuan permodalan (ekuitas minimum dan jumlah direksi). Alasan ini tidak dimasukkan ke riwayat karena satu isian hanya memakai satu berkas. Nomor KEP pencabutan dan tanggal 3 Juli 2024 berasal dari data entitas, bukan sumber_halaman, sehingga tidak dikutip. Siaran pers OJK pengembalian izin dua penyelenggara (G004__p2_ojk_siaran_pengembalian.txt) diunduh sebagai sumber pendukung. | 18b_9: P18b_9: G004 hanya berkas Wayback 20220624 (sebelum batas 2023-09-30). Tahun buku 2021; tanggal penuh tidak terbaca di OCR."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 13b_3: Arsip Wayback yang dipakai semuanya berada di bawah batas 30 September 2023. Tangkapan tentang-kami-2 (20230610) sempat diambil dua kali; berkas kedua G004__p2_wb_20230610_x.txt identik dan tidak dipakai. Calon URL lain yang diambil: peminjaman (2019), pendanaan (2019), ketentuan-penggunaan (2019), informasi-angsuran (2022), tentang-kami-2 (2023). Isian pendapatan, biaya, dan tenor_dan_plafon berasal dari FAQ 2019 yang mencantumkan angka bunga dan komisi; bila ada kenaikan tarif setelah 2019, arsip ini tidak memuatnya. | 10_9: Akta pendirian nomor 04 (Notaris Herlina Latief) ada di LK 2021 tetapi akta_pendirian sudah ada, jadi tidak ditulis ulang. | 4_4: Berkas OJK pencabutan dan berita sudah dipakai di isian yang ada (alasan_keluar_resmi_ojk, riwayat_perusahaan). Tidak ditemukan akta, laporan keuangan angka, atau putusan pengadilan di berkas yang tersimpan. Halaman tentang kami arsip 2023 dipakai untuk direksi. Putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan); arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt); arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt). | 3_2: Entitas gagal (kode G): situs jembatanemas.id tidak aktif, sehingga sumber utama adalah arsip Wayback 2020 dan 2023. TKB90 dari dua arsip berbeda (95,71% pada 2020; 90,05% pada 2023). Berhenti beroperasi 30 September 2023 dan izin dikembalikan (riwayat sudah ada di daftar, tidak dikerjakan ulang). Alamat dan telepon dari arsip 2020. Sumber bermasalah: situs mati dan tidak ada laporan keuangan. | 2_1: Pengumuman OJK tentang pencabutan izin PT Akur Dana Abadi (G004__p2_ojk_pengumuman_cabut.txt) menyatakan pencabutan dikarenakan permohonan pengembalian izin dengan alasan belum dapat memenuhi ketentuan permodalan (ekuitas minimum dan jumlah direksi). Alasan ini tidak dimasukkan ke riwayat karena satu isian hanya memakai satu berkas. Nomor KEP pencabutan dan tanggal 3 Juli 2024 berasal dari data entitas, bukan sumber_halaman, sehingga tidak dikutip. Siaran pers OJK pengembalian izin dua penyelenggara (G004__p2_ojk_siaran_pengembalian.txt) diunduh sebagai sumber pendukung. | 18b_9: P18b_9: G004 hanya berkas Wayback 20220624 (sebelum batas 2023-09-30). Tahun buku 2021; tanggal penuh tidak terbaca di OCR. | 18f_10: P18f_10: isian laporan_keuangan_2021 saja (sesuai tugas). Angka 2020 tidak diisi. Sumber arsip Wayback 2022-06-24; nama PT pada dokumen cocok. Koordinator putaran 18f: pasangan label-angka dicek koordinator lewat koordinat kata di PDF asli (tugas/skrip_agen/P18/cek_baris_pdf.py): setiap angka berada sebaris dengan labelnya dan pada kolom tahun buku yang benar, walau lapisan teks memisahkan label dari angka (laporan_keuangan_2021)."
   },
   {
    "kode": "G005",
