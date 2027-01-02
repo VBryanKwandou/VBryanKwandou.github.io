@@ -181,6 +181,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025_pt_ammana_fintek_syariah__teks.pdf"
    ]
   },
+  "laporan_keuangan": {
+   "isi": "Laporan keuangan PT Ammana Fintek Syariah per 31 Desember 2025 dan 2024 (berkas \"Audit_Upload Web.pdf\" yang ditautkan di beranda situs resmi ammana.id; 2 halaman pindaian, teks OCR): jumlah aset Rp14.246.438.202 (2024: Rp16.092.045.413); jumlah liabilitas Rp1.647.612.042 (2024: Rp1.834.947.130); jumlah ekuitas Rp12.598.826.160 (2024: Rp14.257.098.283), termasuk modal saham Rp10 miliar (OCR \"10.000.ooo.ooo\"); pendapatan operasional Rp19.997.726.845 (2024: Rp4.173.804.336); laba (rugi) bersih setelah pajak (Rp2.052.803.465) (2024: (Rp1.442.558.357)). Laporan posisi keuangan ditandatangani atas nama Direksi di Jakarta, 12 Mei 2026. Dua halaman ini tidak memuat laporan auditor, jadi opini auditor tidak dinyatakan di sini.",
+   "kutipan": "PT AMMANA FINTEK SYARIAH PT AMMANA FINTEK SYARIAH LAPORAN POSISI KEUANGAN ... 31 Des-ember 2025 dan 2024 ... JUMLAH ASET 14.246.438.202 16.092.045.413 TOTAL ASSETS ... JUMLAH LIABILITAS 1.647.612.042 1.834.947.130 TOTAL LIABILITIES ... Modal saham 13 10.000.ooo.ooo 10.000.ooo.ooo Capital stock ... JUMLAH EKUITAS 12.598.826.160 14.257.098.283 TOTAL EQUITY ... Jakarta, 12 Mei 2026 / May 12, 2026 ... PENDAPATAN OPERASIONAL 20, 15 19.997.726.845 4.173.804.336 ... LABA BERSIH SETELAH PAJAK (2.052.803.465) (1.442.558.357) NET INCOME AFTER TAX",
+   "url": "https://drive.usercontent.google.com/download?id=1aGGC6xuqzHI9vrzUUScSH5p-nJMB_O0W&export=download",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__p2_p18d_audit_upload_web_2_ocr.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__p2_p18d_audit_upload_web_2_ocr__teks.pdf"
+   ]
+  },
   "keanggotaan_asosiasi": {
    "isi": "Anggota AFPI; izin OJK KEP-123/0.55/2019.",
    "kutipan": "Berizin dan Diawasi oleh OTORITAS JASA KEUANGAN KEP-123/0.55/2019. Anggota dari ASOSIASI FINTECH PENDANAAN BERSAMA INDONESIA.",
@@ -274,6 +284,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/01_dataset_90_sukses_30_gagal/entitas/S025_pt_ammana_fintek_syariah.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__live_01.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__p2_p18d_audit_upload_web.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__p2_p18d_audit_upload_web_2.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__p2_p18d_audit_upload_web_2_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__p2_wb_20210918_laporan_keuangan_2021.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__p2_wb_20231117_profil_2023.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S025__privacy_policy.txt",
@@ -283,6 +296,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__live_01__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__p2_p18d_audit_upload_web_2_ocr__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__privacy_policy.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__privacy_policy__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S025/S025__riplay.pdf",
@@ -300,6 +314,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__privacy_policy.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S025__riplay.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S025/S025__p2_p18d_audit_upload_web_2.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S025/S025__p2_p18d_audit_upload_web__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S025/S025__p2_wb_20210918_laporan_keuangan_2021.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S025/S025__p2_wb_20231117_profil_2023.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S025/S025__wb_afpi_anggota_json_20231107.json"

@@ -193,6 +193,26 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__live_07__teks.pdf"
    ]
   },
+  "laporan_keuangan_2023": {
+   "isi": "Ringkasan laporan keuangan audited per 31 Desember 2023 yang ditautkan di halaman laporan keuangan situs resmi PAPITUPI Syariah (platform PT Piranti Alphabet Perkasa; teks ringkasan satu halaman ini tidak mencantumkan nama PT), dalam jutaan rupiah dengan pemisah ribuan koma sesuai dokumen: aset lancar 3,393; aset tidak lancar 109; liabilitas jangka pendek 422; liabilitas jangka panjang 1150; ekuitas 1,930; pendapatan 797; beban operasional (2,447); rugi komprehensif (1,650). Opini audit 2023: Wajar Tanpa Pengecualian, KAP Irfan Waluyo & Rekan.",
+   "kutipan": "LAPORAN POSISI KEUANGAN LAPORAN LABA RUGI KOMPREHENSIF Pada Tanggal 31 Desember 2023 ... (dalam Jutaan Rupiah) ... Pendapatan 797 Asset Lancar 3,393 Beban Operational (2,447) Asset Tidak Lancar 109 ... Rugi Komprehensif (1,650) LIABILITAS Liabilitas Jangka Pendek 422 Liabilitas Jangka Panjang 1150 ... EKUITAS 1,930 Opini Audit 2023 Wajar Tanpa Pengecualian KAP IRFAN WALUYO & REKAN",
+   "url": "https://drive.usercontent.google.com/download?id=14zIwDLelfgoz9lUFs0Ot5ha3X5Rq0Jfs&export=download",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__p2_p18d_lk_audited_2023.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__p2_p18d_lk_audited_2023__teks.pdf"
+   ]
+  },
+  "laporan_keuangan_2022": {
+   "isi": "Ringkasan laporan keuangan audited per 31 Desember 2022 yang ditautkan di halaman laporan keuangan situs resmi PAPITUPI Syariah (platform PT Piranti Alphabet Perkasa; teks ringkasan satu halaman ini tidak mencantumkan nama PT), dalam jutaan rupiah dengan pemisah ribuan koma sesuai dokumen: aset lancar 3,020; aset tidak lancar 180; liabilitas jangka pendek 584; liabilitas jangka panjang 1,536; ekuitas 1,080; pendapatan 3,385; beban operasional (5,237); rugi komprehensif (1,799). Opini audit 2022: Wajar Tanpa Pengecualian (nama KAP tidak tercantum di teks ringkasan).",
+   "kutipan": "LAPORAN POSISI KEUANGAN LAPORAN LABA RUGI KOMPREHENSIF Pada Tanggal 31 Desember 2022 ... (dalam Jutaan Rupiah) ... Pendapatan 3,385 Asset Lancar 3,020 Beban Operational (5,237) Asset Tidak Lancar 180 ... Rugi Komprehensif (1,799) LIABILITAS Liabilitas Jangka Pendek 584 Liabilitas Jangka Panjang 1,536 ... EKUITAS 1,080 Opini Audit 2022 Wajar Tanpa Pengecualian",
+   "url": "https://drive.usercontent.google.com/download?id=1K0PfXXhdjvzqbhn1YVwL0b9qab1W71CH&export=download",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__p2_p18d_lk_audited_2022.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__p2_p18d_lk_audited_2022__teks.pdf"
+   ]
+  },
   "tenor_dan_plafon": {
    "isi": "Pembiayaan Rp1.000.000 sampai Rp50.000.000; tenor 1, 3, 6, 9, 12, 18, 24, 36 bulan (beranda: limit hingga Rp50 juta, tenor hingga 36 bulan).",
    "kutipan": "Pembiayaan mulai Rp 1.000.000 sampai dengan Rp 50.000.000... Jangka waktu pembiaayan adalah 1, 3, 6, 9, 12, 18, 24, 36 bulan",
@@ -310,6 +330,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__p2_lk_audit_drive_ocr.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__p2_lk_audited_2025.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__p2_lk_audited_2025__cetak_tab_ocr.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__p2_p18d_lk_audited_2022.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__p2_p18d_lk_audited_2023.txt",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__p2_p18d_lk_audited_2024.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__p2_profil.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__partner_with_lender.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S013__product_papifund.txt",
@@ -338,6 +361,8 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__live_10__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__p2_lk_audited_2025.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__p2_lk_audited_2025__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__p2_p18d_lk_audited_2022__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__p2_p18d_lk_audited_2023__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__partner_with_lender.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__partner_with_lender__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S013/S013__product_papifund.pdf",
@@ -360,6 +385,9 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/16_data_uji_18_entitas/riset_entitas_uji_1-5des2026/daftar_induk_lpbbti_2018-2026/04_dataset_90_sukses_30_gagal/sumber_halaman/S013__product_papifund.txt",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__p2_lk_audit_drive.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__p2_lk_audited_2025__cetak_tab.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__p2_p18d_lk_audited_2022.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__p2_p18d_lk_audited_2023.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__p2_p18d_lk_audited_2024.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__p2_profil.html",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__p2_profil__cetak_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/18_bahan_mentah_asli_html_pdf/S013/S013__wb_afpi_anggota_20211201.html"

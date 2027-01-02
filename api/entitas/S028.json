@@ -214,6 +214,16 @@
     "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028_pt_pinjaman_kemakmuran_rakyat__teks.pdf"
    ]
   },
+  "laporan_keuangan_opini_auditor_2025": {
+   "isi": "Laporan auditor independen No : 00082/3.0279/AU.1/09/0410-3/1/1V/2026 tanggal 10 April 2026 dari KAP Doli, Bambang, Sulistiyanto, Dadang & Ali (akuntan publik Drs. Hardy Manahan Lumban Tobinq, Ak., CPA, izin AP.0410) atas laporan keuangan PT Pinjaman Kemakmuran Rakyat per 31 Desember 2025 (teks OCR): opini wajar tanpa modifikasi.",
+   "kutipan": "No : 00082/3.0279/AU.1/09/0410-3/1/1V/2026 ... Menurut opini kami, laporan keuangan terlampir menyajikan ... secara wajar, dalam semua hal yang material ... Doli, Bambang, Sulistiyanto, Dadang & Ali ... Izin Akuntan Publik No. AP.0410 ... 10 April 2026 /Apri/ 10, 2026",
+   "url": "https://www.klikumkm.co.id/ (tombol Unduh 'Laporan Keuangan Tahunan 2025 Audited', berkas id 8, POST https://www.klikumkm.co.id/api/indo/file/download)",
+   "jenis_sumber": "laporan_keuangan",
+   "bukti": [
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/04_sumber_halaman_teks/S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31_ocr_penuh.txt",
+    "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31_ocr_penuh__teks.pdf"
+   ]
+  },
   "wilayah": {
    "isi": "Menyasar penerima dana UMKM di seluruh Indonesia secara daring melalui aplikasi.",
    "kutipan": "klikUMKM adalah platform pendanaan digital yang menghubungkan pemberi dana dan penerima dana UMKM di Indonesia.",
@@ -366,6 +376,7 @@
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__live_04.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__live_04__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31__teks.pdf",
+  "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31_ocr_penuh__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__p2_beranda_tab.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__p2_beranda_tab__teks.pdf",
   "data-ojk/data-mentah-lengkap-tanpa-sensor/05_bukti_pdf/S028/S028__wb_afpi_anggota_20211016.pdf",
